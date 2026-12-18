@@ -291,14 +291,14 @@
      "Reavaliar benefícios e riscos antes de aumentar a dose, sobretudo acima de 50 MME/dia; aumentos adicionais trazem ganho pequeno e risco maior.",
      "Evitar associação com benzodiazepínicos e outros depressores do SNC; oferecer naloxona quando houver risco de overdose.",
      "Consultar histórico de dispensação e considerar exame toxicológico urinário.",
-     "Em uso prolongado sem benefício, reduzir devagar (em geral 10% por mês ou mais lento); não suspender abruptamente. Se houver transtorno por uso de opioides, oferecer buprenorfina ou metadona."
+     "Em uso prolongado sem benefício, reduzir devagar (em geral 10% por mês ou mais lento); não suspender abruptamente. Se houver transtorno por uso de opioides, a metadona oral é o agonista disponível no Brasil; a buprenorfina sublingual, usada nessa indicação no exterior, não é comercializada aqui (só há o adesivo transdérmico para dor)."
     ]
    },
    {
     "fonte": "Metanálises e ensaios de antidepressivos em dor (Cochrane 2023; ATLANTIS 2023; Ferreira et al., BMJ 2023)",
     "pontos": [
      "Duloxetina tem a evidência mais consistente entre os antidepressivos para dor crônica (fibromialgia, lombalgia, osteoartrite, neuropatia), com efeito pequeno a moderado; 60 mg é a dose padrão, sem ganho claro com 120 mg.",
-     "Amitriptilina em dose baixa (10 a 30 mg à noite, titulada pelo paciente) mostrou benefício na neuropatia diabética e em dor crônica ampla; em lombalgia a evidência é fraca.",
+     "Amitriptilina em dose baixa tem evidência de baixa certeza na dor crônica em geral (Cochrane 2023); o dado mais sólido é na dor abdominal funcional, em que 10 a 30 mg à noite tituladas pelo paciente melhoraram os sintomas (ATLANTIS, Lancet 2023). Em lombalgia a evidência é fraca; na neuropatia diabética, as diretrizes a mantêm em primeira linha pela experiência acumulada.",
      "ISRS isolados têm pouco efeito analgésico; reservar para quando a depressão é o alvo.",
      "Tratar depressão, ansiedade, insônia e TEPT comórbidos com as mesmas doses das diretrizes psiquiátricas; o tratamento do humor melhora a função."
     ]
@@ -324,7 +324,7 @@
    },
    {
     "se": "Uso crônico de opioide com piora",
-    "preferir": "revisão e redução gradual; buprenorfina em transtorno por uso de opioides",
+    "preferir": "revisão e redução gradual; metadona em transtorno por uso de opioides (a buprenorfina sublingual não existe no Brasil)",
     "evitar": "escalada de dose"
    },
    {
@@ -639,7 +639,7 @@
     "pontos": [
      "Crise: oxigênio a 100% por máscara não reinalante 12 a 15 L/min por 15 minutos e/ou sumatriptana 6 mg subcutânea; triptano nasal é alternativa.",
      "Transição: prednisona em dose alta por poucos dias com redução ou bloqueio do nervo occipital maior.",
-     "Profilaxia: verapamil 240 a 960 mg/dia com ECG antes e a cada aumento (bloqueio atrioventricular); lítio 600 a 900 mg/dia (litemia 0,6 a 1,0 mmol/L) como segunda linha, sobretudo na forma crônica; topiramato como alternativa.",
+     "Profilaxia: verapamil 240 a 960 mg/dia, com ECG antes de iniciar e, a partir de 480 mg/dia, a cada aumento de 160 mg, até o máximo de 1.000 mg/dia (bloqueio atrioventricular); lítio 600 a 1.500 mg/dia, com alvo de litemia de 0,6 a 0,8 mmol/L e teto de 1,2, como segunda linha, sobretudo na forma crônica; topiramato como alternativa.",
      "Galcanezumabe é aprovado para salvas episódicas nos EUA."
     ]
    }
@@ -789,7 +789,7 @@
     "fonte": "AES, estado de mal epiléptico convulsivo (Glauser et al., 2016) e ensaio ESETT (2019)",
     "pontos": [
      "0 a 5 minutos: estabilizar, glicemia capilar (tiamina 100 mg IV antes de glicose em alcoolistas).",
-     "5 a 20 minutos: benzodiazepínico. Midazolam 10 mg IM (> 40 kg), lorazepam 0,1 mg/kg IV (máximo 4 mg, repetir uma vez) ou diazepam 0,15 a 0,2 mg/kg IV (máximo 10 mg, repetir uma vez). No Brasil não há lorazepam IV; usar diazepam IV ou midazolam IM ou intranasal.",
+     "5 a 20 minutos: benzodiazepínico. Midazolam 10 mg IM (> 40 kg), lorazepam 0,1 mg/kg IV (máximo 4 mg, repetir uma vez) ou diazepam 0,15 a 0,2 mg/kg IV (máximo 10 mg, repetir uma vez). No Brasil não há lorazepam IV; usar diazepam IV ou midazolam IM ou intranasal. As vias intranasal e retal, usadas nas diretrizes de fora, são improvisadas aqui com a solução injetável, fora de bula.",
      "20 a 40 minutos: fosfenitoína 20 mg EF/kg, valproato 40 mg/kg (máximo 3.000 mg) ou levetiracetam 60 mg/kg (máximo 4.500 mg), com eficácia semelhante (ESETT). No Brasil, fenitoína IV 20 mg/kg a no máximo 50 mg/min com monitor cardíaco.",
      "40 minutos em diante (refratário): intubação e infusão contínua de midazolam, propofol ou tiopental com monitorização por EEG."
     ]
@@ -1129,7 +1129,7 @@
  },
  "Sintomas vasomotores": {
   "criterios": {
-   "fonte": "STRAW+10 (Harlow et al., 2012) para estadiamento; definições de gravidade usadas pela FDA; The Menopause Society (NAMS) 2023",
+   "fonte": "STRAW+10 (Harlow et al., 2012) para estadiamento; The Menopause Society (NAMS) 2023, inclusive para as faixas de gravidade",
    "cid": "CID-10 N95.1 (estados da menopausa e do climatério feminino)",
    "itens": [
     {
@@ -1141,7 +1141,7 @@
      "t": "Fogachos durante o sono, frequentemente com despertares e piora da insônia."
     },
     {
-     "r": "Gravidade (FDA)",
+     "r": "Gravidade (critérios dos ensaios de registro)",
      "t": "Leve: sensação de calor sem sudorese. Moderada: calor com sudorese, sem interromper a atividade. Grave: calor com sudorese que obriga a interromper a atividade."
     },
     {
@@ -1201,13 +1201,13 @@
    {
     "fonte": "The Menopause Society (NAMS), terapia não hormonal (2023)",
     "pontos": [
-     "Recomendadas com evidência de nível I: TCC e hipnose clínica; paroxetina em dose baixa (7,5 mg aprovada nos EUA; no Brasil, 10 mg ou 12,5 mg de liberação controlada), escitalopram 10 a 20 mg, citalopram 10 a 20 mg, venlafaxina 37,5 a 150 mg, desvenlafaxina 100 a 150 mg; gabapentina 300 a 2.400 mg/dia (dose única à noite de 300 a 900 mg ajuda sudorese noturna e sono); fezolinetante 45 mg/dia.",
+     "Recomendadas com evidência de nível I: TCC e hipnose clínica; paroxetina em dose baixa (7,5 mg aprovada nos EUA; no Brasil, 10 mg ou 12,5 mg de liberação controlada), escitalopram 10 a 20 mg, citalopram 10 a 20 mg, venlafaxina 37,5 a 150 mg, desvenlafaxina 100 a 150 mg; gabapentina 300 a 2.400 mg/dia (dose única à noite de 300 a 900 mg ajuda sudorese noturna e sono); fezolinetanto 45 mg/dia (Veoza, registrado no Brasil em junho de 2026).",
      "Oxibutinina 2,5 a 5 mg 2 vezes ao dia é eficaz, mas evitar em idosas pelo risco cognitivo anticolinérgico.",
      "Bloqueio do gânglio estrelado e perda de peso têm evidência menor.",
      "Clonidina tem efeito pequeno com hipotensão e sedação; não é mais preferida.",
      "Não recomendados por falta de eficácia: fitoestrogênios, cimicífuga, suplementos, acupuntura, ioga, exercício, respiração ritmada e técnicas de resfriamento como tratamento dos fogachos (podem ter outros benefícios).",
      "Com tamoxifeno: evitar paroxetina e fluoxetina (inibidores fortes do CYP2D6 que reduzem a formação do endoxifeno); preferir venlafaxina, desvenlafaxina, escitalopram, citalopram ou gabapentina.",
-     "Fezolinetante (antagonista do receptor NK3, aprovado pela FDA em 2023): monitorar provas hepáticas no início e nos primeiros meses, pelo risco de lesão hepática.",
+     "Fezolinetanto (antagonista do receptor NK3, registrado no Brasil em junho de 2026 e no exterior desde 2023): monitorar transaminases e bilirrubinas antes de iniciar, mensalmente por 3 meses e periodicamente depois, pelo risco de lesão hepática.",
      "Efeito dos ISRS e IRSN em 1 a 2 semanas, com redução de 25 a 65% nos fogachos; se não houver resposta em 4 semanas na dose-alvo, trocar."
     ]
    },
@@ -1269,7 +1269,7 @@
    "Diário de fogachos e qualidade do sono",
    "Pressão arterial com venlafaxina e desvenlafaxina",
    "Sedação, tontura e edema com gabapentina",
-   "Provas hepáticas com fezolinetante",
+   "Transaminases e bilirrubinas com fezolinetanto: antes de iniciar, mensais nos 3 primeiros meses e periódicas depois",
    "Humor, função sexual e sangramento vaginal"
   ]
  },
@@ -1396,7 +1396,7 @@
    },
    {
     "se": "Relações esporádicas",
-    "preferir": "dapoxetina ou clomipramina sob demanda, anestésico tópico",
+    "preferir": "anestésico tópico; dapoxetina ou clomipramina sob demanda apenas se não houver outro serotoninérgico em uso",
     "evitar": "ISRS diário"
    },
    {
@@ -1407,7 +1407,7 @@
    {
     "se": "Uso de outros serotoninérgicos",
     "preferir": "anestésico tópico, técnicas comportamentais",
-    "evitar": "tramadol, clomipramina"
+    "evitar": "dapoxetina (contraindicada na bula junto a qualquer serotoninérgico), tramadol, clomipramina"
    }
   ],
   "duracao": "O efeito dura enquanto o fármaco é usado; a recaída após suspensão é comum. Reavaliar a cada 3 a 6 meses e tentar reduzir ou passar para uso sob demanda. Retirar paroxetina e outros ISRS diários de forma gradual.",
@@ -1536,7 +1536,7 @@
      "Abortivos na fase prodrômica: sumatriptana nasal ou SC, ondansetrona, benzodiazepínicos para sedação.",
      "Na emergência: hidratação com glicose, antieméticos, benzodiazepínicos; evitar opioides.",
      "Hiperêmese por canabinoides: a cessação sustentada da cannabis é o único tratamento definitivo (a melhora pode levar semanas a meses); tratar transtorno por uso de cannabis.",
-     "Na crise de hiperêmese por canabinoides, haloperidol 0,05 a 0,1 mg/kg IV foi superior à ondansetrona (ensaio HaVOC 2021); capsaicina tópica 0,1% no abdome é adjuvante."
+     "Na crise de hiperêmese por canabinoides, haloperidol 0,05 a 0,1 mg/kg IV foi superior à ondansetrona (ensaio HaVOC 2021; a via IV está fora da bula brasileira, que autoriza só a IM); capsaicina tópica 0,1% no abdome é adjuvante."
     ]
    },
    {
@@ -1557,7 +1557,7 @@
    },
    {
     "se": "Estase gástrica",
-    "preferir": "metoclopramida, domperidona",
+    "preferir": "metoclopramida, domperidona; bromoprida com a mesma ressalva da metoclopramida, por ser antagonista dopaminérgico central",
     "evitar": "anticolinérgicos, haloperidol isolado"
    },
    {
@@ -1573,7 +1573,7 @@
    {
     "se": "Parkinson ou demência com corpos de Lewy",
     "preferir": "domperidona, ondansetrona",
-    "evitar": "haloperidol, metoclopramida, levomepromazina"
+    "evitar": "haloperidol, metoclopramida, bromoprida, levomepromazina"
    },
    {
     "se": "QT longo ou uso de outros fármacos que prolongam QT",

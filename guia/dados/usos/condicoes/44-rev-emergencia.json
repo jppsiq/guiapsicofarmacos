@@ -95,7 +95,7 @@
   "algoritmo": [
    {
     "passo": "Segurança e triagem clínica",
-    "acao": "Ambiente seguro, equipe suficiente, um interlocutor. Glicemia capilar, saturação, sinais vitais, pistas de intoxicação, abstinência ou delirium; classificar a etiologia (BETA) e a gravidade (BARS).",
+    "acao": "Ambiente seguro, equipe suficiente, um interlocutor. Glicemia capilar, saturação, sinais vitais, pistas de intoxicação, abstinência ou delirium; classificar a etiologia (BETA) e a gravidade (Behavioural Activity Rating Scale, de 1 a 7).",
     "se_falha": "Se o risco imediato impede a avaliação, iniciar desescalada e preparar medicação ao mesmo tempo."
    },
    {
@@ -105,12 +105,12 @@
    },
    {
     "passo": "Tranquilização IM",
-    "acao": "Haloperidol 5 mg com prometazina 50 mg IM (esquema de referência no Brasil); ou midazolam 5 a 15 mg IM (monitorizar respiração; evitar na intoxicação alcoólica); ou olanzapina 10 mg IM, sem benzodiazepínico parenteral na hora seguinte. Sem ECG ou com cardiopatia: preferir benzodiazepínico.",
+    "acao": "Haloperidol 5 mg com prometazina 50 mg IM (esquema de referência no Brasil); ou midazolam 5 a 15 mg IM (monitorizar respiração; evitar na intoxicação alcoólica); ou olanzapina 10 mg IM, sem benzodiazepínico parenteral nas 2 horas anteriores nem na hora seguinte (se o paciente já recebeu benzodiazepínico IM ou IV, usar haloperidol com prometazina). Sem ECG ou com cardiopatia: preferir benzodiazepínico.",
     "se_falha": "Sem calma após 30 a 60 minutos da dose IM."
    },
    {
     "passo": "Repetir ou trocar",
-    "acao": "Resposta parcial: repetir a mesma dose uma vez. Sem resposta: trocar para o esquema não usado (NICE NG10). Reavaliar a causa (delirium, intoxicação, acatisia). Contenção física breve se necessária, com sinais vitais a cada 15 minutos.",
+    "acao": "Resposta parcial: repetir a mesma dose uma vez. Sem resposta: trocar para o esquema não usado (NICE NG10), com uma ressalva: a troca de midazolam IM para olanzapina IM não vale, pelo risco de depressão cardiorrespiratória. Reavaliar a causa (delirium, intoxicação, acatisia). Contenção física breve se necessária, com sinais vitais a cada 15 minutos.",
     "se_falha": "Agitação persistente após 2 a 3 doses ou necessidade de sedação profunda."
    },
    {
@@ -236,7 +236,7 @@
    },
    {
     "passo": "Antipsicótico em dose baixa",
-    "acao": "Haloperidol 0,5 a 1 mg VO, IM ou IV (máximo de 5 mg/dia em idosos) ou quetiapina 12,5 a 50 mg à noite (preferida no Parkinson e na demência com corpos de Lewy); ECG se possível. Não usar no delirium hipoativo. Abstinência alcoólica: benzodiazepínico e tiamina, e não antipsicótico isolado.",
+    "acao": "Haloperidol 0,5 a 1 mg VO ou IM (máximo de 5 mg/dia em idosos; a via intravenosa é usada na prática hospitalar, mas está fora da bula brasileira, que autoriza só a IM, e exige ECG) ou quetiapina 12,5 a 50 mg à noite (preferida no Parkinson e na demência com corpos de Lewy); ECG se possível. Não usar no delirium hipoativo. Abstinência alcoólica: benzodiazepínico e tiamina, e não antipsicótico isolado.",
     "se_falha": "Agitação persistente com risco após 24 a 48 horas ou impossibilidade de manejo na enfermaria."
    },
    {

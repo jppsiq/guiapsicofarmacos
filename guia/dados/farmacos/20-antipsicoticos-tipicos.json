@@ -24,7 +24,7 @@
     {"com": "Fármacos que prolongam QT (metadona, citalopram, macrolídeos, antiarrítmicos, outros antipsicóticos)", "gravidade": "grave", "efeito": "Torsades de pointes, sobretudo com haloperidol IV em doses altas.", "conduta": "ECG; evitar IV fora de ambiente monitorado."},
     {"com": "Carbamazepina, rifampicina, fenitoína", "gravidade": "moderada", "efeito": "Redução de 40 a 60% dos níveis.", "conduta": "Ajustar a dose; atenção ao suspender o indutor."},
     {"com": "Fluoxetina, paroxetina, bupropiona, quinidina", "gravidade": "moderada", "efeito": "Aumento de níveis e de EPS.", "conduta": "Doses menores."},
-    {"com": "Lítio", "gravidade": "moderada", "efeito": "Relatos de neurotoxicidade com doses altas.", "conduta": "Vigiar sinais neurológicos."},
+    {"com": "Lítio", "gravidade": "grave", "efeito": "Casos raros de encefalopatia semelhante à síndrome neuroléptica maligna, descritos sobretudo com haloperidol em dose alta.", "conduta": "Associação possível e frequente; vigiar confusão, febre, rigidez e tremor nas primeiras semanas, manter a litemia na faixa baixa e suspender os dois diante de suspeita de encefalopatia."},
     {"com": "Levodopa e agonistas dopaminérgicos", "gravidade": "moderada", "efeito": "Antagonismo mútuo; piora motora no Parkinson.", "conduta": "Evitar em doença de Parkinson e demência com corpos de Lewy."}
   ],
   "indicacoes": [
@@ -235,7 +235,7 @@
   },
   "suspensao": {"risco": "Moderado.", "sintomas": "Insônia e rebote colinérgico.", "reducao": "Gradual.", "troca": "Retirada lenta."},
   "superdosagem": {"toxicidade": "Moderada a alta.", "quadro": "Coma, hipotensão, arritmias.", "conduta": "Suporte."},
-  "pratica": {"perolas": ["Inibidor forte do CYP2D6: verificar interações antes de associar."], "erros": ["Uso como hipnótico em idosos."]},
+  "pratica": {"perolas": ["Inibidor forte do CYP2D6: verificar interações antes de associar."], "erros": []},
   "troca": {"rebote_colinergico": true, "rebote_histaminico": true, "agonista_parcial": false},
   "fontes": ["Bula Neozine (Anvisa)", "Kaplan & Sadock's Comprehensive Textbook of Psychiatry"]
 },
@@ -281,14 +281,14 @@
 {
   "id": "tioridazina",
   "nome": "Tioridazina",
-  "nomes_comerciais": ["Melleril"],
+  "nomes_comerciais": ["Unitidazin"],
   "classe": "antipsicoticos", "subclasse": "Típico de baixa e média potência",
   "comercializacao": "disponivel",
   "receita": "C1", "receita_nota": "Receita de controle especial em duas vias (lista C1).",
   "rename": false, "custo": "baixo",
   "marcadores": ["antagonista_d2", "janela_estreita"],
   "relacionados": ["clorpromazina"],
-  "apresentacoes": [{"forma": "Drágea", "doses": ["10 mg", "25 mg", "50 mg", "100 mg"], "aparencia": {"formato": "redondo", "descricao": "Forma e cor conforme o fabricante (MedQuímica)."}}, {"forma": "Comprimido de liberação prolongada", "doses": ["200 mg"], "aparencia": {"formato": "redondo", "descricao": "Forma e cor conforme o fabricante. A bula fixa o máximo em 800 mg/dia e exige ECG antes de iniciar."}}],
+  "apresentacoes": [{"forma": "Comprimido revestido", "doses": ["50 mg", "100 mg"], "aparencia": {"formato": "redondo", "descricao": "Unitidazin, da União Química; forma e cor conforme o lote. O Melleril, da MedQuímica, teve o esgotamento de estoque autorizado pela Anvisa e saiu do mercado: receita escrita com esse nome volta sem atendimento. A menor apresentação passou a ser a de 50 mg, o que limita a titulação em dose baixa. A bula fixa o máximo em 800 mg/dia e exige ECG antes de iniciar."}}],
   "farmacodinamica": {"resumo": "Fenotiazina piperidínica de baixa potência, com antagonismo D2 moderado e forte ação anticolinérgica, anti-α1 e anti-H1. Bloqueio de canais de potássio (hERG) com o maior prolongamento de QT entre os antipsicóticos.", "resumo_curto": "Fenotiazina com maior risco de QT; uso restrito.", "afinidade": [{"alvo": "M1", "acao": "antagonismo", "intensidade": 3}, {"alvo": "α1", "acao": "antagonismo", "intensidade": 3}, {"alvo": "D2", "acao": "antagonismo", "intensidade": 3}, {"alvo": "H1", "acao": "antagonismo", "intensidade": 3}, {"alvo": "hERG (IKr)", "acao": "bloqueio", "intensidade": 3}], "significado_clinico": ["Prolongamento de QT dose-dependente com torsades e morte súbita: segunda linha absoluta."]},
   "farmacocinetica": {"absorcao": "Boa.", "biodisponibilidade": "Variável.", "alimentos": "Sem efeito relevante.", "pico": "1 a 4 horas.", "ligacao_proteica": "95%.", "metabolismo": "Hepático, pelo CYP2D6, a mesoridazina e sulforidazina (ativas).", "meia_vida": "21 a 24 horas.", "metabolitos_ativos": "Mesoridazina, sulforidazina.", "excrecao": "Renal e fecal.", "equilibrio": "5 a 7 dias.", "cyp": {"substrato": ["2D6"], "inibe": {"2D6": "moderado"}, "nota": "Contraindicada com inibidores do CYP2D6 e em metabolizadores lentos."}},
   "perfil": {"sedacao": 3, "peso": 2, "metabolico": 2, "sexual": 3, "anticolinergico": 3, "hipotensao": 3, "qt": 3, "eps": 1, "prolactina": 2, "convulsao": 2},

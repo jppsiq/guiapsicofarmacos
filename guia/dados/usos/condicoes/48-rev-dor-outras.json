@@ -196,7 +196,7 @@
    },
    {
     "titulo": "Opioides, gabapentinoides e benzodiazepínicos",
-    "texto": "O psiquiatra frequentemente herda pacientes com opioide em dose alta, gabapentinoide e benzodiazepínico associados. A CDC (2022) recomenda não aumentar a dose sem reavaliar, cautela acima de 50 MME/dia, evitar a associação com benzodiazepínicos, oferecer naloxona e nunca suspender de forma abrupta; em uso de longa data, reduzir cerca de 10% ao mês, de forma negociada.\n\nSe houver critérios para transtorno por uso de opioides, a buprenorfina trata a dependência e a dor ao mesmo tempo e é mais segura que a redução isolada. Piora da dor com o aumento da dose sugere hiperalgesia induzida por opioide ou tolerância, e não necessidade de mais opioide."
+    "texto": "O psiquiatra frequentemente herda pacientes com opioide em dose alta, gabapentinoide e benzodiazepínico associados. A CDC (2022) recomenda não aumentar a dose sem reavaliar, cautela acima de 50 MME/dia, evitar a associação com benzodiazepínicos, oferecer naloxona e nunca suspender de forma abrupta; em uso de longa data, reduzir cerca de 10% ao mês, de forma negociada.\n\nSe houver critérios para transtorno por uso de opioides, o agonista trata a dependência e a dor ao mesmo tempo e é mais seguro que a redução isolada. A buprenorfina sublingual, que é a forma usada nessa indicação no exterior, não é comercializada no Brasil: aqui só há o adesivo transdérmico para dor, de modo que o agonista disponível é a metadona oral. Piora da dor com o aumento da dose sugere hiperalgesia induzida por opioide ou tolerância, e não necessidade de mais opioide."
    },
    {
     "titulo": "Comorbidades que mudam a conduta",
@@ -242,7 +242,7 @@
    },
    {
     "passo": "Trocar e desprescrever",
-    "acao": "Trocar entre duloxetina e tricíclico em dose baixa. Reduzir de forma negociada opioides (cerca de 10% ao mês em uso prolongado), gabapentinoides e benzodiazepínicos sem benefício. Se houver transtorno por uso de opioides, iniciar buprenorfina.",
+    "acao": "Trocar entre duloxetina e tricíclico em dose baixa. Reduzir de forma negociada opioides (cerca de 10% ao mês em uso prolongado), gabapentinoides e benzodiazepínicos sem benefício. Se houver transtorno por uso de opioides, iniciar metadona oral, porque a buprenorfina sublingual não é comercializada no Brasil.",
     "se_falha": "Incapacidade persistente, uso problemático de opioides ou sofrimento psíquico grave"
    },
    {
@@ -465,7 +465,7 @@
    },
    {
     "titulo": "Cefaleia em salvas e tipo tensional",
-    "texto": "Na cefaleia em salvas, a crise é tratada com oxigênio a 100% em máscara não reinalante (12 a 15 L/min por 15 minutos) ou sumatriptana 6 mg subcutânea; a profilaxia de escolha é verapamil (240 a 960 mg/dia, com ECG a cada aumento pelo risco de bloqueio atrioventricular), com corticoide como ponte. O lítio (600 a 900 mg/dia, litemia de 0,6 a 0,8 mmol/L) é segunda linha, sobretudo na forma crônica.\n\nNa cefaleia tipo tensional crônica, a amitriptilina 10 a 75 mg à noite é o preventivo com melhor evidência (EFNS 2010), associada a fisioterapia, manejo do estresse e retirada de analgésicos em excesso."
+    "texto": "Na cefaleia em salvas, a crise é tratada com oxigênio a 100% em máscara não reinalante (12 a 15 L/min por 15 minutos) ou sumatriptana 6 mg subcutânea; a profilaxia de escolha é verapamil (240 a 960 mg/dia, com ECG a cada aumento pelo risco de bloqueio atrioventricular), com corticoide como ponte. O lítio (600 a 1.500 mg/dia, com alvo de litemia de 0,6 a 0,8 mmol/L e teto de 1,2) é segunda linha, sobretudo na forma crônica.\n\nNa cefaleia tipo tensional crônica, a amitriptilina 10 a 75 mg à noite é o preventivo com melhor evidência (EFNS 2010), associada a fisioterapia, manejo do estresse e retirada de analgésicos em excesso."
    },
    {
     "titulo": "Prognóstico e o que dizer ao paciente",
@@ -865,7 +865,7 @@
  },
  "Sintomas vasomotores": {
   "criterios": {
-   "fonte": "STRAW+10 (Harlow et al., 2012) para estadiamento; definições de gravidade usadas pela FDA; The Menopause Society (NAMS), posicionamentos de 2022 (terapia hormonal) e 2023 (terapia não hormonal)",
+   "fonte": "STRAW+10 (Harlow et al., 2012) para estadiamento; The Menopause Society (NAMS), posicionamentos de 2022 (terapia hormonal) e 2023 (terapia não hormonal), inclusive para as faixas de gravidade",
    "cid": "CID-10 N95.1 (estados da menopausa e do climatério feminino)",
    "itens": [
     {
@@ -877,7 +877,7 @@
      "t": "Fogachos durante o sono, com despertares frequentes e piora da insônia."
     },
     {
-     "r": "Gravidade (FDA)",
+     "r": "Gravidade (critérios dos ensaios de registro)",
      "t": "Três graus.",
      "sub": [
       "Leve: sensação de calor sem sudorese",
@@ -965,7 +965,7 @@
    },
    {
     "passo": "Trocar de classe",
-    "acao": "Trocar entre ISRS ou IRSN e gabapentina; fezolinetante 45 mg/dia (monitorar enzimas hepáticas no início e nos primeiros meses); oxibutinina 2,5 a 5 mg 2 vezes ao dia em mulheres jovens.",
+    "acao": "Trocar entre ISRS ou IRSN e gabapentina; fezolinetanto 45 mg/dia, checando antes se a paciente usa fluvoxamina ou outro inibidor do CYP1A2, que contraindicam a associação; oxibutinina 2,5 a 5 mg 2 vezes ao dia em mulheres jovens.",
     "se_falha": "Sintomas graves refratários, menopausa precoce ou câncer hormônio-dependente"
    },
    {
@@ -1071,7 +1071,7 @@
    },
    {
     "passo": "Escolher pela frequência sexual",
-    "acao": "Relações esporádicas: dapoxetina 30 a 60 mg 1 a 3 horas antes (sem ficha no guia), clomipramina 15 a 25 mg 4 a 6 horas antes, ou lidocaína com prilocaína tópica 5 a 20 minutos antes. Relações frequentes: paroxetina 10 mg, subindo para 20 mg; sertralina 50 a 100 mg; fluoxetina 20 a 40 mg; ou clomipramina 12,5 a 25 mg diários.",
+    "acao": "Relações esporádicas, e só em quem não usa antidepressivo: dapoxetina 30 mg 1 a 3 horas antes, 60 mg se for insuficiente; a bula da dapoxetina contraindica o uso junto a ISRS, IRSN, tricíclicos, IMAO, tioridazina, tramadol, lítio, triptanos e erva-de-são-joão, e pede 14 dias de intervalo após a suspensão desses fármacos, pelo risco de síndrome serotoninérgica. Clomipramina 15 a 25 mg 4 a 6 horas antes, ou lidocaína com prilocaína tópica 5 a 20 minutos antes. Relações frequentes: paroxetina 10 mg, subindo para 20 mg; sertralina 50 a 100 mg; fluoxetina 20 a 40 mg; ou clomipramina 12,5 a 25 mg diários.",
     "se_falha": "Ganho insuficiente de latência e controle após 4 a 6 semanas na dose-alvo"
    },
    {
@@ -1194,7 +1194,7 @@
    },
    {
     "passo": "Primeira escolha pelo mecanismo",
-    "acao": "Estase gástrica: metoclopramida 10 mg 3 vezes ao dia (máximo 30 mg/dia, por poucos dias) ou domperidona 10 mg até 3 vezes ao dia. Química, metabólica ou por opioide: haloperidol 0,5 a 1,5 mg à noite ou 2 vezes ao dia (máximo em geral 5 mg/dia). Vestibular: prometazina 25 mg até 3 a 4 vezes ao dia. Ansiedade ou antecipatória: lorazepam 0,5 a 1 mg.",
+    "acao": "Estase gástrica: metoclopramida 10 mg 3 vezes ao dia (máximo 30 mg/dia, por até 5 dias) ou domperidona 10 mg até 3 vezes ao dia. Química, metabólica ou por opioide: haloperidol 0,5 a 1,5 mg à noite ou 2 vezes ao dia (máximo em geral 5 mg/dia). Vestibular: prometazina 25 mg até 3 a 4 vezes ao dia. Ansiedade ou antecipatória: lorazepam 0,5 a 1 mg.",
     "se_falha": "Sem controle em 24 a 48 horas em dose adequada"
    },
    {

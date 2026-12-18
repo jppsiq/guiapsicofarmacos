@@ -366,7 +366,7 @@ function interacoesPar(a,b){
   const forteSNC=ra>=3||rb>=3||opA||opB||has(a,'alcool')||has(b,'alcool');
   if(gabaDup) add('moderada','Dois agonistas do receptor GABA-A',`${a.nome} e ${lc(b.nome)} agem no mesmo sítio (benzodiazepínicos e drogas Z): somam sedação, amnésia, quedas e depressão respiratória, sem ganho terapêutico, e aumentam tolerância e dependência.`,'Evitar a duplicidade. Manter um único agente, de preferência de meia-vida mais longa, com plano de redução.',PD,'SNC');
   else if(ra>=2&&rb>=2) add(forteSNC?'grave':'moderada',forteSNC?'Depressão respiratória aditiva':'Depressão do SNC aditiva',`Depressão do SNC com efeito respiratório: ${par('depressao_respiratoria')}. ${forteSNC?'Combinação responsável pela maioria das mortes por sobredose com mais de uma substância.':'Somação de sedação, prejuízo psicomotor e risco de hipoventilação.'}`,`${forteSNC?'Evitar; se indispensável, menores doses, monitorização e naloxona disponível quando houver opioide.':'Menores doses e orientação.'} Cuidado máximo em DPOC, apneia do sono, idosos e hepatopatas.`,PD,'SNC');
-  else if((opA&&nv(b,'sedacao')>=2)||(opB&&nv(a,'sedacao')>=2)){ const o=opA?b:a, op=opA?a:b; const gv=(nv(o,'depressao_respiratoria')>=1||nv(o,'sedacao')>=3)?'grave':'moderada'; add(gv,'Opioide com depressor do SNC',`${op.nome} com ${lc(o.nome)} (sedação ${NIVEL(nv(o,'sedacao'))}): somação de sedação e depressão respiratória (alerta da FDA para opioides com benzodiazepínicos, gabapentinoides e outros sedativos).`,'Evitar ou reduzir doses; orientar paciente e família; naloxona disponível.',PD,'SNC'); }
+  else if((opA&&nv(b,'sedacao')>=2)||(opB&&nv(a,'sedacao')>=2)){ const o=opA?b:a, op=opA?a:b; const gv=(nv(o,'depressao_respiratoria')>=1||nv(o,'sedacao')>=3)?'grave':'moderada'; add(gv,'Opioide com depressor do SNC',`${op.nome} com ${lc(o.nome)} (sedação ${NIVEL(nv(o,'sedacao'))}): somação de sedação e depressão respiratória (advertência das bulas brasileiras de opioides).`,'Evitar ou reduzir doses; orientar paciente e família; naloxona disponível.',PD,'SNC'); }
   else if(nv(a,'sedacao')>=2&&nv(b,'sedacao')>=2){ const g=(nv(a,'sedacao')>=3&&nv(b,'sedacao')>=3)?'moderada':'leve'; add(g,'Sedação aditiva',`Sedação de ${par('sedacao')}: somação de sonolência, lentificação psicomotora e prejuízo na direção.`,'Concentrar as doses sedativas à noite; orientar sobre direção e quedas; ajustar em idosos.',PD,'SNC'); }
 
   /* ===== OPIOIDES ===== */
@@ -1139,7 +1139,7 @@ function renderEquiv(){
      <label>De<select id="eq-de">${T.itens.map(i=>`<option value="${i.id}">${esc(nome(i.id))}</option>`).join('')}</select></label>
      <label>Dose (${esc(T.unidade)})<input id="eq-dose" type="number" min="0" step="any" value="${T.exemplo_dose||''}"></label>
      <span class="muted" style="padding-bottom:10px">equivale a</span>
-     <label>Para<select id="eq-para">${T.itens.map((i,k)=>`<option value="${i.id}" ${k===1?'selected':''}>${esc(nome(i.id))}</option>`).join('')}</select></label>
+     <label>Para<select id="eq-para">${T.itens.map((i,k)=>`<option value="${i.id}" ${k===0?'selected':''}>${esc(nome(i.id))}</option>`).join('')}</select></label>
    </div>
    <div class="res" id="eq-res" style="font-family:var(--f-mono);font-size:1.5rem;font-weight:600;color:var(--accent);margin:10px 0 18px"></div>
    <div class="scroll-x"><table class="eqt"><thead><tr><th>Fármaco</th><th style="text-align:right">${esc(T.coluna)}</th><th>Observação</th></tr></thead><tbody>${T.itens.map(i=>`<tr><td>${byId[i.id]?`<a href="#ficha-${i.id}">${esc(nome(i.id))}</a>`:esc(nome(i.id))}</td><td class="n">${i.dose}</td><td class="small muted">${md(i.nota||'')}</td></tr>`).join('')}</tbody></table></div>
@@ -1155,7 +1155,7 @@ function renderEquiv(){
 let trTab = store.get('trtab','antidepressivos');
 function planoTroca(o,d,grupo){
   const R=D.trocas; const po=o.troca||{}, pd=d.troca||{};
-  const esp = arr(R.especificos).find(x=>(casa(o,x.de)&&casa(d,x.para)));
+  const esp = arr(R.especificos).filter(x=>(casa(o,x.de)&&casa(d,x.para)));
   let tipo, passos=[], alertas=[], plano;
   const nO=o.nome, nD=d.nome;
   if(grupo==='antidepressivos'){
@@ -1225,6 +1225,8 @@ function planoTroca(o,d,grupo){
     if(d.id==='clozapina') alertas.push('Clozapina exige hemograma basal e monitorização de neutrófilos, titulação lenta e vigilância de miocardite nas primeiras semanas.');
     plano={origem:orig, destino:dest, unidade:'semanas'};
   }
+  const indispT=f=>f.comercializacao&&f.comercializacao!=='disponivel';
+  [o,d].forEach(f=>{ if(indispT(f)) alertas.push(`${f.nome}: ${f.comercializacao==='restrito'?'disponibilidade restrita no Brasil':'não comercializado no Brasil'}.`); });
   const total=Math.ceil(Math.max(...plano.origem.map(p=>p[0]),...plano.destino.map(p=>p[0]))+.5);
   return {tipo,passos,alertas,esp,plano:{...plano,total,nomeO:nO,nomeD:nD,unidade:plano.unidade||'semanas'}};
 }
@@ -1235,7 +1237,7 @@ function planoLAI(o,d){
   if(!iO&&!iD) return planoTroca(o,d,'antipsicoticos');
   const grp=f=>Object.keys(RA).find(k=>arr(RA[k].ids).includes(f.id));
   const sed=f=>arr(R.sedativos_ap).includes(f.id);
-  const esp = arr(R.especificos).find(x=>(casa(o,x.de)&&casa(d,x.para)));
+  const esp = arr(R.especificos).filter(x=>(casa(o,x.de)&&casa(d,x.para)));
   let tipo, passos=[], alertas=[], plano;
   const nomeOral=id=>id&&byId[id]?byId[id].nome:'';
   const indisp=f=>f.comercializacao&&f.comercializacao!=='disponivel';
@@ -1282,7 +1284,7 @@ function planoLAI(o,d){
     }
     alertas.push('Durante semanas os dois depósitos se somam no organismo: vigiar EPS, sedação e prolactina nesse período, e ajustar a dose do novo pela resposta, não só pela conversão.');
   }
-  [o,d].forEach(f=>{ if(indisp(f)) alertas.push(`${f.nome}: não comercializado no Brasil.`); });
+  [o,d].forEach(f=>{ if(indisp(f)) alertas.push(`${f.nome}: ${f.comercializacao==='restrito'?'disponibilidade restrita no Brasil':'não comercializado no Brasil'}.`); });
   const iNv=(iD&&iD.nivel)||''; if(iNv) alertas.push(`Nível sérico de ${nD}: ${iNv}`);
   const total=Math.ceil(Math.max(...plano.origem.map(p=>p[0]),...plano.destino.map(p=>p[0]))+.5);
   return {tipo,passos,alertas,esp,lai:true,plano:{...plano,total,nomeO:nO,nomeD:nD,unidade:'semanas',legenda:'Para o injetável, a curva representa o nível aproximado do depósito em relação ao equilíbrio; para o oral, a proporção da dose-alvo. Esquema ilustrativo: o tempo 0 é a primeira aplicação (oral para depósito) ou a data em que venceria a próxima aplicação (depósito para oral ou para outro depósito).'}};
@@ -1305,7 +1307,7 @@ function renderTrocas(){
     const p=trTab==='deposito'?planoLAI(o,d):planoTroca(o,d,trTab);
     out.innerHTML = `<div class="panel"><div class="eyebrow">Estratégia</div><h2 style="font-family:var(--f-display);font-size:1.35rem;margin:4px 0 10px">${esc(p.tipo)}: ${esc(o.nome)} → ${esc(d.nome)}</h2>
       <ol class="steps">${p.passos.map(s=>`<li>${md(s)}</li>`).join('')}</ol>
-      ${p.esp?`<div class="perola"><b>Particularidade deste par:</b> ${md(p.esp.texto)}</div>`:''}
+      ${(p.esp&&p.esp.length)?`<div class="perola"><b>Particularidade deste par:</b> ${p.esp.length>1?p.esp.map(e=>`<span style="display:block;margin-top:6px">${md(e.texto)}</span>`).join(''):md(p.esp[0].texto)}</div>`:''}
       ${p.alertas.map(a=>`<div class="callout" style="border-left-color:var(--warn);background:color-mix(in srgb,var(--warn) 8%,var(--surface))">${md(a)}</div>`).join('')}
       ${trocaSVG(p.plano)}
       <div class="cols2 small"><div><b>${esc(o.nome)}:</b> ${md((o.suspensao||{}).reducao||'')}</div><div><b>${esc(d.nome)}:</b> ${md((d.prescricao||{}).dose_inicial||'')}</div></div></div>`; };

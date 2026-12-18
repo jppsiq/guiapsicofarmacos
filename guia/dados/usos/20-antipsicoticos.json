@@ -4,10 +4,11 @@
  {"g": "Agitação", "c": "Agitação psicótica aguda (IM)", "s": "a", "e": "A", "p": "1", "d": "5 mg IM com prometazina 50 mg ou midazolam", "t": "Haloperidol isolado causa distonia em até 6 a 10%; associar prometazina reduz esse risco."},
  {"g": "Mania", "c": "Mania aguda", "s": "a", "e": "A", "p": "2", "t": "Eficácia rápida na mania (Cipriani 2011: entre os mais eficazes), com mais EPS."},
  {"g": "Tiques e Tourette", "c": "Síndrome de Tourette", "s": "a", "e": "A", "p": "2", "d": "0,5 a 4 mg/dia", "t": "Eficaz, mas aripiprazol e risperidona são preferidos pela tolerabilidade."},
- {"g": "Delirium", "c": "Delirium hiperativo com risco", "s": "o", "e": "B", "p": "S", "d": "0,5 a 2 mg", "t": "Não previne nem encurta o delirium (AID-ICU, REDUCE); usar apenas para agitação perigosa, por curto prazo, após tratar a causa."},
- {"g": "Náusea e vômitos", "c": "Náusea e vômitos em cuidados paliativos", "s": "o", "e": "B", "p": "1", "d": "0,5 a 2 mg/dia", "t": "Antiemético de escolha em náuseas de causa metabólica ou por opioides."},
+ {"g": "Delirium", "c": "Delirium hiperativo com risco", "s": "a", "e": "B", "p": "S", "d": "0,5 a 2 mg", "t": "A bula brasileira indica o haloperidol na confusão mental aguda. Ainda assim ele não previne nem encurta o delirium (AID-ICU, REDUCE): usar apenas para agitação perigosa, por curto prazo, após tratar a causa."},
+ {"g": "Náusea e vômitos", "c": "Náusea e vômitos em cuidados paliativos", "s": "a", "e": "B", "p": "1", "d": "0,5 a 2 mg/dia", "t": "A bula indica como antiemético quando terapêuticas mais específicas não foram suficientes. Antiemético de escolha em náuseas de causa metabólica ou por opioides."},
  {"g": "Outros", "c": "Soluços intratáveis", "s": "o", "e": "C", "p": "A"},
- {"g": "Outros", "c": "Coreia de Huntington", "s": "o", "e": "B", "p": "2", "t": "Alternativa a inibidores de VMAT2 quando há psicose ou irritabilidade."}
+ {"g": "Outros", "c": "Coreia de Huntington", "s": "a", "e": "B", "p": "2", "t": "A bula fala em movimentos coreiformes em geral, sem citar a doença de Huntington pelo nome. Alternativa a inibidores de VMAT2 quando há psicose ou irritabilidade."},
+ {"g": "Agitação na demência", "c": "Agitação e agressividade na demência e no idoso", "s": "a", "e": "B", "p": "S", "d": "0,5 a 2 mg/dia", "t": "Consta da bula brasileira, mas as diretrizes reservam esse uso para agitação com risco imediato, por período curto, depois de medidas não farmacológicas, pelo aumento de mortalidade em idosos com demência. Na demência com corpos de Lewy continua contraindicado."}
 ],
 "flufenazina": [
  {"g": "Esquizofrenia", "c": "Esquizofrenia", "s": "a", "e": "A", "p": "2", "d": "2,5 a 20 mg/dia", "t": "Alta potência; oral útil para testar tolerância antes do decanoato."},
@@ -87,7 +88,7 @@
  {"g": "Manutenção bipolar", "c": "Prevenção de recaídas", "s": "a", "e": "A", "p": "1", "t": "Previne mania e depressão, isolada ou com lítio ou valproato."},
  {"g": "Depressão resistente", "c": "Potencialização de antidepressivo (liberação prolongada)", "s": "a", "e": "A", "p": "P", "d": "150 a 300 mg/dia", "t": "Segunda linha no CANMAT 2023; 150 mg costuma ser tão eficaz quanto 300 mg. Sedação e ganho de peso limitam."},
  {"g": "TAG", "c": "Transtorno de ansiedade generalizada", "s": "o", "e": "A", "p": "2", "d": "50 a 150 mg/dia", "t": "Segunda linha no CANMAT 2014 (liberação prolongada, 50 a 150 mg). Eficaz em ensaios, mas a FDA não aprovou pelo risco metabólico em uso prolongado."},
- {"g": "Psicose no Parkinson", "c": "Psicose na doença de Parkinson e na demência com corpos de Lewy", "s": "o", "e": "C", "p": "1", "d": "12,5 a 100 mg/dia", "t": "Ensaios pouco conclusivos, mas preferida pela segurança motora quando a clozapina não é viável."},
+ {"g": "Psicose no Parkinson", "c": "Psicose na doença de Parkinson", "s": "o", "e": "C", "p": "2", "d": "12,5 a 50 mg/dia (máximo usual 100 mg)", "t": "Primeira escolha entre os antipsicóticos aqui pela baixa afinidade D2, com evidência fraca de eficácia; a clozapina tem evidência melhor nos casos refratários."},
  {"g": "TPB (borderline)", "c": "Transtorno de personalidade borderline", "s": "o", "e": "B", "p": "S", "d": "150 mg/dia", "t": "Black 2014: 150 mg reduziu a gravidade global do TPB; 300 mg foi menos tolerada. Um dos poucos ensaios positivos na área."},
  {"g": "Insônia", "c": "Insônia", "s": "o", "e": "C", "p": "X", "t": "Doses baixas agem como anti-histamínico, com risco metabólico e de síndrome das pernas inquietas; não recomendada como hipnótico."},
  {"g": "Delirium", "c": "Delirium", "s": "o", "e": "C", "p": "S", "t": "Pequenos ensaios em UTI; útil quando se quer evitar EPS."}
@@ -96,7 +97,8 @@
  {"g": "Esquizofrenia", "c": "Esquizofrenia", "s": "a", "e": "A", "p": "2", "d": "80 a 160 mg/dia com refeição"},
  {"g": "Mania", "c": "Mania aguda", "s": "a", "e": "A", "p": "2"},
  {"g": "Manutenção bipolar", "c": "Manutenção associada a lítio ou valproato", "s": "a", "e": "B", "p": "2"},
- {"g": "Agitação", "c": "Agitação (IM, em outros países)", "s": "a", "e": "A", "p": "2"}
+ {"g": "Agitação", "c": "Agitação psicótica (via oral)", "s": "a", "e": "A", "p": "2", "t": "A bula brasileira indica o Geodon em estados de agitação psicótica. A ampola IM, usada em outros países na agitação aguda, não é comercializada aqui."},
+ {"g": "Transtorno esquizoafetivo", "c": "Transtorno esquizoafetivo e esquizofreniforme", "s": "a", "e": "B", "p": "2", "d": "80 a 160 mg/dia com refeição", "t": "Ambos constam da bula brasileira, ao lado da esquizofrenia."}
 ],
 "aripiprazol": [
  {"g": "Esquizofrenia", "c": "Esquizofrenia (adultos e adolescentes)", "s": "a", "e": "A", "p": "1", "d": "10 a 30 mg/dia", "t": "Bom perfil metabólico e de prolactina; acatisia é o principal problema."},
@@ -147,7 +149,7 @@
  {"g": "Psicose no Parkinson", "c": "Psicose na doença de Parkinson", "s": "a", "e": "A", "p": "1", "d": "6,25 a 50 mg/dia", "t": "Única com eficácia demonstrada em ensaios controlados sem piora motora."},
  {"g": "Impulsividade e agressividade", "c": "Agressividade e violência persistentes na esquizofrenia", "s": "o", "e": "A", "p": "1", "t": "Superior à olanzapina e ao haloperidol na redução de agressividade (Krakowski 2006), com efeito parcialmente independente da psicose."},
  {"g": "TPB (borderline)", "c": "Impulsividade grave e refratária, autolesão grave e repetida no TPB", "s": "o", "e": "C", "p": "U", "d": "25 a 200 mg/dia", "t": "Séries de casos e estudos abertos mostram redução de autolesões, contenções e internações em pacientes internados de longa permanência (Frogley 2013). Reservada a casos graves que falharam em psicoterapia estruturada e outros fármacos, com o mesmo monitoramento hematológico."},
- {"g": "Mania", "c": "Transtorno bipolar e esquizoafetivo resistentes", "s": "o", "e": "B", "p": "U", "t": "Estudos abertos e um ensaio randomizado (Suppes 1999) mostram redução de recaídas e internações em bipolares refratários."},
+ {"g": "Mania", "c": "Transtorno bipolar resistente", "s": "o", "e": "B", "p": "U", "t": "Estudos abertos e um ensaio randomizado (Suppes 1999) mostram redução de recaídas e internações em bipolares refratários."},
  {"g": "Discinesia tardia", "c": "Discinesia tardia grave", "s": "o", "e": "C", "p": "A", "t": "A troca para clozapina pode reduzir a discinesia tardia ao longo de meses."},
  {"g": "Irritabilidade no TEA", "c": "Agressividade grave no autismo e na deficiência intelectual", "s": "o", "e": "D", "p": "U", "t": "Séries de casos em adolescentes e adultos refratários."},
  {"g": "Outros", "c": "Polidipsia psicogênica", "s": "o", "e": "C", "p": "A", "t": "Séries de casos com melhora da polidipsia e da hiponatremia."}

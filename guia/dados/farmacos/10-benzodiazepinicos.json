@@ -265,7 +265,7 @@
   },
   "suspensao": {"risco": "Moderado.", "sintomas": "Abstinência tardia.", "reducao": "Reduzir 0,5 a 1 mg a cada 1 a 2 semanas.", "troca": "Equivalência com diazepam pouco estabelecida; converter com cautela e ajuste clínico."},
   "superdosagem": {"toxicidade": "Baixa isolada.", "quadro": "Sedação prolongada.", "conduta": "Suporte."},
-  "pratica": {"perolas": ["Metabólito de meia-vida longa: sedação cumulativa nos primeiros dias."], "erros": []},
+  "pratica": {"perolas": ["É pró-fármaco: o efeito depende da conversão hepática e começa em 1 a 2 horas, mais devagar que o dos outros benzodiazepínicos, o que o torna ruim como resgate."], "erros": []},
   "fontes": ["Bula Olcadil (Anvisa)", "Cordioli AV. Psicofármacos: consulta rápida"]
 },
 {
@@ -295,7 +295,7 @@
   ],
   "indicacoes": [
     {"condicao": "Ansiedade", "grupo": "Transtornos de ansiedade", "status": "anvisa"},
-    {"condicao": "Síndrome de abstinência alcoólica", "grupo": "Abstinência alcoólica", "status": "anvisa"},
+    {"condicao": "Síndrome de abstinência alcoólica", "grupo": "Abstinência alcoólica", "status": "anvisa", "nota": "A faixa acima de 40 mg/dia vale para o regime hospitalar guiado pela CIWA-Ar; em ambulatório o teto é 40 mg/dia."},
     {"condicao": "Espasmo muscular", "grupo": "Outros", "status": "anvisa"},
     {"condicao": "Estado de mal epiléptico e crises convulsivas (IV)", "grupo": "Epilepsia", "status": "anvisa"},
     {"condicao": "Sedação pré-procedimento", "grupo": "Outros", "status": "anvisa"},
@@ -316,7 +316,7 @@
   },
   "suspensao": {"risco": "Moderado (menor que BZD de meia-vida curta).", "sintomas": "Abstinência tardia (2 a 7 dias).", "reducao": "Método de Ashton: reduzir 1 a 2 mg (5 a 10%) a cada 1 a 2 semanas; abaixo de 20 mg, reduções de 1 mg; abaixo de 5 mg, de 0,5 mg.", "troca": "Destino preferencial na conversão de outros BZD."},
   "superdosagem": {"toxicidade": "Baixa isolada.", "quadro": "Sonolência, ataxia, coma com depressores.", "conduta": "Suporte; flumazenil com cautela."},
-  "pratica": {"perolas": ["Na abstinência alcoólica, o esquema guiado por sintomas (CIWA-Ar) reduz a dose total.", "Evitar IM: prefira VO ou IV."], "erros": ["Usar em cirróticos.", "Aplicar IM esperando efeito rápido."]},
+  "pratica": {"perolas": ["Na abstinência alcoólica, o esquema guiado por sintomas (CIWA-Ar) reduz a dose total.", "A absorção IM é errática; preferir VO ou IV lento (até 5 mg/min)."], "erros": ["Usar em cirróticos.", "Aplicar IM esperando efeito rápido."]},
   "fontes": ["Bula Valium (Anvisa)", "Ashton Manual", "Maudsley Prescribing Guidelines 15ª ed."]
 },
 {
@@ -370,7 +370,7 @@
     {"condicao": "Transtornos de ansiedade e ansiedade associada à depressão", "grupo": "Transtornos de ansiedade", "status": "anvisa"},
     {"condicao": "Insônia associada à ansiedade", "grupo": "Insônia", "status": "anvisa"},
     {"condicao": "Medicação pré-anestésica", "grupo": "Outros", "status": "anvisa"},
-    {"condicao": "Catatonia", "grupo": "Catatonia", "status": "off_label", "nota": "Teste com 1 a 2 mg; tratamento com 3 a 24 mg/dia; resposta em 60 a 80%."},
+    {"condicao": "Catatonia", "grupo": "Catatonia", "status": "off_label", "nota": "Teste com 1 a 2 mg; tratamento com 3 a 24 mg/dia, acima do teto habitual de 10 mg/dia, em protocolo de catatonia com monitoramento respiratório; resposta em 60 a 80%."},
     {"condicao": "Agitação psicomotora (via oral)", "grupo": "Agitação", "status": "off_label"},
     {"condicao": "Abstinência alcoólica em hepatopatas e idosos", "grupo": "Abstinência alcoólica", "status": "off_label"}
   ],

@@ -186,7 +186,7 @@
    "linhas": [
     {"linha": "Primeira linha", "texto": "Citalopram, escitalopram, fluoxetina, fluvoxamina, paroxetina, sertralina, venlafaxina XR."},
     {"linha": "Segunda linha", "texto": "Alprazolam, clonazepam, diazepam, lorazepam, clomipramina, imipramina, mirtazapina, reboxetina (não disponível no Brasil)."},
-    {"linha": "Terceira linha", "texto": "Bupropiona, divalproato, duloxetina, gabapentina, levetiracetam, milnaciprano, IMAO (fenelzina não disponível no Brasil; tranilcipromina por extrapolação), moclobemida, quetiapina, risperidona; potencialização com antipsicóticos atípicos em casos refratários."},
+    {"linha": "Terceira linha", "texto": "Bupropiona, divalproato, duloxetina, gabapentina, levetiracetam, milnaciprano, IMAO (fenelzina não disponível no Brasil; tranilcipromina por extrapolação), moclobemida (também não comercializada no Brasil), quetiapina, risperidona; potencialização com antipsicóticos atípicos em casos refratários."},
     {"linha": "Não recomendados", "texto": "Buspirona, propranolol, trazodona, tiagabina em monoterapia (evidência negativa)."}
    ]},
   {"fonte": "NICE CG113 (2011, atualizada em 2019 e 2020)",
@@ -318,7 +318,7 @@
  ],
  "escolha": [
   {"se": "Uso de álcool", "preferir": "ISRS, venlafaxina, com tratamento do uso de álcool", "evitar": "benzodiazepínicos"},
-  {"se": "Disfunção sexual prévia com ISRS", "preferir": "pregabalina, moclobemida", "evitar": "paroxetina"},
+  {"se": "Disfunção sexual prévia com ISRS", "preferir": "pregabalina", "evitar": "paroxetina"},
   {"se": "Ansiedade apenas em apresentações (especificador de desempenho)", "preferir": "propranolol antes do evento e TCC com exposição", "evitar": "benzodiazepínicos regulares"},
   {"se": "Depressão comórbida", "preferir": "ISRS, venlafaxina", "evitar": "pregabalina ou benzodiazepínico isolados"},
   {"se": "Adolescentes", "preferir": "TCC; sertralina ou fluoxetina se necessário", "evitar": "benzodiazepínicos"}
@@ -461,7 +461,7 @@
    ]}
  ],
  "escolha": [
-  {"se": "Pesadelos predominantes", "preferir": "IRT; prazosina 1 mg ao deitar, titulando até 3 a 15 mg", "evitar": "benzodiazepínicos, hipnóticos Z por longo prazo"},
+  {"se": "Pesadelos predominantes", "preferir": "IRT; prazosina ao deitar, 1 mg subindo conforme a tolerância (no Brasil só em liberação prolongada ou manipulada)", "evitar": "benzodiazepínicos, hipnóticos Z por longo prazo"},
   {"se": "Uso de álcool comórbido", "preferir": "psicoterapia focada no trauma integrada (ex.: COPE), ISRS, naltrexona ou topiramato para o álcool", "evitar": "benzodiazepínicos"},
   {"se": "Dor crônica comórbida", "preferir": "venlafaxina", "evitar": "opioides e benzodiazepínicos"},
   {"se": "Falha de dois antidepressivos", "preferir": "revisar diagnóstico e oferta de psicoterapia; quetiapina em monoterapia (Villarreal 2016) ou mirtazapina", "evitar": "risperidona adjuvante de rotina"},

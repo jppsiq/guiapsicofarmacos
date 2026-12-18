@@ -158,7 +158,7 @@
   "populacoes": [
    {
     "grupo": "Idosos",
-    "texto": "TCC-I funciona tão bem quanto em adultos jovens. Critérios de Beers: evitar benzodiazepínicos, drogas Z (quedas, fraturas, delirium, acidentes), anti-histamínicos e antidepressivos tricíclicos em dose plena. Preferir TCC-I, antagonistas de orexina, melatonina de liberação prolongada ou ramelteona; doxepina em dose baixa (3 a 6 mg) onde existir."
+    "texto": "TCC-I funciona tão bem quanto em adultos jovens. Critérios de Beers: evitar benzodiazepínicos, drogas Z (quedas, fraturas, delirium, acidentes), anti-histamínicos e antidepressivos tricíclicos em dose plena. Preferir TCC-I, antagonistas de orexina (no Brasil, só o lemborexanto), melatonina de liberação prolongada (no Brasil, só manipulada ou importada) ou ramelteona; doxepina em dose baixa (3 a 6 mg) onde existir."
    },
    {
     "grupo": "Gestação e lactação",
@@ -166,7 +166,7 @@
    },
    {
     "grupo": "Crianças e adolescentes",
-    "texto": "Intervenções comportamentais e de rotina; atraso de fase é comum em adolescentes (luz pela manhã, melatonina em dose baixa no horário certo). Melatonina tem boa evidência em TEA e TDAH. Hipnóticos não têm eficácia demonstrada em crianças."
+    "texto": "Intervenções comportamentais e de rotina; atraso de fase é comum em adolescentes (luz pela manhã, melatonina em dose baixa no horário certo). Melatonina tem boa evidência em TEA e TDAH, em doses de 1 a 5 mg; no Brasil, o suplemento autorizado (0,21 mg) não cobre menores de 19 anos, e essas doses dependem de manipulação ou importação. Hipnóticos não têm eficácia demonstrada em crianças."
    },
    {
     "grupo": "Uso de substâncias",
@@ -331,8 +331,8 @@
    },
    {
     "se": "Mulher em idade fértil usando anticoncepcional hormonal",
-    "preferir": "metilfenidato, pitolisanto (também reduz anticoncepcional), método não hormonal",
-    "evitar": "modafinila sem contracepção adicional"
+    "preferir": "metilfenidato (não interfere na contracepção)",
+    "evitar": "modafinila e pitolisanto, que reduzem a eficácia do anticoncepcional hormonal durante o uso e até 1 mês depois; se forem necessários, associar método não hormonal ou DIU"
    },
    {
     "se": "Hipertensão ou doença cardiovascular",
@@ -429,7 +429,7 @@
     "Viagens longas, cinema ou reuniões insuportáveis por inquietação nas pernas."
    ],
    "instrumentos": [
-    "Escala IRLS (International RLS Rating Scale, 0 a 40): gravidade e resposta.",
+    "Escala IRLS (International RLS Rating Scale, 0 a 40): gravidade e resposta. Ainda não está no módulo de escalas deste guia.",
     "Ferritina sérica e saturação de transferrina, colhidas pela manhã, em jejum e longe de reposição de ferro: repor se ferritina até 75 ng/mL (oral) ou até 100 ng/mL (IV), com saturação abaixo de 45%.",
     "Hemograma, creatinina, glicemia; B12 e eletroneuromiografia se suspeita de neuropatia.",
     "Polissonografia não é necessária para o diagnóstico; útil se dúvida diagnóstica ou apneia associada."
@@ -466,7 +466,7 @@
      },
      {
       "linha": "Alternativa",
-      "texto": "Agonista dopaminérgico em dose baixa por prazo definido: pramipexol 0,125 a 0,5 mg (evitar acima de 0,75 mg), ropinirol 0,25 a 4 mg, rotigotina adesivo 1 a 3 mg/24 horas (menor risco de aumento)."
+      "texto": "Agonista dopaminérgico em dose baixa por prazo definido: pramipexol 0,125 a 0,5 mg (evitar acima de 0,75 mg), ropinirol 0,25 a 4 mg, rotigotina adesivo 1 a 3 mg/24 horas (menor risco de aumento, mas de alto custo e fora do SUS, cerca de 650 reais por mês no varejo)."
      },
      {
       "linha": "Refratária ou com aumento",
@@ -647,7 +647,7 @@
      "1A: tratar com antipsicótico e monitorar eficácia e efeitos adversos; 1A: manter antipsicótico quando houve melhora; 1B: manter o mesmo antipsicótico que funcionou.",
      "1B: clozapina na esquizofrenia resistente; 1B: clozapina se risco de suicídio persistente apesar de outros tratamentos; 2C: clozapina se agressividade persistente.",
      "2B: antipsicótico de ação prolongada (LAI) se o paciente preferir ou se houver história de adesão incerta ou baixa.",
-     "Efeitos adversos: 2C anticolinérgico para distonia aguda; para parkinsonismo, reduzir dose, trocar ou associar anticolinérgico; 2C para acatisia, reduzir dose, trocar, associar benzodiazepínico ou betabloqueador; 1B inibidor de VMAT2 (valbenazina, deutetrabenazina; não disponíveis no Brasil) na discinesia tardia moderada a grave.",
+     "Efeitos adversos: 2C anticolinérgico para distonia aguda; para parkinsonismo, reduzir dose, trocar ou associar anticolinérgico; 2C para acatisia, reduzir dose, trocar, associar benzodiazepínico ou betabloqueador; 1B inibidor de VMAT2 na discinesia tardia moderada a grave (no Brasil, só a deutetrabenazina tem registro, de custo elevado e fora do SUS; a valbenazina não é comercializada).",
      "Psicossociais: 1B programa de cuidado especializado coordenado no primeiro episódio; 2B TCC para psicose, psicoeducação, emprego apoiado, tratamento assertivo comunitário (se alto uso de serviços), intervenção familiar; 2C treino de autogestão, remediação cognitiva, treino de habilidades sociais, psicoterapia de apoio.",
      "Avaliação inicial e seguimento com escalas quantitativas e plano de tratamento documentado, incluindo avaliação de risco e saúde física."
     ],
@@ -1097,7 +1097,7 @@
     "fonte": "APA 2020 (esquizofrenia) e evidência de ensaios em esquizoafetivo",
     "pontos": [
      "A diretriz da APA para esquizofrenia se aplica ao componente psicótico: antipsicótico contínuo, LAI se adesão incerta, clozapina após dois ensaios adequados ou com risco de suicídio persistente.",
-     "Paliperidona oral (6 a 12 mg/dia) é o único antipsicótico com aprovação específica pela FDA no transtorno esquizoafetivo, em monoterapia ou associada a estabilizador ou antidepressivo; o palmitato de paliperidona mensal reduziu recaídas psicóticas e afetivas em manutenção (Fu 2015).",
+     "Paliperidona oral (6 a 12 mg/dia) é o único antipsicótico com indicação em bula no Brasil para o transtorno esquizoafetivo, em monoterapia ou associada a estabilizador ou antidepressivo; o palmitato de paliperidona mensal reduziu recaídas psicóticas e afetivas em manutenção (Fu 2015).",
      "Outros antipsicóticos de segunda geração (risperidona, olanzapina, aripiprazol, ziprasidona, quetiapina) têm dados de subgrupos de ensaios em esquizofrenia e são usados na prática.",
      "Clozapina: eficaz nos casos resistentes e reduziu comportamento suicida em pacientes com esquizofrenia e esquizoafetivo no InterSePT (2003)."
     ],
@@ -1128,7 +1128,7 @@
    {
     "fonte": "CANMAT/ISBD 2018 aplicada ao componente afetivo (tipo bipolar)",
     "pontos": [
-     "Episódio maníaco: lítio, quetiapina, valproato, aripiprazol, paliperidona, risperidona, cariprazina (primeira linha em monoterapia); combinação de antipsicótico com lítio ou valproato na mania grave.",
+     "Episódio maníaco: lítio, quetiapina, valproato, aripiprazol, paliperidona, risperidona, cariprazina (primeira linha em monoterapia, com acesso por importação); combinação de antipsicótico com lítio ou valproato na mania grave.",
      "Manutenção: continuar a combinação que tratou o episódio agudo; evitar antidepressivo em monoterapia no tipo bipolar.",
      "Adaptação para o esquizoafetivo: como a psicose persiste fora dos episódios, o antipsicótico é mantido de forma contínua, diferentemente de muitos pacientes bipolares."
     ]

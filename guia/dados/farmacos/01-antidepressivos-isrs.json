@@ -340,7 +340,7 @@
   },
   "pratica": {
     "perolas": ["Na lactação é das melhores opções; na gestação, das piores.", "Pode ajudar ansiosos com insônia pelo efeito sedativo.", "Esquecer 1 ou 2 doses já pode provocar sintomas de descontinuação: avaliar adesão antes de escolher."],
-    "erros": ["Suspender abruptamente.", "Prescrever a idosos com déficit cognitivo.", "Associar a tamoxifeno."]
+    "erros": ["Suspender abruptamente.", "Associar a tamoxifeno."]
   },
   "troca": {"tipo": "isrs", "washout_semanas": 2},
   "fontes": ["Bula Paxil (Anvisa)", "Stahl's Prescriber's Guide", "Maudsley Prescribing Guidelines 15ª ed.", "Critérios de Beers AGS 2023"]
@@ -607,8 +607,8 @@
   "suspensao": {"risco": "Moderado a alto (meia-vida curta).", "sintomas": "Sintomas FINISH.", "reducao": "Reduzir 50 mg a cada 1 a 2 semanas.", "troca": "Ao trocar, lembrar que a inibição de CYP1A2 desaparece em cerca de 1 semana: fármacos associados podem ter níveis reduzidos."},
   "superdosagem": {"toxicidade": "Baixa.", "quadro": "Sonolência, vômitos, diarreia, bradicardia, hipotensão; coma e convulsões raros.", "conduta": "Suporte e ECG."},
   "pratica": {
-    "perolas": ["Fumantes: o tabaco induz CYP1A2, mas a fluvoxamina é mais inibidora que substrato do 1A2; a interação relevante é com outros fármacos.", "Em unidades especializadas, é usada em dose baixa (25 a 50 mg) para elevar os níveis de clozapina em metabolizadores rápidos, sob monitorização."],
-    "erros": ["Não revisar interações antes de iniciar.", "Associar a clozapina sem ajustar a dose."]
+    "perolas": ["Em unidades especializadas, é usada em dose baixa (25 a 50 mg) para elevar os níveis de clozapina em metabolizadores rápidos, sob monitorização."],
+    "erros": ["Não revisar interações antes de iniciar."]
   },
   "troca": {"tipo": "isrs", "washout_semanas": 2},
   "fontes": ["Bula Luvox (Anvisa)", "Stahl's Prescriber's Guide", "Maudsley Prescribing Guidelines 15ª ed."]

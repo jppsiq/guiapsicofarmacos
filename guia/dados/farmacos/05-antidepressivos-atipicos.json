@@ -98,7 +98,7 @@
   "superdosagem": {"toxicidade": "Moderada a alta.", "quadro": "Convulsões (frequentes, às vezes tardias até 24 horas com XL), taquicardia sinusal, agitação, alucinações, alargamento de QRS e QT em doses muito altas, parada cardíaca.", "conduta": "Observação por 24 horas (formulação prolongada), benzodiazepínico para convulsões, ECG, bicarbonato se QRS alargado, suporte."},
   "pratica": {
     "perolas": ["Associação clássica com ISRS (Wellbutrin + ISRS) para depressão resistente, fadiga e disfunção sexual.", "Associada à reposição de nicotina aumenta a taxa de abstinência.", "Não confundir com ansiolítico: em depressão ansiosa, pode piorar a ansiedade."],
-    "erros": ["Prescrever a pacientes com bulimia ou em abstinência alcoólica.", "Dar a segunda dose do SR à noite.", "Associar dois produtos com bupropiona (Wellbutrin e Zyban)."]
+    "erros": [ "Dar a segunda dose do SR à noite.", "Associar dois produtos com bupropiona (Wellbutrin e Zyban)."]
   },
   "troca": {"tipo": "outro", "washout_semanas": 2},
   "fontes": ["Bula Wellbutrin XL e Zyban (Anvisa)", "Stahl's Prescriber's Guide", "Maudsley Prescribing Guidelines 15ª ed.", "PCDT Tabagismo, Ministério da Saúde"]
@@ -204,6 +204,7 @@
 },
 {
   "id": "trazodona",
+  "marcadores": ["antagonista_5ht2"],
   "nome": "Trazodona",
   "nomes_comerciais": ["Donaren", "Donaren Retard"],
   "classe": "antidepressivos", "subclasse": "Atípico (SARI)",
@@ -570,7 +571,7 @@
   "receita": "C1", "receita_nota": "Receita de controle especial em duas vias (lista C1).",
   "rename": false,
   "custo": "moderado",
-  "relacionados": [],
+  "relacionados": ["agomelatina", "vortioxetina", "amitriptilina"],
   "apresentacoes": [
     {"forma": "Drágea (comprimido revestido)", "doses": ["12,5 mg"], "aparencia": {"formato": "redondo", "cor": "branco", "descricao": "Stablon 12,5 mg: drágea branca."}}
   ],
@@ -734,7 +735,7 @@
   "receita": "B1", "receita_nota": "Lista B1. Notificação de Receita B (azul), numerada e retida na dispensação. Administração exclusiva em serviço de saúde, com observação após a aplicação.",
   "rename": false,
   "custo": "muito alto",
-  "relacionados": [],
+  "relacionados": ["litio", "aripiprazol", "tranilcipromina"],
   "apresentacoes": [
     {"forma": "Spray nasal (dispositivo de uso único)", "doses": ["28 mg por dispositivo (2 borrifadas)"], "aparencia": {"formato": "spray", "cor": "branco", "descricao": "Dispositivo nasal descartável; 56 mg = 2 dispositivos, 84 mg = 3 dispositivos, com 5 minutos entre eles."}}
   ],
