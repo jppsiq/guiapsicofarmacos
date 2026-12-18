@@ -4,14 +4,14 @@
  "quando_escolher":["Uso pontual e curto em crise de pânico, como ponte até o efeito do ISRS."],
  "quando_evitar":["Uso de substâncias, história de dependência, idosos.","Tratamento de manutenção do pânico ou do TAG."],
  "comparacao":[{"id":"clonazepam","texto":"Clonazepam tem meia-vida longa, menos rebote e retirada mais fácil; é preferível quando um benzodiazepínico é necessário por semanas."}],
- "perolas":["Para retirar, uma estratégia comum é trocar por clonazepam (0,5 mg de alprazolam equivale a cerca de 0,25 a 0,5 mg de clonazepam) e reduzir este."],
+ "perolas":["Para retirar, uma estratégia comum é trocar por clonazepam (0,5 mg de alprazolam equivale a cerca de 0,5 mg de clonazepam) e reduzir este."],
  "erros":["Prescrever 'se necessário' sem limite, o que reforça o uso a cada sintoma e aumenta a dependência."]},
 
 {"id":"bromazepam","efeito_aumento":"sedação e prejuízo psicomotor (fluvoxamina e cimetidina elevam o bromazepam).",
  "resumo":["Benzodiazepínico de meia-vida intermediária (cerca de 20 horas), muito prescrito no Brasil para ansiedade.","Metabolizado por CYP1A2 e 3A4: fluvoxamina aumenta muito os níveis.","Sem metabólitos ativos relevantes."],
  "quando_escolher":["Ansiedade aguda de curta duração quando se quer meia-vida intermediária."],
  "quando_evitar":["Idosos, DPOC, apneia do sono, uso de álcool ou opioides."],
- "perolas":["Dose de 3 mg equivale a cerca de 10 mg de diazepam; muitos pacientes usam 6 a 12 mg sem perceber que é uma dose alta."]},
+ "perolas":["Dose de 6 mg equivale a cerca de 10 mg de diazepam; muitos pacientes usam 6 a 12 mg sem perceber que é uma dose alta."]},
 
 {"id":"clonazepam","efeito_aumento":"sedação, ataxia e depressão respiratória.","efeito_reducao":"perda de controle da ansiedade e, na epilepsia, de crises.",
  "resumo":["Benzodiazepínico de alta potência e meia-vida longa (20 a 60 horas): menos rebote entre doses.","Indicado em pânico, epilepsia e usado em mania agitada, acatisia, síndrome das pernas inquietas e transtorno comportamental do sono REM.","Metabolizado pelo CYP3A4; indutores reduzem os níveis."],
@@ -70,7 +70,7 @@
  "perolas":["Sonolência residual e prejuízo na direção pela manhã são comuns; orientar o paciente."]},
 
 {"id":"zolpidem","efeito_aumento":"sonolência residual, amnésia e comportamentos complexos do sono.",
- "resumo":["Agonista seletivo da subunidade alfa-1 do GABA-A: hipnótico de início rápido e meia-vida curta.","Comportamentos complexos do sono (dirigir, cozinhar, andar dormindo) motivaram alerta em caixa da FDA.","Desde 2024 exige notificação de receita B no Brasil."],
+ "resumo":["Agonista seletivo da subunidade alfa-1 do GABA-A: hipnótico de início rápido e meia-vida curta.","Comportamentos complexos do sono (dirigir, cozinhar, andar dormindo) motivaram alerta regulatório internacional.","Desde 2024 exige notificação de receita B no Brasil."],
  "quando_escolher":["Insônia inicial por curto prazo, como complemento à terapia cognitivo-comportamental.","Forma sublingual de dose baixa para despertar noturno com mais de 4 horas restantes de sono."],
  "quando_evitar":["História de comportamento complexo do sono, uso de álcool ou outros sedativos.","Idosos (quedas, fraturas, delirium) e apneia não tratada."],
  "comparacao":[{"id":"trazodona","texto":"Zolpidem tem mais evidência em insônia primária, mas causa tolerância e dependência; trazodona não."},{"id":"lemborexanto","texto":"Antagonistas de orexina têm menor risco de dependência e de quedas, mas custo alto."}],
@@ -86,7 +86,7 @@
 {"id":"eszopiclona","efeito_aumento":"sonolência residual e prejuízo na direção.",
  "resumo":["Enantiômero S da zopiclona; meia-vida de cerca de 6 horas, útil para insônia de manutenção.","Gosto amargo e cefaleia são comuns.","Aprovada para uso sem limite rígido de tempo em alguns países, mas com risco de dependência."],
  "quando_escolher":["Insônia com despertares ao longo da noite."],
- "quando_evitar":["Idosos acima de 1 mg, álcool, apneia não tratada."],
+ "quando_evitar":["Idosos acima de 2 mg, álcool, apneia não tratada."],
  "perolas":["Dose inicial de 1 mg; em idosos, máximo de 2 mg."]},
 
 {"id":"buspirona","marcadores":["substrato_sensivel"],"efeito_aumento":"tontura, náusea e sedação (itraconazol eleva a exposição em até 19 vezes).",

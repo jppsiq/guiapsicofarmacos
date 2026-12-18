@@ -118,7 +118,7 @@
    },
    {
     "passo": "Hipnótico conforme o padrão",
-    "acao": "Início do sono: zolpidem 5 a 10 mg (5 mg em mulheres e idosos) ou ramelteona 8 mg. Manutenção: eszopiclona 1 a 3 mg, zopiclona 3,75 a 7,5 mg ou lemborexanto 5 a 10 mg. Idoso: lemborexanto 5 mg ou melatonina de liberação prolongada 2 mg.",
+    "acao": "Início do sono: zolpidem 5 a 10 mg (5 mg em mulheres e idosos) ou ramelteona 8 mg. Manutenção: eszopiclona 1 a 3 mg, zopiclona 3,75 a 7,5 mg ou lemborexanto 5 a 10 mg (acesso limitado no Brasil). Idoso: melatonina de liberação prolongada 2 mg, ou lemborexanto 5 mg quando houver acesso.",
     "se_falha": "Resposta insuficiente após 2 a 4 semanas em dose adequada, ou efeitos adversos"
    },
    {
@@ -482,7 +482,7 @@
   "algoritmo": [
    {
     "passo": "Avaliação e primeiro antipsicótico",
-    "acao": "Excluir causas orgânicas e substâncias; peso, glicemia, lipídios, ECG e prolactina basais. Escolher pelo perfil de efeitos: aripiprazol 10 a 15 mg, risperidona 2 a 4 mg, amissulprida 400 a 800 mg ou olanzapina 10 a 20 mg (se o risco metabólico permitir).",
+    "acao": "Excluir causas orgânicas e substâncias; peso, glicemia, lipídios, ECG e prolactina basais. Escolher pelo perfil de efeitos. Primeiro episódio: aripiprazol 10 a 15 mg, risperidona 2 a 4 mg, amissulprida 200 a 400 mg ou olanzapina 5 a 10 mg (se o risco metabólico permitir). Episódios múltiplos: as mesmas opções em dose plena, até cerca de risperidona 6 mg, aripiprazol 12 mg, amissulprida 800 mg ou olanzapina 15 mg.",
     "se_falha": "Melhora menor que 20% em 2 a 3 semanas: rever adesão e dose; sem resposta após 4 a 6 semanas em dose terapêutica"
    },
    {

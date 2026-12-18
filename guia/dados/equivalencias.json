@@ -21,7 +21,7 @@
         {"id": "ziprasidona", "dose": 160},
         {"id": "aripiprazol", "dose": 30},
         {"id": "amissulprida", "dose": 700},
-        {"id": "asenapina", "dose": 20},
+        {"id": "asenapina", "dose": 20, "nota": "Aproximação pela dose máxima licenciada; a razão de DDD da OMS daria 40 mg/dia. Não comercializado no Brasil."},
         {"id": "clozapina", "dose": 400},
         {"id": "flufenazina", "dose": 12},
         {"id": "tioridazina", "dose": 500},
@@ -30,7 +30,7 @@
         {"id": "levomepromazina", "dose": 600, "nota": "DDD da OMS; muito sedativa e hipotensora, raramente usada como antipsicótico isolado nessa dose."},
         {"id": "periciazina", "dose": 100, "nota": "DDD da OMS."},
         {"id": "lurasidona", "dose": 120, "nota": "DDD da OMS."},
-        {"id": "cariprazina", "dose": 6, "nota": "DDD da OMS; agonista parcial de meia-vida muito longa."},
+        {"id": "cariprazina", "dose": 6, "nota": "DDD da OMS; agonista parcial de meia-vida muito longa. Não comercializado no Brasil."},
         {"id": "brexpiprazol", "dose": 4, "nota": "Aproximação pela dose máxima em esquizofrenia; agonista parcial."}
       ]
     },
@@ -64,17 +64,17 @@
       "coluna": "Equivalente a fluoxetina 40 mg/dia",
       "exemplo_de": "sertralina",
       "exemplo_dose": 100,
-      "aviso": "Equivalências derivadas de ensaios clínicos randomizados (método de dose-resposta). Servem para comparar doses e planejar trocas; não indicam que os fármacos sejam intercambiáveis quanto a perfil adverso ou eficácia em subgrupos.",
+      "aviso": "Equivalências derivadas de ensaios clínicos randomizados (método de dose-resposta). Servem para comparar doses e planejar trocas; não indicam que os fármacos sejam intercambiáveis quanto a perfil adverso ou eficácia em subgrupos. As linhas marcadas como DDD usam a razão entre doses diárias definidas pela OMS, não o método de dose-resposta.",
       "fonte": "Hayasaka Y et al. Dose equivalents of antidepressants: evidence-based recommendations from randomized controlled trials. J Affect Disord 2015;180:179-84. Valores arredondados.",
       "itens": [
         {"id": "fluoxetina", "dose": 40},
         {"id": "sertralina", "dose": 100},
         {"id": "paroxetina", "dose": 34},
-        {"id": "citalopram", "dose": 40},
+        {"id": "citalopram", "dose": 40, "nota": "Não consta de Hayasaka 2015; mesmo valor pela razão de DDD da OMS."},
         {"id": "escitalopram", "dose": 18},
         {"id": "fluvoxamina", "dose": 143},
         {"id": "venlafaxina", "dose": 149},
-        {"id": "duloxetina", "dose": 60},
+        {"id": "duloxetina", "dose": 60, "nota": "Não consta de Hayasaka 2015; aproximação de uso corrente. Pela razão de DDD da OMS o equivalente seria 120 mg/dia."},
         {"id": "amitriptilina", "dose": 122},
         {"id": "nortriptilina", "dose": 101},
         {"id": "imipramina", "dose": 137},
@@ -84,7 +84,9 @@
         {"id": "mirtazapina", "dose": 51},
         {"id": "trazodona", "dose": 401},
         {"id": "agomelatina", "dose": 53},
-        {"id": "reboxetina", "dose": 11.5}
+        {"id": "reboxetina", "dose": 11.5},
+        {"id": "desvenlafaxina", "dose": 100, "nota": "DDD da OMS."},
+        {"id": "vortioxetina", "dose": 20, "nota": "DDD da OMS."}
       ]
     }
   ]

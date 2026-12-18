@@ -48,7 +48,7 @@
     {"com": "Anestesia geral", "gravidade": "grave", "efeito": "Instabilidade pressórica e interação com vasopressores e opioides.", "conduta": "Informar o anestesista; a suspensão 2 semanas antes é debatida."},
     {"com": "Anti-hipertensivos, antipsicóticos com bloqueio α1", "gravidade": "moderada", "efeito": "Hipotensão.", "conduta": "Monitorar PA."},
     {"com": "Levodopa, metildopa, L-triptofano", "gravidade": "contraindicada", "efeito": "Crise hipertensiva (levodopa, metildopa) ou síndrome serotoninérgica (L-triptofano).", "conduta": "Não associar."},
-    {"com": "Carbamazepina, ciclobenzaprina", "gravidade": "grave", "efeito": "Estrutura tricíclica: risco de reações graves com IMAO.", "conduta": "Evitar; só com especialista."},
+    {"com": "Carbamazepina, ciclobenzaprina", "gravidade": "contraindicada", "efeito": "Estrutura tricíclica: risco de reações graves com IMAO.", "conduta": "Não associar; intervalo mínimo de 14 dias nos dois sentidos."},
     {"com": "Hipoglicemiantes, insulina", "gravidade": "moderada", "efeito": "Hipoglicemia.", "conduta": "Monitorar glicemia."}
   ],
   "indicacoes": [
@@ -105,7 +105,8 @@
   "nome": "Moclobemida",
   "nomes_comerciais": ["Aurorix"],
   "classe": "antidepressivos", "subclasse": "IMAO",
-  "comercializacao": "disponivel",
+  "comercializacao": "nao_comercializado",
+  "nota_comercializacao": "Registro do Aurorix cancelado no Brasil em janeiro de 2018; sem apresentação disponível no país.",
   "receita": "C1", "receita_nota": "Receita de controle especial em duas vias (lista C1).",
   "rename": false,
   "custo": "moderado",
