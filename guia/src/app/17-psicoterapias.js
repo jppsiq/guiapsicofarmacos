@@ -202,7 +202,7 @@ function renderPsicoterapia(arg){
         <div class="fh-tags">${psEv(psBest(m))}${psSusBadge(m)}${arr(c.formatos).length?`<span class="fh-t">${esc(arr(c.formatos).map(x=>String(PS_FMT[x]||x).toLowerCase()).join(', ').replace(/^./,x=>x.toUpperCase()))}</span>`:''}<span class="fh-t">${arr(m.tecnicas).length} técnicas e ${mats.length} materiais para imprimir</span></div>
         <div class="factions noprint">
           <button class="btn ${fav?'on':''}" id="b-fav" aria-pressed="${fav}">${fav?I.star:I.staro}<span>${fav?'Favorita':'Favoritar'}</span></button>
-          <button class="btn ${inC?'on':''}" id="b-cmp" aria-pressed="${inC}">${inC?'Na comparação':'Comparar'}</button>
+          <button class="btn ${inC?'on':''}" id="b-cmp" aria-pressed="${inC}"><span class="ic-cel">${I.cols}</span><span>${inC?'Na comparação':'Comparar'}</span></button>
           ${impMenuHTML([['b-card','Cartão de 1 página','Resumo, técnicas, consulta breve e combinações'],['b-pdf','PDF completo','A página inteira']].concat(mats.length?[['b-mats','Materiais em PDF',`Os ${mats.length} materiais para o paciente`]]:[]))}
         </div>
       </div>
@@ -212,6 +212,7 @@ function renderPsicoterapia(arg){
       <dl class="ps-dl">${[['Sessões',c.n_sessoes],['Duração',c.duracao_sessao],['Frequência',c.frequencia],['Foco',c.foco],['Tarefa de casa',c.tarefa_de_casa?'Sim':'Não'],['Treino exigido',c.treino_exigido]].filter(x=>x[1]).map(([k,v])=>`<div><dt>${k}</dt><dd>${md(v)}</dd></div>`).join('')}</dl>
       ${arr(c.melhor_para).length||arr(c.limites).length?`<div class="rc-grid" style="margin-top:12px">${arr(c.melhor_para).length?`<div class="rc-b sim"><h3>Melhor para</h3>${lista(c.melhor_para)}</div>`:''}${arr(c.limites).length?`<div class="rc-b nao"><h3>Limites</h3>${lista(c.limites)}</div>`:''}</div>`:''}
     </section>
+    ${entregaModulo(m)}
     <div class="fmodo noprint" role="group" aria-label="Ordem das seções"><span class="small muted">Ordem das seções:</span><button type="button" class="fchip ${modo==='consulta'?'on':''}" data-modo="consulta">Consulta</button><button type="button" class="fchip ${modo==='estudo'?'on':''}" data-modo="estudo">Estudo</button></div>
     ${secHTML}
     ${rel.length?`<div class="noprint ps-rel"><h2 class="itx-h">Outras abordagens da mesma família</h2><div class="ps-hits">${rel.map(x=>`<a class="ps-hit" href="#psicoterapia-${x.id}"><b>${esc(x.nome)}</b><span class="small muted">Evidência ${psBest(x)}</span></a>`).join('')}</div></div>`:''}
@@ -307,17 +308,19 @@ function mtTexto(x){
 }
 
 function renderMaterial(arg){
-  const [mid,xid]=String(arg||'').split('--'); const {m,x}=psMat1(mid,xid);
+  arg=String(arg||'');
+  if(arg.startsWith('psico-')||arg.startsWith('farmaco-')){ const it=matPorId(arg); if(!it){ toast('Material não encontrado.'); location.replace('#psicoeducacao'); return; } return it.k==='pe'?renderMaterialPE(it):renderMaterialFicha(it); }
+  const [mid,xid]=arg.split('--'); const {m,x}=psMat1(mid,xid);
   if(!x){ toast('Material não encontrado.'); location.replace(m?(m._iv?'#intervencao-':'#psicoterapia-')+m.id:'#psicoterapias-materiais'); return; }
   const M=document.getElementById('main'); const ext=x.modelo==='indicacao-externa';
   const outros=arr(m.materiais).filter(y=>y.id!==x.id);
   const outrosHTML=outros.length?`<div class="noprint ps-rel"><h2 class="itx-h">Outros materiais de ${esc(psSigla(m))}</h2><div class="ps-mats">${outros.map(y=>psMatCard(m,y)).join('')}</div></div>`:'';
-  const barra=`<div class="ps-mt-barra noprint"><a href="#${m._iv?'intervencao':'psicoterapia'}-${m.id}">← ${esc(m.nome)}</a><a href="#${m._iv?'intervencoes':'psicoterapias'}-materiais">Todos os materiais</a></div>`;
+  const barra=`<div class="ps-mt-barra noprint"><a href="#${m._iv?'intervencao':'psicoterapia'}-${m.id}">← ${esc(m.nome)}</a><a href="#psicoeducacao">Psicoeducação e materiais</a></div>`;
   if(ext){
     M.innerHTML=`${barra}<article class="panel ps-ext"><span class="badge">Instrumento com direitos autorais</span><h1>${esc(x.nome||x.titulo)}</h1>
       <p>O Guia não reproduz este instrumento. Veja onde obtê-lo e como usá-lo.</p>
       ${kv([['Onde obter',x.onde_obter],['Referência',x.referencia],['Por que não está aqui',x.motivo==='direitos autorais'?'O instrumento tem direitos autorais e só pode ser usado conforme as condições de quem os detém.':x.motivo]])}
-      ${x.escala_id&&(window.ESCALAS_HTML||window.ESCALAS_URL)?`<p><a class="btn pri" href="#escalas-${x.escala_id}">${I.lista}Abrir na aba Escalas</a></p>`:''}</article>${outrosHTML}`;
+      ${x.escala_id&&(window.ESCALAS_HTML||window.ESCALAS_URL)?`<p><a class="btn pri" href="#escalas-${x.escala_id}">${I.lista}Abrir na aba Escalas</a></p>`:''}</article>`;
     document.title=(x.nome||x.titulo)+' · Psicoterapias';
   } else {
     const L=mtLay(m,x);
@@ -325,10 +328,10 @@ function renderMaterial(arg){
      <header class="ps-mt-h noprint"><div class="tags"><span class="badge ${x.origem==='original'?'ok':''}">${esc(PS_ORIGEM[x.origem]||x.origem)}</span><span class="badge">${esc(PS_PUB[x.publico]||x.publico)}</span><span class="badge">${L.total} ${L.total===1?'página':'páginas'} A4</span></div>
       <h1>${esc(x.titulo)}</h1>${x.subtitulo?`<p class="muted">${esc(x.subtitulo)}</p>`:''}
       <p class="small"><b>Quando entregar:</b> ${md(x.quando_entregar)}</p>${x.creditos?`<p class="small muted">${esc(x.creditos)}</p>`:''}
-      <div class="ps-mt-acoes"><button type="button" class="btn pri" data-mt="print" data-m="${m.id}" data-x="${x.id}">${I.print}Imprimir</button><button type="button" class="btn" data-mt="pdf" data-m="${m.id}" data-x="${x.id}">${I.dl}Baixar PDF</button>${psMats(m).length>1?`<button type="button" class="btn" data-mt="pdfall" data-m="${m.id}">${I.dl}PDF com todos os materiais</button>`:''}</div></header>
+      <div class="ps-mt-acoes"><button type="button" class="btn pri" data-mt="print" data-m="${m.id}" data-x="${x.id}">${I.print}Imprimir</button><button type="button" class="btn" data-mt="pdf" data-m="${m.id}" data-x="${x.id}">${I.dl}Baixar PDF</button>${psMats(m).length>1?`<button type="button" class="btn" data-mt="pdfall" data-m="${m.id}">${I.dl}PDF com todos os materiais</button>`:''}<button type="button" class="btn" data-copia="${esc(m.id+'--'+x.id)}">Copiar link</button></div></header>
      <p class="small muted cmp-dica noprint">Deslize a folha para os lados para ver a página inteira. Para ler com conforto no celular, abra o conteúdo em texto abaixo.</p>
      <div class="mt-papel" role="group" aria-label="Pré-visualização em A4">${L.pages.map((pg,i)=>`<div class="mt-folha">${mtSVG(pg,{label:`${x.titulo}, página ${i+1} de ${L.total}`})}</div>`).join('')}</div>
-     <details class="como noprint mt-texto"><summary>Ver o conteúdo em texto</summary><div class="ps-mt-txt">${mtTexto(x)}</div></details>${outrosHTML}`;
+     <details class="como noprint mt-texto"><summary>Ver o conteúdo em texto</summary><div class="ps-mt-txt">${mtTexto(x)}</div></details>`;
     document.title=x.titulo+' · Material para imprimir · Guia de Psicofármacos';
   }
   M.onclick=e=>{ const b=e.target.closest('[data-mt]'); if(b){ e.preventDefault(); psMatAcao(b.dataset.mt,b.dataset.m,b.dataset.x); } };

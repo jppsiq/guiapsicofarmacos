@@ -722,6 +722,7 @@
    "subtitulo": "Uma folha por aplicação",
    "modelo": "folha",
    "publico": "clinico",
+   "tipo": "checklist",
    "origem": "original",
    "quando_entregar": "Preencher em cada sessão e arquivar no prontuário.",
    "campos_cabecalho": [
@@ -879,6 +880,7 @@
    "subtitulo": "Como se preparar e o que esperar",
    "modelo": "folha",
    "publico": "paciente",
+   "tipo": "guia explicativo",
    "origem": "original",
    "quando_entregar": "Na consulta de indicação.",
    "campos_cabecalho": [
@@ -965,6 +967,7 @@
    "subtitulo": "Modelo para adaptar ao termo do serviço",
    "modelo": "folha",
    "publico": "clinico",
+   "tipo": "roteiro de sessão",
    "origem": "original",
    "quando_entregar": "Antes da primeira sessão.",
    "campos_cabecalho": [
@@ -1015,6 +1018,7 @@
    "subtitulo": "Indução e manutenção",
    "modelo": "folha",
    "publico": "clinico",
+   "tipo": "diário ou registro",
    "origem": "original",
    "quando_entregar": "Uma folha por paciente; preencher a cada sessão.",
    "campos_cabecalho": [

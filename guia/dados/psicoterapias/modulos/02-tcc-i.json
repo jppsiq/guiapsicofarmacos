@@ -959,6 +959,7 @@
    "subtitulo": "Preencha toda manhã, ao acordar, durante 2 semanas",
    "modelo": "folha",
    "publico": "paciente",
+   "tipo": "diário ou registro",
    "origem": "adaptacao",
    "creditos": "Material original do Guia, adaptado do conceito do Diário de Sono de Consenso (Carney et al., Sleep, 2012).",
    "quando_entregar": "Na primeira sessão, antes de qualquer prescrição de janela. Peça duas semanas de registros e traga na segunda consulta.",
@@ -1027,6 +1028,7 @@
    "subtitulo": "O plano de horários combinado com o seu terapeuta",
    "modelo": "folha",
    "publico": "paciente",
+   "tipo": "plano",
    "origem": "original",
    "quando_entregar": "Na sessão em que a janela de sono é prescrita (em geral a segunda).",
    "instrucoes": [
@@ -1104,6 +1106,7 @@
    "subtitulo": "Para uso do terapeuta ou do médico na consulta",
    "modelo": "folha",
    "publico": "clinico",
+   "tipo": "diário ou registro",
    "origem": "original",
    "quando_entregar": "Uso interno do profissional para calcular e registrar a eficiência semanal e as decisões de ajuste.",
    "campos_cabecalho": [
@@ -1171,6 +1174,7 @@
    "subtitulo": "Controle de estímulos em linguagem simples",
    "modelo": "folha",
    "publico": "paciente",
+   "tipo": "guia explicativo",
    "origem": "original",
    "quando_entregar": "Na sessão em que a janela de sono é prescrita.",
    "campos_cabecalho": [
@@ -1223,6 +1227,7 @@
    "subtitulo": "O que ajuda, o que atrapalha e o que não adianta",
    "modelo": "folha",
    "publico": "paciente",
+   "tipo": "guia explicativo",
    "origem": "original",
    "quando_entregar": "Na primeira sessão. Escolha 3 ou 4 itens com o paciente, sem exigir tudo de uma vez.",
    "instrucoes": [
@@ -1288,6 +1293,7 @@
    "subtitulo": "Hora marcada, longe da cama, para tirar as preocupações da cabeça",
    "modelo": "folha",
    "publico": "paciente",
+   "tipo": "diário ou registro",
    "origem": "adaptacao",
    "creditos": "Material original do Guia, inspirado no procedimento estruturado de resolução de problemas antes de dormir (Carney e Waters, Behav Sleep Med, 2006).",
    "quando_entregar": "A partir da sessão 3, quando a preocupação na cama é um fator importante.",
@@ -1320,6 +1326,7 @@
    "subtitulo": "Para testar os pensamentos que aumentam a ansiedade na hora de dormir",
    "modelo": "folha",
    "publico": "paciente",
+   "tipo": "diário ou registro",
    "origem": "original",
    "quando_entregar": "Na sessão 4, com um exemplo preenchido junto do paciente.",
    "instrucoes": [
@@ -1367,6 +1374,7 @@
    "subtitulo": "Para praticar uma vez por dia, longe da hora de dormir",
    "modelo": "folha",
    "publico": "paciente",
+   "tipo": "exercício",
    "origem": "original",
    "quando_entregar": "Na sessão 5, depois de ensinar em consulta.",
    "instrucoes": [
@@ -1413,6 +1421,7 @@
    "subtitulo": "Nas primeiras semanas do plano de sono",
    "modelo": "folha",
    "publico": "paciente",
+   "tipo": "guia explicativo",
    "origem": "original",
    "quando_entregar": "Junto da prescrição da janela de sono.",
    "instrucoes": [
@@ -1450,6 +1459,7 @@
    "subtitulo": "O que fazer para não deixar uma noite ruim virar insônia de novo",
    "modelo": "folha",
    "publico": "paciente",
+   "tipo": "plano",
    "origem": "original",
    "quando_entregar": "Na última sessão.",
    "instrucoes": [
@@ -1498,6 +1508,7 @@
    "subtitulo": "Recorte e guarde na mesinha de cabeceira",
    "modelo": "folha",
    "publico": "paciente",
+   "tipo": "cartão de bolso",
    "origem": "original",
    "quando_entregar": "Nas sessões de controle de estímulos e de prevenção de recaída.",
    "instrucoes": [

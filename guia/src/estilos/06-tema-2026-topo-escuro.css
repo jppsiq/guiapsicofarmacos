@@ -11,9 +11,9 @@
   --ok:#15803D; --warn:#B86E00; --bad:#C8322B;
   --noite:#0E1B1A; --noite-ink:#EAF2EF; --noite-ink2:rgba(234,242,239,.72); --ouro:#E9B949; --brilho:#14C29E;
   --shadow:0 1px 2px rgba(16,32,28,.05),0 10px 28px -14px rgba(16,32,28,.22);
-  --f-display:"Fraunces","Source Serif 4",Georgia,serif;
-  --f-ui:"Inter","IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  --f-mono:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  --f-display:"IBM Plex Serif",Georgia,"Times New Roman",serif;
+  --f-ui:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  --f-mono:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
   --r:12px; --r-card:18px;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){

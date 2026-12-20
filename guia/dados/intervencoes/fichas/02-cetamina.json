@@ -907,6 +907,7 @@
    "subtitulo": "Uma folha por aplicação",
    "modelo": "folha",
    "publico": "clinico",
+   "tipo": "checklist",
    "origem": "original",
    "quando_entregar": "Preencher em cada aplicação e arquivar no prontuário.",
    "campos_cabecalho": [
@@ -1090,6 +1091,7 @@
    "subtitulo": "Antes, durante e depois de cada aplicação",
    "modelo": "folha",
    "publico": "paciente",
+   "tipo": "guia explicativo",
    "origem": "original",
    "quando_entregar": "Na consulta de indicação e na primeira aplicação.",
    "campos_cabecalho": [
@@ -1153,6 +1155,7 @@
    "subtitulo": "Uso off-label, conforme o Parecer CFM 20/2024. Modelo para adaptar",
    "modelo": "folha",
    "publico": "clinico",
+   "tipo": "roteiro de sessão",
    "origem": "original",
    "quando_entregar": "Antes da primeira aplicação.",
    "campos_cabecalho": [
@@ -1212,6 +1215,7 @@
    "subtitulo": "Resposta e segurança ao longo das aplicações",
    "modelo": "folha",
    "publico": "clinico",
+   "tipo": "diário ou registro",
    "origem": "original",
    "quando_entregar": "Uma folha por curso.",
    "campos_cabecalho": [

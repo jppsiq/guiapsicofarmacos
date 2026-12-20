@@ -145,7 +145,7 @@ const IV_B = {
     return `${arr(p.roteiro).length?`<h3>Roteiro de conversa com o paciente e a família</h3><ol class="ps-passos">${arr(p.roteiro).map(x=>`<li>${md(x)}</li>`).join('')}</ol>`:''}${ivFigs(m,'psicoeducacao')}
       ${arr(p.mitos).length?`<h3>Mitos comuns</h3><div class="kv ps-kv iv-mitos">${arr(p.mitos).map(x=>`<div>“${md(x.mito)}”</div><div>${md(x.fato)}</div>`).join('')}</div>`:''}
       ${arr(p.perguntas).length?`<h3>Perguntas frequentes</h3><div class="iv-faq">${arr(p.perguntas).map(x=>`<details class="iv-d"><summary>${md(x.p)}</summary><div>${ivP(x.r)}</div></details>`).join('')}</div>`:''}
-      ${arr(p.fichas_pe).length?`<p class="small">Fichas de psicoeducação relacionadas: ${arr(p.fichas_pe).map(x=>`<a href="#psico-${esc(x.rota)}">${esc(x.titulo)}</a>`).join(' · ')}</p>`:''}`; },
+      ${arr(p.fichas_pe).length?`<p class="small">Fichas de psicoeducação relacionadas: ${arr(p.fichas_pe).map(x=>`<a href="#material-psico-${esc(x.rota)}">${esc(x.titulo)}</a>`).join(' · ')}</p>`:''}`; },
   materiais:m=>PS_B.materiais(m),
   escalas:m=>PS_B.medidas({medidas:m.escalas})+ivComum(m.escalas_compartilhado),
   pontos:m=>`<ul class="iv-pontos">${arr(m.pontos_chave).map(x=>`<li>${md(x)}</li>`).join('')}</ul>`,
@@ -190,7 +190,7 @@ function renderIntervencao(arg){
         <div class="fh-tags">${ivSit(m,true)}${psEv(ivBest(m))}<span class="fh-t">${arr(m.figuras).length} figuras e ${mats.length} materiais para imprimir</span></div>
         <div class="factions noprint">
           <button class="btn ${fav?'on':''}" id="b-fav" aria-pressed="${fav}">${fav?I.star:I.staro}<span>${fav?'Favorita':'Favoritar'}</span></button>
-          <button class="btn ${inC?'on':''}" id="b-cmp" aria-pressed="${inC}">${inC?'Na comparação':'Comparar'}</button>
+          <button class="btn ${inC?'on':''}" id="b-cmp" aria-pressed="${inC}"><span class="ic-cel">${I.cols}</span><span>${inC?'Na comparação':'Comparar'}</span></button>
           ${impMenuHTML([['b-card','Cartão de 1 página','Resumo, indicações, parâmetros e pontos-chave'],['b-pdf','PDF completo','A ficha inteira, com as figuras']].concat(mats.length?[['b-mats','Materiais em PDF',`Os ${mats.length} materiais para imprimir`]]:[]))}
         </div>
       </div>
@@ -202,6 +202,7 @@ function renderIntervencao(arg){
       <dl class="ps-dl">${[['Sessões',c.sessoes],['Duração da sessão',c.duracao],['Anestesia ou sedação',c.anestesia],['Início do efeito',c.inicio_efeito],['Resposta',c.resposta],['Remissão',c.remissao],['Durabilidade',c.durabilidade],['Custo',c.custo],['Acesso no Brasil',c.acesso]].filter(x=>x[1]).map(([k,v])=>`<div><dt>${k}</dt><dd>${md(v)}</dd></div>`).join('')}</dl>
       ${ivFigs(m,'resumo')}
     </section>
+    ${entregaModulo(m)}
     <div class="fmodo noprint" role="group" aria-label="Ordem das seções"><span class="small muted">Ordem das seções:</span><button type="button" class="fchip ${modo==='consulta'?'on':''}" data-modo="consulta">Consulta</button><button type="button" class="fchip ${modo==='estudo'?'on':''}" data-modo="estudo">Estudo</button></div>
     ${secHTML}
     ${rel.length?`<div class="noprint ps-rel"><h2 class="itx-h">Intervenções relacionadas</h2><div class="ps-hits">${rel.map(x=>`<a class="ps-hit" href="#intervencao-${x.id}"><b>${esc(x.nome)}</b><span class="small muted">${esc((IV_SIT[x.situacao]||{}).curto||'')}</span></a>`).join('')}</div></div>`:''}

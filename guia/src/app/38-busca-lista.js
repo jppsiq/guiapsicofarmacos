@@ -163,8 +163,8 @@ function bxLiga(inp,{tela}={}){
 const bxDicas=()=>window.matchMedia('(hover: hover)').matches?`<span class="bx-dica"><kbd>↑</kbd><kbd>↓</kbd> escolher <kbd>Enter</kbd> abrir <kbd>Esc</kbd> fechar</span>`:'';
 function bxImprime(href){
   const p=href.replace(/^#/,'').split('-'); const tipo=p.shift(); const arg=p.join('-'); const [a,b]=arg.split('--');
-  if(tipo==='material'){ const m=PSMid[a]; const x=m&&arr(m.materiais).find(y=>y.id===b); if(x){ psPrintLay([mtLay(m,x)]); return; } }
-  location.hash=href.slice(1); setTimeout(()=>{ if(typeof imprimirPE==='function') imprimirPE(); },500);
+  if(tipo==='material'&&!a.startsWith('psico-')){ const m=PSMid[a]; const x=m&&arr(m.materiais).find(y=>y.id===b); if(x){ carregaArea(m._iv?'intervencoes':'psicoterapias').then(()=>psPrintLay([mtLay(m,x)])).catch(()=>toast('Não foi possível abrir o material agora.')); return; } }
+  location.hash=href.slice(1); carregaArea('psicoeducacao').then(()=>setTimeout(()=>{ if(typeof imprimirPE==='function') imprimirPE(); },400)).catch(()=>{});
 }
 /* busca em tela cheia no celular */
 function bxTela(abrir){

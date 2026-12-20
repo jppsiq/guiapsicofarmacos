@@ -99,3 +99,7 @@ Teste em `ferramentas/transbordo.py`, nas 28 rotas: nenhuma página mais larga q
 - Divergências numéricas: ver `divergencias-unificadas.md` (citalopram, 60 para 65 anos, em 4 textos).
 - Campos novos: ver `campos-novos.md` (`teto_risco` em 19 fármacos, `resumo_curto` em 21 psicoterapias e 25 intervenções).
 - Contagens iguais às de antes: 124 fichas, 8 classes, 71 condições, 21 psicoterapias, 25 intervenções, 47 escalas, 266 fichas de psicoeducação, 167 pares.
+
+## No endereço publicado
+
+Depois do push, o Vercel publicou o commit 99d0ee5 (deploy dpl_GgEf3ehbA6QgmCBNi2hXq3tBzCrX, pronto). No navegador, em https://guiapsicofarmacos.vercel.app: o service worker já é a versão `2026-12-20-fase2`, os 17 testes de busca deram o mesmo resultado do teste local, e as páginas do citalopram (com a régua), de Psicoterapias filtrada por TOC e da ECT abriram sem nenhum erro. Ponto de volta: deploy dpl_DSwj3fkivFd7R2svVqo1DLNtFMep (fase 1) e branch `antes-fase-3`.

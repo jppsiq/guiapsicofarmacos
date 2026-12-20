@@ -636,6 +636,7 @@
    "subtitulo": "Para preencher antes da primeira sessão",
    "modelo": "folha",
    "publico": "clinico",
+   "tipo": "checklist",
    "origem": "original",
    "quando_entregar": "Antes da primeira sessão; repetir se houver mudança clínica ou de medicação.",
    "campos_cabecalho": [
@@ -765,6 +766,7 @@
    "subtitulo": "O que esperar e como se preparar",
    "modelo": "folha",
    "publico": "paciente",
+   "tipo": "guia explicativo",
    "origem": "original",
    "quando_entregar": "Na consulta de indicação.",
    "campos_cabecalho": [
@@ -817,6 +819,7 @@
    "subtitulo": "Modelo para adaptar ao termo do serviço",
    "modelo": "folha",
    "publico": "clinico",
+   "tipo": "roteiro de sessão",
    "origem": "original",
    "quando_entregar": "Antes da primeira sessão.",
    "campos_cabecalho": [
@@ -856,6 +859,7 @@
    "subtitulo": "Parâmetros e resposta ao longo do curso",
    "modelo": "folha",
    "publico": "clinico",
+   "tipo": "diário ou registro",
    "origem": "original",
    "quando_entregar": "Uma folha por curso.",
    "campos_cabecalho": [

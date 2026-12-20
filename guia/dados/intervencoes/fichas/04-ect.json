@@ -1017,6 +1017,7 @@
    "subtitulo": "Para preencher antes da primeira sessão",
    "modelo": "folha",
    "publico": "clinico",
+   "tipo": "checklist",
    "origem": "original",
    "quando_entregar": "Na indicação, para anexar ao prontuário junto com o termo de consentimento.",
    "campos_cabecalho": [
@@ -1115,6 +1116,7 @@
    "subtitulo": "O que fazer antes e depois de cada sessão",
    "modelo": "folha",
    "publico": "paciente",
+   "tipo": "guia explicativo",
    "origem": "original",
    "quando_entregar": "Na consulta em que o tratamento é combinado, e de novo na véspera da primeira sessão.",
    "campos_cabecalho": [
@@ -1191,6 +1193,7 @@
    "subtitulo": "Modelo para adaptar ao termo do serviço",
    "modelo": "folha",
    "publico": "clinico",
+   "tipo": "roteiro de sessão",
    "origem": "original",
    "quando_entregar": "Antes da primeira sessão, lido com o paciente e o familiar; renovar ao passar para a manutenção.",
    "campos_cabecalho": [
@@ -1247,6 +1250,7 @@
    "subtitulo": "Registro técnico e clínico do curso",
    "modelo": "folha",
    "publico": "clinico",
+   "tipo": "diário ou registro",
    "origem": "original",
    "quando_entregar": "Uma folha por curso; preencher a cada sessão.",
    "campos_cabecalho": [

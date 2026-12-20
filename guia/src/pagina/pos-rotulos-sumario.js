@@ -13,7 +13,8 @@
     var toc=document.getElementById('toc'); if(!toc||toc.querySelector('.toc-btn')) return;
     var as=[].slice.call(toc.querySelectorAll('a')); if(!as.length) return;
     var btn=document.createElement('button'); btn.type='button'; btn.className='ctoc-btn toc-btn'; btn.setAttribute('aria-expanded','false');
-    btn.innerHTML='<span class="ctoc-l">Nesta página</span><b></b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+    var rot=toc.getAttribute('aria-label')==='Nesta ficha'||toc.closest('.ficha')?'Nesta ficha':'Nesta página';
+    btn.innerHTML='<span class="ctoc-l">'+rot+'</span><b></b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
     var box=document.createElement('div'); box.className='toc-lista'; as.forEach(function(a){ box.appendChild(a); });
     toc.appendChild(btn); toc.appendChild(box);
     var lab=btn.querySelector('b');

@@ -3,6 +3,7 @@
 //   gera dist/web/ (site publicado no Vercel: index.html, escalas.html, sw.js, manifesto, fontes e ícones),
 //   dist/guia-psicofarmacos.html (arquivo único) e dist/artifact.html.
 // Interface: src/estilos/*.css e src/app/*.js, concatenados em ordem. Página: src/pagina/.
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 const R = path.dirname(new URL(import.meta.url).pathname);
@@ -178,13 +179,54 @@ const preencher = (molde, m) => molde.replace(/\{\{([A-Z_]+)\}\}/g, (x, k) => { 
 const blocos = {
   CSS: css, DADOS: emScript(dados), DADOS_INTERVENCOES: emScript(intervencoes), FIGURAS_INTERVENCOES: emScript(figurasIntervencoes),
   PRE: pag('pre-escalas-url.js'), JS: js, POS_ROTULOS: pag('pos-rotulos-sumario.js'), POS_SW: pag('pos-service-worker.js'),
+  FONTES: '<link rel="stylesheet" href="fontes/fontes.css">', PRE_AREAS: '',
 };
+
+// ---------- dados por área (só no site publicado) ----------
+// A página traz o essencial (fármacos sem as notas do Stahl, nomes e índices das outras áreas).
+// O detalhe de cada área vem de dist/web/dados/<área>.<hash>.json na primeira vez que a área é aberta;
+// o service worker guarda tudo para uso sem internet. O arquivo único continua com tudo embutido.
+const pick = (o, ks) => Object.fromEntries(ks.filter(k => k in o).map(k => [k, o[k]]));
+const omit = (o, ks) => Object.fromEntries(Object.entries(o).filter(([k]) => !ks.includes(k)));
+const MAT_LEVE = ['id', 'titulo', 'subtitulo', 'modelo', 'publico', 'tipo', 'origem', 'quando_entregar', 'nome', 'escala_id'];
+const PSI_LEVE = ['id', 'nome', 'siglas', 'sinonimos', 'familia', 'resumo_curto', 'indicacoes', 'comparador', 'farmaco'];
+const IV_LEVE = ['id', 'nome', 'nome_curto', 'siglas', 'sinonimos', 'grupo', 'situacao', 'situacao_nota', 'evidencia_global', 'resumo_curto', 'resumo', 'indicacoes', 'comparador', 'figuras', 'relacionadas', 'farmacos_ficha', 'escalas_compartilhado', 'ferramentas', 'interacoes', 'interacoes_texto'];
+const PE_LEVE = ['id', 'titulo', 'subtitulo', 'publico', 'tipo', 'figura'];
+const COND_LEVE = ['area', 'resumo'];
+const leveMod = (m, ks) => ({ ...pick(m, ks), ...(m.tecnicas ? { tecnicas: m.tecnicas.map(t => pick(t, ['id', 'nome', 'tambem_chamada'])) } : {}), ...(m.materiais ? { materiais: m.materiais.map(x => pick(x, MAT_LEVE)) } : {}) });
+const areas = {
+  stahl: Object.fromEntries(farmacos.filter(f => f.stahl).map(f => [f.id, f.stahl])),
+  condicoes: Object.fromEntries(Object.entries(condicoes).map(([g, c]) => [g, omit(c, COND_LEVE)])),
+  psicoeducacao: Object.fromEntries(Object.entries(psicoeducacao).map(([g, l]) => [g, Object.fromEntries(l.map(s => [s.id, omit(s, PE_LEVE)]))])),
+  psicoterapias: { decisao: psicoterapias.decisao, modulos: Object.fromEntries(psicoterapias.modulos.map(m => [m.id, omit(m, PSI_LEVE)])) },
+  intervencoes: { fichas: Object.fromEntries(intervencoes.fichas.map(m => [m.id, omit(m, IV_LEVE)])), figuras: figurasIntervencoes },
+};
+const hash = s => crypto.createHash('sha256').update(s).digest('hex').slice(0, 10);
+const areaArq = {};
+const areaTxt = Object.fromEntries(Object.entries(areas).map(([k, v]) => { const t = JSON.stringify(v); areaArq[k] = `dados/${k}.${hash(t)}.json`; return [k, t]; }));
+const dadosLeve = { ...dados,
+  meta: { ...meta, areas: areaArq },
+  farmacos: farmacos.map(f => omit(f, ['stahl'])),
+  condicoes: Object.fromEntries(Object.entries(condicoes).map(([g, c]) => [g, pick(c, COND_LEVE)])),
+  psicoeducacao: Object.fromEntries(Object.entries(psicoeducacao).map(([g, l]) => [g, l.map(s => pick(s, PE_LEVE))])),
+  psicoterapias: { ...psicoterapias, decisao: { diagnosticos: (psicoterapias.decisao?.diagnosticos || []).map(d => ({ condicao: d.condicao })), por_perfil: [] }, modulos: psicoterapias.modulos.map(m => leveMod(m, PSI_LEVE)) },
+};
+const intervencoesLeve = { ...intervencoes, fichas: intervencoes.fichas.map(m => leveMod(m, IV_LEVE)) };
+const fontesCss = fs.readFileSync(path.join(R, 'src/fontes/fontes.css'), 'utf8');
+const preFontes = p => ['ibm-plex-sans-latin-400-normal', 'ibm-plex-sans-latin-600-normal', 'ibm-plex-serif-latin-600-normal'].map(f => `<link rel="preload" href="${p}${f}.woff2" as="font" type="font/woff2" crossorigin>`).join('\n');
+const figDecisao = new Set(JSON.stringify(intervencoes.decisao).match(/"figura":"[^"]+"/g)?.map(x => x.slice(10, -1)) || []);
+const blocosWeb = { ...blocos, DADOS: emScript(dadosLeve), DADOS_INTERVENCOES: emScript(intervencoesLeve), FIGURAS_INTERVENCOES: emScript(pick(figurasIntervencoes, [...figDecisao])),
+  FONTES: preFontes('fontes/') + '\n<style>' + fontesCss.replace(/url\("/g, 'url("fontes/') + '</style>',
+  // começa a baixar, junto com a página, o arquivo da área que a primeira tela vai pedir
+  PRE_AREAS: `<script>(function(){var A=${JSON.stringify(areaArq)},h=location.hash.slice(1),a=/^ficha-/.test(h)?'stahl':/^condicao-/.test(h)?'condicoes':/^(psicoterapia-|psicoterapias-|referencias)/.test(h)?'psicoterapias':/^(intervencao-|intervencoes-)/.test(h)?'intervencoes':/^(psico-|material-psico-|psicoeducacao)/.test(h)?'psicoeducacao':'';if(a&&A[a]){var l=document.createElement('link');l.rel='preload';l.as='fetch';l.crossOrigin='anonymous';l.href=A[a];document.head.appendChild(l);}})();</script>` };
 
 // ---------- dist/web: site publicado ----------
 const W = path.join(R, 'dist/web');
 fs.mkdirSync(W, { recursive: true });
-const index = preencher(pag('index.molde.html'), blocos);
+const index = preencher(pag('index.molde.html'), blocosWeb);
 fs.writeFileSync(path.join(W, 'index.html'), index);
+fs.rmSync(path.join(W, 'dados'), { recursive: true, force: true }); fs.mkdirSync(path.join(W, 'dados'), { recursive: true });
+for (const [k, t] of Object.entries(areaTxt)) fs.writeFileSync(path.join(W, areaArq[k]), t);
 // escalas: aplicação Psicometria Clínica compilada (src/escalas), com os estilos do guia editáveis
 const escMolde = fs.readFileSync(path.join(R, 'src/escalas/escalas-compilado.html'), 'utf8');
 const escalas = escMolde.replace('/*GUIA_AJUSTE*/', () => fs.readFileSync(path.join(R, 'src/escalas/guia-ajuste.css'), 'utf8'))
@@ -197,7 +239,7 @@ for (const [de, para] of [['src/fontes', 'fontes'], ['src/icones', 'icones']]) {
 }
 // service worker: a versão muda a cada build para renovar o cache
 const versao = process.env.GUIA_VERSAO || ('guia-' + new Date().toISOString().slice(0, 16).replace('T', '-').replace(':', ''));
-const ativos = ['./', 'index.html', 'escalas.html', 'manifest.webmanifest', ...lerPasta('src/icones', () => true).map(a => 'icones/' + a), ...lerPasta('src/fontes', () => true).map(a => 'fontes/' + a)];
+const ativos = ['./', 'index.html', 'escalas.html', 'manifest.webmanifest', ...lerPasta('src/icones', () => true).map(a => 'icones/' + a), ...lerPasta('src/fontes', a => /\.(woff2|css)$/.test(a)).map(a => 'fontes/' + a), ...Object.values(areaArq)];
 const sw = `const V='${versao}';const A=${JSON.stringify(ativos).replace(/","/g, '", "')};
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(A)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()));});
@@ -212,7 +254,7 @@ const ico32 = 'data:image/png;base64,' + b64('icon32.png'), ico180 = 'data:image
 const unico = preencher(pag('index.molde.html'), { ...blocos, PRE: `window.ESCALAS_URL='${SITE}escalas.html';`, POS_SW: '' })
   .replace('<link rel="manifest" href="manifest.webmanifest">\n', '')
   .replace('href="icones/icon32.png"', `href="${ico32}"`).replace('href="icones/icon180.png"', `href="${ico180}"`)
-  .replace('href="fontes/fontes.css"', `href="${SITE}fontes/fontes.css"`);
+  .replace('href="fontes/fontes.css"', `href="${SITE}fontes/fontes.css"`).split('href="fontes/').join(`href="${SITE}fontes/`);
 fs.writeFileSync(path.join(R, 'dist/guia-psicofarmacos.html'), unico);
 const art = unico.replace(/^[\s\S]*?<title>/, '<title>').replace(/<\/head>\n<body>\n/, '').replace(/\n<\/body>\n<\/html>\n$/, '\n');
 fs.writeFileSync(path.join(R, 'dist/artifact.html'), art);

@@ -73,6 +73,25 @@ async def main():
             if await pg.evaluate("document.getElementById('main')&&document.getElementById('main').textContent.length>200"): vistos += 1
         ok('Sem internet: recarrega e abre 5 páginas', vistos == 5, f'{vistos} de 5')
         await ctx.set_offline(False)
+        # sem internet, com áreas nunca abertas (o service worker baixa tudo na instalação)
+        ctx2 = await b.new_context(viewport={'width': 1280, 'height': 900})
+        await ctx2.add_init_script("try{localStorage.setItem('gpf.aviso_ok','true')}catch(e){}")
+        p2 = await ctx2.new_page(); p2.on('pageerror', lambda e: erros.append(str(e)))
+        await p2.goto(BASE + '/index.html#inicio'); await p2.wait_for_timeout(500)
+        await p2.evaluate("navigator.serviceWorker.ready.then(()=>new Promise(r=>setTimeout(r,2500)))")
+        await ctx2.set_offline(True)
+        await p2.reload(); await p2.wait_for_timeout(1200)
+        novas = ['condicao-toc', 'psicoterapia-tcc-toc', 'intervencao-emt-toc', 'material-psico-toc--o-que-e-toc', 'psicoterapias-decisao', 'referencias', 'ficha-litio']
+        vistas = 0; falhas = []
+        for r in novas:
+            await p2.evaluate(f"location.hash='{r}'")
+            try:
+                await p2.wait_for_function("(()=>{const m=document.getElementById('main'); return m&&!m.querySelector('.area-espera')&&m.textContent.length>200})()", timeout=6000)
+                if await p2.evaluate("!document.querySelector('.area-erro')"): vistas += 1
+                else: falhas.append(r)
+            except Exception: falhas.append(r)
+        ok('Sem internet: abre áreas nunca visitadas', vistas == len(novas), f'{vistas} de {len(novas)} ' + ' '.join(falhas))
+        await ctx2.close()
         ok('Sem erros de página nas checagens', not erros, '; '.join(erros)[:200])
         await b.close()
     txt = '| Checagem | Resultado | Detalhe |\n|---|---|---|\n' + '\n'.join(res)

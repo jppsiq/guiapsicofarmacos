@@ -4,7 +4,7 @@ function buscaLeAlvo(){ const h=location.hash; const i=h.indexOf('~'); if(i<0) r
 function buscaAplicaAlvo(n){
   if(!BUSCA_ALVO) return; const {sec,item}=BUSCA_ALVO;
   const el=document.getElementById('s-'+sec)||document.getElementById(sec)||document.getElementById('c-'+sec);
-  if(!el){ if((n||0)<10) setTimeout(()=>buscaAplicaAlvo((n||0)+1),80); else BUSCA_ALVO=null; return; }
+  if(!el){ if((n||0)<60) setTimeout(()=>buscaAplicaAlvo((n||0)+1),100); else BUSCA_ALVO=null; return; }
   BUSCA_ALVO=null;
   if(typeof condMostra==='function') condMostra(el);
   if(el.tagName==='DETAILS') el.open=true;

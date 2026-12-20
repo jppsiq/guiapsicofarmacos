@@ -102,7 +102,7 @@ AR = ['farmacos','condicoes','psicoterapias','intervencoes','interacoes','compar
 w(':root:root{' + ';'.join(f'--ar-{a}:{AREAS[a]}' for a in AR) + '}')
 w(':root:root[data-theme="dark"]{' + ';'.join(f'--ar-{a}:{area_d[a]["area"]}' for a in AR) + '}')
 w('@media (prefers-color-scheme: dark){:root:root:not([data-theme="light"]){' + ';'.join(f'--ar-{a}:{area_d[a]["area"]}' for a in AR) + '}}')
-w(':root:root{--fonte-texto:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;--fonte-titulo:"Fraunces",Georgia,"Times New Roman",serif}')
+w(':root:root{--fonte-texto:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;--fonte-titulo:"IBM Plex Serif",Georgia,"Times New Roman",serif}')
 for a, v in area_l.items():
     sel = f':root:root[data-area="{a}"]' + (',:root:root:not([data-area])' if a == 'inicio' else '')
     w(f'{sel}{{{bloco_area(v)};--area-nome:"{NOMES[a]}"}}')

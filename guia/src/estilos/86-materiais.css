@@ -1,0 +1,89 @@
+/* =====================================================================
+   PSICOEDUCAÇÃO E MATERIAIS: biblioteca com miniaturas, página do material e faixa "Para entregar ao paciente"
+   ===================================================================== */
+.mtg{margin:6px 0 30px}
+.mtcs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px 16px}
+@media (max-width:1180px){.mtcs{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media (max-width:980px){.mtcs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:760px){.mtcs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.mtcs{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}}
+.mtc{display:flex;flex-direction:column;gap:3px;min-width:0}
+.mtc-a{display:block;margin-bottom:6px}
+.mtc-t{margin:0!important;font:600 .875rem/1.3 var(--fonte-texto)!important}
+.mtc-t a{color:var(--tinta);text-decoration:none}
+.mtc-t a:hover{text-decoration:underline}
+.mtc-s,.mtc-o{margin:0;font-size:.78125rem;line-height:1.35;color:var(--grafite)}
+.mtc-o{color:var(--cinza-texto)}
+/* miniatura: a folha A4 reduzida */
+.mt-mini{position:relative;display:block;aspect-ratio:210/297;overflow:hidden;background:#fff;border:1px solid var(--linha-forte);border-radius:4px;color-scheme:light}
+.mtc-a:hover .mt-mini,.mtc-a:focus-visible .mt-mini{border-color:var(--area)}
+.mt-mini-ph{position:absolute;inset:auto 8px 8px 8px;font-size:.6875rem;color:#66706B}
+.mt-mini.pronta .mt-mini-ph{display:none}
+.mt-mini-in{position:absolute;top:0;left:0;width:794px;transform:scale(var(--k,.2));transform-origin:0 0;pointer-events:none;background:#fff;color:#17201C}
+.mt-mini-in.pe-papel{padding:0!important;margin:0!important;max-width:none!important;box-shadow:none!important;border:0!important}
+.mt-mini-in .pe-folha{margin:0!important;box-shadow:none!important;border:0!important;max-width:none!important;width:794px!important;min-height:1123px}
+.mt-mini-svg svg{display:block;width:100%!important;height:auto!important}
+.mt-mini-ext{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:6px;padding:12px;background:repeating-linear-gradient(135deg,#F6F7F4 0 8px,#FFFFFF 8px 16px);color:#17201C}
+.mt-mini-ext b{font-size:.75rem;line-height:1.25}
+.mt-mini-ext span{font-size:.6875rem;color:#525E58;line-height:1.3}
+.mt-mini-cartao .cartao{display:block!important;padding:40px 44px;font-size:13px;line-height:1.35;color:#17201C}
+/* página de um material */
+.mt-barra{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 16px;padding:10px 0;border-bottom:1px solid var(--linha)}
+.mt-volta{color:var(--area-texto);font-weight:500;text-decoration:none}
+.mt-volta:hover{text-decoration:underline}
+.mt-meta{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--grafite);font-size:.875rem}
+.mt-acoes{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
+.mt-acoes .btn.pri{background:var(--area)!important;border-color:var(--area)!important;color:#fff!important}
+.mt-rod{margin-top:14px}
+.ficha.ficha-so-cartao{display:block!important;max-width:820px;margin:0 auto;background:#fff;color:#17201C;border:1px solid var(--linha);border-radius:4px;padding:28px 34px;color-scheme:light}
+.ficha-so-cartao .cartao{display:block!important;font-size:.875rem;line-height:1.4}
+@media print{.ficha.ficha-so-cartao{border:0;padding:0;max-width:none}}
+/* faixa "Para entregar ao paciente" */
+.entrega{margin:20px 0 8px;padding:14px 16px 16px;border:1px solid var(--linha);border-radius:10px;background:var(--papel)}
+.ficha .entrega{background:var(--papel);max-width:none}
+.entrega-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;margin-bottom:10px}
+.entrega-h h2{margin:0!important;font:600 1rem/1.3 var(--fonte-texto)!important;color:var(--tinta)!important;border:0!important;padding:0!important}
+.entrega-h a{font-size:.875rem;color:var(--area-texto)}
+.entrega-l{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.entrega-i{display:flex;align-items:flex-start;gap:10px;padding:8px;border-radius:8px;text-decoration:none;color:var(--tinta);background:var(--folha);border:1px solid var(--linha)}
+.entrega-i:hover{border-color:var(--area-35)}
+.mt-mini-s{width:52px;flex:none;border-radius:3px}
+.mt-mini-s .mt-mini-ph{display:none}
+.entrega-tx{display:flex;flex-direction:column;gap:2px;min-width:0}
+.entrega-tx b{font-weight:600;font-size:.875rem;line-height:1.3}
+.entrega-tx small{font-size:.78125rem;color:var(--grafite)}
+main:has(>.ctoc)>.entrega{margin-top:0}
+@media (max-width:760px){.entrega-l{grid-template-columns:1fr}.entrega-i{padding:6px 8px}.mt-mini-s{width:40px}}
+.area-espera{padding:40px 0;color:var(--grafite)}
+.area-erro h1{font:600 1.25rem/1.3 var(--fonte-texto)!important;margin:0 0 8px!important}
+
+/* =====================================================================
+   CELULAR: dose na primeira tela, ações compactas
+   ===================================================================== */
+.ic-cel,.rot-cel{display:none}
+@media (max-width:700px){
+  .ic-cel,.rot-cel{display:inline-flex}
+  .rot-pc{display:none}
+  .fhead2{padding:12px 0 10px!important;gap:10px!important}
+  .fhead2 h1{font-size:1.75rem!important;margin:4px 0 0!important}
+  .fhead2 .brands{font-size:.9375rem}
+  .fh-tags{gap:4px 10px;margin-top:8px}
+  .fhead2 .factions{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}
+  .fh-ps .factions{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .fhead2 .factions>.btn,.fhead2 .fa-imp>.btn{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:100%;min-height:54px;padding:6px 2px!important;font-size:.75rem!important;line-height:1.15;text-align:center}
+  .fhead2 .factions .btn svg{width:18px;height:18px;margin:0!important}
+  .fhead2 .ic-cel svg{width:18px;height:18px}
+  .fa-imp .menu-imp{left:auto;right:0}
+  .fhead2 .fh-pill{align-self:start}
+  .fhead2 .fh-quadro{min-height:0;padding:6px}
+  .dose-card{padding-top:6px}
+  .fsec-d h2{margin-top:6px!important}
+}
+/* cabeçalho da folha de psicoterapia: etiquetas em texto, não pílulas */
+.ps-mt-h .tags{display:flex;flex-wrap:wrap;gap:2px 0}
+.ps-mt-h .tags .badge{background:none!important;border:0!important;padding:0!important;border-radius:0!important;color:var(--grafite)!important;font-weight:500;font-size:.875rem}
+.ps-mt-h .tags .badge+.badge::before{content:"·";margin:0 8px;color:var(--cinza)}
+/* modo escuro: botão principal com texto escuro sobre a cor clara da área; a folha impressa mantém as cores do papel */
+:root[data-theme="dark"] .btn.pri,:root[data-theme="dark"] .mt-acoes .btn.pri{color:var(--papel)!important}
+:root[data-theme="dark"] .pe-folha{--pa:#A23B69}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.pri,:root:not([data-theme="light"]) .mt-acoes .btn.pri{color:var(--papel)!important}:root:not([data-theme="light"]) .pe-folha{--pa:#A23B69}}

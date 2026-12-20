@@ -4,7 +4,7 @@ const AREA_DE={inicio:'inicio',lista:'farmacos',ficha:'farmacos',classe:'farmaco
   equivalencias:'equivalencias',trocas:'trocas',escalas:'escalas',psicoeducacao:'psicoeducacao',psico:'psicoeducacao',favoritos:'favoritos',sobre:'sobre',referencias:'referencias'};
 function temaArea(r){
   let a=AREA_DE[r.v]||'inicio';
-  if(r.v==='material') a=(typeof IVid!=='undefined'&&IVid[String(r.arg||'').split('--')[0]])?'intervencoes':'psicoterapias';
+  if(r.v==='material') a='psicoeducacao';
   document.documentElement.dataset.area=a;
   navFerEstado(r); navFer(false);
 }

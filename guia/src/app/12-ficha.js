@@ -69,8 +69,8 @@ function reguaSVG(R,cel){
   const rotulos=(lst,yy)=>{ // evita sobreposição: alterna em duas linhas
     lst.sort((p,q)=>p.x-q.x); let ult=-999, lin=0; return lst.map(o=>{ const w=o.s.length*6.4; const x=Math.min(Math.max(o.x,L+w/2),W-Rm-w/2+20); lin=(x-w/2<ult+6)?1-lin:0; if(lin===0) ult=x+w/2; else ult=Math.max(ult,x+w/2); return txt(x,yy-(lin?0:13),o.s,'rg-r'); }).join(''); };
   // trilha adultos
-  const yA=cel?y+30:y+30;
-  if(cel) t.push(txt(L,yA-30,'Adultos','rg-t','start')); else t.push(txt(16,yA+4,'Adultos','rg-t','start'));
+  const yA=cel?y+44:y+30;
+  if(cel) t.push(txt(L,yA-44,'Adultos','rg-t','start')); else t.push(txt(16,yA+4,'Adultos','rg-t','start'));
   t.push(rotulos([{x:X(R.ini),s:'início'},{x:(X(R.a)+X(R.b))/2,s:'faixa habitual'},{x:X(R.max),s:'máxima'}],yA-12));
   t.push(`<line x1="${L}" x2="${L+iw}" y1="${yA}" y2="${yA}" class="rg-l"/>`);
   t.push(`<rect x="${X(R.a).toFixed(1)}" y="${yA-7}" width="${Math.max(3,X(R.b)-X(R.a)).toFixed(1)}" height="14" rx="3" class="rg-f"/>`);
@@ -79,12 +79,12 @@ function reguaSVG(R,cel){
   t.push(`<circle cx="${X(R.ini).toFixed(1)}" cy="${yA}" r="6.5" class="rg-i"/>`);
   let yB=yA+(R.alts.length?40:28);
   if(R.teto){ const t0=Math.min(R.ini,...R.alts.map(o=>o.dose));
-    yB+=cel?22:6;
-    if(cel) t.push(txt(L,yB-18,'Grupos de risco','rg-t','start')); else t.push(txt(16,yB+4,'Grupos de risco','rg-t','start'));
+    yB+=cel?36:6;
+    if(cel) t.push(txt(L,yB-32,'Grupos de risco','rg-t','start')); else t.push(txt(16,yB+4,'Grupos de risco','rg-t','start'));
     t.push(`<line x1="${L}" x2="${L+iw}" y1="${yB}" y2="${yB}" class="rg-l"/>`);
     t.push(`<rect x="${X(t0).toFixed(1)}" y="${yB-5}" width="${Math.max(3,X(R.teto.dose)-X(t0)).toFixed(1)}" height="10" rx="3" class="rg-tt"/>`);
     t.push(`<line x1="${X(R.teto.dose).toFixed(1)}" x2="${X(R.teto.dose).toFixed(1)}" y1="${yB-10}" y2="${yB+10}" class="rg-ttm"/>`);
-    t.push(txt(Math.min(X(R.teto.dose),W-Rm-30),yB-14,'teto de '+fmtNum(R.teto.dose),'rg-r'));
+    t.push(txt(Math.max(L+34,Math.min(X(R.teto.dose),W-Rm-30)),yB-13,'teto de '+fmtNum(R.teto.dose),'rg-r'));
     yB+=28; }
   // eixo
   const yE=yB+2; t.push(`<line x1="${L}" x2="${L+iw}" y1="${yE}" y2="${yE}" class="rg-e"/>`);
@@ -173,8 +173,8 @@ function renderFicha(f){
         ${com?`<div class="nota-amb"><b>${f.comercializacao==='nao_comercializado'?'Não comercializado no Brasil.':'Disponibilidade restrita no Brasil.'}</b> ${md(f.nota_comercializacao||'')}</div>`:''}
         <div class="factions noprint">
           <button class="btn ${fav?'on':''}" id="b-fav" aria-pressed="${fav}">${fav?I.star:I.staro}<span>${fav?'Favorito':'Favoritar'}</span></button>
-          <button class="btn ${inCmp?'on':''}" id="b-cmp" aria-pressed="${inCmp}">${inCmp?'Na comparação':'Comparar'}</button>
-          <button class="btn ${inItx?'on':''}" id="b-itx" aria-pressed="${inItx}">${I.alert}<span>${inItx?'No verificador':'Verificar interações'}</span></button>
+          <button class="btn ${inCmp?'on':''}" id="b-cmp" aria-pressed="${inCmp}"><span class="ic-cel">${I.cols}</span><span>${inCmp?'Na comparação':'Comparar'}</span></button>
+          <button class="btn ${inItx?'on':''}" id="b-itx" aria-pressed="${inItx}">${I.alert}<span class="rot-pc">${inItx?'No verificador':'Verificar interações'}</span><span class="rot-cel">${inItx?'No verificador':'Interações'}</span></button>
           <div class="fa-imp"><button class="btn" id="b-imp" aria-haspopup="true" aria-expanded="false" aria-controls="m-imp">${I.pdf}<span>Imprimir</span></button>
             <div class="menu-imp" id="m-imp" role="menu" hidden><button type="button" role="menuitem" id="b-card">Cartão de 1 página<small>Dose, resumo, efeitos e interações graves</small></button><button type="button" role="menuitem" id="b-pdf">PDF completo<small>A ficha inteira, com as figuras</small></button></div></div>
         </div>
@@ -184,6 +184,7 @@ function renderFicha(f){
     </header>
     ${doseCard(f)}
     ${resumoClinico(f)}
+    ${entregaFicha(f)}
     ${sec('identificacao',1,'Identificação e apresentações',
       kv([['Nome genérico',f.nome],['Nomes comerciais',arr(f.nomes_comerciais).join(', ')],['Classe',clsName(f.classe)+(f.subclasse?' · '+f.subclasse:'')],['Receita',f.receita_nota||f.receita],['SUS',f.sus]])+
       `<h3>Apresentações no Brasil</h3><div class="pres">${arr(f.apresentacoes).map(ap=>`<div class="pcard">${ap.aparencia&&arr(ap.aparencia.por_dose).length?`<div class="pdoses">${ap.aparencia.por_dose.map(x=>`<figure>${pillSVG({aparencia:{formato:x.formato||ap.aparencia.formato,cor:x.cor,cor2:x.cor2,sulco:x.sulco,gravacao:x.gravacao}})}<figcaption>${esc(x.dose)}</figcaption></figure>`).join('')}</div>`:pillSVG(ap)}<div class="pf">${esc(ap.forma)}</div><div class="pd">${arr(ap.doses).map(d=>`<span>${esc(d)}</span>`).join('')}</div>${ap.aparencia&&ap.aparencia.descricao?`<div class="pn">${md(ap.aparencia.descricao)}</div>`:''}${ap.aparencia&&ap.aparencia.fonte?`<div class="pn pn-fonte">Fonte: ${esc(ap.aparencia.fonte)}</div>`:''}${ap.aparencia&&ap.aparencia.cor?'':'<div class="pn pn-gen">Cor não padronizada: o desenho mostra só a forma farmacêutica.</div>'}</div>`).join('')}</div>

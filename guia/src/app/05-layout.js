@@ -83,9 +83,11 @@ function counters(){ document.querySelectorAll('.ncmp').forEach(e=>{ e.textConte
 function route(){ const h=decodeURIComponent(location.hash.slice(1).split('?')[0]); if(!h) return {v:'inicio'}; const i=h.indexOf('-'); return i<0?{v:h}:{v:h.slice(0,i),arg:h.slice(i+1)}; }
 function render(){
   const r=route(); const M=document.getElementById('main'); temaArea(r); escSair(r);
-  document.querySelectorAll('#nav a, #tabbar [data-k]').forEach(a=>{ const k=a.dataset.k; const on = k===r.v || (r.v==='condicao'&&k==='condicoes') || (r.v==='psico'&&k==='psicoeducacao') || (r.v==='ficha'&&k==='lista') || (r.v==='classe'&&k==='lista') || (r.v==='psicoterapia'&&k==='psicoterapias') || (r.v==='material'&&k===(IVid[String(r.arg||'').split('--')[0]]?'intervencoes':'psicoterapias')) || (r.v==='intervencao'&&k==='intervencoes') || (k==='ter'&&['psicoterapias','psicoterapia','material','intervencoes','intervencao'].includes(r.v)) || (k==='ferr'&&['interacoes','comparar','equivalencias','trocas','escalas'].includes(r.v)) || (k==='mais'&&['condicoes','condicao','psicoeducacao','psico','favoritos','sobre','referencias'].includes(r.v)); if(on) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
+  document.querySelectorAll('#nav a, #tabbar [data-k]').forEach(a=>{ const k=a.dataset.k; const on = k===r.v || (r.v==='condicao'&&k==='condicoes') || (r.v==='psico'&&k==='psicoeducacao') || (r.v==='ficha'&&k==='lista') || (r.v==='classe'&&k==='lista') || (r.v==='psicoterapia'&&k==='psicoterapias') || (r.v==='material'&&k==='psicoeducacao') || (r.v==='intervencao'&&k==='intervencoes') || (k==='ter'&&['psicoterapias','psicoterapia','intervencoes','intervencao'].includes(r.v)) || (k==='ferr'&&['interacoes','comparar','equivalencias','trocas','escalas'].includes(r.v)) || (k==='mais'&&['condicoes','condicao','psicoeducacao','psico','material','favoritos','sobre','referencias'].includes(r.v)); if(on) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
   counters();
   M.onclick=null;
+  const falta=areasDaRota(r).filter(a=>!areaPronta(a));
+  if(falta.length){ areaEspera(M,falta,render); window.scrollTo(0,0); return; }
   if(r.v==='ficha'&&byId[r.arg]) renderFicha(byId[r.arg]);
   else if(r.v==='lista') renderLista();
   else if(r.v==='classe'){ const okc=D.classes.some(c=>c.id===r.arg); S.filtros.classe=okc?r.arg:''; if(!okc) toast('Classe não encontrada. Mostrando todos os fármacos.'); S.q=''; document.getElementById('q').value=''; location.replace('#lista'); return; }
@@ -107,6 +109,7 @@ function render(){
   else if(r.v==='intervencoes') renderIntervencoes(r.arg);
   else if(r.v==='intervencao') renderIntervencao(r.arg);
   else renderInicio();
+  if(typeof matMinis==='function') matMinis(M);
   if(r.v!=='lista'&&!(r.v==='escalas'&&escFrame())) window.scrollTo(0,0);
   if(r.v==='psico'||r.v==='psicoeducacao'||r.v==='escalas'||r.v==='psicoterapias'||r.v==='psicoterapia'||r.v==='material'||r.v==='intervencoes'||r.v==='intervencao'||r.v==='referencias') return;
   document.title = r.v==='ficha'&&byId[r.arg] ? byId[r.arg].nome+' · Guia de Psicofármacos' : 'Guia de Psicofármacos';

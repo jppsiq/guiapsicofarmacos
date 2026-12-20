@@ -7,8 +7,9 @@ Site publicado: https://guiapsicofarmacos.vercel.app (o Vercel serve a pasta `di
 No terminal, dentro da pasta `guia`: `node build.mjs` (Node.js 18 ou superior). Use `node build.mjs -v` para ver também os avisos.
 O build valida os dados e gera:
 
-- `dist/web/`: o site publicado (`index.html`, `escalas.html`, `sw.js`, `manifest.webmanifest`, `fontes/`, `icones/`). É esta pasta que vai para o ar; depois do build, faça commit e push na branch principal.
-- `dist/guia-psicofarmacos.html`: o guia inteiro em um só arquivo, que abre sem internet (as escalas e as fontes vêm do site).
+- `dist/web/`: o site publicado (`index.html`, `escalas.html`, `sw.js`, `manifest.webmanifest`, `dados/`, `fontes/`, `icones/`). É esta pasta que vai para o ar; depois do build, faça commit e push na branch principal.
+  - `dados/<área>.<código>.json`: o detalhe de cada área (notas do Stahl, condições, psicoeducação, psicoterapias, intervenções e suas figuras), separado da página para ela abrir rápido. O código muda quando o conteúdo muda. A página traz o essencial (fármacos, nomes, índices da busca) e baixa cada área na primeira vez que ela é aberta; o service worker guarda tudo para uso sem internet. Quais campos ficam na página e quais vão para a área está no `build.mjs` (listas `PSI_LEVE`, `IV_LEVE`, `PE_LEVE`, `COND_LEVE`, `MAT_LEVE`); se um campo novo for usado numa lista, no início ou na busca, ele precisa entrar nessas listas. `ferramentas/compara_areas.py` mostra se alguma página ficou diferente.
+- `dist/guia-psicofarmacos.html`: o guia inteiro em um só arquivo, com todos os dados embutidos, que abre sem internet (as escalas e as fontes vêm do site).
 - `dist/artifact.html`: a mesma página sem o esqueleto `<html>`.
 
 A variável de ambiente `GUIA_VERSAO` fixa o nome do cache do service worker; sem ela, o nome leva a data e a hora do build, o que obriga os aparelhos a baixar a versão nova.
@@ -22,7 +23,8 @@ A variável de ambiente `GUIA_VERSAO` fixa o nome do cache do service worker; se
   - `src/app/*.js`: aplicação, concatenada em ordem numérica dentro de um mesmo escopo (os arquivos sozinhos não são JavaScript completo; o primeiro abre e o último fecha a função principal). Um arquivo por módulo: núcleo, ilustrações, motor de interações, busca, layout, início, lista, condições, psicoeducação, escalas, Stahl, ficha, ferramentas, PDF, materiais, psicoterapias, intervenções e assim por diante.
   - `src/pagina/`: molde do `index.html` (`index.molde.html`, com marcadores `{{...}}`), manifesto e os scripts pequenos da página.
   - `src/escalas/`: a aplicação de escalas (Psicometria Clínica) já compilada, em `escalas-compilado.html`. Os dois estilos que adaptam as escalas ao guia ficam editáveis em `guia-ajuste.css` e `guia-tema.css`. O código-fonte das escalas é de outro projeto.
-  - `src/fontes/` e `src/icones/`: arquivos copiados para `dist/web`.
+  - `src/fontes/`: IBM Plex Sans (texto) e IBM Plex Serif (títulos), em woff2, dos pacotes @fontsource (licença em `LICENCA-IBM-Plex.txt`). `fontes.css` traz as faixas de caracteres; o build embute esse CSS na página e pré-carrega as três fontes mais usadas.
+  - `src/icones/`: ícones, copiados para `dist/web`.
 - `dados/`: todo o conteúdo clínico, em JSON.
   - `farmacos/*.json`: uma lista de fichas por arquivo (antidepressivos, antipsicóticos etc.).
   - `classes.json`: classes, cores, diagramas de sinapse e notas que valem para toda a classe.
@@ -34,7 +36,7 @@ A variável de ambiente `GUIA_VERSAO` fixa o nome do cache do service worker; se
   - `motor/farmacocinetica.json`: vias de eliminação de cada psicofármaco com o peso de cada via (principal, parcial, menor), inibição e indução (forte, moderada, fraca) de CYP, UGT e P-gp, eliminação renal e vias com metabólito ativo. É a base das regras farmacocinéticas do verificador.
   - `motor/farmacodinamica.json`: ajustes do perfil (0 a 3) e marcadores extras usados pelas regras farmacodinâmicas.
   - `stahl/*.json`: camada do guia de prescrição (Stahl's Prescriber's Guide, 6.ª ed., 2017), um objeto por id com sintomas-alvo, resposta ao tratamento, potencialização, exames, dicas de dose, mecanismo e manejo dos efeitos adversos, populações especiais, suspensão e troca, vantagens, desvantagens e pérolas. Aparece nas fichas com a etiqueta "Stahl". Texto parafraseado e condensado; onde o critério é só dos EUA, isso está indicado.
-  - `psicoeducacao/*.json`: fichas de psicoeducação para pacientes e famílias, por condição (`{ "Condição": [ { id, titulo, subtitulo, publico, figura, blocos, ajuda, fonte } ] }`). Tipos de bloco: texto, lista, passos, checklist, fazer (faça e evite), semaforo, mitos, tabela (com `linhas_vazias` para diários), destaque, anotar. Figuras disponíveis: janela-sono, ciclo-ansiedade, ciclo-toc, ciclo-compulsao, ciclo-panico, humor-bipolar, curva-remedio, onda-fissura, escada-exposicao, respiracao, reducao-gradual, semaforo, rotina-dia. Aparecem na página de cada condição e em Psicoeducação; imprimem em A4 pelo arquivo offline.
+  - `psicoeducacao/*.json`: fichas de psicoeducação para pacientes e famílias, por condição (`{ "Condição": [ { id, titulo, subtitulo, publico, figura, blocos, ajuda, fonte } ] }`). Cada ficha tem `tipo` (guia explicativo, diário ou registro, plano, checklist, cartão de bolso, exercício ou roteiro de sessão), usado no filtro da biblioteca. Tipos de bloco: texto, lista, passos, checklist, fazer (faça e evite), semaforo, mitos, tabela (com `linhas_vazias` para diários), destaque, anotar. Figuras disponíveis: janela-sono, ciclo-ansiedade, ciclo-toc, ciclo-compulsao, ciclo-panico, humor-bipolar, curva-remedio, onda-fissura, escada-exposicao, respiracao, reducao-gradual, semaforo, rotina-dia. Aparecem na página de cada condição e na biblioteca Psicoeducação e materiais; cada uma tem endereço próprio (`#material-psico-<condição>--<id>`) e imprime em A4.
   - `complementos/*.json`: camada clínica mesclada às fichas no build (resumo, quando escolher, quando evitar, comparações, pérolas e erros extras, marcadores e textos de risco de interação).
   - `meta.json`: texto da página Sobre e data de revisão.
   - `psicoterapias/`: aba Psicoterapias. `_indice.json` (famílias, formatos, SUS, tipos de combinação, filtros e ordem), `_decisao.json` ("Qual indicar?") e `modulos/NN-id.json`, um arquivo por abordagem (o número define a ordem).
@@ -52,7 +54,7 @@ A variável de ambiente `GUIA_VERSAO` fixa o nome do cache do service worker; se
 
 ## Ferramentas de checagem
 
-Em `ferramentas/` (Python 3 com Playwright e Chrome): `checa.py URL` confere as contagens e os testes de busca; `checa_extra.py URL PASTA` confere teclado, impressão e modo sem internet; `shots.py URL PASTA` tira as capturas das telas principais, no claro e no escuro. `checa_filtros.py URL` testa os filtros em menus (endereço, contagem, chips, teclado, folha no celular); `contraste_pagina.py URL rotas` mede o contraste real dos textos no claro e no escuro; `transbordo.py URL rotas` procura, no celular, página mais larga que a tela, caixa alta e animação; `escuros.py URL rotas` procura blocos escuros que sobraram no tema claro.
+Em `ferramentas/` (Python 3 com Playwright e Chrome): `checa.py URL` confere as contagens e os testes de busca; `checa_extra.py URL PASTA` confere teclado, impressão e modo sem internet; `shots.py URL PASTA` tira as capturas das telas principais, no claro e no escuro. `checa_filtros.py URL` testa os filtros em menus (endereço, contagem, chips, teclado, folha no celular); `contraste_pagina.py URL rotas` mede o contraste real dos textos no claro e no escuro; `transbordo.py URL rotas` procura, no celular, página mais larga que a tela, caixa alta e animação; `escuros.py URL rotas` procura blocos escuros que sobraram no tema claro. `checa_biblioteca.py URL` testa a biblioteca de materiais; `compara_areas.py URL_ARQUIVO_UNICO URL_SITE` compara o texto das páginas entre o arquivo único e o site com dados por área; `velocidade.py URL [lento|rapido] rotas` mede o tempo até a primeira tela útil num celular simulado em 4G; `node/servidor-br.mjs PASTA PORTA` serve `dist/web` com compressão, como o Vercel, para essas medições.
 
 ## Componentes da interface (fase 2)
 
@@ -62,6 +64,14 @@ Em `ferramentas/` (Python 3 com Playwright e Chrome): `checa.py URL` confere as 
 - `src/app/06-inicio.js`: página inicial (busca grande, Continuar, Favoritos, ferramentas, classes, temas e pérola).
 - Estilos: `83-cabecalhos.css`, `84-ficha.css`, `85-listas.css`.
 - Campos novos nos dados: `teto_risco` (fármacos), `resumo_curto` (psicoterapias e intervenções). Ver `relatorios/campos-novos.md`.
+
+## Biblioteca de materiais e celular (fase 3)
+
+- `src/app/41-materiais.js`: a biblioteca Psicoeducação e materiais (fichas de psicoeducação, folhas de psicoterapia e de intervenção, instrumentos só indicados e o cartão de cada fármaco), com miniaturas que são a própria folha reduzida, filtros (Para quem, Tipo, Condição, Origem), a página de cada material (`#material-<id>`, com Imprimir e Copiar link) e a faixa "Para entregar ao paciente" (condição, ficha, psicoterapia e intervenção).
+  - Endereços: `#material-psico-<condição>--<id>` (psicoeducação), `#material-<abordagem>--<id>` (psicoterapia ou intervenção), `#material-farmaco-<id>` (cartão de 1 página do fármaco). O antigo `#psico-...` leva ao novo.
+  - Campo `tipo` nos materiais de psicoterapia e intervenção (`materiais[].tipo`) e nas fichas de psicoeducação; ver `relatorios/campos-novos.md`.
+- `src/app/03-areas.js`: carrega o detalhe de cada área quando a página precisa (`areasDaRota`), mostra "Carregando" ou uma mensagem com "Tentar de novo" sem internet, e baixa as outras áreas em segundo plano.
+- `src/estilos/86-materiais.css`: biblioteca, página do material, faixa de entrega e o celular (ações da ficha em uma linha, dose na primeira tela).
 
 ## Valores permitidos
 

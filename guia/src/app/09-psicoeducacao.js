@@ -287,6 +287,7 @@ function renderPsico(arg){
   const M=document.getElementById('main'); const [slug,id]=String(arg||'').split('--'); const g=COND_SLUG[slug];
   const s=g&&arr(PE[g]).find(x=>x.id===id);
   if(!s){ renderPsicoLista(); return; }
+  location.replace('#material-psico-'+slug+'--'+id); return;
   const outras=arr(PE[g]).filter(x=>x!==s);
   M.innerHTML=`<div class="pe-barra noprint"><a href="#condicao-${slug}">← ${esc(g)}</a><span class="pe-acoes"><button class="btn" id="pe-print">Imprimir ou salvar PDF</button></span></div>
     <div class="pe-papel">${peFolha(g,s)}</div>
@@ -294,29 +295,6 @@ function renderPsico(arg){
   document.getElementById('pe-print').onclick=imprimirPE;
   document.title=s.titulo+' · Psicoeducação';
 }
-function peCard(g,s){ return `<a class="pe-card" href="#psico-${slugCond(g)}--${s.id}"><span class="pe-card-p">${esc(s.publico||'Paciente e família')}</span><b>${esc(s.titulo)}</b>${s.subtitulo?`<span>${esc(s.subtitulo)}</span>`:''}</a>`; }
+function peCard(g,s){ return `<a class="pe-card" href="#material-psico-${slugCond(g)}--${s.id}"><span class="pe-card-p">${esc(s.publico||'Paciente e família')}</span><b>${esc(s.titulo)}</b>${s.subtitulo?`<span>${esc(s.subtitulo)}</span>`:''}</a>`; }
 function peSecao(g){ const l=arr(PE[g]); if(!l.length) return ''; return `<div class="pe-cards">${l.map(s=>peCard(g,s)).join('')}</div><p class="small muted">Fichas em linguagem simples para entregar ao paciente e à família. Abra a ficha e use “Imprimir ou salvar PDF” (no arquivo offline).</p>`; }
-function renderPsicoLista(){
-  const M=document.getElementById('main'); const gs=Object.keys(PE).filter(g=>arr(PE[g]).length).sort((a,b)=>a.localeCompare(b,'pt'));
-  const pubs=['Paciente e família','Paciente','Família'].filter(p=>gs.some(g=>arr(PE[g]).some(s=>(s.publico||'Paciente e família')===p)));
-  let q='', pub='';
-  M.innerHTML=`<div class="page-h"><h1>Psicoeducação</h1><p>${PE_N} fichas para pacientes e famílias, por condição, prontas para imprimir.</p></div>
-  <div class="pe-filtros noprint">
-    <div class="cfiltro"><input id="pe-q" type="search" placeholder="Buscar ficha ou condição (ex.: sono, lítio, família)" aria-label="Buscar fichas de psicoeducação" autocomplete="off"></div>
-    <div class="fbar" role="group" aria-label="Filtrar por público"><span class="small muted">Público:</span><button type="button" class="fchip on" data-pub="">Todos</button>${pubs.map(p=>`<button type="button" class="fchip" data-pub="${esc(p)}">${esc(p)}</button>`).join('')}</div>
-    <div class="fbar"><span class="small muted" id="pe-n" aria-live="polite"></span><button type="button" class="fchip limpa" id="pe-abre">Expandir tudo</button><button type="button" class="fchip limpa" id="pe-fecha">Recolher tudo</button></div>
-  </div><div id="pe-out"></div>`;
-  const out=document.getElementById('pe-out');
-  const pintar=()=>{ const nq=norm(q).trim(); let tot=0;
-    const h=gs.map(g=>{ const l=arr(PE[g]).filter(s=>(!pub||(s.publico||'Paciente e família')===pub)&&(!nq||norm(g+' '+s.titulo+' '+(s.subtitulo||'')).includes(nq))); if(!l.length) return ''; tot+=l.length;
-      return `<details class="pe-g" ${(nq||pub)?'open':''}><summary><span class="pe-gn">${esc(g)}</span><span class="small muted">${l.length} ${l.length===1?'ficha':'fichas'}</span></summary><div class="pe-cards">${l.map(s=>peCard(g,s)).join('')}</div><p class="small" style="margin:2px 0 10px"><a href="#condicao-${slugCond(g)}">Ver a condição: ${esc(g)}</a></p></details>`; }).join('');
-    out.innerHTML=h||'<div class="panel empty">Nenhuma ficha encontrada. Tente outro termo ou limpe o filtro de público.</div>';
-    document.getElementById('pe-n').textContent=`${tot} ${tot===1?'ficha':'fichas'}`; };
-  pintar();
-  document.getElementById('pe-q').addEventListener('input',e=>{ q=e.target.value; pintar(); });
-  M.querySelectorAll('[data-pub]').forEach(b=>b.onclick=()=>{ pub=b.dataset.pub; M.querySelectorAll('[data-pub]').forEach(x=>x.classList.toggle('on',x===b)); pintar(); });
-  document.getElementById('pe-abre').onclick=()=>out.querySelectorAll('details').forEach(d=>d.open=true);
-  document.getElementById('pe-fecha').onclick=()=>out.querySelectorAll('details').forEach(d=>d.open=false);
-  document.title='Psicoeducação · Guia de Psicofármacos';
-}
 

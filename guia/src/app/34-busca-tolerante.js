@@ -59,7 +59,7 @@ const BQ=(()=>{
     doc('iv',m.nome,arr(m.siglas).join(', ')||'Intervenção','#intervencao-'+m.id,[m.nome+' '+arr(m.siglas).join(' '),arr(m.sinonimos).join(' '),arr(m.indicacoes).map(i=>i.condicao).join(' · '),'']);
     arr(m.materiais).forEach(x=>doc('mat',x.titulo||x.nome,(PS_PUB[x.publico]||'')+' · '+(m.nome_curto||m.nome),'#material-'+m.id+'--'+x.id,[x.titulo||x.nome||'',x.subtitulo||'','',''],{imprime:true})); });
   Object.entries(typeof ESC_NOMES!=='undefined'?ESC_NOMES:{}).forEach(([id,n])=>{ addSig(n); doc('esc',n,'Escala','#escalas-'+id,[n+' '+id,'','','']); });
-  Object.entries(typeof PE!=='undefined'?PE:{}).forEach(([g,l])=>arr(l).forEach(s=>doc('pe',s.titulo,(s.publico||'Paciente e família')+' · '+g,'#psico-'+slugCond(g)+'--'+s.id,[s.titulo,s.subtitulo||'',g,''],{imprime:true})));
+  Object.entries(typeof PE!=='undefined'?PE:{}).forEach(([g,l])=>arr(l).forEach(s=>doc('pe',s.titulo,(s.publico||'Paciente e família')+' · '+g,'#material-psico-'+slugCond(g)+'--'+s.id,[s.titulo,s.subtitulo||'',g,''],{imprime:true})));
   arr(B.ferramentas).forEach(x=>{ arr(x.palavras).forEach(addSig); doc('fer',x.t,x.d,x.href,[x.t,arr(x.palavras).join(' · '),'','']); });
   (typeof CLIN!=='undefined'?CLIN:[]).forEach(c=>doc('cli',c.nome,c.grupo||'Fármaco clínico','',[c.nome,arr(c.sinonimos).join(' '),'',''],{cid:c.id}));
   ['qt','qtc','toc','tag','tept','ect','emt','tcc','dbt','tdah','tpb','tea','snm','imao','isrs','irsn'].forEach(s=>SIGLAS.add(s));
