@@ -1,0 +1,261 @@
+{
+ "familias": [
+  {
+   "id": "cognitivo-comportamental",
+   "nome": "Cognitivo-comportamentais"
+  },
+  {
+   "id": "terceira-onda",
+   "nome": "Terceira onda e integrativas"
+  },
+  {
+   "id": "psicodinamica-relacional",
+   "nome": "Psicodinâmicas e relacionais"
+  },
+  {
+   "id": "trauma",
+   "nome": "Focadas no trauma"
+  },
+  {
+   "id": "substancias-motivacao",
+   "nome": "Substâncias e motivação"
+  },
+  {
+   "id": "reabilitacao",
+   "nome": "Reabilitação e habilidades"
+  }
+ ],
+ "formatos": [
+  {
+   "id": "individual",
+   "nome": "Individual"
+  },
+  {
+   "id": "grupo",
+   "nome": "Grupo"
+  },
+  {
+   "id": "familia",
+   "nome": "Família"
+  },
+  {
+   "id": "digital",
+   "nome": "Digital ou online guiado"
+  }
+ ],
+ "sus": {
+  "amplo": "Disponível na maior parte da rede pública",
+  "parcial": "Disponível em parte dos serviços públicos",
+  "raro": "Pouco disponível no SUS; mais comum em serviços universitários e na rede privada"
+ },
+ "tipos_combinacao": {
+  "sinergia": "Combinar desde o início",
+  "sequencial": "Sequência ou fase",
+  "retirada": "Apoia a retirada do fármaco",
+  "potencializacao": "Potencializa o fármaco",
+  "cuidado": "Cuidado ou interação"
+ },
+ "condicoes_extras": {
+  "Transtornos de personalidade": {
+   "area": "Personalidade"
+  },
+  "Autolesão": {
+   "area": "Emergência"
+  },
+  "Transtorno do espectro autista": {
+   "area": "Neurodesenvolvimento"
+  },
+  "Comportamento disruptivo na infância": {
+   "area": "Neurodesenvolvimento"
+  },
+  "Conflito conjugal": {
+   "area": "Relacionamentos"
+  },
+  "Conflito familiar": {
+   "area": "Relacionamentos"
+  },
+  "Luto prolongado": {
+   "area": "Humor"
+  },
+  "Estresse crônico e esgotamento": {
+   "area": "Ansiedade"
+  },
+  "Transtorno de sintomas somáticos": {
+   "area": "Ansiedade"
+  },
+  "Cuidadores de pacientes com doença mental": {
+   "area": "Relacionamentos"
+  }
+ },
+ "filtros_indicacao": [
+  {
+   "id": "depressao",
+   "nome": "Depressão",
+   "condicoes": [
+    "Depressão",
+    "Depressão resistente",
+    "Depressão psicótica",
+    "Depressão pós-parto",
+    "TDPM",
+    "Luto prolongado"
+   ]
+  },
+  {
+   "id": "bipolar",
+   "nome": "Transtorno bipolar",
+   "condicoes": [
+    "Depressão bipolar",
+    "Mania",
+    "Manutenção bipolar"
+   ]
+  },
+  {
+   "id": "ansiedade",
+   "nome": "Ansiedade e pânico",
+   "condicoes": [
+    "TAG",
+    "Transtorno de pânico",
+    "Fobia social",
+    "Transtornos de ansiedade",
+    "Ansiedade de desempenho",
+    "Estresse crônico e esgotamento",
+    "Transtorno de sintomas somáticos"
+   ]
+  },
+  {
+   "id": "toc",
+   "nome": "TOC",
+   "condicoes": [
+    "TOC",
+    "Espectro obsessivo"
+   ]
+  },
+  {
+   "id": "tept",
+   "nome": "TEPT e trauma",
+   "condicoes": [
+    "TEPT"
+   ]
+  },
+  {
+   "id": "personalidade",
+   "nome": "Transtornos de personalidade",
+   "condicoes": [
+    "TPB (borderline)",
+    "Transtornos de personalidade",
+    "Impulsividade e agressividade"
+   ]
+  },
+  {
+   "id": "insonia",
+   "nome": "Insônia",
+   "condicoes": [
+    "Insônia"
+   ]
+  },
+  {
+   "id": "alimentar",
+   "nome": "Transtornos alimentares",
+   "condicoes": [
+    "Anorexia nervosa",
+    "Bulimia nervosa",
+    "Compulsão alimentar"
+   ]
+  },
+  {
+   "id": "substancias",
+   "nome": "Dependência química",
+   "condicoes": [
+    "Alcoolismo",
+    "Tabagismo",
+    "Cannabis",
+    "Cocaína e estimulantes",
+    "Dependência de opioides",
+    "Dependência de benzodiazepínicos",
+    "Jogo patológico",
+    "Abstinência alcoólica"
+   ]
+  },
+  {
+   "id": "psicoses",
+   "nome": "Psicoses",
+   "condicoes": [
+    "Esquizofrenia",
+    "Esquizofrenia resistente",
+    "Sintomas negativos",
+    "Transtorno esquizoafetivo"
+   ]
+  },
+  {
+   "id": "neurodesenvolvimento",
+   "nome": "Neurodesenvolvimento",
+   "condicoes": [
+    "TDAH",
+    "Irritabilidade no TEA",
+    "Tiques e Tourette",
+    "Transtorno do espectro autista",
+    "Comportamento disruptivo na infância"
+   ]
+  },
+  {
+   "id": "suicidio",
+   "nome": "Suicídio e autolesão",
+   "condicoes": [
+    "Suicídio",
+    "Autolesão"
+   ]
+  },
+  {
+   "id": "relacionamentos",
+   "nome": "Casal, família e cuidadores",
+   "condicoes": [
+    "Conflito conjugal",
+    "Conflito familiar",
+    "Cuidadores de pacientes com doença mental"
+   ]
+  },
+  {
+   "id": "dor",
+   "nome": "Dor e queixas somáticas",
+   "condicoes": [
+    "Dor crônica",
+    "Fibromialgia",
+    "Cefaleia e enxaqueca"
+   ]
+  },
+  {
+   "id": "cognitivo",
+   "nome": "Demência e cognição",
+   "condicoes": [
+    "Demência de Alzheimer",
+    "Demência vascular",
+    "Demência com corpos de Lewy",
+    "Agitação na demência",
+    "Apatia"
+   ]
+  }
+ ],
+ "ordem": [
+  "tcc",
+  "tcc-i",
+  "tcc-toc",
+  "tcc-ansiedade",
+  "tcc-e",
+  "ativacao-comportamental",
+  "solucao-problemas",
+  "tcc-psicoses",
+  "cbit",
+  "dbt",
+  "act",
+  "esquema",
+  "mindfulness",
+  "mbt",
+  "tip",
+  "psicodinamica-breve",
+  "apoio",
+  "emdr",
+  "pe-cpt",
+  "entrevista-motivacional",
+  "remediacao-cognitiva"
+ ]
+}

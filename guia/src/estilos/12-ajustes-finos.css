@@ -1,0 +1,42 @@
+/* =====================================================================
+   REVISÃO 6 (polimento)
+   ===================================================================== */
+/* "Em resumo" sem os dois pontinhos */
+.resumo-cl>h2 .num,.ps-resumo>h2 .num{display:none}
+/* seletores com a cara do app, sem o visual nativo */
+main select,.filtros select,.fbar select,.ps-filtros select,.ps-dsel select,.calc select,.swap select{
+  -webkit-appearance:none;appearance:none;padding-right:36px !important;cursor:pointer;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23868E95' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 12px center;background-size:16px}
+main select:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line-2))}
+/* estados vazios */
+.panel.empty{position:relative;text-align:center;padding:30px 22px 26px;border:1.5px dashed color-mix(in srgb,var(--accent) 30%,var(--line-2));background:color-mix(in srgb,var(--accent) 3%,var(--surface));box-shadow:none;color:var(--ink-2)}
+.panel.empty::before{content:"";display:block;width:44px;height:44px;margin:0 auto 12px;border-radius:14px;background:var(--accent-2);
+  -webkit-mask:none;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 25%,transparent);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23868E95' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;background-size:20px}
+.panel.empty .exs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
+.panel.empty a{font-weight:600}
+/* impressão: papel branco, selos legíveis em preto */
+@media print{
+  html,body,main,.pe-papel,.esc-host{background:#fff !important}
+  .fhead .ub,.fhead .ub.ev,.fhead .badge,.fhead .chip{color:#000 !important;border-color:#999 !important;background:none !important}
+  .fsec,details.fsec,.resumo-cl,.dose-card,.itx-card,.itx-v,.ps-combo,.ps-didx section,.panel{box-shadow:none !important}
+  .resumo-cl,.dose-card{border-top-width:2px}
+  .panel.empty::before{display:none}
+}
+.ps-card .ps-fam{display:block;padding-right:76px;line-height:1.35}
+.ps-card h3{padding-right:0 !important}
+/* ---------- apresentações: cartão com palco para o comprimido e doses em etiquetas ---------- */
+.pres{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.pcard{padding:0;gap:0;overflow:hidden}
+.pcard>svg:first-child,.pcard>.pdoses{display:block;box-sizing:border-box;width:100%;height:118px;padding:16px 18px;background:radial-gradient(120% 100% at 50% 0%,color-mix(in srgb,var(--accent) 9%,var(--surface-2)),var(--surface-2));border-bottom:1px solid var(--line)}
+.pcard>.pdoses{display:flex;height:auto;min-height:118px;padding:14px 12px}
+.pcard .pf{padding:12px 16px 0;font-size:1rem;font-weight:600;color:var(--ink)}
+.pcard .pd{display:flex;flex-wrap:wrap;gap:6px;padding:8px 16px 0;font-family:var(--f-mono);color:var(--ink)}
+.pcard .pd span{padding:3px 10px;border-radius:999px;background:var(--accent-2);color:var(--accent);font-size:.8125rem;font-weight:600;white-space:nowrap;line-height:1.5}
+.pcard .pn{padding:10px 16px 0;font-size:.8125rem;line-height:1.5;color:var(--ink-2)}
+.pcard .pn-fonte{color:var(--ink-3)}
+.pcard>:last-child{padding-bottom:14px}
+@media print{.pcard>svg:first-child,.pcard>.pdoses{background:none}.pcard .pd span{background:none;border:1px solid #999;color:#222}}
+/* carregador das escalas: o brilho só anima quando está à vista */
+.esc-host.fora .esc-sk,.esc-host.fora .esc-sk-chips i,.esc-host.pronto .esc-sk,.esc-host.pronto .esc-sk-chips i{animation:none}

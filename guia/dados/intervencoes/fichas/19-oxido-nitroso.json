@@ -1,0 +1,502 @@
+{
+ "id": "oxido-nitroso",
+ "nome": "Óxido nitroso inalatório",
+ "nome_curto": "Óxido nitroso",
+ "siglas": [
+  "N2O"
+ ],
+ "sinonimos": [
+  "protóxido de azoto",
+  "gás hilariante",
+  "nitrous oxide"
+ ],
+ "grupo": "psicodelicos",
+ "situacao": "X",
+ "situacao_nota": "Investigacional em psiquiatria. O óxido nitroso é gás medicinal regularizado na Anvisa para anestesia e analgesia; o uso em depressão é off-label, sem norma do CFM, e deve ocorrer em pesquisa ou em ambiente com estrutura de sedação.",
+ "evidencia_global": "C",
+ "relacionadas": [
+  "cetamina",
+  "escetamina-intranasal"
+ ],
+ "farmacos_ficha": [],
+ "resumo": {
+  "uma_frase": "Inalação de óxido nitroso a 25% ou 50% por 1 hora: antagonista NMDA de eliminação em minutos, com efeito antidepressivo que aparece em horas e, com dose única, se esvai em cerca de uma semana.",
+  "paragrafo": "O óxido nitroso é um anestésico inalatório antigo, barato e disponível em qualquer centro cirúrgico e em consultórios odontológicos. Como a cetamina, bloqueia o receptor NMDA, e ensaios pequenos mostram redução rápida de sintomas depressivos após uma hora de inalação. A recuperação é de minutos, sem dissociação relevante. A evidência soma poucas centenas de pacientes; o efeito de uma sessão é breve, e sessões repetidas, estudadas inclusive no Brasil, parecem prolongá-lo. O limite de segurança é a inativação da vitamina B12, que pesa no uso repetido.",
+  "para_quem": "Em pesquisa: depressão maior e depressão resistente; estudos iniciais em depressão bipolar e em ideação suicida.",
+  "como_e_feito": "Paciente sentado, com máscara facial ou nasal, inala mistura de óxido nitroso (25% ou 50%) e oxigênio por 60 minutos, com oximetria. Recebe oxigênio a 100% por 5 minutos ao final e é observado por 30 a 60 minutos."
+ },
+ "comparador": {
+  "sessoes": "1 sessão nos primeiros ensaios; 4 a 8 nos de sessões repetidas",
+  "duracao": "60 minutos de inalação e 30 a 60 de observação",
+  "anestesia": "Sedação mínima; paciente acordado e responsivo",
+  "inicio_efeito": "2 a 24 horas",
+  "resposta": "20% a 40% após sessão única; maior com sessões repetidas em estudos pequenos",
+  "remissao": "Dados limitados",
+  "durabilidade": "Dias a 1 ou 2 semanas após sessão única",
+  "custo": "Baixo (gás e equipamento já existentes); sem cobertura",
+  "acesso": "Sem oferta assistencial estabelecida no Brasil"
+ },
+ "visao_geral": {
+  "texto": "O interesse pelo óxido nitroso nasceu da cetamina: se o bloqueio do NMDA produz efeito antidepressivo rápido, outro antagonista NMDA de uso corrente poderia fazer o mesmo com logística mais simples. O gás tem vantagens práticas. Não exige acesso venoso, o efeito cessa minutos após a retirada da máscara e não causa a dissociação intensa nem o aumento pressórico da cetamina.\n\nAs desvantagens também são claras. O efeito de uma sessão é curto. O cegamento é difícil, porque o paciente percebe a euforia leve e o formigamento. E o gás oxida o cobalto da vitamina B12 de forma irreversível, o que em uso repetido ou em quem tem deficiência pode causar anemia megaloblástica e mielopatia. Por isso a pesquisa busca a menor concentração e o menor número de sessões que funcionem.",
+  "historia": "Sintetizado por Joseph Priestley em 1772 e usado em anestesia desde 1844. O primeiro ensaio em depressão resistente foi publicado em 2015 por Peter Nagele e Charles Conway, em Saint Louis. Em 2021, o mesmo grupo mostrou que 25% tem eficácia semelhante a 50% com bem menos efeitos adversos, e um ensaio brasileiro, da Universidade de São Paulo, testou sessões repetidas."
+ },
+ "mecanismo": {
+  "texto": "O óxido nitroso é antagonista não competitivo do receptor NMDA, com potência menor que a da cetamina. A hipótese é a mesma: o bloqueio preferencial em interneurônios GABAérgicos desinibe neurônios piramidais, provoca um surto de glutamato e, por ativação de receptores AMPA, desencadeia sinalização de BDNF e mTOR e formação de sinapses. Estudos em roedores mostram ativação rápida e específica de neurônios piramidais da camada V do córtex cingulado, que persiste depois da eliminação do gás.\n\nO gás também estimula a liberação de opioides endógenos, o que explica a analgesia, e tem ação em receptores GABA-A e em canais de potássio. A eliminação é pulmonar, sem metabolismo, em poucos minutos.",
+  "pontos": [
+   "Antagonista NMDA não competitivo",
+   "Ativação sustentada de neurônios piramidais após a exposição, em modelos animais",
+   "Liberação de opioides endógenos",
+   "Eliminação pulmonar em minutos, sem metabólitos",
+   "Inativa a vitamina B12 e a metionina sintase"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Adultos com falha de 2 ou mais antidepressivos",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Ensaio cruzado (n = 20) com 50% por 1 hora mostrou queda da HAM-D em 2 e em 24 horas, com resposta de 20% contra 5%. Ensaio de dose (n = 24) mostrou que 25% e 50% reduziram a HAM-D de forma semelhante, com efeito ainda presente em 2 semanas.",
+   "fontes": [
+    "nagele2015",
+    "nagele2021"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Adultos com depressão maior, como adjuvante",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Ensaio brasileiro (n = 23) com 50% duas vezes por semana por 4 semanas, somado ao tratamento habitual: resposta de 91,7% contra 44,4% e remissão de 75% contra 11,1%. Metanálise de 2025 confirmou redução de sintomas em 2 e em 24 horas após sessão única, sem diferença em 1 semana, e efeito mais duradouro com sessões repetidas.",
+   "fontes": [
+    "guimaraes2021",
+    "gill2025"
+   ]
+  },
+  {
+   "condicao": "Depressão bipolar",
+   "populacao": "Adultos com depressão bipolar resistente, em uso de estabilizador",
+   "papel": "U",
+   "evidencia": "D",
+   "status": "investigacional",
+   "texto": "Ensaio pequeno com 25% contra midazolam não mostrou diferença significativa no desfecho principal, com resposta mais rápida no grupo do gás.",
+   "fontes": [
+    "gill2025"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Gás medicinal regularizado, com indicações de anestesia e analgesia. Não há indicação psiquiátrica em bula. Não consta das listas de controle especial.",
+  "cfm": "Sem norma para uso em transtornos mentais. Aplicam-se as regras gerais de sedação: a Resolução CFM 2.174/2017 trata da prática anestésica e das condições de segurança. Fora de pesquisa, seria uso off-label sob responsabilidade do prescritor, com consentimento.",
+  "servico_equipe": "Ambiente com fonte de oxigênio, oximetria, aspirador, material de via aérea, sistema de exaustão de gases e profissional habilitado em sedação. Os ensaios foram conduzidos com anestesiologista.",
+  "sus": "Não disponível para essa finalidade.",
+  "privado": "Sem oferta estabelecida. O equipamento de sedação consciente usado em odontologia fornece até 70% de óxido nitroso, mas o uso psiquiátrico não é atribuição odontológica.",
+  "consentimento": "Em pesquisa, termo aprovado por CEP. Em eventual uso off-label, termo que declare o caráter experimental, a curta duração do efeito e o risco relacionado à vitamina B12.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia_texto": "São poucos ensaios, pequenos, de três ou quatro grupos de pesquisa. O sinal de efeito rápido é consistente; a duração e a utilidade clínica não estão estabelecidas. O cegamento é provavelmente falho. Não há comparação direta com cetamina de tamanho adequado; um ensaio pequeno sugeriu efeito semelhante em 24 horas, com menos dissociação. Diretrizes classificam o óxido nitroso como investigacional.",
+ "evidencia": [
+  {
+   "desfecho": "HAM-D em 2 e 24 horas, depressão resistente",
+   "comparador": "50% contra placebo, cruzado (n = 20)",
+   "resultado": "Diferença média de 4,8 e 5,5 pontos",
+   "nnt": "·",
+   "durabilidade": "Parte do efeito mantida em 1 semana",
+   "fontes": [
+    "nagele2015"
+   ]
+  },
+  {
+   "desfecho": "HAM-D ao longo de 2 semanas",
+   "comparador": "25% e 50% contra placebo, cruzado (n = 24)",
+   "resultado": "Ambas as concentrações superiores ao placebo, sem diferença entre si; eventos adversos bem menos frequentes com 25%",
+   "nnt": "·",
+   "durabilidade": "2 semanas",
+   "fontes": [
+    "nagele2021"
+   ]
+  },
+  {
+   "desfecho": "HAM-D após 8 sessões",
+   "comparador": "50% contra placebo, adjuvante (n = 23)",
+   "resultado": "Resposta de 91,7% contra 44,4%; remissão de 75% contra 11,1%",
+   "nnt": "Cerca de 2, com intervalo de confiança amplo",
+   "durabilidade": "Avaliado ao fim de 4 semanas",
+   "fontes": [
+    "guimaraes2021"
+   ]
+  },
+  {
+   "desfecho": "Sintomas depressivos, síntese",
+   "comparador": "Metanálise de ensaios randomizados",
+   "resultado": "Redução significativa em 2 e 24 horas após sessão única; sem diferença em 1 semana; sessões repetidas com efeito mais sustentado",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "gill2025"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "São as contraindicações anestésicas do gás, ligadas à sua difusão para cavidades fechadas e ao efeito sobre a vitamina B12.",
+  "absolutas": [
+   {
+    "item": "Pneumotórax, bolhas enfisematosas, pneumoencéfalo, obstrução intestinal, embolia gasosa",
+    "conduta": "Não usar: o gás se difunde para cavidades com ar e as expande."
+   },
+   {
+    "item": "Cirurgia ocular recente com gás intraocular (até 3 meses)",
+    "conduta": "Não usar: risco de aumento da pressão intraocular e cegueira."
+   },
+   {
+    "item": "Cirurgia de ouvido médio recente ou otite com obstrução tubária",
+    "conduta": "Não usar."
+   },
+   {
+    "item": "Deficiência de vitamina B12 ou de folato não tratada",
+    "conduta": "Dosar e corrigir antes; não usar enquanto houver deficiência."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Gestação, em especial o primeiro trimestre",
+    "conduta": "Evitar exposições repetidas."
+   },
+   {
+    "item": "Doença pulmonar grave e hipertensão pulmonar",
+    "conduta": "Avaliação individual; o gás eleva a resistência vascular pulmonar."
+   },
+   {
+    "item": "Dieta vegana estrita, uso de metformina ou de inibidor de bomba de prótons, gastrectomia, alcoolismo",
+    "conduta": "Risco de reserva baixa de B12: dosar B12 e, se possível, homocisteína."
+   },
+   {
+    "item": "História de uso recreativo de óxido nitroso",
+    "conduta": "Risco de uso indevido e de deficiência funcional de B12."
+   },
+   {
+    "item": "Psicose ativa",
+    "conduta": "Excluída nos ensaios."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "texto": "Avaliação clínica semelhante à de uma sedação leve, acrescida da investigação de B12.",
+  "anamnese": [
+   "Cirurgia ocular ou otológica recente",
+   "Doença pulmonar, pneumotórax prévio",
+   "Dieta, metformina, inibidor de bomba de prótons, álcool",
+   "Formigamentos, alteração de marcha ou anemia",
+   "Gestação"
+  ],
+  "exames": [
+   "Vitamina B12 sérica; homocisteína ou ácido metilmalônico se o valor for limítrofe",
+   "Hemograma",
+   "Teste de gravidez quando aplicável"
+  ],
+  "avaliacao": [
+   "Jejum de 2 horas para sólidos e líquidos claros, pelo risco de náusea",
+   "Acompanhante recomendado, embora a recuperação seja rápida"
+  ],
+  "escalas_basais": [
+   "HAM-D ou MADRS",
+   "PHQ-9",
+   "C-SSRS"
+  ],
+  "ajuste_farmacos": "Os ensaios mantiveram a medicação em uso. Não há necessidade de retirar antidepressivos.",
+  "ref_compartilhado": [
+   "avaliacao-clinica-geral",
+   "estadiamento-resistencia"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Fonte de óxido nitroso e de oxigênio com misturador que impeça concentração de oxigênio abaixo de 30%, máscara facial bem ajustada ou máscara nasal, sistema de exaustão, oxímetro e monitor de pressão.",
+  "passos": [
+   {
+    "titulo": "Preparo",
+    "texto": "Paciente sentado em poltrona reclinável, monitorizado. Explicar as sensações esperadas: formigamento nas mãos e nos lábios, sensação de leveza, sons distantes, vontade de rir.",
+    "figura": "n2o-sessao"
+   },
+   {
+    "titulo": "Inalação",
+    "texto": "Titular a concentração ao longo de alguns minutos até 25% ou 50% e manter por 60 minutos, com fluxo total de 4 a 8 L/min. O paciente permanece acordado e responde a comandos. Se houver náusea ou desconforto, reduzir a concentração."
+   },
+   {
+    "titulo": "Encerramento",
+    "texto": "Interromper o gás e manter oxigênio a 100% por 5 minutos, para evitar hipóxia por difusão. Em 5 a 10 minutos o paciente está no estado habitual."
+   },
+   {
+    "titulo": "Observação e alta",
+    "texto": "Observar por 30 a 60 minutos. Reavaliar sintomas em 2 e 24 horas e em 1 semana."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Concentração",
+    "valor": "25% ou 50% em oxigênio",
+    "nota": "25% tem eficácia semelhante e menos efeitos adversos"
+   },
+   {
+    "nome": "Duração",
+    "valor": "60 minutos",
+    "nota": "Sessões de 20 a 40 minutos em estudo"
+   },
+   {
+    "nome": "Frequência",
+    "valor": "Sessão única ou 1 a 2 por semana por 4 semanas",
+    "nota": "Sem esquema definido"
+   },
+   {
+    "nome": "Oxigênio ao final",
+    "valor": "100% por 5 minutos",
+    "nota": "·"
+   }
+  ],
+  "individualizacao": "Começar por 25% em idosos, em quem tem náusea fácil e em quem se assusta com a alteração de consciência."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Sessão única",
+    "sessoes": "1",
+    "frequencia": "·",
+    "objetivo": "Efeito em 24 horas; desenho da maior parte dos ensaios."
+   },
+   {
+    "nome": "Série",
+    "sessoes": "4 a 8",
+    "frequencia": "1 a 2 por semana",
+    "objetivo": "Sustentar o efeito; requer vigilância de B12."
+   }
+  ],
+  "criterios_resposta": "Redução de 50% na HAM-D ou na MADRS em 24 horas e em 1 semana.",
+  "quando_trocar": "Ausência de qualquer melhora em 24 horas após duas sessões. Cetamina, escetamina, EMT e ECT são as alternativas com evidência."
+ },
+ "anestesia_monitorizacao": {
+  "texto": "Sedação mínima. O risco principal durante a sessão é náusea com vômito; hipóxia só ocorre com equipamento inadequado.",
+  "farmacos": [
+   {
+    "nome": "Óxido nitroso",
+    "dose": "25% a 50% por 60 minutos",
+    "nota": "Nunca com menos de 30% de oxigênio"
+   },
+   {
+    "nome": "Antiemético, se necessário",
+    "dose": "Ondansetrona 4 mg",
+    "nota": "·"
+   }
+  ],
+  "monitorar": [
+   "Oximetria contínua",
+   "Pressão e frequência a cada 15 minutos",
+   "Nível de consciência e resposta verbal",
+   "Náusea"
+  ],
+  "criterios_alta": [
+   "Alerta e orientado",
+   "Sem náusea ou tontura",
+   "Marcha estável",
+   "Em geral liberado para atividades em 1 hora; dirigir apenas após recuperação completa, conforme protocolo do serviço"
+  ]
+ },
+ "efeitos_adversos_texto": "Os efeitos agudos são leves e desaparecem minutos após a retirada da máscara. O efeito que exige atenção é metabólico e cumulativo.",
+ "efeitos_adversos": [
+  {
+   "nome": "Náusea e vômitos",
+   "frequencia": "10% a 30% com 50%; menos com 25%",
+   "descricao": "Enjoo que cresce ao longo da sessão, às vezes com vômito ao final. É a principal causa de interrupção.",
+   "mecanismo": "Ação central e distensão de alças e do ouvido médio.",
+   "prevencao": "Jejum curto, concentração de 25%.",
+   "manejo": "Reduzir a concentração; ondansetrona."
+  },
+  {
+   "nome": "Tontura, cefaleia e parestesias",
+   "frequencia": "Comuns",
+   "descricao": "Sensação de cabeça leve, zumbido, formigamento em mãos, pés e ao redor da boca, cefaleia após a sessão.",
+   "mecanismo": "Efeito direto do gás.",
+   "manejo": "Autolimitados."
+  },
+  {
+   "nome": "Euforia, riso e alteração leve da percepção",
+   "frequencia": "Maioria",
+   "descricao": "O paciente se sente relaxado, distante, com sons abafados; pode rir sem motivo. Poucos descrevem ansiedade ou sensação de perda de controle. Não há a dissociação intensa da cetamina.",
+   "mecanismo": "Antagonismo NMDA e liberação de opioides endógenos.",
+   "manejo": "Tranquilização; reduzir a concentração se desagradável."
+  },
+  {
+   "nome": "Deficiência funcional de vitamina B12",
+   "frequencia": "Rara com poucas sessões em quem tem reserva normal",
+   "gravidade": "grave",
+   "descricao": "Em exposição repetida ou em quem tem reserva baixa: formigamento e dormência em pés e mãos, marcha instável que piora no escuro, perda da sensibilidade vibratória, fraqueza de pernas e, no sangue, anemia macrocítica. A dosagem de B12 pode estar normal; a homocisteína está elevada.",
+   "mecanismo": "Oxidação irreversível do cobalto da cobalamina, com inativação da metionina sintase e prejuízo da síntese de mielina e de DNA.",
+   "prevencao": "Dosar B12 antes; limitar o número de sessões; suplementar em séries.",
+   "manejo": "Suspender o gás; hidroxocobalamina ou cianocobalamina parenteral."
+  },
+  {
+   "nome": "Uso indevido",
+   "frequencia": "Não observado nos ensaios",
+   "descricao": "O gás é usado de forma recreativa, e o uso pesado causa mielopatia. O risco em contexto clínico supervisionado parece baixo.",
+   "mecanismo": "Efeito reforçador.",
+   "manejo": "Triagem de uso prévio; gás apenas no serviço."
+  }
+ ],
+ "interacoes_texto": "Poucas interações farmacocinéticas, já que o gás não é metabolizado. As relevantes são farmacodinâmicas.",
+ "interacoes": [
+  {
+   "alvo": [
+    "sub:Benzodiazepínico",
+    "sub:Droga Z"
+   ],
+   "rotulo": "Benzodiazepínicos e hipnóticos",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "Somam sedação. Por analogia com a cetamina, podem atenuar o efeito antidepressivo, o que não foi estudado com o gás.",
+   "conduta": "Evitar dose nas horas anteriores à sessão."
+  },
+  {
+   "alvo": [
+    "metadona",
+    "buprenorfina",
+    "x-tramadol"
+   ],
+   "rotulo": "Opioides",
+   "acao": "monitorar",
+   "gravidade": "moderada",
+   "texto": "Soma de sedação e de depressão respiratória.",
+   "conduta": "Oximetria; reduzir concentração."
+  },
+  {
+   "alvo": [
+    "x-alcool"
+   ],
+   "rotulo": "Álcool",
+   "acao": "evitar",
+   "gravidade": "leve",
+   "texto": "Soma de sedação; o alcoolismo reduz a reserva de B12 e folato.",
+   "conduta": "Sem álcool no dia; dosar B12."
+  }
+ ],
+ "manutencao": {
+  "texto": "Não há esquema de manutenção estudado. Se o efeito de uma sessão dura dias, a manutenção exigiria exposições repetidas por tempo indeterminado, o que esbarra no risco ligado à B12. Esta é a principal limitação da técnica.",
+  "esquemas": [
+   "Em estudo: sessões semanais ou quinzenais com monitorização de B12 e homocisteína"
+  ],
+  "farmacoterapia": "Manter o antidepressivo em uso."
+ },
+ "populacoes": [
+  {
+   "grupo": "Idosos",
+   "nivel": "cautela",
+   "texto": "Maior prevalência de deficiência de B12; dosar sempre. Um ensaio pequeno em idosos sugeriu boa tolerabilidade."
+  },
+  {
+   "grupo": "Gestantes",
+   "nivel": "evitar",
+   "texto": "O gás é usado na analgesia de parto, mas exposições repetidas no início da gestação são evitadas."
+  },
+  {
+   "grupo": "Adolescentes",
+   "nivel": "evitar",
+   "texto": "Sem estudos em depressão."
+  },
+  {
+   "grupo": "Veganos e usuários de metformina",
+   "nivel": "cautela",
+   "texto": "Reserva de B12 possivelmente baixa."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que é o mesmo gás usado em anestesia e em odontologia, em dose que não faz dormir.",
+   "Deixar claro que o uso em depressão ainda é experimental e que o efeito de uma sessão costuma durar poucos dias.",
+   "Explicar por que se dosa a vitamina B12 antes."
+  ],
+  "mitos": [
+   {
+    "mito": "É só gás do riso, não faz mal",
+    "fato": "Em uso repetido, o gás inativa a vitamina B12 e pode lesar a medula espinhal."
+   },
+   {
+    "mito": "É uma cetamina sem efeitos colaterais",
+    "fato": "É mais leve e mais breve, mas também menos estudado, e o efeito parece durar menos."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Posso pedir ao meu dentista?",
+    "r": "Não. O uso em depressão é assunto de pesquisa médica, com avaliação psiquiátrica e exames antes."
+   }
+  ]
+ },
+ "materiais": [],
+ "escalas": [
+  {
+   "nome": "HAM-D 17",
+   "escala_id": "hamd17",
+   "uso": "Desfecho dos ensaios, em 2 e 24 horas e em 1 semana."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Acompanhamento."
+  }
+ ],
+ "pontos_chave": [
+  "Antagonista NMDA inalatório: 25% ou 50% por 60 minutos, com recuperação em minutos.",
+  "Efeito antidepressivo em 2 a 24 horas; com sessão única, não se mantém em 1 semana.",
+  "25% parece tão eficaz quanto 50%, com bem menos efeitos adversos.",
+  "Ensaio brasileiro com 8 sessões mostrou resposta alta, em amostra pequena.",
+  "Dosar vitamina B12 antes; uso repetido pode causar anemia megaloblástica e mielopatia.",
+  "Contraindicado com gás intraocular, pneumotórax e obstrução intestinal. Uso psiquiátrico investigacional."
+ ],
+ "figuras": [
+  {
+   "id": "n2o-sessao",
+   "secao": "tecnica",
+   "legenda": "**Sessão de óxido nitroso e seus limites.** Etapas da sessão, mecanismo proposto e os dois pontos que restringem o uso: efeito breve e inativação da vitamina B12. Esquema ilustrativo, sem escala.",
+   "fonte": "protocolos de Nagele et al. (2015 e 2021)"
+  }
+ ],
+ "referencias": [
+  {
+   "id": "nagele2015",
+   "ref": "Nagele P, Duma A, Kopec M, et al. Nitrous oxide for treatment-resistant major depression: a proof-of-concept trial. Biol Psychiatry 2015;78(1):10-18.",
+   "tipo": "ensaio",
+   "ano": 2015
+  },
+  {
+   "id": "nagele2021",
+   "ref": "Nagele P, Palanca BJ, Gott B, et al. A phase 2 trial of inhaled nitrous oxide for treatment-resistant major depression. Sci Transl Med 2021;13(597):eabe1376.",
+   "tipo": "ensaio",
+   "ano": 2021
+  },
+  {
+   "id": "guimaraes2021",
+   "ref": "Guimarães MC, Guimarães TM, Hallak JE, Abrão J, Machado-de-Sousa JP. Nitrous oxide as an adjunctive therapy in major depressive disorder: a randomized controlled double-blind pilot trial. Braz J Psychiatry 2021;43(5):484-493.",
+   "tipo": "ensaio",
+   "ano": 2021
+  },
+  {
+   "id": "gill2025",
+   "ref": "Gill K, de Cates AN, Wiseman C, et al. Nitrous oxide for the treatment of depression: a systematic review and meta-analysis. eBioMedicine 2025;122.",
+   "tipo": "metanalise",
+   "ano": 2025
+  },
+  {
+   "id": "canmat2023",
+   "ref": "Lam RW, Kennedy SH, Adams C, et al. CANMAT 2023 update on clinical guidelines for management of major depressive disorder in adults. Can J Psychiatry 2024;69(9):641-687.",
+   "tipo": "diretriz",
+   "ano": 2024
+  },
+  {
+   "id": "cfm2174",
+   "ref": "Conselho Federal de Medicina. Resolução CFM 2.174/2017: dispõe sobre a prática do ato anestésico.",
+   "tipo": "normativa",
+   "ano": 2017
+  }
+ ]
+}

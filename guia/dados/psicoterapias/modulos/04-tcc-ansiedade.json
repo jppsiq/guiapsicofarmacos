@@ -1,0 +1,2118 @@
+{
+ "id": "tcc-ansiedade",
+ "nome": "TCC para transtornos de ansiedade (TAG, pânico e fobia social)",
+ "siglas": [
+  "TCC-A",
+  "CBT-A"
+ ],
+ "sinonimos": [
+  "TCC para ansiedade",
+  "terapia cognitivo-comportamental para pânico",
+  "TCC para transtorno de ansiedade generalizada",
+  "TCC para fobia social",
+  "terapia de exposição",
+  "exposição interoceptiva",
+  "treino de manejo de preocupação",
+  "relaxamento aplicado",
+  "agorafobia"
+ ],
+ "familia": "cognitivo-comportamental",
+ "resumo": {
+  "o_que_e": "Conjunto de protocolos de TCC adaptados a cada transtorno de ansiedade, com uma base comum: entender o ciclo da ansiedade, reduzir esquivas e comportamentos de segurança, testar previsões catastróficas com experimentos e exposições e aprender a lidar com o desconforto físico e a preocupação. No pânico predomina a exposição interoceptiva e a agorafobia; na fobia social, a redução de comportamentos de segurança e a mudança do foco de atenção; no TAG, o manejo da preocupação e da intolerância à incerteza.",
+  "para_quem": "Adultos (e, com adaptação, adolescentes e idosos) com transtorno de pânico com ou sem agorafobia, fobia social, transtorno de ansiedade generalizada e ansiedade de desempenho. É tratamento de primeira linha, isolado em quadros leves a moderados e combinado ao ISRS nos mais graves. Também é usada para ajudar a retirar benzodiazepínicos.",
+  "como_se_aplica": "12 a 16 sessões semanais de 50 a 60 minutos. A primeira parte reúne avaliação, psicoeducação e automonitoramento. Em seguida vem o módulo específico: exposição interoceptiva e in vivo no pânico, experimentos comportamentais sociais na fobia social, manejo da preocupação e do tempo de preocupar no TAG. Fechamento com prevenção de recaída. Há tarefa de casa diária, sobretudo exposições.",
+  "o_que_entregar": "Explicação da ansiedade, diário de ansiedade, guia de respiração, relaxamento aplicado, hierarquia de exposição, registro de exposições, ficha de exposição interoceptiva, registro das preocupações, tempo de preocupação, experimento social e plano de prevenção de recaída."
+ },
+ "comparador": {
+  "foco": "Cognitivo e comportamental: previsões catastróficas, esquiva e comportamentos de segurança, com exposição em foco",
+  "n_sessoes": "12 a 16 (pânico: 12; fobia social: 14 a 16; TAG: 12 a 16)",
+  "duracao_sessao": "50 a 60 minutos (sessões de exposição podem durar até 90)",
+  "frequencia": "Semanal; formatos intensivos de 1 a 2 semanas existem para pânico e fobia",
+  "formatos": [
+   "individual",
+   "grupo",
+   "digital"
+  ],
+  "tarefa_de_casa": true,
+  "treino_exigido": "Formação em TCC com treino em protocolos de ansiedade e exposição; supervisão de casos. Fobia social e pânico se beneficiam de manuais específicos",
+  "sus": "parcial",
+  "melhor_para": [
+   "Pânico, fobia social e TAG como tratamento de primeira linha, isolado em quadros leves a moderados",
+   "Pacientes que preferem evitar fármacos ou querem evitar recaída ao suspendê-los",
+   "Retirada gradual de benzodiazepínicos"
+  ],
+  "limites": [
+   "Exige que o paciente se exponha ao desconforto de forma planejada; a esquiva mantida sem plano reduz o efeito",
+   "Sintomas muito graves, depressão importante ou risco de suicídio exigem fármaco e estabilização antes",
+   "Oferta de terapeutas treinados em exposição ainda é limitada fora dos grandes centros"
+  ]
+ },
+ "visao_geral": {
+  "origem": "A abordagem comportamental da ansiedade vem do trabalho de Wolpe (dessensibilização sistemática, 1958), de Marks (exposição in vivo para fobias e agorafobia, anos 1960 e 1970) e de Öst (relaxamento aplicado, 1987). O modelo cognitivo do pânico (Clark, 1986) e o tratamento de Barlow e Craske (controle do pânico, anos 1980 e 1990) estabeleceram o protocolo do pânico. Clark e Wells (1995) propuseram o modelo cognitivo da fobia social, e Borkovec, Dugas e Wells desenvolveram intervenções sobre preocupação e metacognição no TAG. Diretrizes do NICE (2011 e 2013), a diretriz canadense de ansiedade (2014) e a da WFSBP (2023) colocam a TCC como primeira linha. No Brasil, grupos de Porto Alegre (Heldt, Manfro e colaboradores, no Hospital de Clínicas) publicaram ensaios de TCC em grupo para pânico, inclusive em pacientes resistentes ao fármaco.",
+  "modelo": "Em todos os transtornos de ansiedade, a ameaça é superestimada e a capacidade de lidar com ela é subestimada, e o paciente adota comportamentos de segurança que o impedem de descobrir que o perigo era menor. No pânico (Clark), sensações corporais normais (palpitação, tontura, falta de ar) são interpretadas como ameaça iminente (infarto, perda de controle, loucura), o que aumenta a ansiedade e as sensações, formando uma espiral. A agorafobia nasce da esquiva de locais onde o pânico poderia ocorrer. Na fobia social (Clark e Wells), o paciente se vê como o outro o vê, focaliza a atenção em si e em sinais de ansiedade, prevê avaliações negativas e adota comportamentos de segurança (evitar o olhar, ensaiar frases) que o fazem parecer estranho e confirmam a crença. No TAG, a preocupação é um processo de evitação cognitiva (substitui imagens e emoções) mantido por crenças positivas sobre preocupar (“me protege”), intolerância à incerteza e orientação negativa a problemas. O tratamento corrige o que mantém o ciclo: experiências de exposição, experimentos e treino de habilidades.",
+  "conceitos": [
+   {
+    "termo": "Ciclo da ansiedade",
+    "texto": "Gatilho, interpretação de ameaça, ansiedade (corpo, pensamento e comportamento), esquiva ou segurança, alívio curto e manutenção do medo."
+   },
+   {
+    "termo": "Exposição",
+    "texto": "Contato planejado e repetido com situações ou sensações temidas, sem esquiva nem comportamento de segurança, até haver aprendizagem nova. É o ingrediente central."
+   },
+   {
+    "termo": "Exposição interoceptiva",
+    "texto": "Provocar de propósito sensações corporais temidas (hiperventilar, girar, subir escada) para que o paciente perceba que elas não são perigosas. Núcleo do tratamento do pânico."
+   },
+   {
+    "termo": "Comportamentos de segurança",
+    "texto": "Ações discretas que previnem a catástrofe temida (segurar-se, carregar remédio, evitar o olhar, ter acompanhante). Mantêm o medo porque o paciente atribui a ausência da catástrofe à ação."
+   },
+   {
+    "termo": "Experimento comportamental",
+    "texto": "Teste de uma previsão catastrófica (“vou desmaiar”, “vão rir de mim”) com ação concreta, comparando previsão e resultado."
+   },
+   {
+    "termo": "Preocupação",
+    "texto": "Cadeia de pensamentos verbais sobre o futuro, repetitivos e difíceis de controlar. Pode ser produtiva (leva à ação) ou improdutiva (só aumenta a ansiedade). No TAG predomina a improdutiva."
+   },
+   {
+    "termo": "Intolerância à incerteza",
+    "texto": "Tendência a reagir negativamente à dúvida e a exigir certeza. É central no TAG e responde a exposição à incerteza."
+   },
+   {
+    "termo": "Foco de atenção",
+    "texto": "Na fobia social, o paciente dirige a atenção para si e para sinais de ansiedade. A mudança para um foco externo reduz a ansiedade e melhora o desempenho."
+   },
+   {
+    "termo": "Relaxamento aplicado",
+    "texto": "Treino que ensina o paciente a relaxar em segundos, em situações reais, depois de aprender o relaxamento muscular em etapas. Uma das técnicas com melhor evidência no TAG."
+   }
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "TAG",
+   "populacao": "Adultos",
+   "formatos": [
+    "individual",
+    "grupo",
+    "digital"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "Meta-análises mostram efeito moderado a grande da TCC contra lista de espera e placebo (Carpenter 2018), com efeito semelhante ao de fármacos em curto prazo e melhor manutenção no seguimento. NICE (CG113), a diretriz canadense de 2014 e a WFSBP recomendam como primeira linha. Efeito de relaxamento aplicado e de manejo de preocupação semelhantes em ensaios comparativos.",
+   "fontes": [
+    "cuijpers2014",
+    "carpenter2018",
+    "nice2011",
+    "bandelow2023",
+    "dugas2003"
+   ]
+  },
+  {
+   "condicao": "TAG",
+   "populacao": "Idosos",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "1",
+   "evidencia_texto": "Em idosos, a TCC mostra efeito moderado, com resposta mais lenta; associar TCC ao escitalopram aumentou a resposta na preocupação (PSWQ), mas não na HAM-A, e permitiu a muitos manter a remissão sem o fármaco (Wetherell 2013). Evita benzodiazepínicos pelo risco de quedas.",
+   "fontes": [
+    "wetherell2013"
+   ]
+  },
+  {
+   "condicao": "Transtorno de pânico",
+   "populacao": "Adultos, com ou sem agorafobia",
+   "formatos": [
+    "individual",
+    "grupo",
+    "digital"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "Rede de meta-análises Cochrane mostra que TCC com exposição é eficaz e superior a lista de espera; na análise de componentes do mesmo grupo (2018), a exposição interoceptiva e o formato presencial se associaram a maior eficácia, e o relaxamento muscular a menor (Pompoli 2016). Em ensaio, TCC isolada foi equivalente a imipramina em curto prazo e protegeu melhor no seguimento (Barlow 2000). Recomendada por NICE e WFSBP.",
+   "fontes": [
+    "pompoli2016",
+    "barlow2000",
+    "nice2011",
+    "bandelow2023",
+    "manfro2008"
+   ]
+  },
+  {
+   "condicao": "Fobia social",
+   "populacao": "Adultos",
+   "formatos": [
+    "individual",
+    "grupo",
+    "digital"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "Rede de meta-análises mostra que TCC individual (modelo de Clark e Wells) é o tratamento isolado de maior efeito e supera fármacos em seguimento (Mayo-Wilson 2014). Terapia cognitiva superou fluoxetina e placebo (Clark 2003). A TCC em grupo é eficaz e mais acessível. NICE (CG159) recomenda terapia cognitiva individual como primeira escolha.",
+   "fontes": [
+    "mayowilson2014",
+    "clark2003",
+    "nice2013",
+    "stangier2003"
+   ]
+  },
+  {
+   "condicao": "Transtornos de ansiedade",
+   "populacao": "Crianças e adolescentes",
+   "formatos": [
+    "individual",
+    "grupo",
+    "familia"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "No estudo CAMS, TCC e sertralina tiveram eficácia semelhante, e a combinação teve a melhor resposta (cerca de 81%, contra 55 a 60% de cada um isolado e 24% do placebo). Em quadros leves a moderados, começar pela TCC, com envolvimento dos pais.",
+   "fontes": [
+    "walkup2008"
+   ]
+  },
+  {
+   "condicao": "Ansiedade de desempenho",
+   "populacao": "Adultos",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "C",
+   "papel": "1",
+   "evidencia_texto": "Poucos ensaios específicos. As técnicas de exposição, de foco de atenção e de manejo de pensamentos extrapoladas da fobia social são a primeira escolha, com betabloqueador como apoio pontual (ver módulo farmacológico).",
+   "fontes": [
+    "bandelow2023"
+   ]
+  },
+  {
+   "condicao": "Estresse crônico e esgotamento",
+   "populacao": "Adultos trabalhadores",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "1",
+   "evidencia_texto": "Meta-análise de intervenções de manejo do estresse mostra que as de tipo cognitivo-comportamental têm o maior efeito sobre sintomas e funcionamento. Também importam mudanças de carga e de organização do trabalho.",
+   "fontes": [
+    "richardson2008"
+   ]
+  },
+  {
+   "condicao": "Dependência de benzodiazepínicos",
+   "populacao": "Adultos em uso prolongado",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "A redução gradual do benzodiazepínico com TCC adjuvante aumenta a taxa de suspensão em relação à redução gradual isolada até 3 meses depois do tratamento, com benefício incerto a partir de 6 meses (Parr 2009; Darker 2015). Ver também TCC-I quando o benzodiazepínico é usado para dormir.",
+   "fontes": [
+    "parr2009",
+    "darker2015"
+   ]
+  }
+ ],
+ "contraindicacoes": [
+  "Não há contraindicação absoluta. Adie a exposição quando houver depressão grave com risco de suicídio, mania, psicose, intoxicação ou abstinência.",
+  "Doença cardiovascular ou respiratória não estabilizada, epilepsia mal controlada e gravidez de risco: faça avaliação clínica antes de exposição interoceptiva (hiperventilação, exercício intenso).",
+  "Sintomas ansiosos secundários a causa orgânica (hipertireoidismo, arritmia, feocromocitoma, uso de estimulantes e outras substâncias, abstinência) precisam ser investigados e tratados primeiro.",
+  "Pacientes com trauma complexo ou transtorno de personalidade grave podem precisar de trabalho preparatório de regulação emocional antes de expor (ver DBT e esquema)."
+ ],
+ "encaminhar": [
+  "Pânico ou fobia graves, com agorafobia incapacitante ou ideação suicida: avaliação psiquiátrica, fármaco e TCC em serviço com treino em exposição.",
+  "Suspeita de causa orgânica (cardiológica, endócrina, neurológica ou por substâncias): avaliação clínica.",
+  "Comorbidade importante com depressão grave, TOC, TEPT, uso de substâncias ou autismo: avaliar o transtorno principal e usar o protocolo específico (ver módulos de TCC para TOC e de terapias para trauma).",
+  "Uso crônico de benzodiazepínico com dependência: programa de retirada com TCC e acompanhamento psiquiátrico.",
+  "Ansiedade de desempenho em contexto de saúde do trabalhador ou esgotamento: avaliar também afastamento e intervenções no trabalho."
+ ],
+ "formato": {
+  "sessoes": "12 a 16 sessões. Pânico: 12 sessões. Fobia social: 14 a 16 (Clark e Wells). TAG: 12 a 16. Sessões de reforço em 1, 3 e 6 meses.",
+  "duracao": "50 a 60 minutos por sessão; as de exposição podem ir a 90 minutos",
+  "frequencia": "Semanal; intensivo (diário por 1 a 2 semanas) como alternativa para quem mora longe",
+  "modalidades": [
+   "Individual presencial ou por telessaúde (exposição no ambiente real do paciente)",
+   "Grupo de 6 a 10 pacientes (12 sessões de 2 horas)",
+   "Digital guiado por terapeuta (eficácia próxima da presencial em quadros leves e moderados)",
+   "Programa breve na atenção primária (6 a 8 sessões de 30 minutos)"
+  ],
+  "fases": [
+   {
+    "nome": "Avaliação e psicoeducação",
+    "sessoes": "Sessões 1 e 2",
+    "objetivo": "Diagnóstico, escalas, formulação do ciclo da ansiedade, psicoeducação e início do diário."
+   },
+   {
+    "nome": "Habilidades de manejo",
+    "sessoes": "Sessões 3 e 4",
+    "objetivo": "Respiração, relaxamento aplicado e primeiros passos de reestruturação de previsões catastróficas."
+   },
+   {
+    "nome": "Módulo específico",
+    "sessoes": "Sessões 5 a 12",
+    "objetivo": "Pânico: exposição interoceptiva e in vivo. Fobia social: experimentos, foco externo e vídeo. TAG: manejo da preocupação e da incerteza."
+   },
+   {
+    "nome": "Consolidação",
+    "sessoes": "Sessões 12 a 14",
+    "objetivo": "Exposições variadas, retirada de comportamentos de segurança e autonomia."
+   },
+   {
+    "nome": "Prevenção de recaída",
+    "sessoes": "Últimas 2 sessões e reforços",
+    "objetivo": "Plano de manutenção, antecipação de recaídas e sessões de reforço."
+   }
+  ]
+ },
+ "roteiro": [
+  {
+   "etapa": "Sessões 1 e 2: avaliação e psicoeducação",
+   "objetivo": "Definir o diagnóstico, mapear o ciclo e explicar o tratamento.",
+   "conteudo": [
+    "Diagnóstico diferencial (tireoide, cafeína, substâncias, depressão, TOC, TEPT) e comorbidades; avaliação de risco",
+    "Escalas de linha de base: GAD-7, e conforme o caso LSAS (fobia social), Y-BOCS se TOC, PHQ-9",
+    "Mapear gatilhos, pensamentos, sensações, comportamentos e esquivas",
+    "Explicar o ciclo da ansiedade e o racional do tratamento",
+    "Combinar metas e iniciar o diário de ansiedade"
+   ],
+   "tarefa": "Preencher o diário de ansiedade por uma semana e ler a folha de explicação da ansiedade.",
+   "materiais": [
+    "entendendo-ansiedade",
+    "diario-ansiedade",
+    "gad7-lsas-indicacao"
+   ],
+   "tecnicas": [
+    "psicoeducacao-ansiedade",
+    "automonitoramento"
+   ]
+  },
+  {
+   "etapa": "Sessões 3 e 4: habilidades de manejo",
+   "objetivo": "Ensinar respiração e relaxamento e questionar previsões catastróficas.",
+   "conteudo": [
+    "Ensinar respiração diafragmática lenta (não como fuga, mas como habilidade)",
+    "Treinar relaxamento muscular em etapas, com meta de relaxamento aplicado em poucos minutos",
+    "Identificar previsões catastróficas e testar com perguntas e probabilidade",
+    "Preparar a hierarquia de exposição"
+   ],
+   "tarefa": "Praticar respiração 2 vezes ao dia e relaxamento diário; registrar previsões catastróficas.",
+   "materiais": [
+    "respiracao-relaxamento",
+    "previsoes-catastroficas"
+   ],
+   "tecnicas": [
+    "respiracao-relaxamento",
+    "reestruturacao-ansiedade"
+   ]
+  },
+  {
+   "etapa": "Sessões 5 a 12: módulo específico",
+   "objetivo": "Aplicar a técnica central do transtorno.",
+   "conteudo": [
+    "Pânico: exposição interoceptiva (hiperventilar, girar, prender o fôlego, subir escadas) e exposição in vivo a situações agorafóbicas",
+    "Fobia social: experimentos sociais com e sem comportamentos de segurança, foco de atenção externo, vídeo-feedback",
+    "TAG: classificar preocupações, tempo de preocupar, solução de problemas e exposição à incerteza",
+    "Revisar o registro e ajustar a hierarquia a cada sessão"
+   ],
+   "tarefa": "Fazer a exposição ou o experimento combinado todos os dias e registrar.",
+   "materiais": [
+    "hierarquia-ansiedade",
+    "registro-exposicao-ansiedade",
+    "exposicao-interoceptiva",
+    "experimento-social",
+    "registro-preocupacoes",
+    "tempo-preocupar"
+   ],
+   "tecnicas": [
+    "exposicao-interoceptiva",
+    "exposicao-in-vivo-ansiedade",
+    "experimentos-sociais",
+    "manejo-preocupacao"
+   ]
+  },
+  {
+   "etapa": "Sessões 12 a 14: consolidação",
+   "objetivo": "Aumentar a variedade das exposições e a autonomia do paciente.",
+   "conteudo": [
+    "Exposições a itens difíceis, variadas e sem previsibilidade",
+    "Retirar comportamentos de segurança remanescentes e o uso de benzodiazepínico “se necessário”",
+    "Treinar o paciente a planejar as próprias exposições"
+   ],
+   "tarefa": "Planejar e fazer sozinho uma exposição por dia, com registro.",
+   "materiais": [
+    "hierarquia-ansiedade",
+    "registro-exposicao-ansiedade",
+    "plano-reducao-benzodiazepinico"
+   ],
+   "tecnicas": [
+    "exposicao-in-vivo-ansiedade",
+    "experimentos-sociais"
+   ]
+  },
+  {
+   "etapa": "Últimas sessões: prevenção de recaída",
+   "objetivo": "Consolidar as habilidades e preparar para contratempos.",
+   "conteudo": [
+    "Rever GAD-7 e outras medidas, e os ganhos funcionais",
+    "Identificar situações de risco e sinais precoces",
+    "Escrever o plano de prevenção de recaída e marcar reforços",
+    "Alinhar com o médico o plano para o fármaco"
+   ],
+   "tarefa": "Fazer uma exposição por semana por 3 meses e revisar o plano.",
+   "materiais": [
+    "plano-recaida-ansiedade"
+   ],
+   "tecnicas": [
+    "prevencao-recaida-ansiedade"
+   ]
+  }
+ ],
+ "tecnicas": [
+  {
+   "id": "psicoeducacao-ansiedade",
+   "nome": "Psicoeducação sobre a ansiedade e o ciclo do medo",
+   "tambem_chamada": [
+    "Explicação do modelo",
+    "Ansiedade útil e ansiedade excessiva"
+   ],
+   "o_que_e": "Explicação clara, com exemplos do paciente, de que a ansiedade é uma resposta normal de proteção (luta, fuga ou congelamento), de que as sensações físicas não são perigosas e de que o que mantém o transtorno é a interpretação de ameaça, a esquiva e os comportamentos de segurança. No pânico, inclui explicar a espiral entre sensação corporal e medo. Reduz o medo das sensações e prepara o paciente para as exposições.",
+   "quando_usar": "Nas duas primeiras sessões e sempre que o paciente tiver medo de passar mal, enlouquecer ou perder o controle.",
+   "passos": [
+    "Pergunte o que o paciente acha que acontece com ele durante a crise e o que teme que seja (infarto, perder o controle, desmaiar, ser humilhado).",
+    "Explique a função da ansiedade: sinal de alarme que prepara o corpo (coração acelerado leva sangue aos músculos, respiração rápida traz oxigênio, suor esfria o corpo).",
+    "Desenhe o ciclo com um episódio real: gatilho, pensamento de ameaça, sensações corporais, comportamento (esquiva ou segurança), alívio curto, manutenção.",
+    "No pânico, mostre a espiral: sensação leve, interpretação catastrófica, mais medo, mais sensação. Explique que a crise tem pico em poucos minutos e passa sozinha, mesmo sem fazer nada.",
+    "Explique os comportamentos de segurança e a esquiva: eles aliviam na hora e tiram a chance de aprender que o medo era exagerado.",
+    "Esclareça o objetivo: não eliminar a ansiedade, e sim aprender a lidar com ela e recuperar atividades.",
+    "Apresente o plano de tratamento, as tarefas de casa e o papel do fármaco. Verifique compreensão pedindo que o paciente explique o ciclo em suas palavras."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "O coração acelerado e a falta de ar fazem parte da reação de alarme do corpo. Ele se prepara para fugir de um perigo. O problema é que o alarme toca sem perigo e a mente interpreta isso como um sinal de que algo grave está acontecendo."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Mas eu tenho certeza de que estou tendo um infarto."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Compreendo o medo. Você já foi ao pronto-socorro e os exames deram normais, certo? Vamos testar juntos o que acontece com o corpo quando o alarme toca e nada é feito."
+    }
+   ],
+   "cuidados": [
+    "Antes de afirmar que as sensações não são perigosas, confirme que a avaliação clínica foi feita (ECG, tireoide, exames pertinentes).",
+    "Evite explicar demais: uma ideia por vez, com exemplos do paciente.",
+    "Não prometa eliminar a ansiedade."
+   ],
+   "versao_curta": "Em 3 minutos: “a ansiedade é um alarme do corpo; quando fugimos, o alarme parece confirmar o perigo. Vamos treinar o corpo e a mente a aprender que ele toca sem perigo”.",
+   "materiais": [
+    "entendendo-ansiedade"
+   ]
+  },
+  {
+   "id": "automonitoramento",
+   "nome": "Automonitoramento: diário de ansiedade",
+   "tambem_chamada": [
+    "Diário de ansiedade",
+    "Registro de crises"
+   ],
+   "o_que_e": "Registro do paciente, em tempo real ou logo depois, de cada episódio de ansiedade: situação, intensidade, sensações, pensamentos e o que fez. Fornece dados para a formulação, mostra padrões que o paciente não percebe, fornece a linha de base e permite medir a mudança. O ato de registrar já reduz a reatividade ao sintoma.",
+   "quando_usar": "Desde a primeira sessão, por pelo menos uma semana antes de iniciar o tratamento específico e, depois, ao longo do tratamento.",
+   "passos": [
+    "Entregue a folha e explique que o objetivo é observar, e não mudar nada ainda.",
+    "Peça que preencha em cada episódio: data e hora, situação, nota de ansiedade (0 a 100), sensações físicas, pensamento principal e o que fez.",
+    "Distinga a ansiedade do dia a dia (nota média diária) dos episódios intensos (crises).",
+    "Marque o que foi evitado ou adiado (reuniões, deslocamentos, lugares, pessoas) e o que foi feito como segurança (acompanhante, celular, remédio).",
+    "Na sessão seguinte, revise os registros e procure padrões: horários, gatilhos, pensamentos repetidos, efeito das esquivas.",
+    "Use os dados para montar a hierarquia de exposição e escolher os pensamentos a testar.",
+    "Continue o registro simplificado ao longo do tratamento, com a nota de ansiedade média semanal."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Nesta semana, vamos só observar. Cada vez que a ansiedade aparecer, anote o que estava acontecendo e o que você pensou, sem tentar mudar nada."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Tenho medo de que anotar piore."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Costuma acontecer o contrário. Ao observar, você vê padrões e percebe que a ansiedade sobe e desce. Esse é o primeiro passo para ela perder força."
+    }
+   ],
+   "cuidados": [
+    "Evite registros muito longos, que se tornam fonte de ruminação.",
+    "Em pacientes que checam sintomas o tempo todo, limite o registro a horários fixos.",
+    "Em alexitimia ou baixa escolaridade, use registro simples ou oral."
+   ],
+   "versao_curta": "Em consulta breve, peça apenas a nota de ansiedade de 0 a 10 uma vez ao dia e o nome da situação que mais incomodou.",
+   "materiais": [
+    "diario-ansiedade"
+   ]
+  },
+  {
+   "id": "respiracao-relaxamento",
+   "nome": "Respiração lenta e relaxamento aplicado",
+   "tambem_chamada": [
+    "Respiração diafragmática",
+    "Relaxamento muscular progressivo",
+    "Applied relaxation"
+   ],
+   "o_que_e": "Treino de habilidades que reduzem a ativação fisiológica: respiração lenta com o diafragma e relaxamento muscular em etapas, que evolui para o relaxamento aplicado (Öst), em que o paciente aprende a relaxar em segundos em situações reais. Servem de ferramenta de manejo, e não de forma de evitar o medo. No TAG, o relaxamento aplicado tem eficácia semelhante à da TCC. Na hiperventilação, a respiração lenta reduz a sensação de falta de ar.",
+   "quando_usar": "No início do tratamento, para o paciente se sentir com um recurso de controle, e no TAG como componente central. Nunca como substituto da exposição.",
+   "passos": [
+    "Explique a função da respiração: respirar rápido e curto causa tontura e formigamento; respirar lento e profundo reduz os sintomas.",
+    "Ensine a respiração diafragmática: uma mão no peito e outra no abdômen; inspirar pelo nariz por 4 segundos fazendo a barriga subir; expirar devagar pela boca por 6 segundos. Treinar por 5 a 10 minutos, duas vezes ao dia, sentado e depois em pé.",
+    "Relaxamento muscular progressivo: tensionar e soltar cada grupo muscular por 5 a 7 segundos e 20 segundos (mãos, braços, ombros, pescoço, rosto, tronco, pernas). Fazer em 20 a 30 minutos, diariamente por 1 a 2 semanas.",
+    "Passe para o relaxamento sem tensão (liberação), de 5 a 7 minutos, e depois para o relaxamento por palavra-sinal (“calma”) associado à expiração, em 1 a 2 minutos.",
+    "Treine em situações reais crescentes, começando em casa e chegando a lugares com gatilho; o paciente se auto-instrui a relaxar a cada ativação percebida.",
+    "Aplicar em 20 a 30 segundos na vida real, e usar sempre que perceber os primeiros sinais de ansiedade. Reforce que a habilidade melhora com a prática.",
+    "Explique que a respiração não deve virar comportamento de segurança nem forma de evitar a sensação; nas exposições, ela é usada depois e não durante."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Coloque uma mão no peito e outra na barriga. Inspire pelo nariz contando até 4, deixando a barriga subir. Solte devagar contando até 6, como se soprasse uma vela."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Fiquei tonto."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É comum nas primeiras vezes, porque você estava respirando muito rápido. Vamos devagar, inspirando pouco ar e soltando mais longo."
+    }
+   ],
+   "cuidados": [
+    "Na asma, DPOC ou doença cardíaca, adapte e coordene com o clínico.",
+    "Se o paciente usa o relaxamento como segurança para não enfrentar situações, reorganize o uso.",
+    "Em pacientes com trauma, o relaxamento pode desencadear lembranças ou sensações; ofereça opção de manter os olhos abertos."
+   ],
+   "versao_curta": "Em 2 minutos: “inspire pelo nariz contando 4, solte pela boca contando 6, por 1 minuto. Use sempre que notar a ansiedade subir, antes de enfrentar a situação”.",
+   "materiais": [
+    "respiracao-relaxamento"
+   ]
+  },
+  {
+   "id": "reestruturacao-ansiedade",
+   "nome": "Questionamento de previsões catastróficas",
+   "tambem_chamada": [
+    "Descatastrofização",
+    "Teste de probabilidade",
+    "Perguntas do e se"
+   ],
+   "o_que_e": "Técnica cognitiva que examina as previsões do paciente (“vou desmaiar”, “vão rir de mim”, “vou perder o emprego”). Avalia a probabilidade real, o pior desfecho e a capacidade de lidar, em vez de aceitar a previsão como fato. Transforma o medo em uma hipótese testável. Prepara o paciente para as exposições e experimentos, e não os substitui.",
+   "quando_usar": "Em todos os transtornos de ansiedade, nas sessões 3 e 4 e durante as exposições, quando a previsão do paciente for muito forte.",
+   "passos": [
+    "Peça que o paciente anote a previsão em frase concreta e dê nota de crença (0 a 100) e de ansiedade (0 a 100).",
+    "Pergunte a probabilidade de o desfecho ocorrer (0 a 100%) e peça evidências a favor e contra, incluindo experiências passadas.",
+    "Pergunte o pior desfecho possível, o mais provável e o melhor. Estime a probabilidade de cada um.",
+    "Avalie a capacidade de lidar: “se o pior ocorresse, como você lidaria? O que já fez em situações parecidas? Quem poderia ajudar?”.",
+    "Identifique as distorções (catastrofização, leitura mental, raciocínio emocional) e nomeie com leveza.",
+    "Reavalie a nota de crença e proponha uma previsão alternativa realista.",
+    "Planeje um experimento ou exposição para testar a previsão na vida real."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você prevê que vai desmaiar no mercado. Quanto acredita nisso, de 0 a 100?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Uns 80."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Quantas vezes você teve essa sensação e quantas vezes desmaiou de fato?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Nunca desmaiei, mas poderia."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos checar. Na ansiedade a pressão sobe, e para desmaiar ela precisa cair. Vamos testar isso juntos?"
+    }
+   ],
+   "cuidados": [
+    "Evite oferecer reasseguramento repetido; devolva o foco ao teste.",
+    "Não use argumentos para convencer: use perguntas e dados.",
+    "Em previsões realistas (por exemplo, perda real de emprego), foque em resolução de problemas."
+   ],
+   "versao_curta": "Em consulta breve use três perguntas: “o que você acha que vai acontecer? Qual a chance real? O que você faria se acontecesse?”.",
+   "materiais": [
+    "previsoes-catastroficas"
+   ]
+  },
+  {
+   "id": "exposicao-interoceptiva",
+   "nome": "Exposição interoceptiva (pânico)",
+   "tambem_chamada": [
+    "Exposição a sensações corporais",
+    "Provocação de sintomas"
+   ],
+   "o_que_e": "Provocar de propósito, em ambiente seguro e de forma gradual, as sensações corporais que o paciente teme (palpitação, tontura, falta de ar, sudorese, despersonalização), para que ele aprenda que elas são desconfortáveis mas não perigosas e que passam sozinhas. É o núcleo do tratamento do pânico: quebra o medo das sensações e a espiral do pânico.",
+   "quando_usar": "Em transtorno de pânico, a partir da sessão 4 ou 5, depois de psicoeducação e avaliação clínica. Também em agorafobia com medo de sensações e em ansiedade de saúde.",
+   "passos": [
+    "Confirme avaliação clínica prévia e contraindicações (doença cardíaca ou respiratória instável, epilepsia, gravidez de risco).",
+    "Faça uma lista de exercícios e peça nota de 0 a 100 para a semelhança com o sintoma real e para o desconforto: hiperventilar por 1 minuto, girar na cadeira por 1 minuto, prender a respiração, respirar por canudo fino, subir escadas ou correr no lugar, tensionar o corpo, olhar-se no espelho, fixar o olhar em um ponto.",
+    "Demonstre cada exercício e faça junto, para o paciente não se sentir só.",
+    "Peça ao paciente que faça o exercício de modo intenso por 30 a 60 segundos e depois observe as sensações por 1 a 2 minutos, sem tentar controlar com respiração ou distração.",
+    "Compare o previsto e o ocorrido: “o que você achou que ia acontecer? O que aconteceu?”. Registre o desconforto e a semelhança.",
+    "Repita os exercícios que provocam sensações até que o desconforto caia a cerca de metade ou menos, com a previsão catastrófica desmentida.",
+    "Programe a prática diária em casa (2 a 3 exercícios, 3 vezes) e registre. Combine com exposições in vivo a situações evitadas.",
+    "Remova comportamentos de segurança: remédios “de reserva”, garrafa de água, acompanhante, saída fácil, quando o paciente se sentir pronto."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos respirar rápido por um minuto, como quando você entra em pânico. Eu faço junto. Depois vamos ver o que acontece com o corpo."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Meu coração disparou e a cabeça ficou leve."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Era isso que você temia? E o que aconteceu depois, quando paramos? Você desmaiou? Passou sozinho?"
+    }
+   ],
+   "cuidados": [
+    "Não use a respiração lenta ou distração durante a exposição, pois eles funcionam como segurança.",
+    "Cuidado com hiperventilação em asma grave, gestação e doença cardiovascular.",
+    "Em pacientes com trauma, observe sintomas dissociativos e adapte o ritmo."
+   ],
+   "versao_curta": "Em consulta de 20 minutos, faça com o paciente um exercício simples (girar na cadeira ou respirar rápido por 30 segundos) e ensine a repetir em casa.",
+   "materiais": [
+    "exposicao-interoceptiva"
+   ]
+  },
+  {
+   "id": "exposicao-in-vivo-ansiedade",
+   "nome": "Exposição in vivo gradual (agorafobia e fobias)",
+   "tambem_chamada": [
+    "Hierarquia de exposição",
+    "Exposição ao vivo",
+    "Enfrentamento gradual"
+   ],
+   "o_que_e": "Contato planejado, gradual e repetido com situações evitadas (shoppings, ônibus, filas, dirigir, estar sozinho, elevadores), com prevenção dos comportamentos de segurança. Permite que o paciente aprenda por experiência direta que o perigo previsto não ocorre e que ele consegue lidar com o desconforto. É a intervenção com maior evidência em agorafobia e em fobias específicas.",
+   "quando_usar": "Em pânico com agorafobia, fobias específicas, ansiedade em transporte e outras esquivas. Começa depois da psicoeducação e das primeiras habilidades.",
+   "passos": [
+    "Mapeie as situações evitadas e dê notas de 0 a 100 para o medo previsto em cada uma.",
+    "Monte uma hierarquia de 10 a 15 itens, do mais fácil ao mais difícil, e inclua variações (sozinho, horário de pico, distância de casa).",
+    "Defina a previsão do paciente para o primeiro item, a nota de crença e o comportamento de segurança a retirar.",
+    "Faça a exposição com o paciente (ou pela primeira vez sozinho), mantendo-se na situação até a ansiedade cair ou até a previsão ser testada, em geral 30 a 60 minutos.",
+    "Registre ansiedade antes, no pico e depois, e compare a previsão com o resultado.",
+    "Em casa, repetir diariamente o mesmo item por 3 a 5 dias, até a ansiedade cair a menos da metade, e então subir um degrau.",
+    "Varie contextos, horários e condições (cansaço, café, tensão) e remova comportamentos de segurança.",
+    "Reforce cada avanço e discuta contratempos como oportunidades de aprendizagem."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Hoje vamos entrar no ônibus e ficar por três pontos. O que você acha que pode acontecer?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Vou passar mal e não vou conseguir sair."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos medir o desconforto a cada parada e ver se isso se confirma."
+    }
+   ],
+   "cuidados": [
+    "Exposições curtas demais, que terminam no pico, reforçam a esquiva.",
+    "Cuidado com o uso de benzodiazepínico “só para enfrentar a situação”, que funciona como segurança.",
+    "Em fobias específicas simples (sangue, injeção), orientações próprias, como tensão aplicada."
+   ],
+   "versao_curta": "Em consulta breve: escolha uma situação evitada de nota 30 a 50, peça que o paciente a enfrente 3 vezes na semana por 30 minutos, sem segurança, e anote a ansiedade antes e depois.",
+   "materiais": [
+    "hierarquia-ansiedade",
+    "registro-exposicao-ansiedade"
+   ]
+  },
+  {
+   "id": "experimentos-sociais",
+   "nome": "Experimentos sociais, foco de atenção e vídeo-feedback (fobia social)",
+   "tambem_chamada": [
+    "Terapia cognitiva de Clark e Wells",
+    "Treino de atenção externa",
+    "Retirada de comportamentos de segurança"
+   ],
+   "o_que_e": "Núcleo do tratamento da fobia social: o paciente testa previsões sociais (“vão achar que sou estranho”) em duas condições, com e sem comportamentos de segurança e com atenção em si e depois com atenção externa. O vídeo-feedback corrige a imagem distorcida que o paciente tem de si. Resulta em redução da ansiedade e da autocrítica.",
+   "quando_usar": "Fobia social generalizada e de desempenho, a partir da sessão 4 ou 5, depois de formular o modelo individual.",
+   "passos": [
+    "Construa com o paciente o ciclo individual: situação, pensamento automático (“vou gaguejar”), sensações, foco de atenção em si, imagem negativa de si, comportamentos de segurança, ruminação antes e depois.",
+    "Mostre o efeito dos comportamentos de segurança e da atenção em si com um experimento na sessão: conversar por 3 minutos com segurança e atenção em si, e depois sem segurança e com foco externo.",
+    "Compare ansiedade, desempenho percebido e reação do outro nas duas condições. Pergunte o que aprendeu.",
+    "Vídeo-feedback: peça que o paciente descreva como acha que parece, grave um breve discurso ou conversa, e assista com olhar de “estranho”. Compare a previsão com o vídeo.",
+    "Treine atenção externa: observar o interlocutor, o ambiente, o conteúdo da conversa, em vez de monitorar o próprio corpo.",
+    "Planeje experimentos na vida real, com a previsão, o comportamento a suprimir e o que observar nas reações dos outros (pergunta casual a desconhecidos, contato visual, fala em reunião).",
+    "Trabalhe a ruminação pós-evento: ensine a fazer uma revisão estruturada e curta, sem ruminar por horas.",
+    "Reveja crenças centrais (“sou desinteressante”) com registro de evidências ao longo das semanas."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você acha que está tremendo muito e que isso é visível. Vamos gravar uma fala curta e depois assistir juntos. O que você acha que vai ver?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Que estou vermelho e suando."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "E o que vimos no vídeo? Quanto do que você sentiu estava visível para quem olhava?"
+    }
+   ],
+   "cuidados": [
+    "Prepare o vídeo-feedback para evitar autocrítica excessiva: peça que descreva o que vê, como se fosse um estranho.",
+    "Experimentos precisam ser seguros e em escala crescente.",
+    "Atenção externa não é distração: o paciente se envolve de fato com a conversa."
+   ],
+   "versao_curta": "Em consulta breve: peça um experimento social para a semana (“puxe conversa com o caixa ou pergunte a hora a um desconhecido”), com a previsão e o resultado anotados.",
+   "materiais": [
+    "experimento-social"
+   ]
+  },
+  {
+   "id": "manejo-preocupacao",
+   "nome": "Manejo da preocupação e da incerteza (TAG)",
+   "tambem_chamada": [
+    "Tempo de preocupação",
+    "Treino de tolerância à incerteza",
+    "Resolução de problemas na preocupação"
+   ],
+   "o_que_e": "Conjunto de intervenções para o TAG: identificar o que é preocupação produtiva (há algo a fazer) e improdutiva (“e se...”), adiar a preocupação para um horário fixo (tempo de preocupar), resolver problemas concretos, exposição à incerteza e questionamento das crenças positivas sobre a preocupação. O objetivo é mudar a relação com a preocupação, e não eliminar pensamentos.",
+   "quando_usar": "No TAG, depois das habilidades iniciais, e em ansiedade com ruminação importante.",
+   "passos": [
+    "Registre as preocupações por uma semana: tema, hora, duração e intensidade. Divida os temas em atuais (com solução possível) e hipotéticos (“e se...”).",
+    "Ensine a pergunta-chave: “há algo que eu possa fazer agora a esse respeito?”. Se sim, resolva o problema; se não, é uma preocupação hipotética.",
+    "Para o que tem solução: passo a passo (definir o problema, listar opções, escolher, planejar, executar, avaliar).",
+    "Para o hipotético: tempo de preocupação. Escolher 15 a 30 minutos por dia, sempre no mesmo lugar e horário, fora da hora de dormir. Anotar a preocupação que aparece fora do horário e adiar para o horário combinado.",
+    "No horário combinado, preocupar-se de propósito e depois fazer uma atividade. Nas semanas seguintes, reduzir o tempo gradualmente.",
+    "Exposição à incerteza: o paciente pratica agir sem certeza (decidir sem pesquisar, delegar, não checar), com scripts do tipo “talvez sim, talvez não”.",
+    "Questione crenças positivas (“se eu me preocupar, não será pior”, “preocupar é responsável”): peça evidências, custos e vantagens.",
+    "Reveja o registro e ajuste: percentagem do dia preocupando, nível de ansiedade e funcionamento."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Essa preocupação com a prova tem algo que você possa fazer hoje? Se sim, vamos planejar. Se for “e se eu não passar?”, o plano é anotar e deixar para o horário de preocupação."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Mas se eu não me preocupar, vai dar errado."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos testar isso: nas últimas preocupações, quais aconteceram de fato? E o que a preocupação mudou?"
+    }
+   ],
+   "cuidados": [
+    "Não use o tempo de preocupar como forma de aumentar a ruminação: mantenha curto e com início e fim.",
+    "Cuidado com reasseguramento, que reforça a necessidade de certeza.",
+    "Em quem tem preocupações com problemas reais graves, faça resolução de problemas antes."
+   ],
+   "versao_curta": "Em 3 minutos: “anote a preocupação, pergunte se há algo a fazer hoje e, se não, deixe para o horário de 15 minutos que reservamos à noite”.",
+   "materiais": [
+    "registro-preocupacoes",
+    "tempo-preocupar"
+   ]
+  },
+  {
+   "id": "prevencao-recaida-ansiedade",
+   "nome": "Prevenção de recaída nos transtornos de ansiedade",
+   "tambem_chamada": [
+    "Plano de manutenção",
+    "Sessões de reforço"
+   ],
+   "o_que_e": "Preparação para que o paciente mantenha os ganhos: continuar se expondo, reconhecer sinais precoces de recaída (esquiva, aumento de segurança), agir cedo e distinguir lapso de recaída. A recaída é comum depois do fim do tratamento, sobretudo em períodos de estresse e nas retiradas de fármaco.",
+   "quando_usar": "Nas últimas 2 a 3 sessões e nos reforços em 1, 3 e 6 meses.",
+   "passos": [
+    "Revise o progresso com escalas e funcionamento: o que o paciente já faz que antes evitava.",
+    "Liste as habilidades que ele pretende manter (exposição, respiração, experimentos, tempo de preocupar).",
+    "Identifique situações de risco (estresse, doença, mudanças, luto, redução do fármaco) e sinais precoces de recaída.",
+    "Escreva o plano: ao primeiro sinal, retomar exposição ao item que começou a evitar, registro por uma semana e contato com o terapeuta se persistir por 2 semanas.",
+    "Combine exposições de manutenção semanais por 3 meses e mensais depois.",
+    "Normalize lapsos e esclareça que ter dias de ansiedade é normal.",
+    "Alinhe com o médico o plano para o fármaco (manter por 12 meses ou mais depois da remissão e reduzir de forma gradual)."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quando você perceber que voltou a evitar o ônibus, o que faz?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Volto à exposição por uma semana, começando por duas paradas."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso mesmo. Um deslize não apaga o que você aprendeu."
+    }
+   ],
+   "cuidados": [
+    "Não prometa que a ansiedade nunca voltará.",
+    "Atenção a pacientes que mantêm segurança mesmo no fim; revise a retirada dos comportamentos de segurança.",
+    "Reforce a redução gradual de benzodiazepínicos com plano escrito."
+   ],
+   "versao_curta": "Em consulta de retorno, pergunte: “houve algo novo que você começou a evitar? Qual exposição você fez no último mês?”. Combine uma exposição para o próximo mês.",
+   "materiais": [
+    "plano-recaida-ansiedade"
+   ]
+  }
+ ],
+ "frases_chave": [
+  {
+   "momento": "Avaliação",
+   "frases": [
+    "Descreva a última vez em que você sentiu muita ansiedade. O que estava acontecendo e o que passou pela sua cabeça?",
+    "O que você sente no corpo? O que teme que aconteça quando isso começa?",
+    "O que você evita ou deixou de fazer por causa disso? O que faz para se sentir mais seguro (acompanhante, remédio, água)?",
+    "Quanto tempo do seu dia você gasta preocupado? Isso é difícil de controlar?",
+    "Você usa álcool, cafeína, remédios ou outras substâncias para lidar com a ansiedade?"
+   ]
+  },
+  {
+   "momento": "Psicoeducação e previsões",
+   "frases": [
+    "O seu corpo está tocando um alarme, e o alarme não é perigoso por si só.",
+    "O que você acha que vai acontecer? Quanto acredita, de 0 a 100?",
+    "Quantas vezes você já sentiu isso, e quantas vezes o pior aconteceu?",
+    "Se isso acontecer, o que você faria? Já passou por algo parecido?"
+   ]
+  },
+  {
+   "momento": "Exposição",
+   "frases": [
+    "Vamos treinar o seu corpo e o seu cérebro a aprender que isso não é perigoso.",
+    "Qual é a nota da ansiedade agora? O que mudou nos últimos minutos?",
+    "Fique com a sensação sem fazer nada para escapar. Vamos observar o que acontece.",
+    "O que você achava que ia acontecer? O que aconteceu de fato?"
+   ]
+  },
+  {
+   "momento": "Fobia social",
+   "frases": [
+    "Como você acha que as pessoas o veem agora? O que mostraria isso?",
+    "Onde está a sua atenção: em você ou na pessoa e na conversa?",
+    "O que você faz para parecer menos ansioso? E se não fizesse?",
+    "Depois da situação, o que você repassa na cabeça? Isso ajuda?"
+   ]
+  },
+  {
+   "momento": "TAG",
+   "frases": [
+    "Essa preocupação tem algo que você possa fazer hoje? Se sim, qual o primeiro passo?",
+    "Se não há o que fazer agora, podemos deixar para o seu horário de preocupação.",
+    "O que você ganha e o que perde ao se preocupar tanto?",
+    "Das coisas com que você se preocupou na semana passada, quantas aconteceram?"
+   ]
+  }
+ ],
+ "na_consulta": {
+  "principio": "O psiquiatra pode usar o núcleo da TCC em consultas de 15 a 30 minutos: explicar o ciclo da ansiedade, ensinar a respiração lenta em 1 minuto, questionar uma previsão catastrófica e combinar uma exposição gradual de uma linha (por exemplo, “dirigir até o mercado três vezes na semana”). Isso complementa o fármaco e prepara o encaminhamento. Em casos moderados a graves, ou se não houver melhora em 6 a 8 semanas, encaminhe para TCC com exposição supervisionada.",
+  "roteiro": [
+   {
+    "tempo": "2 min",
+    "acao": "Aplicar GAD-7 ou escala do transtorno e perguntar sobre esquivas da semana.",
+    "fala": "O que você deixou de fazer por causa da ansiedade nesta semana? Qual foi a nota de ansiedade média, de 0 a 10?"
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Identificar a previsão catastrófica e sua probabilidade.",
+    "fala": "O que você acha que ia acontecer? Quanto acredita, de 0 a 100? O que mostra isso na prática?"
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Ensinar respiração lenta (4 segundos para inspirar, 6 para expirar) ou outra habilidade breve.",
+    "fala": "Vamos treinar uma respiração lenta por 1 minuto. Use antes de enfrentar a situação, e não para fugir dela."
+   },
+   {
+    "tempo": "5 min",
+    "acao": "Combinar a exposição da semana: item, frequência e como registrar.",
+    "fala": "Até a próxima consulta, faça isto três vezes, sem acompanhante e sem remédio extra, e anote a ansiedade antes e depois."
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Revisar o fármaco e a tolerância; planejar a redução de benzodiazepínico, se houver.",
+    "fala": "Vamos manter a dose e, se estiver bem, reduzir o benzodiazepínico em pequenos passos, junto com as exposições."
+   },
+   {
+    "tempo": "2 min",
+    "acao": "Pedir resumo ao paciente e marcar o retorno.",
+    "fala": "Qual é o plano da semana? Qual é o primeiro passo?"
+   }
+  ],
+  "limites": [
+   "Não use exposição interoceptiva em consulta curta sem avaliação clínica prévia e conhecimento da técnica.",
+   "Evite oferecer reasseguramento repetido ou orientar a respiração como forma de escapar do medo.",
+   "Pânico grave com agorafobia, fobia social incapacitante, TAG refratário ou comorbidade importante: encaminhe para TCC específica."
+  ]
+ },
+ "medidas": [
+  {
+   "nome": "GAD-7",
+   "escala_id": "gad7",
+   "uso": "Linha de base e a cada 2 a 4 semanas. Escores de 5, 10 e 15 marcam ansiedade leve, moderada e grave. Queda de 50% ou mais indica resposta.",
+   "referencia": "Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. Arch Intern Med 2006;166(10):1092-1097."
+  },
+  {
+   "nome": "Escala de Ansiedade Social de Liebowitz (LSAS)",
+   "escala_id": "lsas",
+   "uso": "Na avaliação, no meio e no fim do tratamento da fobia social. Escores acima de 30 sugerem fobia social; acima de 60, o subtipo generalizado. Queda de 30 a 50% indica resposta, conforme o critério adotado.",
+   "referencia": "Liebowitz MR. Social phobia. Mod Probl Pharmacopsychiatry 1987;22:141-173."
+  },
+  {
+   "nome": "Escala de Ansiedade de Hamilton (HAM-A)",
+   "escala_id": "hama",
+   "uso": "Avaliação clínica de gravidade da ansiedade (14 itens), em estudos e na prática clínica, com foco em sintomas psíquicos e somáticos.",
+   "referencia": "Hamilton M. The assessment of anxiety states by rating. Br J Med Psychol 1959;32(1):50-55."
+  },
+  {
+   "nome": "Escala de Gravidade do Transtorno de Pânico (PDSS)",
+   "escala_id": null,
+   "uso": "Entrevista de 7 itens sobre frequência dos ataques, ansiedade antecipatória, esquiva e interferência. Útil para acompanhar a resposta no pânico.",
+   "referencia": "Shear MK, Brown TA, Barlow DH, et al. Multicenter collaborative Panic Disorder Severity Scale. Am J Psychiatry 1997;154(11):1571-1575.",
+   "onde_obter": "Disponível na literatura científica; confirme os termos de uso para versões traduzidas."
+  },
+  {
+   "nome": "Social Phobia Inventory (SPIN)",
+   "escala_id": null,
+   "uso": "Autorrelato breve de 17 itens para fobia social; ponto de corte 19 para rastreio. Útil em atenção primária.",
+   "referencia": "Connor KM, Davidson JRT, Churchill LE, et al. Psychometric properties of the Social Phobia Inventory (SPIN). Br J Psychiatry 2000;176:379-386.",
+   "onde_obter": "Instrumento protegido por direito autoral (Jonathan Davidson); o uso requer autorização do autor. Confirme a versão em português."
+  },
+  {
+   "nome": "Penn State Worry Questionnaire (PSWQ)",
+   "escala_id": null,
+   "uso": "Autorrelato de 16 itens que mede a preocupação patológica no TAG. Escores acima de 45 sugerem preocupação clínica.",
+   "referencia": "Meyer TJ, Miller ML, Metzger RL, Borkovec TD. Development and validation of the Penn State Worry Questionnaire. Behav Res Ther 1990;28(6):487-495.",
+   "onde_obter": "Disponível na literatura científica; confirme a versão em português e os termos de uso."
+  },
+  {
+   "nome": "Diário de ansiedade e registro de exposições",
+   "escala_id": null,
+   "uso": "Nota de ansiedade, evitações e exposições feitas por semana. Mostra a queda da ansiedade e o aumento das atividades.",
+   "referencia": "Barlow DH, Craske MG. Mastery of your anxiety and panic: workbook. 4th ed. New York: Oxford University Press; 2007.",
+   "onde_obter": "Material de impressão neste módulo (diário de ansiedade e registro de exposições)."
+  }
+ ],
+ "dificuldades": {
+  "resistencias": [
+   {
+    "situacao": "Paciente evita fazer a exposição",
+    "manejo": "Reveja o racional, reduza o primeiro item, faça junto na sessão, use a nota de 30 a 40 e enfatize o controle do paciente. Explore o que ele prevê e use entrevista motivacional quando houver ambivalência."
+   },
+   {
+    "situacao": "Comportamentos de segurança sutis (água, celular, acompanhante, benzodiazepínico “por precaução”)",
+    "manejo": "Identifique e liste. Teste a exposição com e sem o comportamento de segurança e compare os resultados."
+   },
+   {
+    "situacao": "Ansiedade não cai durante a exposição",
+    "manejo": "Verifique se há segurança oculta, tempo curto ou distração. Foque na aprendizagem (previsão versus resultado), e não só na habituação."
+   },
+   {
+    "situacao": "Paciente com medo da própria respiração ou das sensações",
+    "manejo": "Use exposição interoceptiva com graduação, comece com exercícios de menor semelhança e acompanhe junto."
+   },
+   {
+    "situacao": "Uso diário de benzodiazepínico",
+    "manejo": "Estabilize a dose, inicie a retirada gradual com cronograma escrito (5 a 10% a cada 1 a 2 semanas), e combine com exposição e TCC-I se houver insônia."
+   },
+   {
+    "situacao": "Preocupação transformada em ritual (checagem, pesquisa na internet)",
+    "manejo": "Identifique o comportamento como segurança, combine regras de redução e use o tempo de preocupar."
+   },
+   {
+    "situacao": "Depressão ou comorbidade com TOC e TEPT",
+    "manejo": "Defina o transtorno principal, trate com o protocolo específico (ver outros módulos) e ajuste o ritmo das exposições."
+   },
+   {
+    "situacao": "Fobia social com mutismo ou evitação de sessão",
+    "manejo": "Comece com exercícios dentro da sessão, evite pressionar com exposições grandes e use o vídeo-feedback com cuidado."
+   }
+  ],
+  "erros": [
+   "Oferecer apenas relaxamento ou respiração, sem exposição, em quadros que exigem enfrentamento.",
+   "Permitir ou incentivar comportamentos de segurança, como levar remédio “de reserva”.",
+   "Interromper a exposição no pico de ansiedade, reforçando a esquiva.",
+   "Dar reasseguramento repetido sobre os sintomas físicos ou os resultados de exames.",
+   "Começar por itens muito difíceis da hierarquia.",
+   "Tratar pânico apenas com benzodiazepínico, sem TCC e sem ISRS.",
+   "Esquecer de investigar tireoide, cafeína, substâncias e depressão antes de iniciar o tratamento.",
+   "Encerrar a TCC sem plano de reforço e de retirada gradual dos fármacos."
+  ]
+ },
+ "farmaco": {
+  "interacao": "TCC e ISRS ou IRSN são tratamentos de primeira linha nos transtornos de ansiedade. Em quadros leves a moderados, a TCC isolada é tão eficaz quanto o fármaco e protege melhor contra recaída depois do fim do tratamento. A combinação é útil em casos graves, com comorbidade ou quando o paciente não tolera exposição sem apoio farmacológico, mas o ganho agudo extra não se mantém necessariamente depois de suspender o fármaco. Os benzodiazepínicos aliviam rapidamente, mas em uso regular reduzem a aprendizagem da exposição, favorecem a dependência e geram recaída na retirada, por isso devem ser usados por prazo curto e retirados com TCC. O propranolol alivia sintomas físicos na ansiedade de desempenho, mas não trata a fobia social.",
+  "combinacoes": [
+   {
+    "condicao": "Transtorno de pânico",
+    "tipo": "sinergia",
+    "titulo": "TCC e ISRS no pânico",
+    "texto": "Em pânico moderado a grave, a combinação de ISRS (sertralina, escitalopram, paroxetina) ou venlafaxina com TCC melhora a resposta aguda em parte dos pacientes. Ao suspender o fármaco, o grupo que recebeu só fármaco recai mais do que o que fez TCC (Barlow 2000). Comece o ISRS em dose baixa para evitar piora inicial e inicie as exposições de modo gradual.",
+    "farmacos": [
+     "sertralina",
+     "escitalopram",
+     "paroxetina",
+     "venlafaxina"
+    ]
+   },
+   {
+    "condicao": "Fobia social",
+    "tipo": "sinergia",
+    "titulo": "TCC e ISRS na fobia social",
+    "texto": "Na fobia social, a terapia cognitiva individual é a de maior efeito isolado e os ensaios não mostram vantagem consistente da combinação. Reserve o fármaco (ISRS ou IRSN) para casos graves, com comorbidade ou quando não há acesso a TCC.",
+    "farmacos": [
+     "sertralina",
+     "escitalopram",
+     "paroxetina",
+     "venlafaxina"
+    ]
+   },
+   {
+    "condicao": "TAG",
+    "tipo": "sinergia",
+    "titulo": "TCC e antidepressivo no TAG",
+    "texto": "No TAG, TCC e ISRS ou IRSN têm eficácia semelhante, e a combinação é útil em casos graves, em idosos (Wetherell 2013, com ganho na preocupação) ou em quem tem resposta parcial. Evite benzodiazepínicos como tratamento de manutenção.",
+    "farmacos": [
+     "escitalopram",
+     "sertralina",
+     "venlafaxina",
+     "duloxetina"
+    ]
+   },
+   {
+    "condicao": "Dependência de benzodiazepínicos",
+    "tipo": "retirada",
+    "titulo": "TCC na retirada de benzodiazepínico",
+    "texto": "A redução gradual do benzodiazepínico (5 a 10% da dose a cada 1 a 2 semanas) associada a TCC aumenta a taxa de suspensão e reduz a recaída. Combine a retirada com exposição ao que era evitado e, em quem usa para dormir, com TCC-I.",
+    "farmacos": [
+     "clonazepam",
+     "alprazolam",
+     "lorazepam",
+     "diazepam",
+     "bromazepam"
+    ]
+   },
+   {
+    "condicao": "Transtornos de ansiedade",
+    "tipo": "cuidado",
+    "titulo": "Benzodiazepínicos durante a exposição",
+    "texto": "Doses regulares de benzodiazepínico durante a exposição reduzem a aprendizagem e aumentam a recaída depois da retirada (por exemplo, alprazolam com exposição no pânico). Evite o uso “se necessário” antes de enfrentar a situação, que funciona como segurança.",
+    "farmacos": [
+     "alprazolam",
+     "clonazepam",
+     "lorazepam"
+    ]
+   },
+   {
+    "condicao": "Ansiedade de desempenho",
+    "tipo": "sinergia",
+    "titulo": "Propranolol pontual com exposição",
+    "texto": "Propranolol em dose baixa, 30 a 60 minutos antes de uma apresentação, reduz tremor e taquicardia e pode ajudar o paciente a se expor. Teste a dose antes do evento, evite em asma, bradicardia e hipotensão e use junto com técnicas de atenção e exposição, e não no lugar delas.",
+    "farmacos": [
+     "propranolol"
+    ]
+   }
+  ]
+ },
+ "formacao": {
+  "caminho": "A formação em TCC para ansiedade se faz em cursos de especialização em TCC com módulos de transtornos de ansiedade, em programas de aperfeiçoamento em hospitais universitários e em cursos específicos (terapia cognitiva para fobia social, tratamento do pânico, manejo do TAG). Protocolos manualizados (Barlow e Craske para pânico, Clark e Wells para fobia social, Dugas para TAG) são a base de treino, com supervisão de casos reais. No Brasil, serviços universitários como o Laboratório de Pânico e Respiração do Instituto de Psiquiatria da UFRJ e programas de ansiedade de hospitais de clínicas são referências.",
+  "supervisao": "Supervisão de casos com revisão do diário, da hierarquia e das exposições é o fator que mais pesa. Procure treino que inclua conduzir exposições com acompanhamento e treino em exposição interoceptiva.",
+  "regulamentacao": "No Brasil a psicoterapia não tem lei específica de regulamentação. Psicólogos e psiquiatras são os profissionais reconhecidos pelos respectivos conselhos (CFP e CFM), e a ABP defende que a psicoterapia faz parte da formação do psiquiatra. A discussão sobre regulamentação segue no Congresso. Confira sempre o registro profissional e a formação específica do terapeuta.",
+  "onde_encontrar": "Ambulatórios de ansiedade de hospitais universitários, serviços-escola de psicologia, associações de TCC e clínicas particulares. Ao encaminhar, pergunte se o terapeuta faz exposição (inclusive interoceptiva e na vida real) e se conhece o protocolo do transtorno do paciente, e não só técnicas de relaxamento.",
+  "sus": "TCC para ansiedade é oferecida em parte da rede, sobretudo em grupos de psicólogos da atenção primária, CAPS e ambulatórios de saúde mental, e em serviços universitários. Há muita variação entre municípios, e a espera costuma ser longa. Grupos psicoeducativos e técnicas aplicadas na consulta médica são alternativas quando não há vaga."
+ },
+ "materiais": [
+  {
+   "id": "entendendo-ansiedade",
+   "titulo": "Entendendo a ansiedade",
+   "subtitulo": "O que acontece no corpo e por que o medo se mantém",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas duas primeiras sessões, depois de explicar o ciclo com um exemplo do paciente.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma e anote o que não ficou claro.",
+    "Depois, preencha o ciclo com um exemplo seu.",
+    "Esta folha explica a ansiedade em geral. O seu terapeuta vai ajustar ao seu caso."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "A ansiedade não é perigosa",
+     "texto": "A ansiedade é o **alarme natural do corpo**. Quando percebe uma ameaça, o corpo se prepara para fugir ou lutar: o coração acelera (leva mais sangue aos músculos), a respiração fica mais rápida (traz mais oxigênio), a pele transpira (esfria o corpo), os músculos se tensionam. Essas sensações são desconfortáveis, mas não fazem mal. Elas passam sozinhas em alguns minutos.\n\nNos transtornos de ansiedade, o alarme toca **sem perigo real**, ou toca forte demais. A mente interpreta as sensações como sinal de perigo (“vou ter um infarto”, “vou perder o controle”, “vão rir de mim”), e isso aumenta o medo."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "O ciclo que mantém a ansiedade",
+     "itens": [
+      "**Gatilho:** uma situação, um pensamento ou uma sensação do corpo.",
+      "**Interpretação de perigo:** “algo ruim vai acontecer”.",
+      "**Ansiedade:** o coração acelera, falta o ar, a cabeça gira, a mente fica cheia de “e se”.",
+      "**Fuga ou segurança:** evito o lugar, saio da situação, levo alguém comigo, tomo um remédio “por garantia”.",
+      "**Alívio curto:** o desconforto cai, mas o cérebro aprende que a fuga era necessária, e o medo fica maior da próxima vez."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Como o tratamento ajuda",
+     "texto": "Você vai aprender a entender o seu corpo, a testar os pensamentos de perigo e a enfrentar aos poucos o que evita. Cada vez que você enfrenta uma situação sem fugir, o cérebro aprende que o perigo era menor do que parecia.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "O ciclo no meu caso",
+     "itens": [
+      {
+       "rotulo": "Gatilho",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que passou pela minha cabeça",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que senti no corpo",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que fiz (evitei, fugi, busquei segurança)",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diario-ansiedade",
+   "titulo": "Diário de ansiedade",
+   "subtitulo": "Anotar por uma semana, sem tentar mudar nada",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na primeira sessão, para a linha de base.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Anote cada vez que a ansiedade ficar forte, logo depois que passar.",
+    "Dê uma nota de 0 (nenhuma) a 100 (a pior possível).",
+    "Anote também o que você evitou ou deixou de fazer por causa da ansiedade."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Dia e hora",
+      "Onde estava e o que acontecia",
+      "Nota (0 a 100)",
+      "O que senti no corpo",
+      "O que pensei",
+      "O que fiz ou evitei"
+     ],
+     "pesos": [
+      0.9,
+      1.7,
+      0.8,
+      1.5,
+      1.8,
+      1.7
+     ],
+     "linhas": [
+      [
+       "Exemplo: terça, 15h",
+       "No mercado, na fila do caixa",
+       "80",
+       "Coração acelerado, tontura",
+       "Vou passar mal e todo mundo vai ver",
+       "Larguei o carrinho e saí"
+      ]
+     ],
+     "linhas_vazias": 10,
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Resumo da semana",
+     "itens": [
+      {
+       "rotulo": "Nota média de ansiedade na semana (0 a 10)",
+       "meia": true
+      },
+      {
+       "rotulo": "Número de crises fortes",
+       "meia": true
+      },
+      {
+       "rotulo": "Coisas que evitei",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "respiracao-relaxamento",
+   "titulo": "Respiração lenta e relaxamento",
+   "subtitulo": "Uma habilidade que se aprende com prática diária",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas sessões 3 e 4, depois de treinar com o terapeuta.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data de início"
+   ],
+   "instrucoes": [
+    "Treine duas vezes por dia, mesmo quando estiver calmo. É como um músculo: melhora com a prática.",
+    "Use antes de enfrentar uma situação difícil. Não use para fugir dela.",
+    "Anote os treinos na tabela."
+   ],
+   "blocos": [
+    {
+     "tipo": "passos",
+     "titulo": "Respiração lenta (5 a 10 minutos)",
+     "itens": [
+      "Sente-se com as costas apoiadas. Uma mão no peito e outra na barriga.",
+      "Inspire pelo nariz contando até 4, deixando a barriga subir. O peito quase não se mexe.",
+      "Solte o ar devagar pela boca contando até 6, como se soprasse uma vela.",
+      "Repita por 5 a 10 minutos, sem forçar. Se ficar tonto, respire mais devagar.",
+      "Pense na palavra “calma” ao soltar o ar."
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Relaxamento muscular (20 minutos, no início)",
+     "estilo": "numero",
+     "itens": [
+      "Mãos e antebraços: aperte os punhos por 5 segundos e solte por 20 segundos.",
+      "Braços: dobre os cotovelos e tensione os braços; solte.",
+      "Ombros e pescoço: levante os ombros até as orelhas; solte.",
+      "Rosto: franza a testa, feche os olhos e aperte a mandíbula; solte.",
+      "Peito e barriga: inspire fundo, segure e solte; contraia a barriga e solte.",
+      "Pernas e pés: estique as pernas, aponte os dedos para cima e depois para baixo; solte.",
+      "Termine respirando devagar, sentindo o corpo pesado e solto."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meus treinos",
+     "colunas": [
+      "Dia",
+      "Manhã (sim, não)",
+      "Noite (sim, não)",
+      "Ansiedade antes (0 a 10)",
+      "Ansiedade depois (0 a 10)"
+     ],
+     "pesos": [
+      1,
+      1.2,
+      1.2,
+      1.4,
+      1.4
+     ],
+     "linhas_vazias": 5,
+     "altura": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "previsoes-catastroficas",
+   "titulo": "Testando o que eu acho que vai acontecer",
+   "subtitulo": "Quando a mente prevê o pior",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas sessões 3 e 4, preenchida em conjunto na sessão e depois em casa.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva o que você tem medo que aconteça, em uma frase.",
+    "Responda às perguntas com fatos e com a sua experiência passada.",
+    "No final, escreva uma previsão mais realista."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "A situação e a previsão",
+     "itens": [
+      {
+       "rotulo": "Situação",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que eu temo que aconteça",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quanto acredito (0 a 100)",
+       "meia": true
+      },
+      {
+       "rotulo": "Minha ansiedade (0 a 100)",
+       "meia": true
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Examinando a previsão",
+     "itens": [
+      {
+       "rotulo": "Quantas vezes já passei por situação parecida e o pior aconteceu?",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Fatos que apoiam a minha previsão",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Fatos que contradizem a minha previsão",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O pior que poderia acontecer; como eu lidaria",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que provavelmente aconteceria",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Depois de pensar",
+     "itens": [
+      {
+       "rotulo": "Uma previsão mais realista",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quanto acredito agora (0 a 100)",
+       "meia": true
+      },
+      {
+       "rotulo": "Minha ansiedade agora (0 a 100)",
+       "meia": true
+      },
+      {
+       "rotulo": "Como posso testar isso na prática",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hierarquia-ansiedade",
+   "titulo": "Minha escada de exposição",
+   "subtitulo": "As situações que a ansiedade me faz evitar, da mais fácil à mais difícil",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas sessões 3 a 5, para preencher com o terapeuta.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva as situações que você evita ou enfrenta com muito medo, uma em cada degrau.",
+    "Dê uma nota de 0 a 100 para o medo de cada uma.",
+    "Começaremos por um degrau de 30 a 50 e subiremos aos poucos."
+   ],
+   "blocos": [
+    {
+     "tipo": "etapas",
+     "n": 10,
+     "medida": "Medo (0 a 100)",
+     "rotulo": "Situação, da mais difícil (em cima) à mais fácil (embaixo)",
+     "itens": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Exemplo (agorafobia)",
+     "texto": "Degrau 1 (30): ir à padaria sozinho, a 2 quarteirões.\nDegrau 3 (45): ir ao mercado no horário de pouco movimento.\nDegrau 6 (65): pegar um ônibus por 3 pontos.\nDegrau 9 (90): ir ao shopping no fim de semana e ficar 1 hora.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "registro-exposicao-ansiedade",
+   "titulo": "Registro das minhas exposições",
+   "subtitulo": "Uma linha para cada vez que eu enfrento uma situação",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Quando começarem as exposições. Peça que traga o registro a cada sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Preencha antes, no pior momento e quando terminar.",
+    "Escreva o que achou que ia acontecer e o que aconteceu.",
+    "Fique na situação até a ansiedade cair ou até ver que o medo não se confirma. Não precisa sair quando estiver no pico."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Data",
+      "Situação (degrau)",
+      "O que achei que ia acontecer (0 a 100)",
+      "Antes (0 a 100)",
+      "Pior (0 a 100)",
+      "Depois (0 a 100)",
+      "Usei algo de segurança? (sim, não)",
+      "O que aconteceu e o que aprendi"
+     ],
+     "pesos": [
+      0.8,
+      1.6,
+      1.7,
+      0.8,
+      0.8,
+      0.8,
+      1,
+      2
+     ],
+     "linhas": [
+      [
+       "Exemplo: 10/04",
+       "Ônibus por 3 pontos",
+       "Vou passar mal e não vou conseguir descer (80)",
+       "70",
+       "75",
+       "30",
+       "Não",
+       "Passei mal um pouco, mas passou. Consegui descer"
+      ]
+     ],
+     "linhas_vazias": 6,
+     "altura": "alta"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Lembrete",
+     "texto": "O medo costuma subir, chegar a um pico e cair sozinho. Cada vez que você fica na situação sem fugir, o cérebro aprende que consegue lidar. Repita a mesma situação até o medo cair pela metade e só então passe para o próximo degrau.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "exposicao-interoceptiva",
+   "titulo": "Treino com as sensações do corpo",
+   "subtitulo": "Exercícios para perder o medo das sensações do pânico",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Texto original do Guia. A lista de exercícios segue o princípio da exposição interoceptiva descrito por Barlow e Craske (Mastery of your anxiety and panic).",
+   "quando_entregar": "Depois de avaliação clínica, para fazer primeiro com o terapeuta e depois em casa.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Só faça os exercícios depois da avaliação médica e de ter feito com o terapeuta.",
+    "Faça cada exercício por 30 a 60 segundos e depois fique observando as sensações por 1 a 2 minutos, sem tentar controlar.",
+    "Não use respiração lenta nem distração durante o treino. Observe o que acontece."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "titulo": "Lista de exercícios",
+     "colunas": [
+      "Exercício",
+      "Como fazer",
+      "Semelhança com o meu pânico (0 a 100)",
+      "Desconforto (0 a 100)"
+     ],
+     "pesos": [
+      1.4,
+      2.8,
+      1.3,
+      1.1
+     ],
+     "linhas": [
+      [
+       "Respirar rápido",
+       "Respirar pelo nariz e pela boca bem rápido por 1 minuto",
+       "",
+       ""
+      ],
+      [
+       "Girar",
+       "Sentado em cadeira giratória, girar por 1 minuto",
+       "",
+       ""
+      ],
+      [
+       "Prender a respiração",
+       "Prender o ar por 30 segundos",
+       "",
+       ""
+      ],
+      [
+       "Respirar por canudo",
+       "Respirar por um canudo fino por 1 minuto, tapando o nariz",
+       "",
+       ""
+      ],
+      [
+       "Subir escada",
+       "Subir e descer escada ou correr no lugar por 1 minuto",
+       "",
+       ""
+      ],
+      [
+       "Tensionar o corpo",
+       "Apertar todos os músculos por 1 minuto",
+       "",
+       ""
+      ],
+      [
+       "Olhar fixo",
+       "Olhar um ponto na parede ou o espelho por 2 minutos",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meus treinos",
+     "colunas": [
+      "Data",
+      "Exercício",
+      "O que achei que ia acontecer (0 a 100)",
+      "Desconforto antes (0 a 100)",
+      "Desconforto depois (0 a 100)",
+      "O que aconteceu"
+     ],
+     "pesos": [
+      0.8,
+      1.3,
+      1.7,
+      1,
+      1,
+      2
+     ],
+     "linhas_vazias": 5,
+     "altura": "normal"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "O que você vai perceber",
+     "texto": "Os exercícios provocam sensações parecidas com as do pânico, só que sob o seu controle. Você vai perceber que elas são desconfortáveis, mas não perigosas, e que passam sozinhas. Repetir faz o medo diminuir.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "experimento-social",
+   "titulo": "Experimento social",
+   "subtitulo": "Descobrir na prática como as pessoas reagem",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Texto original do Guia, baseado na estrutura de experimento comportamental da terapia cognitiva para fobia social (Clark e Wells, 1995).",
+   "quando_entregar": "A partir da sessão 5, planejada com o terapeuta.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha uma situação possível. Escreva a previsão antes.",
+    "Durante o experimento, concentre a atenção no outro e na conversa, e não em você.",
+    "Depois, escreva só os fatos: o que as pessoas fizeram e disseram."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "Antes",
+     "itens": [
+      {
+       "rotulo": "A situação que vou testar",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que acho que vai acontecer",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quanto acredito (0 a 100)",
+       "meia": true
+      },
+      {
+       "rotulo": "Ansiedade esperada (0 a 100)",
+       "meia": true
+      },
+      {
+       "rotulo": "O que costumo fazer para me proteger (olhar para baixo, ensaiar a frase, evitar contato)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que farei diferente (sem segurança, com atenção no outro)",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Depois",
+     "itens": [
+      {
+       "rotulo": "O que aconteceu de fato (como as pessoas reagiram)",
+       "linhas": 3
+      },
+      {
+       "rotulo": "A previsão se confirmou? Em parte? Não?",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que aprendi",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quanto acredito agora (0 a 100)",
+       "meia": true
+      },
+      {
+       "rotulo": "Ansiedade que senti (0 a 100)",
+       "meia": true
+      },
+      {
+       "rotulo": "Próximo experimento",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Dica",
+     "texto": "Perguntas para treinar atenção externa: Que cor de olhos a pessoa tem? Sobre o que ela está falando? Que objetos há na sala? O que ela parece sentir?",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "registro-preocupacoes",
+   "titulo": "Registro de preocupações",
+   "subtitulo": "Separar o que tem solução do que é só “e se”",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "No início do manejo da preocupação, por 1 a 2 semanas.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Anote cada preocupação logo que perceber.",
+    "Pergunte: há algo que eu possa fazer hoje? Se sim, marque “tem solução”. Se for um “e se…”, marque “hipotética”.",
+    "Depois de uma semana, reveja quais se realizaram."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Dia e hora",
+      "Preocupação",
+      "Quanto me incomoda (0 a 10)",
+      "Tem solução ou é hipotética?",
+      "O que fiz",
+      "Aconteceu? (depois)"
+     ],
+     "pesos": [
+      0.9,
+      2.2,
+      1,
+      1.2,
+      1.7,
+      1
+     ],
+     "linhas": [
+      [
+       "Exemplo: segunda, 22h",
+       "E se eu for demitido no mês que vem?",
+       "8",
+       "Hipotética",
+       "Deixei para o horário de preocupação",
+       "Não"
+      ]
+     ],
+     "linhas_vazias": 7,
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Resumo da semana",
+     "itens": [
+      {
+       "rotulo": "Quantas preocupações tinham solução",
+       "meia": true
+      },
+      {
+       "rotulo": "Quantas eram hipotéticas",
+       "meia": true
+      },
+      {
+       "rotulo": "Quantas aconteceram de fato",
+       "meia": true
+      },
+      {
+       "rotulo": "O que isso me ensina",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tempo-preocupar",
+   "titulo": "Meu horário de preocupação",
+   "subtitulo": "Adiar a preocupação para um momento marcado",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Texto original do Guia. Baseado no controle de estímulos para a preocupação (Borkovec e colaboradores, 1983) e no manual de TAG de Dugas e Robichaud (2007).",
+   "quando_entregar": "Depois do registro de preocupações.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data de início"
+   ],
+   "instrucoes": [
+    "Escolha um horário fixo de 15 a 30 minutos, longe da hora de dormir.",
+    "Quando a preocupação aparecer fora do horário, anote em uma frase e diga: “vou pensar nisso no meu horário”.",
+    "No horário marcado, preocupe-se de propósito, leia as anotações e depois faça uma atividade."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "Meu horário",
+     "itens": [
+      {
+       "rotulo": "Horário (todos os dias)",
+       "meia": true
+      },
+      {
+       "rotulo": "Local",
+       "meia": true
+      },
+      {
+       "rotulo": "Duração (15 a 30 minutos)",
+       "meia": true
+      },
+      {
+       "rotulo": "Atividade depois do horário",
+       "meia": true
+      }
+     ]
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Como fazer",
+     "itens": [
+      "Percebo a preocupação e pergunto: “há algo que eu possa fazer agora?”.",
+      "Se sim, faço o primeiro passo ou marco quando vou fazer.",
+      "Se for hipotética, escrevo em uma linha na lista abaixo e volto à atividade.",
+      "No horário combinado, leio a lista e me preocupo de propósito pelo tempo marcado.",
+      "Ao fim do tempo, risco o que já não importa e passo para outra atividade."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Lista de preocupações para o meu horário",
+     "colunas": [
+      "Dia",
+      "Preocupação anotada",
+      "Ainda me preocupa depois do horário? (sim, não)"
+     ],
+     "pesos": [
+      0.8,
+      3.4,
+      1.4
+     ],
+     "linhas_vazias": 6,
+     "altura": "normal"
+    }
+   ]
+  },
+  {
+   "id": "plano-reducao-benzodiazepinico",
+   "titulo": "Plano de redução gradual do remédio",
+   "subtitulo": "Reduzir passo a passo, com o médico",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Quando a retirada de benzodiazepínico for combinada, preenchido pelo médico. A redução é individual e feita sob supervisão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data de início"
+   ],
+   "instrucoes": [
+    "Não reduza por conta própria nem pule etapas.",
+    "Se os sintomas ficarem fortes, avise o médico. Em geral mantemos a dose por mais uma semana antes de reduzir de novo.",
+    "Use as técnicas de respiração, exposição e sono que aprendeu para os dias mais difíceis."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O meu remédio",
+     "itens": [
+      {
+       "rotulo": "Nome e dose atual",
+       "meia": true
+      },
+      {
+       "rotulo": "Quem acompanha a redução",
+       "meia": true
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Plano",
+     "colunas": [
+      "Semana",
+      "Dose por dia",
+      "Como me senti (0 a 10)",
+      "Sono (horas)",
+      "Observações"
+     ],
+     "pesos": [
+      0.9,
+      1.3,
+      1.4,
+      1,
+      2.4
+     ],
+     "linhas_vazias": 7,
+     "altura": "normal"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "O que é normal e o que é sinal de alerta",
+     "texto": "É comum sentir mais ansiedade, sono pior e tensão nos primeiros dias depois de cada redução. Isso costuma melhorar em dias ou semanas.\nProcure o médico se tiver tremores fortes, convulsão, confusão, alucinações ou pensamentos de se machucar.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "plano-recaida-ansiedade",
+   "titulo": "Meu plano para manter o que conquistei",
+   "subtitulo": "Sinais de alerta, estratégias e apoio",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas últimas sessões, e revisar nos reforços de 1, 3 e 6 meses.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o seu terapeuta e guarde em lugar de fácil acesso.",
+    "Ter dias ruins é normal. O plano serve para agir cedo, sem desanimar."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O que aprendi",
+     "itens": [
+      {
+       "rotulo": "O que mais me ajudou",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Coisas que eu evitava e agora faço",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Sinais de alerta",
+     "itens": [
+      {
+       "rotulo": "Primeiros sinais de que a ansiedade pode estar voltando (voltar a evitar, pedir companhia, preocupar mais, dormir pior)",
+       "linhas": 3
+      },
+      {
+       "rotulo": "Situações de risco (estresse, doença, mudanças, luto, redução do remédio)",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Se os sinais aparecerem",
+     "itens": [
+      "Percebo e digo: “a ansiedade está tentando voltar”.",
+      "Volto à exposição do que comecei a evitar, por uma semana.",
+      "Retomo o registro, a respiração e o horário de preocupação.",
+      "Falo com uma pessoa de confiança.",
+      "Se durar mais de 2 semanas, marco consulta com meu terapeuta ou médico."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Minhas exposições de manutenção",
+     "colunas": [
+      "Mês",
+      "Situação que vou enfrentar uma vez por semana",
+      "Fiz? (sim, não)"
+     ],
+     "pesos": [
+      0.8,
+      4,
+      1
+     ],
+     "linhas": [
+      [
+       "1",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       ""
+      ]
+     ],
+     "altura": "alta"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Apoio",
+     "itens": [
+      {
+       "rotulo": "Pessoas que posso procurar",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Meu terapeuta e meu médico (contato)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Reforços marcados para",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gad7-lsas-indicacao",
+   "titulo": "GAD-7 e escala de Liebowitz (LSAS)",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "GAD-7 e Escala de Ansiedade Social de Liebowitz (LSAS)",
+   "referencia": "Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. Arch Intern Med 2006;166(10):1092-1097. Liebowitz MR. Social phobia. Mod Probl Pharmacopsychiatry 1987;22:141-173.",
+   "onde_obter": "Disponíveis com aplicação e cálculo de escore na aba Escalas deste guia (Psicometria Clínica).",
+   "motivo": "ferramenta já disponível no guia",
+   "escala_id": "gad7"
+  }
+ ],
+ "referencias": [
+  {
+   "id": "nice2011",
+   "ref": "National Institute for Health and Care Excellence. Generalised anxiety disorder and panic disorder in adults: management (NICE clinical guideline CG113). London: NICE; 2011.",
+   "tipo": "diretriz",
+   "ano": 2011
+  },
+  {
+   "id": "nice2013",
+   "ref": "National Institute for Health and Care Excellence. Social anxiety disorder: recognition, assessment and treatment (NICE clinical guideline CG159). London: NICE; 2013.",
+   "tipo": "diretriz",
+   "ano": 2013
+  },
+  {
+   "id": "bandelow2023",
+   "ref": "Bandelow B, Allgulander C, Baldwin DS, et al. World Federation of Societies of Biological Psychiatry (WFSBP) guidelines for treatment of anxiety, obsessive-compulsive and posttraumatic stress disorders. Version 3. Part I: anxiety disorders. World J Biol Psychiatry 2023;24(2):79-117.",
+   "tipo": "diretriz",
+   "ano": 2023
+  },
+  {
+   "id": "katzman2014",
+   "ref": "Katzman MA, Bleau P, Blier P, et al. Canadian clinical practice guidelines for the management of anxiety, posttraumatic stress and obsessive-compulsive disorders. BMC Psychiatry 2014;14(Suppl 1):S1.",
+   "tipo": "diretriz",
+   "ano": 2014
+  },
+  {
+   "id": "carpenter2018",
+   "ref": "Carpenter JK, Andrews LA, Witcraft SM, Powers MB, Smits JAJ, Hofmann SG. Cognitive behavioral therapy for anxiety and related disorders: a meta-analysis of randomized placebo-controlled trials. Depress Anxiety 2018;35(6):502-514.",
+   "tipo": "metanalise",
+   "ano": 2018
+  },
+  {
+   "id": "cuijpers2014",
+   "ref": "Cuijpers P, Sijbrandij M, Koole S, et al. Psychological treatment of generalized anxiety disorder: a meta-analysis. Clin Psychol Rev 2014;34(2):130-140.",
+   "tipo": "metanalise",
+   "ano": 2014
+  },
+  {
+   "id": "pompoli2016",
+   "ref": "Pompoli A, Furukawa TA, Imai H, Tajika A, Efthimiou O, Salanti G. Psychological therapies for panic disorder with or without agoraphobia in adults: a network meta-analysis. Cochrane Database Syst Rev 2016;(4):CD011004.",
+   "tipo": "metanalise",
+   "ano": 2016
+  },
+  {
+   "id": "mayowilson2014",
+   "ref": "Mayo-Wilson E, Dias S, Mavranezouli I, et al. Psychological and pharmacological interventions for social anxiety disorder in adults: a systematic review and network meta-analysis. Lancet Psychiatry 2014;1(5):368-376.",
+   "tipo": "metanalise",
+   "ano": 2014
+  },
+  {
+   "id": "barlow2000",
+   "ref": "Barlow DH, Gorman JM, Shear MK, Woods SW. Cognitive-behavioral therapy, imipramine, or their combination for panic disorder: a randomized controlled trial. JAMA 2000;283(19):2529-2536.",
+   "tipo": "ensaio",
+   "ano": 2000
+  },
+  {
+   "id": "clark2003",
+   "ref": "Clark DM, Ehlers A, McManus F, et al. Cognitive therapy versus fluoxetine in generalized social phobia: a randomized placebo-controlled trial. J Consult Clin Psychol 2003;71(6):1058-1067.",
+   "tipo": "ensaio",
+   "ano": 2003
+  },
+  {
+   "id": "stangier2003",
+   "ref": "Stangier U, Heidenreich T, Peitz M, Lauterbach W, Clark DM. Cognitive therapy for social phobia: individual versus group treatment. Behav Res Ther 2003;41(9):991-1007.",
+   "tipo": "ensaio",
+   "ano": 2003
+  },
+  {
+   "id": "dugas2003",
+   "ref": "Dugas MJ, Ladouceur R, Léger E, et al. Group cognitive-behavioral therapy for generalized anxiety disorder: treatment outcome and long-term follow-up. J Consult Clin Psychol 2003;71(4):821-825.",
+   "tipo": "ensaio",
+   "ano": 2003
+  },
+  {
+   "id": "wetherell2013",
+   "ref": "Wetherell JL, Petkus AJ, White KS, et al. Antidepressant medication augmented with cognitive-behavioral therapy for generalized anxiety disorder in older adults. Am J Psychiatry 2013;170(7):782-789.",
+   "tipo": "ensaio",
+   "ano": 2013
+  },
+  {
+   "id": "walkup2008",
+   "ref": "Walkup JT, Albano AM, Piacentini J, et al. Cognitive behavioral therapy, sertraline, or a combination in childhood anxiety. N Engl J Med 2008;359(26):2753-2766.",
+   "tipo": "ensaio",
+   "ano": 2008
+  },
+  {
+   "id": "manfro2008",
+   "ref": "Manfro GG, Heldt E, Cordioli AV, Otto MW. Cognitive-behavioral therapy in panic disorder. Rev Bras Psiquiatr 2008;30(Suppl 2):S81-S87.",
+   "tipo": "revisao",
+   "ano": 2008
+  },
+  {
+   "id": "heldt2003",
+   "ref": "Heldt E, Manfro GG, Kipper L, et al. Treating medication-resistant panic disorder: predictors and outcome of cognitive-behavior therapy in a Brazilian public hospital clinic. Psychother Psychosom 2003;72(1):43-48.",
+   "tipo": "ensaio",
+   "ano": 2003
+  },
+  {
+   "id": "richardson2008",
+   "ref": "Richardson KM, Rothstein HR. Effects of occupational stress management intervention programs: a meta-analysis. J Occup Health Psychol 2008;13(1):69-93.",
+   "tipo": "metanalise",
+   "ano": 2008
+  },
+  {
+   "id": "parr2009",
+   "ref": "Parr JM, Kavanagh DJ, Cahill L, Mitchell G, Young RM. Effectiveness of current treatment approaches for benzodiazepine discontinuation: a meta-analysis. Addiction 2009;104(1):13-24.",
+   "tipo": "metanalise",
+   "ano": 2009
+  },
+  {
+   "id": "darker2015",
+   "ref": "Darker CD, Sweeney BP, Barry JM, Farrell MF, Donnelly-Swift E. Psychosocial interventions for benzodiazepine harmful use, abuse or dependence. Cochrane Database Syst Rev 2015;(5):CD009652.",
+   "tipo": "metanalise",
+   "ano": 2015
+  },
+  {
+   "id": "marks1993",
+   "ref": "Marks IM, Swinson RP, Basoglu M, et al. Alprazolam and exposure alone and combined in panic disorder with agoraphobia: a controlled study in London and Toronto. Br J Psychiatry 1993;162:776-787.",
+   "tipo": "ensaio",
+   "ano": 1993
+  },
+  {
+   "id": "clark1986",
+   "ref": "Clark DM. A cognitive approach to panic. Behav Res Ther 1986;24(4):461-470.",
+   "tipo": "artigo",
+   "ano": 1986
+  },
+  {
+   "id": "clarkwells1995",
+   "ref": "Clark DM, Wells A. A cognitive model of social phobia. In: Heimberg RG, Liebowitz MR, Hope DA, Schneier FR, editors. Social phobia: diagnosis, assessment, and treatment. New York: Guilford Press; 1995. p. 69-93.",
+   "tipo": "livro",
+   "ano": 1995
+  },
+  {
+   "id": "ost1987",
+   "ref": "Öst LG. Applied relaxation: description of a coping technique and review of controlled studies. Behav Res Ther 1987;25(5):397-409.",
+   "tipo": "artigo",
+   "ano": 1987
+  },
+  {
+   "id": "barlow2007",
+   "ref": "Barlow DH, Craske MG. Mastery of your anxiety and panic: workbook. 4th ed. New York: Oxford University Press; 2007.",
+   "tipo": "manual",
+   "ano": 2007
+  },
+  {
+   "id": "dugas2007",
+   "ref": "Dugas MJ, Robichaud M. Cognitive-behavioral treatment for generalized anxiety disorder: from science to practice. New York: Routledge; 2007.",
+   "tipo": "manual",
+   "ano": 2007
+  },
+  {
+   "id": "craske2014",
+   "ref": "Craske MG, Treanor M, Conway CC, Zbozinek T, Vervliet B. Maximizing exposure therapy: an inhibitory learning approach. Behav Res Ther 2014;58:10-23.",
+   "tipo": "artigo",
+   "ano": 2014
+  },
+  {
+   "id": "cordioli2019",
+   "ref": "Cordioli AV, Grevet EH, organizadores. Psicoterapias: abordagens atuais. 4. ed. Porto Alegre: Artmed; 2019.",
+   "tipo": "livro",
+   "ano": 2019
+  }
+ ]
+}

@@ -1,0 +1,687 @@
+{
+ "id": "vns",
+ "nome": "Estimulação do nervo vago implantável (VNS)",
+ "nome_curto": "VNS",
+ "siglas": [
+  "VNS",
+  "ENV"
+ ],
+ "sinonimos": [
+  "estimulação vagal",
+  "vagus nerve stimulation",
+  "marca-passo do nervo vago",
+  "terapia VNS"
+ ],
+ "grupo": "invasiva",
+ "situacao": "R",
+ "situacao_nota": "Dispositivo registrado na Anvisa e incorporado ao SUS para epilepsia refratária. Para depressão resistente, a indicação foi aprovada em 2019, segundo divulgação dos primeiros implantes no país, realizados em 2023 em serviço privado; não há cobertura pelo SUS nem pelo rol da ANS para essa indicação, e a experiência nacional é de poucos casos.",
+ "evidencia_global": "B",
+ "relacionadas": [
+  "dbs",
+  "nervos-cranianos",
+  "ect"
+ ],
+ "resumo": {
+  "uma_frase": "Gerador de pulsos implantado no tórax que estimula de forma intermitente o nervo vago cervical esquerdo, como tratamento adjuvante de longo prazo da depressão crônica muito resistente.",
+  "paragrafo": "A VNS não é um tratamento agudo: o ensaio controlado de 10 semanas foi negativo. O que a sustenta são dados de seguimento, em que a resposta cresce ao longo de 1 a 2 anos e, em 5 anos, chega a cerca de dois terços dos implantados, contra 40% com tratamento habitual, em um registro não randomizado. O ensaio controlado de 12 meses mais recente não atingiu o desfecho principal, com sinais favoráveis em desfechos secundários. É, portanto, uma opção para um grupo estreito: depressão crônica ou recorrente, com falha de quatro ou mais tratamentos, em geral incluindo ECT, em pacientes dispostos a esperar meses pelo efeito.",
+  "para_quem": "Adultos com episódio depressivo crônico (2 anos ou mais) ou recorrente, unipolar ou bipolar, sem resposta a pelo menos 4 tratamentos adequados, incluindo psicoterapia e, de preferência, ECT.",
+  "como_e_feito": "Cirurgia de 1 a 2 horas, sob anestesia geral, com duas incisões (pescoço e tórax). O gerador é ligado 2 semanas depois e ajustado em consultas ao longo de meses. O tratamento farmacológico continua."
+ },
+ "comparador": {
+  "sessoes": "Implante único; estimulação contínua em ciclos (30 s a cada 5 min); consultas de ajuste",
+  "duracao": "Cirurgia de 1 a 2 horas; alta no mesmo dia ou no seguinte",
+  "anestesia": "Anestesia geral para o implante",
+  "inicio_efeito": "3 a 12 meses",
+  "resposta": "Cerca de 15% em 10 semanas (igual à simulada); 30% a 40% em 1 a 2 anos; 68% cumulativos em 5 anos em registro",
+  "remissao": "15% a 20% em 1 a 2 anos; 43% cumulativos em 5 anos",
+  "durabilidade": "Benefício mantido enquanto a estimulação continua; troca do gerador a cada 5 a 10 anos",
+  "custo": "Muito alto (dispositivo e cirurgia)",
+  "acesso": "Poucos serviços privados; no SUS, apenas para epilepsia"
+ },
+ "visao_geral": {
+  "texto": "O nervo vago é composto, em cerca de 80%, por fibras aferentes que levam informação das vísceras ao núcleo do trato solitário, no bulbo. Um eletrodo helicoidal envolve o vago cervical esquerdo e é ligado por um cabo a um gerador implantado sob a pele da região infraclavicular. O gerador emite trens de pulsos em ciclos (tipicamente 30 segundos de estimulação a cada 5 minutos), 24 horas por dia, e é programado por telemetria. O paciente recebe um ímã que, mantido sobre o gerador, suspende a estimulação temporariamente.\n\nA aplicação em depressão nasceu da observação de melhora do humor em pacientes com epilepsia tratados com VNS, independentemente do controle das crises.",
+  "historia": "A VNS foi aprovada para epilepsia refratária em 1994 na Europa. Os estudos em depressão começaram em 1998, e a indicação para depressão resistente foi aprovada na Europa em 2001 e em outros países em 2005, com base sobretudo em dados de seguimento. O registro de 5 anos foi publicado em 2017 e o ensaio RECOVER, o maior já feito, em 2025. No Brasil, o dispositivo é usado em epilepsia desde os anos 2000 e foi incorporado ao SUS para essa indicação; os primeiros implantes para depressão ocorreram em 2023."
+ },
+ "mecanismo": {
+  "texto": "As fibras aferentes do vago terminam no núcleo do trato solitário, que se projeta para o locus coeruleus e os núcleos da rafe (origem da noradrenalina e da serotonina do cérebro), para o núcleo parabraquial e, por eles, para a amígdala, o hipocampo, o hipotálamo, o tálamo, a ínsula, o córtex orbitofrontal e o cíngulo anterior. Em animais, a VNS aumenta o disparo de neurônios noradrenérgicos e serotoninérgicos de forma progressiva, ao longo de semanas, e a lesão do locus coeruleus abole seus efeitos antidepressivos. Em humanos, a imagem funcional mostra mudanças graduais de metabolismo no córtex pré-frontal ventromedial e na ínsula, com padrões diferentes aos 3 e aos 12 meses, o que é coerente com o início lento do efeito clínico. Há também aumento de fatores neurotróficos e efeito anti-inflamatório pela via colinérgica.",
+  "pontos": [
+   "Via aferente: vago, núcleo do trato solitário, locus coeruleus e rafe, sistema límbico",
+   "Efeito neuroquímico e clínico progressivo ao longo de meses",
+   "Ação anti-inflamatória pela via colinérgica"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Depressão crônica ou recorrente com falha de 4 ou mais tratamentos",
+   "papel": "U",
+   "evidencia": "B",
+   "status": "aprovada",
+   "texto": "Terceira linha no CANMAT 2023. O ensaio agudo foi negativo; os dados de longo prazo mostram resposta progressiva e mantida, superior à do tratamento habitual em comparação não randomizada. No ensaio RECOVER (493 pacientes, 12 meses), o desfecho principal não foi atingido, mas medidas de resposta por avaliadores cegos, de qualidade de vida e de função favoreceram a estimulação ativa.",
+   "fontes": [
+    "rush2005",
+    "aaronson2017",
+    "conway2025",
+    "canmat2023"
+   ]
+  },
+  {
+   "condicao": "Depressão bipolar",
+   "populacao": "Depressão bipolar resistente",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "aprovada",
+   "texto": "Incluída nos estudos de registro, com resultados semelhantes aos da depressão unipolar no seguimento; o braço bipolar do RECOVER teve resultado próprio. Manter estabilizador.",
+   "fontes": [
+    "aaronson2017"
+   ]
+  },
+  {
+   "condicao": "Epilepsia",
+   "populacao": "Epilepsia refratária sem indicação de cirurgia ressectiva (indicação neurológica)",
+   "papel": "A",
+   "evidencia": "A",
+   "status": "aprovada",
+   "texto": "Indicação principal do dispositivo, incorporada ao SUS: redução de 50% ou mais das crises em cerca de metade dos pacientes após 1 a 2 anos. Em pacientes com epilepsia e depressão, o efeito sobre o humor é um benefício adicional.",
+   "fontes": [
+    "conitec2018"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Sistema de estimulação do nervo vago registrado. A indicação em depressão crônica ou recorrente, em episódio resistente ou intolerante ao tratamento, foi aprovada em 2019, conforme divulgado por ocasião dos primeiros implantes; a indicação constante do registro vigente deve ser conferida antes da indicação.",
+  "cfm": "Não há resolução específica. A Resolução CFM 2.057/2013 (arts. 19 e 20) disciplina a neuropsicocirurgia e os tratamentos invasivos e irreversíveis para doenças mentais; a VNS é extracraniana e reversível, e a aplicação desse rito a ela não é explícita. Por prudência, recomenda-se documentar a refratariedade, obter parecer de psiquiatra e de cirurgião e consultar previamente o CRM.",
+  "servico_equipe": "Hospital com neurocirurgia ou cirurgia de cabeça e pescoço treinada no implante, anestesia e psiquiatra habilitado a programar o gerador e a acompanhar o paciente por anos.",
+  "sus": "Incorporada apenas para epilepsia refratária. Não disponível para depressão.",
+  "privado": "Fora do rol da ANS para depressão; poucos casos realizados no país.",
+  "consentimento": "Termo específico, com ênfase no início lento, na incerteza do benefício individual, nos efeitos sobre a voz e na necessidade de novas cirurgias para troca de gerador.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia_texto": "A VNS é um caso em que o ensaio controlado de curto prazo e os dados observacionais de longo prazo apontam em direções diferentes. A interpretação mais prudente é que há efeito real, lento e de magnitude moderada em uma parte dos pacientes, sem prova controlada robusta.",
+ "evidencia": [
+  {
+   "desfecho": "Resposta em 10 semanas",
+   "comparador": "Estimulação simulada (n = 235)",
+   "resultado": "15% contra 10%: sem diferença significativa no desfecho principal",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "rush2005"
+   ]
+  },
+  {
+   "desfecho": "Resposta e remissão cumulativas em 5 anos",
+   "comparador": "Tratamento habitual (registro com 795 pacientes, não randomizado)",
+   "resultado": "Resposta de 68% contra 41%; remissão de 43% contra 26%",
+   "nnt": "4 para resposta",
+   "durabilidade": "Tempo médio até a resposta: 12 meses",
+   "fontes": [
+    "aaronson2017"
+   ]
+  },
+  {
+   "desfecho": "Tempo em resposta ao longo de 12 meses",
+   "comparador": "Dispositivo implantado e desligado (RECOVER, n = 493)",
+   "resultado": "Desfecho principal (MADRS) sem diferença; diferença favorável em escalas de avaliador cego, de função e de qualidade de vida",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "conway2025"
+   ]
+  },
+  {
+   "desfecho": "Relação entre dose e resposta",
+   "comparador": "Três níveis de carga elétrica (n = 331)",
+   "resultado": "Resposta mais duradoura com doses média e alta",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "aaronson2013"
+   ]
+  },
+  {
+   "desfecho": "Mortalidade e suicídio",
+   "comparador": "Tratamento habitual (registro)",
+   "resultado": "Menor mortalidade por todas as causas e menos suicídios no grupo implantado; dado observacional",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "aaronson2017"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "absolutas": [
+   {
+    "item": "Vagotomia cervical esquerda ou bilateral prévia",
+    "conduta": "Não implantar."
+   },
+   {
+    "item": "Uso de diatermia (ondas curtas, micro-ondas, ultrassom terapêutico) após o implante",
+    "conduta": "Proibida em qualquer parte do corpo: pode aquecer o eletrodo e lesar o nervo e os vasos."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Bradiarritmia, bloqueio atrioventricular, doença do nó sinusal",
+    "conduta": "Avaliação cardiológica; teste do sistema durante a cirurgia com monitorização."
+   },
+   {
+    "item": "Apneia obstrutiva do sono",
+    "conduta": "A estimulação pode aumentar os eventos respiratórios: investigar antes, tratar com pressão positiva e ajustar os parâmetros."
+   },
+   {
+    "item": "Doença pulmonar grave, disfagia, paralisia de prega vocal",
+    "conduta": "Avaliação com otorrinolaringologia e pneumologia; pode piorar dispneia e aspiração."
+   },
+   {
+    "item": "Uso profissional da voz",
+    "conduta": "Discutir o impacto da rouquidão intermitente."
+   },
+   {
+    "item": "Necessidade previsível de ressonância magnética",
+    "conduta": "Os sistemas atuais permitem ressonância de crânio e de extremidades em condições definidas; ressonância de corpo com restrições. Conferir o modelo."
+   },
+   {
+    "item": "Psicose, ideação suicida aguda, necessidade de resposta rápida",
+    "conduta": "A VNS não é adequada a situações agudas: ECT."
+   },
+   {
+    "item": "Gestação",
+    "conduta": "Poucos dados; em epilepsia, séries de casos sem efeitos adversos fetais."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "anamnese": [
+   "Documentar a cronicidade e a falha de 4 ou mais tratamentos adequados, com doses e tempos",
+   "Resposta e tolerância a ECT",
+   "Doença cardíaca, respiratória, apneia do sono, problemas de voz e de deglutição",
+   "Cirurgias cervicais prévias",
+   "Capacidade de comparecer a consultas de ajuste por anos",
+   "Expectativas: início lento e benefício parcial"
+  ],
+  "exames": [
+   "ECG; Holter se houver suspeita de bradiarritmia",
+   "Polissonografia se houver sintomas de apneia",
+   "Laringoscopia se houver alteração de voz",
+   "Exames pré-operatórios habituais"
+  ],
+  "avaliacao": [
+   "Avaliação psiquiátrica por dois profissionais, com estadiamento da resistência",
+   "Avaliação cirúrgica e anestésica",
+   "Consulta ao CRM quanto ao rito aplicável"
+  ],
+  "escalas_basais": [
+   "MADRS ou HAM-D",
+   "CGI",
+   "Escala de funcionamento e de qualidade de vida",
+   "C-SSRS"
+  ],
+  "ajuste_farmacos": "Nenhum fármaco precisa ser suspenso. Os psicofármacos são mantidos e idealmente estáveis nos primeiros meses, para que a resposta possa ser avaliada.",
+  "ref_compartilhado": [
+   "avaliacao-clinica-geral",
+   "estadiamento-resistencia",
+   "consentimento-marco-legal"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Gerador de pulsos, cabo com eletrodo helicoidal bipolar, programador com telemetria e ímã do paciente.",
+  "passos": [
+   {
+    "titulo": "Implante",
+    "texto": "Sob anestesia geral, incisão cervical esquerda transversa na altura da cartilagem cricoide; dissecção da bainha carotídea e isolamento do vago entre a carótida e a jugular; colocação das três hélices do eletrodo em torno do nervo. Segunda incisão infraclavicular ou axilar para a bolsa do gerador; tunelização do cabo. Teste do sistema com monitorização do ECG, pelo risco raro de bradicardia ou assistolia transitória.",
+    "figura": "vns-sistema"
+   },
+   {
+    "titulo": "Ativação",
+    "texto": "Cerca de 2 semanas após a cirurgia, o gerador é ligado em consultório, com corrente inicial de 0,25 mA, frequência de 20 a 30 Hz, largura de pulso de 250 a 500 µs e ciclo de 30 segundos ligado e 5 minutos desligado."
+   },
+   {
+    "titulo": "Titulação",
+    "texto": "Aumentar a corrente em passos de 0,25 mA a cada 1 a 2 semanas, conforme a tolerância (rouquidão, tosse, desconforto cervical), até 1,0 a 2,0 mA. Se a corrente for limitada por efeitos adversos, reduzir a largura de pulso ou a frequência antes de desistir do aumento."
+   },
+   {
+    "titulo": "Otimização",
+    "texto": "Após alcançar a dose alvo, aguardar pelo menos 3 a 6 meses. Em quem não responde, aumentar o ciclo de trabalho (reduzir o tempo desligado para 3 ou 1,8 minutos) antes de concluir pela falha."
+   },
+   {
+    "titulo": "Uso do ímã",
+    "texto": "Manter o ímã sobre o gerador interrompe a estimulação enquanto ele estiver ali: útil para falar em público, cantar, fazer exercício intenso ou se houver desconforto."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Corrente",
+    "valor": "0,25 a 2,0 mA (alvo de 1,0 a 1,5 mA)",
+    "nota": "Titulada pela tolerância"
+   },
+   {
+    "nome": "Frequência",
+    "valor": "20 a 30 Hz",
+    "nota": "·"
+   },
+   {
+    "nome": "Largura do pulso",
+    "valor": "250 a 500 µs",
+    "nota": "Reduzir para 130 a 250 µs se houver efeitos na voz"
+   },
+   {
+    "nome": "Ciclo",
+    "valor": "30 s ligado, 5 min desligado",
+    "nota": "Ciclo de trabalho de cerca de 10%; não ultrapassar 50%"
+   },
+   {
+    "nome": "Bateria",
+    "valor": "5 a 10 anos",
+    "nota": "Troca do gerador por cirurgia ambulatorial"
+   }
+  ],
+  "individualizacao": "A dose é limitada pela tolerância e ajustada devagar. Pacientes com apneia do sono podem precisar de frequência mais baixa ou de tempo desligado maior durante a noite (alguns geradores permitem programação por horário)."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Implante e ativação",
+    "sessoes": "Cirurgia e 1 consulta",
+    "frequencia": "Ativação 2 semanas após",
+    "objetivo": "Iniciar com corrente baixa."
+   },
+   {
+    "nome": "Titulação",
+    "sessoes": "4 a 8 consultas",
+    "frequencia": "A cada 1 a 2 semanas",
+    "objetivo": "Alcançar a corrente alvo."
+   },
+   {
+    "nome": "Seguimento",
+    "sessoes": "Indefinido",
+    "frequencia": "A cada 1 a 3 meses no primeiro ano; depois a cada 3 a 6 meses",
+    "objetivo": "Avaliar resposta, ajustar parâmetros e verificar a bateria."
+   }
+  ],
+  "criterios_resposta": "Resposta: redução de 50% ou mais na MADRS, avaliada aos 6, 12 e 24 meses. O tempo médio até a primeira resposta é de cerca de 1 ano.",
+  "quando_trocar": "Não concluir pela falha antes de 12 meses em dose adequada. Sem benefício após 18 a 24 meses de parâmetros otimizados: desligar o gerador; a retirada do gerador é simples, e o eletrodo costuma ser deixado no local."
+ },
+ "anestesia_monitorizacao": {
+  "texto": "Anestesia geral com intubação. Monitorização do ECG durante o teste do eletrodo.",
+  "farmacos": [
+   {
+    "nome": "Anestesia geral balanceada",
+    "dose": "Conforme o anestesiologista",
+    "nota": "Manter psicofármacos; avisar sobre IMAO e lítio"
+   },
+   {
+    "nome": "Antibiótico profilático",
+    "dose": "Dose única na indução",
+    "nota": "Infecção em 3% a 6%"
+   }
+  ],
+  "monitorar": [
+   "ECG no teste intraoperatório do sistema",
+   "Voz e deglutição no pós-operatório",
+   "Ferida operatória"
+  ],
+  "criterios_alta": [
+   "Recuperação anestésica completa",
+   "Sem hematoma cervical nem dispneia",
+   "Orientações sobre a ferida e a data da ativação"
+  ]
+ },
+ "efeitos_adversos_texto": "Os efeitos da estimulação são previsíveis: ocorrem apenas durante os 30 segundos em que o gerador está ligado, dependem da corrente e diminuem ao longo dos meses. Os efeitos da cirurgia são os de um implante cervical.",
+ "efeitos_adversos": [
+  {
+   "nome": "Alteração da voz",
+   "frequencia": "55% a 65% no início; cerca de 20% a 30% após 1 a 2 anos",
+   "descricao": "A cada ciclo de estimulação, a voz fica rouca, trêmula ou mais aguda por 30 segundos e volta ao normal no intervalo. O paciente e as pessoas próximas percebem a oscilação regular. Pode haver sensação de aperto ou de vibração na garganta.",
+   "mecanismo": "Estimulação de fibras do vago que formam o nervo laríngeo recorrente, com contração da prega vocal esquerda.",
+   "prevencao": "Titulação lenta.",
+   "manejo": "Reduzir a corrente ou a largura de pulso; usar o ímã em situações em que a voz é necessária."
+  },
+  {
+   "nome": "Tosse, dispneia e desconforto cervical",
+   "frequencia": "Tosse em cerca de 25%; dispneia em 15% a 20%",
+   "descricao": "Tosse seca desencadeada pelo início do trem, sensação de falta de ar ao esforço durante a estimulação, dor ou formigamento no pescoço e na mandíbula.",
+   "mecanismo": "Estimulação de fibras aferentes laríngeas e faríngeas.",
+   "manejo": "Ajuste de parâmetros; costuma haver habituação."
+  },
+  {
+   "nome": "Disfagia",
+   "frequencia": "Cerca de 10% a 15%",
+   "descricao": "Dificuldade de engolir, sobretudo líquidos, durante o trem de estimulação.",
+   "manejo": "Comer devagar; usar o ímã durante as refeições se necessário."
+  },
+  {
+   "nome": "Piora de apneia do sono",
+   "frequencia": "Aumento de eventos respiratórios em parte dos pacientes",
+   "gravidade": "moderada",
+   "descricao": "Redução do fluxo aéreo sincronizada com os ciclos de estimulação durante o sono, com roncos e sonolência diurna em quem já tinha apneia.",
+   "prevencao": "Investigar antes do implante.",
+   "manejo": "Pressão positiva; reduzir a frequência ou aumentar o tempo desligado."
+  },
+  {
+   "nome": "Complicações cirúrgicas",
+   "frequencia": "Infecção em 3% a 6%; paralisia de prega vocal em cerca de 1%",
+   "gravidade": "moderada",
+   "descricao": "Infecção da bolsa do gerador ou do trajeto, hematoma, lesão do nervo com rouquidão persistente, síndrome de Horner, dor na cicatriz.",
+   "manejo": "Antibiótico; retirada do sistema se a infecção for profunda."
+  },
+  {
+   "nome": "Bradicardia e assistolia",
+   "frequencia": "Cerca de 1 em 1.000 implantes, no teste intraoperatório; raríssima depois",
+   "gravidade": "grave",
+   "descricao": "Pausa sinusal ou bloqueio durante o primeiro teste do eletrodo.",
+   "prevencao": "Implante à esquerda, teste com monitorização.",
+   "manejo": "Interromper o teste, atropina, reposicionar o eletrodo."
+  },
+  {
+   "nome": "Mania ou hipomania",
+   "frequencia": "1% a 3%",
+   "descricao": "Ativação do humor durante a titulação, mais em pacientes bipolares.",
+   "manejo": "Reduzir a corrente; ajustar o estabilizador."
+  },
+  {
+   "nome": "Falha de equipamento e fim de bateria",
+   "frequencia": "Ao longo dos anos",
+   "descricao": "Fratura do cabo (impedância alta) ou esgotamento da bateria, com perda gradual do efeito e recaída.",
+   "manejo": "Verificar o sistema a cada consulta; programar a troca do gerador antes do fim da bateria."
+  }
+ ],
+ "interacoes": [
+  {
+   "alvo": [
+    "classe:antidepressivos",
+    "litio",
+    "valproato",
+    "lamotrigina",
+    "classe:antipsicoticos"
+   ],
+   "rotulo": "Psicofármacos em geral",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "A VNS é adjuvante: não há interação farmacológica. Manter doses estáveis nos primeiros meses facilita a avaliação do efeito.",
+   "conduta": "Manter."
+  },
+  {
+   "alvo": [
+    "propranolol",
+    "x-metoprolol",
+    "x-atenolol",
+    "x-verapamil",
+    "x-diltiazem",
+    "x-digoxina"
+   ],
+   "rotulo": "Fármacos bradicardizantes",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "Soma teórica de efeito sobre a frequência cardíaca; sem relevância na maioria.",
+   "conduta": "ECG após ajustes de dose em quem tem doença de condução."
+  },
+  {
+   "alvo": [
+    "sub:Benzodiazepínico",
+    "x-alcool",
+    "metadona",
+    "x-morfina"
+   ],
+   "rotulo": "Sedativos, opioides e álcool",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "Agravam a apneia do sono, que a VNS também pode piorar.",
+   "conduta": "Vigiar sonolência diurna e roncos."
+  }
+ ],
+ "manutencao": {
+  "texto": "A VNS é, em si, um tratamento de manutenção: a estimulação continua indefinidamente.",
+  "esquemas": [
+   "Consultas a cada 3 a 6 meses para verificar impedância, bateria e resposta",
+   "Troca do gerador antes do esgotamento da bateria",
+   "ECT pode ser feita com o gerador desligado durante a sessão"
+  ],
+  "farmacoterapia": "Manter antidepressivo, potencialização e psicoterapia. Reduções de fármacos só após resposta sustentada, e uma de cada vez."
+ },
+ "populacoes": [
+  {
+   "grupo": "Idosos",
+   "nivel": "cautela",
+   "texto": "Risco cirúrgico e de apneia maiores; dados escassos."
+  },
+  {
+   "grupo": "Gestação",
+   "nivel": "cautela",
+   "texto": "Dados de epilepsia sem sinal de dano fetal; decidir caso a caso em quem já tem o implante."
+  },
+  {
+   "grupo": "Adolescentes",
+   "nivel": "evitar",
+   "texto": "Sem indicação psiquiátrica."
+  },
+  {
+   "grupo": "Apneia do sono, doença pulmonar",
+   "nivel": "cautela",
+   "texto": "Investigar e tratar antes."
+  },
+  {
+   "grupo": "Epilepsia com depressão",
+   "nivel": "preferencial",
+   "texto": "Quando há indicação neurológica para VNS, o possível benefício sobre o humor é um argumento adicional."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que é um aparelho parecido com um marca-passo, colocado sob a pele do peito, que envia pulsos a um nervo no pescoço e, por ele, a áreas do cérebro ligadas ao humor.",
+   "Insistir no tempo: o efeito, quando vem, leva de 6 a 12 meses, e os remédios continuam.",
+   "Dar números: no primeiro ano, cerca de 1 em cada 3 pessoas responde; ao longo de 5 anos, a proporção cresce. Não há garantia.",
+   "Descrever a rouquidão que vai e vem a cada 5 minutos, a tosse e o desconforto no pescoço, que tendem a diminuir.",
+   "Explicar o ímã, as restrições (diatermia, alguns exames de ressonância) e a troca de bateria.",
+   "Informar a situação no Brasil: poucos casos em depressão e sem cobertura."
+  ],
+  "mitos": [
+   {
+    "mito": "É um implante no cérebro",
+    "fato": "O eletrodo fica em um nervo do pescoço; não há cirurgia no cérebro."
+   },
+   {
+    "mito": "Funciona logo depois de ligar",
+    "fato": "O efeito é lento e cumulativo, ao longo de meses."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Posso fazer ressonância?",
+    "r": "Depende do modelo e da região do corpo. Informe sempre que tem o implante; em geral o aparelho é desligado para o exame."
+   },
+   {
+    "p": "E se não funcionar?",
+    "r": "O gerador pode ser desligado e retirado. O fio no nervo costuma ser deixado."
+   },
+   {
+    "p": "Posso fazer eletroconvulsoterapia depois?",
+    "r": "Sim, com o gerador desligado durante a sessão."
+   }
+  ]
+ },
+ "materiais": [
+  {
+   "id": "vns-orientacoes-paciente",
+   "titulo": "Estimulação do nervo vago: orientações para o paciente",
+   "subtitulo": "Antes e depois do implante",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na consulta de indicação e na ativação do gerador.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data do implante",
+    "Modelo do gerador"
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "Um pequeno aparelho colocado sob a pele do peito envia pulsos elétricos a um nervo do pescoço, o nervo vago, que leva sinais a áreas do cérebro ligadas ao humor. O efeito aparece aos poucos, ao longo de meses. Seus remédios continuam."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que é esperado",
+     "estilo": "caixa",
+     "itens": [
+      "Rouquidão ou mudança da voz por cerca de 30 segundos, a cada 5 minutos.",
+      "Tosse, pigarro ou aperto na garganta durante a estimulação.",
+      "Esses efeitos costumam diminuir com o tempo e podem ser reduzidos com ajustes."
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Cuidados",
+     "estilo": "caixa",
+     "itens": [
+      "Leve sempre o cartão do implante e o ímã.",
+      "Para pausar a estimulação, mantenha o ímã sobre o aparelho.",
+      "Avise todo profissional de saúde sobre o implante antes de exames e procedimentos.",
+      "Não faça fisioterapia com ondas curtas, micro-ondas ou ultrassom terapêutico (diatermia).",
+      "Ressonância magnética só com orientação da equipe.",
+      "Compareça às consultas de ajuste e verificação da bateria."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Procure a equipe se houver",
+     "texto": "Vermelhidão, calor ou secreção nas cicatrizes, febre, rouquidão que não passa nos intervalos, falta de ar, dificuldade para engolir, desmaio, piora do humor ou pensamentos de se machucar.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "vns-ficha-acompanhamento",
+   "titulo": "Ficha de programação e acompanhamento da VNS",
+   "subtitulo": "Parâmetros e resposta ao longo do tempo",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Uma folha por paciente.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Data do implante",
+    "Modelo e série"
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "titulo": "Consultas",
+     "colunas": [
+      "Data",
+      "Corrente (mA)",
+      "Frequência (Hz)",
+      "Pulso (µs)",
+      "Ligado/desligado",
+      "Impedância e bateria",
+      "MADRS",
+      "Efeitos adversos e conduta"
+     ],
+     "pesos": [
+      0.9,
+      0.8,
+      0.8,
+      0.7,
+      1,
+      1.1,
+      0.7,
+      2
+     ],
+     "linhas_vazias": 16,
+     "altura": "normal"
+    }
+   ]
+  }
+ ],
+ "escalas": [
+  {
+   "nome": "MADRS",
+   "escala_id": "madrs",
+   "uso": "Linha de base e a cada 3 meses; a resposta é avaliada em horizonte de 12 a 24 meses."
+  },
+  {
+   "nome": "CGI",
+   "escala_id": "cgi",
+   "uso": "Em todas as consultas."
+  },
+  {
+   "nome": "WHODAS 2.0",
+   "escala_id": "whodas",
+   "uso": "Funcionamento: desfecho em que a VNS mostrou benefício no ensaio mais recente."
+  },
+  {
+   "nome": "C-SSRS",
+   "escala_id": "cssrs",
+   "uso": "Risco de suicídio."
+  }
+ ],
+ "pontos_chave": [
+  "Adjuvante de longo prazo para depressão crônica com falha de 4 ou mais tratamentos; não é tratamento agudo.",
+  "Ensaio de 10 semanas negativo; resposta progressiva em 1 a 5 anos em dados observacionais; ensaio de 12 meses sem atingir o desfecho principal.",
+  "Parâmetros: 1,0 a 2,0 mA, 20 a 30 Hz, 250 a 500 µs, 30 s ligado a cada 5 min.",
+  "Efeitos típicos: rouquidão, tosse e desconforto cervical durante os trens; atenção à apneia do sono.",
+  "Diatermia é proibida após o implante; ressonância só nas condições do fabricante.",
+  "No Brasil: no SUS apenas para epilepsia; em depressão, poucos casos, no setor privado."
+ ],
+ "figuras": [
+  {
+   "id": "vns-sistema",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Sistema de estimulação do nervo vago.** Gerador infraclavicular, cabo e eletrodo no vago cervical esquerdo. Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "vns-vias",
+   "secao": "mecanismo",
+   "legenda": "**Vias aferentes do vago.** Do núcleo do trato solitário aos sistemas monoaminérgicos e às estruturas límbicas. Esquema ilustrativo, sem escala."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "rush2005",
+   "ref": "Rush AJ, Marangell LB, Sackeim HA, et al. Vagus nerve stimulation for treatment-resistant depression: a randomized, controlled acute phase trial. Biol Psychiatry 2005;58(5):347-354.",
+   "tipo": "ensaio",
+   "ano": 2005
+  },
+  {
+   "id": "aaronson2013",
+   "ref": "Aaronson ST, Carpenter LL, Conway CR, et al. Vagus nerve stimulation therapy randomized to different amounts of electrical charge for treatment-resistant depression: acute and chronic effects. Brain Stimul 2013;6(4):631-640.",
+   "tipo": "ensaio",
+   "ano": 2013
+  },
+  {
+   "id": "aaronson2017",
+   "ref": "Aaronson ST, Sears P, Ruvuna F, et al. A 5-year observational study of patients with treatment-resistant depression treated with vagus nerve stimulation or treatment as usual: comparison of response, remission, and suicidality. Am J Psychiatry 2017;174(7):640-648.",
+   "tipo": "artigo",
+   "ano": 2017
+  },
+  {
+   "id": "conway2025",
+   "ref": "Conway CR, Aaronson ST, Sackeim HA, et al. Vagus nerve stimulation in treatment-resistant depression: a one-year, randomized, sham-controlled trial (RECOVER). Brain Stimul 2025;18(3):676-689.",
+   "tipo": "ensaio",
+   "ano": 2025
+  },
+  {
+   "id": "canmat2023",
+   "ref": "Lam RW, Kennedy SH, Adams C, et al. CANMAT 2023 update on clinical guidelines for management of major depressive disorder in adults. Can J Psychiatry 2024;69(9):641-687.",
+   "tipo": "diretriz",
+   "ano": 2024
+  },
+  {
+   "id": "conitec2018",
+   "ref": "Brasil. Ministério da Saúde. Comissão Nacional de Incorporação de Tecnologias no SUS (Conitec). Estimulação elétrica do nervo vago para terapia adjuvante em pacientes com epilepsia resistente a medicamentos, sem indicação para cirurgia ressectiva. Relatório de recomendação. Brasília; 2018.",
+   "tipo": "normativa",
+   "ano": 2018
+  },
+  {
+   "id": "cfm2057",
+   "ref": "Conselho Federal de Medicina. Resolução CFM nº 2.057/2013, com a redação da Resolução CFM nº 2.165/2017.",
+   "tipo": "normativa",
+   "ano": 2013
+  }
+ ]
+}

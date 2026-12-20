@@ -1,0 +1,2085 @@
+{
+ "id": "esquema",
+ "nome": "Terapia do esquema",
+ "siglas": [
+  "TE",
+  "ST"
+ ],
+ "sinonimos": [
+  "Terapia do esquema",
+  "Schema therapy",
+  "Terapia focada em esquemas",
+  "Terapia de esquemas",
+  "Terapia do esquema em grupo",
+  "Terapia cognitiva focada em esquemas"
+ ],
+ "familia": "terceira-onda",
+ "resumo": {
+  "o_que_e": "Psicoterapia integrativa criada por Jeffrey Young para pessoas com problemas persistentes de personalidade e de relacionamento que não melhoram com a TCC padrão. Combina técnicas cognitivas, comportamentais, vivenciais (imagens mentais e trabalho com cadeiras) e a relação terapêutica (reparentalização limitada). Parte da ideia de que necessidades emocionais básicas não atendidas na infância e na adolescência levam a esquemas iniciais desadaptativos, padrões profundos de pensamento, emoção e comportamento que se repetem na vida adulta. O tratamento ajuda a pessoa a reconhecer os esquemas, a entender os estilos de enfrentamento (rendição, evitação, hipercompensação) e os modos (estados emocionais momentâneos, como a criança vulnerável e o pai ou a mãe punitivo), a atender as necessidades não satisfeitas e a fortalecer o modo adulto saudável.",
+  "para_quem": "Adultos com transtorno de personalidade borderline, transtornos de personalidade evitativa, dependente, obsessivo-compulsiva e narcisista, depressão crônica ou recorrente com padrões de vida repetitivos e outros quadros em que a TCC padrão não resolve os padrões de relacionamento e de vida. Há adaptações para adolescentes, casais, grupos e contextos forenses. Exige vínculo prolongado e disposição para trabalhar com emoções e lembranças; não é a primeira escolha em crise aguda, psicose ou mania.",
+  "como_se_aplica": "O formato individual costuma ser semanal, com sessões de 45 a 60 minutos, e pode chegar a duas vezes por semana no início do tratamento do transtorno borderline. A duração é de 20 a 50 sessões em quadros menos graves e de 1 a 3 anos nos transtornos de personalidade graves. O terapeuta avalia a história de vida, os esquemas (com questionários) e os modos, explica o modelo, ensina a identificar os esquemas no dia a dia (diários e cartões), usa imagens mentais e cadeiras para trabalhar as emoções e as lembranças, oferece uma relação de cuidado com limites claros (reparentalização limitada), confronta com empatia os comportamentos que mantêm os esquemas e planeja a quebra de padrões comportamentais. A fase final trabalha a autonomia e o término. A terapia do esquema em grupo é uma forma bem estudada para o transtorno borderline.",
+  "o_que_entregar": "Folhas para imprimir: Entendendo a terapia do esquema, As necessidades emocionais básicas, A minha história de vida, Esquemas que combinam comigo, Estilos de enfrentamento, Mapa dos meus modos, Diário de esquemas, Cartão de esquema, Carta para a minha criança, Quebrando padrões e Cuidando da minha criança."
+ },
+ "comparador": {
+  "foco": "Esquemas iniciais desadaptativos, modos e necessidades emocionais não atendidas",
+  "n_sessoes": "20 a 50 sessões em quadros menos graves; 1 a 3 anos no transtorno de personalidade grave",
+  "duracao_sessao": "45 a 60 min individual; 90 min em grupo",
+  "frequencia": "Semanal; no transtorno borderline pode ser duas vezes por semana no início",
+  "formatos": [
+   "individual",
+   "grupo"
+  ],
+  "tarefa_de_casa": true,
+  "treino_exigido": "Alto: cursos de formação, supervisão por terapeuta experiente e, no transtorno borderline, treino específico em modos e imagens",
+  "sus": "raro",
+  "melhor_para": [
+   "Transtorno de personalidade borderline, como alternativa estruturada de longa duração",
+   "Transtornos de personalidade evitativa, dependente, obsessivo-compulsiva e narcisista",
+   "Depressão crônica e recorrente com padrões repetitivos de relacionamento e de vida",
+   "Pessoas que entendem o presente a partir da história e querem trabalhar a origem dos padrões",
+   "Grupos de longa duração em serviços com poucos terapeutas"
+  ],
+  "limites": [
+   "Tratamento longo e exigente, com custo alto e oferta escassa no SUS",
+   "A evidência é mais forte no transtorno borderline e nos transtornos de personalidade do que nos outros quadros, e a maior parte dos ensaios vem de poucos grupos de pesquisa",
+   "Resultados semelhantes foram descritos em comparações diretas com outras psicoterapias estruturadas, como a terapia focada na transferência e a DBT, nos ensaios disponíveis",
+   "Imagens e cadeiras podem despertar emoções intensas e exigem estabilidade do paciente e treino do terapeuta",
+   "Em crise aguda, psicose, mania e uso grave de substâncias, o manejo clínico vem primeiro"
+  ]
+ },
+ "visao_geral": {
+  "origem": "Jeffrey Young desenvolveu a terapia do esquema a partir dos anos 1980, nos Estados Unidos, depois de perceber que a terapia cognitiva de Beck funcionava mal em pacientes com padrões persistentes de personalidade, que não colaboravam com as tarefas ou melhoravam e recaíam. Ele integrou a terapia cognitiva e comportamental com elementos da teoria do apego, da terapia da Gestalt, das relações objetais e do construtivismo. O manual principal foi publicado em 2003 (Young, Klosko e Weishaar). Ensaios controlados e grupos de pesquisa, sobretudo na Holanda (Arntz e colaboradores), desenvolveram o modelo de modos para o transtorno borderline e testaram o tratamento individual e em grupo (Giesen-Bloo 2006; Farrell 2009; Arntz 2022).",
+  "modelo": "O modelo propõe que cinco necessidades emocionais básicas de crianças e adolescentes (apego seguro, autonomia e identidade, liberdade para expressar necessidades e emoções, espontaneidade e brincadeira, limites realistas) são frustradas, em interação com o temperamento, e geram esquemas iniciais desadaptativos. São 18 esquemas, em cinco domínios: desconexão e rejeição, autonomia e desempenho prejudicados, limites prejudicados, orientação para o outro e supervigilância e inibição. Quando um esquema é ativado por uma situação, a pessoa reage com um de três estilos de enfrentamento, todos mantenedores do esquema: rendição (confirmar o esquema), evitação (fugir da situação ou da emoção) ou hipercompensação (agir ao contrário, como se o esquema não existisse). Os modos são estados emocionais e comportamentais que a pessoa alterna de forma rápida: modos de criança (vulnerável, zangada, impulsiva e feliz), modos de enfrentamento desadaptativos (capitulador complacente, protetor desligado e hipercompensador), modos de pai ou mãe disfuncional (punitivo e exigente) e o adulto saudável. No transtorno borderline, os modos mais ativos são a criança abandonada ou abusada, a criança zangada ou impulsiva, o protetor desligado e o pai ou mãe punitivo. O tratamento enfraquece os modos desadaptativos, atende as necessidades da criança vulnerável e fortalece o adulto saudável.",
+  "conceitos": [
+   {
+    "termo": "Necessidades emocionais básicas",
+    "texto": "Apego seguro (segurança, estabilidade, cuidado e aceitação), autonomia e senso de identidade, liberdade de expressar necessidades e emoções, espontaneidade e brincadeira, e limites realistas com autocontrole. Quando frustradas, originam os esquemas."
+   },
+   {
+    "termo": "Esquema inicial desadaptativo",
+    "texto": "Padrão amplo e persistente de memórias, emoções, sensações do corpo e crenças sobre si e os outros, formado na infância e na adolescência, que se repete na vida adulta e é disparado por situações que lembram as experiências originais."
+   },
+   {
+    "termo": "Domínios de esquemas",
+    "texto": "Os 18 esquemas se agrupam em cinco domínios: desconexão e rejeição (abandono, desconfiança, privação emocional, defectividade, isolamento), autonomia e desempenho prejudicados (dependência, vulnerabilidade, emaranhamento, fracasso), limites prejudicados (merecimento e autocontrole insuficiente), orientação para o outro (subjugação, autossacrifício, busca de aprovação) e supervigilância e inibição (negativismo, inibição emocional, padrões inflexíveis, postura punitiva)."
+   },
+   {
+    "termo": "Estilos de enfrentamento",
+    "texto": "Formas de reagir à ativação do esquema: rendição (aceitar e repetir o esquema), evitação (fugir da situação, da emoção ou do pensamento) e hipercompensação (reagir de modo oposto e exagerado). Mantêm o esquema ativo apesar de proteger a curto prazo."
+   },
+   {
+    "termo": "Modos",
+    "texto": "Estados momentâneos que combinam esquemas ativados e respostas de enfrentamento, como a criança vulnerável, o protetor desligado ou o pai punitivo. Trabalhar com modos é mais fácil que trabalhar com esquemas isolados em pessoas muito desreguladas."
+   },
+   {
+    "termo": "Criança vulnerável",
+    "texto": "Modo que carrega a dor, o medo, a tristeza, o desamparo e a vergonha ligados às necessidades não atendidas. Quando aparece, a pessoa sente-se pequena, só e sem proteção."
+   },
+   {
+    "termo": "Pai ou mãe punitivo",
+    "texto": "Voz interna crítica e punitiva, aprendida de figuras do passado, que ataca e culpa a pessoa e a criança vulnerável (“você é um lixo”, “você merece sofrer”)."
+   },
+   {
+    "termo": "Adulto saudável",
+    "texto": "Modo que cuida da criança vulnerável, limita o pai punitivo, regula as emoções, toma decisões e age de acordo com os valores. É fortalecido ao longo da terapia, tendo o terapeuta como modelo."
+   },
+   {
+    "termo": "Reparentalização limitada",
+    "texto": "Postura terapêutica em que o terapeuta oferece, dentro dos limites profissionais, o cuidado, a validação e os limites que faltaram na infância, como parte da relação."
+   },
+   {
+    "termo": "Confrontação empática",
+    "texto": "Maneira de apontar comportamentos que mantêm os esquemas, com validação do que a pessoa sente e firmeza na necessidade de mudar. Equilibra empatia e limite."
+   },
+   {
+    "termo": "Rescrita com imagens",
+    "texto": "Técnica vivencial em que a pessoa revive uma cena difícil da infância, com o terapeuta (ou o adulto saudável) entrando na cena para proteger a criança, atender suas necessidades e mudar o final emocional da lembrança."
+   },
+   {
+    "termo": "Quebra de padrões comportamentais",
+    "texto": "Substituir os comportamentos de enfrentamento desadaptativos por comportamentos saudáveis, com treino gradual, ensaio e prática entre as sessões."
+   }
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "TPB (borderline)",
+   "populacao": "Adultos com transtorno de personalidade borderline, em tratamento individual ou em grupo",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "Em um ensaio com três anos de duração, a terapia do esquema individual foi superior à terapia focada na transferência na recuperação do transtorno borderline e na redução dos sintomas, com menos abandono do tratamento (Giesen-Bloo 2006). Um ensaio pequeno de terapia do esquema em grupo, somada ao tratamento habitual, mostrou grande redução da gravidade em relação ao tratamento habitual isolado (Farrell 2009). O suporte telefônico fora do horário não trouxe ganho adicional (Nadort 2009). Em um grande ensaio multicêntrico com 495 participantes, a terapia do esquema combinada (individual mais grupo) foi superior ao tratamento habitual e à forma predominantemente em grupo, e esta última não diferiu de modo significativo do tratamento habitual (Arntz 2022). Revisões sistemáticas apontam efeitos favoráveis, com certeza da evidência baixa a moderada e poucos grupos de pesquisa (Sempértegui 2013; Stoffers 2012; Storebø 2020). A DBT e outras psicoterapias estruturadas têm evidência comparável, e a escolha depende da disponibilidade e da preferência do paciente.",
+   "fontes": [
+    "giesen2006",
+    "farrell2009",
+    "nadort2009",
+    "arntz2022",
+    "sempertegui2013",
+    "stoffers2012",
+    "storebo2020"
+   ]
+  },
+  {
+   "condicao": "Transtornos de personalidade",
+   "populacao": "Adultos com transtornos de personalidade do grupo C (evitativa, dependente, obsessivo-compulsiva) e outros",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "Em um ensaio multicêntrico com adultos com transtornos de personalidade evitativa, dependente, obsessivo-compulsiva, narcisista, paranoide e histriônica, a terapia do esquema foi superior à psicoterapia orientada a esclarecimento e ao tratamento habitual na recuperação do transtorno e na melhora funcional (Bamelis 2014). Revisões indicam que o modelo é promissor nesses quadros, com poucos ensaios independentes e necessidade de replicação (Jacob 2013).",
+   "fontes": [
+    "bamelis2014",
+    "jacob2013"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Adultos com depressão crônica ou recorrente associada a padrões repetitivos de relacionamento",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "C",
+   "papel": "A",
+   "evidencia_texto": "Em um ensaio comparando terapia do esquema e terapia cognitiva para depressão, os dois tratamentos tiveram resultados semelhantes, sem superioridade clara da terapia do esquema (Carter 2013). Séries de casos em depressão crônica mostram melhora com o tratamento (Renner 2016), e revisões indicam alteração de esquemas e de sintomas com qualidade de evidência limitada (Taylor 2017). A TCC, a ativação comportamental e a terapia interpessoal têm evidência mais forte em depressão, e a terapia do esquema é alternativa em quadros crônicos com transtorno de personalidade ou padrões de vida repetitivos.",
+   "fontes": [
+    "carter2013",
+    "renner2016",
+    "taylor2017"
+   ]
+  }
+ ],
+ "contraindicacoes": [
+  "Risco agudo de suicídio, mania, psicose ativa, intoxicação ou desorganização grave: estabilize antes. O trabalho com imagens e cadeiras exige capacidade de regular emoções.",
+  "Uso grave de substâncias sem tratamento paralelo ou instabilidade médica importante, como em anorexia nervosa grave: priorize a segurança e o tratamento específico.",
+  "Dissociação grave ou trauma complexo sem preparo: use fases de estabilização, com habilidades de regulação e ancoragem no presente antes de trabalhar com imagens.",
+  "Paciente sem condição de manter vínculo e frequência por um período prolongado, ou sem acesso a terapeuta treinado em terapia do esquema.",
+  "Terapeuta sem formação em terapia do esquema usando imagens e cadeiras de modo improvisado: o risco de desregulação e de rompimento da aliança é real."
+ ],
+ "encaminhar": [
+  "Risco de suicídio com plano ou intenção, ou tentativa recente: avaliação psiquiátrica imediata, plano de segurança e, se necessário, internação.",
+  "Autolesão frequente e desregulação emocional intensa: considerar DBT como primeira escolha, pelas evidências em autolesão e suicídio.",
+  "TEPT com sintomas de reexperiência importantes: terapias focadas no trauma (exposição prolongada, CPT, EMDR) antes ou em conjunto.",
+  "Psicose ou mania: manejo psiquiátrico primeiro.",
+  "Dependência de álcool e outras substâncias: tratamento de dependência integrado (CAPS AD, entrevista motivacional, prevenção de recaída).",
+  "Violência doméstica ou abuso em curso: proteção e rede de apoio antes de qualquer trabalho de profundidade."
+ ],
+ "formato": {
+  "sessoes": "Em quadros menos graves, 20 a 50 sessões. No transtorno borderline, 1 a 3 anos de tratamento, com 1 a 2 sessões semanais no início. Em grupo, cerca de 30 a 80 encontros, com 8 a 10 pacientes e dois terapeutas, uma a duas vezes por semana.",
+  "duracao": "45 a 60 minutos no formato individual e 90 minutos no grupo.",
+  "frequencia": "Semanal no formato individual, com maior frequência no início do tratamento do transtorno borderline. Grupos de uma a duas vezes por semana.",
+  "modalidades": [
+   "Individual, com ou sem fase de manutenção quinzenal ou mensal",
+   "Grupo de terapia do esquema, com dois terapeutas, para o transtorno borderline",
+   "Combinação individual e grupo, em programas de pesquisa e serviços especializados",
+   "Adaptações para adolescentes, casais e contextos forenses, em serviços especializados",
+   "Versões breves com foco em modos e em habilidades de regulação, em estudos"
+  ],
+  "fases": [
+   {
+    "nome": "Avaliação e psicoeducação",
+    "sessoes": "4 a 8 sessões",
+    "objetivo": "Entender a história, avaliar esquemas e modos, explicar o modelo e criar uma formulação compartilhada."
+   },
+   {
+    "nome": "Mudança: técnicas cognitivas e vivenciais",
+    "sessoes": "Maior parte do tratamento",
+    "objetivo": "Enfraquecer os modos desadaptativos e atender as necessidades da criança vulnerável, com diários, cartões, imagens e cadeiras."
+   },
+   {
+    "nome": "Quebra de padrões comportamentais",
+    "sessoes": "Em paralelo à fase de mudança",
+    "objetivo": "Substituir comportamentos de enfrentamento desadaptativos por novos comportamentos, com ensaio e tarefa de casa."
+   },
+   {
+    "nome": "Autonomia e término",
+    "sessoes": "Últimos 3 a 6 meses",
+    "objetivo": "Consolidar o adulto saudável, espaçar as sessões e planejar a prevenção de recaída."
+   }
+  ]
+ },
+ "roteiro": [
+  {
+   "etapa": "Avaliação e psicoeducação (4 a 8 sessões)",
+   "objetivo": "Conhecer a história, avaliar esquemas e modos, explicar o modelo e firmar a aliança.",
+   "conteudo": [
+    "Explorar a história de vida, as relações com os cuidadores e as experiências marcantes, com atenção às necessidades emocionais não atendidas",
+    "Avaliar os esquemas e os modos com questionários e com a entrevista (YSQ, SMI) e as medidas do quadro",
+    "Explicar o modelo de esquemas, necessidades, estilos de enfrentamento e modos com exemplos da própria pessoa",
+    "Estabelecer a relação terapêutica, com combinados claros sobre as sessões, as faltas e o contato entre elas",
+    "Definir as metas do tratamento em termos de vida, e não só de sintoma"
+   ],
+   "tarefa": "Ler Entendendo a terapia do esquema e preencher A minha história de vida e Esquemas que combinam comigo.",
+   "materiais": [
+    "entendendo-esquema",
+    "necessidades-emocionais",
+    "historia-vida-esquema",
+    "esquemas-lista"
+   ],
+   "tecnicas": [
+    "avaliacao-esquemas",
+    "psicoeducacao-esquemas"
+   ]
+  },
+  {
+   "etapa": "Formulação e mapa de modos (sessões 6 a 10)",
+   "objetivo": "Nomear os modos da pessoa e como se alternam, e fazer a formulação compartilhada.",
+   "conteudo": [
+    "Identificar os estilos de enfrentamento mais usados e as situações de ativação",
+    "Montar o mapa dos modos: criança vulnerável, modos de enfrentamento, voz punitiva ou exigente e adulto saudável",
+    "Dar nomes pessoais aos modos e treinar a identificação em tempo real",
+    "Validar a criança vulnerável e reconhecer a função de cada modo de enfrentamento"
+   ],
+   "tarefa": "Preencher o Mapa dos meus modos e os Estilos de enfrentamento, e anotar quando cada modo aparece.",
+   "materiais": [
+    "estilos-enfrentamento",
+    "mapa-modos"
+   ],
+   "tecnicas": [
+    "mapa-modos",
+    "psicoeducacao-esquemas"
+   ]
+  },
+  {
+   "etapa": "Técnicas cognitivas e de registro (sessões 8 a 20)",
+   "objetivo": "Reconhecer os esquemas no dia a dia e construir respostas do adulto saudável.",
+   "conteudo": [
+    "Usar diários de esquemas para registrar situações, emoções, pensamentos do esquema e respostas saudáveis",
+    "Construir cartões de esquema para os momentos de ativação",
+    "Testar a validade do esquema com a história de vida e evidências do presente",
+    "Planejar o que o adulto saudável faria"
+   ],
+   "tarefa": "Preencher o Diário de esquemas três vezes por semana e levar o Cartão de esquema na carteira.",
+   "materiais": [
+    "diario-esquema",
+    "cartao-esquema"
+   ],
+   "tecnicas": [
+    "diario-cartao-esquema"
+   ]
+  },
+  {
+   "etapa": "Técnicas vivenciais (a partir da sessão 10)",
+   "objetivo": "Atender as necessidades da criança vulnerável e enfraquecer o pai ou a mãe punitivo.",
+   "conteudo": [
+    "Trabalhar com cadeiras: criança vulnerável, pai punitivo e adulto saudável, com diálogos e limites à voz punitiva",
+    "Realizar a rescrita com imagens de cenas da infância ou da adolescência, com o terapeuta ou o adulto saudável protegendo a criança",
+    "Praticar a reparentalização limitada e a confrontação empática ao longo do tratamento",
+    "Registrar as imagens e ouvir a gravação entre as sessões, quando indicado"
+   ],
+   "tarefa": "Escrever a Carta para a minha criança e usar o Cuidando da minha criança todos os dias.",
+   "materiais": [
+    "carta-crianca",
+    "cuidado-crianca"
+   ],
+   "tecnicas": [
+    "trabalho-cadeiras",
+    "rescripting-imagens",
+    "reparentalizacao-limitada",
+    "confrontacao-empatica"
+   ]
+  },
+  {
+   "etapa": "Quebra de padrões comportamentais (em paralelo)",
+   "objetivo": "Trocar comportamentos que mantêm os esquemas por novos comportamentos.",
+   "conteudo": [
+    "Escolher os padrões a mudar (relacionamentos, trabalho, cuidado de si, estilo de enfrentamento)",
+    "Listar vantagens e desvantagens do estilo atual e do novo comportamento",
+    "Ensaiar o novo comportamento na sessão e planejar a prática gradual",
+    "Reforçar as pequenas conquistas e trabalhar as recaídas"
+   ],
+   "tarefa": "Preencher Quebrando padrões e dar um passo por semana.",
+   "materiais": [
+    "quebra-padroes-esquema"
+   ],
+   "tecnicas": [
+    "quebra-padroes"
+   ]
+  },
+  {
+   "etapa": "Autonomia e término (últimos 3 a 6 meses)",
+   "objetivo": "Consolidar o adulto saudável e preparar o fim da terapia.",
+   "conteudo": [
+    "Espaçar as sessões e rever as conquistas",
+    "Treinar o uso autônomo de cartões, diários e imagens",
+    "Planejar recaídas e situações de alto risco de ativação dos esquemas",
+    "Elaborar a despedida, com atenção ao esquema de abandono, e combinar o acompanhamento"
+   ],
+   "tarefa": "Rever o Cartão de esquema e o Mapa dos meus modos e atualizá-los.",
+   "materiais": [
+    "cartao-esquema",
+    "mapa-modos",
+    "cuidado-crianca"
+   ],
+   "tecnicas": [
+    "esquema-na-consulta",
+    "quebra-padroes"
+   ]
+  }
+ ],
+ "tecnicas": [
+  {
+   "id": "avaliacao-esquemas",
+   "nome": "Avaliação de esquemas, modos e história de vida",
+   "tambem_chamada": [
+    "Fase de avaliação",
+    "Formulação em esquemas",
+    "Entrevista de história de vida",
+    "Conceitualização de caso"
+   ],
+   "o_que_e": "Conjunto de procedimentos para conhecer a história de vida da pessoa, identificar quais esquemas iniciais desadaptativos e quais modos estão ativos e construir uma formulação compartilhada: que necessidades emocionais não foram atendidas, que esquemas resultaram, como a pessoa os enfrenta hoje e que problemas atuais derivam disso. Usa entrevista, questionários de esquemas e de modos, exercícios de imagem e observação da relação terapêutica.",
+   "quando_usar": "Nas primeiras 4 a 8 sessões, e de novo a cada ano ou em momentos de impasse, para atualizar a formulação.",
+   "passos": [
+    "Explore o problema atual e os temas repetidos (relacionamentos que terminam do mesmo jeito, trabalhos que não se mantêm, sensação de vazio, explosões, isolamento). Pergunte: “Isso já aconteceu antes? Desde quando você se sente assim?”.",
+    "Faça a história de vida por fases: infância, escola, adolescência e vida adulta. Pergunte como eram os cuidadores, como a pessoa se sentia em casa, como era tratada ao expressar emoções, ao errar, ao pedir ajuda, e que experiências de rejeição, abuso, negligência, superproteção, humilhação ou perdas ocorreram. Pergunte também o que foi bom.",
+    "Investigue o temperamento e os fatores de risco (timidez, intensidade emocional, impulsividade, doenças na família, mudanças de cidade, pobreza, violência), pois esquemas se formam na interação entre temperamento e ambiente.",
+    "Aplique questionários, quando disponíveis: Young Schema Questionnaire (YSQ), Schema Mode Inventory (SMI) e o Inventário de parentalidade, além das medidas do quadro (PHQ-9, BSL-23, WHODAS). Use os resultados como hipóteses a conversar, e não como diagnóstico.",
+    "Proponha um exercício de imagem para ligar emoção atual e passado, quando houver segurança: peça que a pessoa lembre uma situação recente em que sentiu emoção forte, deixe a imagem se formar e pergunte: “Esse sentimento lembra algum momento mais antigo da sua vida? Quantos anos você tem nessa cena?”. Esta é a ponte afetiva. Não sugira conteúdos.",
+    "Observe a relação terapêutica como fonte de dados: como a pessoa reage a atrasos, silêncios, limites, férias e elogios, quais esquemas aparecem e que modo aparece.",
+    "Construa a formulação com a pessoa: a história, as necessidades não atendidas, os esquemas, os estilos de enfrentamento, os modos e os gatilhos atuais. Desenhe-a em um mapa e peça correções: “Isso combina com a sua experiência? O que está faltando?”.",
+    "Defina metas de tratamento: reduzir a intensidade dos modos desadaptativos, atender as necessidades da criança vulnerável, fortalecer o adulto saudável e construir uma vida com mais relações e sentido."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quando você percebe que está se sentindo rejeitada, de que idade parece vir esse sentimento?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Parece que eu tenho uns oito anos, esperando minha mãe na porta da escola e ela não vem."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "E nessa cena o que você sente, e o que acredita sobre você?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Que ninguém se importa comigo e que eu não valho o trabalho."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos anotar isso. É como se existisse uma parte sua que ainda carrega essa dor. Vamos entender melhor como ela aparece hoje."
+    }
+   ],
+   "cuidados": [
+    "Não induza memórias. Pergunte, escute e use a imagem como forma de acessar a emoção, e não como investigação de fatos.",
+    "Os questionários dão hipóteses e não diagnósticos. Pontuação alta em muitos esquemas pode refletir sofrimento geral.",
+    "Pergunte sobre trauma com cuidado e em ritmo adequado. Não aprofunde em uma primeira sessão se a pessoa estiver muito desregulada.",
+    "Cuide da segurança: avalie ideação suicida e autolesão em todas as fases (C-SSRS).",
+    "Evite explicar a vida atual só pela infância, ignorando fatores atuais e biológicos."
+   ],
+   "versao_curta": "Em 3 minutos: “Esse padrão já aconteceu antes na sua vida? Desde quando? Como eram tratadas as suas emoções em casa? Que sentimento vem nessas horas e de que idade ele parece vir?”.",
+   "materiais": [
+    "historia-vida-esquema",
+    "esquemas-lista",
+    "necessidades-emocionais"
+   ]
+  },
+  {
+   "id": "psicoeducacao-esquemas",
+   "nome": "Psicoeducação sobre esquemas, necessidades e estilos de enfrentamento",
+   "tambem_chamada": [
+    "Explicação do modelo",
+    "Entendendo os esquemas",
+    "Estilos de enfrentamento"
+   ],
+   "o_que_e": "Explicação, com exemplos da vida da pessoa, de que todos temos necessidades emocionais básicas, de que a frustração delas na infância e na adolescência forma esquemas, de que os esquemas são ativados por situações atuais e de que as reações da pessoa (rendição, evitação, hipercompensação) mantêm o esquema ativo. Reduz a culpa e a vergonha, dá nome ao que acontece e permite à pessoa agir como parceira do tratamento.",
+   "quando_usar": "Depois da avaliação, na fase inicial, e depois sempre que o paciente se confundir ou se culpar.",
+   "passos": [
+    "Apresente as cinco necessidades emocionais básicas: apego seguro (segurança, cuidado, estabilidade, aceitação), autonomia e senso de identidade, liberdade para expressar necessidades e emoções, espontaneidade e brincadeira, limites realistas e autocontrole. Pergunte quais foram bem atendidas e quais ficaram em falta.",
+    "Explique o que é um esquema: um padrão profundo de pensamentos, emoções, memórias e sensações do corpo, formado quando necessidades não foram atendidas, que parece verdade absoluta, é disparado por situações atuais parecidas e dói muito. Use exemplos simples: “Eu sou defeituoso”, “eu vou ser abandonado”.",
+    "Mostre a lista de esquemas em linguagem simples e peça que a pessoa marque os que combinam com ela, dando nomes e exemplos. Leia o resultado com curiosidade e sem rótulos fixos.",
+    "Explique os três estilos de enfrentamento e peça exemplos da pessoa. Rendição: aceitar e repetir o padrão (por exemplo, escolher parceiros que a tratam mal). Evitação: fugir (evitar relações, álcool, trabalho em excesso). Hipercompensação: agir ao contrário e exagerar (ser arrogante para não se sentir inferior).",
+    "Mostre que cada estilo protegeu a pessoa em algum momento da vida e que hoje mantém o esquema. Use a metáfora do fio de uma teia: quanto mais se mexe, mais se enrosca.",
+    "Introduza a ideia de modos: nós mudamos de estado emocional, como se tivéssemos partes (uma criança assustada, uma parte que se desliga, uma voz que critica, um adulto que cuida). Dê nomes pessoais e conecte com o mapa dos modos.",
+    "Valide: “Os esquemas se formaram porque você era uma criança e precisava de algo que não recebeu. A culpa não é sua. Agora, como adulta, você pode atender essas necessidades de outro modo”.",
+    "Combine as tarefas: ler a folha, marcar os esquemas e trazer exemplos recentes de ativação."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você disse que sempre escolhe parceiros que a criticam. Quando isso acontece, parece que você já sabe como vai terminar?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Sim, é como se eu merecesse ser tratada assim."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Esse pensamento, “eu mereço ser tratada assim”, pode ser o esquema de defectividade falando. Quando você aceita o tratamento ruim, está se rendendo ao esquema. Faz sentido?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Faz. Eu nunca tinha pensado que tinha um nome e uma história."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Esse padrão se formou lá atrás, para sobreviver. Agora podemos aprender outro jeito."
+    }
+   ],
+   "cuidados": [
+    "Evite explicações demais em uma sessão. Dê o modelo em partes e peça exemplos da pessoa.",
+    "Não faça o paciente se sentir classificado. Use os esquemas como mapa, e não como rótulo.",
+    "Cuide da culpa dos pais ou cuidadores: o modelo não busca culpados, e sim necessidades não atendidas.",
+    "Respeite a história e a cultura da família, e evite críticas diretas aos cuidadores que a pessoa defende.",
+    "Verifique se a pessoa entendeu pedindo que explique de volta com as próprias palavras."
+   ],
+   "versao_curta": "Em 3 minutos: “Quando você era criança, o que faltou? Que ideia sobre você ficou? Quando ela aparece hoje, você se rende, foge ou reage ao contrário?”.",
+   "materiais": [
+    "entendendo-esquema",
+    "estilos-enfrentamento"
+   ]
+  },
+  {
+   "id": "diario-cartao-esquema",
+   "nome": "Diário de esquemas e cartões de esquema",
+   "tambem_chamada": [
+    "Diário de esquemas",
+    "Flashcards",
+    "Cartões de enfrentamento",
+    "Registro de ativação"
+   ],
+   "o_que_e": "Técnicas cognitivas de registro e de resposta. No diário, a pessoa anota situações em que um esquema foi ativado, a emoção, o pensamento do esquema, a resposta saudável e o comportamento escolhido. O cartão é um texto curto, escrito pela pessoa e pelo terapeuta, que resume o esquema, o que o adulto saudável sabe e o que fazer, e que a pessoa lê quando a emoção sobe. Ajudam a reconhecer o esquema em tempo real e a dar respostas diferentes.",
+   "quando_usar": "Depois da psicoeducação, durante a fase de mudança, em todo o tratamento e como parte da autonomia no final.",
+   "passos": [
+    "Explique o objetivo: perceber quando o esquema está ativado e responder com a parte saudável. Dê um exemplo preenchido com uma situação da própria pessoa.",
+    "Ensine o diário em colunas: situação, emoção e intensidade (0 a 100), pensamento do esquema (a voz que diz), a resposta saudável (o que o adulto diria) e o que a pessoa escolheu fazer. Comece com uma situação por semana.",
+    "Na sessão, ajude a escrever a resposta saudável: examine a história do esquema, o que no presente contraria, o que um amigo diria e o que o adulto saudável faria. Use perguntas como: “Isso é sobre agora ou sobre o passado?”.",
+    "Monte o cartão de esquema, em quatro partes: (1) “Estou sentindo…” (a emoção), (2) “Isso vem do esquema de…” (o nome), (3) “A parte saudável sabe que…” (a resposta baseada em evidências), (4) “Eu posso…” (o comportamento saudável).",
+    "Peça que a pessoa leia o cartão quando a emoção sobe, guarde na carteira ou no celular e traga para rever. Revise e atualize a cada quatro a seis semanas.",
+    "Quando o cartão é lido com a voz crítica por cima, use cartões para o modo punitivo (“essa é a voz do pai punitivo, e eu não preciso obedecer”).",
+    "Reforce o uso do diário e do cartão com elogio e curiosidade, mesmo quando o preenchimento for incompleto."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos escrever o cartão para quando o seu parceiro não responde à mensagem. O que você sente nessa hora?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Pânico e uma voz que diz que ele vai me deixar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É o esquema de abandono. O que a sua parte saudável sabe sobre isso?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Que ele pode estar ocupado, que já respondeu outras vezes e que eu posso esperar uma hora."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ótimo. E o que você pode fazer em vez de mandar dez mensagens?"
+    }
+   ],
+   "cuidados": [
+    "Evite diários longos ou muito frequentes no início. É melhor poucos registros bem feitos.",
+    "Não use o cartão como a única resposta. A emoção do esquema também precisa de trabalho vivencial.",
+    "Se o cartão virar argumento racional contra a emoção, a pessoa pode se sentir invalidada. Valide primeiro.",
+    "Em pessoas com dificuldade de leitura ou escrita, use áudios e frases curtas.",
+    "Respeite a privacidade: cartões e diários podem conter conteúdo íntimo."
+   ],
+   "versao_curta": "Em 2 minutos: “Qual é o esquema que apareceu? O que a sua parte saudável diria? Qual é a frase do cartão que você pode ler agora?”.",
+   "materiais": [
+    "diario-esquema",
+    "cartao-esquema"
+   ]
+  },
+  {
+   "id": "mapa-modos",
+   "nome": "Mapa dos modos",
+   "tambem_chamada": [
+    "Modos do esquema",
+    "Conceitualização de modos",
+    "Mapa dos modos"
+   ],
+   "o_que_e": "Identificação e nomeação dos estados emocionais e comportamentais que a pessoa alterna: a criança vulnerável, a criança zangada ou impulsiva, os modos de enfrentamento (capitulador complacente, protetor desligado, hipercompensador), a voz punitiva ou exigente e o adulto saudável. O mapa mostra como esses modos se alternam em situações reais e orienta o trabalho. É especialmente útil em pessoas com muita instabilidade, como no transtorno borderline.",
+   "quando_usar": "Depois da avaliação, desde a fase inicial, e em todo o tratamento para localizar, em cada sessão, qual modo está presente.",
+   "passos": [
+    "Apresente a ideia de modos: “Todos mudamos de estado. Às vezes uma parte de você está pequena e assustada, às vezes se desliga, às vezes se irrita, às vezes se critica. Vamos dar nome a essas partes”.",
+    "Pergunte por episódios recentes e identifique, em cada um, o que a pessoa sentia, pensava, fazia e para que servia aquele estado. Registre os modos no papel, em um desenho, com os nomes da própria pessoa (por exemplo, “Menininha”, “Muralha”, “Juíza”).",
+    "Mapeie a criança vulnerável: o que ela sente, de que ela precisa, que idade parece ter e em que situações aparece. Valide: “Essa parte merece cuidado”.",
+    "Mapeie os modos de enfrentamento: o que a pessoa faz para não sentir a dor (se desligar, obedecer, atacar, se anestesiar, trabalhar em excesso). Reconheça a função protetora de cada um e mostre o custo.",
+    "Mapeie a voz do pai ou da mãe punitivo e exigente: o que ela diz, de quem parece vir e quando fala mais alto. Diferencie a voz crítica do que a pessoa de fato pensa de si.",
+    "Mostre o adulto saudável: o que ele faria, que valores e habilidades ele tem, e como o terapeuta pode ajudar a fortalecê-lo. Pergunte: “O que a sua parte adulta faria agora?”.",
+    "Use o mapa em tempo real: durante a sessão, pergunte: “Que parte sua está aqui agora?”. Treine a identificação nos intervalos, com notas diárias.",
+    "Atualize o mapa quando novos modos surgirem e use-o para planejar as intervenções (cadeiras, imagens, limites)."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quando você ficou em silêncio e olhou para baixo, que parte sua estava presente?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "A Muralha. Eu me fecho para não chorar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Obrigado por me dizer. A Muralha protege alguém. Quem ela está protegendo?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "A menininha, que tem medo de que eu vá embora."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Posso falar com a menininha? Eu quero entender o que ela precisa agora."
+    }
+   ],
+   "cuidados": [
+    "Use os nomes e as imagens da pessoa. Evite rótulos clínicos nas conversas do dia a dia.",
+    "Mostre respeito pelos modos de enfrentamento: eles protegeram a pessoa e não devem ser atacados.",
+    "Em pessoas com dissociação ou psicose, cuide para que a linguagem de partes não reforce a fragmentação. Foque em estados emocionais e use o presente como âncora.",
+    "Não use o mapa para explicar tudo. Priorize os modos que aparecem e atrapalham.",
+    "Cuide com crianças e adolescentes: adapte a linguagem."
+   ],
+   "versao_curta": "Em 2 minutos: “Que parte sua está aqui agora: a que está pequena, a que se desliga, a que critica ou a que cuida? O que ela precisa?”.",
+   "materiais": [
+    "mapa-modos"
+   ]
+  },
+  {
+   "id": "trabalho-cadeiras",
+   "nome": "Trabalho com cadeiras",
+   "tambem_chamada": [
+    "Diálogo de modos",
+    "Cadeira vazia na terapia do esquema",
+    "Chair work"
+   ],
+   "o_que_e": "Técnica vivencial em que cada modo é representado por uma cadeira (criança vulnerável, pai ou mãe punitivo, protetor desligado, adulto saudável), e a pessoa troca de lugar para dar voz a cada um, com o terapeuta mediando. Permite expressar emoções, ouvir a voz crítica de fora, limitar o pai punitivo e fortalecer o adulto saudável. A criança vulnerável é protegida e a voz punitiva é confrontada pelo terapeuta e, aos poucos, pela própria pessoa.",
+   "quando_usar": "Depois da formulação de modos e de a pessoa ter alguma estabilidade, na fase de mudança. Útil quando a voz crítica é forte, quando há protetor desligado e para dar voz às emoções.",
+   "passos": [
+    "Prepare: explique a técnica, escolha um modo para trabalhar e combine um sinal para parar. Disponha as cadeiras em semicírculo, deixando a do adulto saudável perto do terapeuta.",
+    "Peça que a pessoa sente na cadeira do modo a explorar (por exemplo, a voz punitiva). Peça que fale como esse modo, na primeira pessoa: “O que você diz? O que você quer dela?”. Pergunte de onde a voz vem e há quanto tempo.",
+    "Troque para a cadeira da criança vulnerável e peça que a pessoa responda como criança: o que sente, o que precisa. Se a pessoa estiver sobrecarregada, o terapeuta pode falar pela criança.",
+    "O terapeuta confronta a voz punitiva em nome da criança: limita, discorda e não permite ataques. Por exemplo: “Já chega. Você não vai falar assim com ela. Ela era uma criança e merecia cuidado”. Observe se a voz recua.",
+    "Convide o adulto saudável a participar: peça que a pessoa sente na cadeira dele e responda à voz punitiva e à criança, ao lado do terapeuta. No início, o terapeuta modela as frases e a pessoa repete.",
+    "Pergunte à criança vulnerável o que quer ouvir e o que o adulto pode fazer. Use as respostas para tarefas de cuidado e ações concretas.",
+    "Feche a sessão voltando a uma cadeira neutra, ancorando no presente e processando o que aconteceu. Anote os pontos para o cartão e para a carta.",
+    "Repita com variações, dando autonomia à pessoa: aos poucos, ela conduz o diálogo do adulto saudável sozinha."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Sente na cadeira da voz crítica e diga o que ela fala para você."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Você é um fracasso, nunca vai ser nada, ninguém vai gostar de você."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Agora venha para a cadeira da menina. O que você sente ao ouvir isso?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Medo e vergonha. Queria que ela parasse."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Voz crítica, ouça: ela era só uma criança, e você nunca teve o direito de falar assim com ela. Vou pedir que você se cale agora. Vamos ver o que o adulto diz."
+    }
+   ],
+   "cuidados": [
+    "Não use a técnica em pessoas muito desreguladas, dissociadas, psicóticas ou em crise. Comece com modos de enfrentamento e treine a regulação antes.",
+    "Dê voz à voz punitiva sem se identificar com ela e sem deixar que ela ataque a criança sem resposta.",
+    "Respeite o limite da pessoa. Se ela quiser parar, pare e ancore no presente.",
+    "Não use o pai ou a mãe real como alvo de ódio. Trabalhe com o modo interno, e não com o genitor concreto.",
+    "Conheça o material de treino: a técnica exige formação e supervisão."
+   ],
+   "versao_curta": "Em 2 minutos: “Que voz está falando agora? Se ela tivesse uma cadeira, o que diria? E o adulto, o que responderia por você?”.",
+   "materiais": [
+    "mapa-modos"
+   ]
+  },
+  {
+   "id": "rescripting-imagens",
+   "nome": "Rescrita com imagens",
+   "tambem_chamada": [
+    "Imagery rescripting",
+    "Reescrita de imagens",
+    "Trabalho com imagens mentais"
+   ],
+   "o_que_e": "Técnica vivencial em que a pessoa revive, com os olhos fechados, uma cena difícil da infância ou da adolescência ligada a um esquema, e o terapeuta (ou, depois, o próprio adulto saudável) entra na cena para proteger a criança, atender suas necessidades e mudar o final emocional da lembrança. Não muda os fatos, e sim a experiência emocional e o significado. Foi sistematizada por Arntz e colaboradores e é central na terapia do esquema.",
+   "quando_usar": "Depois de a pessoa ter estabilidade, aliança e habilidades de regulação, quando há esquemas e cenas centrais identificados, em geral a partir da sessão 10 ou mais tarde.",
+   "passos": [
+    "Prepare: explique a técnica e seu objetivo, combine um sinal para parar, treine um lugar seguro (imagem de calma) e confirme que a pessoa pode voltar a ele a qualquer momento. Avalie a estabilidade: a técnica não é para uso em crise.",
+    "Induza a imagem de ativação: peça que a pessoa feche os olhos, lembre uma situação recente em que o esquema foi ativado e descreva em detalhes o que vê, ouve e sente. Pergunte pela emoção e a nota (0 a 10).",
+    "Faça a ponte afetiva: peça que deixe a imagem de hoje se transformar e vá a uma cena mais antiga, quando se sentiu assim. Pergunte: “Quantos anos você tem? Onde está? Quem está aí?”. Não sugira cenas. Se não surgir imagem, trabalhe a emoção.",
+    "Fase 1, perspectiva da criança: peça que a pessoa descreva a cena como criança, o que acontece e o que sente. Pergunte pelas necessidades: “De que você precisa?”.",
+    "Fase 2, entrada do terapeuta: peça licença para entrar na cena. O terapeuta, na imaginação da pessoa, interrompe o que machuca, confronta quem agride, protege a criança, acolhe e pergunta o que ela precisa. A criança pode expressar raiva, medo e vergonha. O terapeuta atende as necessidades (consolar, brincar, levar a criança dali, dizer que ela é valiosa).",
+    "Fase 3, o adulto saudável: em outras sessões, convide a pessoa adulta a entrar na cena, com o apoio do terapeuta, e a cuidar da criança por si mesma. O terapeuta orienta em voz baixa e retira o apoio aos poucos.",
+    "Feche: peça que a criança e o adulto se despeçam, volte ao lugar seguro e traga a atenção ao presente (pés no chão, respirar, olhar a sala). Pergunte como está a emoção (0 a 10).",
+    "Processe após a imagem: o que mudou, o que a criança precisava, o que aprendeu. Se possível, grave a sessão e peça que a pessoa ouça entre os encontros. Registre os temas para cadeiras, cartões e carta.",
+    "Repita com outras cenas, em ritmo adequado, até os esquemas perderem intensidade, e treine o uso autônomo."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você está vendo essa cena de quando tinha oito anos. O que acontece, e o que você sente?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Meu pai está gritando comigo e eu estou encolhida no quarto, com muito medo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Posso entrar na cena? Estou entrando agora, e peço a ele que pare. Digo que ela é só uma criança e que ele não pode tratá-la assim. Tiro a menina dali. De que ela precisa?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "De um abraço e de ouvir que não é culpa dela."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Estou abraçando a menina e dizendo: não é culpa sua, você é valiosa e eu vou cuidar de você."
+    }
+   ],
+   "cuidados": [
+    "Exige formação em terapia do esquema ou em rescrita com imagens. Não improvise.",
+    "Não use em pessoas com psicose ativa, mania, dissociação grave, autolesão em crise ou intoxicação.",
+    "Não induza memórias nem afirme que um evento ocorreu. A técnica trabalha emoções e necessidades, e não prova fatos.",
+    "Evite imagens de vingança violenta contra o agressor, que podem gerar culpa e medo. Limite a fantasia ao necessário para a criança se sentir segura.",
+    "Termine sempre com ancoragem no presente e avalie a emoção. Acompanhe a pessoa depois, com contato breve se necessário."
+   ],
+   "versao_curta": "Em 2 minutos, apenas como exploração: “Esse sentimento lembra alguma cena mais antiga? Que idade você tem nela? De que a criança precisava?”. A rescrita completa exige sessão de 60 minutos e terapeuta treinado.",
+   "materiais": [
+    "carta-crianca"
+   ]
+  },
+  {
+   "id": "reparentalizacao-limitada",
+   "nome": "Reparentalização limitada",
+   "tambem_chamada": [
+    "Limited reparenting",
+    "Relação terapêutica na terapia do esquema",
+    "Cuidado terapêutico"
+   ],
+   "o_que_e": "Postura do terapeuta que oferece, dentro dos limites profissionais e éticos, o que faltou na infância da pessoa: acolhimento, validação, estabilidade, interesse genuíno, proteção, estímulo à autonomia e limites claros. É parte da relação, e não uma técnica isolada. Atende a criança vulnerável, serve de modelo para o adulto saudável e testa os esquemas na relação com o terapeuta (por exemplo, a pessoa com esquema de abandono reage ao silêncio ou às férias).",
+   "quando_usar": "Em todo o tratamento, com atenção especial no transtorno borderline e nos transtornos de personalidade, em que a relação é o principal ambiente de mudança.",
+   "passos": [
+    "Identifique a necessidade não atendida que a pessoa traz (por exemplo, ser vista, ser protegida, ser levada a sério, ter limites). Pergunte: “Do que você precisava naquele tempo? O que eu posso oferecer aqui, dentro dos limites do meu papel?”.",
+    "Ofereça validação e calor de modo genuíno: reconheça o esforço, o sofrimento, as conquistas e a história. Use tom de voz, postura e linguagem que transmitam segurança, e fale com a criança vulnerável quando ela aparecer, em linguagem simples.",
+    "Seja confiável e previsível: comece e termine no horário, avise as faltas e as férias com antecedência, cumpra o que combina e responda com consistência.",
+    "Defina limites claros e explique os motivos: tempo de sessão, contato entre as sessões, política de faltas, atendimento em crise e o que não é possível. Limites atendem à necessidade de limites realistas e não são punições.",
+    "Use autorrevelação limitada, quando ajudar a pessoa a ver o terapeuta como humano (por exemplo, falar da própria reação diante do relato) sem expor questões pessoais.",
+    "Dê gestos de cuidado dentro do enquadre: lembrar do que a pessoa contou, perguntar pela semana, entregar uma frase de apoio por escrito, permitir um objeto de transição, uma mensagem curta em horário combinado. Adapte ao contexto e à sua instituição.",
+    "Trabalhe a relação: quando houver ruptura ou reação intensa, nomeie, valide e use como oportunidade para ver o esquema ativado e para praticar uma resposta saudável.",
+    "Estimule a autonomia: ensine, aos poucos, que a pessoa atenda suas próprias necessidades e use os cartões e os recursos, evitando dependência."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "paciente",
+     "texto": "Quando você falou que ia viajar, eu senti que você ia me largar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Obrigado por me contar. Faz sentido que a notícia tenha doído, dado o que você viveu. Eu vou voltar daqui a duas semanas, e vamos combinar como você pode se cuidar nesse tempo."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu fico com medo de que você esqueça de mim."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Eu não esqueço. Vamos escrever um cartão para a menininha ler enquanto eu estiver fora, e marcar a nossa próxima sessão agora."
+    }
+   ],
+   "cuidados": [
+    "Limites são parte do cuidado. Reparentalização não é ser o pai ou a mãe do paciente, não envolve contato físico indevido, não cria dependência nem quebra o sigilo, e segue o código de ética profissional.",
+    "Evite a disponibilidade ilimitada entre as sessões. O estudo de contato fora do horário não mostrou ganho adicional (Nadort 2009) e pode sobrecarregar o terapeuta.",
+    "Cuide dos seus próprios esquemas ativados pela relação. Use supervisão e consulte colegas.",
+    "Evite gestos que o paciente possa interpretar como romance ou exclusividade. Mantenha as fronteiras claras.",
+    "Em instituições com regras rígidas, adapte as ações à realidade do serviço e combine com a equipe."
+   ],
+   "versao_curta": "Em 1 minuto: valide a emoção, diga o que você pode oferecer (escuta, constância, limite) e o que não pode, de modo claro e caloroso.",
+   "materiais": [
+    "cuidado-crianca"
+   ]
+  },
+  {
+   "id": "confrontacao-empatica",
+   "nome": "Confrontação empática",
+   "tambem_chamada": [
+    "Empathic confrontation",
+    "Confrontação com empatia",
+    "Limites com cuidado"
+   ],
+   "o_que_e": "Maneira de apontar comportamentos, crenças e padrões da pessoa que mantêm os esquemas, combinando validação da origem e do sofrimento com firmeza na necessidade de mudança. O terapeuta mostra que entende por que a pessoa age assim (a história, a necessidade, a função) e, ao mesmo tempo, que o comportamento tem custos e precisa mudar. É um dos pilares da relação na terapia do esquema, ao lado da reparentalização limitada.",
+   "quando_usar": "Quando a pessoa usa um estilo de enfrentamento desadaptativo na sessão ou fora dela (faltas, cancelamentos, hostilidade, evitação de temas, desvalorização do terapeuta, tarefas não feitas) e quando há risco de colusão com o esquema.",
+   "passos": [
+    "Observe o comportamento e o modo ativo (por exemplo, o protetor desligado que responde com monossílabos, o hipercompensador que ataca). Pergunte-se: qual esquema esse comportamento protege?",
+    "Valide primeiro: reconheça a emoção, a história e a função. “Eu entendo que se afastar foi o que protegeu você quando era pequeno”.",
+    "Nomeie o comportamento com respeito e sem rótulos: “Notei que, quando falamos da sua mãe, você muda de assunto”.",
+    "Mostre o custo: “O que isso traz para você a longo prazo? O que está perdendo?”. Ligue o custo às metas da pessoa.",
+    "Afirme com firmeza a necessidade de mudança, de modo caloroso: “Eu quero ajudar você a tentar outra forma, mesmo que seja difícil”.",
+    "Ofereça alternativas e apoio: “O que o adulto saudável faria aqui? Podemos treinar agora?”. Ensaie na sessão e planeje a prática.",
+    "Observe a reação do paciente e ajuste. Se a pessoa se fechar ou atacar, volte à validação e reconheça seu erro de tom, se for o caso.",
+    "Reforce as mudanças com elogio específico e curiosidade e use a ocasião para fortalecer a aliança."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Percebi que, quando falamos do seu pai, você sorri e muda de assunto. Eu entendo que se proteger assim era a forma que você tinha de aguentar a dor."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu não gosto de falar disso. Não adianta."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Posso dizer o que eu vejo? Esse jeito protegeu você lá atrás, e hoje faz com que o assunto continue pesado e a sua criança continue sozinha. Eu quero ajudar você a tentar outra forma, devagar. Podemos dar um passo pequeno?"
+    }
+   ],
+   "cuidados": [
+    "A confrontação sem validação vira crítica. A validação sem confrontação vira colusão com o esquema.",
+    "Evite confrontar em momentos de crise ou quando a criança vulnerável está muito presente. Primeiro acalme e valide.",
+    "Cuide do tom e da hora. Fale com calma, em frases curtas, e peça a opinião da pessoa.",
+    "Não use a confrontação para punir faltas ou irritação do terapeuta. Verifique seu próprio estado.",
+    "Em ruptura da aliança, reconheça, repare e retome."
+   ],
+   "versao_curta": "Em 1 minuto: “Eu entendo por que você faz isso, e isso protegeu você. Também vejo que hoje isso custa caro. Vamos tentar um jeito diferente, juntos?”.",
+   "materiais": []
+  },
+  {
+   "id": "quebra-padroes",
+   "nome": "Quebra de padrões comportamentais",
+   "tambem_chamada": [
+    "Pattern breaking",
+    "Mudança comportamental",
+    "Treino de novos comportamentos"
+   ],
+   "o_que_e": "Etapa final do trabalho de mudança em que a pessoa substitui, de forma planejada e gradual, os comportamentos de enfrentamento que mantêm os esquemas (rendição, evitação, hipercompensação) por comportamentos saudáveis. Inclui listar vantagens e desvantagens, escolher comportamentos-alvo, ensaiar na sessão (role-play), definir tarefas de casa e lidar com recaídas. Garante que a mudança emocional ocorra também no comportamento e nas relações.",
+   "quando_usar": "Em paralelo à fase de mudança e com mais peso depois que a pessoa já identifica os esquemas e os modos e tem acesso ao adulto saudável. Também na fase de término.",
+   "passos": [
+    "Liste os padrões comportamentais que mantêm os esquemas: escolhas de parceiros, evitação de pessoas e tarefas, explosões, submissão, perfeccionismo. Peça exemplos concretos e recentes.",
+    "Faça a análise de vantagens e desvantagens do comportamento atual e do novo, a curto e a longo prazo. Valide as vantagens do padrão antigo e mostre o custo.",
+    "Escolha, com a pessoa, um padrão para trabalhar de cada vez, começando por um que traga ganho visível e seja viável.",
+    "Defina o novo comportamento de modo concreto e observável (por exemplo, “pedir o que preciso a uma amiga por mensagem, sem pedir desculpas”). Divida em passos e ordene por dificuldade.",
+    "Ensaie na sessão com role-play. O terapeuta faz o papel do outro, e a pessoa pratica o comportamento saudável com a ajuda do adulto saudável. Troque os papéis se for útil.",
+    "Planeje obstáculos: quais pensamentos, emoções e situações podem levar ao padrão antigo, e o que o cartão e o adulto saudável diriam. Defina quem pode apoiar.",
+    "Proponha a tarefa e a recompensa. Revise na sessão seguinte com curiosidade: o que foi feito, o que aconteceu por dentro, o que aprendeu.",
+    "Trabalhe as recaídas: normalize e analise o episódio com o diário e o mapa dos modos, voltando ao passo anterior se for preciso."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Qual comportamento seu mantém o esquema de subjugação no trabalho?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu digo sim a tudo, mesmo quando estou sobrecarregada."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Qual seria o primeiro passo diferente, bem pequeno?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Dizer a minha chefe que preciso de um dia a mais para entregar um relatório."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos ensaiar essa conversa agora. Eu faço a chefe, e você pratica falar como a sua parte adulta."
+    }
+   ],
+   "cuidados": [
+    "Mudanças grandes demais geram fracasso. Prefira passos pequenos e ensaiados.",
+    "Respeite as consequências sociais reais: mudar padrões pode causar conflito. Avalie a segurança, sobretudo em contexto de violência.",
+    "Não cobre mudança antes de a pessoa ter alguma segurança emocional e entendimento do modelo.",
+    "Quando o padrão protege contra um perigo real, trate o risco antes de pedir a mudança.",
+    "Reforce o esforço e não só o resultado."
+   ],
+   "versao_curta": "Em 2 minutos: “Qual padrão você quer mudar? Qual é o menor passo diferente que você pode dar esta semana? O que a sua parte adulta diria nessa hora?”.",
+   "materiais": [
+    "quebra-padroes-esquema"
+   ]
+  },
+  {
+   "id": "esquema-na-consulta",
+   "nome": "Esquema na consulta psiquiátrica breve",
+   "tambem_chamada": [
+    "Abordagem informada pelo esquema",
+    "Esquema na consulta curta",
+    "Escuta por esquemas"
+   ],
+   "o_que_e": "Uso, em consultas de 15 a 30 minutos, de alguns elementos da terapia do esquema que não exigem formação completa: perceber quando um esquema ou um modo está ativado na consulta, validar a criança vulnerável, nomear o padrão com palavras simples, usar um cartão de esquema e encaminhar para terapia estruturada quando indicado. Ajuda o psiquiatra a entender reações intensas à espera, ao horário, ao fármaco ou a mudanças de plano, e a manter a aliança com pacientes difíceis.",
+   "quando_usar": "Em pacientes com transtornos de personalidade, depressão crônica, padrões repetitivos de relacionamento, reações intensas à relação médico-paciente e em quem aguarda vaga para psicoterapia.",
+   "passos": [
+    "Observe os sinais de ativação na consulta: raiva no atraso ou na espera (abandono), desconfiança de perguntas (desconfiança), vergonha ao falar de si (defectividade), desligar-se e responder pouco (protetor desligado), pedir tudo ou nada (criança impulsiva), cobrança excessiva de si (padrões inflexíveis).",
+    "Valide antes de investigar: “Parece que isso foi muito doloroso. Faz sentido você ter ficado assim”. A validação regula a emoção e protege a aliança.",
+    "Faça quatro perguntas curtas: “O que aconteceu? O que você sentiu? Isso lembra algo de antes na sua vida? Do que a sua parte mais vulnerável precisa agora?”.",
+    "Nomeie o padrão com palavras simples: “Parece o medo de ser abandonado de novo”, “É como se uma voz crítica estivesse falando”. Pergunte se faz sentido.",
+    "Use o cartão de esquema: escreva com a pessoa, em poucas linhas, o que sente, de onde vem e o que ela pode fazer agora. Entregue e peça que leia nos momentos de crise.",
+    "Defina limites claros e consistentes sobre horário, contato e prescrição, de forma acolhedora. A consistência atende a necessidade de limites e de segurança.",
+    "Integre com o manejo clínico: revise os sintomas-alvo, a medicação e os riscos, e explique que o remédio ajuda os sintomas, mas os padrões se trabalham em psicoterapia.",
+    "Encaminhe para terapia do esquema ou outra psicoterapia estruturada, e use as folhas deste guia para apoiar a espera. Não faça imagens nem cadeiras na consulta breve."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "paciente",
+     "texto": "O senhor me deixou esperando uma hora! Já vi que eu não sou importante para ninguém."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Você tem toda a razão de estar chateada com a espera, peço desculpas. Isso mexe com a sensação de não ser importante?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Mexe. Sempre fui a última na fila na minha casa."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso é doloroso. Parece que uma parte sua que se sentia sozinha apareceu agora. Hoje eu quero ver você e cuidar do que for preciso. Vamos escrever um cartão para essa parte, para você ler quando essa sensação voltar?"
+    }
+   ],
+   "cuidados": [
+    "Não aprofunde lembranças dolorosas em uma consulta curta. Se a emoção ficar intensa, acolha, ancore no presente e combine o encaminhamento.",
+    "Cuide dos seus próprios esquemas ativados pela espera, pelo desafio ou pela demanda. Use supervisão e equipe.",
+    "Evite interpretar a infância do paciente sem a história. Use perguntas abertas e hipóteses.",
+    "Evite conluio com o esquema (ceder a toda demanda ou rejeitar o paciente). Mantenha o enquadre com calor.",
+    "A consulta breve não substitui a psicoterapia nos transtornos de personalidade."
+   ],
+   "versao_curta": "Em 2 minutos: valide a emoção, pergunte se isso lembra algo mais antigo, nomeie o padrão em uma frase e combine uma frase de cartão para ler na próxima crise.",
+   "materiais": [
+    "mapa-modos",
+    "cartao-esquema"
+   ]
+  }
+ ],
+ "frases_chave": [
+  {
+   "momento": "Explicação do modelo",
+   "frases": [
+    "Todo mundo precisa de segurança, cuidado, espaço para ser quem é, brincar e ter limites. Quando isso falta na infância, a gente cria jeitos de se proteger que continuam na vida adulta.",
+    "Um esquema é como um disco antigo que toca sempre que algo lembra o passado: “vão me largar”, “tem algo de errado comigo”.",
+    "Você não escolheu esses padrões. Eles foram o melhor que você conseguiu naquele tempo, e agora vamos aprender outros.",
+    "Os esquemas tocam mais forte quando algo no presente lembra o que doeu antes. Vamos descobrir quais situações os disparam.",
+    "O objetivo não é culpar ninguém, e sim atender hoje, como adulta, o que a criança que você foi não recebeu."
+   ]
+  },
+  {
+   "momento": "Validação da criança vulnerável",
+   "frases": [
+    "Parece que uma parte sua muito pequena apareceu agora. Posso falar com ela?",
+    "Faz sentido sentir isso, depois do que você viveu.",
+    "Você merecia ser cuidada e protegida. O que aconteceu não foi culpa sua.",
+    "De que essa parte sua precisa neste momento?",
+    "Eu estou aqui, e vou ajudar você a cuidar dela."
+   ]
+  },
+  {
+   "momento": "Identificando o esquema e o modo",
+   "frases": [
+    "Que sentimento veio, e de que idade ele parece vir?",
+    "Que ideia sobre você aparece nessas horas? A que esquema ela pertence?",
+    "Que parte sua está presente agora: a que está pequena, a que se desliga, a que se irrita ou a que critica?",
+    "Quando isso aconteceu antes na sua vida? Quem estava lá?",
+    "O que você fez com o sentimento: aceitou, fugiu ou reagiu ao contrário?"
+   ]
+  },
+  {
+   "momento": "Voz punitiva e exigente",
+   "frases": [
+    "Essa voz que diz que você é um fracasso é a sua ou veio de alguém?",
+    "O que ela quer de você? Do que ela pensa que protege você?",
+    "Você falaria assim com uma criança de oito anos? Então por que com você?",
+    "Vamos dar um limite a essa voz: “você não manda aqui”.",
+    "O que a sua parte adulta diria à voz crítica?"
+   ]
+  },
+  {
+   "momento": "Modos de enfrentamento",
+   "frases": [
+    "Essa parte que se desliga protegeu você quando não havia outra saída. Obrigado, mas hoje vamos testar outra forma.",
+    "O que você ganha quando se fecha? E o que perde?",
+    "Se a sua muralha pudesse descansar um pouco, o que ela estaria protegendo?",
+    "Você consegue notar quando essa parte aparece e dar um passo atrás?",
+    "O que aconteceria se você tentasse, só por alguns minutos, deixar a criança falar?"
+   ]
+  },
+  {
+   "momento": "Adulto saudável",
+   "frases": [
+    "O que a sua parte adulta sabe que a parte assustada não sabe?",
+    "Se um amigo estivesse no seu lugar, o que você diria a ele?",
+    "O que o adulto saudável faria agora para cuidar da criança?",
+    "Que frase do cartão ajudaria agora?",
+    "Que pequena ação mostra à criança que você está cuidando dela?"
+   ]
+  },
+  {
+   "momento": "Limites e relação terapêutica",
+   "frases": [
+    "Eu me importo com você, e por isso preciso combinar como podemos trabalhar bem.",
+    "Eu entendo que essa regra incomode, e vou mantê-la, com cuidado.",
+    "Notei que você ficou calada quando falei das férias. O que você sentiu?",
+    "Quando você falta, o que está acontecendo por dentro? Vamos olhar isso juntos.",
+    "Eu vou voltar, e vamos marcar a nossa próxima sessão agora."
+   ]
+  }
+ ],
+ "na_consulta": {
+  "principio": "Na consulta de 15 a 30 minutos, o psiquiatra pode usar uma postura informada pela terapia do esquema: notar o esquema ou o modo ativado, validar a criança vulnerável, nomear o padrão com palavras simples, escrever um cartão curto e manter limites claros e consistentes, com calor. Não se fazem imagens nem cadeiras na consulta breve, e a investigação da infância é breve. O manejo de sintomas, da medicação e do risco continua sendo o foco, e o encaminhamento para terapia do esquema ou outra psicoterapia estruturada é feito quando há padrões persistentes de personalidade.",
+  "roteiro": [
+   {
+    "tempo": "3 min",
+    "acao": "Perguntar como está a semana e avaliar risco de suicídio e autolesão.",
+    "fala": "Como foi a sua semana? Teve pensamentos de se machucar? Como estão o sono e o humor?"
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Notar o modo presente e validar a emoção antes de investigar.",
+    "fala": "Parece que isso foi muito pesado. Que parte sua está aqui agora: a que está assustada, a que se fecha ou a que se critica?"
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Fazer as quatro perguntas: o que aconteceu, o que sentiu, se lembra algo antigo e do que a parte vulnerável precisa.",
+    "fala": "O que aconteceu? O que você sentiu? Isso lembra algo de antes? Do que essa parte sua precisa agora?"
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Nomear o padrão e escrever um cartão de esquema com a pessoa.",
+    "fala": "Parece o medo de ser abandonado de novo. Vamos escrever o que a sua parte saudável diria para você ler quando isso voltar?"
+   },
+   {
+    "tempo": "5 min",
+    "acao": "Rever a medicação: sintoma-alvo, adesão, efeitos adversos, quantidade dispensada e uso de sedativos.",
+    "fala": "O remédio está ajudando no sono e na ansiedade? Algum efeito ruim? Vamos manter a quantidade pequena por segurança."
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Reforçar limites e combinados, e encaminhar ou reforçar a psicoterapia.",
+    "fala": "A gente se vê na próxima data. Se for urgente, você usa o plano que combinamos. Vou reforçar o encaminhamento para a terapia."
+   }
+  ],
+  "limites": [
+   "A consulta breve não substitui a terapia do esquema nos transtornos de personalidade. Encaminhe e mantenha o acompanhamento psiquiátrico.",
+   "Não use imagens nem cadeiras na consulta breve. Em emoção muito intensa, acolha, ancore no presente e combine o encaminhamento.",
+   "Em risco iminente de suicídio, a avaliação de segurança vem antes de qualquer conversa sobre esquemas.",
+   "Evite interpretar a infância sem informações. Use perguntas abertas e hipóteses.",
+   "Mantenha limites consistentes (horário, contato, prescrição). Ceder a todas as demandas reforça o esquema, e rejeitar a pessoa o confirma."
+  ]
+ },
+ "medidas": [
+  {
+   "nome": "YSQ-S3 (Questionário de esquemas de Young, forma breve)",
+   "escala_id": null,
+   "uso": "Autorrelato de 90 itens que avalia os 18 esquemas iniciais desadaptativos. Serve para formular hipóteses na avaliação e acompanhar a mudança ao longo do tratamento. Pontuações altas em muitos esquemas podem refletir sofrimento geral.",
+   "referencia": "Young JE, Brown G. Young Schema Questionnaire: Short Form 3 (YSQ-S3). Nova York: Schema Therapy Institute; 2005.",
+   "onde_obter": "Instrumento com direitos de autor, distribuído pelo instituto de terapia do esquema. Há versão em português usada no Brasil. Confirme a validação e as condições de uso."
+  },
+  {
+   "nome": "SMI (Inventário de modos do esquema)",
+   "escala_id": null,
+   "uso": "Autorrelato que avalia os modos do esquema (criança vulnerável, criança zangada, protetor desligado, pai punitivo, adulto saudável e outros). Orienta o mapa dos modos e o acompanhamento, sobretudo no transtorno borderline.",
+   "referencia": "Lobbestael J, van Vreeswijk M, Spinhoven P, Schouten E, Arntz A. Reliability and validity of the short Schema Mode Inventory (SMI). Behav Cogn Psychother 2010;38(4):437-458.",
+   "onde_obter": "Instrumento publicado, com versões em vários idiomas. Confirme a versão em português e a permissão de uso."
+  },
+  {
+   "nome": "BSL-23 (Lista breve de sintomas borderline)",
+   "escala_id": null,
+   "uso": "Autorrelato de 23 itens sobre a gravidade dos sintomas do transtorno borderline na última semana. Acompanha a resposta ao tratamento.",
+   "referencia": "Bohus M, Kleindienst N, Limberger MF, et al. The short version of the Borderline Symptom List (BSL-23): development and initial data on psychometric properties. Psychopathology 2009;42(1):32-39.",
+   "onde_obter": "Instrumento publicado, com versões em vários idiomas. Confirme a versão em português e a permissão de uso."
+  },
+  {
+   "nome": "C-SSRS (Escala Columbia de gravidade de ideação suicida)",
+   "escala_id": "cssrs",
+   "uso": "Avalia ideação, comportamento suicida e risco. Use na avaliação inicial, em cada consulta com risco e antes de iniciar trabalho com imagens.",
+   "referencia": "Posner K, Brown GK, Stanley B, et al. The Columbia-Suicide Severity Rating Scale: initial validity and internal consistency findings from three multisite studies with adolescents and adults. Am J Psychiatry 2011;168(12):1266-1277."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Acompanha os sintomas depressivos a cada 4 a 8 semanas. A depressão é comum nos transtornos de personalidade e na depressão crônica, em que a terapia do esquema é usada.",
+   "referencia": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med 2001;16(9):606-613."
+  },
+  {
+   "nome": "WHODAS 2.0",
+   "escala_id": "whodas",
+   "uso": "Mede a funcionalidade em seis domínios e o ganho em relações, trabalho e vida social, que são alvos centrais de um tratamento de longa duração.",
+   "referencia": "Organização Mundial da Saúde. Measuring health and disability: manual for WHO Disability Assessment Schedule (WHODAS 2.0). Genebra: OMS; 2010."
+  }
+ ],
+ "dificuldades": {
+  "resistencias": [
+   {
+    "situacao": "O paciente se sente criticado ou culpado ao falar dos pais",
+    "manejo": "Explique que o modelo fala em necessidades não atendidas, e não em culpa. Reconheça os pais como pessoas que fizeram o que podiam, quando for o caso, e valide a lealdade. Trabalhe com a criança vulnerável sem exigir que a pessoa ataque os cuidadores."
+   },
+   {
+    "situacao": "Protetor desligado: respostas curtas, sem emoção, intelectualização",
+    "manejo": "Reconheça e agradeça a proteção, pergunte o que ela protege e ofereça a conexão em pequenas doses. Use perguntas sobre o corpo e o presente. Evite forçar a emoção. Peça licença para falar com a parte vulnerável."
+   },
+   {
+    "situacao": "Voz punitiva muito forte, com autocrítica e autolesão",
+    "manejo": "Limite a voz punitiva com firmeza e calor, em nome da criança, e use cadeiras e cartões para o modo punitivo. Avalie o risco de autolesão e suicídio em cada sessão e trabalhe a segurança antes."
+   },
+   {
+    "situacao": "Reações intensas a faltas, férias ou mudanças de horário",
+    "manejo": "Valide a emoção, explique o motivo e a duração, e combine o que a pessoa pode fazer enquanto o terapeuta estiver ausente (cartão, mensagem, serviço de crise). Use o evento para identificar o esquema e treinar a resposta saudável."
+   },
+   {
+    "situacao": "Idealização ou desvalorização do terapeuta",
+    "manejo": "Receba com calor, nomeie com respeito e relacione a oscilação ao modo. Evite aceitar a idealização como prova de que o tratamento funciona e a desvalorização como ataque pessoal. Use a supervisão."
+   },
+   {
+    "situacao": "A pessoa teme as imagens e as cadeiras",
+    "manejo": "Explique o objetivo, comece por cadeiras com modos de enfrentamento ou por imagem de lugar seguro, e dose a intensidade. Respeite o ritmo, e combine o sinal de parar. Se necessário, adie e priorize a regulação emocional."
+   },
+   {
+    "situacao": "Sem melhora depois de muitos meses",
+    "manejo": "Revise a formulação, os modos pouco trabalhados, a aliança, o uso de substâncias, comorbidades e o uso de medicação. Cheque se há trauma não abordado, risco ou desregulação que exige DBT. Consulte a supervisão."
+   },
+   {
+    "situacao": "Dependência excessiva do terapeuta",
+    "manejo": "Reforce a autonomia aos poucos: cartões, diários, imagens próprias, adulto saudável. Espace as sessões em acordo. Trabalhe o esquema de dependência e o medo de abandono na própria relação."
+   }
+  ],
+  "erros": [
+   "Ensinar o modelo como um rótulo fixo (“você tem 12 esquemas”) em vez de um mapa para trabalhar.",
+   "Usar imagens ou cadeiras em pessoa desregulada, em crise ou dissociada, sem preparo e sem formação.",
+   "Reparentalização sem limites: disponibilidade ilimitada, contato físico, quebra do enquadre ou relação dual.",
+   "Validar sem confrontar, o que mantém o esquema, ou confrontar sem validar, o que rompe a aliança.",
+   "Induzir memórias ou afirmar que eventos ocorreram, em vez de trabalhar a experiência emocional.",
+   "Trabalhar só a infância e esquecer o presente, os comportamentos e as relações.",
+   "Ignorar o risco de suicídio, de autolesão e de uso de substâncias, que podem exigir DBT ou tratamento específico antes.",
+   "Prescrever vários psicofármacos em quantidade grande como resposta à instabilidade, sem alvo claro."
+  ]
+ },
+ "farmaco": {
+  "interacao": "A terapia do esquema é um tratamento psicológico de longa duração, e os fármacos têm papel de apoio. Nenhum fármaco tem indicação consolidada para tratar os esquemas ou o transtorno de personalidade em si, e as diretrizes de transtorno borderline (NICE 2009) desaconselham o tratamento farmacológico específico para o transtorno ou para sintomas isolados, e recomendam tratar as comorbidades (depressão, ansiedade, TEPT, uso de substâncias) conforme as diretrizes próprias. Revisões de farmacoterapia no transtorno borderline encontram evidência de baixa certeza (Stoffers-Winterling 2022). Pontos práticos: prefira fármacos de baixa letalidade em superdosagem, limite a quantidade dispensada em quem tem autolesão ou tentativas, evite a polifarmácia e os benzodiazepínicos, que podem desinibir e reduzir o engajamento emocional exigido pelo trabalho com imagens e cadeiras, e revise o esquema a cada 3 a 6 meses. O psiquiatra deve apresentar o fármaco como apoio para os sintomas, e a psicoterapia como o lugar onde os padrões mudam.",
+  "combinacoes": [
+   {
+    "condicao": "TPB (borderline)",
+    "tipo": "cuidado",
+    "titulo": "Nenhum fármaco substitui a psicoterapia no transtorno borderline",
+    "texto": "A terapia do esquema, a DBT e outras psicoterapias estruturadas são o tratamento principal. O NICE (2009) não recomenda fármaco para o transtorno em si nem para sintomas isolados, como autolesão e instabilidade emocional, e as revisões mostram evidência de baixa certeza (Stoffers-Winterling 2022). Se for usar, defina o sintoma-alvo, a dose mínima, o prazo de avaliação e o critério de retirada.",
+    "farmacos": [],
+    "classes": [
+     "antipsicoticos",
+     "estabilizadores",
+     "antidepressivos"
+    ]
+   },
+   {
+    "condicao": "TPB (borderline)",
+    "tipo": "cuidado",
+    "titulo": "Benzodiazepínicos: evitar uso regular durante o trabalho vivencial",
+    "texto": "Os benzodiazepínicos podem desinibir, piorar o controle de impulsos, gerar dependência e reduzir o contato com as emoções, o que atrapalha o trabalho com imagens e cadeiras. Há relatos de piora do descontrole em pacientes borderline (Cowdry 1988). Evite o uso regular, use apenas por prazo curto e em dose baixa, com plano de retirada, e discuta com o terapeuta.",
+    "farmacos": [
+     "clonazepam",
+     "alprazolam",
+     "lorazepam",
+     "diazepam"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "TPB (borderline)",
+    "tipo": "sinergia",
+    "titulo": "Tratar a depressão, a ansiedade e o TEPT comórbidos",
+    "texto": "Quando houver depressão maior, transtorno de ansiedade ou TEPT, trate a comorbidade conforme as diretrizes de cada quadro, em paralelo à terapia do esquema. A melhora do humor e do sono facilita a participação nas sessões. Prefira antidepressivos mais seguros em superdosagem, como os ISRS, e monitore o risco de suicídio, sobretudo no início.",
+    "farmacos": [
+     "fluoxetina",
+     "sertralina",
+     "escitalopram"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "TPB (borderline)",
+    "tipo": "cuidado",
+    "titulo": "Letalidade em superdosagem: lítio e tricíclicos",
+    "texto": "O lítio e os antidepressivos tricíclicos têm margem estreita de segurança. Em pacientes com autolesão ou tentativas, avalie a necessidade real, prefira alternativas, dispense pequenas quantidades (para uma a duas semanas) e combine a guarda dos medicamentos com um familiar. Se o lítio for indicado por transtorno bipolar comórbido, monitore o nível sérico.",
+    "farmacos": [
+     "litio",
+     "amitriptilina",
+     "nortriptilina",
+     "imipramina",
+     "clomipramina"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "TPB (borderline)",
+    "tipo": "retirada",
+    "titulo": "Revisar a polifarmácia ao longo do tratamento",
+    "texto": "Pacientes com transtorno de personalidade costumam chegar com vários psicofármacos sem alvo definido. Com a melhora funcional e o ganho de habilidades, revise o esquema a cada 3 a 6 meses e retire gradualmente os fármacos sem benefício claro, um de cada vez, monitorando humor, sono e impulsos.",
+    "farmacos": [],
+    "classes": [
+     "antipsicoticos",
+     "antidepressivos",
+     "ansioliticos"
+    ]
+   },
+   {
+    "condicao": "Transtornos de personalidade",
+    "tipo": "sinergia",
+    "titulo": "Depressão e ansiedade comórbidas nos transtornos de personalidade",
+    "texto": "Nos transtornos de personalidade evitativa, dependente e obsessivo-compulsiva, a depressão e a ansiedade são comuns e podem ser tratadas com ISRS, conforme as diretrizes dos quadros, enquanto a terapia do esquema trabalha os padrões. Reavalie a necessidade do fármaco depois da melhora e não use o fármaco como único tratamento do transtorno de personalidade.",
+    "farmacos": [
+     "sertralina",
+     "escitalopram",
+     "venlafaxina"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "Depressão",
+    "tipo": "sinergia",
+    "titulo": "Antidepressivo mais terapia do esquema na depressão crônica",
+    "texto": "Na depressão crônica ou recorrente com padrões repetitivos de vida, o antidepressivo trata os sintomas e a terapia do esquema trabalha os padrões que mantêm a vulnerabilidade. A combinação de psicoterapia e antidepressivo é superior ao antidepressivo isolado em depressão e ansiedade (Cuijpers 2014), embora não haja ensaio específico para a terapia do esquema. Reavalie o humor e a funcionalidade a cada 4 a 8 semanas.",
+    "farmacos": [
+     "fluoxetina",
+     "sertralina",
+     "escitalopram"
+    ],
+    "classes": []
+   }
+  ]
+ },
+ "formacao": {
+  "caminho": "A formação em terapia do esquema inclui cursos de treinamento teórico e prático, com leitura dos manuais (Young, Klosko e Weishaar; Arntz e Jacob), prática de técnicas de imagem e cadeiras, supervisão de casos com gravações das sessões e participação em grupos de estudo. Há cursos em português oferecidos por institutos de terapia cognitivo-comportamental e por programas internacionais. A certificação internacional é concedida pela sociedade internacional de terapia do esquema (ISST) depois de horas de treinamento, supervisão e envio de sessões gravadas, em níveis padrão e avançado. É recomendável ter base em TCC e experiência com transtornos de personalidade.",
+  "supervisao": "A supervisão trabalha a formulação em esquemas e modos, o uso das técnicas vivenciais, a reparentalização com limites, as reações do terapeuta (seus próprios esquemas ativados) e o manejo de risco. Supervisão por pares, com gravações das sessões, é parte do aprendizado.",
+  "regulamentacao": "No Brasil a psicoterapia não tem lei específica de regulamentação. Psicólogos e psiquiatras são os profissionais reconhecidos pelos respectivos conselhos (CFP e CFM). Confira o registro profissional e pergunte se o terapeuta tem formação específica em terapia do esquema, se tem supervisão e como lida com risco e crises.",
+  "onde_encontrar": "Clínicas de terapia cognitivo-comportamental e de terapias integrativas, serviços-escola de psicologia, ambulatórios de transtornos de personalidade em hospitais universitários, programas de extensão e institutos de formação. Ao encaminhar, pergunte se o serviço usa o modelo de modos, oferece terapia individual ou em grupo, qual a duração prevista e como é o manejo de crises.",
+  "sus": "A terapia do esquema é rara no SUS. Pode aparecer em serviços-escola, ambulatórios universitários e programas de pesquisa. Na ausência de vaga, o psiquiatra pode usar elementos informados pelo esquema na consulta (validação, identificação do padrão, cartão de esquema, limites consistentes), e articular a rede, incluindo grupos de habilidades ou DBT quando disponíveis."
+ },
+ "materiais": [
+  {
+   "id": "entendendo-esquema",
+   "titulo": "Entendendo a terapia do esquema",
+   "subtitulo": "Por que repetimos certos padrões e como mudar",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado no modelo de esquemas iniciais desadaptativos descrito em Young JE, Klosko JS, Weishaar ME. Schema therapy: a practitioner's guide. New York: Guilford Press; 2003. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na fase de psicoeducação, depois da explicação do modelo, para ler em casa.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma e anote as dúvidas. Preencha o quadro final com um exemplo da sua vida."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é um esquema",
+     "texto": "Todas as pessoas precisam, quando crianças, de **segurança, cuidado, liberdade para sentir e para ser quem são, tempo para brincar e limites justos**. Quando algumas dessas necessidades não são atendidas, a criança cria ideias e jeitos de se proteger. Essas ideias e emoções profundas, que continuam na vida adulta, são chamadas de **esquemas**. Exemplos: “vão me abandonar”, “há algo de errado comigo”, “não posso errar”.\n\nOs esquemas parecem verdade absoluta e **tocam mais forte quando algo no presente lembra o passado**."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Como o esquema se mantém",
+     "itens": [
+      "**Uma situação** lembra o passado (uma crítica, uma espera, um silêncio).",
+      "**O esquema toca**: aparece a emoção forte e a ideia antiga.",
+      "**Eu reajo** de um destes três modos: me rendo (aceito e repito o padrão), fujo (evito, me desligo) ou reajo ao contrário (ataco, exagero).",
+      "**O padrão se confirma** e o esquema fica ainda mais forte."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "O que a terapia faz",
+     "texto": "Ajuda você a **reconhecer os esquemas e as partes de você (os modos)**, a **atender hoje, como adulto, o que a criança que você foi não recebeu** e a **trocar os comportamentos que mantêm o padrão**. A culpa não é sua nem de ninguém.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Um exemplo meu",
+     "itens": [
+      {
+       "rotulo": "Uma situação recente em que senti uma emoção forte",
+       "linhas": 1
+      },
+      {
+       "rotulo": "A ideia que veio e o que eu fiz",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "necessidades-emocionais",
+   "titulo": "As necessidades emocionais básicas",
+   "subtitulo": "O que a gente precisa para crescer bem",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nas necessidades emocionais básicas descritas em Young JE, Klosko JS, Weishaar ME. Schema therapy: a practitioner's guide. New York: Guilford Press; 2003. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na avaliação e na psicoeducação, para preencher em casa.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Dê duas notas de 0 a 10 a cada necessidade: o quanto foi atendida na sua infância e o quanto está atendida hoje."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Necessidade",
+      "O que significa",
+      "Infância (0 a 10)",
+      "Hoje (0 a 10)"
+     ],
+     "pesos": [
+      1.6,
+      3.4,
+      0.9,
+      0.9
+     ],
+     "linhas": [
+      [
+       "Segurança e cuidado",
+       "Ser protegido, acolhido, aceito e ter pessoas estáveis por perto.",
+       "",
+       ""
+      ],
+      [
+       "Autonomia e identidade",
+       "Aprender a se virar, ter confiança e saber quem sou.",
+       "",
+       ""
+      ],
+      [
+       "Expressar o que sinto",
+       "Poder dizer o que sinto e preciso, sem ser punido ou ridicularizado.",
+       "",
+       ""
+      ],
+      [
+       "Brincar e espontaneidade",
+       "Se divertir, descansar, ser leve e criativo.",
+       "",
+       ""
+      ],
+      [
+       "Limites realistas",
+       "Ter regras justas, aprender a se controlar e a respeitar os outros.",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para pensar",
+     "itens": [
+      {
+       "rotulo": "A necessidade que mais faltou para mim, e como isso aparecia",
+       "linhas": 3
+      },
+      {
+       "rotulo": "O que eu posso fazer hoje, como adulto, para atender essa necessidade",
+       "linhas": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "historia-vida-esquema",
+   "titulo": "A minha história de vida",
+   "subtitulo": "Para entender de onde vêm os meus padrões",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na entrevista de história de vida da terapia do esquema, descrita em Young JE, Klosko JS, Weishaar ME. Schema therapy: a practitioner's guide. New York: Guilford Press; 2003. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na avaliação, para preencher em casa e conversar na sessão. Respeite o ritmo do paciente.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva só o que se sentir à vontade para escrever. Você pode deixar em branco o que for difícil e falar na sessão. Se algo doer demais, pare e avise o seu terapeuta."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Pergunta",
+      "Infância (até 12 anos)",
+      "Adolescência",
+      "Hoje"
+     ],
+     "pesos": [
+      1.8,
+      2,
+      2,
+      2
+     ],
+     "linhas": [
+      [
+       "Como eram as pessoas que cuidavam de mim",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Como eu me sentia em casa",
+       "",
+       "",
+       ""
+      ],
+      [
+       "O que acontecia quando eu chorava ou pedia ajuda",
+       "",
+       "",
+       ""
+      ],
+      [
+       "O que me machucou ou me assustou",
+       "",
+       "",
+       ""
+      ],
+      [
+       "O que me protegeu ou foi bom",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Como eu era tratado na escola e entre amigos",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "alta"
+    }
+   ]
+  },
+  {
+   "id": "esquemas-lista",
+   "titulo": "Esquemas que combinam comigo",
+   "subtitulo": "Uma lista para marcar e conversar na sessão",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Os nomes dos 18 esquemas seguem Young JE, Klosko JS, Weishaar ME. Schema therapy: a practitioner's guide. New York: Guilford Press; 2003. As frases são originais do Guia e não reproduzem o Young Schema Questionnaire. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na avaliação, para marcar em casa. Não é um teste diagnóstico: serve para conversar sobre os padrões.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Marque, para cada frase, o quanto combina com você: 0 (nada), 1 (um pouco) ou 2 (muito). Não há resposta certa. Leve a folha para a sessão."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Esquema",
+      "Frase",
+      "0, 1 ou 2"
+     ],
+     "pesos": [
+      1.6,
+      5,
+      0.8
+     ],
+     "linhas": [
+      [
+       "Abandono",
+       "Tenho medo de que as pessoas importantes me deixem ou desapareçam.",
+       ""
+      ],
+      [
+       "Desconfiança",
+       "Espero que os outros me machuquem, usem ou enganem.",
+       ""
+      ],
+      [
+       "Privação emocional",
+       "Sinto que ninguém cuida de mim nem me entende de verdade.",
+       ""
+      ],
+      [
+       "Defectividade e vergonha",
+       "Sinto que há algo de errado comigo e que, se me conhecessem, me rejeitariam.",
+       ""
+      ],
+      [
+       "Isolamento social",
+       "Sinto que sou diferente e não pertenço a nenhum grupo.",
+       ""
+      ],
+      [
+       "Dependência",
+       "Acho que não consigo cuidar da minha vida sem a ajuda de alguém.",
+       ""
+      ],
+      [
+       "Vulnerabilidade",
+       "Tenho medo constante de que algo terrível vai acontecer comigo.",
+       ""
+      ],
+      [
+       "Emaranhamento",
+       "Tenho dificuldade de saber quem sou separado das pessoas próximas.",
+       ""
+      ],
+      [
+       "Fracasso",
+       "Acho que sou menos capaz do que os outros e que vou falhar.",
+       ""
+      ],
+      [
+       "Merecimento",
+       "Acho que mereço mais que os outros e que as regras não valem para mim.",
+       ""
+      ],
+      [
+       "Autocontrole insuficiente",
+       "Tenho muita dificuldade de me conter ou de fazer o que é chato, mas necessário.",
+       ""
+      ],
+      [
+       "Subjugação",
+       "Deixo os outros decidirem por mim para evitar conflito ou castigo.",
+       ""
+      ],
+      [
+       "Autossacrifício",
+       "Coloco as necessidades dos outros acima das minhas e me sinto culpado se não o faço.",
+       ""
+      ],
+      [
+       "Busca de aprovação",
+       "Preciso da admiração dos outros para me sentir valioso.",
+       ""
+      ],
+      [
+       "Negativismo",
+       "Só vejo o lado ruim e vivo esperando que algo dê errado.",
+       ""
+      ],
+      [
+       "Inibição emocional",
+       "Seguro as emoções e a espontaneidade por medo de errar ou ser julgado.",
+       ""
+      ],
+      [
+       "Padrões inflexíveis",
+       "Cobro de mim e dos outros a perfeição e não tenho tempo para o prazer.",
+       ""
+      ],
+      [
+       "Postura punitiva",
+       "Acho que os erros merecem punição, a minha e a dos outros.",
+       ""
+      ]
+     ],
+     "altura": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "estilos-enfrentamento",
+   "titulo": "Estilos de enfrentamento",
+   "subtitulo": "Como eu reajo quando o esquema toca",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nos estilos de enfrentamento (rendição, evitação e hipercompensação) descritos em Young JE, Klosko JS, Weishaar ME. Schema therapy: a practitioner's guide. New York: Guilford Press; 2003. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na psicoeducação, para identificar os estilos de enfrentamento usados.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia a tabela e escreva, nas linhas finais, exemplos da sua vida. Esses estilos protegeram você um dia. Hoje podem manter o problema."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Estilo",
+      "O que é",
+      "Exemplos"
+     ],
+     "pesos": [
+      1.2,
+      2.6,
+      3
+     ],
+     "linhas": [
+      [
+       "Rendição",
+       "Aceitar o esquema como verdade e repetir o padrão.",
+       "Escolher parceiros que criticam, obedecer sempre, aceitar maus-tratos."
+      ],
+      [
+       "Evitação",
+       "Fugir da situação, da emoção ou do pensamento.",
+       "Me isolar, beber, trabalhar demais, me distrair, não falar do assunto."
+      ],
+      [
+       "Hipercompensação",
+       "Reagir de modo oposto e exagerado, como se o esquema não existisse.",
+       "Ser arrogante para não me sentir inferior, controlar tudo, atacar antes de ser atacado."
+      ]
+     ],
+     "altura": "alta"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Os meus exemplos",
+     "itens": [
+      {
+       "rotulo": "Quando eu me rendo",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quando eu fujo",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quando eu reajo ao contrário",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mapa-modos",
+   "titulo": "O mapa dos meus modos",
+   "subtitulo": "As partes de mim que se alternam",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado no modelo de modos do esquema descrito em Young JE, Klosko JS, Weishaar ME. Schema therapy: a practitioner's guide. New York: Guilford Press; 2003. e em Arntz A, Jacob G. Schema therapy in practice. Chichester: Wiley; 2012. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na formulação de modos, preenchido com o terapeuta e revisado ao longo do tratamento.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva, em cada quadro, o que acontece com você. Você pode dar um nome para cada parte (por exemplo, a Menininha, a Muralha, a Juíza)."
+   ],
+   "blocos": [
+    {
+     "tipo": "matriz",
+     "titulo": "As minhas partes",
+     "quadrantes": [
+      {
+       "titulo": "A criança vulnerável",
+       "dica": "O que sinto e do que preciso. Que idade parece ter. Quando aparece."
+      },
+      {
+       "titulo": "A parte que me protege",
+       "dica": "Como me protejo da dor: me desligo, obedeço, ataco, me anestesio, trabalho demais."
+      },
+      {
+       "titulo": "A voz crítica",
+       "dica": "O que ela diz, de quem parece vir, quando fala mais alto."
+      },
+      {
+       "titulo": "O adulto saudável",
+       "dica": "O que eu faria, o que sei e quais são meus valores."
+      }
+     ],
+     "altura": "alta"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Os nomes das minhas partes",
+     "itens": [
+      {
+       "rotulo": "Nome da criança, da parte que protege, da voz crítica e do adulto",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diario-esquema",
+   "titulo": "Diário de esquemas",
+   "subtitulo": "Para perceber quando o esquema toca",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado no diário de esquemas descrito em Young JE, Klosko JS, Weishaar ME. Schema therapy: a practitioner's guide. New York: Guilford Press; 2003. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na fase de mudança, para preencher três vezes por semana.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Anote uma situação em que uma emoção forte apareceu. Escreva o que o esquema diz e, depois, o que o adulto saudável diria. Anote o que escolheu fazer."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Data e situação",
+      "Emoção e intensidade (0 a 100)",
+      "O que o esquema diz",
+      "O que o adulto saudável diria",
+      "O que eu fiz"
+     ],
+     "pesos": [
+      1.8,
+      1.2,
+      1.9,
+      2.1,
+      1.6
+     ],
+     "linhas": [
+      [
+       "Exemplo: ele não respondeu a mensagem",
+       "Medo 80, tristeza 60",
+       "Ele vai me deixar",
+       "Pode estar ocupado e já me respondeu outras vezes",
+       "Esperei uma hora e saí para caminhar"
+      ]
+     ],
+     "linhas_vazias": 7,
+     "altura": "normal"
+    }
+   ]
+  },
+  {
+   "id": "cartao-esquema",
+   "titulo": "Cartão de esquema",
+   "subtitulo": "Um lembrete para ler quando a emoção subir",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nos cartões de esquema (flashcards) descritos em Young JE, Klosko JS, Weishaar ME. Schema therapy: a practitioner's guide. New York: Guilford Press; 2003. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na fase de mudança. Preencher na sessão, recortar e guardar na carteira ou no celular.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o seu terapeuta, com letra legível, depois recorte ou fotografe. Leia quando a emoção subir. Revise a cada mês."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "Cartão 1",
+     "itens": [
+      {
+       "rotulo": "Estou sentindo…",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Isso vem do esquema de…",
+       "linhas": 1
+      },
+      {
+       "rotulo": "A parte saudável sabe que…",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Eu posso…",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Cartão 2",
+     "itens": [
+      {
+       "rotulo": "Estou sentindo…",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Isso vem do esquema de…",
+       "linhas": 1
+      },
+      {
+       "rotulo": "A parte saudável sabe que…",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Eu posso…",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carta-crianca",
+   "titulo": "Carta para a minha criança",
+   "subtitulo": "Falando com a parte de mim que precisa de cuidado",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em exercícios de escrita para a criança vulnerável usados na terapia do esquema (Young JE, Klosko JS, Weishaar ME. Schema therapy: a practitioner's guide. New York: Guilford Press; 2003.). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Depois de trabalho com imagens ou cadeiras, para escrever em casa com calma e levar para a sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva como um adulto que cuida, com gentileza. Se ficar muito difícil, pare e avise o seu terapeuta."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "Querido ou querida ____ (o nome ou a idade da minha criança)",
+     "itens": [
+      {
+       "rotulo": "O que eu vejo que você viveu e sentiu",
+       "linhas": 3
+      },
+      {
+       "rotulo": "O que eu quero que você saiba (que não foi culpa sua, que você merece cuidado)",
+       "linhas": 3
+      },
+      {
+       "rotulo": "O que você precisava ouvir",
+       "linhas": 3
+      },
+      {
+       "rotulo": "O que eu, adulto, prometo a você",
+       "linhas": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quebra-padroes-esquema",
+   "titulo": "Quebrando padrões",
+   "subtitulo": "Trocar o comportamento antigo por um novo",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na quebra de padrões comportamentais descrita em Young JE, Klosko JS, Weishaar ME. Schema therapy: a practitioner's guide. New York: Guilford Press; 2003. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na fase de mudança, para planejar um padrão de cada vez.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha um padrão por vez. Escreva o que você ganha e o que perde com ele e planeje passos pequenos. Peça ajuda ao terapeuta para ensaiar."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "titulo": "O padrão antigo",
+     "colunas": [
+      "Padrão antigo",
+      "O que ganho (curto prazo)",
+      "O que perco (longo prazo)"
+     ],
+     "pesos": [
+      2,
+      2,
+      2
+     ],
+     "linhas": [
+      [
+       "Exemplo: digo sim a tudo no trabalho",
+       "Evito conflito",
+       "Fico sobrecarregada e magoada"
+      ]
+     ],
+     "linhas_vazias": 3,
+     "altura": "normal"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Os meus passos",
+     "colunas": [
+      "Novo comportamento",
+      "Quando e onde",
+      "O que pode atrapalhar",
+      "Fiz? (S, N ou em parte)"
+     ],
+     "pesos": [
+      2.2,
+      1.4,
+      2,
+      1
+     ],
+     "linhas": [
+      [
+       "Exemplo: pedir um dia a mais para o relatório",
+       "Terça, na reunião",
+       "Medo de que ela fique brava",
+       ""
+      ]
+     ],
+     "linhas_vazias": 4,
+     "altura": "normal"
+    }
+   ]
+  },
+  {
+   "id": "cuidado-crianca",
+   "titulo": "Cuidando da minha criança",
+   "subtitulo": "Pequenos atos de cuidado todos os dias",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado no trabalho de atendimento das necessidades da criança vulnerável descrito em Young JE, Klosko JS, Weishaar ME. Schema therapy: a practitioner's guide. New York: Guilford Press; 2003. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na fase de mudança e na autonomia, para praticar todos os dias.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Marque os atos de cuidado que você fez em cada dia. Eles mostram à sua criança que um adulto está cuidando dela."
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "Atos de cuidado",
+     "estilo": "caixa",
+     "itens": [
+      "Falei comigo com gentileza, como falaria com uma criança.",
+      "Descansei sem culpa.",
+      "Fiz algo divertido ou leve.",
+      "Pedi o que eu preciso a alguém.",
+      "Usei o meu cartão de esquema.",
+      "Disse não a algo que eu não queria.",
+      "Fiz algo que me dá segurança (alimentação, sono, consulta)."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Minha semana",
+     "colunas": [
+      "Dia",
+      "O que fiz para cuidar da minha criança",
+      "Como me senti (0 a 10)"
+     ],
+     "pesos": [
+      0.9,
+      4,
+      1.2
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    }
+   ]
+  },
+  {
+   "id": "ysq-indicacao",
+   "titulo": "YSQ-S3",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Young Schema Questionnaire, forma breve 3 (YSQ-S3)",
+   "referencia": "Young JE, Brown G. Young Schema Questionnaire: Short Form 3 (YSQ-S3). Nova York: Schema Therapy Institute; 2005.",
+   "onde_obter": "Instrumento com direitos de autor, distribuído pelo instituto de terapia do esquema. Há versão em português usada no Brasil. Confirme a validação e as condições de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Avalia os 18 esquemas iniciais desadaptativos e apoia a formulação."
+  },
+  {
+   "id": "smi-indicacao",
+   "titulo": "SMI",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Schema Mode Inventory (SMI)",
+   "referencia": "Lobbestael J, van Vreeswijk M, Spinhoven P, Schouten E, Arntz A. Reliability and validity of the short Schema Mode Inventory (SMI). Behav Cogn Psychother 2010;38(4):437-458.",
+   "onde_obter": "Instrumento publicado, com versões em vários idiomas. Confirme a versão em português e a permissão de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Avalia os modos do esquema e orienta o mapa de modos."
+  },
+  {
+   "id": "bsl23-indicacao",
+   "titulo": "BSL-23",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Borderline Symptom List, versão curta (BSL-23)",
+   "referencia": "Bohus M, Kleindienst N, Limberger MF, et al. The short version of the Borderline Symptom List (BSL-23): development and initial data on psychometric properties. Psychopathology 2009;42(1):32-39.",
+   "onde_obter": "Instrumento publicado, com versões em vários idiomas. Confirme a versão em português disponível e a permissão de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Acompanha a gravidade dos sintomas do transtorno borderline ao longo do tratamento."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "giesen2006",
+   "ref": "Giesen-Bloo J, van Dyck R, Spinhoven P, et al. Outpatient psychotherapy for borderline personality disorder: randomized trial of schema-focused therapy vs transference-focused psychotherapy. Arch Gen Psychiatry 2006;63(6):649-658.",
+   "tipo": "ensaio",
+   "ano": 2006
+  },
+  {
+   "id": "farrell2009",
+   "ref": "Farrell JM, Shaw IA, Webber MA. A schema-focused approach to group psychotherapy for outpatients with borderline personality disorder: a randomized controlled trial. J Behav Ther Exp Psychiatry 2009;40(2):317-328.",
+   "tipo": "ensaio",
+   "ano": 2009
+  },
+  {
+   "id": "nadort2009",
+   "ref": "Nadort M, Arntz A, Smit JH, et al. Implementation of outpatient schema therapy for borderline personality disorder with versus without crisis support by the therapist outside office hours: a randomized trial. Behav Res Ther 2009;47(11):961-973.",
+   "tipo": "ensaio",
+   "ano": 2009
+  },
+  {
+   "id": "arntz2022",
+   "ref": "Arntz A, Jacob GA, Lee CW, et al. Effectiveness of predominantly group schema therapy and combined individual and group schema therapy for borderline personality disorder: a randomized clinical trial. JAMA Psychiatry 2022;79(4):287-299.",
+   "tipo": "ensaio",
+   "ano": 2022
+  },
+  {
+   "id": "sempertegui2013",
+   "ref": "Sempértegui GA, Karreman A, Arntz A, Bekker MH. Schema therapy for borderline personality disorder: a comprehensive review of its empirical foundations, effectiveness and implementation possibilities. Clin Psychol Rev 2013;33(3):426-447.",
+   "tipo": "revisao",
+   "ano": 2013
+  },
+  {
+   "id": "stoffers2012",
+   "ref": "Stoffers JM, Völlm BA, Rücker G, Timmer A, Huband N, Lieb K. Psychological therapies for people with borderline personality disorder. Cochrane Database Syst Rev 2012;(8):CD005652.",
+   "tipo": "revisao",
+   "ano": 2012
+  },
+  {
+   "id": "storebo2020",
+   "ref": "Storebø OJ, Stoffers-Winterling JM, Völlm BA, et al. Psychological therapies for people with borderline personality disorder. Cochrane Database Syst Rev 2020;5:CD012955.",
+   "tipo": "revisao",
+   "ano": 2020
+  },
+  {
+   "id": "bamelis2014",
+   "ref": "Bamelis LL, Evers SM, Spinhoven P, Arntz A. Results of a multicenter randomized controlled trial of the clinical effectiveness of schema therapy for personality disorders. Am J Psychiatry 2014;171(3):305-322.",
+   "tipo": "ensaio",
+   "ano": 2014
+  },
+  {
+   "id": "jacob2013",
+   "ref": "Jacob GA, Arntz A. Schema therapy for personality disorders: a review. Int J Cogn Ther 2013;6(2):171-185.",
+   "tipo": "revisao",
+   "ano": 2013
+  },
+  {
+   "id": "carter2013",
+   "ref": "Carter JD, McIntosh VV, Jordan J, Porter RJ, Frampton CM, Joyce PR. Psychotherapy for depression: a randomized clinical trial comparing schema therapy and cognitive therapy. J Affect Disord 2013;151(2):500-505.",
+   "tipo": "ensaio",
+   "ano": 2013
+  },
+  {
+   "id": "renner2016",
+   "ref": "Renner F, Arntz A, Peeters FP, Lobbestael J, Huibers MJ. Schema therapy for chronic depression: results of a multiple single case series. J Behav Ther Exp Psychiatry 2016;51:66-73.",
+   "tipo": "artigo",
+   "ano": 2016
+  },
+  {
+   "id": "taylor2017",
+   "ref": "Taylor CDJ, Bee P, Haddock G. Does schema therapy change schemas and symptoms? A systematic review across mental health disorders. Psychol Psychother 2017;90(3):456-479.",
+   "tipo": "revisao",
+   "ano": 2017
+  },
+  {
+   "id": "nice2009",
+   "ref": "National Institute for Health and Clinical Excellence. Borderline personality disorder: recognition and management. Clinical guideline CG78. Londres: NICE; 2009.",
+   "tipo": "diretriz",
+   "ano": 2009
+  },
+  {
+   "id": "stoffersw2022",
+   "ref": "Stoffers-Winterling JM, Storebø OJ, Pereira Ribeiro J, et al. Pharmacological interventions for people with borderline personality disorder. Cochrane Database Syst Rev 2022;11:CD012956.",
+   "tipo": "revisao",
+   "ano": 2022
+  },
+  {
+   "id": "cowdry1988",
+   "ref": "Cowdry RW, Gardner DL. Pharmacotherapy of borderline personality disorder: alprazolam, carbamazepine, trifluoperazine, and tranylcypromine. Arch Gen Psychiatry 1988;45(2):111-119.",
+   "tipo": "ensaio",
+   "ano": 1988
+  },
+  {
+   "id": "cuijpers2014",
+   "ref": "Cuijpers P, Sijbrandij M, Koole SL, Andersson G, Beekman AT, Reynolds CF. Adding psychotherapy to antidepressant medication in depression and anxiety disorders: a meta-analysis. World Psychiatry 2014;13(1):56-67.",
+   "tipo": "metanalise",
+   "ano": 2014
+  },
+  {
+   "id": "young2003",
+   "ref": "Young JE, Klosko JS, Weishaar ME. Schema therapy: a practitioner's guide. Nova York: Guilford Press; 2003.",
+   "tipo": "manual",
+   "ano": 2003
+  },
+  {
+   "id": "arntzjacob2012",
+   "ref": "Arntz A, Jacob G. Schema therapy in practice: an introductory guide to the schema mode approach. Chichester: Wiley-Blackwell; 2012.",
+   "tipo": "manual",
+   "ano": 2012
+  },
+  {
+   "id": "arntzweertman1999",
+   "ref": "Arntz A, Weertman A. Treatment of childhood memories: theory and practice. Behav Res Ther 1999;37(8):715-740.",
+   "tipo": "artigo",
+   "ano": 1999
+  },
+  {
+   "id": "bach2018",
+   "ref": "Bach B, Lockwood G, Young JE. A new look at the schema therapy model: organization and role of early maladaptive schemas. Cogn Behav Ther 2018;47(4):328-349.",
+   "tipo": "artigo",
+   "ano": 2018
+  },
+  {
+   "id": "young2005",
+   "ref": "Young JE, Brown G. Young Schema Questionnaire: Short Form 3 (YSQ-S3). Nova York: Schema Therapy Institute; 2005.",
+   "tipo": "manual",
+   "ano": 2005
+  },
+  {
+   "id": "lobbestael2010",
+   "ref": "Lobbestael J, van Vreeswijk M, Spinhoven P, Schouten E, Arntz A. Reliability and validity of the short Schema Mode Inventory (SMI). Behav Cogn Psychother 2010;38(4):437-458.",
+   "tipo": "artigo",
+   "ano": 2010
+  },
+  {
+   "id": "bohus2009",
+   "ref": "Bohus M, Kleindienst N, Limberger MF, et al. The short version of the Borderline Symptom List (BSL-23): development and initial data on psychometric properties. Psychopathology 2009;42(1):32-39.",
+   "tipo": "artigo",
+   "ano": 2009
+  }
+ ]
+}

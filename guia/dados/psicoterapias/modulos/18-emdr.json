@@ -1,0 +1,2159 @@
+{
+ "id": "emdr",
+ "nome": "EMDR (dessensibilização e reprocessamento por movimentos oculares)",
+ "siglas": [
+  "EMDR",
+  "AIP"
+ ],
+ "sinonimos": [
+  "Dessensibilização e reprocessamento por movimentos oculares",
+  "Eye movement desensitization and reprocessing",
+  "Terapia EMDR",
+  "Reprocessamento adaptativo da informação",
+  "Psicoterapia com estimulação bilateral"
+ ],
+ "familia": "trauma",
+ "resumo": {
+  "o_que_e": "Psicoterapia estruturada para o tratamento do trauma psicológico e de memórias perturbadoras, desenvolvida por Francine Shapiro no fim dos anos 1980. O paciente evoca brevemente a memória-alvo (imagem, crença negativa sobre si, emoção e sensação no corpo) e, ao mesmo tempo, recebe estimulação bilateral (movimentos oculares guiados pelo terapeuta, toques alternados ou sons), enquanto observa o que surge. O terapeuta acompanha em séries curtas e orienta o processamento até que a memória deixe de causar sofrimento e seja integrada, e uma crença positiva e adaptativa seja instalada. O modelo teórico é o processamento adaptativo da informação: memórias não processadas ficam armazenadas com os sentimentos e as crenças da época e se ativam no presente, e a terapia facilita o processamento. O protocolo padrão tem oito fases e três ramos (passado, presente e futuro). É recomendado como tratamento de primeira linha para o TEPT por diretrizes nacionais e internacionais, ao lado da TCC focada no trauma (Shapiro 2018; WHO 2013; NICE 2018).",
+  "para_quem": "Adultos, adolescentes e crianças com TEPT, em especial após eventos únicos ou múltiplos (violência, acidentes, desastres, perdas traumáticas, assalto, abuso). Também é usado em memórias traumáticas associadas a depressão, ansiedade, fobias, luto, dor crônica e uso de substâncias, com evidência menor. Exige estabilização prévia, avaliação de dissociação, de risco de suicídio e de uso de substâncias, e adaptação em casos de trauma complexo, psicose ou instabilidade grave.",
+  "como_se_aplica": "Em sessões de 60 a 90 minutos, em geral semanais, com 6 a 12 sessões no trauma simples e acompanhamento mais longo no trauma complexo. Na fase 1, o terapeuta coleta a história e planeja os alvos. Na fase 2, prepara o paciente, explica o método e ensina técnicas de estabilização (lugar seguro, sinal de parada, respiração, abraço da borboleta). Nas fases 3 a 6, o paciente escolhe uma memória, identifica a imagem, a crença negativa, a crença positiva, a emoção e a sensação no corpo, mede o desconforto (SUD, de 0 a 10) e a crença positiva (VOC, de 1 a 7), e recebe séries de estimulação bilateral até o SUD chegar a 0 ou 1. Em seguida, instala a crença positiva e faz o escaneamento corporal. Na fase 7, a sessão é fechada com técnicas de estabilização. Na fase 8, o terapeuta reavalia o que foi processado antes de seguir. Depois do passado, trabalham-se os gatilhos presentes e o modelo de futuro.",
+  "o_que_entregar": "Folhas para imprimir: Entendendo o EMDR, Meu lugar seguro e meus recursos, Acalmar o corpo (abraço da borboleta e respiração), Minha janela de tolerância, Lista de memórias para trabalhar, Meus gatilhos de hoje, Modelo de futuro, Registro entre as sessões, Depois da sessão de EMDR e Como apoiar quem vive com as marcas de um trauma (para familiares)."
+ },
+ "comparador": {
+  "foco": "Reprocessar memórias traumáticas e perturbadoras, reduzir o sofrimento associado e instalar crenças adaptativas, com estimulação bilateral e atenção dual",
+  "n_sessoes": "6 a 12 sessões no trauma simples; mais sessões e fase de estabilização longa no trauma complexo",
+  "duracao_sessao": "60 a 90 minutos",
+  "frequencia": "Semanal, com possibilidade de duas vezes por semana em protocolos intensivos",
+  "formatos": [
+   "individual",
+   "grupo",
+   "digital"
+  ],
+  "tarefa_de_casa": false,
+  "treino_exigido": "Alto: treinamento credenciado em EMDR (partes 1 e 2), com prática supervisionada e consultoria, para profissionais de saúde mental habilitados. Psiquiatras sem o treinamento podem avaliar, estabilizar e encaminhar",
+  "sus": "raro",
+  "melhor_para": [
+   "TEPT após evento único ou múltiplo, em adultos e crianças",
+   "Pacientes que toleram mal a exposição prolongada por falar em detalhes do trauma ou por fazer tarefas repetidas em casa",
+   "Memórias perturbadoras específicas ligadas a depressão, ansiedade, luto e fobias",
+   "Pacientes que preferem um método com menos tarefas de casa e menos descrição verbal do evento",
+   "Intervenções breves em eventos recentes e em grupo, em desastres e crises"
+  ],
+  "limites": [
+   "O custo e a oferta são limitados no Brasil, e a rede pública tem poucos terapeutas treinados",
+   "A contribuição específica dos movimentos oculares é debatida, e parte do efeito parece vir da exposição e da atenção dual (Lee 2013; van den Hout 2012)",
+   "Exige estabilização prévia e atenção à dissociação, ao risco de suicídio, à psicose e ao uso de substâncias, e pode piorar sintomas no curto prazo",
+   "A evidência fora do TEPT (depressão, ansiedade, dor) é limitada, com ensaios pequenos (Cuijpers 2020)",
+   "Não substitui o tratamento de comorbidades e de vulnerabilidades sociais, como violência em curso e falta de segurança"
+  ]
+ },
+ "visao_geral": {
+  "origem": "O EMDR foi proposto por Francine Shapiro em 1989, a partir da observação de que movimentos oculares espontâneos reduziam o desconforto de pensamentos perturbadores (Shapiro 1989). Foi desenvolvido como protocolo de oito fases, com um modelo teórico de processamento adaptativo da informação, e ganhou ensaios clínicos nos anos 1990 e 2000, comparando o EMDR com lista de espera, outras psicoterapias e fármacos (van der Kolk 2007). Hoje é recomendado como tratamento de primeira linha para o TEPT pela OMS (WHO 2013), pelo NICE (NICE 2018), pela ISTSS (Forbes 2020) e pela diretriz VA/DoD (VA/DoD 2023). Existem protocolos adaptados para crianças, para eventos recentes e para uso em grupo.",
+  "modelo": "O modelo de processamento adaptativo da informação sustenta que o cérebro tem um sistema natural de processamento que integra as experiências e as armazena de modo adaptativo. Em eventos traumáticos, esse sistema pode ser sobrecarregado, e a memória fica armazenada de modo não processado, com a imagem, as emoções, as crenças e as sensações da época, e é reativada por gatilhos atuais. O reprocessamento busca ativar a memória e, com a estimulação bilateral, facilitar a conexão com redes de informação mais adaptativas e a integração. Do ponto de vista experimental, a hipótese mais bem sustentada é a de que a atenção dual (memória perturbadora e estimulação) sobrecarrega a memória de trabalho, tornando a memória menos vívida e menos emocional (van den Hout 2012). A contribuição específica dos movimentos oculares é discutida, e a eficácia clínica do EMDR é semelhante à de outras terapias focadas no trauma (Bisson 2013; Cuijpers 2020).",
+  "conceitos": [
+   {
+    "termo": "Processamento adaptativo da informação",
+    "texto": "Modelo teórico do EMDR: as memórias perturbadoras são armazenadas sem processamento, e o tratamento facilita a integração, com aprendizado e redução do sofrimento."
+   },
+   {
+    "termo": "Estimulação bilateral",
+    "texto": "Estimulação alternada dos dois lados do corpo (movimentos oculares guiados pelo dedo do terapeuta, toques nas mãos ou nos joelhos, sons alternados) durante a evocação da memória, em séries curtas."
+   },
+   {
+    "termo": "Memória-alvo",
+    "texto": "Memória escolhida para o reprocessamento, com imagem, crença negativa, emoção e sensação corporal. Em geral começa pela memória mais perturbadora ou pela primeira ligada ao problema."
+   },
+   {
+    "termo": "Cognição negativa e cognição positiva",
+    "texto": "Crença negativa sobre si ligada à memória (“não estou seguro”, “a culpa foi minha”) e crença positiva que o paciente gostaria de ter (“agora estou seguro”, “eu fiz o que pude”)."
+   },
+   {
+    "termo": "SUD (unidades subjetivas de perturbação)",
+    "texto": "Escala de 0 (nenhum incômodo) a 10 (o pior possível) usada para medir o desconforto da memória antes, durante e depois do reprocessamento."
+   },
+   {
+    "termo": "VOC (validade da cognição)",
+    "texto": "Escala de 1 (totalmente falsa) a 7 (totalmente verdadeira) usada para medir o quanto o paciente sente como verdadeira a crença positiva."
+   },
+   {
+    "termo": "Três ramos",
+    "texto": "Estratégia de tratamento em três tempos: passado (memórias que originaram o problema), presente (gatilhos atuais) e futuro (modelo de como agir em situações futuras)."
+   },
+   {
+    "termo": "Janela de tolerância",
+    "texto": "Faixa de ativação emocional em que o paciente consegue pensar, sentir e processar sem se desorganizar. Acima, há hiperativação (pânico, raiva), e abaixo, hipoativação ou dissociação (entorpecimento, desligar)."
+   },
+   {
+    "termo": "Lugar seguro e recursos",
+    "texto": "Técnicas de estabilização em que o paciente evoca uma imagem, lembrança ou figura de apoio (lugar calmo, pessoa protetora, qualidade pessoal) e associa a uma sensação de segurança, com estimulação bilateral lenta."
+   },
+   {
+    "termo": "Sinal de parada",
+    "texto": "Combinado entre paciente e terapeuta, em geral levantar a mão, para interromper o reprocessamento a qualquer momento."
+   },
+   {
+    "termo": "Entrelaçamento cognitivo",
+    "texto": "Intervenção do terapeuta, quando o reprocessamento fica bloqueado ou em looping, com uma pergunta ou informação que ajuda a mover o processamento (responsabilidade, segurança, escolha)."
+   },
+   {
+    "termo": "Tratamento orientado por fases",
+    "texto": "Modelo recomendado no trauma complexo: estabilização e treino de habilidades, processamento das memórias e integração, com ritmo adaptado à tolerância do paciente."
+   }
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "TEPT",
+   "populacao": "Adultos com TEPT após evento único ou múltiplo, e adolescentes e crianças com protocolos adaptados",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "Em revisão Cochrane de psicoterapias para TEPT crônico em adultos, o EMDR e a TCC focada no trauma foram superiores à lista de espera e ao cuidado habitual, sem diferença clara entre os dois (Bisson 2013). Meta-análises posteriores confirmaram o benefício do EMDR sobre controles inativos e a equivalência com outras psicoterapias focadas no trauma, com evidência de qualidade variável (Lewis 2020; Cuijpers 2020). Em um ensaio com adultos, o EMDR foi superior à fluoxetina e ao placebo na redução dos sintomas, com manutenção dos ganhos no seguimento de 6 meses (van der Kolk 2007). Em crianças e adolescentes, a meta-análise mostrou efeito favorável do EMDR (Rodenburg 2009). A OMS, o NICE, a ISTSS e a diretriz VA/DoD o recomendam como tratamento de primeira linha (WHO 2013; NICE 2018; Forbes 2020; VA/DoD 2023).",
+   "fontes": [
+    "bisson2013",
+    "lewis2020",
+    "cuijpers2020",
+    "vanderkolk2007",
+    "rodenburg2009",
+    "who2013",
+    "nice2018",
+    "forbes2020",
+    "vadod2023"
+   ]
+  },
+  {
+   "condicao": "Transtornos de ansiedade",
+   "populacao": "Adultos com transtornos de ansiedade (pânico, fobias, ansiedade social) em que memórias específicas se associam aos sintomas",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "C",
+   "papel": "A",
+   "evidencia_texto": "Em uma meta-análise de EMDR para problemas de saúde mental, os ensaios fora do TEPT foram poucos e pequenos, com resultados favoráveis em ansiedade, mas com baixa qualidade e sem comparação ampla com a TCC (Cuijpers 2020). A TCC com exposição continua sendo a psicoterapia de primeira linha nos transtornos de ansiedade, e o EMDR pode ser considerado em casos selecionados, sobretudo quando há memória traumática associada.",
+   "fontes": [
+    "cuijpers2020"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Adultos com depressão associada a memórias traumáticas ou adversas",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "C",
+   "papel": "A",
+   "evidencia_texto": "Os ensaios de EMDR em depressão são poucos, pequenos e heterogêneos, e a meta-análise aponta benefício em comparação com controles, com qualidade baixa da evidência (Cuijpers 2020). A TCC, a ativação comportamental e a TIP têm base muito mais ampla. O EMDR pode ser usado como complemento quando a depressão se liga a memórias de trauma, perdas ou humilhação que mantêm os sintomas.",
+   "fontes": [
+    "cuijpers2020"
+   ]
+  },
+  {
+   "condicao": "Esquizofrenia",
+   "populacao": "Pessoas com psicose e TEPT comórbido, estáveis e em tratamento",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "C",
+   "papel": "S",
+   "evidencia_texto": "Em um ensaio com pacientes com psicose e TEPT, o EMDR e a exposição prolongada reduziram os sintomas de TEPT em comparação com ausência de tratamento, sem piora da psicose (de Bont 2016). O estudo foi único e de porte moderado. O tratamento exige estabilidade psicótica, treinamento específico e articulação com o antipsicótico e a equipe.",
+   "fontes": [
+    "debont2016"
+   ]
+  }
+ ],
+ "contraindicacoes": [
+  "Falta de estabilização: risco iminente de suicídio, autolesão grave, uso intenso de substâncias, psicose ativa, mania, dissociação grave e instabilidade emocional importante. Priorize a segurança e a estabilização antes do reprocessamento.",
+  "Trauma em curso (violência doméstica, ameaça, abuso atual): priorize a segurança e a rede de proteção antes de trabalhar as memórias.",
+  "Transtornos dissociativos complexos (transtorno dissociativo de identidade, despersonalização grave) sem terapeuta com formação específica: o reprocessamento direto pode desorganizar.",
+  "Condições médicas que limitem a estimulação (epilepsia não controlada, problemas oculares graves, risco cardíaco) exigem adaptação (toques ou sons, em vez de movimentos oculares) e avaliação clínica.",
+  "Gravidez e doenças clínicas graves: não são contraindicações absolutas, mas exigem avaliação do momento, do suporte e da estabilidade clínica.",
+  "Falta de estrutura de vida (sem moradia, sem rede, em crise social) ou ausência de continuidade do tratamento: o processamento sem acompanhamento pode aumentar o sofrimento."
+ ],
+ "encaminhar": [
+  "Risco de suicídio com plano, tentativa recente ou autolesão grave: avaliação psiquiátrica imediata, plano de segurança e internação, se necessária.",
+  "Dissociação intensa, flashbacks incontroláveis ou trauma complexo grave: serviço especializado em trauma, com tratamento orientado por fases.",
+  "Psicose ou mania: estabilização psiquiátrica, e psicoterapia de trauma quando houver remissão.",
+  "Uso problemático de álcool e drogas: tratamento integrado em CAPS AD ou ambulatório de dependência, com estratégias de redução de risco.",
+  "Violência atual: proteção e articulação com rede (CRAS, CREAS, delegacia da mulher, Ligue 180).",
+  "Preferência do paciente por abordagem com exposição e tarefas de casa: considerar PE ou TCC focada no trauma."
+ ],
+ "formato": {
+  "sessoes": "Em geral, 6 a 12 sessões de 60 a 90 minutos no trauma simples, com 3 a 6 sessões dedicadas ao reprocessamento. No trauma complexo, o tratamento é mais longo (meses a anos) e começa por uma fase de estabilização prolongada. Existem protocolos para eventos recentes, intensivos (diários), em grupo e on-line.",
+  "duracao": "60 a 90 minutos por sessão individual; 90 a 120 minutos em grupo.",
+  "frequencia": "Semanal, com possibilidade de duas vezes por semana em fases intensivas.",
+  "modalidades": [
+   "EMDR individual padrão de oito fases",
+   "EMDR para eventos recentes (protocolos de intervenção precoce)",
+   "EMDR em grupo (protocolos grupais para crises e desastres)",
+   "EMDR intensivo (sessões diárias, em poucos dias)",
+   "EMDR on-line, com estimulação por toques autoadministrados ou por tela",
+   "EMDR para crianças e adolescentes, com adaptações do protocolo",
+   "EMDR com adaptações para trauma complexo e dissociação"
+  ],
+  "fases": [
+   {
+    "nome": "Fase 1: História e planejamento",
+    "sessoes": "Sessões 1 a 3",
+    "objetivo": "Avaliar o quadro, o risco, a dissociação e a estabilidade, coletar a história do trauma e planejar os alvos de passado, presente e futuro."
+   },
+   {
+    "nome": "Fase 2: Preparação",
+    "sessoes": "Sessões 2 a 4 (ou mais, no trauma complexo)",
+    "objetivo": "Explicar o método, criar a aliança e ensinar técnicas de estabilização (lugar seguro, sinal de parada, respiração, abraço da borboleta)."
+   },
+   {
+    "nome": "Fases 3 a 6: Avaliação, dessensibilização, instalação e escaneamento corporal",
+    "sessoes": "Sessões 4 a 10",
+    "objetivo": "Reprocessar a memória-alvo com estimulação bilateral, reduzir o SUD, instalar a crença positiva e verificar o corpo."
+   },
+   {
+    "nome": "Fases 7 e 8: Fechamento e reavaliação",
+    "sessoes": "Ao fim de cada sessão e no início da seguinte",
+    "objetivo": "Estabilizar o paciente ao fim da sessão, orientar o registro entre as sessões e reavaliar o que foi processado."
+   },
+   {
+    "nome": "Presente e futuro",
+    "sessoes": "Últimas sessões",
+    "objetivo": "Processar os gatilhos atuais e instalar um modelo de futuro para situações ainda difíceis."
+   }
+  ]
+ },
+ "roteiro": [
+  {
+   "etapa": "Fase 1: história e planejamento (sessões 1 a 3)",
+   "objetivo": "Avaliar a adequação, o risco e a estabilidade e definir os alvos.",
+   "conteudo": [
+    "Coletar a história do problema, do trauma, das perdas e dos recursos, e avaliar sintomas (PCL-5, PHQ-9, GAD-7), dissociação (DES-II), risco de suicídio (C-SSRS), uso de substâncias e funcionamento",
+    "Avaliar a estabilidade: segurança atual, rede de apoio, moradia, trabalho e capacidade de se acalmar",
+    "Listar os alvos de passado, presente e futuro, com SUD, e priorizar",
+    "Combinar o formato, a duração, o sinal de parada e o plano de segurança"
+   ],
+   "tarefa": "Preencher Lista de memórias para trabalhar, com títulos curtos e SUD, sem descrever detalhes.",
+   "materiais": [
+    "entendendo-emdr",
+    "lista-memorias"
+   ],
+   "tecnicas": [
+    "avaliacao-historia-plano"
+   ]
+  },
+  {
+   "etapa": "Fase 2: preparação e estabilização (sessões 2 a 4 ou mais)",
+   "objetivo": "Ensinar o método e as técnicas de regulação antes do reprocessamento.",
+   "conteudo": [
+    "Explicar o EMDR com metáforas (trem, cinema, ferida que cicatriza) e combinar o sinal de parada",
+    "Ensinar lugar seguro, recursos, respiração, abraço da borboleta e contenção",
+    "Treinar a estimulação bilateral em tema neutro e confirmar a tolerância",
+    "Falar da janela de tolerância e de como o paciente reconhece quando sai dela"
+   ],
+   "tarefa": "Praticar o lugar seguro e o abraço da borboleta todos os dias, e preencher Minha janela de tolerância.",
+   "materiais": [
+    "lugar-seguro-recursos",
+    "acalmar-corpo",
+    "janela-tolerancia"
+   ],
+   "tecnicas": [
+    "preparacao-estabilizacao",
+    "dissociacao-estabilizacao"
+   ]
+  },
+  {
+   "etapa": "Fases 3 a 6: reprocessamento do passado (sessões 4 a 10)",
+   "objetivo": "Reprocessar as memórias-alvo, instalar a crença positiva e verificar o corpo.",
+   "conteudo": [
+    "Fase 3: identificar imagem, crença negativa, crença positiva, VOC, emoção, SUD e sensação corporal",
+    "Fase 4: séries de estimulação bilateral, com a pergunta “o que vem agora?”, até SUD 0 ou 1",
+    "Fase 5: instalar a crença positiva, com VOC 6 ou 7",
+    "Fase 6: escanear o corpo à procura de tensão residual e processar o que restar",
+    "Usar entrelaçamentos cognitivos quando o processamento estiver bloqueado"
+   ],
+   "tarefa": "Preencher o Registro entre as sessões e usar as técnicas de acalmar.",
+   "materiais": [
+    "registro-entre-sessoes"
+   ],
+   "tecnicas": [
+    "avaliacao-alvo",
+    "dessensibilizacao",
+    "entrelacamento-cognitivo",
+    "instalacao-escaneamento"
+   ]
+  },
+  {
+   "etapa": "Fases 7 e 8: fechamento e reavaliação (toda sessão)",
+   "objetivo": "Encerrar cada sessão de modo seguro e reavaliar o que foi processado.",
+   "conteudo": [
+    "Fechar a sessão, mesmo incompleta, com lugar seguro, respiração e contenção",
+    "Orientar sobre o que pode acontecer entre as sessões (sonhos, lembranças, emoções) e quando ligar",
+    "Na sessão seguinte, reavaliar o SUD da memória trabalhada, o registro e os sintomas",
+    "Decidir se segue com o mesmo alvo ou com um novo"
+   ],
+   "tarefa": "Ler Depois da sessão de EMDR e manter o Registro entre as sessões.",
+   "materiais": [
+    "depois-da-sessao"
+   ],
+   "tecnicas": [
+    "fechamento-reavaliacao"
+   ]
+  },
+  {
+   "etapa": "Presente e futuro (últimas sessões)",
+   "objetivo": "Processar gatilhos atuais e preparar o paciente para o futuro.",
+   "conteudo": [
+    "Listar gatilhos presentes (pessoas, lugares, situações, cheiros, datas) e processar cada um",
+    "Trabalhar o modelo de futuro: imaginar a situação difícil com a crença positiva e o comportamento desejado",
+    "Rever o plano de manutenção e os sinais de recaída",
+    "Combinar o seguimento e o retorno"
+   ],
+   "tarefa": "Preencher Meus gatilhos de hoje e Modelo de futuro.",
+   "materiais": [
+    "gatilhos-presente",
+    "modelo-futuro"
+   ],
+   "tecnicas": [
+    "presente-futuro"
+   ]
+  },
+  {
+   "etapa": "Aplicação na consulta psiquiátrica e no tratamento dividido",
+   "objetivo": "Avaliar, estabilizar, orientar e encaminhar para EMDR; integrar o fármaco.",
+   "conteudo": [
+    "Triar TEPT e trauma na consulta (PCL-5) e avaliar risco, dissociação, uso de substâncias e comorbidades",
+    "Explicar o que é o EMDR e quando indicar",
+    "Estabilizar sono, pesadelos e hiperativação com psicoeducação e, quando indicado, fármacos",
+    "Combinar papéis com o terapeuta de EMDR e acompanhar o paciente durante o tratamento"
+   ],
+   "tarefa": "Entregar Como apoiar quem vive com as marcas de um trauma aos familiares, quando houver autorização.",
+   "materiais": [
+    "familia-trauma"
+   ],
+   "tecnicas": [
+    "emdr-consulta"
+   ]
+  }
+ ],
+ "tecnicas": [
+  {
+   "id": "avaliacao-historia-plano",
+   "nome": "Fase 1: história, avaliação de adequação e plano de alvos",
+   "tambem_chamada": [
+    "Coleta de história",
+    "Planejamento do tratamento",
+    "Triagem para EMDR",
+    "Plano de alvos"
+   ],
+   "o_que_e": "Primeira fase do protocolo, em que o terapeuta avalia se o EMDR é adequado, colhe a história do problema e do trauma (sem exigir detalhes), mede sintomas e risco, verifica a estabilidade do paciente e planeja o tratamento em três ramos: memórias do passado, gatilhos do presente e situações futuras. O objetivo é saber de onde parte o sofrimento, o que mantém o paciente em risco, quais recursos ele já tem e qual a ordem mais segura de trabalhar. O terapeuta também explica o método em linhas gerais e combina o contrato.",
+   "quando_usar": "Nas sessões 1 a 3, e sempre que surgirem novas memórias, novos gatilhos ou mudança no quadro clínico durante o tratamento.",
+   "passos": [
+    "Acolha o paciente e pergunte o que o traz: “O que mais incomoda você hoje e desde quando?”. Deixe que conte à sua maneira, sem pedir descrições detalhadas dos eventos traumáticos nesta fase.",
+    "Avalie os sintomas e o risco: PCL-5 (TEPT), PHQ-9, GAD-7, C-SSRS (ideação suicida), uso de álcool e drogas, sono, pesadelos, flashbacks e funcionamento. Pesquise psicose, mania, epilepsia, doenças clínicas e gestação.",
+    "Avalie a dissociação com a DES-II e com perguntas clínicas (“Você já sentiu que se desligava, perdia tempo ou se via de fora?”). Escores altos (por exemplo, acima de 30) e relatos de dissociação importante pedem avaliação especializada e estabilização mais longa.",
+    "Cheque a segurança e a estabilidade: o paciente está em segurança hoje? Há violência em curso? Tem moradia, rede de apoio, rotina e capacidade de se acalmar? Se não, trabalhe isso primeiro, com a rede e com técnicas de estabilização.",
+    "Colha a história de modo breve: os principais eventos que perturbam (a primeira vez, a pior, a mais recente), as perdas, as experiências na infância e as crenças ligadas (“eu não estou seguro”, “eu sou culpado”). Peça só títulos curtos, como “o assalto de 2019”.",
+    "Monte com o paciente a lista de alvos de passado, presente (gatilhos atuais) e futuro (situações que teme), e peça o SUD de cada um. Registre em Lista de memórias para trabalhar. Escolha o primeiro alvo (em geral, a memória mais antiga ligada ao problema ou a mais perturbadora, se for tolerável).",
+    "Explique o EMDR em linguagem simples, com metáforas (“a memória é como um filme guardado com todo o susto da época, e vamos ajudar o cérebro a guardar de modo menos doloroso”), e discuta a sensação de segurança: o paciente pode parar quando quiser.",
+    "Combine o contrato (número provável de sessões, duração, faltas, contato em crise), o plano de segurança e o papel de cada profissional no tratamento dividido. Entregue Entendendo o EMDR."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Hoje eu não vou pedir que você conte tudo o que aconteceu. Quero saber o que mais pesa, como você tem dormido e o que o ajuda a se acalmar. Os detalhes ficam para quando você estiver pronto."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu tenho medo de falar disso e passar mal."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É compreensível. Antes de trabalhar a memória, vamos preparar você, com técnicas de se acalmar. E você pode dizer ‘pare’ a qualquer momento."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Se eu pedir para você dar um título curto à memória, como se fosse o nome de um filme, qual seria?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "‘A noite do assalto’."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Bom. De 0 a 10, o quanto isso perturba você hoje, quando pensa no título?"
+    }
+   ],
+   "cuidados": [
+    "Não faça o paciente narrar o trauma em detalhes na fase 1. Isso pode desorganizar e aumentar a evitação.",
+    "Avalie risco de suicídio, dissociação e uso de substâncias antes de seguir. Se houver instabilidade, estabilize e adie o reprocessamento.",
+    "Cheque a segurança atual: não reprocesse memórias quando a ameaça persiste (violência em curso).",
+    "Em pessoas com psicose, transtorno dissociativo ou trauma complexo grave, o EMDR exige formação específica e adaptação do protocolo.",
+    "Registre a lista de alvos, o SUD e as decisões, e revise-os a cada fase."
+   ],
+   "versao_curta": "Em 5 minutos: “Qual o problema? Quando começou? Qual a pior lembrança (título curto)? De 0 a 10, quanto pesa? Você está seguro hoje? Como você se acalma?”.",
+   "materiais": [
+    "entendendo-emdr",
+    "lista-memorias"
+   ]
+  },
+  {
+   "id": "preparacao-estabilizacao",
+   "nome": "Fase 2: preparação, lugar seguro, recursos e sinal de parada",
+   "tambem_chamada": [
+    "Preparação",
+    "Estabilização",
+    "Lugar calmo",
+    "Abraço da borboleta",
+    "Contenção"
+   ],
+   "o_que_e": "Segunda fase do protocolo, em que o terapeuta cria a aliança, explica o método, combina o sinal de parada, ensina e treina técnicas de regulação (lugar seguro ou calmo, recursos, respiração lenta, abraço da borboleta, contenção) e testa a estimulação bilateral em temas neutros. O objetivo é que o paciente aprenda a sair do desconforto, a voltar ao presente e a tolerar a ativação durante o processamento. Em pacientes com trauma complexo ou dissociação, essa fase é mais longa e pode ocupar a maior parte do tratamento.",
+   "quando_usar": "Antes de iniciar o reprocessamento, em todos os pacientes, e sempre que o paciente perder a estabilidade durante o tratamento.",
+   "passos": [
+    "Explique o processo com uma metáfora (trem passando pela janela, filme visto da poltrona) e esclareça que o paciente observa o que surge, sem esforço, e que o terapeuta estará presente. Combine o sinal de parada (levantar a mão) e treine.",
+    "Ensine o lugar seguro: peça que imagine um lugar real ou fictício em que se sinta calmo e seguro, descreva o que vê, ouve, cheira e sente no corpo, e observe a sensação agradável. Se surgirem imagens ruins, escolha outro lugar ou uma figura de apoio.",
+    "Fortaleça o lugar seguro com séries curtas e lentas de estimulação bilateral (4 a 6 movimentos), associe uma palavra ou gesto-sinal (“calma”, “praia”) e peça que o paciente a use sozinho.",
+    "Ensine o abraço da borboleta: cruzar os braços sobre o peito, com as mãos nos ombros ou na altura das clavículas, e alternar toques suaves e lentos de um lado e do outro enquanto respira devagar e lembra do lugar seguro.",
+    "Ensine a respiração lenta (inspirar pelo nariz em 4 tempos e soltar pela boca em 6 tempos) e a ancoragem sensorial (cinco coisas que vê, quatro que escuta, três que toca).",
+    "Trabalhe recursos: peça que o paciente evoque uma pessoa protetora, um animal, uma figura espiritual ou uma qualidade pessoal (coragem, calma) e associe com estimulação bilateral lenta. Use sempre materiais positivos e comprovadamente seguros.",
+    "Ensine a contenção: imaginar um recipiente (cofre, caixa, baú) em que as lembranças perturbadoras podem ser guardadas entre as sessões, com tampa e chave, e retomadas na sessão. Treine.",
+    "Teste a tolerância: faça uma série de estimulação bilateral em tema neutro ou levemente desagradável, e verifique como o paciente se sente. Confirme que sabe parar e se acalmar antes de seguir. Entregue Meu lugar seguro e meus recursos e Acalmar o corpo."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quero que você pense em um lugar, real ou imaginado, onde se sinta calmo e seguro. Pode ser uma praia, um quarto, a casa de uma pessoa querida. Qual vem à cabeça?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "A casa da minha avó, no sítio. Eu sentava na rede da varanda."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Que bom. O que você vê, ouve e sente aí? E onde, no corpo, você percebe essa calma?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Vejo as árvores, ouço os passarinhos, sinto um calor no peito."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Fique com isso e acompanhe o meu dedo por alguns movimentos, bem devagar. Agora escolha uma palavra para lembrar desse lugar."
+    },
+    {
+     "quem": "paciente",
+     "texto": "‘Varanda’."
+    }
+   ],
+   "cuidados": [
+    "Lugares seguros ligados a perdas ou pessoas que causaram dano podem desencadear emoções difíceis. Se isso ocorrer, troque o lugar ou use outra figura de apoio.",
+    "Em pessoas com trauma na infância, evite lugares ligados à família. Procure lugares neutros ou figuras imaginárias.",
+    "A respiração lenta pode causar tontura ou ansiedade em alguns pacientes. Ofereça pausas e variações.",
+    "Evite contato físico sem permissão. No abraço da borboleta, o paciente se toca sozinho.",
+    "Não use dor ou desconforto físico para acalmar o paciente. Use respiração, ancoragem sensorial, imagens e contato visual.",
+    "Não avance para o reprocessamento sem que o paciente consiga usar as técnicas e sair da ativação."
+   ],
+   "versao_curta": "Em 5 minutos: lugar seguro com palavra-sinal, respiração (4 para dentro, 6 para fora), abraço da borboleta e sinal de parada combinado.",
+   "materiais": [
+    "lugar-seguro-recursos",
+    "acalmar-corpo"
+   ]
+  },
+  {
+   "id": "dissociacao-estabilizacao",
+   "nome": "Janela de tolerância, hiperativação e dissociação",
+   "tambem_chamada": [
+    "Manejo de dissociação",
+    "Regulação da ativação",
+    "Titulação",
+    "Retorno à janela de tolerância"
+   ],
+   "o_que_e": "Conjunto de intervenções para identificar e regular a ativação emocional durante a terapia. O terapeuta e o paciente aprendem a reconhecer os sinais de hiperativação (pânico, raiva, tremor, taquicardia, pensamentos acelerados), de hipoativação ou dissociação (entorpecimento, olhar fixo, ‘desligar’, perder o fio) e de estar dentro da janela de tolerância (consegue sentir e pensar). O terapeuta ajusta o ritmo do tratamento, reduz a dose de processamento (séries mais curtas, mais lentas, de olhos abertos), reforça a atenção dual (aqui e agora e lembrança) e retorna ao presente quando o paciente sai da janela.",
+   "quando_usar": "Durante a preparação, em todo o reprocessamento e nos fechamentos, e em especial em pacientes com trauma complexo, dissociação, instabilidade emocional e sintomas intensos.",
+   "passos": [
+    "Ensine o conceito de janela de tolerância com um desenho: uma faixa no meio (consigo sentir e pensar), acima (agitado, em pânico) e abaixo (desligado, entorpecido). Use Minha janela de tolerância e peça que o paciente marque os sinais do corpo e dos pensamentos em cada zona.",
+    "Observe sinais de saída da janela durante a sessão: respiração rápida ou muito superficial, tremor, choro descontrolado, olhar vazio, voz que muda, silêncio súbito, ‘branco’, sonolência. Nomeie com gentileza: “Estou notando que você está se afastando daqui. Vamos voltar juntos?”.",
+    "Pare a estimulação bilateral e reconecte com o presente: peça que abra os olhos, olhe a sala, diga o dia, o lugar e três coisas que vê, e sinta os pés no chão. Fale com voz calma e nome do paciente.",
+    "Na hiperativação, reduza a velocidade, use respiração lenta e o lugar seguro. Valide: “Essa onda é intensa, e vai baixar. Você está seguro aqui”. Evite instruções como “se acalme”.",
+    "Na hipoativação, aumente a estimulação sensorial de modo suave: pedir que mexa os dedos, mude de posição, olhe para objetos coloridos, beba água ou levante e ande pela sala. Não dispense pessoas dissociadas sem que estejam orientadas.",
+    "Ajuste a dosagem do reprocessamento: séries mais curtas (poucos movimentos), pausas frequentes, olhos abertos, voz mais ativa, e retomada do lugar seguro. Trabalhe pedaços menores da memória (titulação) e use a atenção dual (“você está aqui, hoje, e lembrando”).",
+    "Se a dissociação for frequente ou grave, volte à estabilização, trabalhe recursos, regulação e rotina, e considere consulta com especialista em trauma complexo e dissociação.",
+    "No fim, confirme que o paciente está orientado, calmo e com plano para a noite. Combine contato em caso de piora e acompanhe na sessão seguinte."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Estou percebendo que você ficou muito quieto e o seu olhar está parado. Vamos pausar. Abra os olhos e olhe aqui para a sala. Me diga três coisas que você vê."
+    },
+    {
+     "quem": "paciente",
+     "texto": "A janela... a minha bolsa... o relógio."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Muito bem. Sinta os pés no chão. Você está aqui, na sala, e hoje é quinta-feira. A lembrança ficou lá atrás. Vamos respirar devagar."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Estou melhor. Eu fui embora por um momento."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso acontece, e você voltou. Vamos retomar com mais calma, em pedaços menores, e você me avisa se for demais."
+    }
+   ],
+   "cuidados": [
+    "Não continue o reprocessamento quando o paciente estiver fora da janela. Interrompa, reconecte e ajuste a dosagem.",
+    "Não use choques sensoriais nem desconforto físico para ‘acordar’ o paciente. Use voz, orientação no espaço, respiração e movimentos suaves.",
+    "Não encerre a sessão com o paciente desorientado ou ativado. Garanta tempo de fechamento e, se necessário, apoio de um acompanhante.",
+    "Dissociação grave, amnésia e mudanças de identidade exigem avaliação de transtorno dissociativo e terapeuta com experiência.",
+    "Reavalie o risco de suicídio e autolesão após episódios intensos."
+   ],
+   "versao_curta": "Em 2 minutos: pare, peça que abra os olhos, nomeie 3 coisas que vê, sinta os pés no chão, respire devagar, e retome em dose menor.",
+   "materiais": [
+    "janela-tolerancia"
+   ]
+  },
+  {
+   "id": "avaliacao-alvo",
+   "nome": "Fase 3: avaliação da memória-alvo (imagem, crenças, emoção, SUD e corpo)",
+   "tambem_chamada": [
+    "Avaliação do alvo",
+    "Componentes da memória",
+    "Cognição negativa e positiva",
+    "SUD e VOC"
+   ],
+   "o_que_e": "Terceira fase do protocolo, em que o terapeuta ativa os componentes da memória que será reprocessada: a imagem que representa a pior parte, a crença negativa sobre si que a acompanha (cognição negativa), a crença positiva que o paciente quer ter (cognição positiva) e o quanto a sente verdadeira (VOC, de 1 a 7), a emoção atual, o nível de perturbação (SUD, de 0 a 10) e o local onde sente a perturbação no corpo. Esses dados são a linha de base e orientam o reprocessamento e a reavaliação.",
+   "quando_usar": "No início do reprocessamento de cada memória-alvo, depois que o paciente estiver estabilizado e tiver treinado as técnicas de acalmar.",
+   "passos": [
+    "Escolha a memória-alvo com o paciente, a partir da lista de alvos. Em geral, comece por uma memória de intensidade moderada ou pela primeira memória ligada ao problema, para ganhar confiança antes das mais difíceis.",
+    "Peça a imagem: “Qual a imagem que representa a pior parte dessa memória?”. Se não houver imagem, use o momento, o som, a sensação ou a frase mais marcante.",
+    "Identifique a crença negativa: “Quando você traz a imagem, que palavras combinam e dizem algo negativo sobre você hoje?”. Exemplos: “eu não estou seguro”, “a culpa foi minha”, “eu sou impotente”, “eu não valho nada”. A crença deve ser sobre o presente, e não uma descrição do evento.",
+    "Identifique a crença positiva: “Quando você traz a imagem, o que você gostaria de acreditar sobre si agora?”. Exemplos: “agora estou seguro”, “eu fiz o melhor que pude”, “eu tenho escolhas”, “eu valho a pena”. Ela deve ser possível e dependente do paciente.",
+    "Meça o VOC: “Quando você pensa na imagem, o quanto essas palavras (crença positiva) parecem verdadeiras agora, de 1 a 7, em que 1 é totalmente falsa e 7 é totalmente verdadeira?”. Em geral, o VOC é baixo (1 a 3).",
+    "Peça a emoção: “Quando você traz a imagem e as palavras (crença negativa), que emoção sente agora?”. Meça o SUD: “De 0 a 10, em que 0 é nenhum incômodo e 10 é o pior possível, quanto incomoda agora?”.",
+    "Peça a localização no corpo: “Onde você sente isso no corpo?”. Anote para acompanhar o escaneamento.",
+    "Anote os dados (imagem, crenças, VOC, emoção, SUD, local no corpo) e releia-os para o paciente antes de iniciar a dessensibilização."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Qual a imagem que representa a pior parte do assalto?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "O homem apontando a arma para mim."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Quando você vê essa imagem, que palavras combinam e dizem algo negativo sobre você, agora?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "‘Eu vou morrer’. Ou ‘eu não estou seguro’."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "E o que você gostaria de acreditar sobre você?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "‘Agora eu estou seguro’."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Quando pensa na imagem, o quanto essas palavras ‘agora eu estou seguro’ parecem verdadeiras, de 1 a 7?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Uns 2."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "E o incômodo, de 0 a 10, quando você pensa na imagem e nas palavras ‘eu não estou seguro’?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Oito. Sinto no peito e na barriga."
+    }
+   ],
+   "cuidados": [
+    "Não escolha um alvo que provoque pânico ou dissociação já na avaliação. Use alvos graduados.",
+    "A crença negativa deve ser uma crença atual sobre si, e não o relato do evento. Se o paciente descrever o fato, ajude a reformular (“E o que isso diz sobre você hoje?”).",
+    "Evite sugerir as crenças do paciente. Ofereça listas de exemplos (responsabilidade, segurança, escolhas) apenas se ele não encontrar palavras.",
+    "Uma crença positiva muito distante (“eu sou perfeito”) torna o processamento inviável. Procure uma crença realista e alcançável.",
+    "Não faça a avaliação com tempo insuficiente para o reprocessamento. Reserve a sessão toda e planeje o fechamento."
+   ],
+   "versao_curta": "Em 3 minutos: imagem, crença negativa, crença positiva, VOC (1 a 7), emoção, SUD (0 a 10) e local no corpo.",
+   "materiais": []
+  },
+  {
+   "id": "dessensibilizacao",
+   "nome": "Fase 4: dessensibilização com estimulação bilateral",
+   "tambem_chamada": [
+    "Reprocessamento",
+    "Séries de movimentos oculares",
+    "Dessensibilização",
+    "O que vem agora?"
+   ],
+   "o_que_e": "Quarta fase do protocolo e eixo do EMDR. O paciente mantém em mente a imagem, a crença negativa e a sensação corporal, enquanto acompanha com os olhos os dedos do terapeuta (ou recebe toques alternados ou sons) em séries curtas. Entre as séries, o paciente relata, em poucas palavras, o que surgiu (imagem, pensamento, emoção, sensação), e o terapeuta o orienta a seguir com isso. O processamento continua em cadeia, sem interpretação do terapeuta, até que o SUD caia a 0 ou 1 e a memória deixe de perturbar. O terapeuta acompanha, mantém a segurança e intervém apenas quando há bloqueio ou excesso de ativação.",
+   "quando_usar": "Depois da avaliação do alvo, quando o paciente estiver estabilizado, dentro da janela de tolerância e com tempo suficiente na sessão.",
+   "passos": [
+    "Confirme o estado do paciente e relembre: “Vamos começar. Você pode parar quando quiser, levantando a mão. Você só vai notar o que vier, sem tentar controlar”. Posicione-se à frente do paciente, a cerca de 30 a 40 cm.",
+    "Peça que traga a imagem, as palavras da crença negativa e a sensação no corpo: “Traga a imagem, as palavras ‘eu não estou seguro’ e note onde sente no corpo. Agora siga o meu dedo”.",
+    "Inicie a série de estimulação bilateral: movimentos oculares de um lado para o outro (cerca de 20 a 30 movimentos, ou a duração que o paciente tolere), ou toques alternados nas mãos ou joelhos, ou sons alternados. Observe o rosto e o corpo do paciente, e ajuste a velocidade.",
+    "Ao fim da série, peça uma respiração e pergunte: “O que você percebe agora?”. Aceite qualquer resposta, em poucas palavras. Responda: “Vá com isso” e inicie nova série.",
+    "Continue em séries, mantendo a postura neutra e curiosa. Não interprete o conteúdo nem corrija. Se o paciente voltar a um tema já processado, continue. Se a emoção aumentar e depois cair, é sinal de processamento. Use frases breves, com voz calma: “Muito bem”, “Isso mesmo”.",
+    "Periodicamente, após uma série em que o material se esgotou (o paciente diz “nada”, “neutro”), peça que volte ao alvo: “Quando você pensa na experiência original, o que você percebe agora?”. Meça o SUD.",
+    "Continue até o SUD chegar a 0 (ou 1, quando for ecologicamente válido, isto é, adequado à realidade). Se o SUD parar de cair por várias séries, avalie bloqueio e use entrelaçamentos cognitivos ou outras estratégias.",
+    "Mantenha tempo para as fases seguintes (instalação, escaneamento, fechamento). Se faltarem cerca de 15 minutos, faça o fechamento de sessão incompleta, e não deixe o paciente em meio ao processamento."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Traga a imagem do assalto, as palavras ‘eu não estou seguro’ e note onde sente no corpo. Agora siga os meus dedos."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Respire fundo. O que você percebe agora?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Vi o rosto dele. Meu coração está acelerado."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vá com isso."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Respire. O que você percebe agora?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Lembrei que eu corri para dentro da loja. Estou com um aperto no peito, mas menor."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vá com isso."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Respire. O que você percebe agora?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Estou pensando que passou. Eu estou aqui."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Quando você volta à lembrança do assalto, o que você percebe agora, e de 0 a 10, quanto incomoda?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Uns 2."
+    }
+   ],
+   "cuidados": [
+    "Mantenha o paciente na janela de tolerância. Se houver dissociação ou hiperativação intensa, interrompa, reconecte e reduza a dosagem.",
+    "Evite interpretar, conversar longamente ou conduzir o conteúdo. O terapeuta facilita, e o processamento é do paciente.",
+    "Respeite o sinal de parada imediatamente.",
+    "Atenção à fadiga ocular, às náuseas e à tontura. Alterne com toques ou sons, e dê pausas.",
+    "Em pacientes com epilepsia, problemas oculares ou cardíacos, adapte a estimulação e avalie com o médico.",
+    "Não deixe o paciente sair da sessão em meio ao reprocessamento, sem fechamento e sem orientação para o período seguinte."
+   ],
+   "versao_curta": "Em 2 minutos: imagem, crença e corpo; série de estimulação; respirar; “o que você percebe agora?”; “vá com isso”; repetir até o SUD cair.",
+   "materiais": []
+  },
+  {
+   "id": "entrelacamento-cognitivo",
+   "nome": "Processamento bloqueado, loops e entrelaçamentos cognitivos",
+   "tambem_chamada": [
+    "Interweaves",
+    "Desbloqueio do processamento",
+    "Estratégias para looping",
+    "Intervenções do terapeuta"
+   ],
+   "o_que_e": "Procedimentos para quando o reprocessamento não avança: o SUD não cai, o paciente repete o mesmo pensamento ou imagem, a emoção se mantém no mesmo nível, ou há bloqueio por crenças como culpa, vergonha ou medo. O terapeuta primeiro tenta mudanças na estimulação (velocidade, direção, tipo, duração), depois faz perguntas ou comentários curtos, os entrelaçamentos cognitivos, em torno de três temas: responsabilidade (quem era realmente responsável), segurança (hoje existe perigo?) e escolhas (o que é possível agora). O objetivo é desbloquear o sistema de processamento do próprio paciente, sem impor interpretações.",
+   "quando_usar": "Quando, depois de duas ou três séries, o SUD não muda, o paciente repete o mesmo conteúdo (looping), há bloqueio por crença de culpa, vergonha ou impotência, ou o processamento fica superficial.",
+   "passos": [
+    "Reconheça o bloqueio: o SUD não muda em várias séries, o paciente diz as mesmas palavras ou fica preso em um mesmo sentimento, ou o corpo continua tenso. Cheque a segurança: ele está na janela de tolerância?",
+    "Mude a estimulação: série mais longa ou mais curta, mais rápida ou mais lenta, outra direção (diagonal), mudança do tipo (toques, sons) ou do local. Pergunte, depois de cada mudança: “O que você percebe agora?”.",
+    "Redirecione a atenção: “Onde você sente isso no corpo agora? Qual a parte pior? Há outra lembrança que se liga a essa?”. Volte ao alvo para checar o SUD e novos canais de associação.",
+    "Se o bloqueio ligar-se à culpa e à responsabilidade, use um entrelaçamento de responsabilidade: “Se outra pessoa, de idade parecida com a sua na época, passasse por isso, quem seria o responsável?”. Use sempre perguntas abertas.",
+    "Se o bloqueio ligar-se ao medo e à segurança, use um entrelaçamento de segurança: “Hoje, aqui, você está seguro? O que mudou desde aquela época?”. Use a informação de que o perigo passou e a pessoa sobreviveu.",
+    "Se o bloqueio ligar-se à impotência e às escolhas, use um entrelaçamento de escolhas: “O que você poderia fazer hoje, que não pôde fazer naquele dia?”. Valorize o que o paciente fez para sobreviver.",
+    "Depois do entrelaçamento, inicie nova série e observe o que surge. Use poucos entrelaçamentos por sessão, e só quando necessário, para não substituir o processamento do próprio paciente.",
+    "Se o bloqueio persistir após várias tentativas, interrompa o reprocessamento, faça o fechamento seguro e reavalie a estabilidade, as crenças ligadas, memórias anteriores (mais antigas) e a necessidade de mais preparação."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "paciente",
+     "texto": "Eu só penso que a culpa foi minha. Eu devia ter percebido."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos continuar com isso. Siga os meus dedos."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Continuo pensando que eu devia ter percebido."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Se uma amiga sua tivesse passado pela mesma situação, quem seria o responsável pelo que aconteceu?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "O agressor, claro. Ela não teria como saber."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Pense nisso, e siga os meus dedos."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu era jovem, fiz o que pude. Não foi minha culpa."
+    }
+   ],
+   "cuidados": [
+    "Use entrelaçamentos de modo parcimonioso e como pergunta, e não como afirmação ou ensinamento. O objetivo é desbloquear, e não persuadir.",
+    "Não use o entrelaçamento de responsabilidade quando o paciente de fato agiu de modo danoso e precisa de elaboração de culpa em outro nível. Nesses casos, avalie o foco e a necessidade de psicoterapia de outra natureza.",
+    "Se o bloqueio decorre de dissociação, hiperativação, trauma de infância ou memória mais antiga, não use entrelaçamentos. Volte a estabilizar ou mude de alvo.",
+    "Registre quais entrelaçamentos foram usados e os resultados.",
+    "Reconheça a possibilidade de o paciente precisar de mais tempo. Respeite o ritmo."
+   ],
+   "versao_curta": "Em 2 minutos: mude a estimulação, volte ao alvo, pergunte pelo corpo e use uma única pergunta sobre responsabilidade, segurança ou escolhas.",
+   "materiais": []
+  },
+  {
+   "id": "instalacao-escaneamento",
+   "nome": "Fases 5 e 6: instalação da crença positiva e escaneamento corporal",
+   "tambem_chamada": [
+    "Instalação",
+    "Escaneamento do corpo",
+    "Body scan do EMDR",
+    "Fortalecimento da crença positiva"
+   ],
+   "o_que_e": "Fases finais do reprocessamento de uma memória. Quando o SUD chegou a 0 ou 1, o terapeuta associa a memória original à crença positiva (instalação), com séries de estimulação bilateral, até que o paciente a sinta como verdadeira (VOC 6 ou 7, ou o máximo ecologicamente válido). Em seguida, pede que o paciente escaneie mentalmente o corpo, da cabeça aos pés, mantendo a memória e a crença positiva, para detectar tensões ou sensações residuais, que são reprocessadas. Essas fases consolidam o resultado e verificam se a memória está de fato resolvida.",
+   "quando_usar": "Depois que o SUD da memória-alvo chega a 0 ou 1, antes do fechamento, na mesma sessão.",
+   "passos": [
+    "Confirme o SUD: “Quando você pensa no que aconteceu, quanto incomoda agora, de 0 a 10?”. Só siga para a instalação com SUD 0 ou 1 (ecologicamente válido).",
+    "Retome a crença positiva escolhida na avaliação: “As palavras ‘agora eu estou seguro’ ainda combinam, ou há outra frase melhor?”. Aceite a nova formulação do paciente.",
+    "Peça que ligue a lembrança à crença positiva: “Pense na experiência original e nas palavras ‘agora eu estou seguro’. De 1 a 7, quão verdadeiras elas parecem?”. Registre o VOC.",
+    "Faça séries de estimulação bilateral com a lembrança e a crença positiva: “Mantenha em mente a lembrança e as palavras. Siga os meus dedos”. Repita as séries enquanto o VOC aumentar, e pergunte: “O que você percebe agora? De 1 a 7, quanto parece verdade?”.",
+    "Se o VOC não chegar a 7, pergunte o que impede: “O que faz você não acreditar em 7?”. Se for um bloqueio realista (“nem sempre estou seguro”), aceite. Se for uma crença ainda perturbadora, trate como novo alvo.",
+    "Peça o escaneamento corporal: “Feche os olhos, mantenha em mente a lembrança e as palavras, e passe a atenção pelo corpo, da cabeça aos pés. Diga-me se sentir tensão, desconforto ou outra sensação incomum”.",
+    "Se houver tensão ou desconforto, faça séries de estimulação sobre essa sensação até que passe. Se a sensação for positiva ou de alívio, reforce com uma série curta.",
+    "Quando o corpo estiver limpo, faça o fechamento da sessão. Meça o SUD e o VOC finais e registre."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quando você pensa no assalto, quanto incomoda agora, de 0 a 10?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Zero. Parece uma coisa que ficou para trás."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ótimo. Pense no assalto e nas palavras ‘agora eu estou seguro’. De 1 a 7, quão verdadeiras elas parecem?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Seis."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Fique com a lembrança e essas palavras, e siga os meus dedos. Respire. O que você percebe agora?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Parece sete. Estou seguro."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Agora feche os olhos e escaneie o corpo, da cabeça aos pés. Me diga se sentir alguma tensão."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Só um pouco nos ombros."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Fique com isso e siga os meus dedos."
+    }
+   ],
+   "cuidados": [
+    "Não instale a crença positiva se o SUD ainda for alto: o paciente não acreditará e pode sentir invalidação.",
+    "A crença positiva deve ser do paciente. Evite impor frases e valide o que ele considera verdadeiro.",
+    "Aceite um VOC menor que 7 quando for compatível com a realidade (por exemplo, “nem sempre estou seguro, mas sei me proteger”).",
+    "Se o escaneamento corporal revelar desconforto forte ou memórias novas, volte a processar e reveja o tempo da sessão.",
+    "Não pule o escaneamento: sensações residuais podem indicar material não processado."
+   ],
+   "versao_curta": "Em 2 minutos: SUD 0 ou 1; ligar a crença positiva à lembrança e fortalecer até o VOC 6 ou 7; escanear o corpo e processar o que sobrar.",
+   "materiais": []
+  },
+  {
+   "id": "fechamento-reavaliacao",
+   "nome": "Fases 7 e 8: fechamento da sessão e reavaliação",
+   "tambem_chamada": [
+    "Fechamento",
+    "Sessão incompleta",
+    "Contenção",
+    "Reavaliação",
+    "Registro entre as sessões"
+   ],
+   "o_que_e": "Procedimentos que encerram cada sessão de reprocessamento e abrem a seguinte. No fechamento, o terapeuta garante que o paciente saia estável, orientado e capaz de se acalmar, mesmo que a memória não tenha sido completamente processada, usando lugar seguro, respiração, contenção e orientação sobre o que pode acontecer entre as sessões (sonhos, lembranças, emoções, cansaço), com registro e plano de contato. Na reavaliação, no início da sessão seguinte, o terapeuta verifica o SUD da memória trabalhada, o registro, os sintomas e o estado geral, decide se mantém o alvo, passa ao próximo ou retoma a estabilização.",
+   "quando_usar": "Ao fim de toda sessão de reprocessamento, completa ou incompleta, e no início de cada sessão seguinte.",
+   "passos": [
+    "Reserve os últimos 10 a 15 minutos para o fechamento. Se a memória não foi totalmente processada, avise: “Vamos parar aqui por hoje. Vamos fechar com cuidado, e retomamos na próxima sessão”.",
+    "Pergunte como o paciente está e meça o SUD, o estado emocional e a orientação. Se estiver ativado, use lugar seguro, respiração, ancoragem e estimulação bilateral lenta com tema positivo.",
+    "Use a contenção: peça que imagine um recipiente em que guarda o que ficou da lembrança (a parte não processada), com tampa e chave, e que só será aberto na sessão. Treine em voz alta.",
+    "Oriente sobre o período entre as sessões: o processamento pode continuar (sonhos, lembranças, emoções, tensão, cansaço, mudança de humor). Isso é esperado. Peça que anote no Registro entre as sessões e que use as técnicas.",
+    "Combine o plano para a noite e para os dias seguintes: com quem estará, o que fará para se acalmar, quando ligar, onde procurar ajuda (CVV 188, SAMU 192, CAPS, UPA). Entregue Depois da sessão de EMDR.",
+    "Avalie o risco de suicídio e autolesão antes de a pessoa sair, sobretudo depois de sessões intensas. Se houver risco, não encerre sem plano de segurança.",
+    "Na sessão seguinte (reavaliação), pergunte pelo registro, pelo sono, pelos sintomas e pela memória: “Quando você pensa nisso hoje, quanto incomoda, de 0 a 10?”. Decida o próximo passo: terminar a memória, passar ao próximo alvo ou voltar à preparação.",
+    "Reavalie periodicamente com as escalas (PCL-5, PHQ-9, GAD-7) e ajuste o plano: mais sessões de estabilização, pausa, intensificação ou conclusão."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Estamos no horário de fechar. Ainda tem um pouco de incômodo, e isso é normal. Vamos guardar o que sobrou no seu baú, com chave, e abrimos na próxima sessão. Imagine isso agora."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Pronto, estou colocando no baú e fechando."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ótimo. Antes de ir, vamos voltar ao seu lugar seguro por um minuto. Como está o seu corpo agora?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Mais calmo. Ainda um pouco cansado."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É comum. Esta semana podem aparecer sonhos ou lembranças. Anote no registro e use a respiração. Se piorar ou se tiver pensamentos de se machucar, me ligue ou procure o CAPS ou o CVV, no 188."
+    }
+   ],
+   "cuidados": [
+    "Nunca deixe o paciente sair em meio ao reprocessamento, sem fechamento e sem estar orientado.",
+    "Evite sessões de reprocessamento em dias em que o paciente não terá apoio ou tem obrigações exigentes logo após (direção, trabalho de risco).",
+    "Alerte sobre efeitos possíveis (cansaço, sonhos intensos, emoções) e normalize, sem minimizar.",
+    "Em risco de suicídio, não use apenas contenção: faça plano de segurança, restrinja meios e acione a rede.",
+    "Registre o SUD inicial e final, as crenças, os temas surgidos e as intervenções."
+   ],
+   "versao_curta": "Em 3 minutos: SUD e estado ao fim, lugar seguro e contenção, o que esperar entre as sessões, registro, contato em crise e reavaliação na próxima.",
+   "materiais": [
+    "depois-da-sessao",
+    "registro-entre-sessoes"
+   ]
+  },
+  {
+   "id": "presente-futuro",
+   "nome": "Gatilhos do presente e modelo de futuro",
+   "tambem_chamada": [
+    "Segundo e terceiro ramos",
+    "Gatilhos atuais",
+    "Modelo de futuro",
+    "Template futuro"
+   ],
+   "o_que_e": "Depois de reprocessar as memórias do passado, o terapeuta trabalha as situações atuais que ainda ativam o sintoma (pessoas, lugares, sons, cheiros, datas, situações sociais) e prepara o paciente para o futuro. Nos gatilhos do presente, cada situação é avaliada e reprocessada como uma memória-alvo. No modelo de futuro, o paciente imagina em detalhes uma situação futura difícil, com a crença positiva, as emoções e os comportamentos que deseja, e a imagem é fortalecida com estimulação bilateral. O objetivo é generalizar os ganhos, reduzir a evitação e aumentar o senso de eficácia.",
+   "quando_usar": "Nas últimas sessões, depois que as memórias principais do passado estão reprocessadas, e sempre que o paciente continuar a evitar situações ou sentir ansiedade antecipatória.",
+   "passos": [
+    "Peça a lista de gatilhos atuais: situações, pessoas, lugares, sons, cheiros, notícias, datas e horários que ainda provocam medo, raiva ou evitação. Preencha Meus gatilhos de hoje, com SUD de cada um.",
+    "Priorize os gatilhos que mais atrapalham a vida (por exemplo, dirigir, ficar sozinho à noite, ir ao local do evento). Escolha o primeiro.",
+    "Trate o gatilho como uma memória-alvo: pergunte a imagem, a crença negativa, a positiva, o VOC, a emoção, o SUD e o corpo. Reprocesse com séries de estimulação bilateral, até o SUD 0 ou 1.",
+    "Se o paciente evitar a situação, combine aproximações graduais, em paralelo ao reprocessamento (“hoje, passar de carro perto do local; na semana seguinte, parar perto”), com apoio e plano.",
+    "Prepare o modelo de futuro: peça que imagine uma situação futura em que o gatilho aparecerá. “Imagine-se nessa situação, daqui a uma semana, reagindo como você gostaria. O que você vê, ouve, sente? O que você faz?”.",
+    "Associe a crença positiva e os recursos: “Mantenha essa imagem e as palavras ‘eu consigo lidar com isso’. Siga os meus dedos”. Fortaleça com séries, e observe se surge algum bloqueio (pensamentos de medo, dúvidas), que será reprocessado.",
+    "Repita com outras situações futuras (ou com as mais temidas), e faça um ensaio mental com o paciente antes de situações reais, como entrevistas, consultas, viagens ou encontros.",
+    "Revise o plano de manutenção, os sinais de recaída e o que fazer. Entregue Modelo de futuro e combine o seguimento."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quais situações ainda deixam você ansioso, mesmo depois de trabalharmos a lembrança do assalto?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Andar na rua à noite, e passar perto de motos."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos começar por andar na rua à noite. De 0 a 10, quanto isso incomoda quando você pensa nisso agora?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Seis."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos trabalhar essa situação como fizemos com a lembrança. Depois, vamos imaginar você andando na rua com calma e confiança, para fortalecer isso."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Gostaria de poder voltar a andar com a minha esposa à noite."
+    }
+   ],
+   "cuidados": [
+    "Não pule a fase de gatilhos do presente: a evitação mantém o TEPT, mesmo depois do reprocessamento da memória.",
+    "Evite expor o paciente a situações de perigo real. A aproximação deve ser segura e planejada.",
+    "O modelo de futuro deve ser realista. Evite imagens de perfeição ou controle total.",
+    "Em pacientes com ameaça real e contínua (violência, região perigosa), foque em segurança, planos e rede.",
+    "Combine o seguimento e a retomada da terapia quando houver novos gatilhos ou eventos."
+   ],
+   "versao_curta": "Em 3 minutos: listar gatilhos com SUD, reprocessar o principal e imaginar o futuro com a crença positiva e o comportamento desejado.",
+   "materiais": [
+    "gatilhos-presente",
+    "modelo-futuro"
+   ]
+  },
+  {
+   "id": "emdr-consulta",
+   "nome": "Triagem, psicoeducação sobre trauma e encaminhamento para EMDR na consulta psiquiátrica",
+   "tambem_chamada": [
+    "EMDR na consulta",
+    "Triagem de trauma",
+    "Psicoeducação sobre trauma",
+    "Tratamento dividido com EMDR"
+   ],
+   "o_que_e": "Uso, pelo psiquiatra que não faz EMDR, de elementos do modelo na consulta de 15 a 30 minutos: perguntar sobre trauma e TEPT, medir sintomas (PCL-5), avaliar risco, dissociação e uso de substâncias, explicar o que é o trauma e o que o EMDR faz, ensinar técnicas simples de estabilização (respiração, ancoragem, lugar seguro, abraço da borboleta), estabilizar sono e hiperativação, decidir sobre o fármaco e encaminhar para terapeuta treinado, mantendo o acompanhamento em tratamento dividido. O psiquiatra não deve reprocessar memórias sem treinamento.",
+   "quando_usar": "Em pacientes com TEPT, trauma relatado, pesadelos, flashbacks, evitação e hiperativação, e em pacientes em EMDR com outro profissional.",
+   "passos": [
+    "Pergunte, de modo respeitoso e sem exigir detalhes: “Algo muito difícil ou assustador aconteceu com você? Isso ainda o incomoda hoje, com pesadelos, lembranças ou medo?”. Evite pedir narrações do evento.",
+    "Rastreie TEPT com o PCL-5 e avalie depressão (PHQ-9), ansiedade (GAD-7), risco de suicídio (C-SSRS), uso de álcool e drogas, sono e dissociação. Pesquise psicose e mania.",
+    "Normalize e explique: “Depois de um evento assustador, o cérebro fica em alerta, e as lembranças voltam como se estivessem acontecendo agora. Isso é uma reação conhecida, e tem tratamento eficaz”.",
+    "Explique o EMDR em linguagem simples: uma terapia em que o paciente lembra de modo breve e controlado da memória, enquanto recebe uma estimulação alternada, para que o cérebro volte a guardá-la de modo menos perturbador. Diga que não exige descrever tudo e que tem eficácia comprovada.",
+    "Ensine uma ou duas técnicas de estabilização na consulta: respiração lenta, ancoragem (cinco coisas que vê) e abraço da borboleta. Entregue Acalmar o corpo.",
+    "Decida sobre o fármaco conforme as diretrizes: ISRS (sertralina, paroxetina) ou venlafaxina quando indicado, tratamento do sono e dos pesadelos, e evitar benzodiazepínicos. Explique que o fármaco e a psicoterapia podem ser combinados.",
+    "Encaminhe para terapeuta de EMDR treinado (ou outra terapia focada no trauma), combine o contato entre profissionais, com autorização do paciente, e defina os papéis: o psiquiatra cuida do fármaco e do risco, e o terapeuta cuida do processamento.",
+    "Durante o tratamento, acompanhe sintomas, sono e adesão, acolha piora transitória após as sessões, e reavalie o risco. Entregue Como apoiar quem vive com as marcas de um trauma aos familiares, com autorização."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você disse que, desde o acidente, tem pesadelos e evita pegar a estrada. Isso é muito comum depois de um evento assustador e tem tratamento."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu tenho medo de reviver tudo e passar mal."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É um medo compreensível. No EMDR, você não precisa contar tudo em detalhes, e o terapeuta prepara você antes. Você pode parar quando quiser."
+    },
+    {
+     "quem": "paciente",
+     "texto": "E o remédio?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Posso receitar um antidepressivo que ajuda nos sintomas, e evitamos calmantes que podem atrapalhar o tratamento. Vamos combinar o encaminhamento e acompanhar juntos."
+    }
+   ],
+   "cuidados": [
+    "O psiquiatra sem treinamento não deve reprocessar memórias traumáticas na consulta. Estabilize, informe e encaminhe.",
+    "Evite pedir detalhes do evento. Perguntas amplas podem ativar sintomas sem preparo.",
+    "Cuidado com benzodiazepínicos: podem atrapalhar o processamento e as diretrizes não os recomendam no TEPT.",
+    "Combine com o terapeuta de EMDR o contato em crise, as mudanças de fármaco e o plano de segurança.",
+    "Respeite a preferência do paciente: se preferir outra terapia focada no trauma (PE, CPT, TCC), ofereça e encaminhe."
+   ],
+   "versao_curta": "Em 3 minutos: “Algo assustador aconteceu? Ainda o incomoda? É uma reação conhecida e tem tratamento. Posso ensinar uma técnica para acalmar, e indico um terapeuta de EMDR”.",
+   "materiais": [
+    "familia-trauma"
+   ]
+  }
+ ],
+ "frases_chave": [
+  {
+   "momento": "Perguntando sobre trauma",
+   "frases": [
+    "Alguma coisa muito difícil ou assustadora aconteceu com você, que ainda o incomoda hoje?",
+    "Você não precisa contar detalhes agora. Basta me dizer o que mais pesa e como isso afeta o seu dia a dia.",
+    "Tem pesadelos, lembranças que voltam de repente ou situações que você evita?",
+    "Obrigado por confiar em mim. Falar disso não é fácil, e você fez bem em procurar ajuda.",
+    "Muitas pessoas reagem assim depois de eventos graves. É uma reação conhecida, e tem tratamento."
+   ]
+  },
+  {
+   "momento": "Explicando o EMDR",
+   "frases": [
+    "O EMDR é uma terapia em que você lembra brevemente da memória, enquanto acompanha um movimento ou um toque alternado, e o cérebro volta a guardar essa lembrança de modo menos doloroso.",
+    "Você não precisa contar tudo em detalhes. Você só nota o que vem, e eu acompanho.",
+    "Você está no controle. Se quiser parar, levante a mão, e nós paramos.",
+    "É como assistir a um filme pela janela de um trem: você vê, e o trem segue em frente.",
+    "Primeiro vamos preparar você com técnicas para se acalmar. Só depois trabalhamos a memória."
+   ]
+  },
+  {
+   "momento": "Estabilização e preparação",
+   "frases": [
+    "Pense em um lugar, real ou imaginado, em que você se sinta calmo e seguro. O que você vê, ouve e sente aí?",
+    "Onde, no corpo, você sente essa calma? Fique com essa sensação por alguns instantes.",
+    "Vamos respirar devagar: puxe o ar pelo nariz contando até 4, solte pela boca contando até 6.",
+    "Cruze os braços sobre o peito e toque alternadamente os ombros, bem devagar, como um abraço da borboleta.",
+    "Imagine um baú, com tampa e chave, onde você pode guardar o que ainda não vamos trabalhar."
+   ]
+  },
+  {
+   "momento": "Avaliação do alvo",
+   "frases": [
+    "Qual a imagem que representa a pior parte dessa lembrança?",
+    "Quando você vê essa imagem, que palavras combinam e dizem algo negativo sobre você hoje?",
+    "O que você gostaria de acreditar sobre si, agora, quando pensa nessa lembrança?",
+    "De 1 a 7, o quanto essas palavras positivas parecem verdadeiras para você agora?",
+    "De 0 a 10, quanto essa lembrança incomoda agora? E onde você sente isso no corpo?"
+   ]
+  },
+  {
+   "momento": "Durante o reprocessamento",
+   "frases": [
+    "Traga a imagem, as palavras e a sensação no corpo, e siga o meu dedo.",
+    "Respire fundo. O que você percebe agora?",
+    "Vá com isso.",
+    "Você está indo bem. Continue notando o que vem, sem tentar controlar.",
+    "Se quiser parar, levante a mão. Estou aqui."
+   ]
+  },
+  {
+   "momento": "Quando o processamento trava",
+   "frases": [
+    "Vamos mudar um pouco o movimento. O que você percebe agora?",
+    "Quando você volta à lembrança original, o que você percebe?",
+    "Se uma amiga sua tivesse passado por isso, quem seria o responsável pelo que aconteceu?",
+    "Hoje, aqui, você está seguro? O que mudou desde aquela época?",
+    "O que você poderia fazer hoje, que não pôde fazer naquele dia?"
+   ]
+  },
+  {
+   "momento": "Dissociação e hiperativação",
+   "frases": [
+    "Estou notando que você ficou longe. Vamos voltar juntos: abra os olhos e me diga três coisas que vê.",
+    "Sinta os pés no chão. Você está aqui, na sala, e hoje é [dia]. A lembrança ficou lá atrás.",
+    "Essa onda é intensa, e vai baixar. Você está seguro aqui.",
+    "Vamos fazer mais devagar, em pedaços menores. Você me avisa se for demais.",
+    "Vamos fechar com o lugar seguro e a respiração antes de continuar."
+   ]
+  },
+  {
+   "momento": "Fechamento e entre as sessões",
+   "frases": [
+    "Vamos guardar o que sobrou no baú e abrimos na próxima sessão.",
+    "Nos próximos dias, podem aparecer sonhos, lembranças e cansaço. Isso é esperado. Anote no registro e use a respiração.",
+    "Se você se sentir muito mal ou tiver pensamentos de se machucar, ligue para mim, para o CVV (188), para o SAMU (192) ou procure o CAPS ou a UPA.",
+    "Como está o seu corpo agora? Você consegue voltar para casa em segurança?",
+    "Parabéns pelo trabalho de hoje. Foi preciso muita coragem."
+   ]
+  }
+ ],
+ "na_consulta": {
+  "principio": "O psiquiatra que não faz EMDR pode ter um papel decisivo no tratamento do trauma: reconhecer o TEPT, medir sintomas, avaliar risco, explicar o que é o trauma e o que o EMDR faz, ensinar técnicas simples de estabilização, tratar sono e hiperativação e encaminhar. Em consultas de 15 a 30 minutos, não se reprocessa a memória traumática. Em tratamento dividido, o psiquiatra continua responsável pelo fármaco, pelo risco e pela coordenação com o terapeuta de EMDR.",
+  "roteiro": [
+   {
+    "tempo": "3 min",
+    "acao": "Acolher e perguntar sobre trauma sem pedir detalhes.",
+    "fala": "Alguma coisa muito difícil ou assustadora aconteceu com você, que ainda o incomoda hoje? Tem pesadelos ou lembranças que voltam de repente?"
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Rastrear TEPT, depressão, ansiedade, risco, uso de substâncias e dissociação.",
+    "fala": "Vou fazer algumas perguntas rápidas sobre como você tem se sentido. Você tem pensado em morte ou em se machucar? Usa álcool ou outras substâncias para dormir ou se acalmar?"
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Normalizar e explicar o trauma e o EMDR.",
+    "fala": "O cérebro fica em alerta depois de um evento assustador. É uma reação conhecida e tem tratamento. O EMDR é uma terapia que ajuda o cérebro a guardar a lembrança de modo menos doloroso."
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Ensinar uma técnica de estabilização e entregar material.",
+    "fala": "Vamos treinar uma respiração: pelo nariz contando até 4, pela boca até 6. Agora, o abraço da borboleta: cruze os braços e toque os ombros, devagar."
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Decidir sobre o fármaco, o sono e os pesadelos, e evitar benzodiazepínicos.",
+    "fala": "Posso receitar um antidepressivo que ajuda nos sintomas. Vamos evitar calmantes, que podem atrapalhar o tratamento. Como está o seu sono?"
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Encaminhar, combinar papéis e marcar o retorno.",
+    "fala": "Vou indicar um terapeuta de EMDR. Com a sua autorização, vou conversar com ele. Nos vemos em duas semanas para ver como você está."
+   }
+  ],
+  "limites": [
+   "Não reprocesse memórias traumáticas na consulta curta, sem treinamento. Estabilize, informe e encaminhe.",
+   "Evite perguntas detalhadas sobre o evento traumático, que podem ativar sintomas sem preparo.",
+   "Em risco de suicídio, psicose, mania, intoxicação e violência em curso, priorize a segurança e o manejo específico.",
+   "Evite benzodiazepínicos no TEPT, e discuta a retirada gradual quando já em uso.",
+   "Combine com o terapeuta de EMDR o contato em crise, as mudanças de fármaco e os papéis de cada profissional."
+  ]
+ },
+ "medidas": [
+  {
+   "nome": "PCL-5 (Lista de verificação de TEPT para o DSM-5)",
+   "escala_id": "pcl5",
+   "uso": "Rastreia e acompanha os sintomas de TEPT antes, durante e depois do EMDR. Aplique na avaliação inicial e a cada 4 semanas.",
+   "referencia": "Weathers FW, Litz BT, Keane TM, Palmieri PA, Marx BP, Schnurr PP. The PTSD Checklist for DSM-5 (PCL-5). Boston: National Center for PTSD; 2013."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Acompanha os sintomas depressivos, que costumam coexistir com o TEPT e podem mudar com o tratamento.",
+   "referencia": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med 2001;16(9):606-613."
+  },
+  {
+   "nome": "GAD-7",
+   "escala_id": "gad7",
+   "uso": "Acompanha a ansiedade e a hiperativação ao longo do tratamento.",
+   "referencia": "Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. Arch Intern Med 2006;166(10):1092-1097."
+  },
+  {
+   "nome": "C-SSRS (Escala Columbia de gravidade de ideação suicida)",
+   "escala_id": "cssrs",
+   "uso": "Avalia ideação e comportamento suicida. Use na avaliação inicial, antes do reprocessamento e após sessões intensas, quando houver desesperança ou piora.",
+   "referencia": "Posner K, Brown GK, Stanley B, et al. The Columbia-Suicide Severity Rating Scale: initial validity and internal consistency findings from three multisite studies with adolescents and adults. Am J Psychiatry 2011;168(12):1266-1277."
+  },
+  {
+   "nome": "WHODAS 2.0",
+   "escala_id": "whodas",
+   "uso": "Mede o funcionamento e a participação, e documenta a melhora após o tratamento do trauma.",
+   "referencia": "Organização Mundial da Saúde. Measuring health and disability: manual for WHO Disability Assessment Schedule (WHODAS 2.0). Genebra: OMS; 2010."
+  },
+  {
+   "nome": "DES-II (Escala de experiências dissociativas)",
+   "escala_id": null,
+   "uso": "Autorrelato de 28 itens que rastreia dissociação. Escores altos (por exemplo, acima de 30) pedem avaliação especializada e estabilização mais longa antes do reprocessamento.",
+   "referencia": "Carlson EB, Putnam FW. An update on the Dissociative Experiences Scale. Dissociation 1993;6(1):16-27.",
+   "onde_obter": "Instrumento publicado, com versões em vários idiomas, incluindo o português. Confirme a versão validada e as condições de uso."
+  },
+  {
+   "nome": "IES-R (Escala do impacto do evento, revisada)",
+   "escala_id": null,
+   "uso": "Autorrelato de 22 itens que mede intrusão, evitação e hiperativação ligadas a um evento específico. Útil para acompanhar a resposta a cada memória-alvo e em intervenções após eventos recentes.",
+   "referencia": "Weiss DS, Marmar CR. The Impact of Event Scale-Revised. In: Wilson JP, Keane TM, editors. Assessing psychological trauma and PTSD. Nova York: Guilford Press; 1997. p. 399-411.",
+   "onde_obter": "Instrumento publicado, com versão em português adaptada no Brasil (Caiuby e colaboradores, 2012). Confirme a versão e as condições de uso."
+  },
+  {
+   "nome": "CAPS-5 (Escala de TEPT administrada pelo clínico)",
+   "escala_id": null,
+   "uso": "Entrevista estruturada, padrão-ouro para diagnóstico e gravidade do TEPT segundo o DSM-5. Útil em serviços especializados e em pesquisa.",
+   "referencia": "Weathers FW, Bovin MJ, Lee DJ, et al. The Clinician-Administered PTSD Scale for DSM-5 (CAPS-5): development and initial psychometric evaluation in military veterans. Psychol Assess 2018;30(3):383-395.",
+   "onde_obter": "Instrumento disponibilizado pelo National Center for PTSD, mediante solicitação. Confirme a versão em português e as condições de uso."
+  }
+ ],
+ "dificuldades": {
+  "resistencias": [
+   {
+    "situacao": "O paciente tem medo de reviver o trauma e evita o tratamento",
+    "manejo": "Valide o medo, explique que o EMDR não exige narrar em detalhes, que há preparação e sinal de parada, e que o ritmo é do paciente. Comece com técnicas de estabilização e alvos de menor intensidade. Ofereça uma sessão de demonstração com tema neutro."
+   },
+   {
+    "situacao": "Não consegue identificar crenças positivas ou fica preso a crenças negativas",
+    "manejo": "Ofereça listas de crenças por temas (responsabilidade, segurança, escolhas) como exemplo, sem impor. Use a crença positiva possível (“eu estou aprendendo”, “eu fiz o que pude”), e aceite VOC mais baixo. Trate a crença persistente como um novo alvo."
+   },
+   {
+    "situacao": "Dissociação ou hiperativação durante o reprocessamento",
+    "manejo": "Pare, reconecte com o presente (olhos abertos, três coisas que vê, pés no chão), reduza a dosagem (séries curtas, olhos abertos) e retome em pedaços menores. Se frequente, volte à estabilização e avalie transtorno dissociativo e trauma complexo."
+   },
+   {
+    "situacao": "O SUD não cai (loop ou bloqueio)",
+    "manejo": "Mude o tipo, a velocidade e a direção da estimulação, volte ao alvo, pergunte pelo corpo e use um entrelaçamento cognitivo (responsabilidade, segurança ou escolhas). Se persistir, procure memória mais antiga ligada, avalie a estabilidade e faça fechamento seguro."
+   },
+   {
+    "situacao": "Piora dos sintomas após as sessões (pesadelos, irritabilidade, choro)",
+    "manejo": "Normalize como parte do processo, desde que transitória. Reforce o registro, o lugar seguro e a respiração, ajuste a dosagem e avalie o risco de suicídio. Se a piora for intensa ou prolongada, reduza o ritmo e reavalie o alvo e a preparação."
+   },
+   {
+    "situacao": "Uso de álcool, drogas ou benzodiazepínicos para lidar com o trauma",
+    "manejo": "Avalie o padrão de uso, ofereça intervenção breve e encaminhe para tratamento específico quando houver dependência. Discuta a retirada supervisionada de benzodiazepínicos e priorize a estabilização."
+   },
+   {
+    "situacao": "Trauma em curso (violência, ameaça)",
+    "manejo": "Priorize a segurança, a rede de proteção e o plano de segurança. Faça apenas estabilização e recursos, e adie o reprocessamento até a ameaça cessar."
+   },
+   {
+    "situacao": "Desconfiança do método (“movimentos dos olhos não fazem sentido”)",
+    "manejo": "Explique com honestidade: o EMDR é uma terapia com eficácia comprovada no TEPT, e a explicação mais aceita é a de que a atenção dual reduz a vividez e a carga emocional da lembrança. Ofereça alternativas, como PE ou TCC focada no trauma, se o paciente preferir."
+   }
+  ],
+  "erros": [
+   "Iniciar o reprocessamento sem avaliar a estabilidade, o risco, a dissociação e o uso de substâncias.",
+   "Pular ou encurtar a fase de preparação e de estabilização, sobretudo em trauma complexo.",
+   "Deixar o paciente sair da sessão em meio ao reprocessamento, sem fechamento e sem plano.",
+   "Interpretar, conduzir o conteúdo ou conversar longamente durante as séries, em vez de acompanhar o processamento.",
+   "Usar entrelaçamentos cognitivos em excesso ou como substituto do processamento do paciente.",
+   "Insistir em um alvo bloqueado sem reavaliar a estabilidade, os alvos anteriores e a segurança.",
+   "Reprocessar memórias com ameaça atual em curso (violência), sem segurança e rede.",
+   "Praticar o EMDR sem treinamento credenciado e sem supervisão, ou aplicar sem adaptar em transtornos dissociativos, psicose ou trauma complexo."
+  ]
+ },
+ "farmaco": {
+  "interacao": "No TEPT, o EMDR e a TCC focada no trauma são tratamentos de primeira linha, e os fármacos (ISRS e venlafaxina) são alternativa ou complemento (WHO 2013; NICE 2018; VA/DoD 2023). Em um ensaio com adultos, o EMDR foi superior à fluoxetina e ao placebo na redução dos sintomas, com manutenção dos ganhos aos 6 meses (van der Kolk 2007). Pontos práticos: (1) em TEPT, ofereça psicoterapia focada no trauma como primeira escolha, e use o fármaco quando a psicoterapia não está disponível, o paciente prefere ou há comorbidade importante (depressão, ansiedade, insônia); (2) evite benzodiazepínicos, que não são recomendados no TEPT e podem prejudicar o processamento emocional (VA/DoD 2023; Rothbaum 2014); (3) trate o sono e os pesadelos com higiene do sono, psicoterapia e, quando indicado, prazosina (evidência mista; Raskind 2018); (4) em pacientes com psicose, mantenha o antipsicótico e o EMDR só com estabilidade e treinamento; (5) combine com o terapeuta de EMDR as mudanças de fármaco durante o tratamento; (6) discuta a retirada gradual do fármaco depois de remissão sustentada.",
+  "combinacoes": [
+   {
+    "condicao": "TEPT",
+    "tipo": "sinergia",
+    "titulo": "EMDR e ISRS no TEPT",
+    "texto": "No TEPT, a psicoterapia focada no trauma (EMDR, TCC focada no trauma) é a primeira escolha, e o ISRS (sertralina, paroxetina) ou a venlafaxina são opção quando ela não está disponível, o paciente prefere o fármaco ou há depressão e ansiedade importantes (NICE 2018; VA/DoD 2023). Em um ensaio com adultos, o EMDR foi superior à fluoxetina e ao placebo na redução dos sintomas, e os ganhos se mantiveram aos 6 meses (van der Kolk 2007). Quando houver sintomas importantes, combine o ISRS e o EMDR, avalie a resposta a cada 4 a 6 semanas, e discuta a retirada do fármaco depois de remissão sustentada.",
+    "farmacos": [
+     "sertralina",
+     "paroxetina",
+     "venlafaxina"
+    ],
+    "classes": [
+     "antidepressivos"
+    ]
+   },
+   {
+    "condicao": "TEPT",
+    "tipo": "cuidado",
+    "titulo": "Benzodiazepínicos no TEPT e durante o EMDR",
+    "texto": "Os benzodiazepínicos não são recomendados no TEPT, não previnem a instalação do quadro e podem prejudicar o aprendizado emocional. Em um ensaio de exposição com realidade virtual, o alprazolam se associou a resultados piores do que o placebo (Rothbaum 2014), e as diretrizes recomendam evitar esses fármacos (WHO 2013; VA/DoD 2023). Se o paciente já usa benzodiazepínicos, discuta a retirada gradual e supervisionada antes ou durante o EMDR, explique o motivo e ofereça alternativas (psicoterapia, ISRS, técnicas de regulação).",
+    "farmacos": [
+     "alprazolam",
+     "clonazepam",
+     "lorazepam",
+     "diazepam"
+    ],
+    "classes": [
+     "ansioliticos"
+    ]
+   },
+   {
+    "condicao": "TEPT",
+    "tipo": "potencializacao",
+    "titulo": "Pesadelos do TEPT: prazosina",
+    "texto": "A prazosina é usada para pesadelos relacionados ao TEPT, com resultados mistos: ensaios iniciais foram positivos, e um ensaio maior em veteranos não mostrou superioridade sobre o placebo (Raskind 2018). A diretriz VA/DoD sugere considerá-la para pesadelos (VA/DoD 2023). Se usar, comece com dose baixa à noite, monitore a pressão arterial e a tontura, e reavalie o benefício. A psicoterapia de trauma, incluindo o EMDR, também reduz os pesadelos.",
+    "farmacos": [
+     "prazosina"
+    ],
+    "classes": [
+     "outros"
+    ]
+   },
+   {
+    "condicao": "Dependência de benzodiazepínicos",
+    "tipo": "retirada",
+    "titulo": "Retirada de benzodiazepínicos em pacientes com trauma",
+    "texto": "Em pacientes com TEPT que usam benzodiazepínicos há meses ou anos, planeje a redução gradual, em pequenas etapas (por exemplo, 5 a 10% da dose a cada 2 a 4 semanas, ajustadas à tolerância, com pausas quando necessário) e use o EMDR e as técnicas de regulação como apoio. Evite a retirada abrupta, que pode causar ansiedade de rebote, insônia e crises. Associe o ISRS quando houver indicação e combine o plano com o terapeuta de EMDR.",
+    "farmacos": [
+     "diazepam",
+     "clonazepam",
+     "alprazolam",
+     "lorazepam"
+    ],
+    "classes": [
+     "ansioliticos"
+    ]
+   },
+   {
+    "condicao": "Esquizofrenia",
+    "tipo": "cuidado",
+    "titulo": "EMDR em pessoas com psicose: manter o antipsicótico",
+    "texto": "Em pessoas com psicose e TEPT comórbido, o EMDR foi usado sem piora dos sintomas psicóticos em um ensaio (de Bont 2016). O tratamento exige estabilidade clínica, aliança, treinamento específico e coordenação com a equipe. Mantenha o antipsicótico, acompanhe sintomas positivos, sono e risco, e interrompa o reprocessamento se houver descompensação.",
+    "farmacos": [],
+    "classes": [
+     "antipsicoticos"
+    ]
+   }
+  ]
+ },
+ "formacao": {
+  "caminho": "A formação em EMDR é feita em cursos de treinamento básico, em duas partes, de cerca de 40 a 50 horas no total, com prática supervisionada e consultoria com terapeutas experientes, oferecidos por institutos com credenciamento de associações nacionais e internacionais de EMDR. Há treinamentos para crianças, para trauma complexo e dissociação, para protocolos de eventos recentes e para grupos. O treinamento é destinado a profissionais de saúde mental habilitados (psicólogos e psiquiatras, entre outros). Livros de referência (Shapiro 2018) ajudam a estudar, mas não substituem o treinamento.",
+  "supervisao": "A supervisão e a consultoria trabalham a seleção dos pacientes, a preparação, a avaliação do alvo, o manejo de dissociação e de bloqueios, os entrelaçamentos cognitivos, o fechamento e a fidelidade ao protocolo. Associações de EMDR oferecem consultoria e certificação após horas de prática supervisionada. Terapeutas sem prática supervisionada têm mais risco de reprocessar sem estabilização adequada.",
+  "regulamentacao": "No Brasil, a psicoterapia não tem lei específica de regulamentação, e o EMDR é praticado por profissionais com registro em seus conselhos (CFP e CFM). Confirme o registro profissional e pergunte se o terapeuta fez o treinamento credenciado, se tem supervisão e como lida com risco, dissociação e tratamento farmacológico.",
+  "onde_encontrar": "Clínicas particulares, serviços de psicologia de hospitais e universidades, projetos de extensão e de pesquisa, e associações de EMDR, que mantêm listas de terapeutas treinados. Ao encaminhar, pergunte se o terapeuta tem treinamento credenciado, se atende o público do paciente (adulto, criança, trauma complexo) e quais são os custos e a disponibilidade de horários.",
+  "sus": "O EMDR é raro no SUS e aparece em serviços universitários, projetos de extensão e em alguns serviços especializados em trauma e violência. Na rede pública, o psiquiatra e a equipe podem usar os elementos da estabilização, da psicoeducação sobre trauma, da avaliação do risco e do fármaco, e encaminhar para terapias focadas no trauma disponíveis (TCC, PE, EMDR). Em situações de violência, articule CRAS, CREAS, Ligue 180 e os serviços de atenção à violência sexual."
+ },
+ "materiais": [
+  {
+   "id": "entendendo-emdr",
+   "titulo": "Entendendo o EMDR",
+   "subtitulo": "Como funciona e o que esperar",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em técnicas do protocolo padrão de EMDR descritas por Shapiro (2018). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na primeira ou na segunda sessão, para ler em casa e conversar na sessão seguinte.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma e anote as dúvidas. Você não precisa contar o que aconteceu em detalhes, e pode parar a qualquer momento."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Como funciona",
+     "texto": "O **EMDR** é uma terapia para ajudar o cérebro a **guardar de modo menos doloroso** lembranças de eventos assustadores. Depois de um trauma, a memória pode ficar \"presa\", com o susto, as imagens e os pensamentos da época, e voltar em pesadelos, lembranças ou medo.\n\nNa terapia, você **lembra brevemente** da memória, enquanto **acompanha com os olhos** os dedos do terapeuta (ou sente toques ou sons alternados). Entre as séries, você apenas **nota o que vem à cabeça**. Não é preciso contar tudo, e **você está no controle**."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "As etapas",
+     "colunas": [
+      "Etapa",
+      "O que fazemos"
+     ],
+     "pesos": [
+      1.5,
+      4.5
+     ],
+     "linhas": [
+      [
+       "Conhecer",
+       "Entender a sua história e o que mais pesa, sem exigir detalhes."
+      ],
+      [
+       "Preparar",
+       "Aprender formas de se acalmar, como o lugar seguro e a respiração."
+      ],
+      [
+       "Trabalhar a memória",
+       "Lembrar de modo breve, acompanhar o movimento e notar o que surge."
+      ],
+      [
+       "Fechar e rever",
+       "Terminar cada sessão com calma e conferir como você ficou."
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que pode acontecer",
+     "estilo": "marcador",
+     "itens": [
+      "Emoções, lembranças e sensações no corpo durante a sessão, que mudam e passam.",
+      "Cansaço, sonhos ou lembranças nos dias seguintes. Isso é esperado e costuma diminuir.",
+      "Melhora gradual: a lembrança fica menos forte e perturbadora."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para conversarmos",
+     "itens": [
+      {
+       "rotulo": "O que me preocupa ou me deixa com dúvida",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que eu mais quero que mude",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lugar-seguro-recursos",
+   "titulo": "Meu lugar seguro e meus recursos",
+   "subtitulo": "Imagens e lembranças que me acalmam",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em técnicas do protocolo padrão de EMDR descritas por Shapiro (2018). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na fase de preparação, para preencher com o terapeuta e praticar todos os dias.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o terapeuta. Escolha um lugar, uma pessoa ou uma lembrança que traga calma e segurança. Se alguma imagem trouxer incômodo, escolha outra."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "Meu lugar seguro",
+     "itens": [
+      {
+       "rotulo": "Qual é o lugar (real ou imaginado)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que eu vejo, ouço e sinto no corpo aí (cheiros, sons, calor, brisa)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Onde no corpo eu sinto a calma",
+       "meia": true,
+       "linhas": 1
+      },
+      {
+       "rotulo": "Minha palavra ou gesto para lembrar do lugar",
+       "meia": true,
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Meus recursos",
+     "itens": [
+      {
+       "rotulo": "Pessoas, animais ou figuras que me protegem ou me fazem sentir apoiado (reais, de fé, imaginárias)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Qualidades minhas que me ajudam (coragem, calma, paciência, humor)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Momentos em que me senti forte ou capaz",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Como praticar",
+     "texto": "Todos os dias, por 2 a 5 minutos, **feche os olhos, imagine o lugar seguro e a pessoa ou a figura de apoio**, perceba o que sente no corpo e diga a sua palavra. Quanto mais você treinar, **mais rápido o corpo se acalma** quando precisar.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "acalmar-corpo",
+   "titulo": "Acalmar o corpo",
+   "subtitulo": "Respiração, ancoragem e abraço da borboleta",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em técnicas do protocolo padrão de EMDR descritas por Shapiro (2018). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na fase de preparação, para treinar na sessão e usar em casa.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Treine enquanto estiver calmo, para poder usar nos momentos difíceis. Se alguma técnica incomodar, pare e use outra."
+   ],
+   "blocos": [
+    {
+     "tipo": "passos",
+     "titulo": "As técnicas",
+     "itens": [
+      "**Respiração lenta:** puxe o ar pelo nariz contando até 4 e solte pela boca contando até 6. Repita por 1 minuto.",
+      "**Ancoragem nos sentidos:** diga 5 coisas que você vê, 4 que escuta e 3 que toca. Sinta os pés no chão.",
+      "**Abraço da borboleta:** cruze os braços sobre o peito, mãos nos ombros ou nas clavículas, e toque um lado e outro, devagar, enquanto respira e pensa no lugar seguro.",
+      "**Baú:** imagine um baú com tampa e chave. Guarde nele o que ainda não pode ser trabalhado e abra só na sessão."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu treino da semana (marque quando praticar)",
+     "colunas": [
+      "Dia",
+      "Respiração",
+      "Ancoragem",
+      "Borboleta",
+      "Lugar seguro"
+     ],
+     "pesos": [
+      1.4,
+      1.2,
+      1.2,
+      1.2,
+      1.2
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "baixa"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "O que mais me ajuda",
+     "itens": [
+      {
+       "rotulo": "",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "janela-tolerancia",
+   "titulo": "Minha janela de tolerância",
+   "subtitulo": "Reconhecer quando estou agitado, bem ou desligado",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em técnicas do protocolo padrão de EMDR descritas por Shapiro (2018). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na fase de preparação, para preencher com o terapeuta e consultar nos dias difíceis.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o terapeuta. Escreva como o corpo, os pensamentos e o comportamento mudam em cada zona e o que ajuda a voltar para o meio."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "A janela",
+     "texto": "Existe uma faixa em que conseguimos **sentir e pensar ao mesmo tempo**: é a **janela de tolerância**. Quando a emoção passa do limite, ficamos **agitados** (pânico, raiva). Quando cai demais, ficamos **desligados** (entorpecidos, longe). O objetivo é **voltar para a janela**."
+    },
+    {
+     "tipo": "colunas",
+     "titulo": "As três zonas",
+     "colunas": [
+      {
+       "titulo": "Acima: agitado",
+       "dica": "Coração acelerado, raiva, pânico"
+      },
+      {
+       "titulo": "No meio: na janela",
+       "dica": "Sinto e consigo pensar"
+      },
+      {
+       "titulo": "Abaixo: desligado",
+       "dica": "Vazio, sono, longe, 'branco'"
+      }
+     ],
+     "linhas_vazias": 5
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para voltar à janela",
+     "itens": [
+      {
+       "rotulo": "Quando estou agitado, o que me ajuda",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quando estou desligado, o que me ajuda",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lista-memorias",
+   "titulo": "Lista de memórias para trabalhar",
+   "subtitulo": "Títulos curtos, sem detalhes",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em técnicas do protocolo padrão de EMDR descritas por Shapiro (2018). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Nas primeiras sessões, para preencher com calma e levar à sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva só um **título curto** para cada lembrança que pesa (como o nome de um filme). **Não é preciso descrever o que aconteceu.** Pare se ficar difícil."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Título curto da lembrança",
+      "Idade ou época",
+      "Incômodo hoje (0 a 10)",
+      "Palavras negativas sobre mim, se souber"
+     ],
+     "pesos": [
+      2.8,
+      1.3,
+      1.3,
+      2.4
+     ],
+     "linhas": [
+      [
+       "Exemplo: a noite do assalto",
+       "2019",
+       "8",
+       "Eu não estou seguro"
+      ]
+     ],
+     "linhas_vazias": 9,
+     "altura": "normal"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Lembre-se",
+     "texto": "Você pode **parar a qualquer momento**. Se a lista trouxer emoções fortes, use o lugar seguro, a respiração e fale com o seu terapeuta. **Incômodo:** 0 é nenhum e 10 é o pior possível.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "gatilhos-presente",
+   "titulo": "Meus gatilhos de hoje",
+   "subtitulo": "Situações que ainda me assustam ou me incomodam",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em técnicas do protocolo padrão de EMDR descritas por Shapiro (2018). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Depois de trabalhar as memórias do passado, para preencher com calma e levar à sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Anote as situações, pessoas, lugares, sons, cheiros ou datas que ainda provocam medo, raiva ou vontade de fugir."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Situação, pessoa, lugar ou data",
+      "O que eu sinto",
+      "Incômodo (0 a 10)",
+      "O que faço (evito, enfrento, saio)",
+      "O que eu gostaria de fazer"
+     ],
+     "pesos": [
+      2.4,
+      1.7,
+      1.1,
+      1.9,
+      2
+     ],
+     "linhas": [
+      [
+       "Exemplo: andar na rua à noite",
+       "Medo e coração acelerado",
+       "6",
+       "Evito sair depois das 18h",
+       "Caminhar com a minha esposa"
+      ]
+     ],
+     "linhas_vazias": 7,
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para pensar",
+     "itens": [
+      {
+       "rotulo": "Qual desses gatilhos mais atrapalha a minha vida",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "modelo-futuro",
+   "titulo": "Modelo de futuro",
+   "subtitulo": "Imaginar-me lidando bem com uma situação difícil",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em técnicas do protocolo padrão de EMDR descritas por Shapiro (2018). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Nas últimas sessões, para preencher com o terapeuta e ensaiar em casa.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha uma situação futura que ainda dá medo ou ansiedade. Imagine-se lidando com ela do jeito que você gostaria, com calma e segurança."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "A situação",
+     "itens": [
+      {
+       "rotulo": "Qual a situação que quero enfrentar (onde, quando, com quem)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Como eu gostaria de me sentir e de agir",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Minha frase positiva (por exemplo: eu consigo lidar com isso)",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "O meu plano",
+     "itens": [
+      {
+       "rotulo": "O que vou usar para me acalmar (lugar seguro, respiração, pessoas)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Primeiro passo, e quando vou dar",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Como foi (preencher depois)",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Dica",
+     "texto": "Antes de enfrentar a situação, **imagine a cena com calma e com a sua frase positiva**, por alguns minutos. Dê passos pequenos, e **comemore cada avanço**.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "registro-entre-sessoes",
+   "titulo": "Registro entre as sessões",
+   "subtitulo": "Anotar o que surge nos dias seguintes",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em técnicas do protocolo padrão de EMDR descritas por Shapiro (2018). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Durante o tratamento, para preencher entre as sessões e levar à consulta.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Anote em poucas palavras o que surgir (sonhos, lembranças, emoções, sensações). Não escreva detalhes do trauma. Use as técnicas de acalmar e anote se funcionaram."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Dia",
+      "O que surgiu (sonho, lembrança, emoção, sensação)",
+      "Incômodo (0 a 10)",
+      "O que fiz para me acalmar",
+      "Funcionou? (sim, pouco, não)"
+     ],
+     "pesos": [
+      0.9,
+      2.8,
+      1.1,
+      2.1,
+      1.2
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para a próxima sessão",
+     "itens": [
+      {
+       "rotulo": "O que quero contar ao terapeuta",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que me ajudou nesta semana",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "depois-da-sessao",
+   "titulo": "Depois da sessão de EMDR",
+   "subtitulo": "O que esperar e como se cuidar",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em técnicas do protocolo padrão de EMDR descritas por Shapiro (2018). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Ao fim de cada sessão de reprocessamento, para levar para casa.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia hoje e guarde. O processamento pode continuar nos dias seguintes. Cuide de você com calma e use as técnicas de acalmar."
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "O que pode acontecer",
+     "estilo": "marcador",
+     "itens": [
+      "Cansaço, sono mais pesado ou mais leve que o normal.",
+      "Sonhos mais vívidos, lembranças ou emoções que aparecem de repente.",
+      "Sensação de estar sensível, irritado, triste ou, ao contrário, aliviado.",
+      "Tudo isso é comum, costuma diminuir em poucos dias e mostra que o cérebro está processando."
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que ajuda",
+     "estilo": "marcador",
+     "itens": [
+      "Descansar, comer bem, beber água e manter a rotina.",
+      "Usar o lugar seguro, a respiração e o abraço da borboleta.",
+      "Anotar o que surgir no Registro entre as sessões, sem detalhes do trauma.",
+      "Conversar com uma pessoa de confiança, sem precisar contar tudo.",
+      "Evitar álcool e outras drogas, que atrapalham o processo."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Meu plano para hoje à noite e amanhã",
+     "itens": [
+      {
+       "rotulo": "Com quem vou estar e o que vou fazer para me acalmar",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Procure ajuda se",
+     "texto": "Você tiver **pensamentos de se machucar ou de morrer**, se sentir **muito mal por muitas horas** ou perder a noção do tempo e do lugar. Ligue para o seu terapeuta, para o **CVV, 188** (24 horas), para o **SAMU, 192**, ou vá ao **CAPS** ou à **UPA** mais próxima.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "familia-trauma",
+   "titulo": "Como apoiar quem vive com as marcas de um trauma",
+   "subtitulo": "Orientações para familiares e pessoas próximas",
+   "modelo": "folha",
+   "publico": "familia",
+   "origem": "adaptacao",
+   "creditos": "Baseado em técnicas do protocolo padrão de EMDR descritas por Shapiro (2018). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Para familiares, no início do tratamento, com a autorização do paciente.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma. Você não precisa resolver tudo. Estar presente, com paciência e respeito, já ajuda muito."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é bom saber",
+     "texto": "Depois de um evento muito assustador, o corpo e a mente podem ficar em **alerta o tempo todo**. A pessoa pode ter pesadelos, sustos, irritação, afastar-se de lugares e conversas, ou parecer distante. Isso **não é contra você**. É uma reação conhecida, e **tem tratamento**."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "O que ajuda e o que evitar",
+     "colunas": [
+      "Ajuda",
+      "Evite"
+     ],
+     "pesos": [
+      3,
+      3
+     ],
+     "linhas": [
+      [
+       "Escutar com calma, sem pressionar a contar detalhes.",
+       "Insistir para falar do que aconteceu ou dizer “já passou, esqueça”."
+      ],
+      [
+       "Oferecer previsibilidade: avisar antes de tocar, de mudar planos ou de surpresas.",
+       "Fazer surpresas, barulhos fortes ou tocar de repente."
+      ],
+      [
+       "Respeitar o ritmo e as evitações, e ajudar a dar passos pequenos.",
+       "Forçar a pessoa a enfrentar o que a assusta."
+      ],
+      [
+       "Apoiar o tratamento: consultas, remédios, terapia.",
+       "Criticar o tratamento ou dizer que o remédio vicia."
+      ],
+      [
+       "Cuidar de você também: descanso, apoio, ajuda.",
+       "Se sobrecarregar e esconder o que está sentindo."
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Sinais de risco: procure ajuda na hora",
+     "texto": "Fala em morte, em se matar ou em ser um peso; despede-se; fica muito agitada ou sem dormir; usa mais álcool ou drogas; muda de comportamento de repente. **Não deixe a pessoa sozinha.** Ligue para o **CVV, 188**, o **SAMU, 192**, ou vá ao **CAPS** ou à **UPA**. Em violência atual, **Ligue 180** ou **190**.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "des2-indicacao",
+   "titulo": "DES-II",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Dissociative Experiences Scale II (DES-II)",
+   "referencia": "Carlson EB, Putnam FW. An update on the Dissociative Experiences Scale. Dissociation 1993;6(1):16-27.",
+   "onde_obter": "Instrumento publicado, com versões em vários idiomas, incluindo o português. Confirme a versão validada e as condições de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Rastreia dissociação e orienta o ritmo da estabilização antes do reprocessamento."
+  },
+  {
+   "id": "iesr-indicacao",
+   "titulo": "IES-R",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Escala do impacto do evento, revisada (IES-R)",
+   "referencia": "Weiss DS, Marmar CR. The Impact of Event Scale-Revised. In: Wilson JP, Keane TM, editors. Assessing psychological trauma and PTSD. Nova York: Guilford Press; 1997. p. 399-411.",
+   "onde_obter": "Instrumento publicado, com versão em português adaptada no Brasil (Caiuby e colaboradores, 2012). Confirme a versão e as condições de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Mede intrusão, evitação e hiperativação ligadas a um evento e acompanha a resposta ao tratamento."
+  },
+  {
+   "id": "caps5-indicacao",
+   "titulo": "CAPS-5",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Clinician-Administered PTSD Scale for DSM-5 (CAPS-5)",
+   "referencia": "Weathers FW, Bovin MJ, Lee DJ, et al. The Clinician-Administered PTSD Scale for DSM-5 (CAPS-5): development and initial psychometric evaluation in military veterans. Psychol Assess 2018;30(3):383-395.",
+   "onde_obter": "Instrumento disponibilizado pelo National Center for PTSD, mediante solicitação. Confirme a versão em português e as condições de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Entrevista estruturada para diagnóstico e gravidade do TEPT em serviços especializados."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "shapiro1989",
+   "ref": "Shapiro F. Eye movement desensitization: a new treatment for post-traumatic stress disorder. J Behav Ther Exp Psychiatry 1989;20(3):211-217.",
+   "tipo": "artigo",
+   "ano": 1989
+  },
+  {
+   "id": "shapiro2018",
+   "ref": "Shapiro F. Eye movement desensitization and reprocessing (EMDR) therapy: basic principles, protocols, and procedures. 3ª ed. Nova York: Guilford Press; 2018.",
+   "tipo": "manual",
+   "ano": 2018
+  },
+  {
+   "id": "vandenhout2012",
+   "ref": "van den Hout MA, Engelhard IM. How does EMDR work? J Exp Psychopathol 2012;3(5):724-738.",
+   "tipo": "revisao",
+   "ano": 2012
+  },
+  {
+   "id": "lee2013",
+   "ref": "Lee CW, Cuijpers P. A meta-analysis of the contribution of eye movements in processing emotional memories. J Behav Ther Exp Psychiatry 2013;44(2):231-239.",
+   "tipo": "metanalise",
+   "ano": 2013
+  },
+  {
+   "id": "bisson2013",
+   "ref": "Bisson JI, Roberts NP, Andrew M, Cooper R, Lewis C. Psychological therapies for chronic post-traumatic stress disorder (PTSD) in adults. Cochrane Database Syst Rev 2013;(12):CD003388.",
+   "tipo": "revisao",
+   "ano": 2013
+  },
+  {
+   "id": "lewis2020",
+   "ref": "Lewis C, Roberts NP, Andrew M, Starling E, Bisson JI. Psychological therapies for post-traumatic stress disorder in adults: systematic review and meta-analysis. Eur J Psychotraumatol 2020;11(1):1729633.",
+   "tipo": "metanalise",
+   "ano": 2020
+  },
+  {
+   "id": "cuijpers2020",
+   "ref": "Cuijpers P, Veen SCV, Sijbrandij M, Yoder W, Cristea IA. Eye movement desensitization and reprocessing for mental health problems: a systematic review and meta-analysis. Cogn Behav Ther 2020;49(3):165-180.",
+   "tipo": "metanalise",
+   "ano": 2020
+  },
+  {
+   "id": "rodenburg2009",
+   "ref": "Rodenburg R, Benjamin A, de Roos C, Meijer AM, Stams GJ. Efficacy of EMDR in children: a meta-analysis. Clin Psychol Rev 2009;29(7):599-606.",
+   "tipo": "metanalise",
+   "ano": 2009
+  },
+  {
+   "id": "vanderkolk2007",
+   "ref": "van der Kolk BA, Spinazzola J, Blaustein ME, et al. A randomized clinical trial of eye movement desensitization and reprocessing (EMDR), fluoxetine, and pill placebo in the treatment of posttraumatic stress disorder: treatment effects and long-term maintenance. J Clin Psychiatry 2007;68(1):37-46.",
+   "tipo": "ensaio",
+   "ano": 2007
+  },
+  {
+   "id": "debont2016",
+   "ref": "de Bont PAJM, van den Berg DPG, van der Vleugel BM, et al. Prolonged exposure and EMDR for PTSD v. a no-treatment control in patients with psychosis: a randomized clinical trial. Psychol Med 2016;46(11):2411-2421.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "who2013",
+   "ref": "Organização Mundial da Saúde. Guidelines for the management of conditions specifically related to stress. Genebra: OMS; 2013.",
+   "tipo": "diretriz",
+   "ano": 2013
+  },
+  {
+   "id": "nice2018",
+   "ref": "National Institute for Health and Care Excellence. Post-traumatic stress disorder. NICE guideline NG116. Londres: NICE; 2018.",
+   "tipo": "diretriz",
+   "ano": 2018
+  },
+  {
+   "id": "forbes2020",
+   "ref": "Forbes D, Bisson JI, Monson CM, Berliner L, editors. Effective treatments for PTSD: practice guidelines from the International Society for Traumatic Stress Studies. 3ª ed. Nova York: Guilford Press; 2020.",
+   "tipo": "diretriz",
+   "ano": 2020
+  },
+  {
+   "id": "vadod2023",
+   "ref": "Department of Veterans Affairs, Department of Defense. VA/DoD clinical practice guideline for the management of posttraumatic stress disorder and acute stress disorder. Washington: VA/DoD; 2023.",
+   "tipo": "diretriz",
+   "ano": 2023
+  },
+  {
+   "id": "rothbaum2014",
+   "ref": "Rothbaum BO, Price M, Jovanovic T, et al. A randomized, double-blind evaluation of D-cycloserine or alprazolam combined with virtual reality exposure therapy for posttraumatic stress disorder in Iraq and Afghanistan War veterans. Am J Psychiatry 2014;171(6):640-648.",
+   "tipo": "ensaio",
+   "ano": 2014
+  },
+  {
+   "id": "raskind2018",
+   "ref": "Raskind MA, Peskind ER, Chow B, et al. Trial of prazosin for post-traumatic stress disorder in military veterans. N Engl J Med 2018;378(6):507-517.",
+   "tipo": "ensaio",
+   "ano": 2018
+  },
+  {
+   "id": "weathers2013",
+   "ref": "Weathers FW, Litz BT, Keane TM, Palmieri PA, Marx BP, Schnurr PP. The PTSD Checklist for DSM-5 (PCL-5). Boston: National Center for PTSD; 2013.",
+   "tipo": "artigo",
+   "ano": 2013
+  },
+  {
+   "id": "lima2016",
+   "ref": "Lima EP, Vasconcelos AG, Berger W, et al. Cross-cultural adaptation of the Posttraumatic Stress Disorder Checklist 5 (PCL-5) and Life Events Checklist 5 (LEC-5) for the Brazilian context. Trends Psychiatry Psychother 2016;38(4):207-215.",
+   "tipo": "artigo",
+   "ano": 2016
+  },
+  {
+   "id": "carlson1993",
+   "ref": "Carlson EB, Putnam FW. An update on the Dissociative Experiences Scale. Dissociation 1993;6(1):16-27.",
+   "tipo": "artigo",
+   "ano": 1993
+  },
+  {
+   "id": "weiss1997",
+   "ref": "Weiss DS, Marmar CR. The Impact of Event Scale-Revised. In: Wilson JP, Keane TM, editors. Assessing psychological trauma and PTSD. Nova York: Guilford Press; 1997. p. 399-411.",
+   "tipo": "livro",
+   "ano": 1997
+  },
+  {
+   "id": "caiuby2012",
+   "ref": "Caiuby AVS, Lacerda SS, Quintana MI, Torii TS, Andreoli SB. Adaptação transcultural da versão brasileira da Escala do Impacto do Evento-Revisada (IES-R). Cad Saude Publica 2012;28(3):597-603.",
+   "tipo": "artigo",
+   "ano": 2012
+  },
+  {
+   "id": "weathers2018",
+   "ref": "Weathers FW, Bovin MJ, Lee DJ, et al. The Clinician-Administered PTSD Scale for DSM-5 (CAPS-5): development and initial psychometric evaluation in military veterans. Psychol Assess 2018;30(3):383-395.",
+   "tipo": "artigo",
+   "ano": 2018
+  },
+  {
+   "id": "kroenke2001",
+   "ref": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med 2001;16(9):606-613.",
+   "tipo": "artigo",
+   "ano": 2001
+  },
+  {
+   "id": "spitzer2006",
+   "ref": "Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. Arch Intern Med 2006;166(10):1092-1097.",
+   "tipo": "artigo",
+   "ano": 2006
+  },
+  {
+   "id": "posner2011",
+   "ref": "Posner K, Brown GK, Stanley B, et al. The Columbia-Suicide Severity Rating Scale: initial validity and internal consistency findings from three multisite studies with adolescents and adults. Am J Psychiatry 2011;168(12):1266-1277.",
+   "tipo": "artigo",
+   "ano": 2011
+  }
+ ]
+}

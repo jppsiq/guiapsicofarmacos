@@ -1,0 +1,207 @@
+{
+ "sobre": "**Psiquiatria intervencionista:** as fichas de intervenções foram redigidas a partir de diretrizes e consensos (CANMAT 2016 e 2023, WFSBP, APA, RANZCP, NICE, consensos internacionais de segurança e de eficácia da estimulação magnética e elétrica transcraniana, posicionamento da SBNC de 2026), revisões Cochrane e metanálises citadas em cada ficha, bulas do bulário eletrônico da Anvisa, resoluções e pareceres do CFM (Resoluções 1.986/2012, 2.057/2013 e 2.165/2017; Parecer 20/2024) e a Lei 10.216/2001. A classificação “situação no Brasil” reflete registro, norma profissional e disponibilidade real em outubro de 2026. As figuras são originais; esquemas não anatômicos são ilustrativos e sem escala.",
+ "grupos": [
+  {
+   "id": "convulsoterapia",
+   "nome": "Convulsoterapia",
+   "curto": "Convulsoterapia",
+   "resumo": "Indução de crise generalizada sob anestesia: o tratamento mais eficaz dos episódios graves de humor, da catatonia e de quadros com risco de vida."
+  },
+  {
+   "id": "magnetica",
+   "nome": "Estimulação magnética transcraniana",
+   "curto": "EMT",
+   "resumo": "Pulsos magnéticos que induzem corrente elétrica focal no córtex, sem anestesia e sem crise. Uma ficha de fundamentos reúne limiar motor, localização do alvo e segurança, comuns a todos os protocolos."
+  },
+  {
+   "id": "eletrica",
+   "nome": "Estimulação elétrica não invasiva",
+   "curto": "Elétrica não invasiva",
+   "resumo": "Correntes de baixa intensidade aplicadas no couro cabeludo ou em nervos cranianos: modulam a excitabilidade sem disparar potenciais de ação diretamente."
+  },
+  {
+   "id": "invasiva",
+   "nome": "Neuromodulação invasiva e neurocirurgia psiquiátrica",
+   "curto": "Invasiva",
+   "resumo": "Implantes e lesões estereotáxicas para casos graves e refratários, com marco legal próprio no Brasil."
+  },
+  {
+   "id": "glutamatergica",
+   "nome": "Terapias glutamatérgicas",
+   "curto": "Cetamina e escetamina",
+   "resumo": "Antagonistas do receptor NMDA de ação antidepressiva rápida, aplicados em ambiente monitorado."
+  },
+  {
+   "id": "psicodelicos",
+   "nome": "Psicodélicos e abordagens em pesquisa",
+   "curto": "Psicodélicos e pesquisa",
+   "resumo": "Terapias assistidas por psicodélicos e outros procedimentos em investigação. No Brasil, só em pesquisa aprovada."
+  },
+  {
+   "id": "cronoterapia",
+   "nome": "Cronoterapia e luz",
+   "curto": "Cronoterapia",
+   "resumo": "Intervenções sobre o ritmo circadiano e o sono: baratas, rápidas e subutilizadas."
+  },
+  {
+   "id": "autorregulacao",
+   "nome": "Autorregulação",
+   "curto": "Neurofeedback",
+   "resumo": "Treino de autorregulação de sinais fisiológicos ou cerebrais com retorno em tempo real."
+  }
+ ],
+ "situacoes": {
+  "E": {
+   "nome": "Estabelecido e disponível no Brasil",
+   "curto": "Estabelecido",
+   "descricao": "Eficácia demonstrada, equipamento ou medicamento regular na Anvisa e oferta assistencial no país."
+  },
+  "R": {
+   "nome": "Estabelecido, de acesso restrito",
+   "curto": "Acesso restrito",
+   "descricao": "Eficácia demonstrada para ao menos uma indicação, mas com barreira de norma, de registro, de custo ou de número de centros."
+  },
+  "X": {
+   "nome": "Emergente ou experimental",
+   "curto": "Experimental",
+   "descricao": "Evidência preliminar ou em consolidação; no Brasil, deve ocorrer em pesquisa aprovada ou como uso de exceção, com consentimento específico."
+  }
+ },
+ "filtros_transtorno": [
+  {
+   "id": "depressao",
+   "nome": "Depressão",
+   "condicoes": [
+    "Depressão",
+    "Depressão resistente",
+    "Depressão psicótica",
+    "Depressão pós-parto",
+    "Depressão sazonal"
+   ]
+  },
+  {
+   "id": "bipolar",
+   "nome": "Transtorno bipolar",
+   "condicoes": [
+    "Depressão bipolar",
+    "Mania",
+    "Manutenção bipolar"
+   ]
+  },
+  {
+   "id": "suicidio",
+   "nome": "Risco de suicídio",
+   "condicoes": [
+    "Suicídio"
+   ]
+  },
+  {
+   "id": "catatonia",
+   "nome": "Catatonia e SNM",
+   "condicoes": [
+    "Catatonia",
+    "SNM"
+   ]
+  },
+  {
+   "id": "psicose",
+   "nome": "Esquizofrenia",
+   "condicoes": [
+    "Esquizofrenia",
+    "Esquizofrenia resistente",
+    "Sintomas negativos",
+    "Transtorno esquizoafetivo"
+   ]
+  },
+  {
+   "id": "toc",
+   "nome": "TOC e tiques",
+   "condicoes": [
+    "TOC",
+    "Tiques e Tourette"
+   ]
+  },
+  {
+   "id": "ansiedade",
+   "nome": "TEPT e ansiedade",
+   "condicoes": [
+    "TEPT",
+    "TAG",
+    "Transtornos de ansiedade",
+    "Fobia social",
+    "Transtorno de pânico"
+   ]
+  },
+  {
+   "id": "dependencia",
+   "nome": "Dependência",
+   "condicoes": [
+    "Tabagismo",
+    "Alcoolismo",
+    "Cocaína e estimulantes",
+    "Dependência de opioides"
+   ]
+  },
+  {
+   "id": "dor",
+   "nome": "Dor",
+   "condicoes": [
+    "Dor crônica",
+    "Dor neuropática",
+    "Fibromialgia",
+    "Cefaleia e enxaqueca"
+   ]
+  },
+  {
+   "id": "tdah",
+   "nome": "TDAH",
+   "condicoes": [
+    "TDAH"
+   ]
+  },
+  {
+   "id": "sono",
+   "nome": "Sono e ritmo",
+   "condicoes": [
+    "Insônia",
+    "Atraso de fase do sono"
+   ]
+  },
+  {
+   "id": "neuro",
+   "nome": "Neurológicas",
+   "condicoes": [
+    "Demência de Alzheimer",
+    "Epilepsia",
+    "Doença de Parkinson"
+   ]
+  }
+ ],
+ "ordem": [
+  "ect",
+  "mst",
+  "emt-fundamentos",
+  "emtr-depressao",
+  "theta-burst",
+  "emt-acelerada",
+  "emt-profunda",
+  "emt-toc",
+  "emt-outras",
+  "tdcs",
+  "nervos-cranianos",
+  "tacs-ces",
+  "vns",
+  "dbs",
+  "neurocirurgia-ablativa",
+  "cetamina",
+  "escetamina-intranasal",
+  "psilocibina",
+  "mdma",
+  "lsd-ayahuasca-ibogaina",
+  "oxido-nitroso",
+  "bloqueio-ganglio-estrelado",
+  "fototerapia",
+  "privacao-sono",
+  "neurofeedback"
+ ]
+}

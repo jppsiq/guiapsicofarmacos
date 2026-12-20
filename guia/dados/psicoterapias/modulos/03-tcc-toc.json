@@ -1,0 +1,1945 @@
+{
+ "id": "tcc-toc",
+ "nome": "TCC para TOC: exposição e prevenção de resposta (EPR)",
+ "siglas": [
+  "EPR",
+  "ERP",
+  "EX/RP",
+  "TCC-TOC"
+ ],
+ "sinonimos": [
+  "exposição e prevenção de resposta",
+  "exposição e prevenção de rituais",
+  "TCC para transtorno obsessivo-compulsivo",
+  "terapia de exposição para TOC",
+  "exposição com prevenção de ritual",
+  "tratamento psicológico do TOC"
+ ],
+ "familia": "cognitivo-comportamental",
+ "resumo": {
+  "o_que_e": "Tratamento psicológico padrão-ouro do transtorno obsessivo-compulsivo. O paciente se expõe de forma planejada e gradual aos gatilhos que despertam obsessões (sujeira, dúvida, simetria, pensamentos proibidos) e, ao mesmo tempo, abstém-se de fazer os rituais, evitações e comportamentos de segurança que aliviavam o desconforto. Com a repetição, aprende que a ansiedade cai sem o ritual e que as consequências temidas não ocorrem ou são suportáveis.",
+  "para_quem": "Adultos, adolescentes e crianças com TOC, em qualquer gravidade, e pessoas com transtornos relacionados que usam a mesma lógica (dismórfico corporal, tricotilomania, escoriação, transtorno de ansiedade de doença). Funciona isolada em casos leves a moderados e junto com ISRS em casos moderados a graves.",
+  "como_se_aplica": "13 a 20 sessões de 60 a 120 minutos, semanais ou intensivas. Primeiro vêm a avaliação (Y-BOCS e lista de sintomas), a psicoeducação e a hierarquia de exposição. Depois, a cada sessão, o paciente enfrenta uma situação da hierarquia na presença do terapeuta e repete o exercício em casa todos os dias, sem ritual. Familiares aprendem a deixar de participar dos rituais.",
+  "o_que_entregar": "Explicação do ciclo do TOC, inventário de sintomas, registro de rituais, hierarquia de exposição, registro das exposições, plano de prevenção de resposta, roteiro de exposição imaginária, folha para testar a responsabilidade, guia para a família e plano de prevenção de recaída."
+ },
+ "comparador": {
+  "foco": "Comportamental (exposição e prevenção de resposta) com componente cognitivo sobre avaliações de ameaça, responsabilidade e incerteza",
+  "n_sessoes": "13 a 20 (formato intensivo: diário por 2 a 3 semanas)",
+  "duracao_sessao": "60 a 120 minutos (sessões de exposição são mais longas)",
+  "frequencia": "Semanal ou 2 vezes por semana no início; intensiva em casos graves; reforços mensais",
+  "formatos": [
+   "individual",
+   "grupo",
+   "familia",
+   "digital"
+  ],
+  "tarefa_de_casa": true,
+  "treino_exigido": "Formação em TCC com treino específico em EPR e supervisão de casos de TOC. Exige coragem do terapeuta para conduzir exposição; evitar “terapia de apoio” disfarçada",
+  "sus": "raro",
+  "melhor_para": [
+   "TOC em qualquer idade, com ou sem insight, como tratamento de primeira linha isolado ou com ISRS",
+   "Pacientes que não responderam ao ISRS ou que respondem parcialmente (EPR potencializa e supera a adição de antipsicótico)",
+   "Transtorno dismórfico corporal, tricotilomania e escoriação (adaptações do mesmo princípio)"
+  ],
+  "limites": [
+   "Exige adesão a tarefas diárias desconfortáveis; abandono precoce é a dificuldade mais comum",
+   "Depressão grave com ideação suicida, mania e psicose florida precisam ser estabilizadas antes",
+   "Terapias de apoio, relaxamento e reestruturação cognitiva isolada têm eficácia bem menor e podem reforçar rituais mentais"
+  ]
+ },
+ "visao_geral": {
+  "origem": "A exposição com prevenção de resposta foi desenvolvida por Victor Meyer nos anos 1960, em Londres, e consolidada por Edna Foa, Michael Kozak e colaboradores nos Estados Unidos, nos anos 1980 e 1990. A partir do modelo de condicionamento de Mowrer para a ansiedade e a esquiva, a técnica mostrou que pacientes graves, até então considerados intratáveis, melhoravam quando eram impedidos de fazer o ritual. Nos anos 1990 e 2000, o modelo cognitivo (Salkovskis, Rachman, Obsessive Compulsive Cognitions Working Group) acrescentou o papel das avaliações de ameaça e responsabilidade. Diretrizes do NICE (2005), da Associação Americana de Psiquiatria e a diretriz canadense de 2014 recomendam EPR como tratamento de primeira linha. No Brasil, grupos de Porto Alegre (Cordioli, com o primeiro ensaio brasileiro de TCC em grupo para TOC) e de São Paulo (Miguel, Shavitt e o PROTOC do HC-FMUSP) formaram a base clínica e de pesquisa do tratamento.",
+  "modelo": "Pensamentos intrusivos ocorrem em quase todas as pessoas (dúvidas, imagens de contaminação, impulsos agressivos). No TOC, o paciente os interpreta como significativos, perigosos ou moralmente graves (“pensar é quase fazer”, “se eu duvidar, sou responsável pelo desastre”) e isso gera ansiedade ou desconforto intenso. O ritual (lavar, checar, contar, repetir, rezar, tranquilizar-se) reduz o desconforto a curto prazo, e essa redução funciona como reforço negativo: o paciente aprende que o ritual é necessário. A evitação e os comportamentos de segurança têm o mesmo efeito. O resultado é um ciclo que se retroalimenta e impede o paciente de descobrir que a ansiedade cairia sozinha e que a catástrofe temida não aconteceria. A EPR rompe o ciclo por duas vias complementares: habituação e, segundo o modelo de aprendizagem inibitória (Craske), formação de uma memória nova (“a ansiedade sobe e passa, e eu suporto”), que compete com a memória do medo. Familiares costumam participar dos rituais (acomodação familiar), o que mantém o transtorno.",
+  "conceitos": [
+   {
+    "termo": "Obsessão",
+    "texto": "Pensamento, imagem ou impulso intrusivo, repetitivo e indesejado, que causa ansiedade ou desconforto. O paciente reconhece (total ou parcialmente) que é excessivo."
+   },
+   {
+    "termo": "Compulsão ou ritual",
+    "texto": "Comportamento ou ato mental repetitivo (lavar, checar, ordenar, rezar, contar, repetir frases) feito para reduzir o desconforto ou impedir um desfecho temido. Pode ser mental e invisível."
+   },
+   {
+    "termo": "Exposição",
+    "texto": "Contato planejado, deliberado e prolongado com o gatilho (objeto, situação, pensamento ou imagem) que desencadeia a obsessão."
+   },
+   {
+    "termo": "Prevenção de resposta",
+    "texto": "Compromisso de não executar o ritual (ou executá-lo apenas depois de adiar de modo crescente). É metade do tratamento, e sem ela a exposição vira alívio."
+   },
+   {
+    "termo": "Hierarquia de exposição",
+    "texto": "Lista de 10 a 15 situações ordenadas pelo desconforto previsto (0 a 100, em unidades subjetivas de desconforto), usada para planejar a progressão."
+   },
+   {
+    "termo": "Comportamentos de segurança",
+    "texto": "Pequenos atos que parecem inócuos mas mantêm o medo: pedir reasseguramento, usar luvas, checar “só uma vez”, rezar rápido, evitar tocar. Fazem parte da prevenção de resposta."
+   },
+   {
+    "termo": "Acomodação familiar",
+    "texto": "Participação de familiares nos rituais ou ajuste da rotina da casa ao TOC: lavar com o paciente, responder perguntas de segurança, evitar certos cômodos."
+   },
+   {
+    "termo": "Aprendizagem inibitória",
+    "texto": "Modelo atual do mecanismo da exposição: o paciente forma uma memória nova, que compete com a antiga, ao ver que a previsão catastrófica não se realiza. Maximiza-se violando expectativas, variando contextos e retirando comportamentos de segurança."
+   },
+   {
+    "termo": "Avaliações disfuncionais (crenças obsessivas)",
+    "texto": "Interpretações típicas: responsabilidade inflada, fusão pensamento-ação, importância e controle dos pensamentos, superestimação de ameaça, perfeccionismo e intolerância à incerteza. Tratadas com reestruturação e experimentos."
+   }
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "TOC",
+   "populacao": "Adultos",
+   "formatos": [
+    "individual",
+    "grupo",
+    "digital"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "Meta-análises de ensaios randomizados mostram efeito grande de TCC com EPR em relação a controles e em relação ao placebo (Reid 2021; Öst 2015). EPR isolada foi superior à clomipramina e igual à combinação no estudo de Foa 2005. Rede de meta-análises confirma EPR e fármacos serotoninérgicos como eficazes, com benefício da combinação em casos graves (Skapinakis 2016). Recomendada como primeira linha por NICE, pela diretriz canadense de 2014 e pela APA.",
+   "fontes": [
+    "reid2021",
+    "ost2015",
+    "foa2005",
+    "skapinakis2016",
+    "nice2005",
+    "koran2007",
+    "katzman2014"
+   ]
+  },
+  {
+   "condicao": "TOC",
+   "populacao": "Crianças e adolescentes",
+   "formatos": [
+    "individual",
+    "familia"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "No estudo POTS, TCC isolada, sertralina isolada e a combinação foram superiores ao placebo, e a combinação teve a maior taxa de remissão (cerca de 54%, contra 39% da TCC e 21% da sertralina). Em casos leves a moderados, começar pela TCC. Envolver a família é essencial.",
+   "fontes": [
+    "pots2004"
+   ]
+  },
+  {
+   "condicao": "TOC",
+   "populacao": "Adultos com resposta parcial ao ISRS",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "A",
+   "papel": "A",
+   "evidencia_texto": "Em pacientes que continuaram com sintomas mesmo com ISRS em dose adequada, acrescentar EPR foi superior a acrescentar risperidona ou placebo (Simpson 2013) e superior ao tratamento breve de apoio (Simpson 2008). É a primeira estratégia de potencialização.",
+   "fontes": [
+    "simpson2008",
+    "simpson2013"
+   ]
+  },
+  {
+   "condicao": "Espectro obsessivo",
+   "populacao": "Adultos (dismórfico corporal, tricotilomania, escoriação)",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "1",
+   "evidencia_texto": "No transtorno dismórfico corporal, TCC com exposição e prevenção de resposta tem efeito grande em meta-análise (Harrison 2016). Na tricotilomania e na escoriação, a reversão de hábito (ver módulo CBIT) é a técnica de escolha e supera o ISRS (McGuire 2014).",
+   "fontes": [
+    "harrison2016",
+    "mcguire2014",
+    "nice2005"
+   ]
+  },
+  {
+   "condicao": "Transtornos de ansiedade",
+   "populacao": "Adultos com ansiedade de doença",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "1",
+   "evidencia_texto": "A exposição a pensamentos e situações de doença com prevenção de checagem e de busca de reasseguramento reduz sintomas de ansiedade de doença, com nível de evidência moderado. Ver também transtorno de sintomas somáticos no módulo de TCC geral.",
+   "fontes": [
+    "olatunji2014",
+    "cooper2017"
+   ]
+  }
+ ],
+ "contraindicacoes": [
+  "Não há contraindicação absoluta. Adie a EPR quando houver depressão grave com ideação suicida, mania, psicose florida, intoxicação ou crise aguda. Estabilize antes e trate a comorbidade.",
+  "Epilepsia mal controlada, arritmias ou doença cardiovascular ou respiratória instável: avalie com o clínico antes de exposições que provoquem muita ativação física.",
+  "Gestação e puerpério não contraindicam. A EPR é preferida quando se quer evitar fármaco, com cuidado em exposições que causem estresse físico intenso.",
+  "Obsessões de dano, sexuais ou religiosas (pensamentos tabu) são frequentes e não indicam perigo; exigem abordagem específica e acolhimento sem julgamento (ver técnica sobre obsessões tabu)."
+ ],
+ "encaminhar": [
+  "TOC grave, incapacitante ou resistente a duas tentativas adequadas de ISRS e a uma EPR bem conduzida: serviço de referência (ambulatório universitário, hospital-dia, programas de neuromodulação como estimulação magnética transcraniana, estimulação cerebral profunda em casos selecionados).",
+  "Comorbidade grave com tiques, autismo, psicose, transtorno bipolar ou personalidade: avaliação psiquiátrica especializada e adaptação do protocolo.",
+  "Pacientes que se mantêm sem tolerar nenhuma exposição apesar de preparo motivacional: considerar entrevista motivacional, ACT ou fase de preparo mais longa com família.",
+  "Acumulação (hoarding): tratamento específico, com intervenções de remoção de objetos e organização, e avaliação do ambiente domiciliar.",
+  "Terapeuta sem treino em EPR: encaminhar para quem tenha, pois terapia genérica de apoio ou reestruturação isolada tem baixo efeito."
+ ],
+ "formato": {
+  "sessoes": "13 a 20 sessões em formato semanal ou 2 vezes por semana. Intensivo: 15 sessões diárias em 3 semanas. Em casos leves, 8 a 12 sessões podem bastar. Em crianças, sessões com os pais e tarefas diárias em família.",
+  "duracao": "60 a 120 minutos. A sessão de exposição precisa ser longa o bastante para o desconforto subir e cair (em geral 90 minutos).",
+  "frequencia": "Semanal ou bissemanal. Formatos intensivos e semanais têm resultados semelhantes no seguimento (Abramowitz 2003); o intensivo é opção para quem mora longe ou tem urgência.",
+  "modalidades": [
+   "Individual presencial",
+   "Telessaúde com exposição na casa do paciente (alternativa em contaminação e checagem)",
+   "Grupo de 8 a 12 pacientes (12 sessões semanais de 2 horas)",
+   "Família: acompanhamento dos pais ou do cônjuge, parte do tratamento em crianças",
+   "Programa digital guiado por terapeuta"
+  ],
+  "fases": [
+   {
+    "nome": "Avaliação e psicoeducação",
+    "sessoes": "Sessões 1 e 2",
+    "objetivo": "Diagnóstico, Y-BOCS, mapa de sintomas e rituais, avaliação do insight e da acomodação familiar, explicação do modelo e do tratamento, preparo motivacional."
+   },
+   {
+    "nome": "Hierarquia e preparação",
+    "sessoes": "Sessões 3 e 4",
+    "objetivo": "Construir a hierarquia de exposição (com SUDS), definir as regras de prevenção de resposta, combinar o plano com a família e ensaiar a primeira exposição."
+   },
+   {
+    "nome": "Exposição e prevenção de resposta",
+    "sessoes": "Sessões 5 a 14",
+    "objetivo": "Exposição na sessão e em casa a itens de dificuldade crescente, com prevenção de resposta e aprendizagem de que a ansiedade cai e a catástrofe não ocorre."
+   },
+   {
+    "nome": "Consolidação e ajuste cognitivo",
+    "sessoes": "Sessões 13 a 16",
+    "objetivo": "Exposições a itens difíceis e variadas, experimentos sobre responsabilidade e incerteza, retirada de comportamentos de segurança remanescentes e redução do envolvimento familiar."
+   },
+   {
+    "nome": "Prevenção de recaída",
+    "sessoes": "Últimas 2 a 3 sessões",
+    "objetivo": "Plano de autoexposição contínua, antecipação de gatilhos, sessões de reforço e plano com a família."
+   }
+  ]
+ },
+ "roteiro": [
+  {
+   "etapa": "Sessões 1 e 2: avaliação e psicoeducação",
+   "objetivo": "Mapear os sintomas e o ciclo, avaliar gravidade e insight e preparar o paciente e a família.",
+   "conteudo": [
+    "Aplicar a Y-BOCS e a lista de sintomas; avaliar comorbidade (depressão, tiques, TAG), risco e uso de substâncias",
+    "Mapear obsessões, compulsões visíveis e mentais, evitações, comportamentos de segurança e reasseguramento",
+    "Explicar que pensamentos intrusivos são universais e que o problema é a interpretação e o ritual",
+    "Apresentar o ciclo do TOC e o racional da EPR com exemplo do paciente",
+    "Combinar expectativas: o desconforto sobe antes de cair, o tratamento exige prática diária",
+    "Avaliar a acomodação familiar e planejar encontro com a família"
+   ],
+   "tarefa": "Registrar rituais por uma semana (registro de rituais) sem tentar mudar nada, e ler a folha do ciclo do TOC.",
+   "materiais": [
+    "ciclo-toc-explicacao",
+    "inventario-sintomas-toc",
+    "registro-rituais",
+    "ybocs-indicacao"
+   ],
+   "tecnicas": [
+    "psicoeducacao-toc",
+    "avaliacao-hierarquia"
+   ]
+  },
+  {
+   "etapa": "Sessões 3 e 4: hierarquia e preparação",
+   "objetivo": "Montar a hierarquia e combinar as regras de prevenção de resposta.",
+   "conteudo": [
+    "Construir a hierarquia com 10 a 15 itens e notas de desconforto de 0 a 100",
+    "Escolher o item de partida (em geral 40 a 50) e definir como será a exposição e a regra de não ritual",
+    "Combinar o plano de prevenção de resposta: o que não fazer, o que fazer no lugar e o que fazer se falhar",
+    "Encontro com familiares e acordo sobre reduzir acomodação",
+    "Primeira exposição de ensaio na sessão"
+   ],
+   "tarefa": "Repetir diariamente a exposição combinada, sem ritual, por pelo menos 30 minutos, e registrar no registro de exposições.",
+   "materiais": [
+    "hierarquia-exposicao",
+    "plano-prevencao-resposta",
+    "guia-familia-toc"
+   ],
+   "tecnicas": [
+    "avaliacao-hierarquia",
+    "prevencao-resposta",
+    "envolvimento-familiar"
+   ]
+  },
+  {
+   "etapa": "Sessões 5 a 14: exposição e prevenção de resposta",
+   "objetivo": "Percorrer a hierarquia, mantendo a prática diária.",
+   "conteudo": [
+    "Revisar o registro e o cumprimento das regras (houve ritual? quanto tempo resistiu?)",
+    "Fazer a exposição principal da sessão com o terapeuta, deixando o desconforto subir e cair sem ritual",
+    "Incluir exposição imaginária para obsessões de dano, sexuais ou religiosas e para consequências de longo prazo",
+    "Variar contextos e remover comportamentos de segurança (luvas, reasseguramento, checagens “seguras”)",
+    "Combinar novos itens e tarefa diária mais difícil"
+   ],
+   "tarefa": "Praticar a exposição por 45 a 60 minutos por dia, sem ritual, e registrar desconforto antes, no pico e depois.",
+   "materiais": [
+    "registro-exposicao",
+    "roteiro-exposicao-imaginaria",
+    "plano-prevencao-resposta"
+   ],
+   "tecnicas": [
+    "exposicao-in-vivo",
+    "exposicao-imaginaria",
+    "obsessoes-tabu",
+    "prevencao-resposta"
+   ]
+  },
+  {
+   "etapa": "Sessões 13 a 16: avaliações, incerteza e consolidação",
+   "objetivo": "Testar as crenças que alimentam a necessidade de ritual e retirar o que sobrou.",
+   "conteudo": [
+    "Aplicar a técnica da torta de responsabilidade e o duplo padrão, quando houver responsabilidade inflada",
+    "Trabalhar a intolerância à incerteza com scripts do tipo “talvez sim, talvez não”",
+    "Exposição aos itens mais altos da hierarquia, de forma variada e sem previsibilidade",
+    "Reduzir a acomodação familiar e combinar o papel da família na manutenção"
+   ],
+   "tarefa": "Fazer experimentos de incerteza e escrever um script de exposição para o maior medo.",
+   "materiais": [
+    "testando-responsabilidade",
+    "roteiro-exposicao-imaginaria"
+   ],
+   "tecnicas": [
+    "reestruturacao-avaliacoes",
+    "tolerancia-incerteza",
+    "envolvimento-familiar"
+   ]
+  },
+  {
+   "etapa": "Últimas sessões: prevenção de recaída",
+   "objetivo": "Tornar o paciente o próprio terapeuta de exposição.",
+   "conteudo": [
+    "Revisar ganhos (Y-BOCS, funcionamento) e o que ainda dá trabalho",
+    "Escrever o plano de autoexposição: ao primeiro sinal de ritual, exposição imediata",
+    "Combinar reforços em 1, 3 e 6 meses",
+    "Alinhar com o médico a duração do ISRS e quando reduzir"
+   ],
+   "tarefa": "Fazer uma exposição por semana por 3 meses e preencher o plano de prevenção de recaída.",
+   "materiais": [
+    "plano-recaida-toc"
+   ],
+   "tecnicas": [
+    "prevencao-recaida-toc"
+   ]
+  }
+ ],
+ "tecnicas": [
+  {
+   "id": "psicoeducacao-toc",
+   "nome": "Psicoeducação sobre o ciclo do TOC e o racional da EPR",
+   "tambem_chamada": [
+    "Explicação do modelo",
+    "Normalização dos pensamentos intrusivos"
+   ],
+   "o_que_e": "Explicação, em linguagem simples e com exemplos do próprio paciente, de que pensamentos intrusivos são universais, de que o TOC nasce da interpretação deles e do ritual que alivia, e de que o tratamento consiste em quebrar esse ciclo com exposição e prevenção de resposta. Prepara o paciente para o desconforto inicial e reduz o abandono. Também reduz a vergonha, sobretudo em obsessões sexuais, agressivas e religiosas.",
+   "quando_usar": "Nas duas primeiras sessões e sempre que o paciente vacilar diante de uma exposição. Retomar quando houver dúvida sobre o sentido do tratamento.",
+   "passos": [
+    "Pergunte o que o paciente acha que é o TOC e o que teme que o transtorno signifique (loucura, perigo, ser pessoa má). Valide o sofrimento.",
+    "Normalize: cerca de 90% das pessoas têm pensamentos intrusivos (dúvidas, imagens agressivas, ideias estranhas). A diferença está no que se faz com eles: o paciente os interpreta como sinais de perigo ou de culpa.",
+    "Desenhe o ciclo com o exemplo do paciente: gatilho, obsessão, ansiedade ou desconforto, ritual, alívio curto, reforço do medo. Mostre que o alívio é a “recompensa” que mantém o ritual.",
+    "Explique o que acontece com a ansiedade quando não se faz o ritual: ela sobe, chega ao pico e cai por si própria, mais rápido a cada repetição (habituação e aprendizagem de que o medo não se realiza).",
+    "Apresente o tratamento: “vamos encarar aos poucos o que você evita e vamos combinar de não fazer o ritual, para o seu cérebro aprender uma coisa nova”. Diga que o desconforto é o motor do tratamento, e não um sinal de que algo está dando errado.",
+    "Esclareça o tempo e o esforço: prática diária por 45 a 60 minutos, 13 a 20 sessões. Combine com o paciente que ele decide o ritmo, com pausas mas sem trégua com os rituais.",
+    "Explique o papel do fármaco e da família (ver módulo e técnica específica). Verifique compreensão com uma frase de retorno do paciente.",
+    "Entregue a folha do ciclo do TOC e peça que traga o registro de rituais."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quase todo mundo já teve uma ideia estranha, como imaginar que empurrou alguém ou que deixou o fogão ligado. A maioria esquece. No TOC, a mente acha que a ideia é um alerta importante, e a pessoa passa a fazer algo para se proteger."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Então não sou uma pessoa perigosa por ter esses pensamentos?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ter o pensamento não faz de você alguém perigoso. O que mantém o sofrimento é o ritual. Ele alivia agora e ensina o cérebro que o perigo era real. No tratamento vamos ensinar o contrário."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Seu medo vai subir e depois cair, mesmo sem o ritual. Foi isso que mostrou a pesquisa em milhares de pessoas."
+    }
+   ],
+   "cuidados": [
+    "Evite dar reasseguramento diversas vezes sobre o conteúdo (“você não é perigoso”): isso funciona como ritual do terapeuta. Dê a informação uma vez e passe a trabalhar a incerteza.",
+    "Se houver insight pobre, não discuta a crença: foque no sofrimento, nos custos do ritual e em um experimento.",
+    "Evite o jargão e a promessa de que a ansiedade vai sumir; prometa que ela fica mais manejável."
+   ],
+   "versao_curta": "Em 3 minutos: “o TOC é um ciclo: um pensamento que assusta, um ritual que alivia e um alívio que ensina o cérebro a continuar com o ritual. O tratamento é encarar o pensamento sem fazer o ritual”.",
+   "materiais": [
+    "ciclo-toc-explicacao"
+   ]
+  },
+  {
+   "id": "avaliacao-hierarquia",
+   "nome": "Avaliação dos sintomas e construção da hierarquia de exposição",
+   "tambem_chamada": [
+    "Mapa de sintomas",
+    "Escada de exposição",
+    "SUDS"
+   ],
+   "o_que_e": "Levantamento sistemático das obsessões, dos rituais (visíveis e mentais), das evitações e dos comportamentos de segurança, seguido da construção de uma lista ordenada de situações que provocam desconforto (hierarquia). Cada item recebe nota de 0 a 100 (SUDS: unidades subjetivas de desconforto). A hierarquia orienta a progressão da EPR e a escolha do primeiro exercício.",
+   "quando_usar": "Nas sessões 1 a 4. Revisar durante o tratamento quando surgir um novo item ou quando um item travar.",
+   "passos": [
+    "Aplique a Y-BOCS (checklist e escala de gravidade) e a lista de sintomas; pergunte também sobre tempo gasto, interferência, resistência e controle.",
+    "Pergunte por dimensão: contaminação e limpeza, dano e checagem, simetria e ordem, pensamentos proibidos (agressivos, sexuais, religiosos), acumulação e rituais mentais.",
+    "Investigue rituais invisíveis: contar, repetir frases, rezar, “desfazer” pensamentos, revisar mentalmente e buscar reasseguramento de outros.",
+    "Pergunte as evitações e os comportamentos de segurança: lugares que o paciente não vai, objetos que não toca, pessoas que ele consulta.",
+    "Pergunte o desfecho temido (“o que você acha que aconteceria se não fizesse?”) e a duração prevista do desconforto. Esse dado será a previsão a testar.",
+    "Liste 10 a 15 situações do mais fácil para o mais difícil. Peça a nota de 0 a 100 de desconforto para cada uma e crie itens intermediários onde houver saltos grandes.",
+    "Escolha o ponto de partida (itens de 30 a 50) e o objetivo final (itens de 80 a 100) e inclua itens variados para cada medo (diferentes lugares, objetos e pessoas).",
+    "Revise a hierarquia a cada 2 a 3 sessões, ajustando as notas à experiência real e incluindo itens que surgirem."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos listar tudo o que você evita ou faz para se proteger, desde o mais leve até o mais difícil. Dê uma nota de 0 a 100 para o desconforto de cada situação. Por exemplo, tocar a maçaneta da porta de casa, quanto vale?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Uns 40. Mas a maçaneta do banheiro do trabalho, 85."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ótimo. Vamos começar pelas de 40 a 50 e chegar às de 85 nas próximas semanas."
+    }
+   ],
+   "cuidados": [
+    "Não comece pelos itens extremos: a primeira experiência precisa ser um sucesso.",
+    "Se o paciente não souber dar nota, use três níveis (leve, médio e alto) e refine depois.",
+    "Em obsessões mentais, a hierarquia é de pensamentos e imagens (palavras, frases escritas, gravações) e não de objetos."
+   ],
+   "versao_curta": "Em consulta de 20 a 30 minutos: pergunte o que o paciente evita ou faz para aliviar, qual o desfecho temido e dê um primeiro passo de 0 a 100 para ele fazer em casa, sem ritual.",
+   "materiais": [
+    "inventario-sintomas-toc",
+    "hierarquia-exposicao",
+    "registro-rituais"
+   ]
+  },
+  {
+   "id": "exposicao-in-vivo",
+   "nome": "Exposição in vivo com prevenção de resposta",
+   "tambem_chamada": [
+    "EPR",
+    "Exposição ao vivo",
+    "Exposição gradual"
+   ],
+   "o_que_e": "Contato direto, prolongado e repetido com situações ou objetos que desencadeiam obsessões, com compromisso de não ritualizar. O paciente permanece na situação até o desconforto baixar de forma espontânea (ou até haver aprendizagem clara de que a previsão não se realiza). A repetição, em contextos variados, consolida a memória nova.",
+   "quando_usar": "Depois da hierarquia e do combinado de prevenção de resposta, em toda sessão de tratamento e todos os dias em casa. Indicada em contaminação, checagem, simetria, acumulação (adaptada) e evitações em geral.",
+   "passos": [
+    "Escolha o item da hierarquia e defina a previsão: “o que você acha que vai acontecer e quanto acredita?”. Anote a previsão e o desconforto inicial (0 a 100).",
+    "Explique a regra: ficar com o desconforto, sem ritual nem comportamento de segurança, até a sessão terminar. O terapeuta faz primeiro, se for útil (modelação).",
+    "Execute a exposição (tocar o objeto, sair de casa sem checar, deixar a roupa fora do lugar). Prolongue o contato por 30 a 90 minutos e aumente a dose: tocar mais, esfregar o rosto, tocar a comida.",
+    "Meça o desconforto de 10 em 10 minutos e registre o pico. Não distraia nem tranquilize. Faça perguntas que mantenham a atenção no que está acontecendo (“o que você percebe agora? o que previu?”).",
+    "Se o paciente pedir reasseguramento, responda com empatia e devolva o foco: “entendo que quer saber, e nossa combinação é ficar com a dúvida”.",
+    "Ao final compare a previsão com o ocorrido. Pergunte o que o paciente aprendeu e dê nota ao medo restante. Combine a exposição de casa, com mais frequência e duração.",
+    "Em casa: praticar todo dia, no mesmo item, até o pico cair para cerca de metade do inicial (ou 30 ou menos); então passar ao próximo item. Registrar no registro de exposições.",
+    "Varie o contexto (lugares, horários, estados emocionais, pessoas) e acrescente incerteza para consolidar a aprendizagem."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você vai tocar o assento do vaso e depois levar a mão ao rosto, sem lavar. O que você acha que vai acontecer?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Vou pegar uma doença e passar para meus filhos."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Quanto você acredita nisso agora, de 0 a 100?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Noventa. Mas vamos tentar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Fique com essa sensação sem lavar. Daqui a pouco vamos medir de novo. O desconforto costuma subir e depois cair, e isso é sinal de que o tratamento está funcionando."
+    }
+   ],
+   "cuidados": [
+    "Evite exposições que acarretem risco real (por exemplo, tocar em material biológico de pessoas doentes). Use itens que representem o medo com segurança.",
+    "Cuidado com rituais mentais que substituem os visíveis (rezar, contar, repassar). Combine que também são ritual.",
+    "Se o paciente insiste em parar no pico, reconheça o sofrimento e ofereça pausa breve, mas retome o item no mesmo dia; interromper no pico reforça a esquiva.",
+    "Não use a exposição como prova de que “nada acontece”: o foco é a aprendizagem de que o paciente suporta a incerteza."
+   ],
+   "versao_curta": "Em consulta breve, combine um item: “até a próxima consulta, faça [x] sem lavar, checar ou perguntar, por 30 minutos por dia, e anote o desconforto de 0 a 100 antes, no pico e depois”.",
+   "materiais": [
+    "hierarquia-exposicao",
+    "registro-exposicao",
+    "plano-prevencao-resposta"
+   ]
+  },
+  {
+   "id": "exposicao-imaginaria",
+   "nome": "Exposição imaginária com roteiro",
+   "tambem_chamada": [
+    "Exposição em imaginação",
+    "Script de exposição",
+    "Exposição a pensamentos"
+   ],
+   "o_que_e": "O paciente escreve e depois lê ou escuta, em voz alta ou gravado, um roteiro detalhado do desfecho temido, na primeira pessoa e no tempo presente. É usada quando o medo não pode ser exposto de forma real (ex.: causar uma tragédia, cometer um ato proibido) ou quando as consequências são de longo prazo. Treina o paciente a conviver com a incerteza e a tolerar o pensamento sem neutralizá-lo.",
+   "quando_usar": "Obsessões de dano, sexuais, religiosas, de contaminação à distância ou de responsabilidade por eventos futuros; também quando os rituais são mentais. Combina-se com a exposição in vivo.",
+   "passos": [
+    "Pergunte pelo desfecho temido, em detalhes: o que acontece, quem se machuca, o que o paciente sente e o que pensa. Evite perguntas que induzam o paciente a se afastar do material.",
+    "Construa o roteiro em conjunto na primeira pessoa e no presente: “estou sentado, o fogão está ligado, a casa pega fogo…”. Inclua sensações, emoções e imagens e preserve o conteúdo que gera desconforto.",
+    "Prepare a gravação em áudio, em voz do paciente ou do terapeuta (tempo de 5 a 15 minutos).",
+    "Na sessão, leia ou escute o roteiro por 30 a 45 minutos, sem pausas e sem neutralização, medindo o desconforto de 5 em 5 minutos.",
+    "Aumente a dose: acrescente incerteza (“talvez aconteça, talvez não”), detalhes mais temidos e variações do roteiro.",
+    "Em casa, ouvir o roteiro todos os dias por 30 a 45 minutos, sem rituais, e registrar o desconforto.",
+    "Reavalie as notas e substitua o roteiro quando o desconforto cair a menos de metade; passe para o próximo roteiro, mais difícil."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos escrever o seu pior cenário como se estivesse acontecendo agora. Quero que seja o mais fiel possível ao que o seu medo diz."
+    },
+    {
+     "quem": "paciente",
+     "texto": "É horrível ler isso."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É esse o desconforto que vamos treinar a suportar. Ao ouvir várias vezes, você vai perceber que é só um pensamento e que suportar sem fazer ritual ensina o seu cérebro uma coisa nova."
+    }
+   ],
+   "cuidados": [
+    "Não use o roteiro como prova de que o evento não ocorrerá; o foco é a aceitação da incerteza.",
+    "Em obsessões de conteúdo sexual com crianças, violência ou blasfêmia, reforce que o conteúdo ego-distônico não indica desejo, e peça supervisão se houver dúvida diagnóstica.",
+    "Evite em quem tem psicose ou risco de suicídio com roteiros de morte, sem ajuste e acompanhamento próximo."
+   ],
+   "versao_curta": "Em consulta breve, peça que o paciente escreva três frases do pior cenário e leia em voz alta diariamente, sem corrigir o conteúdo e sem ritual, durante uma semana.",
+   "materiais": [
+    "roteiro-exposicao-imaginaria"
+   ]
+  },
+  {
+   "id": "prevencao-resposta",
+   "nome": "Prevenção de resposta (como interromper o ritual)",
+   "tambem_chamada": [
+    "Prevenção de ritual",
+    "Bloqueio de rituais",
+    "Regras de não ritual"
+   ],
+   "o_que_e": "Conjunto de regras combinadas para não executar o ritual, as evitações e os comportamentos de segurança, da forma mais completa possível e desde o início das exposições. A prevenção de resposta pode ser total (não fazer) ou gradual (adiar, encurtar, fazer de modo diferente). Sem ela, a exposição vira alívio e perde o efeito.",
+   "quando_usar": "Desde as primeiras exposições. Deve ser combinada no início e revista toda semana.",
+   "passos": [
+    "Liste todos os rituais, evitações e comportamentos de segurança mapeados. Inclua os mentais e o reasseguramento (perguntas a familiares, buscas na internet).",
+    "Defina a regra de cada um: parar por completo, ou reduzir de modo gradual (menos tempo, menos vezes, depois de um intervalo crescente), ou fazer sob regras novas (lavar só uma vez, por 20 segundos).",
+    "Combine o plano para o momento da urgência: respirar, nomear (“isso é o TOC”), usar atividade alternativa, adiar por 15 minutos e depois decidir. Evite distrações que funcionem como fuga.",
+    "Combine o que fazer se o ritual escapar: não se punir, anotar o que ocorreu, e retomar a regra a partir do próximo gatilho. Anote o tempo que conseguiu resistir.",
+    "Reduza as autoverificações e o reasseguramento da família com um acordo claro (ver envolvimento familiar).",
+    "Revise a cada sessão o cumprimento das regras e use a falha como dado: qual gatilho, que pensamento e que alternativa foi possível.",
+    "Quando a regra estiver estável, retire o último nível de segurança (por exemplo, olhar uma vez mais para checar, usar luva, usar álcool em gel “só por precaução”)."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quando vier a vontade de checar o fogão, o combinado é esperar 15 minutos, ver o que acontece com o desconforto e só então decidir. Você escolhe, mas a ideia é treinar o seu cérebro a esperar."
+    },
+    {
+     "quem": "paciente",
+     "texto": "E se eu não aguentar e checar?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Então anote quanto tempo conseguiu esperar e recomece no próximo gatilho. Cada vez que você espera mais, o seu cérebro aprende algo novo."
+    }
+   ],
+   "cuidados": [
+    "Prevenção de resposta que se limita a “vai com calma” não funciona: defina regras claras por escrito.",
+    "Cuidado com a substituição de um ritual por outro (lavar por contar). Todos contam como ritual.",
+    "Se a regra gerar risco real (por exemplo, não lavar as mãos após usar o banheiro), defina o que é razoável com o clínico e a família."
+   ],
+   "versao_curta": "Em consulta de 15 minutos: escolha um ritual e combine “adiar por 15 minutos e reduzir pela metade”. Peça que o paciente anote a hora, o gatilho e o resultado.",
+   "materiais": [
+    "plano-prevencao-resposta",
+    "registro-rituais"
+   ]
+  },
+  {
+   "id": "reestruturacao-avaliacoes",
+   "nome": "Reestruturação cognitiva das avaliações obsessivas",
+   "tambem_chamada": [
+    "Torta de responsabilidade",
+    "Duplo padrão",
+    "Trabalho com crenças obsessivas"
+   ],
+   "o_que_e": "Conjunto de técnicas cognitivas que examinam as interpretações típicas do TOC: responsabilidade inflada (“se eu não fizer, algo ruim acontece e a culpa é minha”), fusão pensamento-ação (“pensar é como fazer”), superestimação de ameaça, perfeccionismo e intolerância à incerteza. Complementam a exposição e ajudam em pacientes com muita crença ou pouca motivação.",
+   "quando_usar": "Em paralelo às exposições, sobretudo quando a crença na previsão é alta, em responsabilidade inflada, fusão pensamento-ação e obsessões de dano. Evite como ritual de “provar” que nada vai acontecer.",
+   "passos": [
+    "Identifique a avaliação central em frase do paciente: “se eu não checar e acontecer algo, serei o culpado”. Dê nota de crença (0 a 100).",
+    "Torta de responsabilidade: peça que o paciente liste todos os fatores que contribuiriam para o evento temido (acaso, outras pessoas, circunstâncias) e só no fim a própria parte. Desenhe a torta e compare com a nota inicial.",
+    "Duplo padrão: pergunte o que ele diria a um amigo com o mesmo medo e com a mesma responsabilidade, e compare com o que ele cobra de si.",
+    "Fusão pensamento-ação: use um experimento (“pense algo ruim sobre alguém e observe se acontece”), e discuta a diferença entre pensar e fazer.",
+    "Probabilidade: peça que o paciente estime e depois revise de forma realista a probabilidade e o custo do evento temido.",
+    "Verifique o efeito nas notas de crença e de desconforto. Planeje um experimento que teste a nova crença.",
+    "Retome o princípio central: a meta não é provar que nada vai acontecer, e sim aprender a conviver com a incerteza sem ritual."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Se um incêndio acontecesse na sua casa, o que mais poderia ter causado? Fiação, vizinhos, clima, um defeito do aparelho. De 100%, quanto seria a sua parte por não ter checado o fogão uma vez?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Contando tudo, talvez uns 5%."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "E antes de pensar assim, quanto você achava que era sua?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Cem por cento."
+    }
+   ],
+   "cuidados": [
+    "Não use a reestruturação como substituto da exposição, e sim como apoio. Pacientes muito “racionalizadores” podem transformar o debate em ritual mental.",
+    "Evite repetir argumentos: ofereça uma vez e passe para o experimento.",
+    "Em crenças supervalorizadas, foque em custos do ritual e em experimentos, e não em debate."
+   ],
+   "versao_curta": "Em 5 minutos: “de 100%, de quem seria a responsabilidade se o fogão causasse um incêndio? O que você diria a um amigo com esse mesmo medo?”.",
+   "materiais": [
+    "testando-responsabilidade"
+   ]
+  },
+  {
+   "id": "tolerancia-incerteza",
+   "nome": "Treino de tolerância à incerteza",
+   "tambem_chamada": [
+    "Scripts de incerteza",
+    "Exposição à dúvida"
+   ],
+   "o_que_e": "Técnica que trabalha diretamente a intolerância à dúvida, um núcleo do TOC. Em vez de provar que o desfecho temido não ocorre, o paciente treina a aceitar a possibilidade (“pode ser que sim, pode ser que não”) e a agir mesmo assim. Costuma ser feita com frases-roteiro e exercícios de decisão sob incerteza.",
+   "quando_usar": "Em obsessões de dúvida, de checagem, de responsabilidade, de relacionamentos e religiosas. Na fase de consolidação e sempre que o paciente pedir certeza.",
+   "passos": [
+    "Mostre ao paciente que tudo na vida envolve incerteza e que ninguém tem certeza absoluta de nada. Peça exemplos cotidianos (sair de casa, dirigir, comer fora).",
+    "Identifique em que áreas ele exige certeza e qual o custo disso em tempo, relações e sofrimento.",
+    "Crie scripts do tipo “talvez eu tenha deixado a porta aberta, talvez não, e vou ficar sem saber” ou “pode ser que eu tenha atropelado alguém, pode ser que não”.",
+    "Treine a leitura dos scripts em voz alta e a ação em seguida, sem checar nem pedir reasseguramento, repetindo ao longo do dia.",
+    "Proponha experimentos de decisão: escolher um prato, enviar uma mensagem sem reler, sair de casa sem a checagem final, deixar uma dúvida sem esclarecer.",
+    "Meça o desconforto e a crença na catástrofe, antes e depois, e compare com a previsão.",
+    "Reforce que o objetivo é viver bem com a dúvida, como a maioria das pessoas, e não eliminá-la."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você consegue ter 100% de certeza de que a porta está fechada, mesmo depois de checar três vezes?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Quase. Mas daí penso se checei direito."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Então a certeza total nunca chega. Vamos treinar a frase: “pode ser que eu tenha deixado aberta, pode ser que não, e eu sigo com o meu dia”."
+    }
+   ],
+   "cuidados": [
+    "Evite dar certeza (“fique tranquilo, nada vai acontecer”): isso reforça a necessidade de certeza.",
+    "Não use o script como ritual (repetir a frase até se sentir aliviado).",
+    "Adapte o ritmo em pacientes com sintomas depressivos intensos."
+   ],
+   "versao_curta": "Em consulta breve, ensine uma frase: “pode ser que sim, pode ser que não, e eu sigo”. Peça que use diariamente depois de uma dúvida, em vez de checar.",
+   "materiais": [
+    "testando-responsabilidade"
+   ]
+  },
+  {
+   "id": "envolvimento-familiar",
+   "nome": "Envolvimento da família e redução da acomodação",
+   "tambem_chamada": [
+    "Acomodação familiar",
+    "Treino de familiares"
+   ],
+   "o_que_e": "Trabalho com familiares ou parceiros para que parem de participar dos rituais, de dar reasseguramento e de adaptar a rotina ao TOC, e para que aprendam a apoiar as exposições. A acomodação alta se associa a pior resposta ao tratamento. Em crianças e adolescentes, o envolvimento dos pais faz parte do protocolo.",
+   "quando_usar": "Desde o início, sempre que o paciente mora com familiares ou conta com eles em rituais. Retomar em cada fase.",
+   "passos": [
+    "Avalie a acomodação: quem participa, em que rituais e com que frequência (por exemplo, com a escala FAS-IR). Pergunte como o familiar se sente.",
+    "Convide o familiar a uma sessão de psicoeducação: explique o ciclo do TOC, o racional da EPR e o papel da acomodação em mantê-lo.",
+    "Acordem um plano gradual para reduzir a participação: o que o familiar vai deixar de fazer, o que vai dizer e como agir diante da aflição do paciente.",
+    "Treine frases de apoio sem reasseguramento: “eu sei que é difícil, o que está acontecendo é o TOC, você já lidou com isso antes e eu confio em você”.",
+    "Combine papéis: o familiar não vigia, não corrige nem discute a lógica do TOC; ajuda apenas se o paciente pedir e conforme o plano.",
+    "Reveja na sessão o que funcionou e o que gerou conflito. Valide a exaustão do familiar e encaminhe-o para apoio quando necessário.",
+    "Em crianças, ensine os pais a escrever as regras com a criança, a elogiar o esforço e a ignorar o pedido de reasseguramento."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quando seu marido pergunta se você lavou as mãos e você responde “sim”, o desconforto dele passa, mas o seu medo cresce. Vamos combinar que, quando ele perguntar, você diga: “estou treinando para não responder”."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "E o senhor, quando ela pedir para o senhor checar a porta, pode dizer: “sei que é difícil, estou aqui com você, e não vou checar”. Isso é cuidado e não é frieza."
+    }
+   ],
+   "cuidados": [
+    "Não acuse a família de causar o TOC; ela agiu por amor e para evitar sofrimento.",
+    "Redução abrupta de acomodação pode gerar crise: planeje etapas e combine com o paciente.",
+    "Se houver conflito conjugal ou familiar intenso, considerar terapia de família ou de casal."
+   ],
+   "versao_curta": "Em consulta de 10 minutos com o familiar: “o que ajuda o paciente a melhorar é você deixar de fazer o ritual por ele e de responder às perguntas; apoie o esforço dele, e não a ansiedade”.",
+   "materiais": [
+    "guia-familia-toc"
+   ]
+  },
+  {
+   "id": "obsessoes-tabu",
+   "nome": "Manejo de obsessões sexuais, agressivas e religiosas (pensamentos tabu)",
+   "tambem_chamada": [
+    "Obsessões de dano",
+    "Escrupulosidade",
+    "Pensamentos intrusivos proibidos"
+   ],
+   "o_que_e": "Adaptação da EPR e da psicoeducação para pacientes cujos pensamentos intrusivos envolvem violência, sexo (inclusive com crianças ou orientação sexual), blasfêmia, pecado ou dúvida sobre a fé (escrupulosidade). Esses pacientes, por vergonha, demoram anos a procurar ajuda e muitas vezes escondem o conteúdo. A resposta do terapeuta decide se o tratamento começa.",
+   "quando_usar": "Sempre que houver pensamentos proibidos, imagens perturbadoras, medo de ser perigoso, de pecar ou de ser mal. Adaptar ao contexto religioso e cultural.",
+   "passos": [
+    "Crie um ambiente seguro: diga logo que ouve esses conteúdos com frequência e que eles não indicam perigo. Peça que o paciente os descreva em frases curtas e acolha sem espanto.",
+    "Distinga obsessão de desejo: pensamentos obsessivos são ego-distônicos (a pessoa os odeia, os evita e sofre), ao contrário de impulsos reais. Pergunte o que ele faz quando o pensamento aparece.",
+    "Mapeie os rituais menos visíveis: reasseguramento, rezas para “anular”, confissões repetidas, checagem de excitação, evitação de crianças, facas ou templos.",
+    "Em contexto religioso, converse com cuidado sobre a escrupulosidade e peça, se o paciente consentir, a colaboração de um líder religioso informado. Reforce que o tratamento não pede que o paciente abandone a fé.",
+    "Use exposição imaginária aos pensamentos e exposição in vivo a evitações (ficar perto de crianças, tocar objetos, ler textos), com prevenção de resposta de reasseguramento e de rituais mentais.",
+    "Trabalhe a fusão pensamento-ação e a responsabilidade com experimentos e com a torta de responsabilidade.",
+    "Avalie risco real só quando houver sinais de psicose ou de impulsividade com intenção; no TOC o risco de agir é muito menor do que o medo do paciente."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "O que você me contou, esses pensamentos de machucar seu filho, aparecem em muita gente com TOC, principalmente em pais que amam muito os filhos. Eles te assustam porque são o oposto do que você quer."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu achava que eu estava ficando louco ou que era perigoso."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Você não é perigoso por ter o pensamento. O TOC escolhe o que é mais precioso. Nosso trabalho é aprender a conviver com esse pensamento sem fazer o ritual."
+    }
+   ],
+   "cuidados": [
+    "Evite reagir com susto ou com afastamento de filhos sem avaliação cuidadosa; o paciente pode interromper o tratamento por vergonha.",
+    "Distinga de pedofilia, de psicose e de transtorno de conduta sexual, que têm outro significado clínico e outras condutas. Em caso de dúvida, procure supervisão.",
+    "Respeite crenças religiosas e não discuta teologia; se ajudar, converse com o líder religioso, com o consentimento do paciente."
+   ],
+   "versao_curta": "Em consulta breve: “esse tipo de pensamento é comum no TOC e não quer dizer que você queira fazer isso. Quanto mais você tenta apagá-lo, mais ele volta”.",
+   "materiais": [
+    "roteiro-exposicao-imaginaria",
+    "ciclo-toc-explicacao"
+   ]
+  },
+  {
+   "id": "prevencao-recaida-toc",
+   "nome": "Prevenção de recaída no TOC",
+   "tambem_chamada": [
+    "Manutenção",
+    "Autoexposição",
+    "Sessões de reforço"
+   ],
+   "o_que_e": "Preparação para que o paciente mantenha os ganhos: continuar a se expor, reconhecer sinais precoces de recaída (voltar a fazer um ritual, evitar um lugar) e reagir imediatamente com exposição e prevenção de resposta. A recaída é comum depois do fim do tratamento, sobretudo em estresse, gestação, luto ou mudança.",
+   "quando_usar": "Nas últimas 2 a 3 sessões e nos reforços em 1, 3 e 6 meses.",
+   "passos": [
+    "Revise o que mudou: Y-BOCS, tempo gasto, interferência, o que o paciente já faz sem ritual.",
+    "Identifique situações de risco (estresse, sono ruim, doença, mudança, nascimento de filho) e os sinais precoces de recaída.",
+    "Construa o plano: ao primeiro sinal, exposição imediata do item que apareceu, volta ao registro, contato com o terapeuta se persistir por mais de duas semanas.",
+    "Combine exposições de manutenção semanais por 3 meses e depois mensais, escolhendo itens que o paciente tende a evitar.",
+    "Normalize os lapsos (um ritual ocasional) e diferencie de recaída (retorno de padrões ritualizados por dias).",
+    "Defina com o médico a duração do ISRS (em geral 12 a 24 meses depois da remissão) e o plano de redução gradual, com reavaliação."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Se um dia o TOC voltar, o primeiro sinal pode ser você começar a evitar alguma coisa ou a repetir um gesto. O que você vai fazer assim que perceber?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Fazer a exposição daquele item na mesma hora."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso mesmo. Um lapso não é recaída; recaída é o ritual voltar a ser regra."
+    }
+   ],
+   "cuidados": [
+    "Não prometa que o TOC nunca voltará; ensine o plano para o caso de volta.",
+    "Em TOC grave ou de longa duração, a manutenção pode precisar de reforços mensais por mais de um ano.",
+    "Gestação e puerpério são períodos de risco: faça reforços e discuta o fármaco com o obstetra."
+   ],
+   "versao_curta": "Em retorno de 15 minutos, pergunte: “houve algum ritual ou evitação nova? Qual exposição você fez neste mês?”. Combine uma exposição de manutenção para o próximo mês.",
+   "materiais": [
+    "plano-recaida-toc"
+   ]
+  }
+ ],
+ "frases_chave": [
+  {
+   "momento": "Avaliação",
+   "frases": [
+    "Que pensamentos, imagens ou dúvidas aparecem repetidamente e incomodam você?",
+    "O que você faz para aliviar o desconforto? Quanto tempo isso toma por dia?",
+    "O que você acha que aconteceria se não fizesse esse ritual? Quanto acredita nisso?",
+    "Há coisas que você evita ou deixou de fazer por causa disso?",
+    "Alguém da família participa dos seus rituais ou responde às suas perguntas?",
+    "Existem rituais que só acontecem na sua cabeça, como rezar, contar ou repassar a cena?"
+   ]
+  },
+  {
+   "momento": "Psicoeducação",
+   "frases": [
+    "Quase todo mundo tem pensamentos estranhos de vez em quando. A diferença está no que se faz depois.",
+    "O ritual alivia agora, mas ensina o seu cérebro que o perigo era real.",
+    "Ter um pensamento não é o mesmo que querer ou fazer o que ele diz.",
+    "O desconforto vai subir e depois cair, mesmo sem o ritual."
+   ]
+  },
+  {
+   "momento": "Durante a exposição",
+   "frases": [
+    "Qual a nota do desconforto agora, de 0 a 100?",
+    "O que você percebe no seu corpo e na sua mente neste momento?",
+    "O que você achava que ia acontecer? O que aconteceu?",
+    "Fique com o desconforto sem fazer nada. Vamos ver o que acontece daqui a pouco.",
+    "Entendo que você quer saber com certeza. Nosso combinado é conviver com a dúvida."
+   ]
+  },
+  {
+   "momento": "Dificuldades",
+   "frases": [
+    "O que torna esse exercício tão difícil? O que acha que acontece se não fizer?",
+    "Que parte do exercício você consegue fazer hoje, mesmo que seja menor?",
+    "Como seria a sua vida se o TOC ocupasse menos espaço?",
+    "O que você diria a um amigo que estivesse no seu lugar?"
+   ]
+  },
+  {
+   "momento": "Para a família",
+   "frases": [
+    "Sei que é difícil, eu estou aqui com você. Eu confio que você consegue passar por isso.",
+    "O que você está sentindo é o TOC. Eu não vou participar do ritual, mas vou ficar do seu lado.",
+    "Estou orgulhoso do seu esforço de hoje."
+   ]
+  }
+ ],
+ "na_consulta": {
+  "principio": "O psiquiatra pode aplicar o núcleo da EPR em consultas curtas: identificar o ritual principal, explicar o ciclo em poucos minutos, combinar um exercício de exposição com prevenção de resposta para a semana e revisar o registro na consulta seguinte. Esse enfoque aproveita o efeito aditivo da EPR sobre o ISRS. Em TOC moderado a grave, a EPR completa com terapeuta treinado continua sendo o tratamento de escolha.",
+  "roteiro": [
+   {
+    "tempo": "3 min",
+    "acao": "Aplicar a Y-BOCS (ou o escore de tempo e interferência) e verificar se houve piora, efeitos adversos do fármaco ou novos sintomas.",
+    "fala": "Quanto tempo por dia o TOC toma, de 0 a 8 horas? O quanto atrapalha o seu dia?"
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Revisar o exercício de exposição da semana: o que o paciente fez, quanto resistiu e o que atrapalhou.",
+    "fala": "O que você conseguiu fazer do exercício combinado? Quanto tempo conseguiu ficar sem fazer o ritual?"
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Identificar o ritual ou evitação mais frequente e testar a previsão do paciente (o que acredita que ocorreria).",
+    "fala": "Qual ritual toma mais do seu tempo? O que você acha que aconteceria se o deixasse de lado por 15 minutos?"
+   },
+   {
+    "tempo": "5 min",
+    "acao": "Combinar a exposição da semana: item, duração, regra de não ritual e como registrar.",
+    "fala": "Até a próxima consulta, faça isto por 30 minutos por dia, sem ritual, e anote o desconforto no começo, no pico e no fim."
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Orientar a família sobre reasseguramento, quando houver.",
+    "fala": "Se perguntarem se está seguro, a resposta é “estou treinando para não responder”."
+   },
+   {
+    "tempo": "2 min",
+    "acao": "Rever dose e tolerância do ISRS e combinar a duração.",
+    "fala": "Vamos manter a dose por mais 4 semanas e reavaliar o efeito da sua prática."
+   }
+  ],
+  "limites": [
+   "Não use exposição imaginária para obsessões de dano, sexuais ou religiosas, nem exposições de longa duração em consultas curtas; encaminhe a terapeuta de EPR.",
+   "Evite dar reasseguramento repetido sobre o conteúdo, que se torna parte do ritual.",
+   "Se houver ideação suicida, psicose, mania ou depressão grave, trate primeiro e discuta a EPR depois."
+  ]
+ },
+ "medidas": [
+  {
+   "nome": "Escala Yale-Brown de Sintomas Obsessivo-Compulsivos (Y-BOCS)",
+   "escala_id": "ybocs",
+   "uso": "Entrevista de 10 itens (0 a 40) aplicada na avaliação, a cada 4 semanas e no fim. Resposta: queda de 35% ou mais; remissão: escore de até 12 mantido (consenso internacional de 2016).",
+   "referencia": "Goodman WK, Price LH, Rasmussen SA, et al. The Yale-Brown Obsessive Compulsive Scale. I. Development, use, and reliability. Arch Gen Psychiatry 1989;46(11):1006-1011. Mataix-Cols D, Fernández de la Cruz L, Nordsletten AE, et al. Towards an international expert consensus for defining treatment response, remission, recovery and relapse in obsessive-compulsive disorder. World Psychiatry 2016;15(1):80-81."
+  },
+  {
+   "nome": "Escala Dimensional Yale-Brown (DY-BOCS)",
+   "escala_id": null,
+   "uso": "Entrevista que avalia a gravidade por dimensão (contaminação, dano, simetria, sexual e religiosa, acumulação). Útil para planejar a hierarquia.",
+   "referencia": "Rosario-Campos MC, Miguel EC, Quatrano S, et al. The Dimensional Yale-Brown Obsessive-Compulsive Scale (DY-BOCS): an instrument for assessing obsessive-compulsive symptom dimensions. Mol Psychiatry 2006;11(5):495-504.",
+   "onde_obter": "Instrumento desenvolvido no PROTOC (HC-FMUSP); solicite ao grupo ou use a versão publicada no artigo original."
+  },
+  {
+   "nome": "Inventário Obsessivo-Compulsivo Revisado (OCI-R)",
+   "escala_id": null,
+   "uso": "Autorrelato de 18 itens, útil para monitorar os sintomas semanalmente. Ponto de corte sugerido: 21.",
+   "referencia": "Foa EB, Huppert JD, Leiberg S, et al. The Obsessive-Compulsive Inventory: development and validation of a short version. Psychol Assess 2002;14(4):485-496.",
+   "onde_obter": "Disponível na literatura científica; confirme os termos de uso da versão brasileira."
+  },
+  {
+   "nome": "Escala de Acomodação Familiar (FAS-IR)",
+   "escala_id": null,
+   "uso": "Entrevista com o familiar sobre participação nos rituais e mudanças na rotina; baseia o plano de redução da acomodação.",
+   "referencia": "Calvocoressi L, Mazure CM, Kasl SV, et al. Family accommodation of obsessive-compulsive symptoms: instrument development and assessment of family behavior. J Nerv Ment Dis 1999;187(10):636-642.",
+   "onde_obter": "Disponível a partir dos autores (Yale OCD Research Clinic); verifique os termos de uso."
+  },
+  {
+   "nome": "Registro de exposições (SUDS)",
+   "escala_id": null,
+   "uso": "A cada exposição: desconforto antes, no pico e depois, de 0 a 100, e crença na previsão. Mostra a habituação e a aprendizagem ao longo das semanas.",
+   "referencia": "Foa EB, Yadin E, Lichner TK. Exposure and response (ritual) prevention for obsessive-compulsive disorder: therapist guide. 2nd ed. New York: Oxford University Press; 2012.",
+   "onde_obter": "Material de impressão neste módulo (registro de exposição)."
+  }
+ ],
+ "dificuldades": {
+  "resistencias": [
+   {
+    "situacao": "Paciente evita começar a exposição",
+    "manejo": "Reveja o racional e a motivação, diminua o primeiro item (nota 20 a 30), proponha fazer juntos na sessão, acentue o controle (“você escolhe o ritmo, mas não escolhe parar o tratamento”) e use entrevista motivacional se necessário."
+   },
+   {
+    "situacao": "Rituais mentais substituem os visíveis",
+    "manejo": "Identifique-os na avaliação, inclua-os na prevenção de resposta (não repetir, contar ou rezar) e crie exposição imaginária aos pensamentos. Pergunte sempre: “o que você faz na cabeça?”."
+   },
+   {
+    "situacao": "Busca de reasseguramento com terapeuta, família ou internet",
+    "manejo": "Combine regras claras, responda uma vez e devolva o foco à incerteza. Reduza os pedidos de forma gradual e envolva a família."
+   },
+   {
+    "situacao": "Insight pobre ou crença supervalorizada",
+    "manejo": "Não confronte a crença. Trabalhe os custos do ritual, use experimentos de baixo risco e combine com ISRS em dose adequada. A EPR ainda funciona em muitos casos."
+   },
+   {
+    "situacao": "O desconforto não cai durante a sessão",
+    "manejo": "Avalie comportamentos de segurança ocultos, tempo curto demais ou rituais mentais. Lembre que a aprendizagem ocorre mesmo sem queda imediata (aprendizagem inibitória) e use a previsão como medida."
+   },
+   {
+    "situacao": "Depressão grave, apatia ou ideação suicida",
+    "manejo": "Trate a depressão (fármaco, ativação) antes ou em paralelo, reduza a dose de exposição e reforce a segurança."
+   },
+   {
+    "situacao": "Paciente apresenta tiques ou TEA associado",
+    "manejo": "Adapte o protocolo (rotinas, linguagem concreta), avalie se o tique ou a rotina são distintos de ritual e considere CBIT para tiques."
+   },
+   {
+    "situacao": "Pais ou cônjuge boicotam o tratamento",
+    "manejo": "Explique o racional, valide o cansaço, faça acordos pequenos e considere sessões de família. Diferencie cuidado de acomodação."
+   }
+  ],
+  "erros": [
+   "Oferecer terapia de apoio, relaxamento ou reestruturação isolada em vez de EPR.",
+   "Dar reasseguramento repetido ao paciente sobre o conteúdo das obsessões, tornando o terapeuta parte do ritual.",
+   "Começar por itens muito altos da hierarquia, provocando abandono.",
+   "Permitir comportamentos de segurança (luvas, álcool em gel, checagem “uma vez”), que mantêm o medo.",
+   "Interromper a exposição no pico de desconforto, reforçando a esquiva.",
+   "Ignorar rituais mentais e a acomodação familiar.",
+   "Prescrever apenas fármaco, em TOC leve a moderado ou em jovens, sem oferecer EPR.",
+   "Suspender o ISRS cedo, sem consolidar a EPR."
+  ]
+ },
+ "farmaco": {
+  "interacao": "ISRS em dose alta e EPR são os dois tratamentos de primeira linha, e a escolha depende de gravidade, preferência e acesso. Em adultos com TOC leve a moderado, a EPR isolada é tão eficaz quanto o fármaco e preserva melhor o ganho depois do fim do tratamento. Em casos graves, com depressão associada ou quando a EPR não está disponível, o ISRS ajuda o paciente a iniciar e tolerar a exposição. Em crianças e adolescentes com TOC moderado a grave, a combinação teve o melhor resultado. Nos pacientes com resposta parcial ao ISRS, acrescentar EPR supera acrescentar antipsicótico (Simpson 2013). Evite doses altas de benzodiazepínicos, que podem reduzir a aprendizagem da exposição. Reduza o ISRS só depois da remissão sustentada, com plano de reforços de EPR.",
+  "combinacoes": [
+   {
+    "condicao": "TOC",
+    "tipo": "potencializacao",
+    "titulo": "EPR para resposta parcial ao ISRS",
+    "texto": "Em pacientes com resposta parcial a ISRS em dose máxima tolerada por 8 a 12 semanas, a estratégia de potencialização mais eficaz é acrescentar EPR, que superou risperidona e placebo em ensaios controlados. Só considere antipsicótico depois de EPR bem conduzida ou quando ela não estiver disponível.",
+    "farmacos": [
+     "sertralina",
+     "fluvoxamina",
+     "fluoxetina",
+     "escitalopram"
+    ]
+   },
+   {
+    "condicao": "TOC",
+    "tipo": "sinergia",
+    "titulo": "ISRS e EPR em TOC moderado a grave",
+    "texto": "Em TOC moderado a grave, ou com depressão e ansiedade intensas, iniciar ISRS e EPR juntos permite que o fármaco reduza a ansiedade antecipatória e facilite o engajamento. Em adultos a combinação nem sempre supera a EPR isolada, e em crianças e adolescentes foi superior a cada tratamento isolado.",
+    "farmacos": [
+     "sertralina",
+     "fluvoxamina",
+     "clomipramina"
+    ]
+   },
+   {
+    "condicao": "TOC",
+    "tipo": "potencializacao",
+    "titulo": "Antipsicótico adjuvante: depois da EPR",
+    "texto": "Risperidona e aripiprazol potencializam o ISRS em parte dos pacientes, sobretudo com tiques, mas têm efeito modesto e riscos metabólicos e motores. Priorize EPR antes de associar antipsicótico.",
+    "farmacos": [
+     "risperidona",
+     "aripiprazol"
+    ]
+   },
+   {
+    "condicao": "TOC",
+    "tipo": "retirada",
+    "titulo": "EPR e retirada do ISRS",
+    "texto": "Pacientes que concluíram EPR com resposta mantêm o ganho com menos recaída depois de suspender o fármaco do que os que dependem só do ISRS. Mantenha o ISRS por pelo menos 12 a 24 meses depois da remissão, reduza de forma gradual e combine reforços de EPR e exposições de manutenção.",
+    "farmacos": [
+     "sertralina",
+     "fluvoxamina",
+     "fluoxetina",
+     "escitalopram"
+    ]
+   },
+   {
+    "condicao": "TOC",
+    "tipo": "cuidado",
+    "titulo": "Benzodiazepínicos durante a EPR",
+    "texto": "Benzodiazepínicos podem reduzir a ansiedade antecipatória, mas em doses altas interferem na aprendizagem da exposição e favorecem o uso como comportamento de segurança. Evite ou mantenha em dose baixa e estável, com plano de retirada.",
+    "farmacos": [
+     "clonazepam",
+     "alprazolam",
+     "lorazepam",
+     "diazepam"
+    ]
+   }
+  ]
+ },
+ "formacao": {
+  "caminho": "A EPR exige formação em TCC e treino específico em TOC, com supervisão de casos. No Brasil, o treino costuma ocorrer em programas universitários de referência (por exemplo, o PROTOC do Instituto de Psiquiatria do HC-FMUSP e programas de ansiedade e TOC de hospitais de clínicas e institutos de psicologia), em cursos de especialização em TCC com módulo de TOC e em formação continuada de associações de TCC. O manual de Foa e Kozak e o manual brasileiro de Cordioli são as referências práticas.",
+  "supervisao": "A supervisão com revisão de casos reais e, se possível, de gravações de sessões de exposição é o que diferencia o terapeuta de EPR. Peça supervisão para obsessões tabu, rituais mentais e casos com comorbidade.",
+  "regulamentacao": "No Brasil a psicoterapia não tem lei específica de regulamentação. Psicólogos e psiquiatras são os profissionais reconhecidos pelos respectivos conselhos (CFP e CFM), e a ABP defende que a psicoterapia faz parte da formação do psiquiatra. A discussão sobre regulamentação segue no Congresso. Confira sempre o registro profissional e a formação específica do terapeuta.",
+  "onde_encontrar": "Ambulatórios universitários e hospitais de ensino com programa de TOC, serviços-escola de psicologia, associações de pacientes e clínicas privadas com terapeutas de TCC treinados em EPR. Ao encaminhar, pergunte se o terapeuta faz exposição com prevenção de resposta e se atende em sessões longas. Associações de TOC e grupos de apoio ajudam a manter o tratamento.",
+  "sus": "A oferta de EPR no SUS é limitada e concentrada em ambulatórios universitários e centros de pesquisa. Em muitos municípios, o paciente com TOC é atendido por psiquiatra e psicólogo da atenção primária ou de CAPS sem treino específico em EPR. Grupos de TCC em TOC conduzidos por psicólogos de ambulatórios e a técnica conduzida pelo próprio médico em consultas breves são alternativas."
+ },
+ "materiais": [
+  {
+   "id": "ciclo-toc-explicacao",
+   "titulo": "O ciclo do TOC",
+   "subtitulo": "Por que o ritual alivia hoje e piora o TOC amanhã",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na primeira ou segunda sessão, depois da psicoeducação, para o paciente e a família.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma e anote o que ficou em dúvida.",
+    "Preencha o ciclo com um exemplo seu.",
+    "Mostre a folha a quem mora com você, se quiser."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que acontece no TOC",
+     "texto": "Todas as pessoas têm, às vezes, pensamentos estranhos: “e se eu deixei o fogão ligado?”, “e se essa mão estiver suja?”, imagens ruins que vêm sem motivo. Quase sempre eles passam. No TOC, a mente trata esses pensamentos como alarmes importantes. Surge a ansiedade, o medo ou um desconforto difícil de explicar, e a pessoa faz algo para se aliviar: lava, checa, conta, reza, pergunta, arruma até ficar “certo”.\n\nO ritual **alivia na hora**. Só que, ao aliviar, ele ensina ao cérebro que o perigo era real e que o ritual é necessário. Na próxima vez, o alarme toca mais forte. É assim que o TOC cresce."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "O ciclo, passo a passo",
+     "itens": [
+      "**Gatilho:** uma situação, objeto ou lembrança (tocar a maçaneta, sair de casa).",
+      "**Obsessão:** o pensamento, a imagem ou a dúvida que aparece (“e se eu me contaminar?”).",
+      "**Desconforto:** ansiedade, medo, nojo ou a sensação de que “não está certo”.",
+      "**Ritual ou evitação:** o que eu faço para me aliviar (lavar, checar, evitar, pedir confirmação).",
+      "**Alívio curto:** o desconforto cai, mas o TOC aprende que o ritual era necessário."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Como o tratamento funciona",
+     "texto": "Na terapia de exposição e prevenção de resposta, você enfrenta aos poucos o que o TOC faz você evitar, sem fazer o ritual. O desconforto sobe, chega a um pico e depois cai sozinho. Cada vez que isso acontece, o cérebro aprende que o medo era exagerado e que você consegue suportar.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "O ciclo no meu caso",
+     "itens": [
+      {
+       "rotulo": "Gatilho",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Obsessão (o pensamento ou a dúvida)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Desconforto (nota de 0 a 100)",
+       "meia": true
+      },
+      {
+       "rotulo": "O que eu faço para aliviar (ritual ou evitação)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que eu temo que aconteceria se eu não fizesse",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inventario-sintomas-toc",
+   "titulo": "Lista dos meus sintomas",
+   "subtitulo": "Para o terapeuta conhecer o seu TOC",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na primeira sessão, para preencher em casa ou na sala de espera. Serve de base para a hierarquia.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Marque com um X o que acontece com você, hoje ou no passado.",
+    "Não precisa ter vergonha: todos esses sintomas são comuns no TOC.",
+    "Se algo não estiver na lista, escreva no final."
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "Contaminação e limpeza",
+     "estilo": "caixa",
+     "itens": [
+      "Medo de sujeira, germes ou doenças",
+      "Evito tocar maçanetas, dinheiro, corrimãos, banheiros públicos",
+      "Lavo as mãos muitas vezes ou por muito tempo",
+      "Banhos longos ou em uma ordem fixa",
+      "Limpo a casa ou os objetos de forma excessiva",
+      "Tenho medo de contaminar outras pessoas",
+      "Medo de produtos químicos, sangue ou outros fluidos"
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Dano, dúvida e checagem",
+     "estilo": "caixa",
+     "itens": [
+      "Medo de causar acidente, incêndio ou inundação por esquecimento",
+      "Checo portas, fogão, tomadas, janelas, torneiras",
+      "Reviso e-mails, mensagens, contas e documentos várias vezes",
+      "Medo de ter atropelado ou machucado alguém sem perceber",
+      "Imagens ou pensamentos de ferir pessoas que amo",
+      "Peço confirmação a outras pessoas ou procuro na internet"
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Simetria, ordem e “estar certo”",
+     "estilo": "caixa",
+     "itens": [
+      "Preciso que as coisas fiquem alinhadas ou em uma ordem exata",
+      "Repito ações até sentir que ficaram “certas”",
+      "Conto passos, objetos ou repito números",
+      "Preciso fazer algo de um jeito ou um número de vezes específico",
+      "Refaço escritas ou tarefas até ficarem perfeitas"
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Pensamentos que me perturbam e me envergonham",
+     "estilo": "caixa",
+     "itens": [
+      "Pensamentos ou imagens sexuais que não quero ter",
+      "Imagens violentas ou impulsos de machucar alguém",
+      "Pensamentos que parecem blasfêmia ou pecado",
+      "Medo de ser uma pessoa má ou de ter feito algo errado",
+      "Dúvidas sobre a minha orientação sexual ou sobre o que sinto pelas pessoas"
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Acumular e guardar",
+     "estilo": "caixa",
+     "itens": [
+      "Tenho muita dificuldade de jogar coisas fora",
+      "Guardo objetos sem utilidade por medo de precisar deles",
+      "Partes da casa ficaram difíceis de usar por causa disso"
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Rituais na minha cabeça",
+     "estilo": "caixa",
+     "itens": [
+      "Rezo ou repito frases para desfazer um pensamento ruim",
+      "Conto ou repito algo mentalmente",
+      "Revejo na cabeça o que fiz para ter certeza",
+      "Tento “cancelar” um pensamento ruim com um pensamento bom"
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Outros",
+     "itens": [
+      {
+       "rotulo": "Outros pensamentos, medos ou rituais",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quanto tempo por dia o TOC toma (horas)",
+       "meia": true
+      },
+      {
+       "rotulo": "Quanto atrapalha o meu dia (0 a 10)",
+       "meia": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "registro-rituais",
+   "titulo": "Registro de rituais",
+   "subtitulo": "Anotar por uma semana, sem tentar mudar nada",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na primeira sessão. O objetivo é medir, e não mudar.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Anote logo depois de cada ritual, ou no final do dia, se não for possível.",
+    "Escreva só os fatos. Não tente fazer diferente nesta semana.",
+    "Traga a folha na próxima consulta."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Hora",
+      "Onde estava / o que aconteceu",
+      "Pensamento ou dúvida",
+      "O que fiz (ritual)",
+      "Tempo gasto (minutos)",
+      "Desconforto antes (0 a 100)"
+     ],
+     "pesos": [
+      0.8,
+      1.8,
+      2,
+      2,
+      1,
+      1.1
+     ],
+     "linhas": [
+      [
+       "Exemplo: 7h40",
+       "Saindo de casa",
+       "E se eu deixei o fogão ligado?",
+       "Voltei e chequei 3 vezes",
+       "10",
+       "70"
+      ]
+     ],
+     "linhas_vazias": 14,
+     "altura": "normal"
+    }
+   ]
+  },
+  {
+   "id": "hierarquia-exposicao",
+   "titulo": "Minha escada de exposição",
+   "subtitulo": "As situações que o TOC me faz evitar, da mais fácil à mais difícil",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas sessões 3 e 4, para construir com o terapeuta.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva as situações que você evita ou que despertam o TOC, cada uma em um degrau.",
+    "Dê uma nota de 0 a 100 para o desconforto que você sentiria em cada uma.",
+    "Os degraus mais fáceis ficam embaixo. Começaremos por um de 30 a 50."
+   ],
+   "blocos": [
+    {
+     "tipo": "etapas",
+     "n": 10,
+     "medida": "Desconforto (0 a 100)",
+     "rotulo": "Situação, da mais difícil (em cima) à mais fácil (embaixo)",
+     "itens": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Exemplo (medo de contaminação)",
+     "texto": "Degrau 1 (30): tocar a maçaneta da porta de casa, sem lavar.\nDegrau 4 (50): usar o corrimão da escada do prédio.\nDegrau 7 (70): sentar em um banco de praça e depois tocar o rosto.\nDegrau 10 (90): tocar a descarga de um banheiro público e comer sem lavar as mãos.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "registro-exposicao",
+   "titulo": "Registro das minhas exposições",
+   "subtitulo": "Uma linha para cada exposição, todos os dias",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Quando começarem as exposições. Peça que traga o registro em toda sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Anote antes, no ponto mais difícil e ao terminar (depois de cerca de 30 a 60 minutos).",
+    "Escreva o que você achava que ia acontecer e o que aconteceu.",
+    "Se fez algum ritual, anote também: isso é um dado, e não um fracasso."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Data",
+      "O que eu fiz (exposição)",
+      "O que achei que ia acontecer (0 a 100)",
+      "Antes (0 a 100)",
+      "Pico (0 a 100)",
+      "Depois (0 a 100)",
+      "Fiz ritual? (sim, não, em parte)",
+      "O que aprendi"
+     ],
+     "pesos": [
+      0.8,
+      1.7,
+      1.7,
+      0.8,
+      0.8,
+      0.8,
+      1,
+      1.7
+     ],
+     "linhas": [
+      [
+       "Exemplo: 12/03",
+       "Toquei a maçaneta e não lavei por 1 hora",
+       "Vou pegar uma doença (80)",
+       "60",
+       "75",
+       "30",
+       "Não",
+       "O medo caiu e eu não adoeci"
+      ]
+     ],
+     "linhas_vazias": 7,
+     "altura": "alta"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Lembrete",
+     "texto": "O desconforto costuma subir, chegar ao pico e cair sozinho. Quanto mais você repete a exposição, menor fica o pico. O que mais ajuda é a prática diária, por tempo suficiente, sem ritual.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "plano-prevencao-resposta",
+   "titulo": "Meu combinado de prevenção de rituais",
+   "subtitulo": "O que vou fazer no lugar do ritual",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Antes da primeira exposição, preenchido com o terapeuta. Revisar a cada semana.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o seu terapeuta e, se quiser, com alguém da família.",
+    "Escreva uma regra para cada ritual. Se for difícil parar de uma vez, comece adiando.",
+    "Guarde em um lugar visível e revise toda semana."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "titulo": "Minhas regras",
+     "colunas": [
+      "Ritual ou evitação",
+      "Minha regra (parar, adiar 15 minutos ou reduzir)",
+      "O que farei no lugar"
+     ],
+     "pesos": [
+      2,
+      2.4,
+      2.4
+     ],
+     "linhas": [
+      [
+       "Exemplo: lavar as mãos 10 vezes",
+       "Lavar só 1 vez, por 20 segundos, e só depois de ir ao banheiro ou comer",
+       "Respirar devagar e voltar à atividade"
+      ]
+     ],
+     "linhas_vazias": 5,
+     "altura": "alta"
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Quando vier a vontade de fazer o ritual",
+     "itens": [
+      "Paro e digo a mim mesmo: “isso é o TOC”.",
+      "Espero 15 minutos sem fazer nada, só observando o desconforto subir e cair.",
+      "Se o desconforto continuar, adio mais 15 minutos.",
+      "Se eu fizer o ritual, anoto a hora e o gatilho, sem me punir, e retomo a regra no próximo gatilho.",
+      "Registro no final do dia o que consegui."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Se escorregar",
+     "itens": [
+      {
+       "rotulo": "Quem posso avisar e como me apoiar",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que vou lembrar nessas horas",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "assinaturas",
+     "titulo": "Combinado",
+     "itens": [
+      "Paciente",
+      "Terapeuta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roteiro-exposicao-imaginaria",
+   "titulo": "Roteiro de exposição imaginária",
+   "subtitulo": "Escrever e ouvir o medo para aprender a conviver com ele",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Quando a exposição ao vivo não for possível ou o medo envolver pensamentos e imagens. Escrever com o terapeuta na sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva na primeira pessoa e no presente, como se estivesse acontecendo agora.",
+    "Inclua o que você vê, sente e pensa. Não suavize: o que assusta precisa estar no roteiro.",
+    "Leia em voz alta ou grave em áudio e escute todos os dias por 30 a 45 minutos, sem ritual."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "Antes de escrever",
+     "itens": [
+      {
+       "rotulo": "O que mais temo que aconteça",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quanto acredito que pode acontecer (0 a 100)",
+       "meia": true
+      },
+      {
+       "rotulo": "Desconforto que sinto ao pensar nisso (0 a 100)",
+       "meia": true
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Exemplo curto",
+     "texto": "Estou saindo de casa e esqueço de checar o fogão. No caminho, penso que ele ficou ligado. A casa pega fogo e eu não estou lá. Sinto o coração disparar. Talvez aconteça, talvez não, e eu nunca vou ter certeza.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Meu roteiro",
+     "linhas_vazias": 14
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Minhas escutas",
+     "colunas": [
+      "Data",
+      "Desconforto no começo (0 a 100)",
+      "No pico (0 a 100)",
+      "No final (0 a 100)",
+      "Quanto tempo (minutos)"
+     ],
+     "pesos": [
+      1,
+      1.5,
+      1.5,
+      1.5,
+      1.3
+     ],
+     "linhas_vazias": 4,
+     "altura": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "testando-responsabilidade",
+   "titulo": "Testando a minha responsabilidade",
+   "subtitulo": "Quanto, de fato, depende só de mim?",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Texto original do Guia, com base na técnica de torta de responsabilidade descrita por van Oppen e Arntz (1994) e usada em protocolos de TCC para TOC.",
+   "quando_entregar": "Quando a responsabilidade inflada mantiver o ritual, na fase intermediária do tratamento.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha um medo específico (por exemplo, “se eu não checar a porta e entrarem em casa, a culpa será minha”).",
+    "Liste, antes de pensar na sua parte, tudo o que mais poderia contribuir.",
+    "No final, calcule a sua parte e compare com o que você sentia."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O medo",
+     "itens": [
+      {
+       "rotulo": "O que eu temo que aconteça",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Quanto acredito que a culpa seria só minha (0 a 100%)",
+       "meia": true
+      },
+      {
+       "rotulo": "Desconforto (0 a 100)",
+       "meia": true
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Todos os fatores que poderiam contribuir",
+     "colunas": [
+      "Fator (outras pessoas, acaso, circunstâncias, falhas de equipamento, vizinhança...)",
+      "Quanto contribuiria (%)"
+     ],
+     "pesos": [
+      4,
+      1
+     ],
+     "linhas": [
+      [
+       "Exemplo: ladrões que decidem entrar",
+       "40"
+      ],
+      [
+       "Exemplo: falha na fechadura",
+       "15"
+      ]
+     ],
+     "linhas_vazias": 5,
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "A minha parte",
+     "itens": [
+      {
+       "rotulo": "Total dos outros fatores (%)",
+       "meia": true
+      },
+      {
+       "rotulo": "A minha parte (100% menos o total)",
+       "meia": true
+      },
+      {
+       "rotulo": "O que eu diria a um amigo com esse mesmo medo",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que isso muda para mim",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Importante",
+     "texto": "O objetivo não é provar que nada vai acontecer, e sim aprender a conviver com a dúvida sem fazer o ritual. Ninguém tem controle total do que acontece.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "guia-familia-toc",
+   "titulo": "Como a família pode ajudar",
+   "subtitulo": "Apoiar o tratamento sem alimentar o TOC",
+   "modelo": "folha",
+   "publico": "familia",
+   "origem": "original",
+   "quando_entregar": "Na sessão com os familiares, nas fases 1 a 3.",
+   "campos_cabecalho": [
+    "Nome do paciente",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com o paciente e combinem juntos o que fazer.",
+    "Mudanças devem ser graduais e combinadas, sem surpresas.",
+    "Cuidar do familiar também faz parte do tratamento."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que é difícil e por que mudar ajuda",
+     "texto": "Quem vive com uma pessoa com TOC costuma ajudar nos rituais para evitar a angústia dela: lava junto, responde às mesmas perguntas, esconde objetos, muda a rotina da casa. Isso é amor e cuidado. Só que, a longo prazo, a ajuda **alimenta o TOC**, porque confirma que o ritual era necessário.\n\nO que mais ajuda é apoiar o esforço da pessoa, e não o ritual."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que ajuda",
+     "estilo": "marcador",
+     "itens": [
+      "Aprender com o terapeuta como o TOC funciona.",
+      "Combinar com o paciente o que você vai deixar de fazer e como dizer isso.",
+      "Reconhecer o esforço, mesmo pequeno: “vi que você ficou sem lavar. Orgulho de você”.",
+      "Manter a rotina da família, sem adaptar tudo ao TOC.",
+      "Procurar apoio para você, se estiver exausto."
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que evitar",
+     "estilo": "marcador",
+     "itens": [
+      "Responder muitas vezes à mesma pergunta de confirmação.",
+      "Fazer o ritual no lugar do paciente ou junto com ele.",
+      "Brigar, ironizar ou dizer “é só parar”.",
+      "Vigiar o paciente ou corrigir rituais sem combinar antes.",
+      "Cobrar resultados rápidos."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Frases que ajudam",
+     "texto": "“Sei que é difícil. Isso é o TOC, e não você.”\n“Eu confio que você consegue passar por isso.”\n“Não vou responder a essa pergunta, mas estou aqui do seu lado.”\n“Parabéns por ter enfrentado isso hoje.”",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Nosso combinado",
+     "colunas": [
+      "O que eu fazia pelo TOC",
+      "O que vou deixar de fazer (e a partir de quando)",
+      "O que vou dizer no lugar"
+     ],
+     "pesos": [
+      2,
+      2.2,
+      2.4
+     ],
+     "linhas_vazias": 4,
+     "altura": "alta"
+    }
+   ]
+  },
+  {
+   "id": "plano-recaida-toc",
+   "titulo": "Meu plano para manter o TOC sob controle",
+   "subtitulo": "Sinais de alerta e exposições de manutenção",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas últimas sessões. Revisar nos reforços de 1, 3 e 6 meses.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o seu terapeuta e guarde em local fácil.",
+    "Um lapso (um ritual de vez em quando) é normal. Recaída é quando o ritual volta a ser regra.",
+    "Ao primeiro sinal, faça exposição na hora."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O que aprendi",
+     "itens": [
+      {
+       "rotulo": "O que mais me ajudou no tratamento",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que o TOC tentou me convencer e não era verdade",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Meus sinais de alerta",
+     "itens": [
+      {
+       "rotulo": "Primeiros sinais de que o TOC pode estar voltando (evitações, rituais, pedidos de confirmação, sono ruim)",
+       "linhas": 3
+      },
+      {
+       "rotulo": "Situações de risco (estresse, doença, mudança, nascimento de filho, luto)",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Se os sinais aparecerem",
+     "itens": [
+      "Percebo e digo: “o TOC está tentando voltar”.",
+      "Faço na hora a exposição do que comecei a evitar, sem ritual.",
+      "Retomo o registro de exposição por uma semana.",
+      "Aviso uma pessoa de confiança.",
+      "Se passar de duas semanas, marco consulta com meu terapeuta e meu médico."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Minhas exposições de manutenção",
+     "colunas": [
+      "Mês",
+      "Exposição que vou fazer uma vez por semana",
+      "Fiz? (sim, não)"
+     ],
+     "pesos": [
+      0.8,
+      4,
+      1
+     ],
+     "linhas": [
+      [
+       "1",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       ""
+      ]
+     ],
+     "altura": "alta"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Apoio",
+     "itens": [
+      {
+       "rotulo": "Pessoas que podem me ajudar",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Meu terapeuta e meu médico (contato)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Sessões de reforço marcadas para",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ybocs-indicacao",
+   "titulo": "Escala Yale-Brown (Y-BOCS)",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Yale-Brown Obsessive Compulsive Scale (Y-BOCS)",
+   "referencia": "Goodman WK, Price LH, Rasmussen SA, et al. The Yale-Brown Obsessive Compulsive Scale. I. Development, use, and reliability. Arch Gen Psychiatry 1989;46(11):1006-1011.",
+   "onde_obter": "Disponível com aplicação e cálculo de escore na aba Escalas deste guia (Psicometria Clínica). Para uso clínico e de pesquisa, siga as condições de uso do detentor.",
+   "motivo": "ferramenta já disponível no guia",
+   "escala_id": "ybocs"
+  }
+ ],
+ "referencias": [
+  {
+   "id": "nice2005",
+   "ref": "National Institute for Health and Care Excellence. Obsessive-compulsive disorder and body dysmorphic disorder: treatment (NICE clinical guideline CG31). London: NICE; 2005.",
+   "tipo": "diretriz",
+   "ano": 2005
+  },
+  {
+   "id": "koran2007",
+   "ref": "Koran LM, Hanna GL, Hollander E, Nestadt G, Simpson HB. Practice guideline for the treatment of patients with obsessive-compulsive disorder. Am J Psychiatry 2007;164(7 Suppl):5-53.",
+   "tipo": "diretriz",
+   "ano": 2007
+  },
+  {
+   "id": "katzman2014",
+   "ref": "Katzman MA, Bleau P, Blier P, et al. Canadian clinical practice guidelines for the management of anxiety, posttraumatic stress and obsessive-compulsive disorders. BMC Psychiatry 2014;14(Suppl 1):S1.",
+   "tipo": "diretriz",
+   "ano": 2014
+  },
+  {
+   "id": "reid2021",
+   "ref": "Reid JE, Laws KR, Drummond L, et al. Cognitive behavioural therapy with exposure and response prevention in the treatment of obsessive-compulsive disorder: a systematic review and meta-analysis of randomised controlled trials. Compr Psychiatry 2021;106:152223.",
+   "tipo": "metanalise",
+   "ano": 2021
+  },
+  {
+   "id": "ost2015",
+   "ref": "Öst LG, Havnen A, Hansen B, Kvale G. Cognitive behavioral treatments of obsessive-compulsive disorder. A systematic review and meta-analysis of studies published 1993-2014. Clin Psychol Rev 2015;40:156-169.",
+   "tipo": "metanalise",
+   "ano": 2015
+  },
+  {
+   "id": "skapinakis2016",
+   "ref": "Skapinakis P, Caldwell DM, Hollingworth W, et al. Pharmacological and psychotherapeutic interventions for management of obsessive-compulsive disorder in adults: a systematic review and network meta-analysis. Lancet Psychiatry 2016;3(8):730-739.",
+   "tipo": "metanalise",
+   "ano": 2016
+  },
+  {
+   "id": "foa2005",
+   "ref": "Foa EB, Liebowitz MR, Kozak MJ, et al. Randomized, placebo-controlled trial of exposure and ritual prevention, clomipramine, and their combination in the treatment of obsessive-compulsive disorder. Am J Psychiatry 2005;162(1):151-161.",
+   "tipo": "ensaio",
+   "ano": 2005
+  },
+  {
+   "id": "simpson2004",
+   "ref": "Simpson HB, Liebowitz MR, Foa EB, et al. Post-treatment effects of exposure therapy and clomipramine in obsessive-compulsive disorder. Depress Anxiety 2004;19(4):225-233.",
+   "tipo": "ensaio",
+   "ano": 2004
+  },
+  {
+   "id": "simpson2008",
+   "ref": "Simpson HB, Foa EB, Liebowitz MR, et al. A randomized, controlled trial of cognitive-behavioral therapy for augmenting pharmacotherapy in obsessive-compulsive disorder. Am J Psychiatry 2008;165(5):621-630.",
+   "tipo": "ensaio",
+   "ano": 2008
+  },
+  {
+   "id": "simpson2013",
+   "ref": "Simpson HB, Foa EB, Liebowitz MR, et al. Cognitive-behavioral therapy vs risperidone for augmenting serotonin reuptake inhibitors in obsessive-compulsive disorder: a randomized clinical trial. JAMA Psychiatry 2013;70(11):1190-1199.",
+   "tipo": "ensaio",
+   "ano": 2013
+  },
+  {
+   "id": "pots2004",
+   "ref": "Pediatric OCD Treatment Study (POTS) Team. Cognitive-behavior therapy, sertraline, and their combination for children and adolescents with obsessive-compulsive disorder: the Pediatric OCD Treatment Study (POTS) randomized controlled trial. JAMA 2004;292(16):1969-1976.",
+   "tipo": "ensaio",
+   "ano": 2004
+  },
+  {
+   "id": "abramowitz2003",
+   "ref": "Abramowitz JS, Foa EB, Franklin ME. Exposure and ritual prevention for obsessive-compulsive disorder: effects of intensive versus twice-weekly sessions. J Consult Clin Psychol 2003;71(2):394-398.",
+   "tipo": "ensaio",
+   "ano": 2003
+  },
+  {
+   "id": "cordioli2003",
+   "ref": "Cordioli AV, Heldt E, Bochi DB, et al. Cognitive-behavioral group therapy in obsessive-compulsive disorder: a randomized clinical trial. Psychother Psychosom 2003;72(4):211-216.",
+   "tipo": "ensaio",
+   "ano": 2003
+  },
+  {
+   "id": "harrison2016",
+   "ref": "Harrison A, de la Cruz LF, Enander J, Radua J, Mataix-Cols D. Cognitive-behavioral therapy for body dysmorphic disorder: a systematic review and meta-analysis of randomized controlled trials. Clin Psychol Rev 2016;48:43-51.",
+   "tipo": "metanalise",
+   "ano": 2016
+  },
+  {
+   "id": "mcguire2014",
+   "ref": "McGuire JF, Ung D, Selles RR, et al. Treating trichotillomania: a meta-analysis of treatment effects and moderators for behavior therapy and serotonin reuptake inhibitors. J Psychiatr Res 2014;58:76-83.",
+   "tipo": "metanalise",
+   "ano": 2014
+  },
+  {
+   "id": "olatunji2014",
+   "ref": "Olatunji BO, Kauffman BY, Meltzer S, Davis ML, Smits JAJ, Powers MB. Cognitive-behavioral therapy for hypochondriasis/health anxiety: a meta-analysis of treatment outcome and moderators. Behav Res Ther 2014;58:65-74.",
+   "tipo": "metanalise",
+   "ano": 2014
+  },
+  {
+   "id": "cooper2017",
+   "ref": "Cooper K, Gregory JD, Walker I, Lambe S, Salkovskis PM. Cognitive behaviour therapy for health anxiety: a systematic review and meta-analysis. Behav Cogn Psychother 2017;45(2):110-123.",
+   "tipo": "metanalise",
+   "ano": 2017
+  },
+  {
+   "id": "craske2014",
+   "ref": "Craske MG, Treanor M, Conway CC, Zbozinek T, Vervliet B. Maximizing exposure therapy: an inhibitory learning approach. Behav Res Ther 2014;58:10-23.",
+   "tipo": "artigo",
+   "ano": 2014
+  },
+  {
+   "id": "salkovskis1985",
+   "ref": "Salkovskis PM. Obsessional-compulsive problems: a cognitive-behavioural analysis. Behav Res Ther 1985;23(5):571-583.",
+   "tipo": "artigo",
+   "ano": 1985
+  },
+  {
+   "id": "vanoppen1994",
+   "ref": "van Oppen P, Arntz A. Cognitive therapy for obsessive-compulsive disorder. Behav Res Ther 1994;32(1):79-87.",
+   "tipo": "artigo",
+   "ano": 1994
+  },
+  {
+   "id": "mataix2016",
+   "ref": "Mataix-Cols D, Fernández de la Cruz L, Nordsletten AE, Lenhard F, Isomura K, Simpson HB. Towards an international expert consensus for defining treatment response, remission, recovery and relapse in obsessive-compulsive disorder. World Psychiatry 2016;15(1):80-81.",
+   "tipo": "artigo",
+   "ano": 2016
+  },
+  {
+   "id": "rosario2006",
+   "ref": "Rosario-Campos MC, Miguel EC, Quatrano S, et al. The Dimensional Yale-Brown Obsessive-Compulsive Scale (DY-BOCS): an instrument for assessing obsessive-compulsive symptom dimensions. Mol Psychiatry 2006;11(5):495-504.",
+   "tipo": "artigo",
+   "ano": 2006
+  },
+  {
+   "id": "goodman1989",
+   "ref": "Goodman WK, Price LH, Rasmussen SA, et al. The Yale-Brown Obsessive Compulsive Scale. I. Development, use, and reliability. Arch Gen Psychiatry 1989;46(11):1006-1011.",
+   "tipo": "artigo",
+   "ano": 1989
+  },
+  {
+   "id": "foa2012",
+   "ref": "Foa EB, Yadin E, Lichner TK. Exposure and response (ritual) prevention for obsessive-compulsive disorder: therapist guide. 2nd ed. New York: Oxford University Press; 2012.",
+   "tipo": "manual",
+   "ano": 2012
+  },
+  {
+   "id": "cordioli2014",
+   "ref": "Cordioli AV, organizador. TOC: manual de terapia cognitivo-comportamental para o transtorno obsessivo-compulsivo. Porto Alegre: Artmed; 2014.",
+   "tipo": "manual",
+   "ano": 2014
+  },
+  {
+   "id": "abramowitz2018",
+   "ref": "Abramowitz JS. Getting over OCD: a 10-step workbook for taking back your life. 2nd ed. New York: Guilford Press; 2018.",
+   "tipo": "livro",
+   "ano": 2018
+  }
+ ]
+}

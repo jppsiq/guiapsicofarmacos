@@ -1,0 +1,2627 @@
+{
+ "id": "tip",
+ "nome": "Terapia interpessoal (TIP)",
+ "siglas": [
+  "TIP",
+  "IPT",
+  "IPT-A",
+  "IPT-G",
+  "IPSRT"
+ ],
+ "sinonimos": [
+  "Psicoterapia interpessoal",
+  "Interpersonal psychotherapy",
+  "Terapia interpessoal de Klerman e Weissman",
+  "Terapia interpessoal e de ritmos sociais",
+  "TIP breve",
+  "TIP em grupo"
+ ],
+ "familia": "psicodinamica-relacional",
+ "resumo": {
+  "o_que_e": "Psicoterapia breve, estruturada e com manual, desenvolvida por Gerald Klerman e Myrna Weissman para a depressão. Parte da ideia de que a depressão acontece em um contexto de relações e de eventos de vida: o luto, as disputas com pessoas importantes, as mudanças de papel (como ser pai ou mãe, perder o emprego, se aposentar, se separar) e as dificuldades de manter relações (déficits interpessoais). O terapeuta explica que a depressão é uma doença tratável, faz um inventário das relações importantes, escolhe com o paciente uma ou duas áreas-problema entre as quatro possíveis e trabalha essas áreas ao longo de 12 a 16 sessões semanais, com técnicas como exploração, análise da comunicação, análise de decisões e dramatização. Não interpreta a infância nem o inconsciente e foca o presente. Existem versões para adolescentes, idosos, grupos, pós-parto, atenção primária, bipolar (terapia interpessoal e de ritmos sociais) e transtornos alimentares.",
+  "para_quem": "Adultos, adolescentes e idosos com depressão, e com adaptações mulheres com depressão pós-parto, pessoas com transtorno bipolar (IPSRT), compulsão alimentar e bulimia, e outros quadros em que há conflito, perda ou isolamento. Exige capacidade de falar sobre relações e eventos recentes e de frequentar sessões semanais. Não é indicada como tratamento isolado na depressão psicótica, na mania, na depressão grave com risco de suicídio iminente e na dependência grave sem tratamento específico.",
+  "como_se_aplica": "Em 12 a 16 sessões semanais de 50 minutos, em três fases. Na fase inicial (sessões 1 a 3), o terapeuta faz o diagnóstico, explica a depressão como doença e define o papel de doente, faz o inventário interpessoal, relaciona o início dos sintomas a eventos nas relações e propõe uma formulação com uma ou duas áreas-problema. Na fase intermediária (sessões 4 a 13), trabalha a área escolhida (luto, disputa, transição de papel ou déficits interpessoais) com técnicas de comunicação e decisão. Na fase final (últimas 2 a 3 sessões), revê o progresso, prepara o término, discute o risco de recaída e a necessidade de manutenção. Também há uma TIP breve, de 4 a 8 sessões, para atenção primária, e a manutenção mensal.",
+  "o_que_entregar": "Folhas para imprimir: Entendendo a terapia interpessoal, A depressão é uma doença tratável, Meu inventário interpessoal, Humor e acontecimentos, As quatro áreas-problema, Meu luto, Uma disputa na minha vida, Uma mudança na minha vida, Analisando uma conversa difícil, Decidindo com calma, Diário de humor e relações, Registro dos ritmos sociais, Meu plano depois da terapia e Como ajudar quem está com depressão (para a família)."
+ },
+ "comparador": {
+  "foco": "Relacionar sintomas ao contexto de relações e de eventos de vida e melhorar a comunicação, o apoio social e a resolução de problemas",
+  "n_sessoes": "12 a 16 sessões semanais; versão breve de 4 a 8 sessões; manutenção mensal opcional",
+  "duracao_sessao": "50 minutos",
+  "frequencia": "Semanal, com espaçamento na fase final e manutenção mensal em risco de recaída",
+  "formatos": [
+   "individual",
+   "grupo",
+   "digital"
+  ],
+  "tarefa_de_casa": false,
+  "treino_exigido": "Moderado a alto: curso de formação em TIP, leitura do manual e supervisão de casos. Elementos podem ser usados por psiquiatras em consultas breves",
+  "sus": "raro",
+  "melhor_para": [
+   "Depressão leve a moderada, em adultos, adolescentes e idosos, quando há perdas, conflitos ou transições de papel",
+   "Depressão pós-parto, em que a mudança de papel é central",
+   "Depressão recorrente em manutenção (TIP mensal) e transtorno bipolar (IPSRT)",
+   "Compulsão alimentar e bulimia, como alternativa à TCC",
+   "Pessoas que preferem uma terapia breve, estruturada, com foco no presente e sem exposição ou tarefas pesadas"
+  ],
+  "limites": [
+   "Poucos terapeutas treinados em TIP no Brasil, e poucas vagas na rede pública",
+   "Em depressão grave, psicótica ou com risco de suicídio, a TIP isolada não basta e precisa de associação ao tratamento farmacológico e a outras medidas",
+   "Evidência mais fraca em ansiedade, TEPT e luto prolongado do que em depressão",
+   "Menos ênfase em técnicas comportamentais e de exposição, o que pode ser desvantagem em fobias, TOC e pânico",
+   "Depende de que o paciente consiga identificar um foco relacional claro"
+  ]
+ },
+ "visao_geral": {
+  "origem": "A TIP foi desenvolvida nos anos 1970 e 1980, em Yale e depois em Nova York, por Gerald Klerman, Myrna Weissman e colaboradores, a partir da teoria do apego e da psiquiatria interpessoal de Adolf Meyer e Harry Stack Sullivan, para estudar a eficácia da psicoterapia na depressão. O manual foi publicado em 1984 e atualizado em 2000 e 2018 (Klerman 1984; Weissman 2018). O programa colaborativo do Instituto Nacional de Saúde Mental dos Estados Unidos mostrou que a TIP era tão eficaz quanto a TCC e o antidepressivo em depressão leve a moderada (Elkin 1989). Desde então, a TIP foi adaptada para adolescentes (IPT-A), idosos, pós-parto, grupos, manutenção, bipolar (IPSRT), transtornos alimentares e atenção primária em países de baixa renda (Bolton 2003; OMS 2016).",
+  "modelo": "O modelo é pragmático e combina três ideias. Primeira, a depressão é uma doença médica, com sintomas, curso e tratamento, e a pessoa assume um papel temporário de doente, que alivia a culpa e a autocrítica. Segunda, a depressão se desenvolve e se mantém em um contexto social e interpessoal: eventos de vida e relações problemáticas desencadeiam e mantêm a depressão, e a depressão por sua vez piora as relações. Terceira, ao melhorar as relações e o apoio social, e ao resolver o problema interpessoal atual, os sintomas melhoram. O terapeuta não busca causas na infância ou em conflitos inconscientes, mas liga o início dos sintomas a acontecimentos recentes nas relações. Define uma ou duas áreas-problema (luto, disputa interpessoal, transição de papel, déficits interpessoais) e trabalha com estratégias específicas para cada uma. A relação terapêutica é calorosa, ativa e de apoio. Não há tarefa de casa formal, e o trabalho se faz entre as sessões ao tentar o que foi combinado nas relações.",
+  "conceitos": [
+   {
+    "termo": "Papel de doente",
+    "texto": "A depressão é apresentada como doença tratável, e a pessoa recebe uma permissão temporária para ter dificuldades, junto com a expectativa de colaborar no tratamento. Reduz a culpa e a autocrítica e organiza o tratamento."
+   },
+   {
+    "termo": "Inventário interpessoal",
+    "texto": "Levantamento das pessoas importantes da vida do paciente, da natureza das relações, das expectativas mútuas, do que é satisfatório e do que não é, e do que o paciente gostaria de mudar."
+   },
+   {
+    "termo": "Formulação interpessoal",
+    "texto": "Resumo curto, compartilhado com o paciente, que liga os sintomas ao contexto de relações e define as áreas-problema."
+   },
+   {
+    "termo": "Luto",
+    "texto": "Área-problema relacionada à morte de uma pessoa importante, em que o foco é facilitar o luto e restabelecer interesses e relações."
+   },
+   {
+    "termo": "Disputa interpessoal",
+    "texto": "Conflito com um parceiro, familiar, colega ou chefe, com expectativas diferentes e não ditas. Passa por fases: renegociação, impasse e dissolução."
+   },
+   {
+    "termo": "Transição de papel",
+    "texto": "Mudança importante na vida (casamento, separação, nascimento de um filho, mudança de cidade, doença, perda do emprego, aposentadoria) que exige novos papéis e perde antigos."
+   },
+   {
+    "termo": "Déficits interpessoais",
+    "texto": "Isolamento social, relações escassas ou insatisfatórias, dificuldade de iniciar e manter relações. Usada quando não há luto, disputa ou transição claros."
+   },
+   {
+    "termo": "Análise da comunicação",
+    "texto": "Exame de conversas específicas e difíceis, para identificar mensagens ambíguas, suposições e silêncios, e treinar formas mais claras de comunicar."
+   },
+   {
+    "termo": "Análise de decisões",
+    "texto": "Exame sistemático das opções disponíveis diante de um problema, com vantagens e desvantagens, e escolha de um plano de ação."
+   },
+   {
+    "termo": "Dramatização",
+    "texto": "Ensaio, na sessão, de uma conversa difícil que o paciente terá com alguém, com feedback do terapeuta."
+   },
+   {
+    "termo": "Ritmos sociais (IPSRT)",
+    "texto": "Regularidade das rotinas diárias (acordar, comer, trabalhar, dormir, contato social). Na terapia interpessoal e de ritmos sociais, a regularização dos ritmos protege de episódios de humor no transtorno bipolar."
+   },
+   {
+    "termo": "Término como evento",
+    "texto": "O fim da terapia é tratado como uma transição, com revisão do progresso, expressão de emoções e discussão dos sinais de recaída."
+   }
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão",
+   "populacao": "Adultos com depressão maior de leve a moderada, e com adaptações em quadros mais graves em associação ao fármaco",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "A TIP é eficaz no tratamento agudo da depressão em adultos. Uma meta-análise de 38 estudos mostrou efeito moderado a grande em relação a controles, sem diferença significativa em relação a outras psicoterapias e ao tratamento farmacológico, e com efeito adicional quando associada ao fármaco (Cuijpers 2011). Uma revisão com participação de autores brasileiros chegou a conclusões semelhantes (de Mello 2005). O programa colaborativo do NIMH mostrou resultados semelhantes aos da imipramina e da TCC em depressão leve a moderada, com vantagem do fármaco nos casos mais graves (Elkin 1989). A TIP é recomendada como primeira linha na depressão leve a moderada pelas diretrizes canadenses e britânicas (Parikh 2016; NICE 2022), e a diretriz da Associação Médica Brasileira reconhece a TIP entre as psicoterapias com evidência (Fleck 2009).",
+   "fontes": [
+    "cuijpers2011",
+    "demello2005",
+    "elkin1989",
+    "parikh2016",
+    "nice2022",
+    "fleck2009"
+   ]
+  },
+  {
+   "condicao": "Depressão pós-parto",
+   "populacao": "Gestantes e puérperas com depressão",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "Em um ensaio com mulheres com depressão pós-parto, a TIP em 12 sessões foi mais eficaz que a lista de espera, com melhora do humor e do ajustamento social (O'Hara 2000). Uma meta-análise de tratamentos da depressão perinatal encontrou eficácia da TIP e da TCC, com efeito moderado, e vantagem da TIP sobre tratamentos habituais (Sockol 2011). A mudança de papel (maternidade) é uma das áreas centrais e, por não envolver fármaco, a TIP é uma opção valiosa na gestação e na lactação.",
+   "fontes": [
+    "ohara2000",
+    "sockol2011"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Adolescentes com depressão (TIP-A), em 12 sessões com envolvimento dos pais",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "2",
+   "evidencia_texto": "Em ensaios de efetividade com adolescentes em clínicas escolares e ambulatórios, a TIP-A reduziu sintomas depressivos e melhorou o funcionamento em comparação com o cuidado habitual (Mufson 2004). Meta-análises indicam efeito favorável (Cuijpers 2016). A TCC e a fluoxetina têm evidência mais ampla na adolescência, e a TIP-A é alternativa quando o foco são conflitos familiares e escolares e a TCC não está disponível.",
+   "fontes": [
+    "mufson2004",
+    "cuijpers2016"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Idosos com depressão, na fase aguda e na manutenção",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "2",
+   "evidencia_texto": "Em idosos com depressão recorrente, a manutenção com nortriptilina e TIP mensal teve a menor taxa de recaída, seguida do fármaco isolado, e a TIP isolada ofereceu proteção menor (Reynolds 1999). Em adultos com depressão recorrente, a TIP de manutenção mensal prolongou o tempo livre de recaída em comparação com o placebo (Frank 1990). Perdas, luto e mudanças de papel são frequentes na velhice e são alvos da TIP.",
+   "fontes": [
+    "reynolds1999",
+    "frank1990"
+   ]
+  },
+  {
+   "condicao": "Manutenção bipolar",
+   "populacao": "Adultos com transtorno bipolar I e II, em terapia interpessoal e de ritmos sociais (IPSRT)",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "P",
+   "evidencia_texto": "Em um ensaio com pacientes com transtorno bipolar I, a IPSRT, associada à medicação, aumentou a regularidade dos ritmos sociais e se associou a maior tempo até um novo episódio em comparação com o manejo clínico intensivo, com benefício principalmente sobre a recorrência de depressão (Frank 2005). A IPSRT é adjuvante ao estabilizador de humor, e não o substitui.",
+   "fontes": [
+    "frank2005"
+   ]
+  },
+  {
+   "condicao": "Depressão bipolar",
+   "populacao": "Adultos com depressão bipolar aguda",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "P",
+   "evidencia_texto": "Em um ensaio de um ano do STEP-BD com depressão bipolar, as psicoterapias intensivas (incluindo a IPSRT, a TCC e a terapia focada na família) levaram a maior taxa de recuperação e a mais tempo de humor estável que o cuidado colaborativo breve (Miklowitz 2007). A psicoterapia é adjuvante ao tratamento farmacológico do episódio.",
+   "fontes": [
+    "miklowitz2007"
+   ]
+  },
+  {
+   "condicao": "Compulsão alimentar",
+   "populacao": "Adultos com transtorno de compulsão alimentar",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "Em um ensaio com adultos com compulsão alimentar, a TIP em grupo e a TCC em grupo reduziram os episódios de compulsão, com resultados semelhantes e manutenção do ganho em seguimento (Wilfley 2002). Uma meta-análise de tratamentos psicológicos e farmacológicos da compulsão alimentar confirmou a eficácia das psicoterapias com resultados favoráveis (Hilbert 2019). A TCC é a primeira linha, e a TIP é alternativa bem sustentada.",
+   "fontes": [
+    "wilfley2002",
+    "hilbert2019"
+   ]
+  },
+  {
+   "condicao": "Bulimia nervosa",
+   "populacao": "Adultos com bulimia nervosa",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "Em ensaio com bulimia, a TIP teve resultados semelhantes aos da TCC no seguimento de um ano, com resposta mais lenta no início do tratamento e menos eficácia na redução dos comportamentos purgativos nas fases iniciais (Fairburn 1993). A TCC é a primeira linha, e a TIP é alternativa quando ela não é possível ou não funciona.",
+   "fontes": [
+    "fairburn1993"
+   ]
+  },
+  {
+   "condicao": "TEPT",
+   "populacao": "Adultos com TEPT crônico, sem trauma recente",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "C",
+   "papel": "A",
+   "evidencia_texto": "Em um ensaio com adultos com TEPT crônico, a TIP, a exposição prolongada e o relaxamento melhoraram os sintomas. A exposição foi superior ao relaxamento, e a TIP teve benefício intermediário, sem superar a exposição (Markowitz 2015). A TIP é opção para quem recusa a exposição, e as terapias focadas no trauma são a primeira linha.",
+   "fontes": [
+    "markowitz2015"
+   ]
+  },
+  {
+   "condicao": "Fobia social",
+   "populacao": "Adultos com fobia social",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "C",
+   "papel": "A",
+   "evidencia_texto": "Em um ensaio com adultos com fobia social, a terapia cognitiva foi superior à TIP, e ambas melhoraram os sintomas (Stangier 2011). A TIP é uma alternativa de segunda linha quando a TCC com exposição não está disponível, e a evidência nos transtornos de ansiedade é menos robusta que na depressão (Cuijpers 2016).",
+   "fontes": [
+    "stangier2011",
+    "cuijpers2016"
+   ]
+  },
+  {
+   "condicao": "Luto prolongado",
+   "populacao": "Adultos com luto complicado ou prolongado",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "C",
+   "papel": "A",
+   "evidencia_texto": "Em um ensaio com adultos com luto complicado, a terapia específica para o luto complicado foi superior à TIP em taxa de resposta (Shear 2005). A TIP ajuda nos quadros de luto com depressão e com problemas interpessoais, e quando o luto complicado é o problema central, a terapia específica para o luto tem melhor evidência.",
+   "fontes": [
+    "shear2005"
+   ]
+  }
+ ],
+ "contraindicacoes": [
+  "Depressão psicótica, catatonia, estupor e depressão grave com risco de suicídio iminente: priorize a segurança e o tratamento biológico (fármacos, ECT). A TIP pode ser associada quando houver estabilidade.",
+  "Mania, hipomania e episódios mistos: a TIP isolada não trata o episódio. Use estabilizador e reintroduza a psicoterapia na fase de manutenção ou depressão.",
+  "Intoxicação, dependência grave e uso ativo de substâncias sem tratamento específico: integre o tratamento da dependência.",
+  "Déficit cognitivo moderado a grave e delirium: a TIP exige memória e reflexão sobre as relações.",
+  "Violência doméstica em curso: priorize a segurança. Evite sessões conjuntas com o agressor e articule a rede de proteção (CRAS, CREAS, Ligue 180)."
+ ],
+ "encaminhar": [
+  "Risco de suicídio com plano ou intenção, tentativa recente ou comportamentos de risco: avaliação psiquiátrica imediata e plano de segurança.",
+  "Depressão psicótica, melancólica grave ou catatônica: manejo psiquiátrico com antidepressivo, antipsicótico ou ECT, e TIP depois, se indicada.",
+  "Transtorno bipolar com episódio agudo: estabilização farmacológica e psicoeducação. A IPSRT entra na manutenção.",
+  "Luto prolongado intenso, com ideação suicida, evitamento e prejuízo grave: terapia específica para o luto prolongado e avaliação psiquiátrica.",
+  "TEPT e trauma importante: exposição prolongada, CPT ou EMDR, e TIP como alternativa.",
+  "Violência doméstica, abuso ou negligência: rede de proteção e serviços especializados (CRAS, CREAS, Delegacia da Mulher, Ligue 180, conselho tutelar)."
+ ],
+ "formato": {
+  "sessoes": "Formato padrão de 12 a 16 sessões semanais de 50 minutos, em três fases. Há a TIP breve (4 a 8 sessões, em atenção primária), a TIP em grupo, a TIP-A (12 sessões para adolescentes, com uma sessão com os pais) e a manutenção com sessões mensais por até três anos em casos de risco de recaída.",
+  "duracao": "50 minutos por sessão individual; 90 minutos em grupo.",
+  "frequencia": "Semanal na fase aguda, com espaçamento (quinzenal e mensal) na manutenção.",
+  "modalidades": [
+   "TIP individual de 12 a 16 sessões, para adultos",
+   "TIP breve de 4 a 8 sessões, para atenção primária",
+   "TIP em grupo, inclusive o modelo da OMS para atenção primária e comunidades",
+   "TIP-A, para adolescentes, com envolvimento dos pais",
+   "TIP de manutenção mensal, para depressão recorrente",
+   "IPSRT, terapia interpessoal e de ritmos sociais, para transtorno bipolar",
+   "TIP para depressão pós-parto, para compulsão alimentar e bulimia",
+   "Atendimento por telefone ou vídeo, com adaptações"
+  ],
+  "fases": [
+   {
+    "nome": "Fase inicial",
+    "sessoes": "Sessões 1 a 3",
+    "objetivo": "Diagnosticar a depressão, explicar que é uma doença tratável e definir o papel de doente, fazer o inventário interpessoal, formular e escolher a área-problema, combinar o contrato."
+   },
+   {
+    "nome": "Fase intermediária",
+    "sessoes": "Sessões 4 a 13",
+    "objetivo": "Trabalhar a área-problema (luto, disputa, transição, déficits) com exploração, análise da comunicação, análise de decisões e dramatização, e acompanhar o humor."
+   },
+   {
+    "nome": "Fase final",
+    "sessoes": "Últimas 2 a 3 sessões",
+    "objetivo": "Rever o progresso, preparar o término, discutir sinais de recaída e a necessidade de manutenção ou de encaminhamento."
+   },
+   {
+    "nome": "Manutenção",
+    "sessoes": "Mensal, por 6 a 36 meses",
+    "objetivo": "Em depressão recorrente ou bipolar, manter os ganhos, rever a rotina e as relações e identificar sinais precoces."
+   }
+  ]
+ },
+ "roteiro": [
+  {
+   "etapa": "Sessão 1: diagnóstico, psicoeducação e papel de doente",
+   "objetivo": "Diagnosticar, explicar a depressão e estabelecer o contrato da terapia.",
+   "conteudo": [
+    "Avaliar sintomas, risco de suicídio, comorbidades e histórico de tratamento, com PHQ-9, HAM-D, C-SSRS e outras medidas",
+    "Explicar que a depressão é uma doença tratável, com sintomas conhecidos e boa resposta, e que a culpa e a autocrítica fazem parte dos sintomas",
+    "Definir o papel de doente: tempo para se recuperar, redução temporária de exigências e compromisso com o tratamento",
+    "Explicar a estrutura da TIP: 12 a 16 sessões, foco nas relações e nos acontecimentos atuais"
+   ],
+   "tarefa": "Ler Entendendo a terapia interpessoal e A depressão é uma doença tratável.",
+   "materiais": [
+    "entendendo-tip",
+    "depressao-doenca"
+   ],
+   "tecnicas": [
+    "avaliacao-diagnostica-tip"
+   ]
+  },
+  {
+   "etapa": "Sessões 2 e 3: inventário interpessoal e formulação",
+   "objetivo": "Mapear as relações, ligar os sintomas aos eventos e escolher a área-problema.",
+   "conteudo": [
+    "Fazer o inventário interpessoal: quem são as pessoas importantes, como são as relações, o que é bom e o que é ruim",
+    "Relacionar o início dos sintomas a acontecimentos nas relações (linha do tempo de humor e eventos)",
+    "Formular em uma ou duas áreas-problema e combinar o foco com o paciente",
+    "Definir metas para as próximas semanas"
+   ],
+   "tarefa": "Preencher Meu inventário interpessoal e Humor e acontecimentos.",
+   "materiais": [
+    "inventario-interpessoal",
+    "humor-eventos",
+    "areas-problema"
+   ],
+   "tecnicas": [
+    "inventario-interpessoal",
+    "formulacao-foco"
+   ]
+  },
+  {
+   "etapa": "Fase intermediária: luto",
+   "objetivo": "Facilitar o luto e restabelecer interesses e relações.",
+   "conteudo": [
+    "Contar a história da relação e da morte, com emoções e memórias positivas e negativas",
+    "Identificar emoções bloqueadas e incentivar a expressão",
+    "Explorar o que mudou na vida e quais relações e atividades podem ser retomadas",
+    "Planejar novos vínculos e atividades que preencham o espaço da perda"
+   ],
+   "tarefa": "Preencher Meu luto e retomar uma atividade ou relação adiada.",
+   "materiais": [
+    "meu-luto"
+   ],
+   "tecnicas": [
+    "luto-tip"
+   ]
+  },
+  {
+   "etapa": "Fase intermediária: disputas interpessoais",
+   "objetivo": "Identificar o estágio da disputa e buscar um plano de renegociação.",
+   "conteudo": [
+    "Descrever a disputa: quem, em que terreno, quais expectativas diferentes de cada lado",
+    "Identificar o estágio (renegociação, impasse, dissolução) e decidir o plano",
+    "Analisar conversas específicas e ensaiar novas formas de comunicar",
+    "Avaliar se a relação pode mudar ou se é preciso encerrá-la"
+   ],
+   "tarefa": "Preencher Uma disputa na minha vida e tentar uma conversa combinada.",
+   "materiais": [
+    "disputa-interpessoal",
+    "analise-conversa",
+    "decisao-calma"
+   ],
+   "tecnicas": [
+    "disputas-tip",
+    "analise-comunicacao",
+    "decisao-dramatizacao"
+   ]
+  },
+  {
+   "etapa": "Fase intermediária: transições de papel",
+   "objetivo": "Reconhecer o que se perdeu e o que se ganha, e desenvolver novas habilidades e apoios.",
+   "conteudo": [
+    "Descrever o papel antigo e o novo: perdas, ganhos e emoções",
+    "Explorar a ambivalência e o luto pelo papel antigo",
+    "Identificar habilidades novas necessárias e fontes de apoio",
+    "Planejar passos concretos na adaptação ao novo papel"
+   ],
+   "tarefa": "Preencher Uma mudança na minha vida e dar o primeiro passo combinado.",
+   "materiais": [
+    "mudanca-vida",
+    "decisao-calma"
+   ],
+   "tecnicas": [
+    "transicoes-papel",
+    "decisao-dramatizacao"
+   ]
+  },
+  {
+   "etapa": "Fase intermediária: déficits interpessoais",
+   "objetivo": "Reduzir o isolamento e desenvolver relações satisfatórias.",
+   "conteudo": [
+    "Revisar relações passadas e atuais, com seus padrões",
+    "Usar a relação terapêutica como modelo e laboratório",
+    "Treinar habilidades de iniciar e manter relações com dramatização",
+    "Planejar contatos sociais e atividades em grupo"
+   ],
+   "tarefa": "Usar o Diário de humor e relações e dar um passo de contato por semana.",
+   "materiais": [
+    "diario-humor-relacoes",
+    "analise-conversa"
+   ],
+   "tecnicas": [
+    "deficits-interpessoais",
+    "decisao-dramatizacao"
+   ]
+  },
+  {
+   "etapa": "Bipolar: ritmos sociais (IPSRT)",
+   "objetivo": "Regularizar as rotinas, reduzir o impacto de eventos e manter o humor estável.",
+   "conteudo": [
+    "Registrar horários de acordar, primeiro contato social, início das atividades, refeição e sono",
+    "Identificar eventos que desregulam o ritmo (viagens, conflitos, mudanças de turno)",
+    "Planejar rotinas estáveis e como manter o ritmo diante de perdas e conflitos",
+    "Trabalhar a área-problema interpessoal em paralelo"
+   ],
+   "tarefa": "Preencher o Registro dos ritmos sociais todos os dias.",
+   "materiais": [
+    "ritmos-sociais"
+   ],
+   "tecnicas": [
+    "ipsrt"
+   ]
+  },
+  {
+   "etapa": "Fase final e término",
+   "objetivo": "Consolidar os ganhos, preparar o término e planejar a manutenção.",
+   "conteudo": [
+    "Rever os problemas trabalhados, o progresso e o que o paciente fez por si",
+    "Reconhecer as emoções ligadas ao término (tristeza, orgulho, medo)",
+    "Discutir sinais de recaída e plano de ação",
+    "Decidir sobre sessões de reforço ou manutenção mensal, ou encaminhamento"
+   ],
+   "tarefa": "Preencher Meu plano depois da terapia e compartilhar com alguém de confiança.",
+   "materiais": [
+    "plano-pos-tip",
+    "familia-depressao"
+   ],
+   "tecnicas": [
+    "encerramento-tip",
+    "tip-consulta"
+   ]
+  }
+ ],
+ "tecnicas": [
+  {
+   "id": "avaliacao-diagnostica-tip",
+   "nome": "Diagnóstico, psicoeducação e papel de doente",
+   "tambem_chamada": [
+    "Sessão 1 da TIP",
+    "Papel de doente",
+    "Explicação da depressão",
+    "Contrato terapêutico"
+   ],
+   "o_que_e": "Procedimento da primeira sessão em que o terapeuta confirma o diagnóstico (depressão maior ou outro quadro), avalia o risco, explica que a depressão é uma doença tratável, com sintomas e curso conhecidos, e atribui ao paciente um papel temporário de doente, que alivia a culpa e a autocrítica e estimula a colaboração. Apresenta a TIP, define o contrato (número de sessões, frequência, foco nas relações) e discute o tratamento farmacológico, quando indicado. O paciente sai da sessão sabendo o que tem, o que se espera dele e o que esperar do tratamento.",
+   "quando_usar": "Na sessão 1 e nas primeiras sessões, e sempre que o paciente se culpar pela doença ou desvalorizar o tratamento.",
+   "passos": [
+    "Revise os sintomas depressivos atuais e sua duração: humor, interesse, sono, apetite, energia, concentração, culpa, pensamentos de morte. Aplique o PHQ-9 e, se necessário, o HAM-D ou o MADRS. Avalie o risco de suicídio e use o C-SSRS.",
+    "Pesquise comorbidades (ansiedade, uso de substâncias, bipolaridade, TEPT) e a história de tratamentos anteriores, de episódios prévios e de resposta a fármacos. Cheque o rastreio de bipolaridade (MDQ) antes de tratar só com antidepressivo.",
+    "Dê o diagnóstico com clareza e esperança: “Os seus sintomas indicam um episódio de depressão. É uma doença comum, com tratamento eficaz, e não é fraqueza nem culpa sua”. Peça que o paciente diga com as próprias palavras o que entendeu.",
+    "Defina o papel de doente: a depressão é doença, e a pessoa pode, por um tempo, reduzir as exigências e pedir ajuda. Ao mesmo tempo, o papel inclui obrigações: comparecer às sessões, tomar a medicação combinada, tentar mudanças e comunicar dificuldades. Evite a ideia de que o paciente deve “ficar bem sozinho”.",
+    "Explique a conexão entre depressão e relações: a depressão afeta as relações, e os problemas de relação alimentam a depressão. Dê um exemplo simples: “Quando alguém está deprimido, se isola e fica irritado, e as pessoas se afastam. Aí o isolamento piora o humor”.",
+    "Apresente a TIP: 12 a 16 sessões semanais, foco nos problemas atuais com as pessoas importantes, sem aprofundar a infância, e com a meta de reduzir os sintomas e melhorar as relações. Combine horários, faltas e contatos entre as sessões.",
+    "Discuta o tratamento farmacológico: indique ou mantenha o antidepressivo conforme a gravidade (moderada a grave, recorrente, crônica), explique o tempo de ação e os efeitos adversos e combine o acompanhamento. Se o paciente não quer o fármaco, respeite e registre.",
+    "Entregue a folha A depressão é uma doença tratável e Entendendo a terapia interpessoal. Peça que o paciente anote as pessoas importantes da sua vida, para o inventário da próxima sessão."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "O que você descreve, tristeza, cansaço, sono ruim e falta de vontade há dois meses, é típico de um episódio de depressão. É uma doença, como a hipertensão, e tem tratamento."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Mas eu sinto que a culpa é minha. Eu deveria ser mais forte."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Muita gente com depressão pensa isso, e essa autocrítica faz parte da doença. Nós vamos chamá-la de ‘papel de doente’: por um tempo, você não precisa dar conta de tudo, e vamos trabalhar juntos para você melhorar."
+    },
+    {
+     "quem": "paciente",
+     "texto": "E como essa terapia ajuda?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "A depressão e as suas relações se influenciam. Vamos olhar o que está acontecendo com as pessoas importantes da sua vida e achar caminhos que aliviem os sintomas."
+    }
+   ],
+   "cuidados": [
+    "Não minimize o risco de suicídio. Pergunte de modo direto e combine o plano de segurança antes de seguir.",
+    "Evite o papel de doente como desculpa para a passividade. Combine uma agenda mínima de atividades.",
+    "Em bipolaridade, depressão psicótica ou melancólica grave, priorize o tratamento biológico e use a TIP como complemento.",
+    "Cuide da linguagem: doença tratável, e não defeito de caráter. Evite promessas de cura rápida.",
+    "Registre a medicação, o plano e as metas para consultar nas sessões seguintes."
+   ],
+   "versao_curta": "Em 3 minutos: “Isso é depressão, uma doença tratável, e não culpa sua. Por um tempo você pode reduzir as exigências e pedir ajuda. Vamos entender o que está acontecendo nas suas relações e na sua vida”.",
+   "materiais": [
+    "entendendo-tip",
+    "depressao-doenca"
+   ]
+  },
+  {
+   "id": "inventario-interpessoal",
+   "nome": "Inventário interpessoal e linha do tempo de humor e eventos",
+   "tambem_chamada": [
+    "Interpersonal inventory",
+    "Mapa das relações",
+    "Linha do tempo de humor",
+    "Revisão das relações"
+   ],
+   "o_que_e": "Levantamento sistemático, nas primeiras sessões, das pessoas importantes da vida do paciente (família, parceiro, amigos, colegas, chefia, comunidade, religião), da natureza de cada relação (frequência de contato, atividades em comum, expectativas, o que é satisfatório e o que não é, o que o paciente gostaria de mudar) e dos eventos recentes de vida. Complementado por uma linha do tempo em que se registra o humor ao longo do tempo e os acontecimentos nas relações, para ligar o início da depressão a eventos interpessoais. É a base da formulação e da escolha da área-problema.",
+   "quando_usar": "Nas sessões 2 e 3, e sempre que surgir uma pessoa ou um evento importante novo. Também pode ser retomado no término.",
+   "passos": [
+    "Explique o objetivo: “Vamos conhecer as pessoas importantes da sua vida e como são as suas relações com elas, para entender o que ajuda e o que atrapalha o seu humor”. Peça que o paciente cite as pessoas mais próximas e as que lhe causam mais dificuldade.",
+    "Para cada pessoa, explore a relação: quantas vezes se veem, o que fazem juntos, o que o paciente espera da pessoa e o que ela espera dele, o que é bom e o que é ruim, o que o paciente gostaria de mudar e o que acha possível mudar.",
+    "Explore também as relações perdidas, os afastamentos e as pessoas com quem o paciente gostaria de estar mais perto. Pergunte sobre quem poderia apoiá-lo hoje.",
+    "Avalie a rede de apoio: quem escuta, quem ajuda em coisas práticas, quem critica. Note quem sabe da depressão e quem não sabe.",
+    "Pergunte sobre eventos nos últimos 6 a 12 meses: mortes, separações, mudanças de casa ou de emprego, nascimentos, doenças, conflitos, aposentadoria. Registre a data aproximada de cada evento.",
+    "Monte uma linha do tempo com o paciente: marque o início dos sintomas, os períodos de piora e de melhora, e os eventos ao redor. Pergunte: “O que estava acontecendo na sua vida nessa época?”.",
+    "Procure padrões: a depressão começou depois de uma perda? De um conflito? De uma mudança de papel? Há um tipo de relação que se repete (por exemplo, ser sempre o cuidador, ou sempre brigar com a chefia)?",
+    "Resuma em voz alta o que você entendeu e peça correções. Esse resumo é o início da formulação interpessoal."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Fale das pessoas mais importantes da sua vida hoje. Quem vem à cabeça?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Minha esposa, meu filho de dois anos, minha mãe e um colega de trabalho."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos começar pela sua esposa. Como está a relação entre vocês hoje, e como estava antes de o seu filho nascer?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Antes a gente saía e conversava. Agora ela só fala do bebê, e eu me sinto sozinho."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Quando a depressão começou, em relação ao nascimento do seu filho?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Uns três meses depois. Foi quando eu comecei a me isolar."
+    }
+   ],
+   "cuidados": [
+    "Não transforme o inventário em lista de queixas. Pergunte também o que funciona e quais relações dão apoio.",
+    "Evite julgar as pessoas citadas. Mantenha o foco na experiência do paciente e nas expectativas de cada lado.",
+    "Cuide dos temas sensíveis (violência, abuso). Se houver risco, priorize a segurança e a proteção.",
+    "Perguntas sobre perdas e eventos podem aumentar a tristeza. Valide e dose a profundidade.",
+    "O inventário não precisa ser concluído em uma sessão. Complete ao longo das primeiras sessões."
+   ],
+   "versao_curta": "Em 3 minutos: “Quem são as 3 pessoas mais importantes da sua vida hoje? Como está a relação com cada uma? Quando a depressão começou, o que estava acontecendo com elas?”.",
+   "materiais": [
+    "inventario-interpessoal",
+    "humor-eventos"
+   ]
+  },
+  {
+   "id": "formulacao-foco",
+   "nome": "Formulação interpessoal e escolha da área-problema",
+   "tambem_chamada": [
+    "Formulação em TIP",
+    "Escolha do foco",
+    "Contrato do foco",
+    "As quatro áreas"
+   ],
+   "o_que_e": "Síntese, em linguagem simples, de como a depressão se liga ao contexto de relações do paciente, seguida da escolha, com ele, de uma ou duas áreas-problema que orientarão as sessões: luto, disputa interpessoal, transição de papel ou déficits interpessoais. A formulação inclui o diagnóstico, o evento ou a relação que desencadeou o quadro, como a depressão e as relações se influenciam e o objetivo da terapia. O paciente concorda com o foco, e o terapeuta mantém o trabalho nele.",
+   "quando_usar": "No fim da fase inicial (sessões 3 e 4), e quando surgirem novos dados que mudem o foco.",
+   "passos": [
+    "Revise os dados do inventário e da linha do tempo, e procure o fator desencadeante mais claro: uma morte, uma briga, uma mudança de vida, um isolamento prolongado.",
+    "Escolha a área-problema por critérios: (1) luto, quando houve a morte de uma pessoa importante e a depressão começou depois; (2) disputa, quando há conflito, ressentimento ou tensão com alguém próximo; (3) transição de papel, quando houve uma mudança de vida importante; (4) déficits, quando não há eventos claros e predominam isolamento e relações escassas.",
+    "Se houver mais de uma área, escolha a que mais se relaciona ao início dos sintomas e ao sofrimento atual, e deixe a outra em segundo plano. Evite mais de dois focos.",
+    "Escreva a formulação em 4 a 6 linhas, por exemplo: “Você está com depressão desde que seu pai morreu, há 8 meses. A sua tristeza aumentou porque você se isolou e não falou com a sua família sobre a perda. Vamos trabalhar o luto e voltar a ter apoio das pessoas, e isso deve reduzir os sintomas”.",
+    "Apresente a formulação ao paciente e pergunte se combina com a sua experiência. Ajuste a linguagem e as prioridades e peça a concordância com o foco.",
+    "Combine as metas: sintomas (humor, sono, interesse), relações (conversar com alguém, resolver um conflito) e comportamentos (atividades). Defina como saber se está melhorando.",
+    "Explique a estratégia do foco: “A partir de agora, vamos falar de acontecimentos recentes dessa área e de como você lida com eles, e o que você tentar entre as sessões será o nosso material”.",
+    "Combine o contrato final: número de sessões, o que acontece se o paciente faltar, e como será o término."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Pelo que você contou, a depressão começou pouco depois de se aposentar. Parece que você perdeu o trabalho, a rotina e os colegas de uma vez. Isso combina?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Combina. Eu me senti inútil, como se não tivesse mais papel nenhum."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Essa é uma transição de papel: deixar o papel de trabalhador e ainda não ter outro. Podemos focar nisso, no que você perdeu e no que pode construir de novo. Você aceita?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Aceito. Eu preciso mesmo de algo para fazer."
+    }
+   ],
+   "cuidados": [
+    "Não imponha a formulação. Ela vale quando o paciente se reconhece.",
+    "Evite explicar a depressão por uma causa única. Fale em ‘contexto’ e ‘relação’.",
+    "Evite mudar de foco a cada sessão. Mantenha a área escolhida, salvo quando houver nova informação importante.",
+    "Em déficits interpessoais, deixe claro que a área é escolhida por exclusão e que há trabalho a fazer.",
+    "Se o paciente não identifica nenhum problema interpessoal, reavalie a indicação ou use a formulação de déficits."
+   ],
+   "versao_curta": "Em 3 minutos: “A depressão apareceu depois de [evento]. O que mudou nas suas relações? Vamos trabalhar nisso: luto, conflito, mudança de papel ou isolamento?”.",
+   "materiais": [
+    "areas-problema"
+   ]
+  },
+  {
+   "id": "luto-tip",
+   "nome": "Trabalho com o luto",
+   "tambem_chamada": [
+    "Luto na TIP",
+    "Perda de uma pessoa importante",
+    "Facilitar o luto",
+    "Luto complicado"
+   ],
+   "o_que_e": "Estratégia da fase intermediária, usada quando a depressão aparece após a morte de uma pessoa importante, ou quando o luto é adiado, distorcido ou bloqueado. O terapeuta ajuda o paciente a contar a história da relação e da morte, a sentir e expressar as emoções (tristeza, raiva, culpa, alívio, saudade) e a restabelecer interesses e relações que preencham o espaço da perda. O objetivo não é esquecer, e sim integrar a perda e voltar a viver.",
+   "quando_usar": "Quando a depressão se instala depois de uma morte significativa (recente ou antiga), ou quando o luto é complicado por culpa, isolamento ou ausência de rituais. Em luto prolongado intenso, avalie a terapia específica.",
+   "passos": [
+    "Revise a relação com a pessoa falecida em detalhes: como era, o que o paciente ganhava e o que se tornou difícil, momentos bons e conflitos, o que ficou por dizer.",
+    "Peça a história da morte: como foi, onde estava o paciente, o que sentiu, como foram os rituais (velório, enterro), quem estava presente e quem faltou. Reconstitua os acontecimentos e as emoções.",
+    "Facilite a expressão das emoções: tristeza, saudade, raiva, culpa e alívio. Dê permissão para sentir emoções contraditórias e normalize-as. Pergunte sobre as emoções evitadas.",
+    "Explore a culpa e os ‘se’: “Se eu tivesse levado ao hospital mais cedo...”. Valide a dor, examine os fatos e ajude a reconhecer o que era possível saber na hora.",
+    "Pergunte sobre mudanças na vida depois da morte: papéis, tarefas, finanças, rotinas, relações com outros familiares. Identifique perdas secundárias.",
+    "Convide a pessoa a trazer objetos, fotos, cartas e lembranças e a falar sobre eles. Sugira uma carta, não enviada, à pessoa falecida, se for adequado.",
+    "Explore relações e atividades que possam preencher o vazio: reaproximar-se de familiares, voltar a atividades que foram abandonadas, buscar grupos de apoio e rituais significativos.",
+    "Quando os sintomas depressivos melhorarem e o paciente mostrar mais tolerância à perda, planeje o fim do foco e dê atenção às datas difíceis (aniversários, feriados)."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Fale um pouco do seu pai. Como era a relação de vocês?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Ele era duro, mas eu sempre procurava a aprovação dele. Morreu antes de eu dizer o quanto eu o admirava."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Parece que ficou algo por dizer. O que você gostaria de ter dito a ele?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Que eu o amava e que desculpava as brigas. Eu me sinto culpado por não ter ido ao hospital naquela semana."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É compreensível sentir culpa. Vamos olhar os fatos da semana juntos e ver o que você podia saber naquele momento. Depois vamos pensar em como honrar a relação."
+    }
+   ],
+   "cuidados": [
+    "Respeite a cultura e a religião do paciente em relação ao luto. Evite impor prazos.",
+    "Avalie o risco de suicídio, que aumenta no luto, sobretudo em idosos e em viúvos.",
+    "Em luto prolongado (sintomas intensos por mais de 6 a 12 meses, com sofrimento e prejuízo), considere a terapia específica para o luto.",
+    "Cuide de pacientes com luto por suicídio, por morte súbita ou de crianças: o risco e a culpa são maiores e exigem apoio especializado.",
+    "Evite a pressa por ‘superar’. O trabalho do luto envolve sentir, e não apenas pensar."
+   ],
+   "versao_curta": "Em 3 minutos: “Conte-me como era a sua relação com ele. Como foi a morte? O que você sentiu e ainda sente? O que ficou por dizer? Quem pode apoiar você agora?”.",
+   "materiais": [
+    "meu-luto"
+   ]
+  },
+  {
+   "id": "disputas-tip",
+   "nome": "Disputas interpessoais",
+   "tambem_chamada": [
+    "Conflitos de papel",
+    "Disputas de papel",
+    "Conflito com parceiro, familiar ou chefe",
+    "Role disputes"
+   ],
+   "o_que_e": "Estratégia da fase intermediária, usada quando a depressão está ligada a um conflito com uma pessoa importante (parceiro, pais, filhos, colegas, chefia) em que as expectativas de cada um são diferentes e não ditas ou não compreendidas. O terapeuta ajuda o paciente a identificar o estágio da disputa (renegociação, impasse ou dissolução), a compreender o que cada lado quer, a analisar a comunicação e a escolher um plano: renegociar, sair do impasse ou, se necessário, encerrar a relação.",
+   "quando_usar": "Quando há conflito claro e persistente, com ressentimento, brigas ou silêncio, que se relaciona ao início ou à manutenção da depressão.",
+   "passos": [
+    "Peça que o paciente descreva a disputa: quem está envolvido, o que cada um quer, em que áreas há conflito (dinheiro, filhos, sexo, tarefas, respeito, lealdade, trabalho) e desde quando.",
+    "Identifique o estágio: renegociação (há conversa e tentativa de resolver, mesmo com tensão), impasse (a discussão parou, há ressentimento silencioso e afastamento) ou dissolução (a relação está perto do fim, ou já terminou, com sofrimento).",
+    "Explore as expectativas de cada lado, ditas e não ditas, e as diferenças (valores, hábitos, papéis). Pergunte: “O que você espera dele? O que você acha que ele espera de você? Já conversaram sobre isso?”.",
+    "Analise o padrão: como começa a briga, o que é dito, o que é evitado, como termina. Peça um exemplo recente, com a sequência de falas.",
+    "Examine o que o paciente ganha e perde com o padrão atual e que opções existem. Use a análise de decisões: manter como está, renegociar, mudar o que depende de si, afastar-se, encerrar.",
+    "Ensaie na sessão a conversa de renegociação (dramatização) e planeje como, quando e onde falar. Antecipe reações do outro e prepare respostas.",
+    "No impasse, ajude a pessoa a retomar a comunicação e a ‘esquentar’ a discussão de modo construtivo, para sair do silêncio. Na dissolução, trabalhe o luto da relação.",
+    "Reveja o resultado na sessão seguinte: o que foi tentado, o que aconteceu, o que aprendeu. Ajuste o plano e consolide o que funcionou."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você disse que briga com a sua esposa por causa das tarefas da casa. O que você espera dela, e o que acha que ela espera de você?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu espero que ela entenda que estou cansado do trabalho. Ela espera que eu ajude mais, mas nunca falamos disso. A gente só briga."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Parece que cada um espera algo e nenhum fala. Você já disse a ela o que acabou de me dizer?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Não. Eu fico calado e depois explodo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos ensaiar essa conversa agora. Eu serei a sua esposa, e você tenta dizer o que sente sem acusar."
+    }
+   ],
+   "cuidados": [
+    "Violência doméstica exige avaliação de segurança. Não proponha negociação se houver risco, e articule a rede de proteção.",
+    "O terapeuta não toma partido nem decide se o paciente deve manter a relação. Ajuda a examinar as opções.",
+    "Evite explicações baseadas em traços do outro (“ele é narcisista”). Foque o que o paciente pode mudar.",
+    "Cuidado com o ensaio da conversa em casos de ameaça ou de ciúme extremo.",
+    "Mudanças pequenas e realistas funcionam melhor que ultimatos."
+   ],
+   "versao_curta": "Em 3 minutos: “O que você espera dele? O que acha que ele espera de você? Vocês já conversaram sobre isso? O que você poderia dizer de diferente na próxima conversa?”.",
+   "materiais": [
+    "disputa-interpessoal"
+   ]
+  },
+  {
+   "id": "transicoes-papel",
+   "nome": "Transições de papel",
+   "tambem_chamada": [
+    "Mudanças de vida",
+    "Role transitions",
+    "Aposentadoria, separação, maternidade, doença",
+    "Adaptação a novos papéis"
+   ],
+   "o_que_e": "Estratégia da fase intermediária, usada quando a depressão surge junto com uma mudança importante na vida, que exige abandonar um papel antigo e assumir um novo: tornar-se mãe ou pai, casar, separar-se, mudar de cidade, mudar de emprego, ser demitido, aposentar-se, adoecer, tornar-se cuidador. O terapeuta ajuda o paciente a reconhecer o que perdeu, a elaborar as emoções ligadas ao papel antigo, a ver o novo papel de modo realista (vantagens e desvantagens), a desenvolver habilidades e a buscar apoio.",
+   "quando_usar": "Quando a depressão surge no contexto de uma mudança de vida clara, e o paciente tem dificuldade de se adaptar ao novo papel.",
+   "passos": [
+    "Peça que o paciente descreva a mudança: o que aconteceu, quando e como ele a viveu. Pergunte se foi uma escolha ou algo imposto, e como se sente a respeito.",
+    "Examine o papel antigo: o que o paciente perdia ao deixá-lo, o que ele dava de segurança, de identidade, de relações, de rotina. Estimule a expressão de tristeza, raiva e medo pela perda.",
+    "Examine o novo papel de modo realista: o que o paciente teme, o que exige dele, que habilidades precisa, que vantagens há. Corrija idealizações (“tudo era melhor”) e catastrofizações (“não vou dar conta”).",
+    "Identifique habilidades e recursos que o paciente já tem e aquelas que precisa aprender (cuidados com o bebê, tarefas domésticas, busca de emprego, uso de tecnologias, administração do tempo).",
+    "Mapeie o apoio social: quem pode ajudar nessa fase, que grupos ou serviços existem (grupo de mães, de aposentados, de pacientes com a mesma doença, assistente social) e como pedir ajuda.",
+    "Trabalhe a perda de relações associadas ao papel antigo (colegas de trabalho, parceiro, amigos) e a construção de relações novas.",
+    "Planeje passos concretos e pequenos, com data: um telefonema, uma inscrição em curso, uma conversa com a família, uma consulta. Use a análise de decisões e a dramatização, quando for útil.",
+    "Reveja na sessão seguinte o que foi feito e como o paciente se sentiu. Reconheça progresso e ajuste as metas."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Desde que você se aposentou, o que mais lhe faz falta?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Tudo. Eu acordava com um objetivo. Hoje eu fico em casa e me sinto inútil."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Você perdeu o trabalho, a rotina e os colegas. É natural sentir tristeza. O que você sente que ainda pode oferecer?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu sempre gostei de ensinar os mais novos. Mas não sei por onde começar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos pensar nisso. Existem programas voluntários e grupos na sua comunidade. Que primeiro passo você pode dar esta semana?"
+    }
+   ],
+   "cuidados": [
+    "Valide a perda antes de falar de oportunidades. Pressa em ‘ver o lado bom’ invalida o paciente.",
+    "Em depressão pós-parto, avalie risco para o bebê e para a mãe, e procure ajuda do companheiro e da rede.",
+    "Considere o contexto social e econômico: nem toda mudança é uma escolha, e o apoio prático pode ser decisivo (benefícios, assistência social, CRAS).",
+    "Em doença crônica, trabalhe o papel de doente de modo cuidadoso, sem tirar a autonomia.",
+    "Se a mudança é recente e muito estressante, não exija decisões grandes. Priorize a estabilização."
+   ],
+   "versao_curta": "Em 3 minutos: “O que mudou na sua vida? O que você perdeu? O que o novo papel exige de você? Quem pode ajudar? Qual é um passo pequeno para esta semana?”.",
+   "materiais": [
+    "mudanca-vida"
+   ]
+  },
+  {
+   "id": "deficits-interpessoais",
+   "nome": "Déficits e sensibilidade interpessoal",
+   "tambem_chamada": [
+    "Isolamento social",
+    "Solidão",
+    "Déficits interpessoais",
+    "Dificuldade de criar e manter relações"
+   ],
+   "o_que_e": "Estratégia usada quando a depressão não se liga claramente a luto, disputa ou transição de papel, e há isolamento social, relações escassas ou insatisfatórias, ou padrões repetidos de dificuldade em iniciar e manter vínculos. O terapeuta revisa as relações passadas e atuais, identifica padrões, usa a relação terapêutica como modelo e laboratório, treina habilidades sociais (iniciar contatos, pedir, recusar, expressar emoções) e ajuda o paciente a dar passos graduais em direção a mais contato e apoio. O progresso costuma ser mais lento que nas outras áreas.",
+   "quando_usar": "Quando o paciente tem poucas relações próximas, histórico de solidão, rejeição e dificuldade de manter vínculos, sem evento desencadeante claro.",
+   "passos": [
+    "Revise a história de relações: amizades, namoros, relações de trabalho e familiares. Pergunte sobre as mais significativas, as mais duradouras e as que terminaram, e como terminaram.",
+    "Procure padrões repetidos: sempre se afasta quando o outro se aproxima, sempre se sente rejeitado, sempre cede, sempre desconfia, sempre ataca. Pergunte o que o paciente nota e o que os outros dizem.",
+    "Explore o que o paciente deseja nas relações (companhia, intimidade, ser reconhecido) e o que teme (rejeição, dependência, críticas). Valide a necessidade de vínculo.",
+    "Use a relação com o terapeuta: observe como o paciente se comporta na sessão, nomeie padrões de modo cuidadoso (“notei que, quando faço uma pergunta mais pessoal, você muda de assunto”) e use isso como exemplo e ensaio.",
+    "Treine habilidades por dramatização: iniciar uma conversa, pedir um favor, dizer não, receber um elogio, expressar desacordo. Dê feedback específico e positivo.",
+    "Planeje passos pequenos e graduais de contato: mandar uma mensagem, aceitar um convite, ir a um grupo, retomar um contato antigo. Comece pelos de menor risco e avance.",
+    "Revise cada tentativa: o que o paciente fez, o que aconteceu, como se sentiu, o que aprendeu. Valorize o esforço, mesmo quando o resultado for imperfeito.",
+    "Prepare o término como uma relação que termina bem: expressar o que sentiu na terapia, reconhecer ganhos e manter as relações novas."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você disse que perdeu os amigos depois do divórcio. O que aconteceu com essas amizades?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu me afastei. Pensei que ninguém queria saber de mim."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "E o que aconteceria se você mandasse uma mensagem a um deles?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Acho que ele não responderia, ou responderia por educação."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos pensar na mensagem. Que tal ensaiarmos aqui? Eu faço o papel do seu amigo e você me manda a mensagem."
+    }
+   ],
+   "cuidados": [
+    "Evite diagnósticos de personalidade como explicação final. Foque nas habilidades e nos padrões observáveis.",
+    "Em fobia social, evitação grave ou ansiedade intensa, combine com TCC para ansiedade e exposição.",
+    "Use a relação terapêutica com cuidado: ela é modelo, mas não substituto das relações da vida.",
+    "O progresso é lento. Ajuste as expectativas e comemore pequenos passos.",
+    "Em trauma relacional grave ou transtorno de personalidade, considere psicoterapia específica (DBT, MBT, esquema)."
+   ],
+   "versao_curta": "Em 3 minutos: “Com quem você gostaria de se aproximar? O que se interpõe? Qual seria um contato pequeno que você poderia fazer esta semana?”.",
+   "materiais": [
+    "diario-humor-relacoes"
+   ]
+  },
+  {
+   "id": "analise-comunicacao",
+   "nome": "Análise da comunicação",
+   "tambem_chamada": [
+    "Análise de conversas",
+    "Padrões de comunicação",
+    "Comunicação clara",
+    "Frases com eu"
+   ],
+   "o_que_e": "Técnica em que o terapeuta pede o relato detalhado de uma conversa recente e difícil (o que cada um disse, o que sentiu e o que entendeu) para identificar falhas de comunicação: mensagens ambíguas, suposições, silêncios, agressividade, evitação e falta de clareza sobre o que se quer. O paciente aprende a comunicar sentimentos e necessidades de modo claro e direto, a perguntar em vez de supor e a escutar. Usada em todas as áreas-problema, especialmente nas disputas.",
+   "quando_usar": "Na fase intermediária, sempre que o paciente relatar uma conversa tensa, mal-entendido ou silêncio com alguém importante.",
+   "passos": [
+    "Peça que o paciente escolha uma conversa recente e a descreva em detalhes: onde estavam, quem começou, o que cada um disse, tom de voz, expressões, como terminou.",
+    "Registre a conversa em turnos: “Ele disse... Eu disse... Ele respondeu...”. Pergunte o que o paciente sentiu em cada momento e o que pensou que o outro sentiu.",
+    "Identifique os pontos de falha: mensagens indiretas (“você não faz nada em casa”), suposições (“ela sabe o que eu sinto”), generalizações (“você sempre...”), ataques, evitação ou silêncio.",
+    "Pergunte: “O que você queria dizer de fato? O que você queria que ele entendesse? Que parte do que você disse mostrou isso?”. Explore a diferença entre intenção e efeito.",
+    "Pergunte também sobre o ponto de vista do outro: “O que ele pode ter entendido? O que ele quis dizer?”. Ajude a levantar hipóteses e a planejar perguntas de esclarecimento.",
+    "Ensine formas mais claras de dizer: descrever o fato, falar do sentimento em primeira pessoa (“eu me senti ignorado quando...”), dizer o que precisa de forma específica e pedir a opinião do outro.",
+    "Ensaie a nova forma de dizer na sessão (dramatização) e ajuste o tom, a linguagem e o momento da conversa. Combine quando e como tentará.",
+    "Revise, na sessão seguinte, o que foi tentado, como o outro reagiu e o que o paciente aprendeu."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Conte a conversa com a sua mãe, passo a passo. O que ela disse, e o que você respondeu?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Ela disse que eu nunca ligava. Eu respondi que ela só me cobrava e desliguei."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "O que você sentiu quando ela disse isso?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Culpa e raiva. Eu queria que ela soubesse que eu ando muito mal, mas não sei dizer."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Como você poderia dizer isso a ela?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Mãe, eu estou passando por um momento difícil e por isso tenho ligado pouco. Eu gostaria de contar com você."
+    }
+   ],
+   "cuidados": [
+    "Evite a análise como julgamento. Pergunte e explore, em vez de apontar erros.",
+    "Cuide para não culpar a vítima em contextos de violência ou de abuso verbal grave.",
+    "Respeite diferenças culturais de estilo de comunicação, sobretudo em relação à hierarquia familiar e de gênero.",
+    "Foque conversas específicas e recentes. Generalizações (“nós nunca nos entendemos”) dificultam o trabalho.",
+    "Combine mudanças pequenas e realistas, e ensaie antes de pedir ao paciente que tente em casa."
+   ],
+   "versao_curta": "Em 3 minutos: “Qual foi a última conversa difícil? O que você disse, e o que ela entendeu? O que você queria dizer de verdade? Como poderia dizer com mais clareza?”.",
+   "materiais": [
+    "analise-conversa"
+   ]
+  },
+  {
+   "id": "decisao-dramatizacao",
+   "nome": "Análise de decisões e dramatização",
+   "tambem_chamada": [
+    "Resolução de problemas interpessoais",
+    "Role-play",
+    "Ensaio de conversas",
+    "Opções e consequências"
+   ],
+   "o_que_e": "Duas técnicas combinadas. A análise de decisões é um exame sistemático dos problemas interpessoais: o terapeuta ajuda o paciente a listar as opções, a ver vantagens e desvantagens de cada uma, a escolher e a planejar o passo. A dramatização é o ensaio, na sessão, de conversas difíceis em que o terapeuta faz o papel do outro e dá feedback, e o paciente testa novas formas de falar. Reduzem a impulsividade, aumentam a confiança e preparam o paciente para agir.",
+   "quando_usar": "Na fase intermediária, depois que o problema foi bem entendido, em decisões de relacionamento, de trabalho, de moradia, em conversas importantes e em situações em que o paciente se sente travado.",
+   "passos": [
+    "Defina o problema de modo específico: “Eu preciso decidir se volto a trabalhar na empresa onde fui demitido”. Evite problemas vagos (“a minha vida”).",
+    "Liste todas as opções, inclusive as que parecem pouco prováveis (“sem julgar”), e as de manter como está. Peça ao paciente 3 a 5 alternativas.",
+    "Para cada opção, avalie vantagens, desvantagens, riscos, o que depende do paciente e o que depende de outros. Pergunte sobre valores e sobre o impacto nas relações importantes.",
+    "Escolha uma opção, ou uma combinação, e defina o primeiro passo concreto: quem, o quê, quando e onde. Pergunte quão provável é cumprir e o que pode atrapalhar.",
+    "Se o passo envolve uma conversa, faça a dramatização: explique o exercício, escolha uma cena específica, dê o papel de si ao paciente ou o papel do outro, e interprete com realismo, sem exagerar.",
+    "Comece pelo caso fácil e aumente a dificuldade. Depois de cada cena, peça ao paciente que diga como se sentiu e o que notou. Dê feedback específico: o que funcionou, o que melhorar.",
+    "Repita com ajustes: tom de voz, ritmo, palavras, postura, pedidos claros, resposta a críticas ou a recusas. Treine respostas às reações mais temidas.",
+    "Combine a ação, e revise na sessão seguinte: o que foi feito, o resultado e o que o paciente aprendeu. Reforce o esforço, mesmo que o resultado tenha sido parcial."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos listar as opções que você tem diante do seu chefe: aceitar as horas extras, negociar um limite, procurar outro emprego, ou conversar com o RH. O que vem de bom e de ruim em cada uma?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Aceitar me deixa esgotado. Negociar me dá medo de perder o emprego. Procurar outro seria o ideal, mas leva tempo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Parece que negociar é um passo intermediário. Vamos ensaiar? Eu serei o seu chefe e você pede para limitar as horas extras."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu preciso falar com o senhor sobre a carga de trabalho... Eu estou trabalhando até tarde todos os dias e isso está me afetando."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Você foi claro e respeitoso. Vamos tentar uma resposta se ele disser que todos fazem hora extra."
+    }
+   ],
+   "cuidados": [
+    "Não decida pelo paciente. Ajude a examinar as opções e respeite as escolhas.",
+    "Cuidado com decisões irreversíveis em fase de depressão grave (largar emprego, terminar relação). Se possível, adie até a melhora.",
+    "Em dramatizações, evite cenas que lembrem agressões ou abusos sem preparo e consentimento.",
+    "Dê feedback com gentileza. Comece pelo que funcionou.",
+    "Se o paciente tiver ansiedade intensa na dramatização, reduza o grau de dificuldade e use frases curtas."
+   ],
+   "versao_curta": "Em 3 minutos: “Quais são as 3 opções que você tem? Qual a vantagem e a desvantagem de cada uma? Qual primeiro passo você consegue dar? Vamos ensaiar a frase inicial?”.",
+   "materiais": [
+    "decisao-calma"
+   ]
+  },
+  {
+   "id": "ipsrt",
+   "nome": "Terapia interpessoal e de ritmos sociais (IPSRT) no transtorno bipolar",
+   "tambem_chamada": [
+    "Ritmos sociais",
+    "Regularidade de rotinas",
+    "TIP no bipolar",
+    "Social rhythm therapy"
+   ],
+   "o_que_e": "Adaptação da TIP ao transtorno bipolar, desenvolvida por Ellen Frank e colaboradores. Parte da hipótese de que eventos de vida e perturbações das rotinas diárias (sono, refeições, trabalho, contatos sociais) desregulam os ritmos biológicos e desencadeiam episódios de humor. Combina o trabalho interpessoal da TIP (luto, disputas, transições, déficits) com o registro e a regularização de rotinas, por meio de um diário de ritmos sociais. É adjuvante à medicação e à psicoeducação.",
+   "quando_usar": "Em pessoas com transtorno bipolar I ou II em remissão ou com sintomas depressivos, como complemento ao estabilizador de humor, sobretudo quando há desregulação de rotinas, trabalho em turnos, viagens e conflitos que precedem os episódios.",
+   "passos": [
+    "Faça a psicoeducação: o transtorno bipolar é doença crônica, com episódios que podem ser desencadeados por perda de sono e mudança de rotina. Ligue o tratamento aos ritmos: regularidade protege.",
+    "Introduza o diário de ritmos sociais: registrar, todos os dias, o horário de acordar, do primeiro contato com outra pessoa, de começar a atividade principal (trabalho, estudo, tarefas), da refeição principal e de ir dormir, junto com uma nota de humor de 0 a 10.",
+    "Revise o diário a cada sessão: identifique horários irregulares, dias de maior variação e eventos associados (conflitos, viagens, festas, prazos).",
+    "Estabeleça metas de regularidade: horários de acordar e de dormir estáveis, refeições regulares e contatos sociais previsíveis. Comece com uma ou duas âncoras (por exemplo, acordar no mesmo horário), e depois acrescente outras.",
+    "Planeje a gestão de eventos que perturbam os ritmos: viagens, turnos, nascimentos, conflitos, datas festivas. Combine estratégias para manter as âncoras mesmo nessas situações.",
+    "Trabalhe a área-problema interpessoal (luto, disputa, transição, déficits) conforme a formulação, ligando-a ao impacto sobre os ritmos e o humor.",
+    "Treine o reconhecimento de sinais precoces de elevação e depressão: menos necessidade de sono, mais energia, irritabilidade, isolamento. Combine o plano de ação, com contato com o psiquiatra.",
+    "Mantenha o diário na fase de manutenção e revise de tempos em tempos. Reforce a adesão ao fármaco e às consultas."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos olhar o seu diário. Nos dias em que o seu humor subiu, o que aconteceu com o seu sono?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Dormi pouco nesses dias, uns quatro horas, porque eu estava animado com o trabalho novo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Parece que a animação mexeu no sono, e o sono mexeu no humor. O que você pode fazer para manter o horário de dormir, mesmo animado?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Combinar um horário fixo e desligar o computador uma hora antes."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ótimo. Vamos incluir no plano e ver na próxima semana como funcionou."
+    }
+   ],
+   "cuidados": [
+    "A IPSRT é adjuvante. Não substitui o estabilizador de humor nem a avaliação psiquiátrica regular.",
+    "Em sinais de mania ou hipomania, aumente o contato com o psiquiatra e proteja o sono.",
+    "Evite regras rígidas que gerem ansiedade. A regularidade deve ser possível e flexível.",
+    "Trabalho em turnos, filhos pequenos e condições precárias dificultam a rotina. Ajuste as metas e valorize o possível.",
+    "Atenção a depressão e risco de suicídio, que são frequentes no bipolar. Use C-SSRS e plano de segurança."
+   ],
+   "versao_curta": "Em 3 minutos: “A que horas você acordou e dormiu esta semana? Teve dias mais irregulares? O que mudou? Qual rotina você consegue manter estável?”.",
+   "materiais": [
+    "ritmos-sociais"
+   ]
+  },
+  {
+   "id": "encerramento-tip",
+   "nome": "Término, manutenção e prevenção de recaída",
+   "tambem_chamada": [
+    "Fase final",
+    "Término da TIP",
+    "Plano de manutenção",
+    "Sessões de reforço"
+   ],
+   "o_que_e": "Procedimento das últimas 2 a 3 sessões, em que se faz o balanço do progresso, se reconhecem as emoções ligadas ao término (tristeza, orgulho, medo), se discutem os sinais de recaída e se decide sobre sessões de reforço, manutenção mensal ou encaminhamento. Na TIP, o término é tratado como uma transição de papel: o paciente se despede de um tratamento e de uma relação importante, e assume mais responsabilidade pela própria saúde. A manutenção mensal reduz a recaída em depressão recorrente.",
+   "quando_usar": "Nas 2 a 3 últimas sessões do tratamento, ou quando o paciente se recupera mais cedo que o previsto.",
+   "passos": [
+    "Avise com antecedência, desde o início e na metade, o número de sessões restantes. Retome o contrato da fase inicial.",
+    "Revise o progresso: sintomas (PHQ-9), relações, o problema que foi trabalhado e o que mudou. Peça ao paciente que descreva, com as suas palavras, o que fez e o que aprendeu. Reforce que a melhora foi esforço dele.",
+    "Convide a expressar as emoções ligadas ao término: tristeza pela despedida, medo de recair, orgulho, alívio. Valide emoções ambivalentes e use-as como exemplo de transição de papel.",
+    "Identifique os sinais precoces de recaída: alterações no sono, retraimento, irritação, pensamentos de culpa, abandono de atividades. Pergunte o que costumava acontecer antes dos episódios.",
+    "Elabore o plano: o que fazer ao notar os sinais (retomar contato com pessoas, usar as estratégias aprendidas, marcar consulta), quem pode ajudar, e quando voltar ao tratamento. Escreva e entregue uma cópia.",
+    "Discuta o tratamento farmacológico: quando manter ou reduzir o antidepressivo, e que a retirada deve ser gradual e supervisionada. Em depressão recorrente ou crônica, discuta a manutenção do fármaco e/ou da TIP mensal.",
+    "Decida sobre sessões de reforço (mensais ou a cada 2 a 3 meses) e o contato em caso de piora. Em quem não melhorou o suficiente, discuta mudar a abordagem, associar um fármaco ou encaminhar, sem culpar o paciente.",
+    "Encerre com uma frase final de reconhecimento. Deixe a porta aberta para retomar o tratamento, se necessário."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Faltam duas sessões. Olhando para trás, o que mudou em você e nas suas relações?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu me sinto mais leve. Voltei a conversar com a minha irmã, e o meu humor melhorou muito."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso foi esforço seu. E agora, como você se sente em relação ao fim da terapia?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Um pouco apreensivo. Eu tenho medo de voltar a ficar mal."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É compreensível. Vamos escrever os sinais que você já conhece, e o que fará se eles aparecerem. Também podemos marcar um reforço daqui a um mês."
+    }
+   ],
+   "cuidados": [
+    "Término não é abandono. Em casos graves, planeje a continuidade antes de encerrar.",
+    "Em depressão recorrente, não encerre toda a assistência. Combine consultas de manutenção e acompanhamento do fármaco.",
+    "Se houver recaída antes do fim, não encare como fracasso. Reveja o foco e retome o trabalho.",
+    "Evite adiar o término indefinidamente. A data fixa organiza o trabalho e estimula a autonomia.",
+    "Reavalie o risco de suicídio no fim, sobretudo em quem teve ideação ou tentativa."
+   ],
+   "versao_curta": "Em 3 minutos: “O que mudou? Quais sinais avisam que você pode estar piorando? O que você fará? Quem poderá ajudar? Quando marcamos a próxima consulta?”.",
+   "materiais": [
+    "plano-pos-tip"
+   ]
+  },
+  {
+   "id": "tip-consulta",
+   "nome": "Perspectiva interpessoal na consulta psiquiátrica breve",
+   "tambem_chamada": [
+    "TIP breve",
+    "Consulta informada pela TIP",
+    "Intervenção interpessoal em atenção primária",
+    "IPT-B"
+   ],
+   "o_que_e": "Uso de elementos da TIP em consultas de 15 a 30 minutos: explicar a depressão como doença tratável, perguntar sobre as relações e os eventos de vida que se ligam ao humor, escolher um foco simples (perda, conflito, mudança, isolamento) e propor uma tarefa interpessoal pequena (uma conversa, um contato, um pedido de ajuda). Há também a TIP breve (4 a 8 sessões), usada em atenção primária, e a manutenção mensal. Não substitui a TIP completa nem o tratamento farmacológico quando indicado.",
+   "quando_usar": "Em consultas de pacientes com depressão leve a moderada e com problemas de relação evidentes, em atenção primária e em consultas de seguimento, e como ponte para a TIP completa.",
+   "passos": [
+    "Valide e dê o diagnóstico: “Isso é depressão. É comum e tratável”. Dê o papel de doente: reduzir exigências por um tempo e colaborar no tratamento.",
+    "Pergunte por eventos e relações: “O que mudou na sua vida nos últimos meses? Houve perdas, brigas, mudanças? Como estão as relações com as pessoas mais importantes?”. Relacione o início dos sintomas a esses eventos.",
+    "Escolha um foco: perda, conflito, mudança de papel ou isolamento. Dê um nome simples: “Parece que a sua depressão está ligada ao fim do namoro. Vamos olhar isso”.",
+    "Proponha uma tarefa interpessoal pequena e específica: ligar para um amigo, marcar um encontro, ter uma conversa de esclarecimento, pedir ajuda a alguém, retomar uma atividade social. Combine quando e como.",
+    "Ensaie rapidamente a primeira frase da conversa difícil (1 a 2 minutos), com o paciente dizendo em voz alta o que quer dizer.",
+    "Revise a medicação: indicação, dose, efeitos adversos, adesão e metas. Em depressão moderada a grave ou recorrente, associe o antidepressivo. Reveja a segurança (C-SSRS).",
+    "Na consulta seguinte, pergunte o que foi tentado, como foi e o que o paciente notou no humor. Reforce o esforço e ajuste o foco.",
+    "Se o quadro não melhorar em 6 a 8 semanas, ofereça psicoterapia estruturada (TIP, TCC, ativação comportamental) e reavalie o diagnóstico e o tratamento."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "O que mudou na sua vida nos últimos meses, antes de o seu humor piorar?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "A minha filha foi morar em outra cidade. A casa ficou vazia."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Parece uma grande mudança de papel: você era a mãe que cuidava todo dia e agora se sente sem função. Isso combina?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Sim. Eu me sinto inútil."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos pensar em um passo pequeno. Você poderia combinar uma ligação semanal com a sua filha e procurar uma atividade para você? O que parece possível?"
+    }
+   ],
+   "cuidados": [
+    "A consulta breve não substitui a TIP completa quando indicada. Registre e encaminhe.",
+    "Sempre avalie suicídio e comorbidades. Depressão com risco ou psicose exige conduta específica.",
+    "Evite interpretações sobre o passado distante. Fique no presente e nas relações atuais.",
+    "Não use a TIP breve em violência doméstica sem avaliar a segurança.",
+    "Cuide do tempo: um foco, uma tarefa, uma revisão."
+   ],
+   "versao_curta": "Em 2 minutos: “O que mudou na sua vida antes de o humor piorar? Quem são as pessoas mais importantes? Há alguém com quem você briga ou de quem sente falta? Qual passo pequeno você pode dar esta semana?”.",
+   "materiais": [
+    "familia-depressao",
+    "diario-humor-relacoes"
+   ]
+  }
+ ],
+ "frases_chave": [
+  {
+   "momento": "Explicando a depressão e o papel de doente",
+   "frases": [
+    "O que você descreve é uma depressão. É uma doença comum, com tratamento eficaz, e não é fraqueza nem culpa sua.",
+    "A autocrítica e a culpa que você sente fazem parte da doença. Elas diminuem quando o humor melhora.",
+    "Por um tempo, você pode reduzir algumas exigências e pedir ajuda. Em troca, vamos combinar o que você vai tentar.",
+    "A depressão afeta as suas relações, e as relações afetam a depressão. Vamos trabalhar nos dois sentidos.",
+    "A maioria das pessoas melhora com tratamento. Vamos acompanhar passo a passo."
+   ]
+  },
+  {
+   "momento": "Inventário e linha do tempo",
+   "frases": [
+    "Quem são as pessoas mais importantes da sua vida hoje?",
+    "Como é a sua relação com ela? O que é bom e o que é difícil?",
+    "O que você espera dela, e o que acha que ela espera de você?",
+    "Quando os sintomas começaram, o que estava acontecendo na sua vida e com as pessoas próximas?",
+    "Quem escuta você quando você está mal? Quem sabe que você está deprimido?"
+   ]
+  },
+  {
+   "momento": "Luto",
+   "frases": [
+    "Conte-me como era a sua relação com ele. O que você mais sente falta?",
+    "Como foi a morte, e o que você sentiu naqueles dias?",
+    "Houve algo que ficou por dizer? O que você gostaria de ter dito?",
+    "É comum sentir tristeza, raiva, culpa e até alívio ao mesmo tempo. Todas essas emoções cabem.",
+    "O que mudou na sua vida depois da perda? Quem pode estar com você neste momento?"
+   ]
+  },
+  {
+   "momento": "Disputas",
+   "frases": [
+    "O que você espera dele? O que acha que ele espera de você?",
+    "Vocês já conversaram sobre isso de modo calmo? O que aconteceu?",
+    "Como começa a briga? O que cada um diz? Como termina?",
+    "O que depende de você mudar? O que não depende?",
+    "Se você pudesse dizer uma frase, sem acusar, o que diria?"
+   ]
+  },
+  {
+   "momento": "Transições de papel",
+   "frases": [
+    "O que mudou na sua vida? O que você perdeu com essa mudança?",
+    "O que você temia e o que você esperava do novo papel?",
+    "Que habilidades o novo papel exige, e quais você já tem?",
+    "Quem pode ajudar você nessa fase? Há grupos ou serviços na sua comunidade?",
+    "Qual passo pequeno você pode dar esta semana?"
+   ]
+  },
+  {
+   "momento": "Déficits e isolamento",
+   "frases": [
+    "Com quem você gostaria de se aproximar? O que atrapalha?",
+    "O que acontece quando alguém tenta se aproximar de você?",
+    "Notei que, quando falamos de algo mais pessoal, você muda de assunto. O que passa por dentro?",
+    "Vamos ensaiar como você poderia puxar conversa com essa pessoa.",
+    "Mesmo um contato pequeno conta. O que você consegue fazer esta semana?"
+   ]
+  },
+  {
+   "momento": "Comunicação e decisões",
+   "frases": [
+    "Conte a conversa passo a passo. O que ele disse? O que você disse? O que você sentiu?",
+    "O que você queria que ele entendesse? O que você disse que mostrou isso?",
+    "Você pode dizer o que sente em primeira pessoa: “eu me senti... quando...”.",
+    "Quais são as suas opções? Quais as vantagens e desvantagens de cada uma?",
+    "Qual é o primeiro passo? Quem, o quê, quando e onde? Vamos ensaiar a primeira frase."
+   ]
+  },
+  {
+   "momento": "Término e recaída",
+   "frases": [
+    "Faltam algumas sessões. O que você leva do tratamento?",
+    "O que mudou em você e nas suas relações? O que você fez por si?",
+    "Como você se sente em relação ao fim? É normal sentir tristeza e medo de recair.",
+    "Quais são os seus sinais precoces? O que você fará quando eles aparecerem?",
+    "Se precisar voltar, a porta está aberta. Voltar não é fracasso."
+   ]
+  }
+ ],
+ "na_consulta": {
+  "principio": "Na consulta de 15 a 30 minutos, o psiquiatra pode usar a TIP como um enquadre de conversa: dar o diagnóstico com esperança, ligar o humor a relações e eventos recentes, escolher um foco (perda, conflito, mudança, isolamento) e propor uma tarefa interpessoal pequena e específica, que será revista na próxima consulta. Os antidepressivos e outras medidas continuam sendo conduzidos conforme a gravidade. A TIP completa, de 12 a 16 sessões, exige psicoterapeuta treinado, e o encaminhamento é feito quando houver indicação e disponibilidade.",
+  "roteiro": [
+   {
+    "tempo": "3 min",
+    "acao": "Avaliar humor, sono, risco de suicídio e adesão ao tratamento.",
+    "fala": "Como foi a sua semana? Como estão o sono e o ânimo? Teve pensamentos de morte ou de se machucar? Está tomando a medicação?"
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Explicar ou reforçar que a depressão é uma doença tratável e validar a culpa.",
+    "fala": "Isso é depressão, e vai melhorar com o tratamento. A culpa que você sente é parte da doença."
+   },
+   {
+    "tempo": "5 min",
+    "acao": "Explorar relações e eventos recentes e ligar ao humor.",
+    "fala": "O que mudou na sua vida nos últimos meses? Com quem você tem brigado ou de quem sente falta? Quando piorou, o que estava acontecendo?"
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Escolher um foco e propor uma tarefa interpessoal pequena.",
+    "fala": "Parece que a sua depressão está ligada ao [conflito, perda, mudança, isolamento]. Que passo pequeno você pode dar esta semana?"
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Ensaiar a primeira frase da conversa difícil.",
+    "fala": "Como você começaria a conversa? Diga a frase em voz alta, eu escuto e ajusto com você."
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Rever a medicação e combinar o retorno e o encaminhamento.",
+    "fala": "Vamos manter a dose e ver como você está em duas semanas. Vou encaminhar para a psicoterapia. Na volta, você me conta como foi a sua tarefa."
+   }
+  ],
+  "limites": [
+   "A consulta breve não substitui a TIP completa nem a TCC. Encaminhe quando houver indicação e acompanhe a adesão.",
+   "Em risco de suicídio, depressão psicótica ou melancólica grave, mania e uso de substâncias, priorize a segurança e o tratamento específico.",
+   "Evite aconselhar o paciente a terminar ou manter uma relação. Ajude-o a examinar as opções.",
+   "Em violência doméstica, não proponha conversas de confronto. Avalie segurança e articule a rede (CRAS, CREAS, Ligue 180).",
+   "Tarefas devem ser pequenas e realistas, sobretudo na depressão moderada a grave."
+  ]
+ },
+ "medidas": [
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Acompanha os sintomas depressivos a cada 2 a 4 semanas e orienta a resposta, a remissão e a necessidade de ajustar o tratamento.",
+   "referencia": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med 2001;16(9):606-613."
+  },
+  {
+   "nome": "HAM-D (Escala de Hamilton para depressão)",
+   "escala_id": "hamd17",
+   "uso": "Escala aplicada pelo clínico, útil na avaliação inicial e no acompanhamento da gravidade em ensaios e em serviços especializados.",
+   "referencia": "Hamilton M. A rating scale for depression. J Neurol Neurosurg Psychiatry 1960;23:56-62."
+  },
+  {
+   "nome": "MADRS",
+   "escala_id": "madrs",
+   "uso": "Escala de gravidade da depressão aplicada pelo clínico, sensível à mudança durante o tratamento.",
+   "referencia": "Montgomery SA, Åsberg M. A new depression scale designed to be sensitive to change. Br J Psychiatry 1979;134:382-389."
+  },
+  {
+   "nome": "EPDS (Escala de depressão pós-natal de Edimburgo)",
+   "escala_id": "epds",
+   "uso": "Rastreia depressão na gestação e no pós-parto e acompanha a resposta à TIP em puérperas.",
+   "referencia": "Cox JL, Holden JM, Sagovsky R. Detection of postnatal depression: development of the 10-item Edinburgh Postnatal Depression Scale. Br J Psychiatry 1987;150:782-786."
+  },
+  {
+   "nome": "GDS-15 (Escala de depressão geriátrica)",
+   "escala_id": "gds15",
+   "uso": "Rastreia e acompanha a depressão em idosos, em quem a TIP é usada com foco em perdas e transições.",
+   "referencia": "Sheikh JI, Yesavage JA. Geriatric Depression Scale (GDS): recent evidence and development of a shorter version. Clin Gerontol 1986;5(1-2):165-173."
+  },
+  {
+   "nome": "MDQ (Questionário de transtornos do humor)",
+   "escala_id": "mdq",
+   "uso": "Rastreia episódios de mania ou hipomania antes de tratar uma depressão e orienta a indicação de IPSRT.",
+   "referencia": "Hirschfeld RMA, Williams JBW, Spitzer RL, et al. Development and validation of a screening instrument for bipolar spectrum disorder: the Mood Disorder Questionnaire. Am J Psychiatry 2000;157(11):1873-1875."
+  },
+  {
+   "nome": "C-SSRS (Escala Columbia de gravidade de ideação suicida)",
+   "escala_id": "cssrs",
+   "uso": "Avalia ideação, comportamento suicida e risco. Use na avaliação inicial, em cada consulta com risco e no fim do tratamento.",
+   "referencia": "Posner K, Brown GK, Stanley B, et al. The Columbia-Suicide Severity Rating Scale: initial validity and internal consistency findings from three multisite studies with adolescents and adults. Am J Psychiatry 2011;168(12):1266-1277."
+  },
+  {
+   "nome": "WHODAS 2.0",
+   "escala_id": "whodas",
+   "uso": "Mede a funcionalidade em seis domínios, incluindo participação social e relações, que são alvos da TIP.",
+   "referencia": "Organização Mundial da Saúde. Measuring health and disability: manual for WHO Disability Assessment Schedule (WHODAS 2.0). Genebra: OMS; 2010."
+  },
+  {
+   "nome": "IIP (Inventário de problemas interpessoais)",
+   "escala_id": null,
+   "uso": "Autorrelato que mede os tipos de dificuldade nas relações (dominância, frieza, retraimento, submissão e outros). Ajuda na formulação interpessoal e no acompanhamento da mudança.",
+   "referencia": "Horowitz LM, Rosenberg SE, Baer BA, Ureño G, Villaseñor VS. Inventory of Interpersonal Problems: psychometric properties and clinical applications. J Consult Clin Psychol 1988;56(6):885-892.",
+   "onde_obter": "Instrumento com direitos de autor, com versões em vários idiomas. Confirme a versão em português e as condições de uso."
+  },
+  {
+   "nome": "ICG (Inventário de luto complicado)",
+   "escala_id": null,
+   "uso": "Autorrelato de sintomas de luto complicado (saudade intensa, dificuldade de aceitar a perda, evitamento). Útil para decidir entre a TIP e a terapia específica para o luto.",
+   "referencia": "Prigerson HG, Maciejewski PK, Reynolds CF, et al. Inventory of Complicated Grief: a scale to measure maladaptive symptoms of loss. Psychiatry Res 1995;59(1-2):65-79.",
+   "onde_obter": "Instrumento publicado, com versões em vários idiomas. Confirme a versão em português e as condições de uso."
+  }
+ ],
+ "dificuldades": {
+  "resistencias": [
+   {
+    "situacao": "O paciente não consegue identificar um problema nas relações",
+    "manejo": "Volte ao inventário e à linha do tempo, e pergunte por mudanças pequenas (afastamentos, perdas, rotina). Se realmente não houver, use a área de déficits ou reavalie a indicação (talvez a TCC ou a ativação comportamental sejam mais adequadas)."
+   },
+   {
+    "situacao": "Culpa-se e se sente um peso para os outros",
+    "manejo": "Explique que a culpa é sintoma da depressão. Use o papel de doente, valide e aponte exemplos em que a pessoa também recebe e dá apoio. Avalie sempre o risco de suicídio, pois o sentimento de peso para os outros é fator de risco."
+   },
+   {
+    "situacao": "Sessões viram desabafo sem avançar no foco",
+    "manejo": "Valide, mas retome o foco com firmeza e gentileza: “Isso se relaciona com a disputa que combinamos trabalhar. Qual passo você pode dar?”. Estruture o tempo e peça relatos específicos."
+   },
+   {
+    "situacao": "Não faz as tarefas interpessoais combinadas",
+    "manejo": "Pergunte o que dificultou, reduza o passo (de uma conversa para uma frase, de uma frase para um ensaio) e use a dramatização. Evite cobrar de modo punitivo."
+   },
+   {
+    "situacao": "Idealiza ou desvaloriza o terapeuta",
+    "manejo": "Reconheça o sentimento, relacione com os padrões de relação do paciente e use como exemplo. Na TIP, a relação terapêutica é usada de modo explícito e simples, sem interpretações profundas."
+   },
+   {
+    "situacao": "Conflito conjugal com violência ou controle",
+    "manejo": "Avalie a segurança antes de qualquer trabalho de renegociação. Informe sobre direitos e serviços (Ligue 180, Delegacia da Mulher, CRAS, CREAS), e priorize a proteção. Não faça sessões conjuntas com o agressor."
+   },
+   {
+    "situacao": "A depressão grave dificulta o engajamento",
+    "manejo": "Associe o fármaco, simplifique as tarefas e aumente a frequência de contato. Reconheça que o papel de doente inclui o tratamento biológico. Considere ECT ou internação, se houver risco ou incapacidade grave."
+   },
+   {
+    "situacao": "Luto complicado que não melhora",
+    "manejo": "Reavalie o diagnóstico (luto prolongado) e considere a terapia específica para o luto. Avalie depressão e risco, e integre o tratamento farmacológico da depressão comórbida."
+   },
+   {
+    "situacao": "Término desperta piora ou medo de recaída",
+    "manejo": "Normalize o sentimento, reveja o plano, prolongue o espaçamento e combine reforços. Em depressão recorrente, discuta a manutenção do fármaco e da TIP mensal."
+   }
+  ],
+  "erros": [
+   "Fazer a TIP como conversa livre de apoio, sem foco em uma área-problema nem estrutura de fases.",
+   "Interpretar o inconsciente e a infância, o que foge do modelo e dispersa o trabalho.",
+   "Aconselhar o paciente a terminar ou manter relações, em vez de explorar opções.",
+   "Negar o papel do tratamento farmacológico em depressão moderada a grave, recorrente ou psicótica.",
+   "Escolher várias áreas-problema ao mesmo tempo, o que diluiria o foco.",
+   "Não avaliar risco de suicídio e violência de modo sistemático.",
+   "Não preparar o término desde o início, o que gera ruptura e recaída.",
+   "Usar a TIP em transtorno bipolar sem integrar o estabilizador de humor e sem proteger o sono e as rotinas."
+  ]
+ },
+ "farmaco": {
+  "interacao": "A TIP e o antidepressivo têm eficácia semelhante na depressão leve a moderada, e a associação é mais eficaz que o fármaco isolado em vários estudos, sobretudo em quadros mais graves, crônicos e recorrentes (Cuijpers 2009; Cuijpers 2014). Pontos práticos: (1) em depressão leve a moderada, a TIP isolada é opção de primeira linha, e o fármaco pode ser reservado para quem não melhora, não tem acesso à psicoterapia ou prefere o fármaco; (2) em depressão moderada a grave, recorrente ou crônica, a combinação é preferível; (3) na depressão grave, psicótica ou melancólica, o tratamento biológico vem primeiro; (4) na gestação e na lactação, a TIP é opção valiosa para evitar ou reduzir a exposição ao fármaco, e quando houver indicação, use a ficha de cada fármaco; (5) na manutenção, a TIP mensal reduz a recaída, e a associação ao fármaco protege mais, sobretudo em idosos e em depressão recorrente (Frank 1990; Reynolds 1999); (6) no transtorno bipolar, a IPSRT é adjuvante ao estabilizador e não substitui o fármaco; (7) no luto prolongado, o antidepressivo trata a depressão associada, mas não o luto em si. A retirada do fármaco deve ser gradual, com plano de ação e acompanhamento.",
+  "combinacoes": [
+   {
+    "condicao": "Depressão",
+    "tipo": "sinergia",
+    "titulo": "TIP e antidepressivo em depressão moderada a grave, recorrente ou crônica",
+    "texto": "A combinação de psicoterapia e antidepressivo foi superior ao antidepressivo isolado em depressão (Cuijpers 2009; Cuijpers 2014). Em depressão moderada a grave, recorrente ou crônica, inicie a TIP junto com o antidepressivo, e acompanhe humor e funcionalidade a cada 2 a 4 semanas. Em depressão leve a moderada, a TIP isolada é opção de primeira linha.",
+    "farmacos": [
+     "sertralina",
+     "escitalopram",
+     "fluoxetina"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "Depressão",
+    "tipo": "sequencial",
+    "titulo": "Manutenção após a remissão: TIP mensal e antidepressivo",
+    "texto": "Em depressão recorrente, a TIP de manutenção mensal prolongou o tempo livre de recaída em comparação com o placebo (Frank 1990). Em idosos com depressão recorrente, a associação do antidepressivo à TIP mensal ofereceu a melhor proteção, e a TIP isolada foi menos protetora que o fármaco (Reynolds 1999). Mantenha o fármaco por pelo menos 6 a 12 meses depois da remissão e por mais tempo em casos de múltiplos episódios, e ofereça a TIP mensal para reforçar os ganhos.",
+    "farmacos": [
+     "sertralina",
+     "escitalopram",
+     "nortriptilina"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "Depressão",
+    "tipo": "cuidado",
+    "titulo": "Depressão grave, psicótica ou melancólica: tratamento biológico primeiro",
+    "texto": "Na depressão com sintomas psicóticos, melancólicos graves, catatonia ou risco de suicídio iminente, a TIP isolada não basta. Priorize o antidepressivo (com antipsicótico quando houver sintomas psicóticos) ou a ECT, avalie internação e use a TIP como complemento depois da estabilização.",
+    "farmacos": [],
+    "classes": [
+     "antidepressivos",
+     "antipsicoticos"
+    ]
+   },
+   {
+    "condicao": "Depressão pós-parto",
+    "tipo": "sinergia",
+    "titulo": "TIP na gestação e na lactação: opção que evita ou reduz o fármaco",
+    "texto": "Em depressão leve a moderada no período perinatal, a TIP é opção de primeira linha, com eficácia demonstrada (O'Hara 2000; Sockol 2011), e evita a exposição do bebê ao fármaco. Em depressão mais grave ou quando a psicoterapia não é suficiente, associe o antidepressivo, avaliando risco e benefício caso a caso. Consulte a ficha do fármaco sobre a lactação.",
+    "farmacos": [
+     "sertralina"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "Manutenção bipolar",
+    "tipo": "sinergia",
+    "titulo": "IPSRT somada ao estabilizador de humor",
+    "texto": "A IPSRT regulariza os ritmos sociais e se associa a maior tempo até um novo episódio, sobretudo depressivo, quando somada à medicação (Frank 2005). Mantenha o lítio, o valproato ou a lamotrigina conforme o esquema, proteja o sono e use o diário de ritmos para detectar mudanças precoces.",
+    "farmacos": [
+     "litio",
+     "valproato",
+     "lamotrigina"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "Depressão bipolar",
+    "tipo": "sinergia",
+    "titulo": "Psicoterapia intensiva (incluindo IPSRT) na depressão bipolar",
+    "texto": "Em depressão bipolar, as psicoterapias intensivas, entre elas a IPSRT, melhoraram a recuperação e o tempo de humor estável em relação ao cuidado colaborativo breve (Miklowitz 2007). Use-as em associação ao tratamento farmacológico do episódio (lítio, quetiapina, lurasidona, lamotrigina) e evite antidepressivo isolado em bipolar.",
+    "farmacos": [
+     "litio",
+     "quetiapina",
+     "lurasidona",
+     "lamotrigina"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "Luto prolongado",
+    "tipo": "cuidado",
+    "titulo": "Antidepressivo no luto prolongado: trata a depressão, não o luto",
+    "texto": "Em um ensaio com pacientes com luto complicado, o citalopram não melhorou os sintomas do luto, mas reduziu os sintomas depressivos quando combinado à terapia específica para o luto (Shear 2016). Use o antidepressivo quando houver depressão maior, e a terapia específica para o luto prolongado como tratamento do luto em si. Evite benzodiazepínicos, que podem atrapalhar a elaboração emocional.",
+    "farmacos": [
+     "citalopram",
+     "escitalopram"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "Depressão",
+    "tipo": "retirada",
+    "titulo": "Retirada do antidepressivo depois da TIP",
+    "texto": "Depois de remissão sustentada, a retirada gradual do antidepressivo pode ser discutida, sobretudo no primeiro episódio. A TIP e o plano de ação para sinais precoces ajudam a reduzir o risco de recaída durante e depois da retirada. Reduza de modo gradual e supervisionado, monitore o humor e retome o fármaco ou a manutenção, se houver recaída.",
+    "farmacos": [],
+    "classes": [
+     "antidepressivos"
+    ]
+   }
+  ]
+ },
+ "formacao": {
+  "caminho": "A formação em TIP inclui a leitura do manual (Weissman, Markowitz e Klerman), cursos de treinamento teórico e prático, prática supervisionada de casos e avaliação de fidelidade ao modelo. Há treinamentos internacionais, oferecidos por sociedades de TIP, com cursos e supervisão online, e cursos de introdução em português, oferecidos por instituições de ensino e institutos de psicoterapia. A formação específica em IPT-A (adolescentes), IPSRT (bipolar) e IPT em grupo (modelo da OMS) segue manuais próprios. É recomendável experiência prévia em psicoterapia ou em atendimento de depressão.",
+  "supervisao": "A supervisão trabalha a formulação interpessoal, a escolha da área-problema, o uso das técnicas (análise de comunicação, dramatização), o manejo de risco e a aderência ao modelo. A gravação de sessões e a supervisão por pares ajudam a manter a qualidade.",
+  "regulamentacao": "No Brasil a psicoterapia não tem lei específica de regulamentação. Psicólogos e psiquiatras são os profissionais reconhecidos pelos respectivos conselhos (CFP e CFM), e a prescrição de fármacos é restrita a médicos. Confira o registro profissional e pergunte se o terapeuta tem formação específica em TIP, se faz supervisão e como lida com risco e com o tratamento farmacológico.",
+  "onde_encontrar": "Serviços universitários de psiquiatria e psicologia, ambulatórios de transtornos do humor, serviços-escola, clínicas de psicoterapia e programas de pesquisa. Ao encaminhar, pergunte se o serviço oferece TIP estruturada (12 a 16 sessões), se tem versão para adolescentes, gestantes e bipolares, e como integra o acompanhamento médico.",
+  "sus": "A TIP é rara no SUS e aparece em serviços universitários e de pesquisa. O modelo de TIP em grupo da OMS foi desenvolvido para atenção primária e comunidades de baixa renda e pode ser usado por profissionais treinados (OMS 2016; Bolton 2003). Na rede pública, o psiquiatra e a equipe podem usar elementos da TIP (diagnóstico com esperança, papel de doente, foco nas relações, tarefas interpessoais pequenas), e articular a atenção primária, o CAPS e os grupos terapêuticos."
+ },
+ "materiais": [
+  {
+   "id": "entendendo-tip",
+   "titulo": "Entendendo a terapia interpessoal",
+   "subtitulo": "Como as relações e a depressão se influenciam",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na terapia interpessoal descrita em Weissman MM, Markowitz JC, Klerman GL. The guide to interpersonal psychotherapy: updated and expanded edition. Nova York: Oxford University Press; 2018. Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na primeira sessão, para ler em casa e conversar na sessão seguinte.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma e anote as dúvidas. No fim, escreva quais são as pessoas mais importantes da sua vida hoje."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Como funciona",
+     "texto": "A **terapia interpessoal** parte de uma ideia simples: **a depressão e as nossas relações se influenciam.** Quando estamos deprimidos, nos afastamos, ficamos irritados ou cansados, e as pessoas reagem. Quando há perdas, brigas ou mudanças na vida, o humor cai. Ao cuidar das relações, **os sintomas também melhoram.**\n\nA terapia dura de **12 a 16 sessões semanais**, fala do **presente** (e não da infância) e tem um foco combinado entre você e o terapeuta."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Os quatro focos possíveis",
+     "colunas": [
+      "Foco",
+      "O que é"
+     ],
+     "pesos": [
+      1.6,
+      4.4
+     ],
+     "linhas": [
+      [
+       "Luto",
+       "A morte de uma pessoa importante e a dor que ficou."
+      ],
+      [
+       "Conflito",
+       "Brigas ou ressentimentos com alguém próximo (parceiro, família, trabalho)."
+      ],
+      [
+       "Mudança de papel",
+       "Uma mudança grande na vida: filho, separação, aposentadoria, doença, mudança de cidade."
+      ],
+      [
+       "Isolamento",
+       "Poucas relações, solidão e dificuldade de se aproximar das pessoas."
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "As pessoas mais importantes da minha vida hoje",
+     "itens": [
+      {
+       "rotulo": "Nomes e quem são para mim",
+       "linhas": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "depressao-doenca",
+   "titulo": "A depressão é uma doença tratável",
+   "subtitulo": "O que é, o que não é e o que fazer",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na terapia interpessoal descrita em Weissman MM, Markowitz JC, Klerman GL. The guide to interpersonal psychotherapy: updated and expanded edition. Nova York: Oxford University Press; 2018. Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na primeira sessão, para o paciente e, se ele quiser, para a família.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma. A depressão não é fraqueza nem preguiça, e a maioria das pessoas melhora com tratamento."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "A **depressão** é uma doença que afeta o humor, o sono, o apetite, a energia, a concentração e a vontade de viver. Surge pela combinação de fatores do corpo, da vida e das relações. **Não é fraqueza, preguiça nem falta de fé.** Tem sintomas conhecidos e **tratamento eficaz**: conversas com o terapeuta, e, quando indicado, medicamentos."
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Seu papel durante o tratamento",
+     "texto": "Por um tempo, você pode **reduzir algumas exigências e pedir ajuda**, como faria com qualquer doença. Em troca, o combinado é: **ir às sessões, tomar os remédios como combinado, tentar as mudanças que conversarmos e avisar quando algo piorar.**",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que costuma ajudar",
+     "estilo": "marcador",
+     "itens": [
+      "Manter horários de sono, de refeições e de atividades.",
+      "Fazer uma atividade pequena por dia (caminhar, ligar para alguém).",
+      "Contar a pessoas de confiança o que está passando.",
+      "Evitar álcool e outras drogas, que pioram o humor.",
+      "Não tomar decisões grandes (largar o emprego, terminar uma relação) no pior momento."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Procure ajuda na hora se",
+     "texto": "Você tiver **pensamentos de morte ou de se machucar**. Ligue para o **CVV, 188** (24 horas), para o **SAMU, 192**, ou vá ao **CAPS** ou à **UPA** mais próxima. Peça a alguém que fique com você.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "inventario-interpessoal",
+   "titulo": "Meu inventário interpessoal",
+   "subtitulo": "Quem são as pessoas importantes e como estão as relações",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na terapia interpessoal descrita em Weissman MM, Markowitz JC, Klerman GL. The guide to interpersonal psychotherapy: updated and expanded edition. Nova York: Oxford University Press; 2018. Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Nas sessões 2 e 3, para preencher em casa e levar à sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva o nome das pessoas importantes da sua vida (família, parceiro, amigos, trabalho, comunidade). Responda com sinceridade. Não há respostas certas."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Pessoa",
+      "Como é a relação (frequência, atividades)",
+      "O que espero dela e o que ela espera de mim",
+      "O que é bom",
+      "O que é difícil ou eu gostaria de mudar"
+     ],
+     "pesos": [
+      1.1,
+      1.9,
+      2.1,
+      1.5,
+      1.9
+     ],
+     "linhas": [],
+     "linhas_vazias": 7,
+     "altura": "alta"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para pensar",
+     "itens": [
+      {
+       "rotulo": "Quem me apoia quando estou mal",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Quem eu gostaria de ter mais perto",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "humor-eventos",
+   "titulo": "Humor e acontecimentos",
+   "subtitulo": "Ligando o meu humor às pessoas e aos acontecimentos",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na terapia interpessoal descrita em Weissman MM, Markowitz JC, Klerman GL. The guide to interpersonal psychotherapy: updated and expanded edition. Nova York: Oxford University Press; 2018. Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Nas sessões 2 e 3, para preencher com o terapeuta e em casa.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Percorra os últimos meses ou anos. Escreva o que aconteceu na sua vida e nas suas relações e dê uma nota ao seu humor, de 0 (muito mal) a 10 (muito bem)."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Quando",
+      "O que aconteceu na minha vida e nas minhas relações",
+      "Meu humor (0 a 10)",
+      "Sintomas (sono, apetite, energia, outros)"
+     ],
+     "pesos": [
+      1.2,
+      3.6,
+      1,
+      2.2
+     ],
+     "linhas": [
+      [
+       "Exemplo: março",
+       "Minha mãe adoeceu e passei a cuidar dela",
+       "4",
+       "Dormi pouco e perdi o apetite"
+      ]
+     ],
+     "linhas_vazias": 9,
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para pensar",
+     "itens": [
+      {
+       "rotulo": "Quando o meu humor piorou, o que estava acontecendo com as pessoas próximas",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "areas-problema",
+   "titulo": "As quatro áreas-problema",
+   "subtitulo": "Escolhendo o foco do trabalho",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na terapia interpessoal descrita em Weissman MM, Markowitz JC, Klerman GL. The guide to interpersonal psychotherapy: updated and expanded edition. Nova York: Oxford University Press; 2018. Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na formulação (sessões 3 e 4), para escolher o foco junto com o terapeuta.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Marque a área ou as duas áreas que mais combinam com a sua situação. Depois, escreva o foco que você e o terapeuta combinaram."
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "Qual área combina comigo?",
+     "estilo": "caixa",
+     "itens": [
+      "**Luto:** a depressão começou depois da morte de alguém importante, ou essa perda ainda dói muito.",
+      "**Conflito:** há uma relação importante com brigas, ressentimento ou silêncio que me faz mal.",
+      "**Mudança de papel:** passei por uma mudança grande (filho, separação, emprego, aposentadoria, doença, mudança de cidade) e estou tendo dificuldade de me adaptar.",
+      "**Isolamento:** tenho poucas pessoas próximas, me sinto sozinho e tenho dificuldade de me aproximar."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "O nosso foco",
+     "itens": [
+      {
+       "rotulo": "O foco que combinamos",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que eu quero que mude (minhas metas)",
+       "linhas": 3
+      },
+      {
+       "rotulo": "Como vou saber que estou melhorando",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meu-luto",
+   "titulo": "Meu luto",
+   "subtitulo": "Contando a história de quem perdi e do que ficou",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na terapia interpessoal descrita em Weissman MM, Markowitz JC, Klerman GL. The guide to interpersonal psychotherapy: updated and expanded edition. Nova York: Oxford University Press; 2018. Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Quando o foco é o luto, para preencher aos poucos e conversar na sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva no seu ritmo. Você pode deixar em branco o que for muito difícil e falar na sessão. Se a dor ficar demais, pare e avise o seu terapeuta."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "A pessoa e a relação",
+     "itens": [
+      {
+       "rotulo": "Quem eu perdi e como era a nossa relação",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que eu mais sinto falta",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Algo que ficou por dizer ou por fazer",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "A perda",
+     "itens": [
+      {
+       "rotulo": "Como foi a morte e como eu me senti naqueles dias",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que sinto hoje (tristeza, raiva, culpa, alívio, outras)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que mudou na minha vida depois da perda",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Daqui para a frente",
+     "itens": [
+      {
+       "rotulo": "Pessoas e atividades que posso retomar ou buscar",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Uma forma de lembrar e honrar essa pessoa",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disputa-interpessoal",
+   "titulo": "Uma disputa na minha vida",
+   "subtitulo": "Entendendo o conflito e planejando um passo",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na terapia interpessoal descrita em Weissman MM, Markowitz JC, Klerman GL. The guide to interpersonal psychotherapy: updated and expanded edition. Nova York: Oxford University Press; 2018. Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Quando o foco é um conflito, para preencher em casa e usar na sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha uma relação em que há conflito. Responda com calma, pensando no que você pode mudar. Não é para encontrar culpados."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O conflito",
+     "itens": [
+      {
+       "rotulo": "Com quem é a disputa e sobre o quê",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que eu espero dele ou dela, e o que acho que ele ou ela espera de mim",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Em que fase está?",
+     "estilo": "caixa",
+     "itens": [
+      "**Conversando:** ainda tentamos resolver, mesmo com tensão.",
+      "**Parado:** não falamos mais do assunto, há ressentimento e distância.",
+      "**Perto do fim:** a relação está terminando ou já terminou."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "O meu plano",
+     "itens": [
+      {
+       "rotulo": "O que depende de mim mudar",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que vou dizer ou fazer, quando e onde",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Como o outro pode reagir e como vou responder",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mudanca-vida",
+   "titulo": "Uma mudança na minha vida",
+   "subtitulo": "O que perdi, o que ganho e o que fazer",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na terapia interpessoal descrita em Weissman MM, Markowitz JC, Klerman GL. The guide to interpersonal psychotherapy: updated and expanded edition. Nova York: Oxford University Press; 2018. Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Quando o foco é uma transição de papel, para preencher em casa.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Pense em uma mudança grande da sua vida. Escreva com sinceridade nas duas colunas. É normal sentir perdas e ganhos ao mesmo tempo."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "A mudança",
+     "itens": [
+      {
+       "rotulo": "O que mudou e quando",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "colunas",
+     "titulo": "Antes e agora",
+     "colunas": [
+      {
+       "titulo": "O que perdi ou deixei para trás",
+       "dica": "Papéis, rotinas, pessoas, segurança"
+      },
+      {
+       "titulo": "O que o novo papel traz ou exige",
+       "dica": "Vantagens, tarefas, medos, habilidades"
+      }
+     ],
+     "linhas_vazias": 5
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para seguir",
+     "itens": [
+      {
+       "rotulo": "Quem ou o que pode me apoiar nessa fase",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Um passo pequeno que posso dar esta semana",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "analise-conversa",
+   "titulo": "Analisando uma conversa difícil",
+   "subtitulo": "O que eu disse, o que o outro entendeu e como posso dizer melhor",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na terapia interpessoal descrita em Weissman MM, Markowitz JC, Klerman GL. The guide to interpersonal psychotherapy: updated and expanded edition. Nova York: Oxford University Press; 2018. Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na fase intermediária, para preencher depois de uma conversa difícil.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha uma conversa recente com alguém importante. Escreva o que foi dito e o que você sentiu. Depois, pense em outra forma de dizer."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "O que eu disse",
+      "O que eu quis dizer de verdade",
+      "O que o outro disse",
+      "O que eu senti"
+     ],
+     "pesos": [
+      2,
+      2,
+      2,
+      1.6
+     ],
+     "linhas": [],
+     "linhas_vazias": 4,
+     "altura": "alta"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Uma forma mais clara de dizer",
+     "texto": "“Quando [o fato], eu me sinto [sentimento]. Eu preciso de [pedido claro]. O que você acha?”",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Minha nova frase",
+     "itens": [
+      {
+       "rotulo": "Como vou dizer, e quando e onde",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "decisao-calma",
+   "titulo": "Decidindo com calma",
+   "subtitulo": "Olhar as opções, escolher e dar um passo",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na terapia interpessoal descrita em Weissman MM, Markowitz JC, Klerman GL. The guide to interpersonal psychotherapy: updated and expanded edition. Nova York: Oxford University Press; 2018. Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na fase intermediária, para preencher antes de decisões ou conversas importantes.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva o problema e todas as opções que você consegue imaginar, mesmo as que parecem difíceis. Avalie cada uma antes de escolher."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O problema",
+     "itens": [
+      {
+       "rotulo": "O que preciso decidir ou resolver",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "As opções",
+     "colunas": [
+      "Opção",
+      "Vantagens",
+      "Desvantagens e riscos",
+      "Nota (0 a 10)"
+     ],
+     "pesos": [
+      2,
+      2.2,
+      2.2,
+      0.9
+     ],
+     "linhas": [],
+     "linhas_vazias": 4,
+     "altura": "alta"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Minha escolha",
+     "itens": [
+      {
+       "rotulo": "O que escolhi e o primeiro passo (o quê, quando, com quem)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que pode atrapalhar e como vou lidar",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diario-humor-relacoes",
+   "titulo": "Diário de humor e relações",
+   "subtitulo": "Ligando o meu dia às pessoas",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na terapia interpessoal descrita em Weissman MM, Markowitz JC, Klerman GL. The guide to interpersonal psychotherapy: updated and expanded edition. Nova York: Oxford University Press; 2018. Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Durante a terapia, para preencher uma vez por dia. Levar à sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Todos os dias, anote o humor (0 a 10), um acontecimento nas relações e o que você fez. Isso mostra o que ajuda e o que piora o humor."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Dia",
+      "Humor (0 a 10)",
+      "O que aconteceu com as pessoas",
+      "O que senti",
+      "O que eu fiz"
+     ],
+     "pesos": [
+      0.9,
+      0.9,
+      2.6,
+      1.6,
+      2
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "No fim da semana",
+     "itens": [
+      {
+       "rotulo": "O que mais ajudou o meu humor",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Um contato ou passo que quero dar na próxima semana",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ritmos-sociais",
+   "titulo": "Registro dos ritmos sociais",
+   "subtitulo": "Rotinas regulares protegem o humor",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na terapia interpessoal e de ritmos sociais descrita em Frank E. Treating bipolar disorder: a clinician's guide to interpersonal and social rhythm therapy. Nova York: Guilford Press; 2005. Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na IPSRT (transtorno bipolar), para preencher todos os dias e levar à sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Anote, todos os dias, os horários de cada atividade e o humor. Quanto mais regular a rotina, mais estável tende a ser o humor. Priorize o sono."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Dia",
+      "Acordei às",
+      "Primeiro contato com alguém",
+      "Comecei a atividade principal",
+      "Refeição principal",
+      "Fui dormir às",
+      "Humor (0 a 10)"
+     ],
+     "pesos": [
+      0.9,
+      0.9,
+      1.4,
+      1.4,
+      1.2,
+      1,
+      0.9
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Na semana",
+     "itens": [
+      {
+       "rotulo": "O que desregulou a minha rotina (viagem, conflito, trabalho, festa)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Qual horário vou manter fixo na próxima semana",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plano-pos-tip",
+   "titulo": "Meu plano depois da terapia",
+   "subtitulo": "Reconhecer sinais cedo e saber o que fazer",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na terapia interpessoal descrita em Weissman MM, Markowitz JC, Klerman GL. The guide to interpersonal psychotherapy: updated and expanded edition. Nova York: Oxford University Press; 2018. Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Nas últimas sessões, para preencher com o terapeuta e guardar em lugar visível.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o seu terapeuta. Escreva o que você aprendeu e o que fará ao notar sinais de que o humor está piorando."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O que aprendi",
+     "itens": [
+      {
+       "rotulo": "O que mudou em mim e nas minhas relações",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que funcionou melhor para mim",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Meus sinais e meu plano",
+     "itens": [
+      {
+       "rotulo": "Os primeiros sinais de que o humor piora (sono, isolamento, irritação, pensamentos)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que vou fazer ao notar esses sinais",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Pessoas a quem posso pedir ajuda",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Quando e como procuro o meu médico ou terapeuta",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Em perigo ou com vontade de me machucar",
+     "texto": "Ligue para o **CVV, 188** (24 horas), para o **SAMU, 192**, ou vá ao **CAPS** ou à **UPA** mais próxima.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "familia-depressao",
+   "titulo": "Como ajudar quem está com depressão",
+   "subtitulo": "Orientações para familiares e pessoas próximas",
+   "modelo": "folha",
+   "publico": "familia",
+   "origem": "adaptacao",
+   "creditos": "Baseado na terapia interpessoal descrita em Weissman MM, Markowitz JC, Klerman GL. The guide to interpersonal psychotherapy: updated and expanded edition. Nova York: Oxford University Press; 2018. Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Para familiares, no começo do tratamento, com a autorização do paciente.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma. Você não precisa resolver tudo. Estar presente, com paciência, já ajuda muito."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é bom saber",
+     "texto": "A **depressão é uma doença**, e não preguiça, frescura ou falta de força de vontade. Quem está deprimido pode ficar cansado, triste, irritado, se afastar e perder o interesse. Isso **não é contra você**. Com tratamento, a maioria das pessoas melhora."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "O que ajuda e o que evitar",
+     "colunas": [
+      "Ajuda",
+      "Evite"
+     ],
+     "pesos": [
+      3,
+      3
+     ],
+     "linhas": [
+      [
+       "Escutar sem julgar e sem ter pressa.",
+       "Dizer “é só ter força de vontade” ou “você tem tudo para ser feliz”."
+      ],
+      [
+       "Convidar para atividades pequenas, sem forçar.",
+       "Cobrar ou criticar por estar sem energia."
+      ],
+      [
+       "Apoiar o tratamento: consultas, remédios, terapia.",
+       "Dizer que o remédio é desnecessário ou que a terapia é perda de tempo."
+      ],
+      [
+       "Perguntar com calma: “Como posso ajudar hoje?”.",
+       "Assumir tudo e tirar toda a responsabilidade da pessoa."
+      ],
+      [
+       "Cuidar de você: descansar e pedir apoio também.",
+       "Esconder o que está acontecendo ou se isolar."
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Atenção: sinais de risco",
+     "texto": "Fale com o médico ou procure ajuda **na hora** se a pessoa falar em morte, em se machucar ou em ser um peso para os outros, ou se houver mudança súbita de comportamento. **CVV, 188** (24 horas), **SAMU, 192**, **CAPS** ou **UPA**.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "iip-indicacao",
+   "titulo": "IIP",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Inventory of Interpersonal Problems (IIP)",
+   "referencia": "Horowitz LM, Rosenberg SE, Baer BA, Ureño G, Villaseñor VS. Inventory of Interpersonal Problems: psychometric properties and clinical applications. J Consult Clin Psychol 1988;56(6):885-892.",
+   "onde_obter": "Instrumento com direitos de autor, com versões em vários idiomas. Confirme a versão em português e as condições de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Mede os tipos de dificuldade nas relações e apoia a formulação interpessoal e o acompanhamento."
+  },
+  {
+   "id": "icg-indicacao",
+   "titulo": "ICG",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Inventory of Complicated Grief (ICG)",
+   "referencia": "Prigerson HG, Maciejewski PK, Reynolds CF, et al. Inventory of Complicated Grief: a scale to measure maladaptive symptoms of loss. Psychiatry Res 1995;59(1-2):65-79.",
+   "onde_obter": "Instrumento publicado, com versões em vários idiomas. Confirme a versão em português e as condições de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Avalia sintomas de luto complicado e ajuda a decidir entre a TIP e a terapia específica para o luto prolongado."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "klerman1984",
+   "ref": "Klerman GL, Weissman MM, Rounsaville BJ, Chevron ES. Interpersonal psychotherapy of depression. Nova York: Basic Books; 1984.",
+   "tipo": "livro",
+   "ano": 1984
+  },
+  {
+   "id": "weissman2000",
+   "ref": "Weissman MM, Markowitz JC, Klerman GL. Comprehensive guide to interpersonal psychotherapy. Nova York: Basic Books; 2000.",
+   "tipo": "manual",
+   "ano": 2000
+  },
+  {
+   "id": "weissman2018",
+   "ref": "Weissman MM, Markowitz JC, Klerman GL. The guide to interpersonal psychotherapy: updated and expanded edition. Nova York: Oxford University Press; 2018.",
+   "tipo": "manual",
+   "ano": 2018
+  },
+  {
+   "id": "mufson2004m",
+   "ref": "Mufson L, Dorta KP, Moreau D, Weissman MM. Interpersonal psychotherapy for depressed adolescents. 2ª ed. Nova York: Guilford Press; 2004.",
+   "tipo": "manual",
+   "ano": 2004
+  },
+  {
+   "id": "frank2005m",
+   "ref": "Frank E. Treating bipolar disorder: a clinician's guide to interpersonal and social rhythm therapy. Nova York: Guilford Press; 2005.",
+   "tipo": "manual",
+   "ano": 2005
+  },
+  {
+   "id": "elkin1989",
+   "ref": "Elkin I, Shea MT, Watkins JT, et al. National Institute of Mental Health Treatment of Depression Collaborative Research Program: general effectiveness of treatments. Arch Gen Psychiatry 1989;46(11):971-982.",
+   "tipo": "ensaio",
+   "ano": 1989
+  },
+  {
+   "id": "cuijpers2011",
+   "ref": "Cuijpers P, Geraedts AS, van Oppen P, Andersson G, Markowitz JC, van Straten A. Interpersonal psychotherapy for depression: a meta-analysis. Am J Psychiatry 2011;168(6):581-592.",
+   "tipo": "metanalise",
+   "ano": 2011
+  },
+  {
+   "id": "cuijpers2016",
+   "ref": "Cuijpers P, Donker T, Weissman MM, Ravitz P, Cristea IA. Interpersonal psychotherapy for mental health problems: a comprehensive meta-analytic review. Am J Psychiatry 2016;173(7):680-687.",
+   "tipo": "metanalise",
+   "ano": 2016
+  },
+  {
+   "id": "demello2005",
+   "ref": "de Mello MF, de Jesus Mari J, Bacaltchuk J, Verdeli H, Neugebauer R. A systematic review of research findings on the efficacy of interpersonal therapy for depressive disorders. Eur Arch Psychiatry Clin Neurosci 2005;255(2):75-82.",
+   "tipo": "revisao",
+   "ano": 2005
+  },
+  {
+   "id": "parikh2016",
+   "ref": "Parikh SV, Quilty LC, Ravitz P, et al. Canadian Network for Mood and Anxiety Treatments (CANMAT) 2016 clinical guidelines for the management of adults with major depressive disorder: section 2. Psychological treatments. Can J Psychiatry 2016;61(9):524-539.",
+   "tipo": "diretriz",
+   "ano": 2016
+  },
+  {
+   "id": "nice2022",
+   "ref": "National Institute for Health and Care Excellence. Depression in adults: treatment and management. NICE guideline NG222. Londres: NICE; 2022.",
+   "tipo": "diretriz",
+   "ano": 2022
+  },
+  {
+   "id": "fleck2009",
+   "ref": "Fleck MP, Berlim MT, Lafer B, et al. Revisão das diretrizes da Associação Médica Brasileira para o tratamento da depressão (versão integral). Rev Bras Psiquiatr 2009;31(Supl 1):S7-S17.",
+   "tipo": "diretriz",
+   "ano": 2009
+  },
+  {
+   "id": "cuijpers2009",
+   "ref": "Cuijpers P, van Straten A, Warmerdam L, Andersson G. Psychotherapy versus the combination of psychotherapy and pharmacotherapy in the treatment of depression: a meta-analysis. Depress Anxiety 2009;26(3):279-288.",
+   "tipo": "metanalise",
+   "ano": 2009
+  },
+  {
+   "id": "cuijpers2014",
+   "ref": "Cuijpers P, Sijbrandij M, Koole SL, Andersson G, Beekman AT, Reynolds CF. Adding psychotherapy to antidepressant medication in depression and anxiety disorders: a meta-analysis. World Psychiatry 2014;13(1):56-67.",
+   "tipo": "metanalise",
+   "ano": 2014
+  },
+  {
+   "id": "frank1990",
+   "ref": "Frank E, Kupfer DJ, Perel JM, et al. Three-year outcomes for maintenance therapies in recurrent depression. Arch Gen Psychiatry 1990;47(12):1093-1099.",
+   "tipo": "ensaio",
+   "ano": 1990
+  },
+  {
+   "id": "reynolds1999",
+   "ref": "Reynolds CF, Frank E, Perel JM, et al. Nortriptyline and interpersonal psychotherapy as maintenance therapies for recurrent major depression: a randomized controlled trial in patients older than 59 years. JAMA 1999;281(1):39-45.",
+   "tipo": "ensaio",
+   "ano": 1999
+  },
+  {
+   "id": "ohara2000",
+   "ref": "O'Hara MW, Stuart S, Gorman LL, Wenzel A. Efficacy of interpersonal psychotherapy for postpartum depression. Arch Gen Psychiatry 2000;57(11):1039-1045.",
+   "tipo": "ensaio",
+   "ano": 2000
+  },
+  {
+   "id": "sockol2011",
+   "ref": "Sockol LE, Epperson CN, Barber JP. A meta-analysis of treatments for perinatal depression. Clin Psychol Rev 2011;31(5):839-849.",
+   "tipo": "metanalise",
+   "ano": 2011
+  },
+  {
+   "id": "mufson2004",
+   "ref": "Mufson L, Dorta KP, Wickramaratne P, Nomura Y, Olfson M, Weissman MM. A randomized effectiveness trial of interpersonal psychotherapy for depressed adolescents. Arch Gen Psychiatry 2004;61(6):577-584.",
+   "tipo": "ensaio",
+   "ano": 2004
+  },
+  {
+   "id": "frank2005",
+   "ref": "Frank E, Kupfer DJ, Thase ME, et al. Two-year outcomes for interpersonal and social rhythm therapy in individuals with bipolar I disorder. Arch Gen Psychiatry 2005;62(9):996-1004.",
+   "tipo": "ensaio",
+   "ano": 2005
+  },
+  {
+   "id": "miklowitz2007",
+   "ref": "Miklowitz DJ, Otto MW, Frank E, et al. Psychosocial treatments for bipolar depression: a 1-year randomized trial from the Systematic Treatment Enhancement Program. Arch Gen Psychiatry 2007;64(4):419-427.",
+   "tipo": "ensaio",
+   "ano": 2007
+  },
+  {
+   "id": "wilfley2002",
+   "ref": "Wilfley DE, Welch RR, Stein RI, et al. A randomized comparison of group cognitive-behavioral therapy and group interpersonal psychotherapy for the treatment of overweight individuals with binge-eating disorder. Arch Gen Psychiatry 2002;59(8):713-721.",
+   "tipo": "ensaio",
+   "ano": 2002
+  },
+  {
+   "id": "hilbert2019",
+   "ref": "Hilbert A, Petroff D, Herpertz S, et al. Meta-analysis of the efficacy of psychological and medical treatments for binge-eating disorder. J Consult Clin Psychol 2019;87(1):91-105.",
+   "tipo": "metanalise",
+   "ano": 2019
+  },
+  {
+   "id": "fairburn1993",
+   "ref": "Fairburn CG, Jones R, Peveler RC, Hope RA, O'Connor M. Psychotherapy and bulimia nervosa: longer-term effects of interpersonal psychotherapy, behavior therapy, and cognitive behavior therapy. Arch Gen Psychiatry 1993;50(6):419-428.",
+   "tipo": "ensaio",
+   "ano": 1993
+  },
+  {
+   "id": "markowitz2015",
+   "ref": "Markowitz JC, Petkova E, Neria Y, et al. Is exposure necessary? A randomized clinical trial of interpersonal psychotherapy for PTSD. Am J Psychiatry 2015;172(5):430-440.",
+   "tipo": "ensaio",
+   "ano": 2015
+  },
+  {
+   "id": "stangier2011",
+   "ref": "Stangier U, Schramm E, Heidenreich T, Berger M, Clark DM. Cognitive therapy vs interpersonal psychotherapy in social anxiety disorder: a randomized controlled trial. Arch Gen Psychiatry 2011;68(7):692-700.",
+   "tipo": "ensaio",
+   "ano": 2011
+  },
+  {
+   "id": "shear2005",
+   "ref": "Shear K, Frank E, Houck PR, Reynolds CF. Treatment of complicated grief: a randomized controlled trial. JAMA 2005;293(21):2601-2608.",
+   "tipo": "ensaio",
+   "ano": 2005
+  },
+  {
+   "id": "shear2016",
+   "ref": "Shear MK, Reynolds CF, Simon NM, et al. Optimizing treatment of complicated grief: a randomized clinical trial. JAMA Psychiatry 2016;73(7):685-694.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "bolton2003",
+   "ref": "Bolton P, Bass J, Neugebauer R, et al. Group interpersonal psychotherapy for depression in rural Uganda: a randomized controlled trial. JAMA 2003;289(23):3117-3124.",
+   "tipo": "ensaio",
+   "ano": 2003
+  },
+  {
+   "id": "oms2016",
+   "ref": "Organização Mundial da Saúde. Group interpersonal therapy (IPT) for depression. Genebra: OMS; 2016.",
+   "tipo": "manual",
+   "ano": 2016
+  },
+  {
+   "id": "hamilton1960",
+   "ref": "Hamilton M. A rating scale for depression. J Neurol Neurosurg Psychiatry 1960;23:56-62.",
+   "tipo": "artigo",
+   "ano": 1960
+  },
+  {
+   "id": "montgomery1979",
+   "ref": "Montgomery SA, Åsberg M. A new depression scale designed to be sensitive to change. Br J Psychiatry 1979;134:382-389.",
+   "tipo": "artigo",
+   "ano": 1979
+  },
+  {
+   "id": "horowitz1988",
+   "ref": "Horowitz LM, Rosenberg SE, Baer BA, Ureño G, Villaseñor VS. Inventory of Interpersonal Problems: psychometric properties and clinical applications. J Consult Clin Psychol 1988;56(6):885-892.",
+   "tipo": "artigo",
+   "ano": 1988
+  },
+  {
+   "id": "prigerson1995",
+   "ref": "Prigerson HG, Maciejewski PK, Reynolds CF, et al. Inventory of Complicated Grief: a scale to measure maladaptive symptoms of loss. Psychiatry Res 1995;59(1-2):65-79.",
+   "tipo": "artigo",
+   "ano": 1995
+  }
+ ]
+}

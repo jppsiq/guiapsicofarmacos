@@ -88,21 +88,53 @@
    }
   ],
   "fases": [
-   {"fase": "Aguda", "duracao": "6 a 12 semanas", "objetivo": "Resposta (redução de 50% ou mais na escala) e remissão com recuperação funcional; reavaliar em 2 a 4 semanas."},
-   {"fase": "Continuação", "duracao": "6 a 12 meses após a remissão", "objetivo": "Prevenir recaída mantendo a mesma dose que levou à remissão."},
-   {"fase": "Manutenção", "duracao": "2 anos ou mais (indefinida se 3 ou mais episódios)", "objetivo": "Prevenir recorrência em quem tem episódios repetidos, graves, crônicos ou com sintomas residuais."}
+   {
+    "fase": "Aguda",
+    "duracao": "6 a 12 semanas",
+    "objetivo": "Resposta (redução de 50% ou mais na escala) e remissão com recuperação funcional; reavaliar em 2 a 4 semanas."
+   },
+   {
+    "fase": "Continuação",
+    "duracao": "6 a 12 meses após a remissão",
+    "objetivo": "Prevenir recaída mantendo a mesma dose que levou à remissão."
+   },
+   {
+    "fase": "Manutenção",
+    "duracao": "2 anos ou mais (indefinida se 3 ou mais episódios)",
+    "objetivo": "Prevenir recorrência em quem tem episódios repetidos, graves, crônicos ou com sintomas residuais."
+   }
   ],
   "algoritmo": [
-   {"passo": "Avaliar e classificar", "acao": "Confirmar episódio depressivo maior, medir gravidade (PHQ-9 ou MADRS), avaliar risco de suicídio e rastrear bipolaridade, substâncias e causas clínicas. Leve: psicoterapia (TCC, ativação comportamental, interpessoal) ou exercício supervisionado. Moderada a grave: antidepressivo, de preferência com psicoterapia.", "se_falha": "Depressão leve sem melhora em 4 a 6 semanas de psicoterapia ou exercício: iniciar antidepressivo."},
-   {"passo": "Primeiro antidepressivo", "acao": "Antidepressivo de primeira linha escolhido pelo perfil: sertralina 50 mg (alvo 100 a 150 mg), escitalopram 10 mg (até 20 mg), bupropiona 150 mg (até 300 mg), mirtazapina 15 a 30 mg, vortioxetina 10 mg (até 20 mg), venlafaxina 75 a 150 mg ou duloxetina 60 mg.", "se_falha": "Melhora menor que 20% após 2 a 4 semanas na dose eficaz."},
-   {"passo": "Otimizar", "acao": "Checar adesão e interações, subir até a dose máxima tolerada e reavaliar com escala.", "se_falha": "Sem remissão após 6 a 8 semanas em dose adequada: sem resposta, trocar; resposta parcial, potencializar."},
-   {"passo": "Potencializar ou trocar", "acao": "Resposta parcial: associar aripiprazol 2 a 5 mg (até 10 mg) ou brexpiprazol 1 a 2 mg (até 3 mg). Sem resposta: trocar para antidepressivo de outro mecanismo (IRSN, bupropiona, mirtazapina, vortioxetina).", "se_falha": "Falha de 2 tratamentos adequados no episódio: abordagem de depressão de difícil tratamento."},
-   {"passo": "Depressão de difícil tratamento", "acao": "Lítio (litemia 0,5 a 0,8 mmol/L), liotironina 25 a 50 mcg (só em farmácia de manipulação no Brasil), quetiapina de liberação prolongada 150 a 300 mg, esketamina intranasal, EMT; tricíclico ou IMAO em dose plena; ECT precoce se grave, psicótica, com risco de suicídio ou recusa alimentar.", "se_falha": "Encaminhar a serviço especializado em depressão resistente; ECT se ainda não realizada."}
+   {
+    "passo": "Avaliar e classificar",
+    "acao": "Confirmar episódio depressivo maior, medir gravidade (PHQ-9 ou MADRS), avaliar risco de suicídio e rastrear bipolaridade, substâncias e causas clínicas. Leve: psicoterapia (TCC, ativação comportamental, interpessoal) ou exercício supervisionado. Moderada a grave: antidepressivo, de preferência com psicoterapia.",
+    "se_falha": "Depressão leve sem melhora em 4 a 6 semanas de psicoterapia ou exercício: iniciar antidepressivo."
+   },
+   {
+    "passo": "Primeiro antidepressivo",
+    "acao": "Antidepressivo de primeira linha escolhido pelo perfil: sertralina 50 mg (alvo 100 a 150 mg), escitalopram 10 mg (até 20 mg), bupropiona 150 mg (até 300 mg), mirtazapina 15 a 30 mg, vortioxetina 10 mg (até 20 mg), venlafaxina 75 a 150 mg ou duloxetina 60 mg.",
+    "se_falha": "Melhora menor que 20% após 2 a 4 semanas na dose eficaz."
+   },
+   {
+    "passo": "Otimizar",
+    "acao": "Checar adesão e interações, subir até a dose máxima tolerada e reavaliar com escala.",
+    "se_falha": "Sem remissão após 6 a 8 semanas em dose adequada: sem resposta, trocar; resposta parcial, potencializar."
+   },
+   {
+    "passo": "Potencializar ou trocar",
+    "acao": "Resposta parcial: associar aripiprazol 2 a 5 mg (até 10 mg) ou brexpiprazol 1 a 2 mg (até 3 mg). Sem resposta: trocar para antidepressivo de outro mecanismo (IRSN, bupropiona, mirtazapina, vortioxetina).",
+    "se_falha": "Falha de 2 tratamentos adequados no episódio: abordagem de depressão de difícil tratamento."
+   },
+   {
+    "passo": "Depressão de difícil tratamento",
+    "acao": "Lítio (litemia 0,5 a 0,8 mmol/L), liotironina 25 a 50 mcg (só em farmácia de manipulação no Brasil), quetiapina de liberação prolongada 150 a 300 mg, esketamina intranasal, EMT; tricíclico ou IMAO em dose plena; ECT precoce se grave, psicótica, com risco de suicídio ou recusa alimentar.",
+    "se_falha": "Encaminhar a serviço especializado em depressão resistente; ECT se ainda não realizada."
+   }
   ]
  },
  "Depressão resistente": {
   "criterios": {
-   "fonte": "Não é categoria do DSM-5-TR. Consensos: Sforzini et al. (Br J Psychiatry, 2022) e McIntyre et al. (World Psychiatry, 2023); depressão de difícil tratamento: McAllister-Williams et al. (2020) e CANMAT 2023; estadiamento: Maudsley Staging Method (Fekadu, 2009) e Thase e Rush (1997).",
+   "fonte": "Não é categoria do DSM-5-TR. Consensos: Sforzini et al. (Mol Psychiatry, 2022) e McIntyre et al. (World Psychiatry, 2023); depressão de difícil tratamento: McAllister-Williams et al. (2020) e CANMAT 2023; estadiamento: Maudsley Staging Method (Fekadu, 2009) e Thase e Rush (1997).",
    "itens": [
     {
      "r": "1",
@@ -174,17 +206,53 @@
    }
   ],
   "fases": [
-   {"fase": "Revisão e otimização", "duracao": "2 a 4 semanas", "objetivo": "Confirmar diagnóstico, adesão, dose e comorbidades; documentar resistência com escala."},
-   {"fase": "Aguda (cada estratégia)", "duracao": "4 a 8 semanas por tentativa; esketamina: indução de 4 semanas; ECT: 6 a 12 sessões em 3 a 4 semanas", "objetivo": "Resposta e, se possível, remissão; decidir cedo entre manter, potencializar ou mudar."},
-   {"fase": "Continuação", "duracao": "6 a 12 meses", "objetivo": "Manter a combinação ou o tratamento que funcionou; ECT de continuação ou nortriptilina com lítio após ECT."},
-   {"fase": "Manutenção", "duracao": "2 anos ou mais, muitas vezes indefinida", "objetivo": "Prevenir recaída, com a mesma estratégia que levou à remissão."}
+   {
+    "fase": "Revisão e otimização",
+    "duracao": "2 a 4 semanas",
+    "objetivo": "Confirmar diagnóstico, adesão, dose e comorbidades; documentar resistência com escala."
+   },
+   {
+    "fase": "Aguda (cada estratégia)",
+    "duracao": "4 a 8 semanas por tentativa; esketamina: indução de 4 semanas; ECT: 6 a 12 sessões em 3 a 4 semanas",
+    "objetivo": "Resposta e, se possível, remissão; decidir cedo entre manter, potencializar ou mudar."
+   },
+   {
+    "fase": "Continuação",
+    "duracao": "6 a 12 meses",
+    "objetivo": "Manter a combinação ou o tratamento que funcionou; ECT de continuação ou nortriptilina com lítio após ECT."
+   },
+   {
+    "fase": "Manutenção",
+    "duracao": "2 anos ou mais, muitas vezes indefinida",
+    "objetivo": "Prevenir recaída, com a mesma estratégia que levou à remissão."
+   }
   ],
   "algoritmo": [
-   {"passo": "Confirmar a resistência", "acao": "Revisar diagnóstico (bipolaridade, psicose, substâncias, causas clínicas), adesão, dose, tempo e interações; aplicar escala e estadiar (Maudsley). Incluir psicoterapia estruturada.", "se_falha": "Se houver bipolaridade ou psicose, seguir o algoritmo próprio; se o tratamento foi inadequado, otimizar antes de declarar resistência."},
-   {"passo": "Potencializar (resposta parcial)", "acao": "Aripiprazol 2 a 5 mg (até 10 mg) ou brexpiprazol 1 a 2 mg (até 3 mg). Alternativas: quetiapina de liberação prolongada 150 a 300 mg, lítio (litemia 0,5 a 0,8 mmol/L) ou liotironina 25 a 50 mcg.", "se_falha": "Sem resposta após 4 a 6 semanas em dose adequada."},
-   {"passo": "Segunda estratégia", "acao": "Trocar o adjuvante ou mudar de classe: IRSN em dose alta (venlafaxina 225 a 375 mg), nortriptilina guiada por nível sérico, ou esketamina intranasal 56 a 84 mg 2 vezes por semana com antidepressivo oral.", "se_falha": "Esketamina sem resposta ao fim da indução de 4 semanas, ou falha de nova troca em 6 semanas."},
-   {"passo": "Neuromodulação", "acao": "ECT (preferida se grave, psicótica, com risco de suicídio, recusa alimentar ou em idosos) ou EMT de alta frequência ou theta-burst intermitente.", "se_falha": "Sem resposta após curso completo de ECT (12 ou mais sessões, considerar bilateral) ou de EMT."},
-   {"passo": "Estratégias de centro especializado", "acao": "Tranilcipromina 30 a 60 mg (até 80 a 100 mg em centros), pramipexol, cetamina IV, associações de antidepressivos e ensaios clínicos.", "se_falha": "Encaminhar a centro terciário para estimulação do nervo vago, estimulação cerebral profunda ou pesquisa; focar em funcionalidade e segurança."}
+   {
+    "passo": "Confirmar a resistência",
+    "acao": "Revisar diagnóstico (bipolaridade, psicose, substâncias, causas clínicas), adesão, dose, tempo e interações; aplicar escala e estadiar (Maudsley). Incluir psicoterapia estruturada.",
+    "se_falha": "Se houver bipolaridade ou psicose, seguir o algoritmo próprio; se o tratamento foi inadequado, otimizar antes de declarar resistência."
+   },
+   {
+    "passo": "Potencializar (resposta parcial)",
+    "acao": "Aripiprazol 2 a 5 mg (até 10 mg) ou brexpiprazol 1 a 2 mg (até 3 mg). Alternativas: quetiapina de liberação prolongada 150 a 300 mg, lítio (litemia 0,5 a 0,8 mmol/L) ou liotironina 25 a 50 mcg.",
+    "se_falha": "Sem resposta após 4 a 6 semanas em dose adequada."
+   },
+   {
+    "passo": "Segunda estratégia",
+    "acao": "Trocar o adjuvante ou mudar de classe: IRSN em dose alta (venlafaxina 225 a 375 mg), nortriptilina guiada por nível sérico, ou esketamina intranasal 56 a 84 mg 2 vezes por semana com antidepressivo oral.",
+    "se_falha": "Esketamina sem resposta ao fim da indução de 4 semanas, ou falha de nova troca em 6 semanas."
+   },
+   {
+    "passo": "Neuromodulação",
+    "acao": "ECT (preferida se grave, psicótica, com risco de suicídio, recusa alimentar ou em idosos) ou EMT de alta frequência ou theta-burst intermitente.",
+    "se_falha": "Sem resposta após curso completo de ECT (12 ou mais sessões, considerar bilateral) ou de EMT."
+   },
+   {
+    "passo": "Estratégias de centro especializado",
+    "acao": "Tranilcipromina 30 a 60 mg (até 80 a 100 mg em centros), pramipexol, cetamina IV, associações de antidepressivos e ensaios clínicos.",
+    "se_falha": "Encaminhar a centro terciário para estimulação do nervo vago, estimulação cerebral profunda ou pesquisa; focar em funcionalidade e segurança."
+   }
   ]
  },
  "Depressão psicótica": {
@@ -198,7 +266,7 @@
     },
     {
      "r": "B",
-     "t": "Delírios e/ou alucinações presentes durante o período mais grave do episódio depressivo maior atual (ou do mais recente, se em remissão parcial ou completa)."
+     "t": "Delírios e/ou alucinações presentes a qualquer momento do episódio depressivo maior atual (ou do mais recente, se em remissão parcial ou completa)."
     },
     {
      "r": "C",
@@ -224,7 +292,7 @@
   "discussao": [
    {
     "titulo": "Epidemiologia e curso",
-    "texto": "Sintomas psicóticos aparecem em cerca de 15 a 20% dos episódios depressivos tratados em internação, com proporção maior em idosos. Comparada à depressão sem psicose, tem episódios mais graves e longos, mais incapacidade, mais risco de suicídio e maior probabilidade de conversão para transtorno bipolar.\n\nAs recorrências tendem a repetir o padrão psicótico no mesmo paciente, o que justifica manter vigilância e planejar a prevenção após a recuperação."
+    "texto": "Sintomas psicóticos aparecem em cerca de 15 a 20% dos episódios depressivos maiores e em 25% ou mais dos tratados em internação, com proporção maior em idosos internados (24 a 53%). Comparada à depressão sem psicose, tem episódios mais graves e longos, mais incapacidade, mais risco de suicídio e maior probabilidade de conversão para transtorno bipolar.\n\nAs recorrências tendem a repetir o padrão psicótico no mesmo paciente, o que justifica manter vigilância e planejar a prevenção após a recuperação."
    },
    {
     "titulo": "Neurobiologia e racional da combinação",
@@ -248,16 +316,48 @@
    }
   ],
   "fases": [
-   {"fase": "Aguda", "duracao": "6 a 12 semanas (ECT: 3 a 4 semanas)", "objetivo": "Segurança, remissão dos sintomas psicóticos e depressivos."},
-   {"fase": "Continuação", "duracao": "Antipsicótico por pelo menos 4 meses após a remissão; antidepressivo por pelo menos 12 meses", "objetivo": "Prevenir recaída (STOP-PD II); retirar o antipsicótico de forma gradual."},
-   {"fase": "Manutenção", "duracao": "Anos se recorrente", "objetivo": "Antidepressivo ou ECT de manutenção; vigiar conversão para bipolaridade."}
+   {
+    "fase": "Aguda",
+    "duracao": "6 a 12 semanas (ECT: 3 a 4 semanas)",
+    "objetivo": "Segurança, remissão dos sintomas psicóticos e depressivos."
+   },
+   {
+    "fase": "Continuação",
+    "duracao": "Antipsicótico por pelo menos 4 meses após a remissão; antidepressivo por pelo menos 12 meses",
+    "objetivo": "Prevenir recaída (STOP-PD II); retirar o antipsicótico de forma gradual."
+   },
+   {
+    "fase": "Manutenção",
+    "duracao": "Anos se recorrente",
+    "objetivo": "Antidepressivo ou ECT de manutenção; vigiar conversão para bipolaridade."
+   }
   ],
   "algoritmo": [
-   {"passo": "Segurança e diagnóstico", "acao": "Avaliar risco de suicídio, ingestão alimentar e hídrica, catatonia e autocuidado; internar se necessário. Excluir delirium, substâncias e causas clínicas; revisar história de mania.", "se_falha": "Risco iminente, recusa alimentar ou catatonia: indicar ECT de imediato."},
-   {"passo": "Combinação farmacológica", "acao": "Sertralina 50 mg, subindo a 150 a 200 mg, com olanzapina 5 mg, subindo a 15 a 20 mg (metade em idosos). Alternativa: venlafaxina 150 a 375 mg com quetiapina 300 a 600 mg.", "se_falha": "Sem resposta após 4 a 6 semanas em dose plena."},
-   {"passo": "ECT", "acao": "Curso de ECT (em geral 6 a 12 sessões, 2 a 3 por semana), mantendo ou ajustando os fármacos.", "se_falha": "Sem resposta após curso completo: considerar ECT bilateral e revisar diagnóstico."},
-   {"passo": "Alternativas", "acao": "Trocar o antidepressivo (tricíclico em dose plena, como nortriptilina guiada por nível) ou o antipsicótico; lítio como potencializador.", "se_falha": "Encaminhar a serviço terciário."},
-   {"passo": "Continuação", "acao": "Manter a combinação; retirar o antipsicótico gradualmente após pelo menos 4 meses de remissão. Após ECT, continuação com nortriptilina e lítio, venlafaxina e lítio ou ECT de continuação.", "se_falha": "Recaída após retirada: reintroduzir o antipsicótico e prolongar a manutenção."}
+   {
+    "passo": "Segurança e diagnóstico",
+    "acao": "Avaliar risco de suicídio, ingestão alimentar e hídrica, catatonia e autocuidado; internar se necessário. Excluir delirium, substâncias e causas clínicas; revisar história de mania.",
+    "se_falha": "Risco iminente, recusa alimentar ou catatonia: indicar ECT de imediato."
+   },
+   {
+    "passo": "Combinação farmacológica",
+    "acao": "Sertralina 50 mg, subindo a 150 a 200 mg, com olanzapina 5 mg, subindo a 15 a 20 mg (metade em idosos). Alternativa: venlafaxina 150 a 375 mg com quetiapina 300 a 600 mg.",
+    "se_falha": "Sem resposta após 4 a 6 semanas em dose plena."
+   },
+   {
+    "passo": "ECT",
+    "acao": "Curso de ECT (em geral 6 a 12 sessões, 2 a 3 por semana), mantendo ou ajustando os fármacos.",
+    "se_falha": "Sem resposta após curso completo: considerar ECT bilateral e revisar diagnóstico."
+   },
+   {
+    "passo": "Alternativas",
+    "acao": "Trocar o antidepressivo (tricíclico em dose plena, como nortriptilina guiada por nível) ou o antipsicótico; lítio como potencializador.",
+    "se_falha": "Encaminhar a serviço terciário."
+   },
+   {
+    "passo": "Continuação",
+    "acao": "Manter a combinação; retirar o antipsicótico gradualmente após pelo menos 4 meses de remissão. Após ECT, continuação com nortriptilina e lítio, venlafaxina e lítio ou ECT de continuação.",
+    "se_falha": "Recaída após retirada: reintroduzir o antipsicótico e prolongar a manutenção."
+   }
   ]
  },
  "Depressão pós-parto": {
@@ -324,16 +424,48 @@
    }
   ],
   "fases": [
-   {"fase": "Aguda", "duracao": "6 a 12 semanas", "objetivo": "Resposta e remissão; segurança da mãe e do bebê."},
-   {"fase": "Continuação", "duracao": "6 a 12 meses após a remissão", "objetivo": "Prevenir recaída, cobrindo o primeiro ano pós-parto e o desmame."},
-   {"fase": "Prevenção futura", "duracao": "Planejamento antes e durante a próxima gestação", "objetivo": "Plano de manutenção ou reintrodução precoce; profilaxia com estabilizador se houver bipolaridade ou psicose puerperal prévia."}
+   {
+    "fase": "Aguda",
+    "duracao": "6 a 12 semanas",
+    "objetivo": "Resposta e remissão; segurança da mãe e do bebê."
+   },
+   {
+    "fase": "Continuação",
+    "duracao": "6 a 12 meses após a remissão",
+    "objetivo": "Prevenir recaída, cobrindo o primeiro ano pós-parto e o desmame."
+   },
+   {
+    "fase": "Prevenção futura",
+    "duracao": "Planejamento antes e durante a próxima gestação",
+    "objetivo": "Plano de manutenção ou reintrodução precoce; profilaxia com estabilizador se houver bipolaridade ou psicose puerperal prévia."
+   }
   ],
   "algoritmo": [
-   {"passo": "Rastrear e avaliar", "acao": "EPDS na gestação e no puerpério (10 ou mais indica avaliação; qualquer resposta positiva no item de autolesão exige avaliação imediata). Avaliar gravidade, ideação suicida, pensamentos sobre o bebê, psicose, mania prévia, tireoide e anemia.", "se_falha": "Psicose, mania ou risco de suicídio: avaliação especializada no mesmo dia e internação se necessário."},
-   {"passo": "Leve a moderada", "acao": "TCC ou terapia interpessoal, apoio social, proteção do sono.", "se_falha": "Sem melhora em 4 a 6 semanas ou piora: iniciar ISRS."},
-   {"passo": "Moderada a grave", "acao": "Sertralina 25 a 50 mg, subindo a 100 a 200 mg, com psicoterapia; escitalopram 10 a 20 mg ou paroxetina 20 a 40 mg como alternativas; se respondeu antes a outro antidepressivo, repeti-lo.", "se_falha": "Melhora menor que 20% em 2 a 4 semanas na dose eficaz, ou sem resposta em 6 a 8 semanas."},
-   {"passo": "Falha do primeiro ISRS", "acao": "Otimizar a dose, trocar (outro ISRS, nortriptilina, mirtazapina) ou potencializar como na depressão maior, considerando a lactação.", "se_falha": "Falha de 2 tratamentos: abordagem de depressão resistente com equipe especializada."},
-   {"passo": "Grave ou psicótica", "acao": "Internação, de preferência em unidade conjunta mãe e bebê quando disponível; ECT é segura e rápida no puerpério; na psicose puerperal, antipsicótico e lítio (com avaliação da amamentação).", "se_falha": "Encaminhar a serviço de psiquiatria perinatal."}
+   {
+    "passo": "Rastrear e avaliar",
+    "acao": "EPDS na gestação e no puerpério (10 ou mais indica avaliação; qualquer resposta positiva no item de autolesão exige avaliação imediata). Avaliar gravidade, ideação suicida, pensamentos sobre o bebê, psicose, mania prévia, tireoide e anemia.",
+    "se_falha": "Psicose, mania ou risco de suicídio: avaliação especializada no mesmo dia e internação se necessário."
+   },
+   {
+    "passo": "Leve a moderada",
+    "acao": "TCC ou terapia interpessoal, apoio social, proteção do sono.",
+    "se_falha": "Sem melhora em 4 a 6 semanas ou piora: iniciar ISRS."
+   },
+   {
+    "passo": "Moderada a grave",
+    "acao": "Sertralina 25 a 50 mg, subindo a 100 a 200 mg, com psicoterapia; escitalopram 10 a 20 mg ou paroxetina 20 a 40 mg como alternativas; se respondeu antes a outro antidepressivo, repeti-lo.",
+    "se_falha": "Melhora menor que 20% em 2 a 4 semanas na dose eficaz, ou sem resposta em 6 a 8 semanas."
+   },
+   {
+    "passo": "Falha do primeiro ISRS",
+    "acao": "Otimizar a dose, trocar (outro ISRS, nortriptilina, mirtazapina) ou potencializar como na depressão maior, considerando a lactação.",
+    "se_falha": "Falha de 2 tratamentos: abordagem de depressão resistente com equipe especializada."
+   },
+   {
+    "passo": "Grave ou psicótica",
+    "acao": "Internação, de preferência em unidade conjunta mãe e bebê quando disponível; ECT é segura e rápida no puerpério; na psicose puerperal, antipsicótico e lítio (com avaliação da amamentação).",
+    "se_falha": "Encaminhar a serviço de psiquiatria perinatal."
+   }
   ]
  },
  "TDPM": {
@@ -420,16 +552,48 @@
    }
   ],
   "fases": [
-   {"fase": "Diagnóstica", "duracao": "2 ciclos de registro diário", "objetivo": "Confirmar padrão lúteo e afastar exacerbação pré-menstrual de outro transtorno."},
-   {"fase": "Tratamento inicial", "duracao": "2 a 3 ciclos", "objetivo": "Redução dos sintomas e do prejuízo, avaliada pelo registro diário."},
-   {"fase": "Manutenção", "duracao": "Enquanto houver ciclos, com reavaliação anual", "objetivo": "Manter a resposta; testar redução ou pausa quando estável, sabendo que a recorrência é comum."}
+   {
+    "fase": "Diagnóstica",
+    "duracao": "2 ciclos de registro diário",
+    "objetivo": "Confirmar padrão lúteo e afastar exacerbação pré-menstrual de outro transtorno."
+   },
+   {
+    "fase": "Tratamento inicial",
+    "duracao": "2 a 3 ciclos",
+    "objetivo": "Redução dos sintomas e do prejuízo, avaliada pelo registro diário."
+   },
+   {
+    "fase": "Manutenção",
+    "duracao": "Enquanto houver ciclos, com reavaliação anual",
+    "objetivo": "Manter a resposta; testar redução ou pausa quando estável, sabendo que a recorrência é comum."
+   }
   ],
   "algoritmo": [
-   {"passo": "Confirmar e orientar", "acao": "Registro diário (DRSP) por 2 ciclos; afastar tireoide, anemia e outros transtornos; orientar exercício, sono, redução de álcool e cafeína, TCC; cálcio em torno de 1.200 mg/dia.", "se_falha": "Prejuízo moderado a grave: iniciar ISRS sem esperar o efeito das medidas gerais."},
-   {"passo": "ISRS", "acao": "Fluoxetina 20 mg, sertralina 50 mg (até 150 mg), escitalopram 10 a 20 mg ou paroxetina 10 a 20 mg; na fase lútea (do 14.º dia até a menstruação), desde o início dos sintomas ou contínuo se houver comorbidade ou ciclos irregulares.", "se_falha": "Resposta insuficiente após 2 a 3 ciclos."},
-   {"passo": "Otimizar o ISRS", "acao": "Aumentar a dose, passar da fase lútea para uso contínuo ou trocar por outro ISRS.", "se_falha": "Falha de 2 ISRS em dose adequada."},
-   {"passo": "Hormonal", "acao": "Contraceptivo com drospirenona 3 mg e etinilestradiol 20 mcg em regime 24/4 ou contínuo (também de primeira linha se a paciente deseja contracepção), com o ginecologista; pode ser associado ao ISRS.", "se_falha": "Sintomas graves persistentes após 3 ciclos."},
-   {"passo": "Supressão ovariana", "acao": "Agonista de GnRH com reposição hormonal (add-back), com ginecologista; densitometria se uso por mais de 6 meses.", "se_falha": "Resposta ao GnRH e prole completa: discutir ooforectomia bilateral com histerectomia como última opção."}
+   {
+    "passo": "Confirmar e orientar",
+    "acao": "Registro diário (DRSP) por 2 ciclos; afastar tireoide, anemia e outros transtornos; orientar exercício, sono, redução de álcool e cafeína, TCC; cálcio em torno de 1.200 mg/dia.",
+    "se_falha": "Prejuízo moderado a grave: iniciar ISRS sem esperar o efeito das medidas gerais."
+   },
+   {
+    "passo": "ISRS",
+    "acao": "Fluoxetina 20 mg, sertralina 50 mg (até 150 mg), escitalopram 10 a 20 mg ou paroxetina 10 a 20 mg; na fase lútea (do 14.º dia até a menstruação), desde o início dos sintomas ou contínuo se houver comorbidade ou ciclos irregulares.",
+    "se_falha": "Resposta insuficiente após 2 a 3 ciclos."
+   },
+   {
+    "passo": "Otimizar o ISRS",
+    "acao": "Aumentar a dose, passar da fase lútea para uso contínuo ou trocar por outro ISRS.",
+    "se_falha": "Falha de 2 ISRS em dose adequada."
+   },
+   {
+    "passo": "Hormonal",
+    "acao": "Contraceptivo com drospirenona 3 mg e etinilestradiol 20 mcg em regime 24/4 ou contínuo (também de primeira linha se a paciente deseja contracepção), com o ginecologista; pode ser associado ao ISRS.",
+    "se_falha": "Sintomas graves persistentes após 3 ciclos."
+   },
+   {
+    "passo": "Supressão ovariana",
+    "acao": "Agonista de GnRH com reposição hormonal (add-back), com ginecologista; densitometria se uso por mais de 6 meses.",
+    "se_falha": "Resposta ao GnRH e prole completa: discutir ooforectomia bilateral com histerectomia como última opção."
+   }
   ]
  }
 }

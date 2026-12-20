@@ -1,0 +1,242 @@
+[
+ {
+  "condicao": "Depressão resistente",
+  "titulo": "Depressão resistente",
+  "figura": "dec-depressao-resistente",
+  "figura_legenda": "**Quando considerar uma intervenção na depressão resistente.** Esquema ilustrativo, sem escala.",
+  "figura_fonte": "CANMAT 2023 (Lam et al.)",
+  "texto": "As intervenções entram depois de dois tratamentos farmacológicos adequados, mas a ordem entre elas depende de gravidade, urgência, preferência e acesso. A presença de psicose, catatonia ou risco de vida antecipa a ECT para a primeira posição.",
+  "passos": [
+   {
+    "passo": "Confirmar a resistência e a indicação",
+    "acao": "Rever diagnóstico, dose, tempo e adesão; estadiar (Thase e Rush ou Maudsley); manter antidepressivo otimizado e psicoterapia.",
+    "se_falha": "Resistência confirmada",
+    "intervencoes": []
+   },
+   {
+    "passo": "Urgência ou gravidade alta",
+    "acao": "Sintomas psicóticos, catatonia, recusa alimentar ou risco iminente de suicídio: ECT. Cetamina ou escetamina podem reduzir a ideação suicida enquanto a ECT é organizada.",
+    "se_falha": "Sem urgência",
+    "intervencoes": [
+     "ect",
+     "cetamina",
+     "escetamina-intranasal"
+    ]
+   },
+   {
+    "passo": "Quadro moderado, ambulatorial",
+    "acao": "EMTr de alta frequência ou iTBS no córtex pré-frontal dorsolateral esquerdo, 20 a 30 sessões; tDCS como alternativa de menor custo e menor efeito.",
+    "se_falha": "Sem resposta após 20 a 30 sessões, ou necessidade de resposta rápida",
+    "intervencoes": [
+     "emtr-depressao",
+     "theta-burst",
+     "tdcs"
+    ]
+   },
+   {
+    "passo": "Resposta rápida",
+    "acao": "Escetamina intranasal (indicação de bula) ou cetamina IV (off-label), com antidepressivo oral; reavaliar ao fim de 4 semanas.",
+    "se_falha": "Sem resposta ao fim da indução",
+    "intervencoes": [
+     "escetamina-intranasal",
+     "cetamina"
+    ]
+   },
+   {
+    "passo": "ECT",
+    "acao": "Curso de 6 a 12 sessões, com plano de continuação desde o início.",
+    "se_falha": "Falha de ECT adequada ou recaídas repetidas",
+    "intervencoes": [
+     "ect"
+    ]
+   },
+   {
+    "passo": "Casos crônicos e muito resistentes",
+    "acao": "Discutir estimulação do nervo vago em centro especializado; DBS apenas em pesquisa.",
+    "se_falha": "Rever o diagnóstico e os objetivos do tratamento a cada etapa.",
+    "intervencoes": [
+     "vns",
+     "dbs"
+    ]
+   }
+  ]
+ },
+ {
+  "condicao": "Catatonia",
+  "titulo": "Catatonia",
+  "figura": "dec-catatonia",
+  "figura_legenda": "**Quando considerar ECT na catatonia.** Esquema ilustrativo, sem escala.",
+  "figura_fonte": "diretriz da British Association for Psychopharmacology (Rogers et al., 2023)",
+  "texto": "A catatonia é a indicação em que a ECT tem o efeito mais rápido e mais previsível. O erro mais comum é atrasá-la: na forma maligna, a mortalidade sobe a cada dia sem tratamento.",
+  "passos": [
+   {
+    "passo": "Reconhecer e graduar",
+    "acao": "Aplicar a escala de Bush-Francis; procurar febre, rigidez, instabilidade autonômica e elevação de CPK; suspender antipsicóticos se houver suspeita de SNM.",
+    "se_falha": "Forma maligna: seguir direto para ECT",
+    "intervencoes": []
+   },
+   {
+    "passo": "Teste com lorazepam",
+    "acao": "1 a 2 mg por via IV, IM ou oral; se houver melhora parcial, repetir e titular até 8 a 24 mg por dia.",
+    "se_falha": "Sem resposta suficiente em 48 a 72 horas",
+    "intervencoes": []
+   },
+   {
+    "passo": "ECT",
+    "acao": "Bitemporal, 3 vezes por semana (diária na forma maligna). Manter o lorazepam e reverter com flumazenil se a crise for inadequada. Atenção à succinilcolina na imobilidade prolongada.",
+    "se_falha": "ECT indisponível ou recusada",
+    "intervencoes": [
+     "ect"
+    ]
+   },
+   {
+    "passo": "Alternativas",
+    "acao": "Amantadina, memantina ou zolpidem; EMT e tDCS têm apenas relatos de caso.",
+    "se_falha": "Após a remissão: reduzir o lorazepam lentamente e tratar a causa de base.",
+    "intervencoes": []
+   }
+  ]
+ },
+ {
+  "condicao": "Esquizofrenia resistente",
+  "titulo": "Esquizofrenia resistente",
+  "figura": "dec-esquizofrenia-resistente",
+  "figura_legenda": "**Quando considerar uma intervenção na esquizofrenia resistente.** Esquema ilustrativo, sem escala.",
+  "texto": "Nenhuma intervenção substitui a clozapina. A ECT é a potencialização com melhor evidência quando a clozapina otimizada não basta; EMT e tDCS têm efeito pequeno sobre alvos específicos.",
+  "passos": [
+   {
+    "passo": "Clozapina otimizada",
+    "acao": "Nível sérico de 350 ng/mL ou mais por pelo menos 12 semanas, com adesão confirmada.",
+    "se_falha": "Resposta insuficiente",
+    "intervencoes": []
+   },
+   {
+    "passo": "Potencialização com ECT",
+    "acao": "Bilateral, 2 a 3 vezes por semana, 12 a 20 sessões, mantendo a clozapina.",
+    "se_falha": "ECT recusada, indisponível ou sem resposta",
+    "intervencoes": [
+     "ect"
+    ]
+   },
+   {
+    "passo": "Alvos específicos",
+    "acao": "Alucinações auditivas: EMT de 1 Hz temporoparietal esquerda ou tDCS frontotemporal. Sintomas negativos: EMT de alta frequência pré-frontal esquerda.",
+    "se_falha": "Efeito pequeno e de curta duração: reavaliar após 2 a 4 semanas.",
+    "intervencoes": [
+     "emt-outras",
+     "tdcs"
+    ]
+   }
+  ]
+ },
+ {
+  "condicao": "Mania",
+  "titulo": "Mania e estados mistos",
+  "figura": "dec-mania-refrataria",
+  "figura_legenda": "**Quando considerar ECT na mania.** Esquema ilustrativo, sem escala.",
+  "figura_fonte": "CANMAT e ISBD 2018 (Yatham et al.)",
+  "texto": "A ECT é segunda linha para a mania e primeira escolha no delirium maníaco, na exaustão e na gestação com quadro grave. EMT e cetamina não têm papel.",
+  "passos": [
+   {
+    "passo": "Identificar urgência",
+    "acao": "Delirium maníaco, exaustão física, catatonia, gestação ou risco de vida: ECT de primeira escolha.",
+    "se_falha": "Sem urgência",
+    "intervencoes": [
+     "ect"
+    ]
+   },
+   {
+    "passo": "Farmacoterapia de primeira linha",
+    "acao": "Lítio ou valproato com antipsicótico, em dose plena por 1 a 2 semanas; trocar a combinação se não houver resposta.",
+    "se_falha": "Falha de 2 combinações adequadas",
+    "intervencoes": []
+   },
+   {
+    "passo": "ECT",
+    "acao": "Bilateral; reduzir anticonvulsivantes e benzodiazepínicos e omitir o lítio na véspera.",
+    "se_falha": "Após a resposta: estabilizador em dose de manutenção e, se houver recaída precoce, ECT de continuação.",
+    "intervencoes": [
+     "ect"
+    ]
+   }
+  ]
+ },
+ {
+  "condicao": "Suicídio",
+  "titulo": "Risco agudo de suicídio",
+  "figura": "dec-suicidio",
+  "figura_legenda": "**Intervenções no risco agudo de suicídio em episódio depressivo.** Esquema ilustrativo, sem escala.",
+  "texto": "Medidas de segurança vêm sempre primeiro. ECT, escetamina e cetamina reduzem a ideação em horas a dias; apenas o lítio e a clozapina têm evidência de redução de suicídio a longo prazo.",
+  "passos": [
+   {
+    "passo": "Segurança",
+    "acao": "Observação, restrição de meios, plano de segurança e internação quando necessária.",
+    "se_falha": "Em paralelo",
+    "intervencoes": []
+   },
+   {
+    "passo": "Quadros graves",
+    "acao": "Sintomas psicóticos, catatonia, recusa alimentar ou gestação: ECT.",
+    "se_falha": "Depressão maior sem esses elementos",
+    "intervencoes": [
+     "ect"
+    ]
+   },
+   {
+    "passo": "Alívio rápido da ideação",
+    "acao": "Escetamina intranasal 84 mg, 2 vezes por semana por 4 semanas, com antidepressivo oral (indicação de bula), ou cetamina IV 0,5 mg/kg (off-label).",
+    "se_falha": "O efeito sobre a ideação dura até cerca de 1 semana e não há demonstração de prevenção de tentativas: manter o plano de segurança e o seguimento próximo.",
+    "intervencoes": [
+     "escetamina-intranasal",
+     "cetamina"
+    ]
+   }
+  ]
+ },
+ {
+  "condicao": "TOC",
+  "titulo": "TOC refratário",
+  "figura": "dec-toc-refratario",
+  "figura_legenda": "**Quando considerar uma intervenção no TOC refratário.** Esquema ilustrativo, sem escala.",
+  "figura_fonte": "critérios de refratariedade e de indicação cirúrgica de consensos internacionais e Resolução CFM 2.057/2013",
+  "texto": "A neuromodulação entra depois de tratamento farmacológico e psicoterápico bem conduzido. A EMT é a primeira etapa, por ser não invasiva; a neurocirurgia funcional é reservada a casos graves, incapacitantes e de longa duração, com trâmite ético próprio.",
+  "passos": [
+   {
+    "passo": "Confirmar a refratariedade",
+    "acao": "Dois ou mais ISRS em dose máxima por 12 semanas, clomipramina, potencialização com antipsicótico e 20 ou mais sessões de exposição e prevenção de resposta com terapeuta treinado.",
+    "se_falha": "Resposta insuficiente com prejuízo relevante",
+    "intervencoes": []
+   },
+   {
+    "passo": "EMT",
+    "acao": "1 Hz na área motora suplementar ou alta frequência no pré-frontal medial com provocação de sintomas, 20 a 30 sessões, mantendo fármacos e exposição.",
+    "se_falha": "Sem resposta, quadro grave (Y-BOCS de 28 ou mais), incapacitante, com 5 anos ou mais de doença",
+    "intervencoes": [
+     "emt-toc",
+     "emt-profunda"
+    ]
+   },
+   {
+    "passo": "Neurocirurgia funcional",
+    "acao": "Encaminhar a centro de referência: DBS da cápsula ventral e estriado ventral, ou capsulotomia por radiocirurgia, termocoagulação ou ultrassom focalizado.",
+    "se_falha": "·",
+    "intervencoes": [
+     "dbs",
+     "neurocirurgia-ablativa"
+    ]
+   },
+   {
+    "passo": "Requisitos antes da cirurgia",
+    "acao": "Laudos de psiquiatra e de neurocirurgião de serviços diferentes, consentimento do paciente e aprovação pelo CRM.",
+    "se_falha": "·",
+    "intervencoes": []
+   },
+   {
+    "passo": "Depois de qualquer intervenção",
+    "acao": "Manter ISRS e exposição; a melhora é gradual, ao longo de 6 a 12 meses.",
+    "se_falha": "·",
+    "intervencoes": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,695 @@
+{
+ "id": "lsd-ayahuasca-ibogaina",
+ "nome": "LSD, ayahuasca, DMT e ibogaína",
+ "nome_curto": "LSD, ayahuasca e ibogaína",
+ "siglas": [
+  "LSD",
+  "DMT",
+  "5-MeO-DMT"
+ ],
+ "sinonimos": [
+  "dietilamida do ácido lisérgico",
+  "dimetiltriptamina",
+  "daime",
+  "hoasca",
+  "iboga",
+  "mescalina",
+  "psicodélicos"
+ ],
+ "grupo": "psicodelicos",
+ "situacao": "X",
+ "situacao_nota": "Investigacionais. LSD, DMT e mescalina constam da Lista F2 da RDC Anvisa 999/2025. A ayahuasca tem uso religioso reconhecido pela Resolução Conad 1/2010, que não autoriza uso terapêutico nem comercial. A ibogaína não está em lista de controle e não tem medicamento registrado: sua oferta em clínicas ocorre sem respaldo sanitário.",
+ "evidencia_global": "C",
+ "relacionadas": [
+  "psilocibina",
+  "mdma",
+  "cetamina"
+ ],
+ "farmacos_ficha": [],
+ "resumo": {
+  "uma_frase": "Quatro substâncias com estágios de pesquisa e riscos diferentes: LSD para ansiedade (fase 3), ayahuasca e DMT para depressão (estudos brasileiros de referência) e ibogaína para dependências (evidência fraca e risco cardíaco real).",
+  "paragrafo": "Esta ficha reúne os psicodélicos que, além da psilocibina e do MDMA, o psiquiatra brasileiro encontra nas perguntas dos pacientes. O LSD tem o programa clínico mais avançado, com ensaio de fase 2b positivo em transtorno de ansiedade generalizada. A ayahuasca é um caso particular do Brasil: uso religioso legal, grande número de usuários e os principais ensaios clínicos feitos em Natal e em Ribeirão Preto. O DMT inalado ou venoso é estudado como psicodélico de curta duração. A ibogaína é um alcaloide de ação longa, procurado por dependentes de crack e de opioides em clínicas, com evidência limitada a estudos observacionais e risco documentado de arritmia fatal.",
+  "para_quem": "Em pesquisa: LSD em ansiedade generalizada e ansiedade associada a doença grave; ayahuasca e DMT em depressão resistente; ibogaína em dependência de opioides, cocaína e álcool.",
+  "como_e_feito": "Todas seguem o modelo de preparação, sessão acompanhada e integração descrito na ficha da psilocibina. O que muda é a duração: 20 a 40 minutos para o DMT inalado, 4 a 6 horas para a ayahuasca, 10 a 12 horas para o LSD, 24 a 72 horas para a ibogaína, com monitorização cardíaca contínua."
+ },
+ "comparador": {
+  "sessoes": "1 a 3 sessões de dosagem, conforme a substância",
+  "duracao": "DMT: menos de 1 hora; ayahuasca: 4 a 6 horas; LSD: 10 a 12 horas; ibogaína: 1 a 3 dias",
+  "anestesia": "Não; ibogaína exige monitorização cardíaca",
+  "inicio_efeito": "1 dia (ayahuasca, DMT); 2 semanas (LSD em ansiedade)",
+  "resposta": "LSD 100 µg em ansiedade: 65% em 12 semanas; ayahuasca em depressão resistente: 64% no dia 7",
+  "remissao": "LSD: 48% em 12 semanas; ayahuasca: 36% no dia 7",
+  "durabilidade": "LSD: 12 semanas após dose única; ayahuasca: dados até 7 a 21 dias",
+  "custo": "Não se aplica (pesquisa)",
+  "acesso": "Indisponível como tratamento; ayahuasca apenas em contexto religioso"
+ },
+ "visao_geral": {
+  "texto": "LSD, DMT e mescalina compartilham com a psilocibina o agonismo 5-HT2A e, em linhas gerais, o mesmo perfil de efeitos e de riscos psicológicos. As diferenças práticas estão na potência, na duração e na via. O LSD é ativo em microgramas e dura um dia inteiro de trabalho, o que encarece a sessão. O DMT não é ativo por via oral, a não ser quando associado a um inibidor da MAO, e é isso que a ayahuasca faz: a decocção combina as folhas de Psychotria viridis, que contêm DMT, com o cipó Banisteriopsis caapi, que contém harmina, harmalina e tetra-hidro-harmina.\n\nA ibogaína é farmacologicamente outra coisa. Extraída da raiz da Tabernanthe iboga, age em receptores NMDA, opioides kappa e mu, sigma, transportadores de serotonina e dopamina e receptores nicotínicos. Produz um estado onírico prolongado e, segundo relatos, atenua a abstinência de opioides e a fissura. Também bloqueia canais de potássio hERG, prolonga o QT por dias e já causou dezenas de mortes.",
+  "historia": "Albert Hofmann sintetizou o LSD em 1938 e descobriu seus efeitos em 1943; nos anos 1950 e 1960 a substância foi usada em psicoterapia e no tratamento do alcoolismo em milhares de pacientes, até a proibição. A ayahuasca é de uso tradicional amazônico e deu origem, no século XX, a religiões brasileiras (Santo Daime, União do Vegetal, Barquinha); o uso ritual foi regulamentado pelo Conad em 2010. Os primeiros estudos clínicos de ayahuasca em depressão foram brasileiros, a partir de 2015. A ibogaína é usada em rituais Bwiti no Gabão; seu uso em dependência foi difundido por relatos nos anos 1960 e por clínicas em países sem regulação."
+ },
+ "mecanismo": {
+  "texto": "LSD: agonista parcial 5-HT2A de alta afinidade, com dissociação lenta do receptor (o que explica a duração), além de ação em receptores 5-HT1A, D2 e adrenérgicos. Os efeitos são os dos psicodélicos clássicos, com mais estimulação e maior duração.\n\nAyahuasca: o DMT é agonista 5-HT2A, 5-HT1A e sigma-1; as beta-carbolinas inibem de forma reversível a MAO-A intestinal e hepática, permitindo a absorção oral do DMT, e têm ação própria, com estímulo à neurogênese em modelos experimentais. O estudo de Natal mostrou aumento de BDNF sérico e modulação do cortisol nas 48 horas após a dose.\n\nIbogaína: é convertida por CYP2D6 em noribogaína, metabólito ativo de meia-vida longa (24 a 50 horas). A combinação de antagonismo NMDA, agonismo kappa, modulação mu e bloqueio nicotínico alfa3-beta4, com aumento de GDNF na área tegmental ventral, é a base proposta para o efeito sobre abstinência e fissura.",
+  "pontos": [
+   "LSD, DMT e mescalina: agonistas 5-HT2A, como a psilocibina",
+   "Ayahuasca: DMT oral ativo graças à inibição da MAO-A pelas beta-carbolinas",
+   "DMT inalado ou venoso: efeito de minutos, sem necessidade de IMAO",
+   "5-MeO-DMT: agonista 5-HT1A predominante; experiência breve e muito intensa",
+   "Ibogaína: farmacologia múltipla, metabólito ativo de longa duração, bloqueio de canal hERG"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "TAG",
+   "populacao": "Adultos com transtorno de ansiedade generalizada moderado a grave",
+   "papel": "U",
+   "evidencia": "B",
+   "status": "investigacional",
+   "texto": "Ensaio de fase 2b (n = 198) com dose única de tartarato de LSD, sem psicoterapia estruturada: 100 µg reduziram a HAM-A em 7,6 pontos a mais que o placebo em 4 semanas e em 7,7 em 12 semanas, com resposta de 65% e remissão de 48% em 12 semanas. Doses de 25 e 50 µg não diferiram do placebo. O primeiro ensaio de fase 3 (n = 214), divulgado em 2026, mostrou diferença de 5,4 pontos em 12 semanas, com resposta de 43% e remissão de 14%.",
+   "fontes": [
+    "robison2025"
+   ]
+  },
+  {
+   "condicao": "Transtornos de ansiedade",
+   "populacao": "Ansiedade com ou sem doença grave associada",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Ensaio cruzado suíço (n = 42) com duas sessões de 200 µg e psicoterapia mostrou redução de ansiedade mantida por 16 semanas.",
+   "fontes": [
+    "holze2023"
+   ]
+  },
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Adultos com depressão resistente, sem psicose ou bipolaridade",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Ayahuasca: ensaio randomizado em Natal (n = 29) com dose única contra placebo ativo mostrou resposta de 64% contra 27% e remissão de 36% contra 7% no dia 7. Estudos abertos de Ribeirão Preto mostraram redução rápida de sintomas por 21 dias. DMT inalado e venoso: estudos de fase 1 e 2, inclusive brasileiros, com efeito antidepressivo em dias.",
+   "fontes": [
+    "palhano2019",
+    "sanches2016",
+    "falchi2025"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Adultos com depressão maior",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "LSD: ensaio suíço (n = 61) com duas sessões de dose alta contra dose baixa mostrou redução maior de sintomas em 2 e em 12 semanas.",
+   "fontes": [
+    "muller2025"
+   ]
+  },
+  {
+   "condicao": "Alcoolismo",
+   "populacao": "Dependência de álcool",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Metanálise de seis ensaios dos anos 1960 e 1970 (n = 536) mostrou que dose única de LSD aumentou a chance de melhora do consumo (OR 1,96) por até 6 meses. Estudos antigos, com métodos da época.",
+   "fontes": [
+    "krebs2012"
+   ]
+  },
+  {
+   "condicao": "Dependência de opioides",
+   "populacao": "Dependência de opioides em busca de desintoxicação",
+   "papel": "U",
+   "evidencia": "D",
+   "status": "investigacional",
+   "texto": "Ibogaína: estudos observacionais mostram redução dos sintomas de abstinência em horas e abstinência de 20% a 50% em 1 a 3 meses, sem grupo de comparação. Um ensaio aberto em militares com trauma craniano mostrou melhora de TEPT e depressão com ibogaína associada a magnésio.",
+   "fontes": [
+    "noller2018",
+    "cherian2024"
+   ]
+  },
+  {
+   "condicao": "Cocaína e estimulantes",
+   "populacao": "Dependência de cocaína e crack",
+   "papel": "U",
+   "evidencia": "D",
+   "status": "investigacional",
+   "texto": "Estudo retrospectivo brasileiro (n = 75) descreveu abstinência mediana de 5,5 meses após uma sessão e 8,4 meses após várias, em ambiente hospitalar e com psicoterapia. Sem grupo de comparação; não permite concluir eficácia.",
+   "fontes": [
+    "schenberg2014"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "LSD, DMT e mescalina: Lista F2 da RDC 999/2025. Ibogaína: não consta das listas de controle e não tem medicamento registrado; a importação por pessoa física foi autorizada caso a caso no passado, e a manipulação e a oferta em clínicas não têm respaldo de registro. Ayahuasca: o DMT é proscrito, mas o uso ritual da bebida é excetuado.",
+  "cfm": "Sem resolução ou parecer sobre uso terapêutico de qualquer dessas substâncias. Uso médico fora de pesquisa configura procedimento experimental irregular.",
+  "servico_equipe": "Pesquisa: como na psilocibina. Para ibogaína, os estudos brasileiros usaram internação hospitalar, com ECG prévio, monitorização cardíaca e supervisão médica contínua.",
+  "sus": "Não disponível.",
+  "privado": "Não há oferta legítima. A Resolução Conad 1/2010 veda a comercialização da ayahuasca, a propaganda de efeitos curativos e o uso associado a outras substâncias; reconhece apenas o uso religioso. Clínicas de ibogaína funcionam em zona sem regulação sanitária específica, e há mortes relatadas no país.",
+  "consentimento": "Em pesquisa, termo aprovado por CEP. No consultório, o papel do médico é informar e reduzir danos, sem prescrever nem encaminhar a serviços irregulares.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia_texto": "A qualidade da evidência varia muito entre as substâncias. O LSD tem um ensaio de fase 2b bem conduzido, de dose-resposta, que aponta efeito ansiolítico duradouro de dose única; o primeiro ensaio de fase 3, divulgado em 2026 e ainda não publicado em revista, confirmou o efeito com magnitude menor. A ayahuasca tem um ensaio randomizado pequeno, com seguimento de 7 dias, e estudos abertos; o cegamento é ainda mais difícil pelo gosto e pelos vômitos. O DMT e o 5-MeO-DMT estão em fase 2. A ibogaína não tem ensaio randomizado de eficácia concluído em dependência; toda a evidência é observacional, com amostras autosselecionadas.\n\nVale para todas o que se disse da psilocibina sobre cegamento, expectativa e seleção.",
+ "evidencia": [
+  {
+   "desfecho": "HAM-A em 12 semanas, ansiedade generalizada",
+   "comparador": "LSD 25, 50, 100 ou 200 µg contra placebo (n = 198)",
+   "resultado": "100 µg: diferença de 7,7 pontos (7,6 em 4 semanas); 200 µg: efeito semelhante com mais eventos adversos",
+   "nnt": "Remissão: cerca de 4",
+   "durabilidade": "12 semanas após dose única",
+   "fontes": [
+    "robison2025"
+   ]
+  },
+  {
+   "desfecho": "HAM-D e MADRS no dia 7, depressão resistente",
+   "comparador": "Ayahuasca contra placebo ativo (n = 29)",
+   "resultado": "Diferença significativa na MADRS nos dias 1, 2 e 7; tamanho de efeito de 1,49 no dia 7",
+   "nnt": "Resposta: cerca de 3",
+   "durabilidade": "7 dias",
+   "fontes": [
+    "palhano2019"
+   ]
+  },
+  {
+   "desfecho": "Consumo de álcool",
+   "comparador": "Metanálise de 6 ensaios com LSD (n = 536)",
+   "resultado": "OR 1,96 para melhora",
+   "nnt": "6",
+   "durabilidade": "Efeito até 6 meses, ausente em 12",
+   "fontes": [
+    "krebs2012"
+   ]
+  },
+  {
+   "desfecho": "Abstinência após ibogaína",
+   "comparador": "Série retrospectiva brasileira (n = 75)",
+   "resultado": "61% abstinentes no momento da entrevista; sem eventos fatais em ambiente hospitalar",
+   "nnt": "·",
+   "durabilidade": "Mediana de 5,5 a 8,4 meses",
+   "fontes": [
+    "schenberg2014"
+   ]
+  },
+  {
+   "desfecho": "Segurança cardíaca da ibogaína",
+   "comparador": "Revisões de casos",
+   "resultado": "Prolongamento de QT, torsades de pointes e mortes súbitas até 72 horas após a dose",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "koenig2015"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "Para LSD, DMT e ayahuasca valem as contraindicações da psilocibina. A ayahuasca acrescenta as de um IMAO. A ibogaína tem lista própria, dominada pelo risco cardíaco.",
+  "absolutas": [
+   {
+    "item": "Psicose, transtorno bipolar tipo I, história familiar de primeiro grau",
+    "conduta": "Não usar. Há casos de psicose e de mania após ayahuasca, inclusive em contexto ritual."
+   },
+   {
+    "item": "Ayahuasca com ISRS, IRSN, tricíclicos, IMAO, tramadol, lítio ou estimulantes",
+    "conduta": "Risco de síndrome serotoninérgica: as beta-carbolinas inibem a MAO-A."
+   },
+   {
+    "item": "Ibogaína: QTc acima de 450 ms, cardiopatia, bradicardia, hipocalemia ou hipomagnesemia, uso de fármacos que prolongam o QT",
+    "conduta": "Não usar. Risco de arritmia fatal."
+   },
+   {
+    "item": "Ibogaína com opioides de ação longa (metadona, buprenorfina) em uso",
+    "conduta": "Não usar: a ibogaína potencializa opioides e a metadona prolonga o QT."
+   },
+   {
+    "item": "Gestação e lactação",
+    "conduta": "Não usar."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Doença cardiovascular e hipertensão",
+    "conduta": "LSD e ayahuasca elevam pressão e frequência."
+   },
+   {
+    "item": "Hepatopatia",
+    "conduta": "Ibogaína e beta-carbolinas dependem de metabolismo hepático; metabolizadores lentos de CYP2D6 acumulam ibogaína."
+   },
+   {
+    "item": "Epilepsia",
+    "conduta": "Crises descritas com ibogaína e com ayahuasca."
+   },
+   {
+    "item": "Adolescentes em contexto religioso",
+    "conduta": "A resolução do Conad deixa a decisão aos responsáveis; do ponto de vista clínico, cautela em quem tem vulnerabilidade a psicose."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "texto": "Em pesquisa, a triagem segue a da psilocibina. Para ibogaína, acrescenta-se avaliação cardiológica.",
+  "anamnese": [
+   "História pessoal e familiar de psicose e mania",
+   "Todos os fármacos em uso, com atenção a serotoninérgicos e a fármacos que prolongam o QT",
+   "Uso de opioides: qual, dose e hora da última tomada",
+   "Síncope, palpitações, morte súbita na família",
+   "Participação em rituais com ayahuasca: frequência e reações anteriores"
+  ],
+  "exames": [
+   "ECG com medida de QTc (obrigatório para ibogaína)",
+   "Potássio e magnésio",
+   "Função hepática",
+   "Teste de gravidez",
+   "Toxicológico de urina"
+  ],
+  "avaliacao": [
+   "Preparação psicológica como na psilocibina",
+   "Ibogaína: transição de opioide de ação longa para de ação curta antes do procedimento, nos protocolos de pesquisa"
+  ],
+  "escalas_basais": [
+   "MADRS ou HAM-D",
+   "GAD-7",
+   "C-SSRS"
+  ],
+  "ajuste_farmacos": "Ayahuasca exige intervalo sem antidepressivos serotoninérgicos (2 semanas; 5 a 6 para fluoxetina). Na ibogaína, suspender tudo o que prolonga o QT e corrigir eletrólitos.",
+  "ref_compartilhado": [
+   "avaliacao-clinica-geral"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Como na psilocibina. Para ayahuasca, recipiente para vômito e banheiro próximo. Para ibogaína, leito com monitor cardíaco, acesso venoso, desfibrilador e magnésio.",
+  "passos": [
+   {
+    "titulo": "LSD",
+    "texto": "Dose oral de 100 a 200 µg. Início em 30 a 60 minutos, pico entre 2 e 4 horas, duração de 8 a 12 horas. A fenomenologia é a dos psicodélicos clássicos, com mais ativação, pensamento acelerado e maior risco de exaustão e de ansiedade pela duração. A sessão ocupa um dia inteiro da equipe.",
+    "figura": "psi-curso-temporal"
+   },
+   {
+    "titulo": "Ayahuasca",
+    "texto": "Nos ensaios, dose de 1 mL/kg de bebida padronizada (cerca de 0,36 mg/kg de DMT). Início em 30 a 40 minutos, pico entre 1,5 e 2 horas, duração de 4 a 6 horas. São característicos a náusea e os vômitos, vividos nos rituais como limpeza, a diarreia, as visões de olhos fechados com conteúdo autobiográfico e emocional, e um estado introspectivo com crítica preservada."
+   },
+   {
+    "titulo": "DMT e 5-MeO-DMT",
+    "texto": "Por via inalada (vaporização) ou venosa, o DMT produz em segundos uma experiência visual imersiva que termina em 15 a 30 minutos; infusões prolongadas estendem o efeito. O 5-MeO-DMT, inalado ou intranasal, causa um estado breve de perda completa de referência de si, com pouca imagem visual. A curta duração reduz o custo da sessão e é a razão do interesse."
+   },
+   {
+    "titulo": "Ibogaína",
+    "texto": "Dose oral de 10 a 20 mg/kg em ambiente hospitalar. Em 1 a 3 horas surgem ataxia, náusea, tremor e sensibilidade a luz e som. Segue-se uma fase onírica de 4 a 8 horas, com o paciente deitado e imóvel, olhos fechados, vendo sequências de cenas da própria vida como em um filme. Depois vem uma fase avaliativa de 8 a 20 horas, de reflexão calma, e uma fase residual de até 72 horas, com insônia e cansaço. O QT permanece prolongado por dias."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "LSD",
+    "valor": "100 µg (ansiedade, sem psicoterapia estruturada); 100 a 200 µg com psicoterapia",
+    "nota": "Duração de 8 a 12 h"
+   },
+   {
+    "nome": "Ayahuasca",
+    "valor": "1 mL/kg de bebida padronizada",
+    "nota": "Duração de 4 a 6 h"
+   },
+   {
+    "nome": "DMT",
+    "valor": "Inalado em doses crescentes ou infusão venosa",
+    "nota": "Duração de 15 a 30 min"
+   },
+   {
+    "nome": "Ibogaína",
+    "valor": "10 a 20 mg/kg por via oral",
+    "nota": "Efeito de 24 a 72 h; monitor cardíaco"
+   }
+  ],
+  "individualizacao": "A concentração de DMT e de beta-carbolinas na ayahuasca ritual varia várias vezes entre preparações, o que impede transpor as doses dos estudos. Metabolizadores lentos de CYP2D6 têm exposição muito maior à ibogaína."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "LSD em ansiedade",
+    "sessoes": "Dose única",
+    "frequencia": "·",
+    "objetivo": "Efeito avaliado em 12 semanas."
+   },
+   {
+    "nome": "Ayahuasca ou DMT em depressão",
+    "sessoes": "1 sessão nos ensaios; séries em estudo",
+    "frequencia": "·",
+    "objetivo": "Efeito rápido, avaliado em dias."
+   },
+   {
+    "nome": "Ibogaína em dependência",
+    "sessoes": "1 sessão, às vezes repetida após meses",
+    "frequencia": "·",
+    "objetivo": "Atenuar abstinência e fissura; inserção em tratamento psicossocial."
+   }
+  ],
+  "criterios_resposta": "Os habituais de cada transtorno: redução de 50% na HAM-A, na MADRS ou na HAM-D; em dependências, abstinência confirmada e tempo até a recaída.",
+  "quando_trocar": "Não se aplica fora de pesquisa. O tratamento estabelecido de cada condição continua sendo a referência, inclusive metadona e buprenorfina na dependência de opioides."
+ },
+ "anestesia_monitorizacao": {
+  "texto": "Sem sedação. A monitorização depende da substância.",
+  "farmacos": [
+   {
+    "nome": "Resgate de ansiedade ou agitação",
+    "dose": "Benzodiazepínico oral; antipsicótico se houver sintomas psicóticos",
+    "nota": "Com ibogaína, evitar antipsicóticos que prolongam o QT"
+   },
+   {
+    "nome": "Arritmia por ibogaína",
+    "dose": "Sulfato de magnésio venoso e correção de potássio; suporte avançado",
+    "nota": "Monitorização por pelo menos 24 a 72 horas"
+   }
+  ],
+  "monitorar": [
+   "Pressão e frequência cardíaca seriadas",
+   "Ibogaína: ECG contínuo, QTc seriado, eletrólitos",
+   "Ayahuasca: hidratação se houver vômitos repetidos",
+   "Estado mental até o retorno ao basal"
+  ],
+  "criterios_alta": [
+   "Efeitos resolvidos e orientação normal",
+   "Ibogaína: QTc de volta ao valor basal",
+   "Acompanhante",
+   "Plano de seguimento"
+  ]
+ },
+ "efeitos_adversos_texto": "Os efeitos psicológicos são os da psilocibina, proporcionais à duração. Abaixo, o que é próprio de cada substância.",
+ "efeitos_adversos": [
+  {
+   "nome": "Náusea, vômitos e diarreia (ayahuasca)",
+   "frequencia": "Vômitos em cerca de metade das sessões",
+   "descricao": "Enjoo intenso a partir de 30 a 60 minutos, com vômitos em jato e, às vezes, diarreia. O paciente costuma sentir alívio depois.",
+   "mecanismo": "Ação serotoninérgica periférica das beta-carbolinas e do DMT.",
+   "manejo": "Recipiente e apoio; hidratação."
+  },
+  {
+   "nome": "Ansiedade prolongada e exaustão (LSD)",
+   "frequencia": "Ansiedade aguda em cerca de 10% a 20% com doses altas",
+   "gravidade": "moderada",
+   "descricao": "Como o efeito dura mais de 10 horas, uma fase difícil pode se estender por horas. O paciente descreve pensamentos em círculo, sensação de que não vai terminar, inquietação e incapacidade de dormir à noite.",
+   "mecanismo": "Dissociação lenta do LSD do receptor.",
+   "prevencao": "Dose de 100 µg em vez de 200 µg; começar cedo.",
+   "manejo": "Apoio, benzodiazepínico se necessário."
+  },
+  {
+   "nome": "Alterações perceptivas e náusea (LSD, estudo de ansiedade)",
+   "frequencia": "Ilusões visuais em mais de 90%; náusea em 40%; cefaleia em 35%",
+   "descricao": "Esperadas no dia da dose; resolvem em até 24 horas.",
+   "mecanismo": "Agonismo serotoninérgico.",
+   "manejo": "Informação prévia."
+  },
+  {
+   "nome": "Síndrome serotoninérgica (ayahuasca com serotoninérgicos)",
+   "frequencia": "Rara, potencialmente grave",
+   "gravidade": "grave",
+   "descricao": "Agitação, tremor, clônus, sudorese, diarreia, febre e taquicardia horas após a ingestão em quem usa antidepressivo serotoninérgico, tramadol ou outro IMAO.",
+   "mecanismo": "Inibição da MAO-A somada a aumento de serotonina sináptica.",
+   "prevencao": "Perguntar ativamente sobre participação em rituais a todo paciente a quem se prescreve antidepressivo.",
+   "manejo": "Emergência: suporte, benzodiazepínico, ciproeptadina."
+  },
+  {
+   "nome": "Psicose e mania",
+   "frequencia": "Rara; mais comum em vulneráveis",
+   "gravidade": "grave",
+   "descricao": "Quadros delirantes, com frequência de conteúdo místico ou persecutório, ou humor elevado com insônia e grandiosidade, que surgem durante ou logo após a experiência e persistem por dias a semanas.",
+   "mecanismo": "Desencadeamento em pessoa predisposta; DMT e beta-carbolinas têm ação antidepressiva que pode induzir virada.",
+   "prevencao": "Triagem; as próprias entidades religiosas são orientadas a fazer anamnese dos novos participantes.",
+   "manejo": "Antipsicótico e investigação diagnóstica."
+  },
+  {
+   "nome": "Prolongamento do QT e arritmia (ibogaína)",
+   "frequencia": "Prolongamento em praticamente todos; mortes em dezenas de relatos",
+   "gravidade": "grave",
+   "descricao": "O QTc pode ultrapassar 500 ms e permanecer alto por vários dias. A apresentação é síncope, palpitação, crise convulsiva por baixo débito ou morte súbita, às vezes 24 a 72 horas após a dose, quando o paciente já parece recuperado.",
+   "mecanismo": "Bloqueio de canais hERG pela ibogaína e pela noribogaína; agravado por bradicardia, hipocalemia, metadona e outros fármacos.",
+   "prevencao": "ECG e eletrólitos prévios, exclusão de cardiopatas, monitorização contínua.",
+   "manejo": "Magnésio venoso, correção de potássio, marca-passo provisório ou cardioversão conforme o caso."
+  },
+  {
+   "nome": "Ataxia, tremor e vômitos (ibogaína)",
+   "frequencia": "Maioria",
+   "descricao": "Incoordenação intensa que impede andar sem apoio por 12 a 24 horas, tremor, nistagmo, náusea e vômitos ao menor movimento, fotofobia.",
+   "mecanismo": "Ação cerebelar; em animais, doses altas lesam células de Purkinje.",
+   "manejo": "Repouso no leito, ambiente escuro, prevenção de queda."
+  },
+  {
+   "nome": "Overdose de opioide após ibogaína",
+   "frequencia": "Descrita",
+   "gravidade": "grave",
+   "descricao": "Depressão respiratória em quem usa opioide durante o efeito ou volta a usar depois, com tolerância reduzida.",
+   "mecanismo": "Potencialização do sinal opioide e perda de tolerância.",
+   "prevencao": "Orientação explícita sobre perda de tolerância; naloxona.",
+   "manejo": "Naloxona e suporte."
+  }
+ ],
+ "interacoes_texto": "As interações mais importantes na prática do consultório são as da ayahuasca, porque o paciente pode frequentar rituais e usar antidepressivo ao mesmo tempo, e as da ibogaína com tudo o que prolonga o QT.",
+ "interacoes": [
+  {
+   "alvo": [
+    "sub:ISRS",
+    "sub:IRSN",
+    "sub:Tricíclico",
+    "sub:IMAO",
+    "x-tramadol"
+   ],
+   "rotulo": "Ayahuasca com antidepressivos serotoninérgicos e tramadol",
+   "acao": "evitar",
+   "gravidade": "grave",
+   "texto": "As beta-carbolinas inibem a MAO-A. A associação com fármacos que aumentam a serotonina pode causar síndrome serotoninérgica.",
+   "conduta": "Perguntar sobre uso ritual. Orientar a não associar; não suspender o antidepressivo por conta própria para participar."
+  },
+  {
+   "alvo": [
+    "litio"
+   ],
+   "rotulo": "Lítio com psicodélicos clássicos",
+   "acao": "evitar",
+   "gravidade": "grave",
+   "texto": "Relatos de crises convulsivas com LSD e psilocibina em usuários de lítio.",
+   "conduta": "Não associar."
+  },
+  {
+   "alvo": [
+    "classe:antipsicoticos",
+    "metadona",
+    "citalopram",
+    "escitalopram"
+   ],
+   "rotulo": "Ibogaína com fármacos que prolongam o QT",
+   "acao": "evitar",
+   "gravidade": "grave",
+   "texto": "Soma de efeito sobre a repolarização. Metadona é o caso mais perigoso.",
+   "conduta": "Contraindicação."
+  },
+  {
+   "alvo": [
+    "paroxetina",
+    "fluoxetina",
+    "bupropiona"
+   ],
+   "rotulo": "Ibogaína com inibidores de CYP2D6",
+   "acao": "evitar",
+   "gravidade": "grave",
+   "texto": "Aumentam a exposição à ibogaína e prolongam seu efeito cardíaco.",
+   "conduta": "Contraindicação."
+  },
+  {
+   "alvo": [
+    "sub:ISRS"
+   ],
+   "rotulo": "LSD com ISRS",
+   "acao": "ajustar",
+   "gravidade": "leve",
+   "texto": "O uso crônico de ISRS atenua os efeitos subjetivos do LSD.",
+   "conduta": "Conforme protocolo de pesquisa."
+  },
+  {
+   "alvo": [
+    "sub:Estimulante"
+   ],
+   "rotulo": "Estimulantes",
+   "acao": "evitar",
+   "gravidade": "moderada",
+   "texto": "Com ayahuasca, risco de crise hipertensiva pela inibição da MAO; com LSD, soma de ativação.",
+   "conduta": "Não associar."
+  }
+ ],
+ "manutencao": {
+  "texto": "Não há esquemas de manutenção estudados. No estudo de fase 2b, o efeito ansiolítico de uma dose de LSD se manteve por 12 semanas. O efeito antidepressivo da ayahuasca foi acompanhado por até 3 semanas. Na dependência, os relatos sobre ibogaína indicam que o benefício, quando existe, depende do tratamento psicossocial que se segue.",
+  "esquemas": [
+   "Sem esquema definido"
+  ],
+  "farmacoterapia": "Manter o tratamento estabelecido. Em dependência de opioides, a terapia de substituição continua sendo o padrão com evidência."
+ },
+ "populacoes": [
+  {
+   "grupo": "Usuários rituais de ayahuasca",
+   "nivel": "cautela",
+   "texto": "Estudos observacionais com membros de longa data não mostram prejuízo cognitivo nem psiquiátrico, com viés de seleção de quem permaneceu. A tarefa clínica é checar interações e vulnerabilidade a psicose e mania."
+  },
+  {
+   "grupo": "Gestantes",
+   "nivel": "contraindicado",
+   "texto": "Contraindicadas em pesquisa. O uso ritual na gestação existe e é deixado à decisão da pessoa pela norma do Conad; não há dados de segurança."
+  },
+  {
+   "grupo": "Cardiopatas",
+   "nivel": "contraindicado",
+   "texto": "Em especial para ibogaína."
+  },
+  {
+   "grupo": "Dependentes de opioides em metadona ou buprenorfina",
+   "nivel": "contraindicado",
+   "texto": "Ibogaína com opioide de ação longa é a combinação associada a mais mortes."
+  },
+  {
+   "grupo": "Psicose ou bipolar tipo I",
+   "nivel": "contraindicado",
+   "texto": "Risco de descompensação com todas as substâncias."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Perguntar a todo paciente, sem julgamento, se participa de rituais com ayahuasca ou se usa psicodélicos: a informação muda a prescrição.",
+   "A quem frequenta rituais e precisa de antidepressivo: explicar o risco da combinação e decidir em conjunto. O respeito à prática religiosa é compatível com a informação clara.",
+   "A quem procura ibogaína para dependência: explicar que não há estudo controlado de eficácia, que o risco cardíaco é real e que mortes ocorreram, inclusive no Brasil. Oferecer o tratamento disponível.",
+   "Sobre LSD: os dados em ansiedade são promissores e ainda não levaram a registro; não há acesso médico."
+  ],
+  "mitos": [
+   {
+    "mito": "Ayahuasca é legal, então posso usar como tratamento",
+    "fato": "É legal o uso religioso. O uso terapêutico, a venda e a propaganda de cura são vedados pela mesma norma."
+   },
+   {
+    "mito": "A ibogaína zera a dependência em uma sessão",
+    "fato": "Pode aliviar a abstinência por algum tempo. A recaída é frequente sem tratamento continuado, e a sessão tem risco de arritmia fatal."
+   },
+   {
+    "mito": "Antidepressivo e ayahuasca não se misturam porque o remédio corta o efeito",
+    "fato": "O problema é o inverso: a combinação pode causar síndrome serotoninérgica."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Frequento a União do Vegetal há anos e estou deprimido. Preciso parar?",
+    "r": "A decisão é sua. Se um antidepressivo serotoninérgico for indicado, a combinação com o chá é desaconselhada pelo risco de síndrome serotoninérgica. Há opções de tratamento com menor risco de interação e intervenções não farmacológicas a discutir."
+   },
+   {
+    "p": "Um familiar quer fazer ibogaína para parar com o crack. O que devo observar?",
+    "r": "Não há como recomendar. Se a família decidir mesmo assim, o mínimo é hospital com monitor cardíaco, eletrocardiograma e exames antes, médico presente e nenhuma outra substância ou remédio que afete o coração."
+   }
+  ]
+ },
+ "materiais": [],
+ "escalas": [
+  {
+   "nome": "GAD-7",
+   "escala_id": "gad7",
+   "uso": "Acompanhamento de ansiedade."
+  },
+  {
+   "nome": "MADRS",
+   "escala_id": "madrs",
+   "uso": "Desfecho dos estudos de ayahuasca e DMT."
+  },
+  {
+   "nome": "C-SSRS",
+   "escala_id": "cssrs",
+   "uso": "Vigilância de ideação suicida."
+  }
+ ],
+ "pontos_chave": [
+  "LSD: dose única de 100 µg reduziu ansiedade generalizada por 12 semanas em fase 2b; primeiro ensaio de fase 3 positivo em 2026, com efeito menor.",
+  "Ayahuasca: DMT com inibidor de MAO; ensaio brasileiro mostrou efeito antidepressivo rápido em depressão resistente; uso legal apenas religioso.",
+  "Ayahuasca com antidepressivos serotoninérgicos, tramadol ou estimulantes: risco de síndrome serotoninérgica. Perguntar sempre.",
+  "DMT e 5-MeO-DMT: psicodélicos de minutos, em fase 2.",
+  "Ibogaína: evidência apenas observacional em dependências; prolonga o QT por dias e causou mortes; sem registro no Brasil.",
+  "Nenhuma dessas substâncias tem uso médico autorizado no país."
+ ],
+ "figuras": [
+  {
+   "id": "psi-curso-temporal",
+   "secao": "tecnica",
+   "legenda": "**Curso temporal do efeito de diferentes substâncias.** A duração do LSD ocupa um dia inteiro; a da ayahuasca, meio período. Curvas esquemáticas, sem escala."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "robison2025",
+   "ref": "Robison R, Barrow R, Conant C, et al. Single treatment with MM120 (lysergide) in generalized anxiety disorder: a randomized clinical trial. JAMA 2025.",
+   "tipo": "ensaio",
+   "ano": 2025
+  },
+  {
+   "id": "holze2023",
+   "ref": "Holze F, Gasser P, Müller F, et al. Lysergic acid diethylamide-assisted therapy in patients with anxiety with and without a life-threatening illness: a randomized, double-blind, placebo-controlled phase II study. Biol Psychiatry 2023;93(3):215-223.",
+   "tipo": "ensaio",
+   "ano": 2023
+  },
+  {
+   "id": "muller2025",
+   "ref": "Müller F, Zaczek H, Becker AM, et al. Efficacy and safety of low- versus high-dose LSD-assisted therapy in patients with major depression: a randomized trial. Med 2025.",
+   "tipo": "ensaio",
+   "ano": 2025
+  },
+  {
+   "id": "palhano2019",
+   "ref": "Palhano-Fontes F, Barreto D, Onias H, et al. Rapid antidepressant effects of the psychedelic ayahuasca in treatment-resistant depression: a randomized placebo-controlled trial. Psychol Med 2019;49(4):655-663.",
+   "tipo": "ensaio",
+   "ano": 2019
+  },
+  {
+   "id": "sanches2016",
+   "ref": "Sanches RF, de Lima Osório F, Dos Santos RG, et al. Antidepressant effects of a single dose of ayahuasca in patients with recurrent depression: a SPECT study. J Clin Psychopharmacol 2016;36(1):77-81.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "falchi2025",
+   "ref": "Falchi-Carvalho M, Palhano-Fontes F, Wießner I, et al. Rapid and sustained antidepressant effects of vaporized N,N-dimethyltryptamine: a phase 2a clinical trial in treatment-resistant depression. Neuropsychopharmacology 2025.",
+   "tipo": "ensaio",
+   "ano": 2025
+  },
+  {
+   "id": "krebs2012",
+   "ref": "Krebs TS, Johansen PØ. Lysergic acid diethylamide (LSD) for alcoholism: meta-analysis of randomized controlled trials. J Psychopharmacol 2012;26(7):994-1002.",
+   "tipo": "metanalise",
+   "ano": 2012
+  },
+  {
+   "id": "schenberg2014",
+   "ref": "Schenberg EE, de Castro Comis MA, Chaves BR, da Silveira DX. Treating drug dependence with the aid of ibogaine: a retrospective study. J Psychopharmacol 2014;28(11):993-1000.",
+   "tipo": "artigo",
+   "ano": 2014
+  },
+  {
+   "id": "noller2018",
+   "ref": "Noller GE, Frampton CM, Yazar-Klosinski B. Ibogaine treatment outcomes for opioid dependence from a twelve-month follow-up observational study. Am J Drug Alcohol Abuse 2018;44(1):37-46.",
+   "tipo": "artigo",
+   "ano": 2018
+  },
+  {
+   "id": "cherian2024",
+   "ref": "Cherian KN, Keynan JN, Anker L, et al. Magnesium-ibogaine therapy in veterans with traumatic brain injuries. Nat Med 2024;30(2):373-381.",
+   "tipo": "ensaio",
+   "ano": 2024
+  },
+  {
+   "id": "koenig2015",
+   "ref": "Koenig X, Hilber K. The anti-addiction drug ibogaine and the heart: a delicate relation. Molecules 2015;20(2):2208-2228.",
+   "tipo": "revisao",
+   "ano": 2015
+  },
+  {
+   "id": "conad2010",
+   "ref": "Conselho Nacional de Políticas sobre Drogas. Resolução 1, de 25 de janeiro de 2010: normas e procedimentos compatíveis com o uso religioso da ayahuasca.",
+   "tipo": "normativa",
+   "ano": 2010
+  },
+  {
+   "id": "rdc999",
+   "ref": "Agência Nacional de Vigilância Sanitária. RDC 999/2025: atualização das listas de substâncias sujeitas a controle especial da Portaria SVS/MS 344/1998.",
+   "tipo": "normativa",
+   "ano": 2025
+  }
+ ]
+}

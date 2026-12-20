@@ -1,0 +1,31 @@
+/* =====================================================================
+   PAINÉIS FLUTUANTES (barra inferior, sumários e menus que abrem e fecham):
+   uma única curva contínua, camada própria desde o início, saída animada
+   ===================================================================== */
+@media (prefers-reduced-motion:no-preference){
+  @media (max-width:700px){
+    .tabbar{transition:transform .38s var(--ease-padrao) !important;will-change:transform;transform:translate3d(0,0,0)}
+    .tabbar.hide{transform:translate3d(0,calc(100% + 28px),0) !important}
+  }
+  .ctoc-btn svg,.toc-btn svg{transition:transform .3s var(--ease-padrao) !important}
+  @keyframes flut-abre{from{opacity:0;transform:translate3d(0,-8px,0) scale(.985)}to{opacity:1;transform:none}}
+  @keyframes flut-fecha{from{opacity:1;transform:none}to{opacity:0;transform:translate3d(0,-6px,0) scale(.985)}}
+  @media (max-width:1099px){
+    .ctoc-lista:not([hidden]){animation:flut-abre .28s var(--ease-padrao) both;transform-origin:top center;will-change:transform,opacity}
+    .ctoc-lista.sai{animation:flut-fecha .2s var(--ease-padrao) both;pointer-events:none}
+  }
+  @media (max-width:900px){
+    .toc.aberto .toc-lista{animation:flut-abre .28s var(--ease-padrao) both;transform-origin:top center;will-change:transform,opacity}
+    .toc.fechando .toc-lista{display:flex;animation:flut-fecha .2s var(--ease-padrao) both;pointer-events:none}
+  }
+  .nav-fer-p.sai{animation:flut-fecha .18s var(--ease-padrao) both;pointer-events:none}
+}
+
+/* ferramentas em uso (trocar classe, somar fármaco, filtrar): o conteúdo é redesenhado
+   sem repetir a entrada; as animações contínuas seguem do ponto em que estavam */
+main.quieto .fhead>*,main.quieto .page-h>*,main.quieto .res-head>*,main.quieto .ps-mt-h>*,main.quieto .hero2 *,
+main.quieto .itx-v,main.quieto .totop,main.quieto .cg-pan.on,main.quieto .tf-pan.on,main.quieto details[open]>summary~*,
+main.quieto .tabs button[aria-selected="true"]::before,main.quieto .tf-tabs [aria-selected="true"]::before,main.quieto .cg-tabs [data-cg],
+main.quieto .pdia.troca .pd-t,main.quieto .pdia.troca .pd-f{animation:none !important}
+main.quieto .page-h,main.quieto .fhead,main.quieto .res-head,main.quieto .ps-mt-h,main.quieto .page-h::after,main.quieto .res-head::after,main.quieto .itx-v-ic{animation-delay:var(--fase,0s) !important}
+

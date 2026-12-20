@@ -1,0 +1,899 @@
+{
+ "id": "dbs",
+ "nome": "Estimulação cerebral profunda (DBS) no TOC e na depressão resistente",
+ "nome_curto": "DBS",
+ "siglas": [
+  "DBS",
+  "ECP"
+ ],
+ "sinonimos": [
+  "estimulação cerebral profunda",
+  "deep brain stimulation",
+  "marca-passo cerebral",
+  "cápsula ventral e estriado ventral",
+  "núcleo accumbens",
+  "cíngulo subcaloso",
+  "feixe prosencefálico medial"
+ ],
+ "grupo": "invasiva",
+ "situacao": "R",
+ "situacao_nota": "No TOC grave e refratário, é opção com evidência moderada, realizada em poucos centros de neurocirurgia funcional do país, após aprovação do CRM (Resolução CFM 2.057/2013, arts. 19 e 20). Na depressão resistente, permanece investigacional. Sem cobertura pelo SUS ou pelo rol da ANS para indicações psiquiátricas.",
+ "evidencia_global": "B",
+ "relacionadas": [
+  "neurocirurgia-ablativa",
+  "emt-toc",
+  "vns"
+ ],
+ "resumo": {
+  "uma_frase": "Eletrodos implantados por estereotaxia em alvos profundos, ligados a um gerador no tórax, que modulam de forma contínua, ajustável e reversível circuitos frontoestriatais e límbicos.",
+  "paragrafo": "No TOC, a estimulação da cápsula ventral e do estriado ventral, do núcleo accumbens, do núcleo do leito da estria terminal ou do núcleo subtalâmico reduz os sintomas em 40% a 50%, em média, e cerca de 60% dos pacientes respondem, em populações em que todos os outros tratamentos falharam. Na depressão, estudos abertos promissores não foram confirmados pelos dois ensaios multicêntricos controlados, embora o seguimento de longo prazo e estudos com alvo guiado por tractografia mantenham o interesse. Em relação às lesões, a DBS é ajustável e reversível, ao custo de um implante que exige programação, troca de bateria e seguimento por toda a vida.",
+  "para_quem": "TOC grave (Y-BOCS de 28 ou mais), crônico (5 anos ou mais), incapacitante, com falha documentada de pelo menos 3 inibidores da recaptação de serotonina incluindo clomipramina, potencialização com antipsicótico e terapia de exposição adequada. Depressão resistente: apenas em pesquisa.",
+  "como_e_feito": "Cirurgia estereotáxica bilateral, com planejamento por ressonância, seguida de implante do gerador. A programação começa 2 a 4 semanas depois e leva meses de ajustes; a melhora é gradual, ao longo de 6 a 12 meses, e os fármacos e a terapia de exposição continuam."
+ },
+ "comparador": {
+  "sessoes": "Implante único; programação em 6 a 12 consultas no primeiro ano; estimulação contínua",
+  "duracao": "Cirurgia de 3 a 6 horas; internação de 2 a 5 dias",
+  "anestesia": "Anestesia geral ou local com sedação para os eletrodos; geral para o gerador",
+  "inicio_efeito": "Humor e ansiedade em dias a semanas; obsessões e compulsões em 3 a 12 meses",
+  "resposta": "TOC: cerca de 60% a 66% (redução de 35% ou mais na Y-BOCS)",
+  "remissao": "TOC: incomum; redução média de 45% a 47% na Y-BOCS",
+  "durabilidade": "Mantida por anos com estimulação contínua; recaída rápida se a bateria se esgota",
+  "custo": "Muito alto",
+  "acesso": "Poucos centros de neurocirurgia funcional; exige aprovação do CRM"
+ },
+ "visao_geral": {
+  "texto": "A DBS aplica pulsos de alta frequência (100 a 185 Hz) por eletrodos de 4 a 8 contatos posicionados com precisão milimétrica. Cada contato pode ser ligado ou desligado e ter sua amplitude ajustada, o que permite moldar o volume de tecido estimulado depois da cirurgia. O efeito funcional lembra o de uma lesão (daí a origem da técnica, como alternativa à capsulotomia), mas resulta da interrupção de padrões patológicos de atividade nos feixes que passam pelo alvo, e desaparece quando o estimulador é desligado.\n\nOs alvos do TOC distribuem-se ao longo de um mesmo sistema de fibras que liga o córtex orbitofrontal e o cíngulo anterior ao tálamo e ao tronco, passando pelo braço anterior da cápsula interna. A cápsula ventral e o estriado ventral, o núcleo accumbens e o núcleo do leito da estria terminal são vizinhos e, na prática, pontos de um mesmo alvo; o núcleo subtalâmico (porção anteromedial, límbica) é o alvo alternativo. Na depressão, os alvos estudados são o cíngulo subcaloso, a cápsula ventral e o estriado ventral e o feixe prosencefálico medial.",
+  "historia": "Benabid introduziu a DBS para tremor em 1987. Em 1999, Bart Nuttin, na Bélgica, implantou eletrodos no braço anterior da cápsula interna em pacientes com TOC, reproduzindo o alvo da capsulotomia. Helen Mayberg publicou em 2005 a série de estimulação do cíngulo subcaloso na depressão. Os ensaios multicêntricos de depressão, encerrados por futilidade em 2013 e 2014, frearam a expansão; no TOC, o acúmulo de séries e de ensaios cruzados levou à aprovação regulatória na Europa em 2009."
+ },
+ "mecanismo": {
+  "texto": "No TOC, a hiperatividade da alça que liga o córtex orbitofrontal e o cíngulo anterior ao estriado e ao tálamo sustenta as obsessões e a necessidade de repetir. A estimulação de alta frequência no braço anterior da cápsula e no estriado ventral reduz a hiperconectividade entre o córtex frontal e o estriado, normaliza a atividade do orbitofrontal e restaura a liberação de dopamina no accumbens. O efeito clínico tem uma ordem característica: primeiro melhora o humor e cai a ansiedade (em minutos a dias, às vezes com riso e sensação de alívio durante a programação), depois diminui a urgência das obsessões e, por último, ao longo de meses e com terapia de exposição, as compulsões. Estudos de conectividade mostram que os melhores resultados ocorrem quando o volume estimulado alcança um feixe específico que liga o pré-frontal ventrolateral e o cíngulo ao núcleo subtalâmico e ao tálamo, independentemente do alvo nominal.\n\nNa depressão, o cíngulo subcaloso (área 25) é hiperativo nos pacientes resistentes e normaliza com os tratamentos eficazes. A estimulação visa o cruzamento de feixes de substância branca nessa região; resultados melhores foram obtidos quando o alvo foi definido por tractografia de cada paciente.",
+  "pontos": [
+   "Modulação reversível de feixes frontoestriatais e frontotalâmicos",
+   "No TOC, ordem de melhora: humor e ansiedade, depois obsessões, depois compulsões",
+   "O feixe estimulado importa mais que o núcleo escolhido",
+   "Efeito desaparece quando o estimulador é desligado"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "TOC",
+   "populacao": "TOC grave, crônico e refratário em adultos",
+   "papel": "U",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Metanálises de mais de 30 estudos mostram redução média de 45% a 47% na Y-BOCS e resposta em 60% a 66% dos pacientes, com efeito semelhante entre os alvos estriatais e o subtalâmico e superioridade da estimulação ativa nos períodos cegos cruzados. As sociedades de neurocirurgia funcional e a WFSBP consideram a técnica uma opção estabelecida para casos selecionados.",
+   "fontes": [
+    "gadot2022",
+    "alonso2015",
+    "denys2010",
+    "mallet2008",
+    "wu2021"
+   ]
+  },
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Adultos com falha de 4 ou mais tratamentos, incluindo ECT",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Séries abertas com resposta de 40% a 60% em 1 a 2 anos. Os ensaios multicêntricos controlados do cíngulo subcaloso e da cápsula ventral não mostraram diferença em relação à estimulação simulada aos 4 a 6 meses. Um ensaio holandês no braço anterior da cápsula mostrou piora ao desligar de forma cega. O CANMAT 2023 classifica a DBS como investigacional.",
+   "fontes": [
+    "holtzheimer2017",
+    "dougherty2015",
+    "bergfeld2016",
+    "canmat2023"
+   ]
+  },
+  {
+   "condicao": "Tiques e Tourette",
+   "populacao": "Síndrome de Tourette grave e refratária em adultos",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Alvos no tálamo centromediano e no globo pálido interno; redução de tiques de cerca de 45% a 50% em registros internacionais.",
+   "fontes": [
+    "wu2021"
+   ]
+  },
+  {
+   "condicao": "Anorexia nervosa",
+   "populacao": "Anorexia grave e crônica",
+   "papel": "U",
+   "evidencia": "D",
+   "status": "investigacional",
+   "texto": "Estudos piloto (cíngulo subcaloso, accumbens); apenas em pesquisa.",
+   "fontes": [
+    "wu2021"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Sistemas de estimulação cerebral profunda de vários fabricantes têm registro, com indicações em distúrbios do movimento (Parkinson, tremor, distonia) e epilepsia. A indicação psiquiátrica no registro deve ser conferida para cada modelo; na ausência dela, o uso no TOC é off-label de dispositivo.",
+  "cfm": "Resolução CFM 2.057/2013, arts. 19 e 20, com a redação da Resolução 2.165/2017: os procedimentos neurocirúrgicos para transtornos mentais são vedados a pacientes internados involuntária ou compulsoriamente, salvo autorização judicial; nos demais casos, exigem consentimento esclarecido, indicação do médico assistente respaldada por laudos de um psiquiatra e de um neurocirurgião de serviços diferentes, doença com pelo menos 5 anos de duração (ou referendo de junta), refratariedade comprovada, aprovação da Câmara Técnica de Psiquiatria e homologação pelo plenário do CRM. Na depressão, por ser investigacional, soma-se a exigência de protocolo de pesquisa aprovado (Lei 10.216/2001, art. 11).",
+  "servico_equipe": "Centro com neurocirurgia funcional estereotáxica, ressonância de alta resolução, psiquiatra com experiência em TOC refratário e em programação, psicoterapeuta de exposição e capacidade de seguimento por tempo indeterminado.",
+  "sus": "A DBS consta da tabela do SUS para doença de Parkinson e outros distúrbios do movimento em centros habilitados; não para indicações psiquiátricas.",
+  "privado": "Fora do rol da ANS para TOC. Casos realizados no país por pagamento direto, por decisão judicial ou em pesquisa.",
+  "consentimento": "Processo longo, em várias consultas, com familiar: riscos cirúrgicos, natureza permanente do seguimento, possibilidade de mudança de humor e de comportamento, resultado parcial e lento, e alternativas (incluindo capsulotomia). A capacidade de consentir deve ser avaliada de forma independente.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia": [
+  {
+   "desfecho": "TOC: redução da Y-BOCS e resposta",
+   "comparador": "Metanálise de 34 estudos (352 pacientes)",
+   "resultado": "Redução média de 47%; resposta em 66%; estimulação ativa superior à simulada nos períodos cegos",
+   "nnt": "·",
+   "durabilidade": "Seguimento médio de 2 anos",
+   "fontes": [
+    "gadot2022"
+   ]
+  },
+  {
+   "desfecho": "TOC: núcleo accumbens",
+   "comparador": "Fase aberta e fase cruzada cega (n = 16)",
+   "resultado": "Redução de 46% na Y-BOCS em 8 meses; 9 de 16 respondedores; diferença de 8,3 pontos entre ligado e desligado",
+   "nnt": "·",
+   "durabilidade": "Mantida em 21 meses",
+   "fontes": [
+    "denys2010"
+   ]
+  },
+  {
+   "desfecho": "TOC: núcleo subtalâmico",
+   "comparador": "Cruzado cego (n = 16)",
+   "resultado": "Y-BOCS de 19 com estimulação ativa contra 28 com simulada",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "mallet2008"
+   ]
+  },
+  {
+   "desfecho": "Depressão: cíngulo subcaloso",
+   "comparador": "Estimulação simulada por 6 meses (n = 90)",
+   "resultado": "Resposta de 20% contra 17%: sem diferença; no seguimento aberto de 2 anos, resposta de 49%",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "holtzheimer2017"
+   ]
+  },
+  {
+   "desfecho": "Depressão: cápsula ventral e estriado ventral",
+   "comparador": "Estimulação simulada por 16 semanas (n = 30)",
+   "resultado": "Resposta de 20% contra 14%: sem diferença",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "dougherty2015"
+   ]
+  },
+  {
+   "desfecho": "Depressão: braço anterior da cápsula interna",
+   "comparador": "Fase cruzada cega após otimização aberta (n = 25)",
+   "resultado": "40% de resposta na fase aberta; escores significativamente piores com o estimulador desligado",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "bergfeld2016"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "absolutas": [
+   {
+    "item": "Internação involuntária ou compulsória sem autorização judicial",
+    "conduta": "Vedação da Resolução CFM 2.057/2013."
+   },
+   {
+    "item": "Coagulopatia não corrigível, infecção ativa, contraindicação à neurocirurgia ou à ressonância de planejamento",
+    "conduta": "Não realizar."
+   },
+   {
+    "item": "Incapacidade de consentir ou ausência de suporte para o seguimento",
+    "conduta": "Não realizar."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Psicose atual, transtorno bipolar tipo I não controlado",
+    "conduta": "Risco de hipomania e mania com a estimulação: estabilizar antes; em geral critério de exclusão."
+   },
+   {
+    "item": "Transtorno de personalidade grave, uso de substâncias em atividade",
+    "conduta": "Piores resultados e pior adesão ao seguimento; tratar antes."
+   },
+   {
+    "item": "Risco de suicídio elevado e instável",
+    "conduta": "Estabilizar; a DBS não é tratamento de urgência, e há suicídios no seguimento de pacientes implantados."
+   },
+   {
+    "item": "Demência, lesão cerebral estrutural no trajeto",
+    "conduta": "Avaliar com neurologia."
+   },
+   {
+    "item": "Terapia de exposição nunca tentada de forma adequada",
+    "conduta": "Completar antes: a falha de exposição bem conduzida é critério de indicação."
+   },
+   {
+    "item": "Necessidade de diatermia ou de ressonância frequente",
+    "conduta": "Diatermia é proibida; ressonância apenas nas condições do modelo implantado."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "texto": "A seleção é o passo mais importante e deve ser feita por equipe multidisciplinar, em várias consultas, com revisão de prontuários e, quando possível, contato com os terapeutas anteriores.",
+  "anamnese": [
+   "Diagnóstico principal de TOC, com Y-BOCS de 28 ou mais (ou 14 ou mais se apenas obsessões)",
+   "Duração de 5 anos ou mais e prejuízo funcional grave",
+   "Tratamentos: pelo menos 3 inibidores da recaptação de serotonina por 12 semanas em dose máxima, um deles clomipramina; potencialização com pelo menos um antipsicótico; 20 ou mais sessões de exposição com prevenção de resposta com terapeuta treinado",
+   "EMT, quando disponível, tentada ou discutida",
+   "Comorbidades: depressão, bipolaridade, psicose, tiques, personalidade, substâncias",
+   "Rede de apoio e condições de comparecer às consultas de programação",
+   "Expectativas do paciente e da família"
+  ],
+  "exames": [
+   "Ressonância de crânio de alta resolução para planejamento",
+   "Avaliação neuropsicológica de base",
+   "Exames pré-operatórios e coagulograma"
+  ],
+  "avaliacao": [
+   "Laudo de psiquiatra e de neurocirurgião de serviços diferentes do assistente",
+   "Avaliação independente da capacidade de consentir",
+   "Montagem do processo para o CRM e espera da homologação"
+  ],
+  "escalas_basais": [
+   "Y-BOCS (gravidade e lista de sintomas)",
+   "MADRS ou HAM-D",
+   "CGI",
+   "Escala de funcionamento e de qualidade de vida",
+   "C-SSRS",
+   "YMRS"
+  ],
+  "ajuste_farmacos": "Manter os psicofármacos em dose estável antes e por pelo menos 6 a 12 meses depois, para que os efeitos da programação possam ser interpretados. Suspender antiagregantes e anticoagulantes conforme orientação da neurocirurgia.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal",
+   "avaliacao-clinica-geral"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Arco estereotáxico ou sistema sem arco, software de planejamento com fusão de ressonância e tomografia, eletrodos quadripolares ou direcionais, extensões, gerador de pulsos (recarregável ou de célula primária) e programador.",
+  "passos": [
+   {
+    "titulo": "Planejamento",
+    "texto": "Ressonância ponderada em T1 e T2, com ou sem tractografia, fundida à tomografia estereotáxica. Para a cápsula ventral e o estriado ventral, a ponta do eletrodo fica no accumbens ou na substância cinzenta logo abaixo da cápsula, cerca de 6 a 8 mm lateral à linha média, 1 a 3 mm à frente da borda posterior da comissura anterior e 3 a 4 mm abaixo do plano das comissuras, com trajetória ao longo do braço anterior da cápsula, de modo que os contatos superiores fiquem na substância branca.",
+    "figura": "dbs-alvos-coronal"
+   },
+   {
+    "titulo": "Implante dos eletrodos",
+    "texto": "Trepanações frontais bilaterais; descida dos eletrodos até o alvo, com ou sem microrregistro. Quando o paciente está acordado, a estimulação de teste pode produzir sorriso, sensação de calor, alívio ou, em contatos errados, ansiedade, sintomas autonômicos e contrações, o que ajuda a confirmar a posição."
+   },
+   {
+    "titulo": "Implante do gerador",
+    "texto": "No mesmo tempo ou dias depois, sob anestesia geral: extensões tunelizadas atrás da orelha e gerador na região infraclavicular ou abdominal.",
+    "figura": "dbs-sistema"
+   },
+   {
+    "titulo": "Programação inicial",
+    "texto": "Duas a quatro semanas após a cirurgia, quando o edema cedeu. Testar cada contato, em configuração monopolar, com aumento gradual da amplitude, registrando efeitos imediatos sobre humor, ansiedade e energia e efeitos adversos. Escolher os contatos com a melhor relação e iniciar com amplitude moderada."
+   },
+   {
+    "titulo": "Otimização",
+    "texto": "Aumentos de 0,5 V a cada 2 a 4 semanas, até 3,5 a 6 V (ou equivalente em corrente), com frequência de 130 Hz e largura de pulso de 90 a 150 µs nos alvos estriatais. Avaliar a Y-BOCS a cada 4 a 8 semanas. Quando humor e ansiedade melhoram e as obsessões perdem força, retomar ou intensificar a exposição com prevenção de resposta."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Frequência",
+    "valor": "100 a 185 Hz (em geral 130 Hz)",
+    "nota": "·"
+   },
+   {
+    "nome": "Largura do pulso",
+    "valor": "60 a 210 µs (em geral 90 a 150 µs nos alvos estriatais; 60 µs no subtalâmico)",
+    "nota": "·"
+   },
+   {
+    "nome": "Amplitude",
+    "valor": "2 a 8 V, ou 2 a 6 mA",
+    "nota": "Mais alta que nos distúrbios do movimento: maior consumo de bateria"
+   },
+   {
+    "nome": "Configuração",
+    "valor": "Monopolar ou bipolar, 1 a 2 contatos por lado",
+    "nota": "Contatos ventrais: efeito sobre humor; dorsais: fibras da cápsula"
+   },
+   {
+    "nome": "Bateria",
+    "valor": "1 a 3 anos (célula primária) ou 9 a 15 anos (recarregável)",
+    "nota": "Recarga a cada poucos dias no modelo recarregável"
+   }
+  ],
+  "individualizacao": "A resposta imediata ao teste dos contatos (melhora do humor, queda da ansiedade) orienta a escolha, mas não garante a resposta das obsessões. Hipomania induzida pela estimulação é sinal para reduzir a amplitude ou mudar de contato. Pacientes com alto consumo de bateria se beneficiam de gerador recarregável, desde que consigam manter a rotina de recarga."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Seleção e aprovação",
+    "sessoes": "Vários meses",
+    "frequencia": "·",
+    "objetivo": "Confirmar a refratariedade, obter laudos e a homologação do CRM."
+   },
+   {
+    "nome": "Cirurgia",
+    "sessoes": "1 a 2 tempos",
+    "frequencia": "·",
+    "objetivo": "Implante dos eletrodos e do gerador."
+   },
+   {
+    "nome": "Otimização",
+    "sessoes": "6 a 12 consultas",
+    "frequencia": "A cada 2 a 4 semanas por 6 a 12 meses",
+    "objetivo": "Encontrar os contatos e a amplitude com melhor resposta."
+   },
+   {
+    "nome": "Exposição com prevenção de resposta",
+    "sessoes": "20 ou mais",
+    "frequencia": "Semanal, a partir da melhora inicial",
+    "objetivo": "Converter a queda da ansiedade em redução das compulsões."
+   },
+   {
+    "nome": "Manutenção",
+    "sessoes": "Indefinido",
+    "frequencia": "A cada 3 a 6 meses",
+    "objetivo": "Verificar bateria e impedâncias, ajustar e acompanhar."
+   }
+  ],
+  "criterios_resposta": "Resposta completa: redução de 35% ou mais na Y-BOCS com CGI de melhora de 1 ou 2. Resposta parcial: 25% a 34%. Avaliar após pelo menos 12 meses de parâmetros otimizados.",
+  "quando_trocar": "Sem resposta após 12 a 18 meses de programação adequada e de exposição: rever a posição dos eletrodos por imagem; considerar reposicionamento, mudança de alvo ou lesão (capsulotomia). O sistema pode ser desligado e removido."
+ },
+ "anestesia_monitorizacao": {
+  "texto": "Os eletrodos podem ser implantados com o paciente acordado, sob anestesia local e sedação leve, para avaliar efeitos da estimulação de teste, ou sob anestesia geral com verificação por imagem intraoperatória.",
+  "farmacos": [
+   {
+    "nome": "Sedação consciente ou anestesia geral",
+    "dose": "Conforme o anestesiologista",
+    "nota": "Dexmedetomidina é usada quando se quer o paciente cooperativo"
+   },
+   {
+    "nome": "Antibiótico profilático",
+    "dose": "Na indução e por 24 horas",
+    "nota": "Infecção de equipamento em 2% a 5%"
+   }
+  ],
+  "monitorar": [
+   "Pressão arterial rigorosamente controlada durante a passagem dos eletrodos (risco de hemorragia)",
+   "Exame neurológico e tomografia ou ressonância pós-operatória",
+   "Humor e comportamento nos primeiros dias (efeito de microlesão e de edema)"
+  ],
+  "criterios_alta": [
+   "Imagem de controle sem hemorragia e com eletrodos em posição",
+   "Exame neurológico e estado mental estáveis",
+   "Ferida limpa; orientações e retorno marcados"
+  ]
+ },
+ "efeitos_adversos_texto": "Três grupos: os da cirurgia, os do equipamento e os da estimulação. Os dois primeiros são os de qualquer DBS; o terceiro tem características próprias dos alvos límbicos.",
+ "efeitos_adversos": [
+  {
+   "nome": "Hemorragia intracraniana",
+   "frequencia": "1% a 2% por paciente; sequela permanente em menos de 1%",
+   "gravidade": "grave",
+   "descricao": "Sangramento no trajeto do eletrodo, em geral pequeno e sem sintomas, detectado na imagem de controle; quando maior, déficit motor, alteração da fala ou rebaixamento de consciência nas primeiras horas.",
+   "prevencao": "Planejamento que evite vasos e sulcos, controle da pressão, suspensão de antiagregantes.",
+   "manejo": "Neurocirúrgico."
+  },
+  {
+   "nome": "Infecção e problemas do equipamento",
+   "frequencia": "Infecção em 2% a 5%; fratura ou deslocamento de cabo em 1% a 5% ao longo dos anos",
+   "gravidade": "moderada",
+   "descricao": "Vermelhidão, dor e secreção sobre o gerador ou a extensão, erosão da pele, sensação de repuxar no pescoço; perda súbita do efeito por quebra de cabo.",
+   "manejo": "Antibiótico e, com frequência, retirada parcial ou total do sistema, com reimplante posterior."
+  },
+  {
+   "nome": "Hipomania e desinibição induzidas pela estimulação",
+   "frequencia": "Hipomania transitória em 20% a 30% nos alvos estriatais",
+   "gravidade": "moderada",
+   "descricao": "Horas a dias após aumento da amplitude, o paciente fica eufórico, falante, com pouca necessidade de sono, impulsivo com gastos ou sexualmente desinibido, às vezes irritado. Pode haver sorriso ou riso imediatos durante a programação. Reverte com a redução dos parâmetros.",
+   "mecanismo": "Ativação de fibras de recompensa que passam pelo estriado ventral e pelo feixe prosencefálico medial.",
+   "prevencao": "Aumentos pequenos e espaçados; familiar orientado a avisar.",
+   "manejo": "Reduzir a amplitude ou trocar de contato; estabilizador se necessário."
+  },
+  {
+   "nome": "Ansiedade, pânico e sintomas autonômicos na programação",
+   "frequencia": "Comuns em contatos mal posicionados",
+   "descricao": "Durante o teste de um contato: medo súbito, sudorese, taquicardia, calor, sensação de sufoco, náusea, formigamento facial, que cessam ao desligar.",
+   "manejo": "Evitar o contato; serve de guia para a programação."
+  },
+  {
+   "nome": "Piora rápida com a interrupção da estimulação",
+   "frequencia": "Maioria dos respondedores, quando a bateria se esgota",
+   "gravidade": "moderada",
+   "descricao": "Em horas a dias após o esgotamento da bateria ou o desligamento acidental, retornam ansiedade intensa, humor deprimido e obsessões, às vezes mais graves que antes, com risco de suicídio.",
+   "prevencao": "Verificar a bateria em toda consulta, programar a troca com antecedência, preferir gerador recarregável em quem consome muito.",
+   "manejo": "Troca urgente do gerador; religar."
+  },
+  {
+   "nome": "Queixas cognitivas leves",
+   "frequencia": "10% a 15%",
+   "descricao": "Esquecimento e dificuldade de encontrar palavras, em geral leves e reversíveis com ajuste; as baterias neuropsicológicas não mostram prejuízo médio.",
+   "manejo": "Reprogramação."
+  },
+  {
+   "nome": "Ganho de peso, alteração do sono e da libido",
+   "frequencia": "Variável",
+   "descricao": "Aumento do apetite e do peso, insônia inicial, aumento da libido, mais com contatos ventrais.",
+   "manejo": "Ajuste de parâmetros; estimulação em amplitude menor à noite, se o aparelho permitir."
+  },
+  {
+   "nome": "Suicídio e tentativa de suicídio",
+   "frequencia": "Relatados em 1% a 2% dos pacientes no seguimento",
+   "gravidade": "grave",
+   "descricao": "Ocorrem em população de risco basal muito alto, por vezes após frustração com resultado parcial, perda do efeito ou interrupção da estimulação.",
+   "prevencao": "Seguimento psiquiátrico próximo, expectativas realistas, vigilância da bateria.",
+   "manejo": "Avaliação de risco em todas as consultas."
+  },
+  {
+   "nome": "Crise convulsiva",
+   "frequencia": "Cerca de 1%, perioperatória",
+   "gravidade": "grave",
+   "descricao": "Em geral única, nas primeiras 48 horas.",
+   "manejo": "Imagem para excluir hemorragia; anticonvulsivante por curto prazo."
+  }
+ ],
+ "interacoes": [
+  {
+   "alvo": [
+    "sub:ISRS",
+    "clomipramina",
+    "classe:antipsicoticos"
+   ],
+   "rotulo": "ISRS, clomipramina e antipsicóticos",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "A DBS é adjuvante. Manter dose estável no primeiro ano permite atribuir mudanças à programação; reduções posteriores são possíveis em respondedores.",
+   "conduta": "Manter; reduzir um fármaco por vez após resposta sustentada."
+  },
+  {
+   "alvo": [
+    "x-varfarina",
+    "x-rivaroxabana",
+    "x-apixabana",
+    "x-dabigatrana",
+    "x-aas",
+    "x-clopidogrel"
+   ],
+   "rotulo": "Anticoagulantes e antiagregantes",
+   "acao": "suspender",
+   "gravidade": "grave",
+   "texto": "Aumentam o risco de hemorragia no trajeto do eletrodo.",
+   "conduta": "Suspender antes da cirurgia conforme a neurocirurgia e a indicação de base."
+  },
+  {
+   "alvo": [
+    "sub:ISRS",
+    "sub:IRSN"
+   ],
+   "rotulo": "Efeito antiplaquetário dos serotoninérgicos",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "Risco teórico de sangramento aumentado; em geral não se suspendem.",
+   "conduta": "Avisar a equipe cirúrgica; evitar associação com anti-inflamatórios no perioperatório."
+  },
+  {
+   "alvo": [
+    "litio",
+    "valproato"
+   ],
+   "rotulo": "Estabilizadores",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Úteis se houver hipomania induzida pela estimulação.",
+   "conduta": "Manter ou introduzir se necessário."
+  }
+ ],
+ "manutencao": {
+  "texto": "O tratamento é contínuo e para toda a vida, com três componentes: o equipamento, os fármacos e a psicoterapia.",
+  "esquemas": [
+   "Consultas de verificação a cada 3 a 6 meses",
+   "Troca do gerador conforme a bateria; recarga regular no modelo recarregável",
+   "Exposição com prevenção de resposta de manutenção",
+   "ECT, se necessária por depressão, pode ser feita com o estimulador desligado e eletrodos longe das trepanações"
+  ],
+  "farmacoterapia": "Manter ISRS ou clomipramina; a redução gradual é possível em parte dos respondedores após 1 a 2 anos."
+ },
+ "populacoes": [
+  {
+   "grupo": "Adolescentes",
+   "nivel": "contraindicado",
+   "texto": "A exigência de 5 anos de doença e de refratariedade em adulto exclui, na prática, menores. Casos excepcionais de Tourette são discutidos em centros de referência."
+  },
+  {
+   "grupo": "Idosos",
+   "nivel": "cautela",
+   "texto": "Maior risco cirúrgico e cognitivo; poucos dados."
+  },
+  {
+   "grupo": "Gestação",
+   "nivel": "cautela",
+   "texto": "Não implantar durante a gestação; em quem já tem o implante, a estimulação pode ser mantida."
+  },
+  {
+   "grupo": "Transtorno bipolar",
+   "nivel": "evitar",
+   "texto": "Risco de mania induzida."
+  },
+  {
+   "grupo": "Pacientes internados involuntariamente",
+   "nivel": "contraindicado",
+   "texto": "Vedação normativa, salvo autorização judicial."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que são fios muito finos colocados em uma região profunda do cérebro, ligados a um aparelho no peito, que regulam um circuito que está funcionando em excesso.",
+   "Dizer com clareza o que esperar: de cada 10 pessoas com TOC muito grave, cerca de 6 melhoram de forma importante, mas raramente os sintomas somem; a melhora é lenta e exige continuar a terapia de exposição.",
+   "Explicar os riscos da cirurgia (sangramento, infecção), do aparelho (bateria, novas cirurgias) e da estimulação (mudança de humor, euforia).",
+   "Descrever o compromisso: consultas de ajuste frequentes no primeiro ano e acompanhamento para sempre.",
+   "Explicar o caminho legal: laudos, consentimento e aprovação do Conselho Regional de Medicina, o que leva meses.",
+   "Apresentar a alternativa por lesão (capsulotomia), que não exige aparelho, mas é irreversível.",
+   "Envolver a família, que deve avisar sobre mudanças de comportamento."
+  ],
+  "mitos": [
+   {
+    "mito": "É uma lobotomia moderna",
+    "fato": "Não se destrói tecido: o efeito é ajustável e desaparece ao desligar. O procedimento é regulado e exige aprovação do conselho de medicina."
+   },
+   {
+    "mito": "O aparelho controla a mente",
+    "fato": "Ele modula a atividade de um circuito específico. A personalidade e as decisões continuam sendo da pessoa; mudanças de humor indesejadas são corrigidas com ajuste."
+   },
+   {
+    "mito": "Depois da cirurgia, o TOC acaba",
+    "fato": "A maior parte dos pacientes melhora parcialmente e continua precisando de remédio e de terapia."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Vou sentir a estimulação?",
+    "r": "Em geral não. Durante os ajustes, pode haver sensações passageiras, como calor, alívio ou ansiedade."
+   },
+   {
+    "p": "O que acontece se a bateria acabar?",
+    "r": "Os sintomas podem voltar rapidamente. Por isso a bateria é verificada em todas as consultas e trocada antes do fim."
+   },
+   {
+    "p": "Posso fazer ressonância, passar em detector de metais, usar celular?",
+    "r": "Celular e detectores não são problema. Ressonância só em condições específicas do aparelho. Leve sempre o cartão do implante."
+   },
+   {
+    "p": "Dá para tirar?",
+    "r": "Sim. O sistema pode ser desligado ou removido."
+   }
+  ]
+ },
+ "materiais": [
+  {
+   "id": "dbs-checklist-indicacao",
+   "titulo": "Checklist de indicação de neurocirurgia psiquiátrica no TOC",
+   "subtitulo": "Critérios clínicos e exigências da Resolução CFM 2.057/2013",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Para montar o processo de indicação.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Médico assistente",
+    "Data"
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "Critérios clínicos",
+     "estilo": "caixa",
+     "itens": [
+      "TOC como diagnóstico principal (CID)",
+      "Y-BOCS de 28 ou mais",
+      "Doença há 5 anos ou mais (se menos: referendo de junta com psiquiatra e neurocirurgião)",
+      "Prejuízo funcional grave documentado",
+      "3 ou mais inibidores da recaptação de serotonina, em dose máxima por 12 semanas, incluindo clomipramina",
+      "Potencialização com antipsicótico",
+      "20 ou mais sessões de exposição com prevenção de resposta com terapeuta treinado",
+      "Ausência de psicose, mania não controlada e uso de substâncias em atividade",
+      "Capacidade de consentir e rede de apoio"
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Exigências normativas",
+     "estilo": "caixa",
+     "itens": [
+      "Paciente não internado de forma involuntária ou compulsória (ou autorização judicial)",
+      "Consentimento livre e esclarecido do paciente ou do responsável legal",
+      "Laudo de psiquiatra de outro serviço",
+      "Laudo de neurocirurgião de outro serviço",
+      "Processo enviado ao CRM",
+      "Parecer da Câmara Técnica de Psiquiatria",
+      "Homologação pelo plenário do CRM"
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Tratamentos prévios",
+     "colunas": [
+      "Tratamento",
+      "Dose máxima",
+      "Duração",
+      "Resultado e motivo da interrupção"
+     ],
+     "pesos": [
+      1.6,
+      1,
+      1,
+      2.4
+     ],
+     "linhas_vazias": 9,
+     "altura": "normal"
+    },
+    {
+     "tipo": "assinaturas",
+     "titulo": "Responsáveis",
+     "itens": [
+      "Médico assistente",
+      "Psiquiatra (laudo)",
+      "Neurocirurgião (laudo)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dbs-orientacoes-paciente",
+   "titulo": "Estimulação cerebral profunda: orientações para o paciente e a família",
+   "subtitulo": "O que esperar antes, durante e depois",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Durante o processo de decisão.",
+   "campos_cabecalho": [
+    "Nome"
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "São dois fios finos colocados por cirurgia em uma região profunda do cérebro, ligados a um aparelho sob a pele do peito. O aparelho envia pulsos elétricos que ajudam a regular um circuito ligado às obsessões e à ansiedade. Pode ser ajustado, desligado ou retirado."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "As etapas",
+     "itens": [
+      "Avaliações com psiquiatra e neurocirurgião e aprovação do Conselho Regional de Medicina.",
+      "Cirurgia, com alguns dias de internação.",
+      "Depois de 2 a 4 semanas, começam os ajustes do aparelho, a cada poucas semanas, por vários meses.",
+      "A terapia de exposição e os remédios continuam.",
+      "Consultas de revisão e troca de bateria ao longo da vida."
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que a família deve observar e avisar",
+     "estilo": "caixa",
+     "itens": [
+      "Alegria exagerada, pouca necessidade de sono, gastos ou comportamentos fora do habitual.",
+      "Volta rápida da ansiedade e das obsessões (pode ser a bateria).",
+      "Vermelhidão, dor ou secreção sobre o aparelho ou atrás da orelha.",
+      "Tristeza intensa ou fala sobre morte."
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Cuidados permanentes",
+     "estilo": "caixa",
+     "itens": [
+      "Levar o cartão do implante.",
+      "Avisar sobre o implante antes de exames, cirurgias e fisioterapia.",
+      "Não fazer diatermia (ondas curtas, ultrassom terapêutico).",
+      "Ressonância magnética só com orientação da equipe.",
+      "Manter a rotina de recarga, se o aparelho for recarregável."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dbs-ficha-programacao",
+   "titulo": "Ficha de programação e acompanhamento da DBS",
+   "subtitulo": "Contatos, parâmetros e resposta",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Uma folha por paciente.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Alvo",
+    "Modelo e data do implante"
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "titulo": "Sessões de programação",
+     "colunas": [
+      "Data",
+      "Contatos (E e D)",
+      "Amplitude",
+      "Pulso (µs)",
+      "Freq. (Hz)",
+      "Efeitos imediatos",
+      "Y-BOCS",
+      "Humor (YMRS, MADRS)",
+      "Bateria"
+     ],
+     "pesos": [
+      0.8,
+      1.1,
+      0.8,
+      0.7,
+      0.7,
+      1.6,
+      0.7,
+      1.2,
+      0.7
+     ],
+     "linhas_vazias": 16,
+     "altura": "normal"
+    }
+   ]
+  }
+ ],
+ "escalas": [
+  {
+   "nome": "Y-BOCS",
+   "escala_id": "ybocs",
+   "uso": "Linha de base, a cada 4 a 8 semanas na otimização e a cada consulta depois. Resposta com redução de 35% ou mais."
+  },
+  {
+   "nome": "MADRS",
+   "escala_id": "madrs",
+   "uso": "Humor: melhora primeiro e orienta a programação."
+  },
+  {
+   "nome": "YMRS",
+   "escala_id": "ymrs",
+   "uso": "A cada ajuste de amplitude, pela hipomania induzida."
+  },
+  {
+   "nome": "CGI",
+   "escala_id": "cgi",
+   "uso": "Compõe o critério de resposta."
+  },
+  {
+   "nome": "C-SSRS",
+   "escala_id": "cssrs",
+   "uso": "Em todas as consultas."
+  },
+  {
+   "nome": "WHODAS 2.0",
+   "escala_id": "whodas",
+   "uso": "Funcionamento, a cada 6 meses."
+  }
+ ],
+ "pontos_chave": [
+  "TOC grave, com 5 anos ou mais, e falha de 3 serotoninérgicos (incluindo clomipramina), antipsicótico e exposição adequada: cerca de 60% respondem, com redução média de 45% na Y-BOCS.",
+  "Alvos: cápsula ventral e estriado ventral, accumbens, núcleo do leito da estria terminal ou núcleo subtalâmico; o feixe estimulado importa mais que o núcleo.",
+  "Parâmetros: 130 Hz, 90 a 150 µs, 3,5 a 6 V; otimização ao longo de 6 a 12 meses, com exposição associada.",
+  "Riscos: hemorragia (1% a 2%), infecção (2% a 5%), hipomania induzida, recaída rápida se a bateria se esgota.",
+  "Na depressão resistente, os ensaios controlados multicêntricos foram negativos: investigacional.",
+  "No Brasil: laudos de psiquiatra e neurocirurgião de serviços diferentes, consentimento, aprovação da Câmara Técnica e do plenário do CRM; vedada em internação involuntária."
+ ],
+ "figuras": [
+  {
+   "id": "dec-toc-refratario",
+   "secao": "indicacoes",
+   "legenda": "**Quando considerar uma intervenção no TOC refratário.** Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "dbs-sistema",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Sistema de estimulação cerebral profunda.** Eletrodos, extensões e gerador. Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "dbs-alvos-coronal",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Alvos em corte coronal.** Cápsula ventral e estriado ventral e núcleo accumbens, no nível do braço anterior da cápsula interna. Esquema anatômico simplificado.",
+   "fonte": "coordenadas de Denys et al. (2010) e Greenberg et al. (2010)"
+  },
+  {
+   "id": "dbs-alvo-sagital",
+   "secao": "mecanismo",
+   "legenda": "**Alvo no cíngulo subcaloso.** Vista medial do hemisfério. Esquema anatômico simplificado.",
+   "fonte": "Mayberg et al. (2005) e Riva-Posse et al. (2018)"
+  },
+  {
+   "id": "neurocirurgia-fluxo-crm",
+   "secao": "regulatorio",
+   "legenda": "**Fluxo de aprovação de neurocirurgia psiquiátrica no Brasil.** Esquema ilustrativo, sem escala.",
+   "fonte": "Resolução CFM 2.057/2013, arts. 19 e 20, e Resolução CFM 2.165/2017"
+  }
+ ],
+ "referencias": [
+  {
+   "id": "cfm2057",
+   "ref": "Conselho Federal de Medicina. Resolução CFM nº 2.057/2013, arts. 19 e 20, com a redação da Resolução CFM nº 2.165/2017.",
+   "tipo": "normativa",
+   "ano": 2017
+  },
+  {
+   "id": "canmat2023",
+   "ref": "Lam RW, Kennedy SH, Adams C, et al. CANMAT 2023 update on clinical guidelines for management of major depressive disorder in adults. Can J Psychiatry 2024;69(9):641-687.",
+   "tipo": "diretriz",
+   "ano": 2024
+  },
+  {
+   "id": "wu2021",
+   "ref": "Wu H, Hariz M, Visser-Vandewalle V, et al. Deep brain stimulation for refractory obsessive-compulsive disorder (OCD): emerging or established therapy? Mol Psychiatry 2021;26(1):60-65.",
+   "tipo": "revisao",
+   "ano": 2021
+  },
+  {
+   "id": "gadot2022",
+   "ref": "Gadot R, Najera R, Hirani S, et al. Efficacy of deep brain stimulation for treatment-resistant obsessive-compulsive disorder: systematic review and meta-analysis. J Neurol Neurosurg Psychiatry 2022;93(11):1166-1173.",
+   "tipo": "metanalise",
+   "ano": 2022
+  },
+  {
+   "id": "alonso2015",
+   "ref": "Alonso P, Cuadras D, Gabriëls L, et al. Deep brain stimulation for obsessive-compulsive disorder: a meta-analysis of treatment outcome and predictors of response. PLoS One 2015;10(7):e0133591.",
+   "tipo": "metanalise",
+   "ano": 2015
+  },
+  {
+   "id": "denys2010",
+   "ref": "Denys D, Mantione M, Figee M, et al. Deep brain stimulation of the nucleus accumbens for treatment-refractory obsessive-compulsive disorder. Arch Gen Psychiatry 2010;67(10):1061-1068.",
+   "tipo": "ensaio",
+   "ano": 2010
+  },
+  {
+   "id": "mallet2008",
+   "ref": "Mallet L, Polosan M, Jaafari N, et al. Subthalamic nucleus stimulation in severe obsessive-compulsive disorder. N Engl J Med 2008;359(20):2121-2134.",
+   "tipo": "ensaio",
+   "ano": 2008
+  },
+  {
+   "id": "greenberg2010",
+   "ref": "Greenberg BD, Gabriels LA, Malone DA Jr, et al. Deep brain stimulation of the ventral internal capsule/ventral striatum for obsessive-compulsive disorder: worldwide experience. Mol Psychiatry 2010;15(1):64-79.",
+   "tipo": "artigo",
+   "ano": 2010
+  },
+  {
+   "id": "holtzheimer2017",
+   "ref": "Holtzheimer PE, Husain MM, Lisanby SH, et al. Subcallosal cingulate deep brain stimulation for treatment-resistant depression: a multisite, randomised, sham-controlled trial. Lancet Psychiatry 2017;4(11):839-849.",
+   "tipo": "ensaio",
+   "ano": 2017
+  },
+  {
+   "id": "dougherty2015",
+   "ref": "Dougherty DD, Rezai AR, Carpenter LL, et al. A randomized sham-controlled trial of deep brain stimulation of the ventral capsule/ventral striatum for chronic treatment-resistant depression. Biol Psychiatry 2015;78(4):240-248.",
+   "tipo": "ensaio",
+   "ano": 2015
+  },
+  {
+   "id": "bergfeld2016",
+   "ref": "Bergfeld IO, Mantione M, Hoogendoorn ML, et al. Deep brain stimulation of the ventral anterior limb of the internal capsule for treatment-resistant depression: a randomized clinical trial. JAMA Psychiatry 2016;73(5):456-464.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "mayberg2005",
+   "ref": "Mayberg HS, Lozano AM, Voon V, et al. Deep brain stimulation for treatment-resistant depression. Neuron 2005;45(5):651-660.",
+   "tipo": "ensaio",
+   "ano": 2005
+  },
+  {
+   "id": "li2020",
+   "ref": "Li N, Baldermann JC, Kibleur A, et al. A unified connectomic target for deep brain stimulation in obsessive-compulsive disorder. Nat Commun 2020;11(1):3364.",
+   "tipo": "artigo",
+   "ano": 2020
+  }
+ ]
+}

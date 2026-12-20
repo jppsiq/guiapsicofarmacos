@@ -1,0 +1,1209 @@
+{
+ "id": "escetamina-intranasal",
+ "nome": "Escetamina intranasal",
+ "nome_curto": "Escetamina intranasal",
+ "siglas": [
+  "Escetamina IN"
+ ],
+ "sinonimos": [
+  "esketamina",
+  "esketamina intranasal",
+  "Spravato",
+  "spray nasal de escetamina",
+  "S-cetamina"
+ ],
+ "grupo": "glutamatergica",
+ "situacao": "E",
+ "situacao_nota": "Registrada na Anvisa desde 2020, com duas indicações em bula. O acesso é limitado pelo custo: não foi incorporada ao SUS e não consta do rol da ANS, e a aplicação só pode ocorrer em estabelecimento de saúde, sob supervisão.",
+ "evidencia_global": "A",
+ "relacionadas": [
+  "cetamina",
+  "ect",
+  "emtr-depressao"
+ ],
+ "farmacos_ficha": [
+  "esketamina"
+ ],
+ "resumo": {
+  "uma_frase": "Enantiômero S da cetamina em spray nasal, autoaplicado sob supervisão em serviço de saúde, sempre associado a antidepressivo oral.",
+  "paragrafo": "É a única formulação de ação glutamatérgica com indicação psiquiátrica em bula no Brasil: depressão resistente ao tratamento e redução rápida de sintomas depressivos em adultos com ideação ou comportamento suicida agudo. O programa de ensaios é o maior entre os tratamentos de ação rápida e inclui estudos de prevenção de recaída e de segurança por mais de 4 anos. O tamanho do efeito agudo sobre o placebo é modesto (cerca de 4 pontos na MADRS em 4 semanas), mas o benefício na manutenção é claro: metade do risco de recaída em quem respondeu.",
+  "para_quem": "Adultos com depressão maior que não respondeu a pelo menos dois antidepressivos no episódio atual; adultos com depressão maior e ideação ou comportamento suicida agudo, em conjunto com o cuidado padrão.",
+  "como_e_feito": "O paciente aplica o spray em cada narina, com 5 minutos entre os dispositivos (2 para 56 mg, 3 para 84 mg), e permanece em observação por pelo menos 2 horas, com medida da pressão antes e aos 40 minutos. Duas sessões por semana por 4 semanas, depois semanal e, a partir da semana 9, semanal ou quinzenal."
+ },
+ "comparador": {
+  "sessoes": "8 na indução (4 semanas); depois semanal e semanal ou quinzenal, por tempo indeterminado",
+  "duracao": "Aplicação de 5 a 15 minutos; observação de pelo menos 2 horas",
+  "anestesia": "Sem anestesia nem acesso venoso; supervisão por profissional de saúde",
+  "inicio_efeito": "4 a 24 horas; diferença em relação ao placebo consolidada em 4 semanas",
+  "resposta": "50% a 70% com antidepressivo novo, contra 35% a 50% com placebo e antidepressivo",
+  "remissao": "35% a 50% em 4 semanas, contra 20% a 30%; 27% em 8 semanas contra 18% com quetiapina",
+  "durabilidade": "Na manutenção, recaída de 27% contra 45% com placebo em remitidos",
+  "custo": "Muito alto: cada dispositivo de 28 mg custa centenas de reais; sessão de 56 a 84 mg na faixa de 2 a 3 mil reais, mais a taxa do serviço",
+  "acesso": "Clínicas e hospitais habilitados; fora do SUS e do rol da ANS (cobertura por negociação ou via judicial)"
+ },
+ "visao_geral": {
+  "texto": "A escetamina é o enantiômero S da cetamina, com afinidade três a quatro vezes maior pelo receptor NMDA, o que permite dose menor. A formulação intranasal vem em dispositivo de uso único com 28 mg (dois jatos de 14 mg, um por narina) e tem biodisponibilidade de cerca de 48%. O pico plasmático ocorre 20 a 40 minutos após o último jato e a meia-vida terminal é de 7 a 12 horas.\n\nO tratamento tem três particularidades em relação a um antidepressivo comum. Primeiro, é sempre adjuvante de um antidepressivo oral, de preferência iniciado ou trocado junto. Segundo, nunca é dispensado ao paciente: o dispositivo é aberto, usado e descartado no serviço. Terceiro, cada aplicação exige observação até a recuperação, pela dissociação, pela sedação e pela elevação transitória da pressão.",
+  "historia": "A formulação foi desenvolvida a partir dos estudos com cetamina IV, com o objetivo de obter um produto patenteável, padronizado e sem acesso venoso. Os ensaios de fase 3 (TRANSFORM e SUSTAIN) foram publicados em 2019, os de ideação suicida (ASPIRE) em 2020 e 2021, e a comparação com a quetiapina de liberação prolongada (ESCAPE-TRD) em 2023. No Brasil, a Anvisa concedeu o registro em novembro de 2020."
+ },
+ "mecanismo": {
+  "texto": "O mecanismo é o da cetamina: bloqueio não competitivo do receptor NMDA, preferencialmente em interneurônios GABAérgicos, desinibição de neurônios piramidais, surto de glutamato, ativação de receptores AMPA, liberação de BDNF, ativação de TrkB e de mTORC1 e formação de novas sinapses no córtex pré-frontal em cerca de 24 horas. A ficha de cetamina descreve a cascata em detalhe.\n\nA diferença é farmacocinética. A absorção pela mucosa nasal é rápida, mas parte da dose é deglutida e sofre metabolismo de primeira passagem por CYP2B6 e CYP3A4, com formação de norescetamina. O perfil resultante é o de um pico mais baixo e mais largo que o de uma infusão IV de dose equivalente, com efeitos dissociativos e pressóricos que atingem o máximo aos 40 minutos e cedem em 1,5 a 2 horas. Se a R-cetamina e o metabólito hidroxinorcetamina, ausentes ou reduzidos na escetamina, contribuem para a durabilidade do efeito da cetamina racêmica é uma questão em aberto, e é uma das explicações propostas para a impressão de menor efeito da escetamina nas comparações indiretas.",
+  "pontos": [
+   "Mesmo alvo da cetamina, com maior afinidade pelo NMDA",
+   "Biodisponibilidade nasal de cerca de 48%",
+   "Pico de efeitos aos 40 minutos; resolução em até 2 horas",
+   "A ação antidepressiva depende da plasticidade sináptica desencadeada, e não da presença contínua da droga"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Adultos de 18 a 64 anos, com antidepressivo oral",
+   "papel": "2",
+   "evidencia": "A",
+   "status": "aprovada",
+   "texto": "Indicação de bula: transtorno depressivo maior que não respondeu adequadamente a pelo menos dois antidepressivos no episódio atual, em combinação com antidepressivo oral. No ensaio TRANSFORM-2, a escetamina com antidepressivo novo foi superior ao placebo com antidepressivo novo em 4 semanas (diferença de 4 pontos na MADRS, remissão de 53% contra 31%). No ESCAPE-TRD, foi superior à potencialização com quetiapina de liberação prolongada. Segunda linha no CANMAT 2023.",
+   "fontes": [
+    "popova2019",
+    "reif2023",
+    "canmat2023",
+    "bula"
+   ]
+  },
+  {
+   "condicao": "Suicídio",
+   "populacao": "Adultos com depressão maior e ideação ou comportamento suicida agudo",
+   "papel": "S",
+   "evidencia": "A",
+   "status": "aprovada",
+   "texto": "Indicação de bula: redução rápida dos sintomas depressivos, em conjunto com terapia antidepressiva oral e cuidado padrão (que nos ensaios incluiu internação). Nos estudos ASPIRE, a MADRS caiu cerca de 4 pontos a mais que com placebo em 24 horas. A gravidade da ideação suicida melhorou nos dois grupos, sem diferença significativa entre eles: a indicação é para os sintomas depressivos, e não para prevenção de suicídio.",
+   "fontes": [
+    "fu2020",
+    "ionescu2021",
+    "bula"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Prevenção de recaída em quem respondeu à indução",
+   "papel": "2",
+   "evidencia": "A",
+   "status": "aprovada",
+   "texto": "Em pacientes com remissão estável após 16 semanas, a continuação da escetamina reduziu o risco de recaída em 51% em relação à troca por placebo; em respondedores sem remissão, em 70%. Estudos abertos de até mais de 4 anos não mostraram novos sinais de segurança.",
+   "fontes": [
+    "daly2019",
+    "zaki2023"
+   ]
+  },
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "65 anos ou mais",
+   "papel": "X",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "O ensaio em idosos (TRANSFORM-3), com dose inicial de 28 mg, não atingiu significância no desfecho principal. A bula brasileira não recomenda o uso a partir dos 65 anos.",
+   "fontes": [
+    "ochs-ross2020",
+    "bula"
+   ]
+  },
+  {
+   "condicao": "Depressão bipolar",
+   "populacao": "Adultos",
+   "papel": "X",
+   "evidencia": "D",
+   "status": "off-label",
+   "texto": "Excluída dos ensaios de registro. Dados observacionais pequenos sugerem resposta semelhante, com estabilizador; sem respaldo de bula.",
+   "fontes": [
+    "mcintyre2021"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Registro concedido em 2020 para o cloridrato de escetamina em solução para spray nasal, 28 mg por dispositivo. Indicações de bula: (1) transtorno depressivo maior resistente ao tratamento em adultos, em combinação com antidepressivo oral; (2) redução rápida dos sintomas depressivos em adultos com transtorno depressivo maior e comportamento ou ideação suicida aguda, em conjunto com terapia antidepressiva oral. Lista B1 da Portaria 344/1998 (atualização da RDC 999/2025), com adendo que restringe a dispensação e o uso a estabelecimentos de saúde. A bula determina administração em estabelecimento de saúde, sob observação de profissional de saúde, com monitoramento até a estabilidade clínica.",
+  "cfm": "Uso conforme a bula, portanto não off-label. O Parecer CFM 20/2024 trata da escetamina injetável e não se aplica à formulação intranasal, mas os requisitos de estrutura são uma referência prudente. Pareceres regionais (Cremec 14/2021) reforçam que a aplicação deve ocorrer em hospital ou clínica especializada, com monitorização por pelo menos 2 horas, sob responsabilidade do diretor técnico. Nota técnica do CRM-PB de 2026 ressalta que as formulações intranasal e injetável não são intercambiáveis.",
+  "servico_equipe": "Clínica ou hospital com sala de aplicação e de observação, poltrona reclinável, esfigmomanômetro, oxímetro, fonte de oxigênio e material de suporte básico e de reanimação. Médico responsável pela indicação e disponível durante a sessão; profissional de saúde treinado para supervisionar a autoaplicação e monitorar. O medicamento é adquirido e guardado pelo serviço, com controle de psicotrópico.",
+  "sus": "Não incorporada. Sem previsão em protocolo clínico do Ministério da Saúde.",
+  "privado": "Não consta do rol da ANS. A cobertura por planos de saúde tem sido obtida por negociação ou por decisão judicial, com resultados variáveis; o custo do medicamento por sessão de 56 a 84 mg fica na faixa de 2 a 3 mil reais.",
+  "consentimento": "Termo de consentimento recomendado, com os efeitos esperados, a necessidade de observação, a proibição de dirigir até o dia seguinte, o potencial de abuso e a necessidade de contracepção.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia_texto": "O programa de fase 3 teve resultados heterogêneos: dos três ensaios de curto prazo em depressão resistente, um foi positivo (TRANSFORM-2, dose flexível), um não atingiu significância por pouco (TRANSFORM-1, doses fixas) e um foi negativo (TRANSFORM-3, idosos). O estudo de prevenção de recaída e a comparação com a quetiapina reforçam o benefício. Como com a cetamina, a dissociação compromete o cegamento, e a resposta ao placebo foi alta porque os dois grupos recebiam um antidepressivo novo e visitas frequentes.",
+ "evidencia": [
+  {
+   "desfecho": "MADRS em 4 semanas (dose flexível de 56 ou 84 mg)",
+   "comparador": "Placebo nasal, ambos com antidepressivo novo (TRANSFORM-2)",
+   "resultado": "Diferença de 4,0 pontos; resposta de 69% contra 52%; remissão de 53% contra 31%",
+   "nnt": "6 para resposta; 5 para remissão",
+   "durabilidade": "·",
+   "fontes": [
+    "popova2019"
+   ]
+  },
+  {
+   "desfecho": "MADRS em 4 semanas (doses fixas de 56 e 84 mg)",
+   "comparador": "Placebo (TRANSFORM-1)",
+   "resultado": "Diferença de 3,2 a 4,1 pontos, sem significância estatística formal para 84 mg",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "fedgchin2019"
+   ]
+  },
+  {
+   "desfecho": "Idosos de 65 anos ou mais",
+   "comparador": "Placebo (TRANSFORM-3)",
+   "resultado": "Diferença de 3,6 pontos, não significativa",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "ochs-ross2020"
+   ]
+  },
+  {
+   "desfecho": "Recaída após remissão estável",
+   "comparador": "Troca por placebo, mantendo o antidepressivo (SUSTAIN-1)",
+   "resultado": "27% contra 45% (redução de 51% no risco); em respondedores, 26% contra 58% (redução de 70%)",
+   "nnt": "6 em remitidos; 3 em respondedores",
+   "durabilidade": "Seguimento mediano de 4 a 5 meses",
+   "fontes": [
+    "daly2019"
+   ]
+  },
+  {
+   "desfecho": "Remissão em 8 semanas",
+   "comparador": "Quetiapina de liberação prolongada, ambas com ISRS ou IRSN (ESCAPE-TRD)",
+   "resultado": "27% contra 18%; sem recaída até a semana 32 em 22% contra 14%",
+   "nnt": "11 para remissão em 8 semanas",
+   "durabilidade": "Remissão na semana 32: 49% contra 33%",
+   "fontes": [
+    "reif2023"
+   ]
+  },
+  {
+   "desfecho": "MADRS em 24 horas, com ideação suicida aguda",
+   "comparador": "Placebo com cuidado padrão (ASPIRE I e II)",
+   "resultado": "Diferença de 3,8 pontos; gravidade da ideação sem diferença significativa",
+   "nnt": "·",
+   "durabilidade": "Diferença menor ao fim de 4 semanas",
+   "fontes": [
+    "fu2020",
+    "ionescu2021"
+   ]
+  },
+  {
+   "desfecho": "Segurança de longo prazo",
+   "comparador": "Estudos abertos (SUSTAIN-2 e SUSTAIN-3)",
+   "resultado": "Sem cistite intersticial, sem prejuízo cognitivo em adultos abaixo de 65 anos e sem padrão de abuso; efeitos concentrados no dia da dose",
+   "nnt": "·",
+   "durabilidade": "Até mais de 4 anos",
+   "fontes": [
+    "wajs2020",
+    "zaki2023"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "absolutas": [
+   {
+    "item": "Doença vascular aneurismática (aorta torácica ou abdominal, artérias intracranianas ou periféricas) ou malformação arteriovenosa",
+    "conduta": "Contraindicação de bula: não usar."
+   },
+   {
+    "item": "História de hemorragia intracerebral",
+    "conduta": "Contraindicação de bula: não usar."
+   },
+   {
+    "item": "Evento cardiovascular recente (nas últimas 6 semanas), incluindo infarto do miocárdio",
+    "conduta": "Contraindicação de bula: adiar e reavaliar com a cardiologia."
+   },
+   {
+    "item": "Hipersensibilidade à escetamina, à cetamina ou a excipientes",
+    "conduta": "Não usar."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Pressão arterial elevada antes da dose (acima de 140/90 mmHg; acima de 150/90 mmHg a partir dos 65 anos)",
+    "conduta": "A bula orienta pesar o risco do aumento adicional. Na prática: repousar e repetir a medida; adiar a sessão se persistir, e tratar a hipertensão antes de retomar."
+   },
+   {
+    "item": "Condições em que o aumento de pressão arterial ou intracraniana é um risco sério (cardiopatia instável, valvopatia grave, insuficiência cardíaca classe III ou IV, lesão intracraniana)",
+    "conduta": "Não administrar."
+   },
+   {
+    "item": "Psicose atual ou prévia, mania, transtorno bipolar",
+    "conduta": "Excluídos dos ensaios. Pesar risco de piora psicótica ou de virada; preferir outras opções."
+   },
+   {
+    "item": "Transtorno por uso de substâncias atual ou prévio",
+    "conduta": "Maior risco de uso indevido: avaliação cuidadosa, vigilância de sinais de busca do efeito."
+   },
+   {
+    "item": "Insuficiência hepática grave (Child-Pugh C)",
+    "conduta": "Uso não recomendado. Em insuficiência moderada, não há ajuste, mas a observação pode precisar ser mais longa."
+   },
+   {
+    "item": "Gestação e lactação",
+    "conduta": "Não recomendada. Contracepção altamente eficaz durante o tratamento e por 6 meses após a última dose (prazo da bula brasileira); não amamentar."
+   },
+   {
+    "item": "Hipertireoidismo não tratado, doença pulmonar com risco de depressão respiratória, apneia do sono grave",
+    "conduta": "Estabilizar antes; monitorar saturação."
+   },
+   {
+    "item": "Obstrução nasal importante, rinite com uso de descongestionante",
+    "conduta": "Descongestionante ou corticoide nasal pelo menos 1 hora antes da aplicação."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "anamnese": [
+   "Confirmar a indicação de bula: falha de 2 ou mais antidepressivos adequados no episódio atual, ou ideação suicida aguda",
+   "Hipertensão, cardiopatia, AVC, aneurisma, hemorragia cerebral",
+   "Psicose, mania, uso de substâncias",
+   "Sintomas urinários, doença hepática",
+   "Doença nasal, cirurgia nasal, uso de sprays",
+   "Gestação, lactação, contracepção",
+   "Medicações: benzodiazepínicos, estimulantes, IMAO, opioides"
+  ],
+  "exames": [
+   "Pressão arterial em mais de uma ocasião",
+   "ECG se houver risco cardiovascular",
+   "Teste de gravidez em mulheres em idade fértil",
+   "Enzimas hepáticas se houver hepatopatia ou uso de álcool"
+  ],
+  "avaliacao": [
+   "Definir o antidepressivo oral que acompanhará o tratamento (de preferência novo ou otimizado)",
+   "Explicar a rotina da sessão e a técnica de aplicação com um dispositivo de demonstração",
+   "Combinar transporte: não dirigir até o dia seguinte",
+   "Avaliar a viabilidade de comparecer 2 vezes por semana e o custo ao longo de meses"
+  ],
+  "escalas_basais": [
+   "MADRS (ou PHQ-9) e CGI",
+   "C-SSRS",
+   "Estadiamento da resistência"
+  ],
+  "ajuste_farmacos": "Manter ou iniciar o antidepressivo oral. No dia: não comer nas 2 horas e não beber nos 30 minutos anteriores (pelo risco de náusea e vômito); evitar benzodiazepínicos pela manhã; omitir estimulantes; corticoide ou descongestionante nasal pelo menos 1 hora antes.",
+  "ref_compartilhado": [
+   "avaliacao-clinica-geral",
+   "estadiamento-resistencia"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Dispositivos de uso único de 28 mg (2 jatos cada), guardados sob controle. Poltrona reclinável, lenço de papel, esfigmomanômetro, oxímetro, relógio, recipiente para descarte. Material de suporte e oxigênio disponíveis.",
+  "passos": [
+   {
+    "titulo": "Antes da aplicação",
+    "texto": "Conferir alimentação (2 horas sem comer, 30 minutos sem beber), sprays nasais e medicações do dia. Medir a pressão: se estiver acima de 140/90 mmHg (150/90 mmHg a partir dos 65 anos), repousar e repetir; se persistir, adiar. Perguntar por sintomas urinários, por uso de álcool ou de drogas e por mudanças do humor desde a última sessão."
+   },
+   {
+    "titulo": "Preparo do paciente",
+    "texto": "Pedir que assoe o nariz antes do primeiro dispositivo (não antes dos seguintes). Sentar com a cabeça reclinada cerca de 45 graus. Conferir os dois pontos verdes no indicador do dispositivo: cada dispositivo está pronto e não deve ser testado no ar, pois o jato perdido reduz a dose.",
+    "figura": "esc-tecnica-spray"
+   },
+   {
+    "titulo": "Aplicação",
+    "texto": "O paciente segura o dispositivo com o polegar no êmbolo, introduz o bico em uma narina até que o apoio encoste na pele entre as narinas, fecha a outra narina, inspira pelo nariz e empurra o êmbolo até o fim. Repete na outra narina. Depois funga de leve, sem assoar, e mantém a cabeça reclinada. O profissional confere que o indicador não mostra mais pontos verdes e recolhe o dispositivo."
+   },
+   {
+    "titulo": "Dispositivos seguintes",
+    "texto": "Aguardar 5 minutos entre os dispositivos para permitir a absorção: 2 dispositivos para 56 mg, 3 para 84 mg. Se escorrer líquido, limpar com lenço, sem assoar. Se o paciente espirrar logo após o jato, não repor a dose."
+   },
+   {
+    "titulo": "Observação",
+    "texto": "Paciente em repouso, em ambiente calmo. Medir a pressão cerca de 40 minutos após a dose e depois conforme a necessidade, até que esteja em queda. Observar dissociação, sedação e náusea. O período mínimo de observação é de 2 horas."
+   },
+   {
+    "titulo": "Alta",
+    "texto": "Quando o paciente estiver clinicamente estável: pressão em queda ou na faixa de base, sem sedação nem dissociação relevantes, marcha segura. Reforçar que não deve dirigir nem operar máquinas até o dia seguinte, após uma noite de sono. Registrar a dose, a pressão, os efeitos e o horário de alta."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Dose na depressão resistente",
+    "valor": "Dia 1: 56 mg. Depois: 56 ou 84 mg",
+    "nota": "Ajuste conforme eficácia e tolerabilidade"
+   },
+   {
+    "nome": "Dose na ideação suicida aguda",
+    "valor": "84 mg, 2 vezes por semana, por 4 semanas",
+    "nota": "Reduzir para 56 mg se não tolerar; depois de 4 semanas, a continuidade deve ser reavaliada"
+   },
+   {
+    "nome": "Intervalo entre dispositivos",
+    "valor": "5 minutos",
+    "nota": "·"
+   },
+   {
+    "nome": "Pressão antes da dose",
+    "valor": "Abaixo de 140/90 mmHg (150/90 mmHg a partir de 65 anos)",
+    "nota": "Acima disso, pesar risco e benefício; não aplicar se o aumento representar risco sério"
+   },
+   {
+    "nome": "Medida da pressão após a dose",
+    "valor": "Aos 40 minutos e até a queda",
+    "nota": "Pico médio de 7 a 9 mmHg na sistólica; aumentos de 40 mmHg ou mais em 8% a 17%"
+   },
+   {
+    "nome": "Observação",
+    "valor": "Pelo menos 2 horas",
+    "nota": "Até a estabilidade clínica"
+   },
+   {
+    "nome": "Jejum",
+    "valor": "2 horas sem alimentos, 30 minutos sem líquidos",
+    "nota": "·"
+   }
+  ],
+  "individualizacao": "A maior parte dos pacientes termina a indução em 84 mg. Manter 56 mg quando a resposta é boa ou quando dissociação, sedação ou pressão limitam o aumento. A partir dos 65 anos, a bula brasileira não recomenda o uso; se, ainda assim, a indicação for mantida em decisão individual e documentada, o ensaio em idosos partiu de 28 mg, com aumentos de 28 mg. Se uma sessão for perdida na indução, retomar o esquema; se forem perdidas várias na manutenção e houver piora, voltar à frequência anterior."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Indução",
+    "sessoes": "8 sessões",
+    "frequencia": "2 por semana, semanas 1 a 4",
+    "objetivo": "Obter resposta. Avaliar o benefício ao fim da semana 4 para decidir se o tratamento continua."
+   },
+   {
+    "nome": "Manutenção inicial",
+    "sessoes": "4 sessões",
+    "frequencia": "1 por semana, semanas 5 a 8",
+    "objetivo": "Consolidar a resposta com a dose da indução (56 ou 84 mg)."
+   },
+   {
+    "nome": "Manutenção",
+    "sessoes": "Sem limite predefinido",
+    "frequencia": "Semanal ou a cada 2 semanas, a partir da semana 9",
+    "objetivo": "Manter a remissão com a menor frequência eficaz. Reavaliar periodicamente a necessidade; a bula sugere tratar por pelo menos 6 meses após a melhora."
+   }
+  ],
+  "criterios_resposta": "Resposta: redução de 50% ou mais na MADRS ao fim da indução. Remissão: MADRS até 12 nos ensaios (até 10 na prática habitual). Na indicação de ideação suicida, o benefício esperado é a queda rápida dos sintomas depressivos nas primeiras 24 horas a 4 semanas.",
+  "quando_trocar": "Sem resposta ao fim das 4 semanas de indução: interromper, pois a continuação não tem respaldo. Também interromper se houver picos de pressão repetidos, sintomas urinários persistentes, sintomas psicóticos, sinais de uso indevido ou gestação. Em quem recai ao espaçar para quinzenal, voltar ao esquema semanal. Alternativas após falha: ECT, EMT, potencialização farmacológica."
+ },
+ "anestesia_monitorizacao": {
+  "texto": "Não há sedação intencional. A monitorização mira três eventos previsíveis: aumento da pressão arterial (pico aos 40 minutos, retorno em 1 a 2 horas), dissociação (pico aos 40 minutos, resolução em 1,5 hora) e sedação (em geral leve; sedação profunda foi rara nos ensaios, mas justifica a vigilância de respiração).",
+  "farmacos": [
+   {
+    "nome": "Escetamina intranasal",
+    "dose": "56 ou 84 mg por sessão (28 mg por dispositivo)",
+    "nota": "Autoaplicada sob supervisão"
+   },
+   {
+    "nome": "Ondansetrona",
+    "dose": "4 a 8 mg por via oral 30 a 60 min antes",
+    "nota": "Para quem teve náusea ou vômito"
+   },
+   {
+    "nome": "Anti-hipertensivo de resgate",
+    "dose": "Captopril 25 mg ou clonidina 0,1 mg por via oral",
+    "nota": "Se a pressão persistir muito elevada ou houver sintomas; encaminhar à emergência em crise hipertensiva com sinais de lesão de órgão"
+   },
+   {
+    "nome": "Benzodiazepínico de resgate",
+    "dose": "Lorazepam 1 mg oral ou midazolam 1 a 2 mg IV",
+    "nota": "Apenas para agitação ou ansiedade intensa; evitar uso de rotina"
+   }
+  ],
+  "monitorar": [
+   "Pressão arterial antes, aos 40 minutos e depois conforme necessário, até estar em queda",
+   "Nível de consciência e respiração durante toda a observação",
+   "Dissociação e alterações perceptivas",
+   "Náusea, vômito, tontura",
+   "Sintomas de crise hipertensiva (dor torácica, dispneia, cefaleia súbita, alteração visual, convulsão): atendimento de emergência"
+  ],
+  "criterios_alta": [
+   "Pelo menos 2 horas de observação",
+   "Pressão em queda ou na faixa de base",
+   "Sem sedação nem dissociação relevantes; orientado",
+   "Marcha segura, sem náusea intensa",
+   "Transporte combinado: não dirigir até o dia seguinte, após uma noite de sono reparador"
+  ]
+ },
+ "efeitos_adversos_texto": "Os efeitos adversos se concentram no dia da aplicação, começam logo após a dose, atingem o máximo aos 40 minutos e cedem em cerca de 1,5 a 2 horas. A intensidade tende a diminuir com a repetição das sessões.",
+ "efeitos_adversos": [
+  {
+   "nome": "Dissociação",
+   "frequencia": "Cerca de 27% (muito comum)",
+   "descricao": "Sensação de estar desligado de si ou do ambiente: corpo leve, dormente ou estranho, ambiente irreal ou distante, alteração da percepção do tempo, sons e cores modificados, sensação de flutuar. Em geral mais branda que a da infusão IV de cetamina, com o paciente capaz de conversar. Começa em minutos, tem pico aos 40 minutos e desaparece em até 1,5 hora. Menos de 4% a consideram intensa.",
+   "mecanismo": "Bloqueio de NMDA em circuitos tálamo-corticais.",
+   "prevencao": "Explicar antes, ambiente calmo, olhos fechados, não aumentar a dose se a sessão anterior foi desconfortável.",
+   "manejo": "Tranquilizar e esperar; raramente exige benzodiazepínico. Avaliar com cautela em quem tem psicose."
+  },
+  {
+   "nome": "Tontura e vertigem",
+   "frequencia": "Tontura em cerca de 31%; vertigem em 16%",
+   "descricao": "Sensação de cabeça leve, de balanço ou de rotação, pior ao levantar ou mover a cabeça, com marcha insegura por 1 a 2 horas.",
+   "manejo": "Permanecer sentado ou reclinado; levantar com apoio; alta só com marcha segura."
+  },
+  {
+   "nome": "Náusea e vômitos",
+   "frequencia": "Náusea em cerca de 27%; vômito em 11%",
+   "descricao": "Náusea que começa cerca de 20 a 40 minutos após a dose; parte da solução é deglutida e contribui para o gosto amargo e o enjoo.",
+   "prevencao": "Respeitar o jejum de 2 horas; ondansetrona prévia nas sessões seguintes.",
+   "manejo": "Antiemético; se houver vômito, não repor a dose."
+  },
+  {
+   "nome": "Disgeusia e desconforto nasal ou da garganta",
+   "frequencia": "Disgeusia em cerca de 18%",
+   "descricao": "Gosto amargo ou metálico, ardor ou coceira no nariz, irritação da garganta, coriza, que duram minutos.",
+   "manejo": "Água após o período de 30 minutos, bala; não assoar o nariz logo após."
+  },
+  {
+   "nome": "Sedação e sonolência",
+   "frequencia": "Sonolência em cerca de 18%; sedação relevante em menos de 10%",
+   "descricao": "Sonolência com resposta ao chamado. Sedação profunda, com resposta apenas a estímulo vigoroso, foi rara nos ensaios; depressão respiratória foi relatada na pós-comercialização, sobretudo com outros depressores.",
+   "prevencao": "Sem álcool, benzodiazepínico ou opioide antes da sessão.",
+   "manejo": "Estimular, monitorar saturação, oxigênio e suporte se necessário."
+  },
+  {
+   "nome": "Aumento da pressão arterial",
+   "frequencia": "Cerca de 10% como evento relatado; aumento médio de 7 a 9 mmHg na sistólica e de 4 a 6 mmHg na diastólica",
+   "gravidade": "moderada",
+   "descricao": "A pressão sobe a partir dos primeiros minutos, com pico aos 40 minutos, e retorna em 1 a 2 horas. A maior parte dos pacientes não sente nada. Em 8% a 17% há aumento de 40 mmHg ou mais na sistólica ou de 25 mmHg ou mais na diastólica na primeira hora e meia.",
+   "mecanismo": "Estimulação simpática.",
+   "prevencao": "Controlar a hipertensão antes de iniciar; omitir estimulantes no dia; medir a pressão antes de cada sessão.",
+   "manejo": "Repouso e nova medida; anti-hipertensivo oral de ação rápida se persistir; encaminhar à emergência se houver sintomas."
+  },
+  {
+   "nome": "Cefaleia e hipoestesia",
+   "frequencia": "Cefaleia em cerca de 23%; hipoestesia em 11%",
+   "descricao": "Dor de cabeça nas horas seguintes; dormência ou formigamento na boca, no rosto e nas mãos durante o efeito.",
+   "manejo": "Analgésico simples."
+  },
+  {
+   "nome": "Ansiedade",
+   "frequencia": "Cerca de 10%",
+   "descricao": "Inquietação, medo de perder o controle ou sensação de ameaça durante o pico do efeito.",
+   "manejo": "Presença tranquilizadora; benzodiazepínico apenas se intenso."
+  },
+  {
+   "nome": "Sintomas do trato urinário inferior",
+   "frequencia": "Mais frequentes que com placebo (polaciúria, disúria, urgência, noctúria, cistite)",
+   "descricao": "Aumento da frequência urinária, urgência, ardor e dor suprapúbica. Não houve casos de cistite intersticial nos ensaios de até mais de 4 anos, mas o risco é conhecido com cetamina em dose alta.",
+   "prevencao": "Perguntar por sintomas urinários a cada sessão.",
+   "manejo": "Exame de urina, excluir infecção; se persistirem, suspender e avaliar com urologia."
+  },
+  {
+   "nome": "Prejuízo cognitivo e psicomotor transitório",
+   "frequencia": "No dia da dose",
+   "descricao": "Atenção, tempo de reação e desempenho ao dirigir ficam prejudicados nas horas seguintes, mesmo quando o paciente se sente bem. Em estudos de 1 ano, a cognição ficou estável em adultos abaixo de 65 anos; em idosos houve lentificação do tempo de reação.",
+   "manejo": "Não dirigir nem operar máquinas até o dia seguinte."
+  },
+  {
+   "nome": "Uso indevido e dependência",
+   "frequencia": "Não observado como padrão nos ensaios",
+   "gravidade": "moderada",
+   "descricao": "A escetamina tem potencial de abuso semelhante ao da cetamina. Sinais de alerta: pedido de sessões mais frequentes sem piora clínica, interesse pelo efeito dissociativo, tentativa de obter o dispositivo.",
+   "prevencao": "O dispositivo nunca é entregue ao paciente; controle de estoque; triagem de uso de substâncias.",
+   "manejo": "Reavaliar a indicação e encerrar se confirmado."
+  }
+ ],
+ "interacoes": [
+  {
+   "alvo": [
+    "sub:Benzodiazepínico",
+    "sub:Droga Z",
+    "metadona",
+    "buprenorfina",
+    "x-tramadol",
+    "x-morfina",
+    "x-oxicodona",
+    "x-codeina",
+    "x-alcool"
+   ],
+   "rotulo": "Depressores do SNC: benzodiazepínicos, hipnóticos, opioides e álcool",
+   "acao": "ajustar",
+   "gravidade": "moderada",
+   "texto": "Somam sedação; os benzodiazepínicos podem também reduzir o efeito antidepressivo.",
+   "conduta": "Evitar benzodiazepínico e hipnótico no dia antes da aplicação quando possível; sem álcool na véspera e no dia; observação mais longa com opioides."
+  },
+  {
+   "alvo": [
+    "sub:Estimulante",
+    "modafinila",
+    "atomoxetina"
+   ],
+   "rotulo": "Psicoestimulantes, modafinila e atomoxetina",
+   "acao": "ajustar",
+   "gravidade": "grave",
+   "texto": "Somam elevação da pressão arterial.",
+   "conduta": "Omitir a dose na manhã da sessão; medir a pressão com mais frequência."
+  },
+  {
+   "alvo": [
+    "sub:IMAO"
+   ],
+   "rotulo": "IMAO",
+   "acao": "monitorar",
+   "gravidade": "grave",
+   "texto": "Risco de elevação adicional da pressão (interação de bula).",
+   "conduta": "Monitorar a pressão de perto; primeira sessão com 56 mg."
+  },
+  {
+   "alvo": [
+    "x-levotiroxina",
+    "liotironina",
+    "x-pseudoefedrina"
+   ],
+   "rotulo": "Hormônio tireoidiano, vasopressores e descongestionantes sistêmicos",
+   "acao": "monitorar",
+   "gravidade": "moderada",
+   "texto": "Podem acentuar a elevação de pressão.",
+   "conduta": "Evitar descongestionante sistêmico no dia; monitorar a pressão."
+  },
+  {
+   "alvo": [
+    "sub:ISRS",
+    "sub:IRSN",
+    "mirtazapina",
+    "bupropiona",
+    "vortioxetina",
+    "agomelatina"
+   ],
+   "rotulo": "Antidepressivos orais",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "A associação é exigida pela bula. Nos ensaios, o antidepressivo associado foi um ISRS ou um IRSN iniciado junto.",
+   "conduta": "Manter ou iniciar; com IRSN, atenção à pressão."
+  },
+  {
+   "alvo": [
+    "litio",
+    "valproato",
+    "lamotrigina",
+    "classe:antipsicoticos"
+   ],
+   "rotulo": "Estabilizadores e antipsicóticos",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Sem interação relevante conhecida.",
+   "conduta": "Manter."
+  },
+  {
+   "alvo": [
+    "carbamazepina",
+    "x-rifampicina",
+    "x-fenitoina"
+   ],
+   "rotulo": "Indutores de CYP3A4 e CYP2B6",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "A rifampicina reduziu a exposição à escetamina em cerca de 30%.",
+   "conduta": "Considerar ao interpretar falta de resposta; sem ajuste formal."
+  },
+  {
+   "alvo": [
+    "x-claritromicina",
+    "x-cetoconazol",
+    "x-ritonavir"
+   ],
+   "rotulo": "Inibidores de CYP3A4",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "A claritromicina não alterou a exposição de forma relevante; não há ajuste de dose.",
+   "conduta": "Manter."
+  }
+ ],
+ "manutencao": {
+  "texto": "A manutenção é parte do esquema de bula e é onde a evidência é mais sólida. A decisão clínica é por quanto tempo e com que frequência manter, diante do custo e da logística.",
+  "esquemas": [
+   "Semanas 5 a 8: uma sessão por semana, na dose da indução.",
+   "A partir da semana 9: uma sessão por semana ou a cada 2 semanas, pela menor frequência que sustente a remissão.",
+   "Reavaliação periódica (a cada 3 meses) da necessidade de continuar; a bula recomenda pelo menos 6 meses de tratamento após a melhora.",
+   "Ao encerrar, espaçar de forma gradual (quinzenal, a cada 3 a 4 semanas) com acompanhamento por escala. Não há síndrome de retirada descrita, mas há recaída: no SUSTAIN-1, ela se concentrou no primeiro mês após a interrupção."
+  ],
+  "farmacoterapia": "O antidepressivo oral é mantido durante todo o tratamento e depois dele. A janela de remissão deve ser usada para iniciar psicoterapia e tratar comorbidades. Em quem recai apesar da manutenção quinzenal e semanal, considerar ECT."
+ },
+ "populacoes": [
+  {
+   "grupo": "Idosos (65 anos ou mais)",
+   "nivel": "evitar",
+   "texto": "Não recomendada na bula brasileira. O ensaio específico foi negativo no desfecho principal; há maior sensibilidade a pressão, quedas e lentificação. Se usada em decisão individual, começar com 28 mg e considerar o limite de pressão de 150/90 mmHg."
+  },
+  {
+   "grupo": "Gestação",
+   "nivel": "contraindicado",
+   "texto": "Não recomendada: neurotoxicidade em animais em desenvolvimento. Contracepção altamente eficaz durante o tratamento e por 6 meses após a última dose (prazo da bula brasileira)."
+  },
+  {
+   "grupo": "Lactação",
+   "nivel": "evitar",
+   "texto": "Não recomendada; a escetamina passa ao leite."
+  },
+  {
+   "grupo": "Adolescentes",
+   "nivel": "evitar",
+   "texto": "Sem indicação abaixo dos 18 anos. Um ensaio em adolescentes com risco de suicídio mostrou efeito agudo; dados insuficientes."
+  },
+  {
+   "grupo": "Insuficiência hepática",
+   "nivel": "cautela",
+   "texto": "Sem ajuste em insuficiência leve ou moderada; na moderada, a eliminação é mais lenta e a observação pode ser prolongada. Não recomendada em insuficiência grave."
+  },
+  {
+   "grupo": "Insuficiência renal",
+   "nivel": "aceitavel",
+   "texto": "Concentração máxima 20% a 26% maior, sem ajuste de dose. Sem dados em diálise."
+  },
+  {
+   "grupo": "Hipertensão e cardiopatia",
+   "nivel": "cautela",
+   "texto": "Controlar a pressão antes de iniciar. Contraindicada em aneurismas, hemorragia cerebral prévia e evento cardiovascular nas últimas 6 semanas."
+  },
+  {
+   "grupo": "Transtorno bipolar e psicose",
+   "nivel": "evitar",
+   "texto": "Excluídos dos ensaios; uso fora da bula."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que é um medicamento aprovado no Brasil para depressão que não melhorou com pelo menos dois antidepressivos, usado junto com um antidepressivo em comprimido.",
+   "Descrever a sessão: o próprio paciente aplica o spray, orientado pelo profissional, e fica em observação por 2 horas.",
+   "Dar números: em 4 semanas, cerca de metade das pessoas atinge a remissão, contra um terço com o antidepressivo e o spray de placebo; quem responde e continua tem metade do risco de recaída.",
+   "Preparar para os efeitos: tontura, sensação de estar “fora do ar”, enjoo, gosto amargo, sonolência e aumento passageiro da pressão, que começam em minutos e passam em até 2 horas.",
+   "Deixar claro o compromisso: duas idas por semana no primeiro mês, uma por semana no segundo, depois semanal ou quinzenal, por meses; não dirigir no dia.",
+   "Falar do custo e da cobertura antes de começar, para evitar interrupção no meio da indução.",
+   "Explicar que, na indicação por ideação suicida, o remédio alivia os sintomas depressivos mais rápido, mas não substitui o acompanhamento próximo nem a internação quando indicada."
+  ],
+  "mitos": [
+   {
+    "mito": "É um spray que posso usar em casa quando estiver mal",
+    "fato": "O dispositivo só pode ser usado no serviço de saúde, com observação. Ele não é entregue ao paciente."
+   },
+   {
+    "mito": "Substitui o antidepressivo",
+    "fato": "É sempre usado junto com um antidepressivo oral."
+   },
+   {
+    "mito": "É igual à cetamina na veia",
+    "fato": "São formulações diferentes e não intercambiáveis: a dose, a absorção e os estudos que sustentam cada uma são distintos."
+   },
+   {
+    "mito": "Previne o suicídio",
+    "fato": "Alivia rapidamente os sintomas depressivos em quem tem ideação suicida; não foi demonstrado que reduza tentativas."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Posso comer antes?",
+    "r": "Não coma nas 2 horas antes e não beba nos 30 minutos antes, para reduzir o enjoo."
+   },
+   {
+    "p": "Posso usar meu spray para rinite?",
+    "r": "Sim, mas pelo menos 1 hora antes da aplicação."
+   },
+   {
+    "p": "E se eu espirrar ou escorrer?",
+    "r": "Limpe com lenço, sem assoar. A dose não é repetida."
+   },
+   {
+    "p": "Quando posso dirigir?",
+    "r": "Só no dia seguinte, depois de uma noite de sono."
+   },
+   {
+    "p": "Por quanto tempo vou usar?",
+    "r": "Se funcionar, a recomendação é manter por pelo menos 6 meses após a melhora, com sessões semanais ou quinzenais, e reavaliar."
+   },
+   {
+    "p": "E se não funcionar em 4 semanas?",
+    "r": "O tratamento é interrompido e discutimos outras opções, como a eletroconvulsoterapia ou a estimulação magnética."
+   }
+  ]
+ },
+ "materiais": [
+  {
+   "id": "esc-checklist-sessao",
+   "titulo": "Escetamina intranasal: checklist e registro da sessão",
+   "subtitulo": "Uma folha por aplicação",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Preencher em cada sessão e arquivar no prontuário.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Data",
+    "Sessão nº",
+    "Dose (mg)"
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "Antes da dose",
+     "estilo": "caixa",
+     "itens": [
+      "Sem alimento há 2 h e sem líquido há 30 min",
+      "Corticoide ou descongestionante nasal há mais de 1 h",
+      "Sem álcool, sem benzodiazepínico e sem estimulante hoje",
+      "Pressão abaixo de 140/90 mmHg (150/90 a partir de 65 anos)",
+      "Sem sintomas urinários novos",
+      "Sem sinais de intoxicação, psicose ou mania",
+      "Antidepressivo oral em uso",
+      "Transporte para a volta combinado (não dirigir)",
+      "Nariz assoado antes do 1º dispositivo; cabeça reclinada a 45 graus"
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Aplicação",
+     "colunas": [
+      "Dispositivo",
+      "Horário",
+      "Indicador vazio conferido",
+      "Observações"
+     ],
+     "pesos": [
+      1,
+      1,
+      1.4,
+      2.6
+     ],
+     "linhas": [
+      [
+       "1º (28 mg)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2º (56 mg), após 5 min",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3º (84 mg), após 5 min",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Monitorização",
+     "colunas": [
+      "Momento",
+      "PA",
+      "FC",
+      "SpO2",
+      "Sedação",
+      "Dissociação",
+      "Náusea",
+      "Observações"
+     ],
+     "pesos": [
+      1.1,
+      0.9,
+      0.6,
+      0.7,
+      0.9,
+      1,
+      0.7,
+      1.8
+     ],
+     "linhas": [
+      [
+       "Antes",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "40 min",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "90 min",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "120 min (alta)",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Critérios de alta",
+     "estilo": "caixa",
+     "itens": [
+      "Pelo menos 2 h de observação",
+      "Pressão em queda ou na faixa de base",
+      "Orientado, sem sedação nem dissociação relevantes",
+      "Marcha segura",
+      "Orientado a não dirigir até o dia seguinte"
+     ]
+    },
+    {
+     "tipo": "assinaturas",
+     "titulo": "Responsáveis",
+     "itens": [
+      "Médico",
+      "Profissional que supervisionou"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esc-orientacoes-paciente",
+   "titulo": "Escetamina em spray nasal: orientações para o paciente",
+   "subtitulo": "Como se preparar e o que esperar",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na consulta de indicação.",
+   "campos_cabecalho": [
+    "Nome",
+    "Dias e horário das sessões"
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "É um medicamento em spray nasal para depressão que não melhorou com outros tratamentos. Você mesmo aplica, no serviço de saúde, com orientação da equipe, e continua tomando o seu antidepressivo em comprimido."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Antes de cada sessão",
+     "itens": [
+      "Não coma nas 2 horas antes e não beba nos 30 minutos antes.",
+      "Se usa spray para o nariz, aplique pelo menos 1 hora antes.",
+      "Não tome bebida alcoólica na véspera nem no dia.",
+      "Pergunte ao médico sobre calmantes e remédios para atenção no dia da sessão.",
+      "Combine como voltar para casa: você não poderá dirigir."
+     ]
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Como aplicar",
+     "itens": [
+      "Assoe o nariz antes do primeiro dispositivo.",
+      "Sente-se e incline a cabeça para trás.",
+      "Coloque o bico em uma narina, feche a outra, puxe o ar pelo nariz e aperte até o fim.",
+      "Repita na outra narina com o mesmo dispositivo.",
+      "Fungue de leve. Não assoe o nariz.",
+      "Espere 5 minutos para o próximo dispositivo."
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "O que você pode sentir",
+     "texto": "Tontura, sensação de estar distante ou em um sonho, enjoo, gosto amargo, sonolência, formigamento. A pressão pode subir um pouco. Esses efeitos começam em minutos e passam em até 2 horas. Você ficará em observação nesse período."
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Importante",
+     "texto": "Não dirija nem opere máquinas até o dia seguinte, depois de uma boa noite de sono. Procure atendimento se tiver dor no peito, falta de ar, dor de cabeça muito forte, alteração da visão, ardor para urinar que não passa ou pensamentos de se machucar.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu calendário",
+     "colunas": [
+      "Fase",
+      "Frequência",
+      "Minhas datas"
+     ],
+     "pesos": [
+      1.4,
+      1.6,
+      3
+     ],
+     "linhas": [
+      [
+       "Semanas 1 a 4",
+       "2 vezes por semana",
+       ""
+      ],
+      [
+       "Semanas 5 a 8",
+       "1 vez por semana",
+       ""
+      ],
+      [
+       "A partir da semana 9",
+       "Semanal ou a cada 2 semanas",
+       ""
+      ]
+     ],
+     "altura": "alta"
+    }
+   ]
+  },
+  {
+   "id": "esc-roteiro-consentimento",
+   "titulo": "Roteiro de consentimento para escetamina intranasal",
+   "subtitulo": "Modelo para adaptar ao termo do serviço",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Antes da primeira sessão.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Data"
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "Foi explicado e eu compreendi que",
+     "estilo": "caixa",
+     "itens": [
+      "A escetamina em spray nasal é aprovada no Brasil para o meu quadro e é usada junto com um antidepressivo oral.",
+      "Só pode ser aplicada no serviço de saúde, e devo ficar em observação por pelo menos 2 horas após cada dose.",
+      "O esquema prevê 2 sessões por semana por 4 semanas e, se houver melhora, sessões semanais ou quinzenais por meses.",
+      "Efeitos comuns e passageiros: tontura, sensação de irrealidade, enjoo, sonolência, gosto amargo e aumento da pressão.",
+      "Riscos menos comuns: pico de pressão, sedação intensa, sintomas urinários, uso indevido e dependência.",
+      "Não devo dirigir nem operar máquinas até o dia seguinte a cada sessão.",
+      "Devo evitar gravidez durante o tratamento e por 6 meses após a última dose (prazo da bula brasileira), e não amamentar.",
+      "Se não houver melhora ao fim de 4 semanas, o tratamento será interrompido.",
+      "Fui informado(a) do custo, da cobertura e das alternativas (outros medicamentos, psicoterapia, estimulação magnética, eletroconvulsoterapia).",
+      "Posso interromper o tratamento a qualquer momento."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Dúvidas discutidas",
+     "itens": [
+      {
+       "rotulo": "",
+       "linhas": 3
+      }
+     ]
+    },
+    {
+     "tipo": "assinaturas",
+     "titulo": "Assinaturas",
+     "itens": [
+      "Paciente",
+      "Médico (nome e CRM)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esc-ficha-acompanhamento",
+   "titulo": "Ficha de acompanhamento do tratamento com escetamina",
+   "subtitulo": "Indução e manutenção",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Uma folha por paciente; preencher a cada sessão.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Antidepressivo oral e dose",
+    "Início"
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "titulo": "Sessões",
+     "colunas": [
+      "Nº, semana e data",
+      "Dose (mg)",
+      "PA antes",
+      "PA 40 min",
+      "Dissociação",
+      "Sedação",
+      "Hora da alta",
+      "MADRS ou PHQ-9",
+      "Eventos"
+     ],
+     "pesos": [
+      1.3,
+      0.7,
+      0.8,
+      0.8,
+      0.9,
+      0.8,
+      0.8,
+      1,
+      1.6
+     ],
+     "linhas_vazias": 14,
+     "altura": "normal"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Decisões programadas",
+     "estilo": "caixa",
+     "itens": [
+      "Fim da semana 4: houve resposta? Se não, interromper",
+      "Semana 9: tentar esquema quinzenal",
+      "A cada 3 meses: sintomas urinários, sinais de uso indevido, pressão, necessidade de continuar",
+      "6 meses após a melhora: discutir espaçamento e encerramento"
+     ]
+    }
+   ]
+  }
+ ],
+ "escalas": [
+  {
+   "nome": "MADRS",
+   "escala_id": "madrs",
+   "uso": "Linha de base, semanalmente na indução e a cada sessão na manutenção. Escala dos ensaios de registro."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Alternativa autoaplicada para a rotina de manutenção."
+  },
+  {
+   "nome": "C-SSRS",
+   "escala_id": "cssrs",
+   "uso": "Ideação e comportamento suicida, sobretudo na segunda indicação de bula."
+  },
+  {
+   "nome": "CGI",
+   "escala_id": "cgi",
+   "uso": "Gravidade e melhora global; decisão ao fim da semana 4."
+  }
+ ],
+ "escalas_compartilhado": [
+  "escalas-acompanhamento"
+ ],
+ "ferramentas": [
+  {
+   "id": "escetamina-esquema",
+   "secao": "protocolo"
+  }
+ ],
+ "pontos_chave": [
+  "Única formulação glutamatérgica com indicação psiquiátrica em bula no Brasil: depressão resistente e sintomas depressivos com ideação suicida aguda, sempre com antidepressivo oral.",
+  "Depressão resistente: 56 mg no dia 1, depois 56 ou 84 mg; 2 vezes por semana por 4 semanas, semanal nas semanas 5 a 8, depois semanal ou quinzenal.",
+  "Ideação suicida aguda: 84 mg, 2 vezes por semana, por 4 semanas.",
+  "Aplicação só em serviço de saúde; pressão antes e aos 40 minutos; observação de pelo menos 2 horas; não dirigir até o dia seguinte.",
+  "Contraindicada em aneurismas, hemorragia intracerebral prévia e evento cardiovascular nas últimas 6 semanas.",
+  "A bula brasileira não recomenda o uso a partir dos 65 anos.",
+  "Sem resposta ao fim da indução: interromper. Em quem responde, a manutenção reduz a recaída pela metade.",
+  "Fora do SUS e do rol da ANS; custo muito alto."
+ ],
+ "figuras": [
+  {
+   "id": "esc-inducao-manutencao",
+   "secao": "protocolo",
+   "legenda": "**Esquema de indução e manutenção.** Frequência das sessões por semana de tratamento e doses por situação. Esquema ilustrativo, sem escala.",
+   "fonte": "bula do medicamento de referência (Anvisa)"
+  },
+  {
+   "id": "esc-tecnica-spray",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Técnica de autoaplicação sob supervisão.** Posição da cabeça, sequência de passos e número de dispositivos por dose. Esquema ilustrativo, sem escala.",
+   "fonte": "bula do medicamento de referência (Anvisa)"
+  }
+ ],
+ "referencias": [
+  {
+   "id": "bula",
+   "ref": "Spravato (cloridrato de escetamina), solução spray nasal. Bula do profissional de saúde. Janssen-Cilag Farmacêutica. Bulário eletrônico da Anvisa.",
+   "tipo": "normativa",
+   "ano": 2025
+  },
+  {
+   "id": "canmat2023",
+   "ref": "Lam RW, Kennedy SH, Adams C, et al. CANMAT 2023 update on clinical guidelines for management of major depressive disorder in adults. Can J Psychiatry 2024;69(9):641-687.",
+   "tipo": "diretriz",
+   "ano": 2024
+  },
+  {
+   "id": "mcintyre2021",
+   "ref": "McIntyre RS, Rosenblat JD, Nemeroff CB, et al. Synthesizing the evidence for ketamine and esketamine in treatment-resistant depression: an international expert opinion. Am J Psychiatry 2021;178(5):383-399.",
+   "tipo": "diretriz",
+   "ano": 2021
+  },
+  {
+   "id": "popova2019",
+   "ref": "Popova V, Daly EJ, Trivedi M, et al. Efficacy and safety of flexibly dosed esketamine nasal spray combined with a newly initiated oral antidepressant in treatment-resistant depression (TRANSFORM-2). Am J Psychiatry 2019;176(6):428-438.",
+   "tipo": "ensaio",
+   "ano": 2019
+  },
+  {
+   "id": "fedgchin2019",
+   "ref": "Fedgchin M, Trivedi M, Daly EJ, et al. Efficacy and safety of fixed-dose esketamine nasal spray combined with a new oral antidepressant in treatment-resistant depression (TRANSFORM-1). Int J Neuropsychopharmacol 2019;22(10):616-630.",
+   "tipo": "ensaio",
+   "ano": 2019
+  },
+  {
+   "id": "ochs-ross2020",
+   "ref": "Ochs-Ross R, Daly EJ, Zhang Y, et al. Efficacy and safety of esketamine nasal spray plus an oral antidepressant in elderly patients with treatment-resistant depression (TRANSFORM-3). Am J Geriatr Psychiatry 2020;28(2):121-141.",
+   "tipo": "ensaio",
+   "ano": 2020
+  },
+  {
+   "id": "daly2019",
+   "ref": "Daly EJ, Trivedi MH, Janik A, et al. Efficacy of esketamine nasal spray plus oral antidepressant treatment for relapse prevention in patients with treatment-resistant depression (SUSTAIN-1). JAMA Psychiatry 2019;76(9):893-903.",
+   "tipo": "ensaio",
+   "ano": 2019
+  },
+  {
+   "id": "wajs2020",
+   "ref": "Wajs E, Aluisio L, Holder R, et al. Esketamine nasal spray plus oral antidepressant in patients with treatment-resistant depression: assessment of long-term safety in a phase 3, open-label study (SUSTAIN-2). J Clin Psychiatry 2020;81(3):19m12891.",
+   "tipo": "ensaio",
+   "ano": 2020
+  },
+  {
+   "id": "zaki2023",
+   "ref": "Zaki N, Chen LN, Lane R, et al. Long-term safety and maintenance of response with esketamine nasal spray in participants with treatment-resistant depression: interim results of the SUSTAIN-3 study. Neuropsychopharmacology 2023;48(8):1225-1233.",
+   "tipo": "ensaio",
+   "ano": 2023
+  },
+  {
+   "id": "reif2023",
+   "ref": "Reif A, Bitter I, Buyze J, et al. Esketamine nasal spray versus quetiapine for treatment-resistant depression (ESCAPE-TRD). N Engl J Med 2023;389(14):1298-1309.",
+   "tipo": "ensaio",
+   "ano": 2023
+  },
+  {
+   "id": "fu2020",
+   "ref": "Fu DJ, Ionescu DF, Li X, et al. Esketamine nasal spray for rapid reduction of major depressive disorder symptoms in patients who have active suicidal ideation with intent (ASPIRE I). J Clin Psychiatry 2020;81(3):19m13191.",
+   "tipo": "ensaio",
+   "ano": 2020
+  },
+  {
+   "id": "ionescu2021",
+   "ref": "Ionescu DF, Fu DJ, Qiu X, et al. Esketamine nasal spray for rapid reduction of depressive symptoms in patients with major depressive disorder who have active suicide ideation with intent (ASPIRE II). Int J Neuropsychopharmacol 2021;24(1):22-31.",
+   "tipo": "ensaio",
+   "ano": 2021
+  },
+  {
+   "id": "cremec14",
+   "ref": "Conselho Regional de Medicina do Estado do Ceará. Parecer Cremec nº 14/2021: uso de cetamina e escetamina no tratamento de doenças psiquiátricas. Fortaleza: Cremec; 2021.",
+   "tipo": "normativa",
+   "ano": 2021
+  },
+  {
+   "id": "cfm20",
+   "ref": "Conselho Federal de Medicina. Parecer CFM nº 20/2024: uso da escetamina para o tratamento de transtornos mentais. Brasília: CFM; 2024.",
+   "tipo": "normativa",
+   "ano": 2024
+  }
+ ]
+}

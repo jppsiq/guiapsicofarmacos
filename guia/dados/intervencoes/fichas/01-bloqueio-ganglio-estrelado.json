@@ -1,0 +1,509 @@
+{
+ "id": "bloqueio-ganglio-estrelado",
+ "nome": "Bloqueio do gânglio estrelado",
+ "nome_curto": "Bloqueio do gânglio estrelado",
+ "siglas": [
+  "BGE",
+  "SGB"
+ ],
+ "sinonimos": [
+  "stellate ganglion block",
+  "bloqueio simpático cervical",
+  "bloqueio cervicotorácico"
+ ],
+ "grupo": "psicodelicos",
+ "situacao": "X",
+ "situacao_nota": "Investigacional em psiquiatria. O bloqueio é procedimento anestésico estabelecido para dor e distúrbios vasculares do membro superior; o uso no TEPT é off-label, sem norma do CFM, com evidência de ensaios pequenos e resultados discordantes.",
+ "evidencia_global": "C",
+ "relacionadas": [
+  "mdma",
+  "cetamina"
+ ],
+ "farmacos_ficha": [],
+ "resumo": {
+  "uma_frase": "Injeção de anestésico local junto à cadeia simpática cervical, guiada por ultrassom, que em alguns estudos reduz por semanas os sintomas de hiperativação do TEPT.",
+  "paragrafo": "O gânglio estrelado é a fusão do gânglio cervical inferior com o primeiro torácico e concentra a saída simpática para a cabeça, o pescoço e o membro superior. O bloqueio com anestésico local é feito há décadas em clínicas de dor. Séries de casos em militares descreveram alívio rápido de sintomas do TEPT, e um ensaio multicêntrico com 113 participantes mostrou redução modesta e significativa da CAPS-5 em 8 semanas; um ensaio anterior, menor, havia sido negativo. O procedimento dura minutos, o efeito aparece em horas e a duração é incerta. É um adjuvante em estudo, e não substitui a psicoterapia focada no trauma.",
+  "para_quem": "Em pesquisa: TEPT com predomínio de hiperativação (sobressalto, hipervigilância, insônia, irritabilidade) e resposta insuficiente aos tratamentos de primeira linha.",
+  "como_e_feito": "Paciente em decúbito dorsal, com o pescoço em leve extensão. Sob ultrassom, o anestesiologista introduz agulha fina no nível de C6 e injeta 5 a 10 mL de ropivacaína a 0,5% ou bupivacaína sobre o músculo longo do pescoço, em geral à direita. A síndrome de Horner do mesmo lado confirma o bloqueio."
+ },
+ "comparador": {
+  "sessoes": "1 a 2 bloqueios, com 2 semanas de intervalo",
+  "duracao": "10 a 20 minutos e 30 a 60 de observação",
+  "anestesia": "Anestesia local; sedação leve opcional",
+  "inicio_efeito": "Horas a dias",
+  "resposta": "Redução média da CAPS-5 de 12,6 contra 6,1 pontos com injeção simulada, em 8 semanas",
+  "remissao": "Dados limitados",
+  "durabilidade": "Semanas a poucos meses; repetição frequente em séries",
+  "custo": "Moderado; sem cobertura para essa indicação",
+  "acesso": "Realizado em serviços de dor; uso no TEPT sem oferta estabelecida"
+ },
+ "visao_geral": {
+  "texto": "O TEPT inclui um estado de alarme persistente: o paciente se assusta com ruídos, dorme mal, mantém-se em guarda, reage com raiva. Esse componente tem correlato em hiperatividade noradrenérgica. A proposta do bloqueio é interromper por algumas horas a via simpática cervical e, com isso, reduzir de forma mais duradoura esse estado.\n\nA plausibilidade é limitada, porque o anestésico age por horas e o efeito relatado dura semanas. A evidência é dividida: um ensaio controlado negativo, um positivo com efeito modesto e muitas séries não controladas com resultados entusiasmados. O procedimento atrai pela rapidez e por não envolver falar sobre o trauma, o que é também seu limite: ele não trata memória, evitação nem crenças.",
+  "historia": "O bloqueio é descrito desde os anos 1920 para dor e isquemia do membro superior. O uso em TEPT foi proposto por Eugene Lipov em 2008, a partir de um caso, e difundiu-se em serviços militares. O primeiro ensaio controlado, de 2016, foi negativo; o segundo, de 2020, positivo. Um ensaio multicêntrico maior em veteranos estava em andamento em 2026."
+ },
+ "mecanismo": {
+  "texto": "O gânglio estrelado tem conexões, demonstradas por traçadores em animais, com a amígdala, o hipotálamo e o córtex insular. As hipóteses para o efeito no TEPT são três: redução da noradrenalina cerebral por interrupção da aferência simpática; redução do fator de crescimento neural, que estaria aumentado no estresse crônico e promoveria brotamento de fibras simpáticas; e modulação do fluxo sanguíneo e da atividade da amígdala. Nenhuma está confirmada em humanos.\n\nO efeito periférico é bem conhecido: vasodilatação e aumento de temperatura na face e no braço, ptose, miose e hiperemia conjuntival do lado bloqueado.",
+  "pontos": [
+   "Bloqueio temporário da cadeia simpática cervicotorácica",
+   "Conexões indiretas com amígdala e hipotálamo",
+   "Hipótese de redução de noradrenalina e de fator de crescimento neural",
+   "Síndrome de Horner como marcador de bloqueio eficaz",
+   "Mecanismo do efeito prolongado não esclarecido"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "TEPT",
+   "populacao": "Adultos com TEPT, em especial militares, com sintomas de hiperativação",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Ensaio multicêntrico (n = 113) com dois bloqueios à direita, com 2 semanas de intervalo: redução ajustada da CAPS-5 de 12,6 pontos contra 6,1 com injeção simulada em 8 semanas. A diferença, de 6,5 pontos, é inferior ao limiar de 10 pontos considerado clinicamente relevante. Ensaio anterior (n = 42) não mostrou diferença. Diretrizes de TEPT consideram a evidência insuficiente para recomendar a favor ou contra.",
+   "fontes": [
+    "raeolmsted2020",
+    "hanling2016",
+    "vadod2023"
+   ]
+  },
+  {
+   "condicao": "Sintomas vasomotores",
+   "populacao": "Fogachos na pós-menopausa, inclusive em sobreviventes de câncer de mama",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Ensaios pequenos mostram redução de fogachos moderados a graves. Citado aqui por ser o outro uso não álgico estudado.",
+   "fontes": [
+    "walega2014"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Os anestésicos locais usados (ropivacaína, bupivacaína, lidocaína) são registrados para bloqueios regionais. Não há indicação psiquiátrica em bula.",
+  "cfm": "Sem norma sobre o uso em TEPT. É ato médico, realizado por anestesiologista ou médico com formação em dor intervencionista, sob as condições da Resolução CFM 2.174/2017. Para TEPT, constitui uso off-label de um procedimento estabelecido, sob responsabilidade de quem indica e de quem executa.",
+  "servico_equipe": "Sala de procedimentos com ultrassom, monitorização, acesso venoso, oxigênio, material de via aérea e emulsão lipídica a 20% para intoxicação por anestésico local.",
+  "sus": "O bloqueio existe em serviços de dor; não há indicação psiquiátrica.",
+  "privado": "Realizado em clínicas de dor. Para TEPT, sem cobertura e sem oferta estruturada; é necessária a articulação entre psiquiatra e anestesiologista.",
+  "consentimento": "Termo específico, com a informação de que o uso no TEPT é experimental, de que o efeito pode não ocorrer ou durar pouco e de que o procedimento tem riscos raros e graves.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia_texto": "Dois ensaios randomizados com resultados opostos e mais de vinte séries de casos e estudos abertos. O ensaio positivo teve bom controle (injeção de soro em tecido subcutâneo profundo) e avaliadores cegos, mas incluiu militares na ativa com sintomas moderados, muitos sem diagnóstico pleno, e seguimento de 8 semanas. O cegamento é ameaçado pela síndrome de Horner, que o paciente percebe. As séries relatam melhora em 70% a 80%, número típico de estudos sem controle. Estudos recentes exploram bloqueio em dois níveis (C6 e C4), bloqueio bilateral em dias diferentes e associação com psicoterapia de exposição.",
+ "evidencia": [
+  {
+   "desfecho": "CAPS-5 em 8 semanas",
+   "comparador": "Dois bloqueios contra injeção simulada (n = 113)",
+   "resultado": "Redução de 12,6 contra 6,1 pontos; diferença de 6,5",
+   "nnt": "·",
+   "durabilidade": "8 semanas",
+   "fontes": [
+    "raeolmsted2020"
+   ]
+  },
+  {
+   "desfecho": "CAPS em 1 mês",
+   "comparador": "Um bloqueio contra injeção simulada (n = 42)",
+   "resultado": "Sem diferença entre os grupos",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "hanling2016"
+   ]
+  },
+  {
+   "desfecho": "Recomendação",
+   "comparador": "Diretriz de TEPT",
+   "resultado": "Evidência insuficiente para recomendar a favor ou contra",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "vadod2023"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "São as contraindicações do bloqueio regional cervical.",
+  "absolutas": [
+   {
+    "item": "Recusa do paciente, infecção no local, alergia ao anestésico local",
+    "conduta": "Não realizar."
+   },
+   {
+    "item": "Anticoagulação plena ou coagulopatia",
+    "conduta": "Não realizar: risco de hematoma cervical com compressão de via aérea. Seguir diretrizes de anestesia regional para suspensão."
+   },
+   {
+    "item": "Paralisia do nervo frênico ou do laríngeo recorrente do lado oposto, pneumotórax ou pneumectomia contralateral",
+    "conduta": "Não realizar: o bloqueio pode paralisar temporariamente o lado restante."
+   },
+   {
+    "item": "Bloqueio bilateral no mesmo dia",
+    "conduta": "Não realizar."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Bloqueio cardíaco, bradicardia, infarto recente",
+    "conduta": "O bloqueio das fibras cardioaceleradoras pode agravar bradicardia."
+   },
+   {
+    "item": "Doença pulmonar grave",
+    "conduta": "Risco se houver bloqueio do frênico."
+   },
+   {
+    "item": "Glaucoma",
+    "conduta": "Avaliação individual."
+   },
+   {
+    "item": "Cirurgia ou radioterapia cervical prévia",
+    "conduta": "Anatomia alterada; ultrassom indispensável."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "texto": "A indicação é psiquiátrica; a avaliação do risco do procedimento é do anestesiologista.",
+  "anamnese": [
+   "Diagnóstico de TEPT confirmado e tratamentos já feitos",
+   "Anticoagulantes e antiagregantes",
+   "Doença cardíaca, pulmonar e cirurgia cervical",
+   "Alergia a anestésicos locais"
+  ],
+  "exames": [
+   "ECG se houver doença cardíaca ou idade acima de 50 anos",
+   "Coagulograma se houver suspeita de coagulopatia"
+  ],
+  "avaliacao": [
+   "Jejum conforme o serviço se houver sedação",
+   "Acompanhante para a volta",
+   "Explicar a síndrome de Horner temporária, para que não assuste"
+  ],
+  "escalas_basais": [
+   "PCL-5 ou CAPS-5",
+   "PHQ-9",
+   "ISI"
+  ],
+  "ajuste_farmacos": "Manter os psicofármacos. Anticoagulantes e antiagregantes são manejados conforme as diretrizes de anestesia regional.",
+  "ref_compartilhado": [
+   "avaliacao-clinica-geral"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Ultrassom com transdutor linear, agulha de 22 a 25 G, anestésico local, monitor e material de emergência.",
+  "passos": [
+   {
+    "titulo": "Posição e identificação",
+    "texto": "Decúbito dorsal, cabeça em leve extensão e rotação para o lado oposto. No nível de C6, o ultrassom identifica o tubérculo anterior (de Chassaignac), o músculo longo do pescoço, a carótida, a jugular, a tireoide, o esôfago e a artéria vertebral.",
+    "figura": "bge-anatomia"
+   },
+   {
+    "titulo": "Punção",
+    "texto": "Agulha em plano, de lateral para medial, até a fáscia pré-vertebral sobre o músculo longo do pescoço, com visão contínua da ponta. Aspiração negativa para sangue e liquor."
+   },
+   {
+    "titulo": "Injeção",
+    "texto": "Dose-teste de 0,5 a 1 mL e, em seguida, injeção fracionada de 5 a 10 mL de ropivacaína a 0,5% ou bupivacaína a 0,25% a 0,5%. O anestésico se espalha no sentido caudal até o gânglio, que fica à frente do colo da primeira costela."
+   },
+   {
+    "titulo": "Confirmação",
+    "texto": "Em 5 a 10 minutos surgem, do lado bloqueado, queda da pálpebra, pupila menor, olho vermelho, nariz entupido, ausência de suor na face e calor na mão. São sinais esperados, que desaparecem em 4 a 8 horas."
+   },
+   {
+    "titulo": "Observação",
+    "texto": "Monitorização por 30 a 60 minutos. Líquidos e alimentos só depois de testar a deglutição com água, pela possibilidade de rouquidão e engasgo temporários."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Lado",
+    "valor": "Direito",
+    "nota": "Escolha dos estudos; esquerdo em não respondedores em algumas séries"
+   },
+   {
+    "nome": "Nível",
+    "valor": "C6 (ou C6 e C4 em protocolos de dois níveis)",
+    "nota": "·"
+   },
+   {
+    "nome": "Anestésico",
+    "valor": "Ropivacaína 0,5%, 7 a 10 mL",
+    "nota": "Bupivacaína como alternativa"
+   },
+   {
+    "nome": "Número de bloqueios",
+    "valor": "2, com 2 semanas de intervalo",
+    "nota": "Protocolo do ensaio positivo"
+   },
+   {
+    "nome": "Guia",
+    "valor": "Ultrassom",
+    "nota": "Reduz punção vascular e esofágica"
+   }
+  ],
+  "individualizacao": "Sem critério validado para prever resposta. Séries sugerem maior benefício quando predominam hiperativação e insônia."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Bloqueio inicial",
+    "sessoes": "1",
+    "frequencia": "·",
+    "objetivo": "Avaliar resposta em 1 a 2 semanas."
+   },
+   {
+    "nome": "Segundo bloqueio",
+    "sessoes": "1",
+    "frequencia": "2 semanas depois",
+    "objetivo": "Consolidar, conforme o ensaio positivo."
+   },
+   {
+    "nome": "Psicoterapia",
+    "sessoes": "Curso habitual",
+    "frequencia": "Semanal",
+    "objetivo": "Aproveitar a redução da hiperativação para iniciar ou retomar terapia focada no trauma."
+   }
+  ],
+  "criterios_resposta": "Redução de 10 pontos ou mais na CAPS-5 ou na PCL-5.",
+  "quando_trocar": "Sem resposta após dois bloqueios, não repetir. A conduta volta aos tratamentos de primeira linha."
+ },
+ "anestesia_monitorizacao": {
+  "texto": "Procedimento sob anestesia local, com monitorização básica e preparo para complicações raras.",
+  "farmacos": [
+   {
+    "nome": "Ropivacaína 0,5%",
+    "dose": "7 a 10 mL",
+    "nota": "Dose bem abaixo do limite tóxico se extravascular"
+   },
+   {
+    "nome": "Emulsão lipídica a 20%",
+    "dose": "Disponível na sala",
+    "nota": "Tratamento da intoxicação sistêmica por anestésico local"
+   }
+  ],
+  "monitorar": [
+   "ECG, pressão e oximetria durante e por 30 a 60 minutos",
+   "Fala e nível de consciência durante a injeção",
+   "Respiração, voz e deglutição após"
+  ],
+  "criterios_alta": [
+   "Sinais vitais estáveis",
+   "Sem dispneia",
+   "Deglutição testada",
+   "Acompanhante; não dirigir no dia"
+  ]
+ },
+ "efeitos_adversos_texto": "Os efeitos esperados são os do próprio bloqueio simpático e de estruturas vizinhas, todos temporários. As complicações graves são raras (ordem de 1 a 2 por mil) e explicam a exigência de estrutura.",
+ "efeitos_adversos": [
+  {
+   "nome": "Síndrome de Horner",
+   "frequencia": "Esperada",
+   "descricao": "Pálpebra caída, pupila pequena, olho vermelho e lacrimejante, nariz entupido e face quente e seca do lado bloqueado, por 4 a 8 horas. O paciente pode estranhar a visão e a aparência no espelho.",
+   "mecanismo": "Bloqueio das fibras simpáticas para o olho e a face.",
+   "manejo": "Explicar antes; resolve sozinha."
+  },
+  {
+   "nome": "Rouquidão e dificuldade para engolir",
+   "frequencia": "10% a 30%",
+   "descricao": "Voz fraca ou soprosa, sensação de nó na garganta, engasgo com líquidos nas primeiras horas.",
+   "mecanismo": "Difusão do anestésico para o nervo laríngeo recorrente.",
+   "manejo": "Testar deglutição com água antes de comer; resolve em horas."
+  },
+  {
+   "nome": "Falta de ar leve",
+   "frequencia": "Ocasional",
+   "descricao": "Sensação de respiração curta, sem queda de oximetria, em quem tem pulmões normais.",
+   "mecanismo": "Paralisia temporária do nervo frênico e do hemidiafragma do mesmo lado.",
+   "manejo": "Posição sentada, observação; por isso não se faz bloqueio bilateral."
+  },
+  {
+   "nome": "Dor e hematoma no local",
+   "frequencia": "Comuns e leves",
+   "descricao": "Dor à palpação no pescoço por 1 a 2 dias.",
+   "mecanismo": "Trauma da punção.",
+   "manejo": "Analgésico comum."
+  },
+  {
+   "nome": "Injeção intravascular e crise convulsiva",
+   "frequencia": "Rara",
+   "gravidade": "grave",
+   "descricao": "Segundos após a injeção: gosto metálico, zumbido, formigamento ao redor da boca e crise convulsiva. Volumes muito pequenos na artéria vertebral bastam.",
+   "mecanismo": "Anestésico local levado diretamente ao encéfalo.",
+   "prevencao": "Ultrassom, aspiração, dose-teste e injeção fracionada.",
+   "manejo": "Interromper, oxigênio, benzodiazepínico, suporte; emulsão lipídica se houver toxicidade sistêmica."
+  },
+  {
+   "nome": "Bloqueio neuroaxial alto, pneumotórax, hematoma cervical",
+   "frequencia": "Muito raros",
+   "gravidade": "grave",
+   "descricao": "Injeção no espaço subaracnóideo ou peridural (fraqueza, apneia, hipotensão), punção da pleura ou sangramento com compressão da via aérea.",
+   "mecanismo": "Proximidade de estruturas no pescoço.",
+   "prevencao": "Técnica guiada, exclusão de anticoagulados.",
+   "manejo": "Suporte ventilatório e hemodinâmico; drenagem cirúrgica do hematoma."
+  }
+ ],
+ "interacoes_texto": "Poucas interações com psicofármacos. A interação relevante é com anticoagulantes.",
+ "interacoes": [
+  {
+   "alvo": [
+    "x-varfarina",
+    "x-aas"
+   ],
+   "rotulo": "Anticoagulantes e antiagregantes",
+   "acao": "suspender",
+   "gravidade": "grave",
+   "texto": "Risco de hematoma cervical.",
+   "conduta": "Suspensão conforme diretrizes de anestesia regional, em acordo com o médico que os prescreve."
+  },
+  {
+   "alvo": [
+    "sub:ISRS",
+    "sub:IRSN"
+   ],
+   "rotulo": "ISRS e IRSN",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Sem interação com o bloqueio. Alteram a função plaquetária de forma discreta, sem contraindicar o procedimento isoladamente.",
+   "conduta": "Manter."
+  },
+  {
+   "alvo": [
+    "propranolol",
+    "clonidina",
+    "prazosina"
+   ],
+   "rotulo": "Betabloqueadores, clonidina e prazosina",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "Soma possível de bradicardia e hipotensão.",
+   "conduta": "Monitorar pressão e frequência após o bloqueio."
+  },
+  {
+   "alvo": [
+    "sub:Benzodiazepínico"
+   ],
+   "rotulo": "Benzodiazepínicos",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Elevam o limiar convulsivo e podem mascarar sinais iniciais de toxicidade por anestésico local.",
+   "conduta": "Manter; atenção aos sinais durante a injeção."
+  }
+ ],
+ "manutencao": {
+  "texto": "A duração do efeito é mal definida. Séries descrevem benefício de 1 a 3 meses e bloqueios repetidos conforme o retorno dos sintomas. Não há estudo controlado de repetição.",
+  "esquemas": [
+   "Repetição conforme recorrência, em séries não controladas"
+  ],
+  "farmacoterapia": "Manter o tratamento do TEPT; o bloqueio é adjuvante."
+ },
+ "populacoes": [
+  {
+   "grupo": "Militares e profissionais de segurança",
+   "nivel": "aceitavel",
+   "texto": "População em que quase toda a evidência foi produzida."
+  },
+  {
+   "grupo": "Civis",
+   "nivel": "cautela",
+   "texto": "Poucos dados; a generalização é incerta."
+  },
+  {
+   "grupo": "Gestantes",
+   "nivel": "evitar",
+   "texto": "Sem estudos em TEPT."
+  },
+  {
+   "grupo": "Anticoagulados",
+   "nivel": "contraindicado",
+   "texto": "Enquanto durar a anticoagulação."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que é uma injeção de anestésico no pescoço, feita por anestesiologista com ultrassom, usada há décadas para dor.",
+   "Informar que no TEPT os estudos são poucos e discordantes, e que o efeito, quando ocorre, atinge mais o estado de alerta do que as memórias.",
+   "Descrever a síndrome de Horner temporária.",
+   "Reforçar que o tratamento principal continua sendo a psicoterapia focada no trauma."
+  ],
+  "mitos": [
+   {
+    "mito": "Reinicia o sistema nervoso e cura o TEPT",
+    "fato": "Em um dos dois estudos controlados houve melhora modesta; no outro, nenhuma."
+   },
+   {
+    "mito": "É um procedimento sem risco",
+    "fato": "As complicações graves são raras, mas existem, e exigem estrutura de emergência."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Quanto tempo dura?",
+    "r": "Não se sabe ao certo. Nos relatos, de semanas a poucos meses."
+   }
+  ]
+ },
+ "materiais": [],
+ "escalas": [
+  {
+   "nome": "ISI",
+   "escala_id": "isi",
+   "uso": "Insônia, um dos sintomas que mais respondem nas séries."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Sintomas depressivos associados."
+  }
+ ],
+ "pontos_chave": [
+  "Bloqueio simpático cervical com anestésico local, guiado por ultrassom, no nível de C6, em geral à direita.",
+  "No TEPT: um ensaio positivo com diferença de 6,5 pontos na CAPS-5 e um negativo; evidência insuficiente segundo diretrizes.",
+  "Efeito, quando ocorre, sobre hiperativação; não substitui psicoterapia focada no trauma.",
+  "Síndrome de Horner temporária é esperada; rouquidão e engasgo são comuns nas primeiras horas.",
+  "Complicações graves raras: injeção intravascular com crise convulsiva, pneumotórax, hematoma.",
+  "Contraindicado em anticoagulados e bilateral no mesmo dia; uso psiquiátrico off-label e investigacional."
+ ],
+ "figuras": [
+  {
+   "id": "bge-anatomia",
+   "secao": "tecnica",
+   "legenda": "**Anatomia do bloqueio do gânglio estrelado.** A agulha é posicionada no nível de C6 e o anestésico se espalha em direção caudal até o gânglio. Vista anterior esquemática do pescoço, sem escala."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "raeolmsted2020",
+   "ref": "Rae Olmsted KL, Bartoszek M, Mulvaney S, et al. Effect of stellate ganglion block treatment on posttraumatic stress disorder symptoms: a randomized clinical trial. JAMA Psychiatry 2020;77(2):130-138.",
+   "tipo": "ensaio",
+   "ano": 2020
+  },
+  {
+   "id": "hanling2016",
+   "ref": "Hanling SR, Hickey A, Lesnik I, et al. Stellate ganglion block for the treatment of posttraumatic stress disorder: a randomized, double-blind, controlled trial. Reg Anesth Pain Med 2016;41(4):494-500.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "vadod2023",
+   "ref": "Department of Veterans Affairs, Department of Defense. VA/DoD clinical practice guideline for management of posttraumatic stress disorder and acute stress disorder. 2023.",
+   "tipo": "diretriz",
+   "ano": 2023
+  },
+  {
+   "id": "lipov2008",
+   "ref": "Lipov EG, Joshi JR, Lipov S, Sanders SE, Siroko MK. Cervical sympathetic blockade in a patient with post-traumatic stress disorder: a case report. Ann Clin Psychiatry 2008;20(4):227-228.",
+   "tipo": "artigo",
+   "ano": 2008
+  },
+  {
+   "id": "walega2014",
+   "ref": "Walega DR, Rubin LH, Banuvar S, Shulman LP, Maki PM. Effects of stellate ganglion block on vasomotor symptoms: findings from a randomized controlled clinical trial in postmenopausal women. Menopause 2014;21(8):807-814.",
+   "tipo": "ensaio",
+   "ano": 2014
+  },
+  {
+   "id": "cfm2174",
+   "ref": "Conselho Federal de Medicina. Resolução CFM 2.174/2017: dispõe sobre a prática do ato anestésico.",
+   "tipo": "normativa",
+   "ano": 2017
+  }
+ ]
+}

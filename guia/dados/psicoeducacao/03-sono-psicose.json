@@ -5,19 +5,116 @@
    "titulo": "Higiene do sono",
    "subtitulo": "Hábitos que ajudam o sono a voltar ao ritmo",
    "publico": "Paciente",
-   "figura": "rotina-dia",
-   "figura_legenda": "Horários regulares ao longo do dia ajudam o relógio do corpo.",
-   "figura_posicao": "fim",
    "blocos": [
-    {"tipo": "texto", "titulo": "Para que serve", "texto": "Insônia é a dificuldade de pegar no sono, de manter o sono ou acordar cedo demais, com cansaço, irritação ou falta de concentração no dia seguinte.\n\nOs hábitos abaixo preparam o terreno para o sono. Sozinhos, eles costumam ajudar pouco na insônia que já dura meses. Por isso funcionam melhor junto com as outras técnicas da **terapia cognitivo-comportamental para insônia (TCC-I)**: o controle de estímulos e a restrição do sono."},
-    {"tipo": "fazer", "titulo": "No dia a dia", "sim": ["Acorde **sempre no mesmo horário**, inclusive no fim de semana.", "Tome luz do dia pela manhã, de preferência ao ar livre, por 20 a 30 minutos.", "Faça atividade física regular, de preferência até o fim da tarde.", "Faça refeições em horários regulares; à noite, prefira algo leve.", "Reserve um tempo no começo da noite para anotar preocupações e tarefas do dia seguinte.", "Nas últimas 1 a 2 horas antes de deitar, desacelere: luz baixa, banho morno, leitura leve, música calma.", "Deixe o quarto escuro, silencioso, fresco e com cama confortável."], "nao": ["Café, chá preto, mate, refrigerante de cola, energético e chocolate depois do almoço.", "Bebida alcoólica para dormir: dá sono no início, mas deixa o sono leve e picado na segunda metade da noite.", "Cigarro perto da hora de dormir e ao acordar de madrugada.", "Cochilos longos ou no fim da tarde (se precisar, no máximo 20 a 30 minutos, antes das 15 horas).", "Celular, computador e televisão na cama.", "Olhar o relógio durante a noite.", "Exercício intenso nas 2 a 3 horas antes de deitar."]},
-    {"tipo": "mitos", "titulo": "Mitos e fatos", "itens": [
-     {"mito": "Preciso dormir 8 horas todas as noites.", "fato": "A necessidade varia de pessoa para pessoa e muda com a idade. O mais importante é como você se sente durante o dia."},
-     {"mito": "Se dormi mal, devo ficar mais tempo na cama para compensar.", "fato": "Ficar mais tempo na cama deixa o sono mais leve e picado. Levante no horário de sempre."},
-     {"mito": "Uma noite ruim vai estragar minha semana.", "fato": "O corpo recupera: depois de uma noite ruim, o sono seguinte costuma ser mais profundo."}
-    ]},
-    {"tipo": "checklist", "titulo": "Meu compromisso para as próximas 2 semanas", "itens": ["Horário fixo para acordar: ____:____", "Último café do dia até: ____:____", "Sem telas na cama", "Luz do dia pela manhã", "Tempo para as preocupações no começo da noite"]},
-    {"tipo": "destaque", "titulo": "Lembre", "texto": "Não se cobre para dormir: o sono vem quando o corpo está pronto. Seu papel é criar as condições e manter a regularidade."}
+    {
+     "tipo": "texto",
+     "titulo": "Para que serve",
+     "texto": "Insônia é a dificuldade de pegar no sono, de manter o sono ou acordar cedo demais, com cansaço, irritação ou falta de concentração no dia seguinte.\n\nOs hábitos abaixo preparam o terreno para o sono. Sozinhos, eles costumam ajudar pouco na insônia que já dura meses. Por isso funcionam melhor junto com as outras técnicas da **terapia cognitivo-comportamental para insônia (TCC-I)**: o controle de estímulos e a restrição do sono."
+    },
+    {
+     "tipo": "figura",
+     "figura": "relogio-biologico",
+     "titulo": "O relógio do corpo",
+     "legenda": "Luz pela manhã e escuro à noite acertam o relógio. Horários fixos ajudam o sono a chegar na hora certa."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "O que ajuda",
+     "itens": [
+      {
+       "icone": "relogio",
+       "t": "Acordar sempre na mesma hora",
+       "d": "Inclusive no fim de semana."
+      },
+      {
+       "icone": "sol",
+       "t": "Luz do dia pela manhã",
+       "d": "20 a 30 minutos, de preferência ao ar livre."
+      },
+      {
+       "icone": "exercicio",
+       "t": "Atividade física regular",
+       "d": "De preferência até o fim da tarde."
+      },
+      {
+       "icone": "prato",
+       "t": "Refeições em horários certos",
+       "d": "À noite, prefira algo leve."
+      },
+      {
+       "icone": "lista",
+       "t": "Hora das preocupações",
+       "d": "No começo da noite, anote problemas e tarefas do dia seguinte."
+      },
+      {
+       "icone": "banho",
+       "t": "Desacelerar antes de deitar",
+       "d": "Luz baixa, banho morno, leitura leve, música calma."
+      },
+      {
+       "icone": "lua",
+       "t": "Quarto escuro e fresco",
+       "d": "Silencioso e com cama confortável."
+      }
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "O que atrapalha",
+     "itens": [
+      {
+       "icone": "cafe",
+       "t": "Café depois do almoço",
+       "d": "Também chá preto, mate, refrigerante de cola, energético e chocolate."
+      },
+      {
+       "icone": "alcool",
+       "t": "Álcool para dormir",
+       "d": "Dá sono no início, mas deixa o sono leve e picado na madrugada."
+      },
+      {
+       "icone": "cigarro",
+       "t": "Cigarro à noite",
+       "d": "Perto da hora de dormir e ao acordar de madrugada."
+      },
+      {
+       "icone": "cama",
+       "t": "Cochilos longos ou tardios",
+       "d": "Se precisar, no máximo 20 a 30 minutos, antes das 15 horas."
+      },
+      {
+       "icone": "celular",
+       "t": "Telas na cama",
+       "d": "Celular, computador e televisão."
+      },
+      {
+       "icone": "relogio",
+       "t": "Olhar o relógio à noite",
+       "d": "Aumenta a ansiedade. Vire o relógio para a parede."
+      },
+      {
+       "icone": "exercicio",
+       "t": "Exercício intenso tarde da noite",
+       "d": "Evite nas 2 a 3 horas antes de deitar."
+      }
+     ]
+    },
+    {
+     "tipo": "checklist",
+     "titulo": "Meu compromisso para as próximas 2 semanas",
+     "itens": [
+      "Horário fixo para acordar: ____:____",
+      "Último café do dia até: ____:____",
+      "Sem telas na cama",
+      "Luz do dia pela manhã",
+      "Tempo para as preocupações no começo da noite"
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Lembre",
+     "texto": "Não se cobre para dormir: o sono vem quando o corpo está pronto. Seu papel é criar as condições e manter a regularidade."
+    }
    ],
    "fonte": "AASM 2021 (tratamentos comportamentais da insônia); Diretriz europeia de insônia (Riemann et al., 2023)"
   },
@@ -29,23 +126,103 @@
    "figura": "janela-sono",
    "figura_legenda": "A janela de sono começa do tamanho do sono real e cresce à medida que o sono fica mais firme.",
    "blocos": [
-    {"tipo": "texto", "titulo": "Como funciona", "texto": "Quem tem insônia costuma passar muito tempo na cama tentando dormir. O resultado é um sono leve, picado, e a cama vira lugar de frustração.\n\nA restrição do sono combina o tempo que você passa na cama com o tempo que você **realmente dorme**. Isso aumenta a pressão de sono, e o sono fica mais profundo e contínuo. Depois, a janela vai sendo aumentada aos poucos. É uma das técnicas mais eficazes da TCC-I, e o efeito costuma durar depois que o tratamento termina. Faça sempre **com acompanhamento da equipe**."},
-    {"tipo": "passos", "titulo": "Passo a passo", "itens": [
-     "Preencha o **diário do sono** por 1 a 2 semanas, sem mudar nada.",
-     "Calcule a **média de horas realmente dormidas** por noite (some as horas dormidas de cada noite e divida pelo número de noites).",
-     "Essa média é a sua **janela de sono**. Se der menos de 5 horas, use **5 horas** (a janela nunca fica abaixo disso).",
-     "Escolha um **horário fixo para levantar**, que você consiga cumprir todos os dias, inclusive no fim de semana.",
-     "Horário de deitar = horário de levantar menos a janela. Antes desse horário, fique fora da cama, mesmo com sono.",
-     "Só deite no horário combinado **se estiver com sono**. Se não conseguir dormir em uns 15 a 20 minutos, levante e volte quando o sono vier (veja a ficha de controle de estímulos).",
-     "Nada de cochilos durante o dia enquanto durar o ajuste.",
-     "Continue preenchendo o diário e reveja a janela **uma vez por semana** com a regra abaixo."
-    ]},
-    {"tipo": "texto", "titulo": "Como calcular a eficiência do sono", "texto": "Eficiência do sono = (tempo dormindo ÷ tempo na cama) × 100.\n\nExemplo: você ficou 7 horas na cama (420 minutos) e dormiu 5 horas e meia (330 minutos). A eficiência é 330 ÷ 420 × 100 = 79%.\n\nNo exemplo, a janela inicial seria de 5 horas e meia. Se você quer levantar às 6h30, deita à 1h."},
-    {"tipo": "tabela", "titulo": "Regra de ajuste semanal", "texto": "Use a média de eficiência da última semana.", "colunas": ["Eficiência média da semana", "O que fazer com a janela"], "linhas": [["85% ou mais", "Aumente **15 minutos** (deite 15 minutos mais cedo)"], ["80% a 84%", "Mantenha a janela"], ["Abaixo de 80%", "Diminua 15 minutos, sem nunca ficar abaixo de 5 horas"]]},
-    {"tipo": "fazer", "titulo": "Cuidados importantes", "sim": ["Espere mais sono durante o dia nas primeiras 1 a 2 semanas: é sinal de que a técnica está agindo.", "**Não dirija nem opere máquinas** se estiver sonolento. Planeje outra forma de transporte nesses dias.", "Avise a equipe antes de começar se tiver transtorno bipolar, epilepsia, apneia do sono, risco de queda ou trabalho em que a sonolência seja perigosa.", "Mantenha o horário de levantar mesmo depois de uma noite ruim."], "nao": ["Mudar os remédios para dormir por conta própria durante a técnica.", "Compensar com cochilos ou ficar na cama além da janela.", "Desistir na primeira semana: a melhora costuma aparecer entre a 2ª e a 4ª semana."]},
-    {"tipo": "anotar", "titulo": "Minha janela", "texto": "Média de sono do diário: ____ h ____ min. Janela: ____ h ____ min. Levantar às ____:____. Deitar a partir de ____:____.", "linhas_vazias": 3}
+    {
+     "tipo": "texto",
+     "titulo": "Como funciona",
+     "texto": "Quem tem insônia costuma passar muito tempo na cama tentando dormir. O resultado é um sono leve, picado, e a cama vira lugar de frustração.\n\nA restrição do sono combina o tempo que você passa na cama com o tempo que você **realmente dorme**. Isso aumenta a pressão de sono, e o sono fica mais profundo e contínuo. Depois, a janela vai sendo aumentada aos poucos. É uma das técnicas mais eficazes da TCC-I, e o efeito costuma durar depois que o tratamento termina. Faça sempre **com acompanhamento da equipe**."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pressao-sono",
+     "titulo": "A pressão de sono",
+     "legenda": "Quanto mais tempo acordado, maior a vontade de dormir à noite. Ficar muito tempo na cama ou cochilar gasta essa pressão."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Passo a passo",
+     "itens": [
+      "Preencha o **diário do sono** por 1 a 2 semanas, sem mudar nada.",
+      "Calcule a **média de horas realmente dormidas** por noite (some as horas dormidas de cada noite e divida pelo número de noites).",
+      "Essa média é a sua **janela de sono**. Se der menos de 5 horas, use **5 horas** (a janela nunca fica abaixo disso).",
+      "Escolha um **horário fixo para levantar**, que você consiga cumprir todos os dias, inclusive no fim de semana.",
+      "Horário de deitar = horário de levantar menos a janela. Antes desse horário, fique fora da cama, mesmo com sono.",
+      "Só deite no horário combinado **se estiver com sono**. Se não conseguir dormir em uns 15 a 20 minutos, levante e volte quando o sono vier (veja a ficha de controle de estímulos).",
+      "Nada de cochilos durante o dia enquanto durar o ajuste.",
+      "Continue preenchendo o diário e reveja a janela **uma vez por semana** com a regra abaixo."
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Como calcular a eficiência do sono",
+     "texto": "Eficiência do sono = (tempo dormindo ÷ tempo na cama) × 100.\n\nExemplo: você ficou 7 horas na cama (420 minutos) e dormiu 5 horas e meia (330 minutos). A eficiência é 330 ÷ 420 × 100 = 79%.\n\nNo exemplo, a janela inicial seria de 5 horas e meia. Se você quer levantar às 6h30, deita à 1h."
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Regra de ajuste semanal",
+     "texto": "Use a média de eficiência da última semana.",
+     "itens": [
+      {
+       "nivel": "< 80%",
+       "texto": "**Diminua 15 minutos** na janela (deite mais tarde), sem nunca ficar abaixo de 5 horas."
+      },
+      {
+       "nivel": "80 a 84%",
+       "texto": "**Mantenha** a janela como está."
+      },
+      {
+       "nivel": "85% +",
+       "texto": "**Aumente 15 minutos** (deite 15 minutos mais cedo)."
+      }
+     ],
+     "sentido": "neutro"
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "O que esperar",
+     "itens": [
+      {
+       "quando": "Semanas 1 e 2",
+       "o_que": "Mais sono durante o dia. É sinal de que a técnica está agindo."
+      },
+      {
+       "quando": "Semanas 2 a 4",
+       "o_que": "O sono começa a vir mais rápido e fica menos picado."
+      },
+      {
+       "quando": "Semanas seguintes",
+       "o_que": "A janela cresce 15 minutos por semana enquanto a eficiência ficar boa."
+      },
+      {
+       "quando": "Depois",
+       "o_que": "Você encontra o tempo de sono ideal e mantém o horário fixo de levantar."
+      }
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Cuidados importantes",
+     "sim": [
+      "**Não dirija nem opere máquinas** se estiver sonolento. Planeje outra forma de transporte nesses dias.",
+      "Avise a equipe antes de começar se tiver transtorno bipolar, epilepsia, apneia do sono, risco de queda ou trabalho em que a sonolência seja perigosa.",
+      "Mantenha o horário de levantar mesmo depois de uma noite ruim."
+     ],
+     "nao": [
+      "Mudar os remédios para dormir por conta própria durante a técnica.",
+      "Compensar com cochilos ou ficar na cama além da janela.",
+      "Desistir na primeira semana: a melhora costuma aparecer entre a 2ª e a 4ª semana."
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Minha janela",
+     "texto": "Média de sono do diário: ____ h ____ min. Janela: ____ h ____ min. Levantar às ____:____. Deitar a partir de ____:____.",
+     "linhas_vazias": 3
+    }
    ],
-   "ajuda": ["Se ficar com sono ao volante ou cochilar em situação de risco, pare a técnica e fale com a equipe.", "Se tiver transtorno bipolar e notar pouca necessidade de sono, aceleração ou euforia, procure a equipe logo."],
+   "ajuda": [
+    "Se ficar com sono ao volante ou cochilar em situação de risco, pare a técnica e fale com a equipe.",
+    "Se tiver transtorno bipolar e notar pouca necessidade de sono, aceleração ou euforia, procure a equipe logo."
+   ],
    "fonte": "AASM 2021 (tratamentos comportamentais da insônia); Diretriz europeia de insônia (Riemann et al., 2023); protocolo de Spielman"
   },
   {
@@ -54,20 +231,88 @@
    "subtitulo": "Ensinar o corpo que a cama é lugar de dormir",
    "publico": "Paciente",
    "blocos": [
-    {"tipo": "texto", "titulo": "Por que funciona", "texto": "Depois de muitas noites rolando na cama, preocupado ou olhando o celular, o cérebro passa a ligar a cama com **ficar acordado**. Muita gente percebe que cochila no sofá, mas desperta ao deitar.\n\nO controle de estímulos refaz essa ligação: a cama volta a ser o sinal de dormir. É uma técnica da TCC-I com boa eficácia e costuma ser usada junto com a restrição do sono."},
-    {"tipo": "passos", "titulo": "As regras", "itens": [
-     "Vá para a cama **só quando estiver com sono** (olhos pesando, cabeça caindo), e não só cansado.",
-     "Use a cama apenas para dormir e para a vida sexual. Nada de celular, televisão, comer, trabalhar ou se preocupar na cama.",
-     "Se não dormir em uns **15 a 20 minutos** (calcule por estimativa, sem olhar o relógio), levante e vá para outro cômodo.",
-     "Faça algo calmo, com luz baixa: ler algo leve, ouvir música tranquila, uma atividade manual simples. Evite telas e tarefas estimulantes.",
-     "Volte para a cama só quando o sono voltar. Se de novo não dormir, repita quantas vezes forem necessárias.",
-     "Levante **no mesmo horário todas as manhãs**, não importa quanto dormiu.",
-     "Não cochile durante o dia."
-    ]},
-    {"tipo": "lista", "titulo": "Dicas práticas", "itens": ["Deixe preparado antes de deitar um canto fora do quarto com manta, luz fraca e um livro.", "Em noites frias, deixe um agasalho perto da cama.", "Se divide o quarto, combine com a outra pessoa como vai sair sem acordá-la.", "Tire o relógio de vista: olhar as horas aumenta a ansiedade."]},
-    {"tipo": "destaque", "titulo": "Paciência", "texto": "As primeiras noites podem ser mais difíceis, com várias idas e voltas. Isso é esperado. Com constância, em algumas semanas o sono tende a vir mais rápido ao deitar."}
+    {
+     "tipo": "texto",
+     "titulo": "Por que funciona",
+     "texto": "Depois de muitas noites rolando na cama, preocupado ou olhando o celular, o cérebro passa a ligar a cama com **ficar acordado**. Muita gente percebe que cochila no sofá, mas desperta ao deitar.\n\nO controle de estímulos refaz essa ligação: a cama volta a ser o sinal de dormir. É uma técnica da TCC-I com boa eficácia e costuma ser usada junto com a restrição do sono."
+    },
+    {
+     "tipo": "figura",
+     "figura": "janela-sono",
+     "titulo": "A cama volta a ser lugar de dormir"
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "A regra da cama",
+     "texto": "Use a cama **só para dormir e para a vida sexual**. Nada de celular, televisão, comer, trabalhar ou se preocupar na cama."
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "O que fazer a cada noite",
+     "itens": [
+      {
+       "t": "Vá para a cama só quando estiver com sono",
+       "d": "Olhos pesando, cabeça caindo. Estar só cansado não basta.",
+       "icone": "cama"
+      },
+      {
+       "t": "Dormiu em uns 15 a 20 minutos?",
+       "d": "Calcule por estimativa, sem olhar o relógio.",
+       "sim": "ótimo, siga dormindo.",
+       "nao": "levante e vá para outro cômodo."
+      },
+      {
+       "t": "Faça algo calmo, com luz baixa",
+       "d": "Leitura leve, música tranquila, uma atividade manual simples. Evite telas.",
+       "icone": "livro"
+      },
+      {
+       "t": "O sono voltou?",
+       "sim": "volte para a cama. Se não dormir de novo, repita.",
+       "nao": "continue fora da cama mais um pouco."
+      },
+      {
+       "t": "De manhã, levante sempre no mesmo horário",
+       "d": "Não importa quanto dormiu. E não cochile durante o dia.",
+       "icone": "sol"
+      }
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Dicas práticas",
+     "itens": [
+      {
+       "icone": "casa",
+       "t": "Canto preparado",
+       "d": "Fora do quarto, com manta, luz fraca e um livro."
+      },
+      {
+       "icone": "termometro",
+       "t": "Noites frias",
+       "d": "Deixe um agasalho perto da cama."
+      },
+      {
+       "icone": "familia",
+       "t": "Quarto dividido",
+       "d": "Combine como vai sair sem acordar a outra pessoa."
+      },
+      {
+       "icone": "relogio",
+       "t": "Relógio fora de vista",
+       "d": "Olhar as horas aumenta a ansiedade."
+      }
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Paciência",
+     "texto": "As primeiras noites podem ser mais difíceis, com várias idas e voltas. Isso é esperado. Com constância, em algumas semanas o sono tende a vir mais rápido ao deitar."
+    }
    ],
-   "ajuda": ["Levantar à noite exige cuidado: se tem tontura, risco de queda ou usa remédio para dormir, acenda uma luz fraca e peça orientação à equipe."],
+   "ajuda": [
+    "Levantar à noite exige cuidado: se tem tontura, risco de queda ou usa remédio para dormir, acenda uma luz fraca e peça orientação à equipe."
+   ],
    "fonte": "AASM 2021 (tratamentos comportamentais da insônia); Bootzin, controle de estímulos"
   },
   {
@@ -76,16 +321,222 @@
    "subtitulo": "Anote pela manhã, em poucos minutos",
    "publico": "Paciente",
    "blocos": [
-    {"tipo": "texto", "titulo": "Como preencher", "texto": "Preencha **logo ao acordar**, com uma estimativa. Não precisa ser exato e não olhe o relógio durante a noite para isso. Traga o diário nas consultas: ele mostra quanto você realmente dorme e ajuda a calcular sua janela de sono."},
-    {"tipo": "tabela", "titulo": "Exemplo", "colunas": ["Data", "Deitei", "Apaguei a luz", "Demorei para dormir", "Acordei à noite (vezes e tempo)", "Acordei de vez", "Saí da cama", "Cochilos", "Café, álcool, remédio", "Qualidade (1 a 5)"], "linhas": [["12/3", "22h30", "23h", "1 hora", "2 vezes, 40 min", "5h30", "7h", "Não", "Café às 16h", "2"]]},
-    {"tipo": "tabela", "titulo": "Meu diário", "colunas": ["Data", "Deitei", "Apaguei a luz", "Demorei para dormir", "Acordei à noite (vezes e tempo)", "Acordei de vez", "Saí da cama", "Cochilos", "Café, álcool, remédio", "Qualidade (1 a 5)"], "linhas": [], "linhas_vazias": 14},
-    {"tipo": "texto", "titulo": "Contas para a consulta", "texto": "**Tempo na cama**: de quando apagou a luz até sair da cama. No exemplo, das 23h às 7h = 8 horas.\n\n**Tempo dormindo**: tempo na cama menos o tempo para dormir, menos o tempo acordado à noite, menos o tempo entre acordar de vez e sair da cama. No exemplo: 8 h menos 1 h, menos 40 min, menos 1 h 30 = 4 h 50 min.\n\n**Eficiência**: tempo dormindo ÷ tempo na cama × 100. No exemplo: 290 ÷ 480 × 100 = 60%."},
-    {"tipo": "anotar", "titulo": "Médias da semana", "texto": "Tempo médio na cama: ______ Tempo médio dormindo: ______ Eficiência média: ______ %", "linhas_vazias": 3}
+    {
+     "tipo": "texto",
+     "titulo": "Como preencher",
+     "texto": "Preencha **logo ao acordar**, com uma estimativa. Não precisa ser exato e não olhe o relógio durante a noite para isso. Traga o diário nas consultas: ele mostra quanto você realmente dorme e ajuda a calcular sua janela de sono.\n\n**Acordado à noite** inclui todo o tempo acordado depois de pegar no sono, também o tempo que ficou na cama de manhã antes de levantar. Cochilos, café, álcool e remédios vão no quadro do fim da folha."
+    },
+    {
+     "tipo": "figura",
+     "figura": "ciclos-sono",
+     "titulo": "O que o diário ajuda a ver"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Exemplo",
+     "colunas": [
+      "Data",
+      "Deitei",
+      "Levantei",
+      "Demorei para dormir",
+      "Acordado à noite (min)",
+      "Horas dormidas",
+      "Qualidade 0 a 10"
+     ],
+     "linhas": [
+      [
+       "12/3",
+       "23h",
+       "7h",
+       "60 min",
+       "60 min",
+       "6 h",
+       "4"
+      ]
+     ]
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Contas para a consulta",
+     "itens": [
+      {
+       "t": "Tempo na cama",
+       "d": "Das horas em que deitou até levantar. No exemplo, das 23h às 7h = **8 horas** (480 minutos).",
+       "icone": "cama"
+      },
+      {
+       "t": "Horas dormidas",
+       "d": "Tempo na cama menos o tempo para dormir, menos o tempo acordado. No exemplo: 480 menos 60, menos 60 = **360 minutos (6 horas)**.",
+       "icone": "lua"
+      },
+      {
+       "t": "Eficiência do sono",
+       "d": "Horas dormidas ÷ tempo na cama × 100. No exemplo: 360 ÷ 480 × 100 = **75%**. A partir de 85% o sono está eficiente.",
+       "icone": "check"
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu diário",
+     "colunas": [
+      "Data",
+      "Deitei",
+      "Levantei",
+      "Demorei para dormir",
+      "Acordado à noite (min)",
+      "Horas dormidas",
+      "Qualidade 0 a 10"
+     ],
+     "linhas": [],
+     "linhas_vazias": 14
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Cochilos, café, álcool e remédios da semana",
+     "texto": "Anote dia, horário e quantidade.",
+     "linhas_vazias": 4
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Médias da semana",
+     "texto": "Tempo médio na cama: ______ Horas dormidas em média: ______ Eficiência média: ______ %",
+     "linhas_vazias": 2
+    }
    ],
    "fonte": "Consensus Sleep Diary (Carney et al., 2012); AASM 2021"
+  },
+  {
+   "id": "mitos-sobre-sono",
+   "titulo": "Mitos e fatos sobre o sono",
+   "subtitulo": "O que é normal durante a noite",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O sono tem ondas",
+     "texto": "O sono não é uma linha reta. Ao longo da noite passamos por **ciclos de cerca de 90 minutos**: sono leve, sono profundo e sono REM, a fase dos sonhos. Entre um ciclo e outro é normal despertar por alguns instantes. Quem dorme bem nem lembra desses despertares. Quem tem insônia costuma notá-los e se preocupar, e a preocupação é que mantém a pessoa acordada."
+    },
+    {
+     "tipo": "figura",
+     "figura": "ciclos-sono",
+     "titulo": "Os ciclos de uma noite",
+     "legenda": "O sono profundo predomina no começo da noite. O REM (sonhos) aumenta perto da manhã. Despertares curtos entre os ciclos são normais."
+    },
+    {
+     "tipo": "mitos",
+     "titulo": "Mitos e fatos",
+     "itens": [
+      {
+       "mito": "Preciso dormir 8 horas todas as noites.",
+       "fato": "A necessidade varia de pessoa para pessoa e muda com a idade. O mais importante é como você se sente durante o dia."
+      },
+      {
+       "mito": "Se dormi mal, devo ficar mais tempo na cama para compensar.",
+       "fato": "Ficar mais tempo na cama deixa o sono mais leve e picado. Levante no horário de sempre."
+      },
+      {
+       "mito": "Uma noite ruim vai estragar minha semana.",
+       "fato": "O corpo recupera: depois de uma noite ruim, o sono seguinte costuma ser mais profundo."
+      },
+      {
+       "mito": "Acordar no meio da noite é sinal de doença.",
+       "fato": "Despertares curtos entre os ciclos são normais em todas as idades e ficam mais frequentes com o passar dos anos."
+      },
+      {
+       "mito": "Deitar mais cedo ajuda a dormir mais.",
+       "fato": "Deitar sem sono aumenta o tempo acordado na cama. O horário de levantar é que acerta o relógio do corpo."
+      },
+      {
+       "mito": "Remédio para dormir resolve a insônia de vez.",
+       "fato": "Ajuda por um tempo, mas não trata a causa. A terapia cognitivo-comportamental para insônia (TCC-I) tem efeito que dura depois que termina."
+      },
+      {
+       "mito": "Uma taça de vinho ajuda a dormir.",
+       "fato": "O álcool faz pegar no sono, mas deixa a segunda metade da noite leve e cheia de despertares."
+      }
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Para lembrar",
+     "texto": "Uma noite ruim não é uma catástrofe. O corpo compensa com um sono mais profundo na noite seguinte, desde que você mantenha o horário de levantar."
+    }
+   ],
+   "fonte": "AASM 2021; Diretriz europeia de insônia (Riemann et al., 2023)"
+  },
+  {
+   "id": "remedios-para-dormir",
+   "titulo": "Remédios para dormir: o que saber",
+   "subtitulo": "Quando ajudam, por quanto tempo e como parar",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Qual é o papel do remédio",
+     "texto": "O tratamento principal da insônia que dura meses é a **TCC-I** (terapia cognitivo-comportamental para insônia), inclusive para quem já usa remédio. Os remédios para dormir podem ajudar por um período, mas **não tratam a causa** e, na maioria das vezes, devem ser usados **por pouco tempo** ou só em algumas noites, conforme o combinado com a equipe.\n\nAlguns remédios para dormir, como os calmantes do tipo benzodiazepínico e o zolpidem, podem causar **dependência** quando usados todos os dias por muito tempo. O corpo se acostuma e, ao parar de repente, o sono piora por alguns dias (insônia rebote)."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Cuidados com qualquer remédio para dormir",
+     "itens": [
+      {
+       "icone": "cama",
+       "t": "Tome já deitado",
+       "d": "E só se tiver tempo para dormir a noite inteira."
+      },
+      {
+       "icone": "alcool",
+       "t": "Nunca com álcool",
+       "d": "A mistura aumenta a sedação e o risco de parar de respirar direito."
+      },
+      {
+       "icone": "carro",
+       "t": "Cuidado ao dirigir",
+       "d": "O efeito pode continuar pela manhã."
+      },
+      {
+       "icone": "idoso",
+       "t": "Risco de queda",
+       "d": "Maior em pessoas idosas: acenda a luz ao levantar à noite."
+      },
+      {
+       "icone": "alerta",
+       "t": "Comportamentos dormindo",
+       "d": "Andar, comer ou dirigir sem lembrar depois: avise a equipe."
+      },
+      {
+       "icone": "remedio",
+       "t": "Sem aumentar a dose",
+       "d": "Nem somar remédios por conta própria."
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Para parar com segurança",
+     "texto": "Se você usa o remédio há semanas ou meses, **não pare de repente**. A equipe combina uma **redução gradual**, em etapas de algumas semanas, de preferência junto com a TCC-I. As primeiras noites de cada etapa podem ser piores; isso passa. Parar de repente um benzodiazepínico usado por muito tempo pode causar ansiedade forte, tremores e, raramente, convulsão."
+    },
+    {
+     "tipo": "figura",
+     "figura": "reducao-gradual",
+     "titulo": "Redução gradual",
+     "legenda": "A dose desce em degraus, com tempo para o corpo se adaptar entre um e outro."
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Meu remédio e o combinado com a equipe",
+     "texto": "Nome do remédio, horário, por quanto tempo e quando reavaliar.",
+     "linhas_vazias": 4
+    }
+   ],
+   "ajuda": [
+    "Sonolência forte durante o dia, confusão ou quedas.",
+    "Tremores, agitação ou convulsão depois de parar um calmante."
+   ],
+   "fonte": "AASM 2017 (tratamento farmacológico da insônia); Diretriz europeia de insônia (Riemann et al., 2023)"
   }
  ],
-
  "Narcolepsia e sonolência": [
   {
    "id": "o-que-e-narcolepsia",
@@ -93,13 +544,68 @@
    "subtitulo": "Sono demais durante o dia não é preguiça",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "texto", "titulo": "O que é", "texto": "A narcolepsia é uma doença do cérebro em que o controle entre o sono e a vigília falha. A pessoa tem **sonolência intensa durante o dia**, mesmo dormindo o suficiente à noite, e pode cochilar sem querer em aulas, conversas ou no trânsito.\n\nMuitas vezes começa na adolescência ou no início da vida adulta, e a pessoa passa anos sendo chamada de preguiçosa ou desatenta antes do diagnóstico. Não é falta de força de vontade."},
-    {"tipo": "lista", "titulo": "Outros sintomas que podem aparecer", "itens": ["**Cataplexia**: perda súbita de força nas pernas, no rosto ou no pescoço ao rir, se surpreender ou ficar com raiva. A pessoa fica consciente e se recupera em segundos ou minutos.", "**Paralisia do sono**: acordar sem conseguir se mexer por alguns segundos ou minutos. Assusta, mas passa sozinha.", "**Visões ou sensações muito vívidas** ao adormecer ou ao acordar. Não significam loucura nem esquizofrenia.", "Sono noturno picado, sonhos intensos.", "Fazer coisas no automático sem lembrar depois."]},
-    {"tipo": "texto", "titulo": "Como se confirma", "texto": "O diagnóstico é feito com a história, um diário do sono e exames em laboratório do sono: a polissonografia (sono da noite) e o teste de latências múltiplas (cochilos programados durante o dia). A equipe também procura outras causas de sonolência, como sono insuficiente, apneia do sono, depressão e efeito de remédios."},
-    {"tipo": "texto", "titulo": "Como se trata", "texto": "Não há cura, mas o tratamento melhora muito o dia a dia. Ele combina **hábitos** (horários regulares e cochilos programados) com **remédios**: medicamentos que aumentam o estado de alerta (como a modafinila e os estimulantes) e, quando há cataplexia, alguns antidepressivos que também a controlam. Outras opções existem, mas têm acesso limitado no Brasil.\n\nOs remédios precisam de acompanhamento: podem causar dor de cabeça, perda de apetite, insônia, ansiedade ou aumento da pressão. A **modafinila pode reduzir o efeito do anticoncepcional hormonal**: converse com a equipe sobre outro método. Não pare de repente um antidepressivo usado para cataplexia, pois ela pode piorar muito."},
-    {"tipo": "destaque", "titulo": "Para a família", "texto": "Cochilar sem querer não é descaso. Ajude a manter a rotina de sono e combine com a escola ou o trabalho os cochilos programados."}
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "A narcolepsia é uma doença do cérebro em que o controle entre o sono e a vigília falha. A pessoa tem **sonolência intensa durante o dia**, mesmo dormindo o suficiente à noite, e pode cochilar sem querer em aulas, conversas ou no trânsito.\n\nMuitas vezes começa na adolescência ou no início da vida adulta, e a pessoa passa anos sendo chamada de preguiçosa ou desatenta antes do diagnóstico. Não é falta de força de vontade."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Outros sintomas que podem aparecer",
+     "itens": [
+      {
+       "icone": "sorriso",
+       "t": "Cataplexia",
+       "d": "Perda súbita de força nas pernas, no rosto ou no pescoço ao rir, se surpreender ou ficar com raiva. A pessoa fica consciente e se recupera em segundos ou minutos."
+      },
+      {
+       "icone": "cama",
+       "t": "Paralisia do sono",
+       "d": "Acordar sem conseguir se mexer por segundos ou minutos. Assusta, mas passa sozinha."
+      },
+      {
+       "icone": "cerebro",
+       "t": "Visões muito vívidas",
+       "d": "Ao adormecer ou ao acordar. Não significam loucura nem esquizofrenia."
+      },
+      {
+       "icone": "lua",
+       "t": "Sono noturno picado",
+       "d": "Com sonhos intensos."
+      },
+      {
+       "icone": "relogio",
+       "t": "Comportamento automático",
+       "d": "Fazer coisas no automático sem lembrar depois."
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "ciclos-sono",
+     "titulo": "Como costuma ser o sono",
+     "legenda": "Este é o sono típico, em que o REM (a fase dos sonhos) aparece depois de cerca de 90 minutos. Na narcolepsia, o REM pode chegar logo ao adormecer e \"invadir\" a vigília: daí a paralisia do sono, as visões e a cataplexia."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Como se confirma",
+     "texto": "O diagnóstico é feito com a história, um diário do sono e exames em laboratório do sono: a polissonografia (sono da noite) e o teste de latências múltiplas (cochilos programados durante o dia). A equipe também procura outras causas de sonolência, como sono insuficiente, apneia do sono, depressão e efeito de remédios."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Como se trata",
+     "texto": "Não há cura, mas o tratamento melhora muito o dia a dia. Ele combina **hábitos** (horários regulares e cochilos programados) com **remédios**: medicamentos que aumentam o estado de alerta (como a modafinila e os estimulantes) e, quando há cataplexia, alguns antidepressivos que também a controlam. Outras opções existem, mas têm acesso limitado no Brasil.\n\nOs remédios precisam de acompanhamento: podem causar dor de cabeça, perda de apetite, insônia, ansiedade ou aumento da pressão. A **modafinila pode reduzir o efeito do anticoncepcional hormonal**: converse com a equipe sobre outro método. Não pare de repente um antidepressivo usado para cataplexia, pois ela pode piorar muito."
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Para a família",
+     "texto": "Cochilar sem querer não é descaso. Ajude a manter a rotina de sono e combine com a escola ou o trabalho os cochilos programados."
+    }
    ],
-   "ajuda": ["Cochilo ou quase acidente ao dirigir: não dirija e fale com a equipe.", "Tristeza profunda ou pensamentos de morte: procure ajuda no mesmo dia."],
+   "ajuda": [
+    "Cochilo ou quase acidente ao dirigir: não dirija e fale com a equipe.",
+    "Tristeza profunda ou pensamentos de morte: procure ajuda no mesmo dia."
+   ],
    "fonte": "AASM 2021 (tratamento das hipersonias do sistema nervoso central); ICSD-3-TR (AASM, 2023)"
   },
   {
@@ -108,16 +614,160 @@
    "subtitulo": "Cochilos programados, direção e segurança",
    "publico": "Paciente",
    "blocos": [
-    {"tipo": "texto", "titulo": "Cochilos programados", "texto": "Na narcolepsia, um cochilo curto costuma deixar a pessoa revigorada por algumas horas. Planejar os cochilos ajuda a evitar os ataques de sono em hora errada.\n\nCombine com a equipe quantos cochilos fazer. Muitas pessoas se dão bem com 2 ou 3 cochilos de **15 a 20 minutos**, em horários fixos (por exemplo, no almoço e no meio da tarde)."},
-    {"tipo": "fazer", "titulo": "No dia a dia", "sim": ["Durma e acorde em horários regulares, com tempo suficiente de sono à noite.", "Faça refeições leves: refeições pesadas aumentam a sonolência.", "Pratique atividade física regular.", "Avise a escola ou o trabalho sobre a condição e peça adaptações (cochilos, pausas, horários).", "Tome os remédios nos horários combinados; os de alerta, em geral, pela manhã e no início da tarde."], "nao": ["Álcool, maconha e remédios sedativos sem orientação: pioram a sonolência.", "Atividades de risco sozinho (nadar, subir em altura, operar máquinas) sem controle adequado dos sintomas.", "Dirigir com sono ou antes de o tratamento estar ajustado."]},
-    {"tipo": "checklist", "titulo": "Antes de dirigir", "itens": ["Meu tratamento está ajustado e a equipe liberou a direção", "Dormi bem na noite anterior", "Fiz um cochilo curto antes de sair em viagens mais longas", "Vou parar a cada 1 a 2 horas", "Se sentir sono, paro em local seguro e cochilo"]},
-    {"tipo": "tabela", "titulo": "Registro de sonolência", "texto": "Anote por 2 semanas e leve à consulta.", "colunas": ["Data", "Cochilos programados (horário)", "Ataques de sono sem querer", "Cataplexia (vezes)", "Remédios e horário", "Observações"], "linhas": [], "linhas_vazias": 7}
+    {
+     "tipo": "texto",
+     "titulo": "Cochilos programados",
+     "texto": "Na narcolepsia, um cochilo curto costuma deixar a pessoa revigorada por algumas horas. Planejar os cochilos ajuda a evitar os ataques de sono em hora errada.\n\nCombine com a equipe quantos cochilos fazer. Muitas pessoas se dão bem com 2 ou 3 cochilos de **15 a 20 minutos**, em horários fixos (por exemplo, no almoço e no meio da tarde)."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-cochilos",
+     "titulo": "Cochilos programados"
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "Exemplo de dia com cochilos programados",
+     "itens": [
+      {
+       "quando": "Ao acordar",
+       "o_que": "Horário fixo, luz do dia e remédio da manhã, se houver."
+      },
+      {
+       "quando": "Almoço",
+       "o_que": "Refeição leve e cochilo de 15 a 20 minutos."
+      },
+      {
+       "quando": "Meio da tarde",
+       "o_que": "Segundo cochilo curto, se combinado com a equipe."
+      },
+      {
+       "quando": "Noite",
+       "o_que": "Deitar em horário regular, com tempo suficiente de sono."
+      }
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "No dia a dia",
+     "sim": [
+      "Durma e acorde em horários regulares, com tempo suficiente de sono à noite.",
+      "Faça refeições leves: refeições pesadas aumentam a sonolência.",
+      "Pratique atividade física regular.",
+      "Avise a escola ou o trabalho sobre a condição e peça adaptações (cochilos, pausas, horários).",
+      "Tome os remédios nos horários combinados; os de alerta, em geral, pela manhã e no início da tarde."
+     ],
+     "nao": [
+      "Álcool, maconha e remédios sedativos sem orientação: pioram a sonolência.",
+      "Atividades de risco sozinho (nadar, subir em altura, operar máquinas) sem controle adequado dos sintomas.",
+      "Dirigir com sono ou antes de o tratamento estar ajustado."
+     ]
+    },
+    {
+     "tipo": "checklist",
+     "titulo": "Antes de dirigir",
+     "itens": [
+      "Meu tratamento está ajustado e a equipe liberou a direção",
+      "Dormi bem na noite anterior",
+      "Fiz um cochilo curto antes de sair em viagens mais longas",
+      "Vou parar a cada 1 a 2 horas",
+      "Se sentir sono, paro em local seguro e cochilo"
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Registro de sonolência",
+     "texto": "Anote por 2 semanas e leve à consulta.",
+     "colunas": [
+      "Data",
+      "Cochilos (horário)",
+      "Ataques de sono",
+      "Cataplexia (vezes)",
+      "Remédios e horário",
+      "Observações"
+     ],
+     "linhas": [],
+     "linhas_vazias": 14
+    }
    ],
-   "ajuda": ["Cochilou dirigindo ou quase causou um acidente: pare de dirigir e fale com a equipe."],
+   "ajuda": [
+    "Cochilou dirigindo ou quase causou um acidente: pare de dirigir e fale com a equipe."
+   ],
    "fonte": "AASM 2021 (tratamento das hipersonias do sistema nervoso central)"
+  },
+  {
+   "id": "narcolepsia-escola-trabalho",
+   "titulo": "Narcolepsia na escola e no trabalho",
+   "subtitulo": "Adaptações que ajudam e um cartão para explicar",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Explicar ajuda",
+     "texto": "Muita gente com narcolepsia é tratada como preguiçosa ou desinteressada. Contar à escola ou ao trabalho, do jeito que você achar melhor, permite pedir **adaptações simples** que fazem grande diferença. Um relatório da equipe de saúde pode ajudar nessa conversa."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-cochilos",
+     "titulo": "Cochilos na rotina"
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Adaptações que costumam ajudar",
+     "itens": [
+      {
+       "icone": "cama",
+       "t": "Cochilos programados",
+       "d": "Um lugar tranquilo para cochilar 15 a 20 minutos."
+      },
+      {
+       "icone": "pausa",
+       "t": "Pausas curtas",
+       "d": "Levantar, caminhar, tomar água."
+      },
+      {
+       "icone": "relogio",
+       "t": "Horários regulares",
+       "d": "Evitar turnos que mudam e plantões noturnos."
+      },
+      {
+       "icone": "escola",
+       "t": "Provas e tarefas",
+       "d": "Tempo extra ou horários em que você fica mais alerta."
+      },
+      {
+       "icone": "carro",
+       "t": "Sem dirigir no trabalho",
+       "d": "Enquanto a sonolência não estiver controlada."
+      },
+      {
+       "icone": "alerta",
+       "t": "Tarefas de risco",
+       "d": "Máquinas, alturas e piscina só com os sintomas controlados."
+      }
+     ]
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Tenho narcolepsia",
+     "icone": "cama",
+     "texto": "É uma doença do cérebro que causa sono forte durante o dia. Não é preguiça nem uso de drogas.",
+     "itens": [
+      "Se eu cochilar, me deixe descansar alguns minutos em local seguro.",
+      "Se eu perder a força de repente ao rir ou me emocionar (cataplexia), fico consciente e melhoro em segundos ou minutos. Me ajude a sentar ou deitar.",
+      "Se eu não acordar, estiver ferido ou a crise durar muito, chame o SAMU 192.",
+      "Meus remédios: ______________________",
+      "Contato: ______________________"
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "O que quero pedir na escola ou no trabalho",
+     "linhas_vazias": 4
+    }
+   ],
+   "fonte": "AASM 2021 (tratamento das hipersonias do sistema nervoso central); ICSD-3-TR (AASM, 2023)"
   }
  ],
-
  "Síndrome das pernas inquietas": [
   {
    "id": "o-que-e-spi",
@@ -125,10 +775,58 @@
    "subtitulo": "O que é e como se trata",
    "publico": "Paciente",
    "blocos": [
-    {"tipo": "texto", "titulo": "O que é", "texto": "É uma vontade forte, difícil de controlar, de **mexer as pernas** quando você está sentado ou deitado. Vem junto com sensações desagradáveis: formigamento, repuxar, agonia, como se algo andasse por dentro. Melhora quando você anda ou mexe as pernas e volta quando para. É **pior no fim da tarde e à noite** e atrapalha o sono.\n\nÉ comum, pode ser de família e tem tratamento."},
-    {"tipo": "lista", "titulo": "O que pode causar ou piorar", "itens": ["**Falta de ferro** no corpo, mesmo sem anemia. Por isso a equipe pede exame de ferritina.", "Gravidez, doença renal, diabetes, problemas nos nervos das pernas.", "Alguns remédios: vários antidepressivos, antipsicóticos, antialérgicos que dão sono e remédios para enjoo.", "Café, álcool, cigarro e noites mal dormidas."]},
-    {"tipo": "texto", "titulo": "Como se trata", "texto": "Se o ferro estiver baixo, a reposição pode melhorar muito os sintomas. Tome o ferro como orientado; ele age melhor com o estômago vazio ou com vitamina C e longe de leite, café e antiácidos.\n\nOs remédios mais usados hoje são a gabapentina e a pregabalina, que podem dar sonolência e tontura. Outra classe, a dos agonistas da dopamina, funciona bem no início, mas com o tempo pode causar **aumento** (em inglês, augmentation): os sintomas passam a começar mais cedo, ficam mais fortes ou chegam aos braços. Se notar isso, **não aumente a dose por conta própria**: fale com a equipe."},
-    {"tipo": "destaque", "titulo": "Importante", "texto": "Antes de começar qualquer remédio novo, inclusive para dormir, enjoo ou alergia, avise que você tem pernas inquietas."}
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "É uma vontade forte, difícil de controlar, de **mexer as pernas** quando você está sentado ou deitado. Vem junto com sensações desagradáveis: formigamento, repuxar, agonia, como se algo andasse por dentro. Melhora quando você anda ou mexe as pernas e volta quando para. É **pior no fim da tarde e à noite** e atrapalha o sono.\n\nÉ comum, pode ser de família e tem tratamento."
+    },
+    {
+     "tipo": "ciclo",
+     "titulo": "O ciclo das pernas inquietas",
+     "nome": "À noite",
+     "itens": [
+      "Fico parado, sentado ou deitado",
+      "Vem a agonia nas pernas",
+      "Mexer ou andar alivia",
+      "Ao parar, a vontade volta"
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "O que pode causar ou piorar",
+     "itens": [
+      {
+       "icone": "comida",
+       "t": "Falta de ferro",
+       "d": "Mesmo sem anemia. Por isso a equipe pede exame de ferritina."
+      },
+      {
+       "icone": "medico",
+       "t": "Outras condições",
+       "d": "Gravidez, doença renal, diabetes, problemas nos nervos das pernas."
+      },
+      {
+       "icone": "remedio",
+       "t": "Alguns remédios",
+       "d": "Vários antidepressivos, antipsicóticos, antialérgicos que dão sono e remédios para enjoo."
+      },
+      {
+       "icone": "cafe",
+       "t": "Hábitos",
+       "d": "Café, álcool, cigarro e noites mal dormidas."
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Como se trata",
+     "texto": "Se o ferro estiver baixo, a reposição pode melhorar muito os sintomas. Tome o ferro como orientado; ele age melhor com o estômago vazio ou com vitamina C e longe de leite, café e antiácidos.\n\nOs remédios mais usados hoje são a gabapentina e a pregabalina, que podem dar sonolência e tontura. Outra classe, a dos agonistas da dopamina, funciona bem no início, mas com o tempo pode causar **aumento** (em inglês, augmentation): os sintomas passam a começar mais cedo, ficam mais fortes ou chegam aos braços. Se notar isso, **não aumente a dose por conta própria**: fale com a equipe."
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Importante",
+     "texto": "Antes de começar qualquer remédio novo, inclusive para dormir, enjoo ou alergia, avise que você tem pernas inquietas."
+    }
    ],
    "fonte": "AASM 2024 (diretriz de tratamento da síndrome das pernas inquietas); IRLSSG"
   },
@@ -138,14 +836,142 @@
    "subtitulo": "Hábitos e registro dos sintomas",
    "publico": "Paciente",
    "blocos": [
-    {"tipo": "fazer", "titulo": "O que costuma ajudar", "sim": ["Caminhar ou alongar as pernas quando a vontade começar.", "Massagem, banho morno ou compressa nas pernas antes de deitar.", "Atividade física moderada e regular, sem exagero à noite.", "Manter a mente ocupada em momentos parados (palavras cruzadas, conversa, tarefa manual).", "Horários regulares de sono.", "Em viagens, cinema ou reuniões, escolher assento no corredor para poder levantar."], "nao": ["Café, chá preto, refrigerante de cola e energético, sobretudo à tarde.", "Bebida alcoólica e cigarro.", "Começar remédio para dormir, alergia ou enjoo sem orientação.", "Aumentar a dose do remédio por conta própria quando os sintomas piorarem."]},
-    {"tipo": "tabela", "titulo": "Registro dos sintomas", "texto": "Preencha por 2 semanas, principalmente depois de iniciar ou trocar tratamento.", "colunas": ["Data", "Hora em que começou", "Intensidade (0 a 10)", "Partes do corpo", "Atrapalhou o sono?", "Remédios e horário", "Café ou álcool"], "linhas": [], "linhas_vazias": 10},
-    {"tipo": "anotar", "titulo": "Perguntas para a consulta", "linhas_vazias": 4}
+    {
+     "tipo": "figura",
+     "figura": "pe-pernas",
+     "titulo": "Quando costuma piorar"
+    },
+    {
+     "tipo": "icones",
+     "titulo": "O que costuma ajudar",
+     "itens": [
+      {
+       "icone": "caminhada",
+       "t": "Caminhar e alongar",
+       "d": "Assim que a vontade começar."
+      },
+      {
+       "icone": "banho",
+       "t": "Calor e massagem",
+       "d": "Banho morno, massagem ou compressa antes de deitar."
+      },
+      {
+       "icone": "exercicio",
+       "t": "Exercício moderado",
+       "d": "Regular, sem exagero à noite."
+      },
+      {
+       "icone": "livro",
+       "t": "Mente ocupada",
+       "d": "Palavras cruzadas, conversa, tarefa manual nos momentos parados."
+      },
+      {
+       "icone": "relogio",
+       "t": "Horários regulares de sono",
+       "d": "Noites mal dormidas pioram os sintomas."
+      },
+      {
+       "icone": "carro",
+       "t": "Assento no corredor",
+       "d": "Em viagens, cinema ou reuniões, para poder levantar."
+      }
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Evite",
+     "itens": [
+      "Café, chá preto, refrigerante de cola e energético, sobretudo à tarde.",
+      "Bebida alcoólica e cigarro.",
+      "Começar remédio para dormir, alergia ou enjoo sem orientação.",
+      "Aumentar a dose do remédio por conta própria quando os sintomas piorarem."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Registro dos sintomas",
+     "texto": "Preencha por 2 semanas, principalmente depois de iniciar ou trocar tratamento.",
+     "colunas": [
+      "Data",
+      "Hora do início",
+      "Intensidade 0 a 10",
+      "Onde senti",
+      "Atrapalhou o sono?",
+      "Remédios e horário",
+      "Café ou álcool"
+     ],
+     "linhas": [],
+     "linhas_vazias": 14
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Perguntas para a consulta",
+     "linhas_vazias": 4
+    }
    ],
    "fonte": "AASM 2024 (diretriz de tratamento da síndrome das pernas inquietas); IRLSSG"
+  },
+  {
+   "id": "remedios-pernas-inquietas",
+   "titulo": "Remédios e pernas inquietas",
+   "subtitulo": "O que pode piorar e o sinal de aumento",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que prestar atenção",
+     "texto": "Remédios comuns, vendidos até sem receita, podem piorar muito as pernas inquietas. E um dos tratamentos, os **agonistas da dopamina** (como pramipexol e ropinirol), pode com o tempo causar o chamado **aumento**: os sintomas ficam mais fortes que antes do tratamento. Reconhecer isso cedo evita anos de sofrimento."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-pernas",
+     "titulo": "Quando costuma piorar"
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Sinais de aumento, do mais leve ao mais forte",
+     "texto": "Se notar qualquer um destes, fale com a equipe. **Não aumente a dose por conta própria**: isso piora o aumento.",
+     "itens": [
+      {
+       "nivel": "1",
+       "texto": "Os sintomas passam a começar **mais cedo** no dia (à tarde, em vez de à noite)."
+      },
+      {
+       "nivel": "2",
+       "texto": "Surgem mais rápido quando você fica parado e ficam **mais intensos**."
+      },
+      {
+       "nivel": "3",
+       "texto": "Aparecem em **outras partes do corpo**, como braços ou tronco."
+      },
+      {
+       "nivel": "4",
+       "texto": "O remédio passa a aliviar **por menos tempo** e parece pedir doses cada vez maiores."
+      }
+     ],
+     "sentido": "alto_ruim"
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Ferro: como tomar",
+     "texto": "Se a ferritina estiver baixa, a reposição de ferro pode melhorar muito os sintomas. Tome como orientado, de preferência com o estômago vazio ou com uma fruta rica em vitamina C, e longe de leite, café, chá e antiácidos. Pode escurecer as fezes e causar enjoo ou intestino preso. A equipe repete o exame depois de alguns meses."
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Tenho síndrome das pernas inquietas",
+     "icone": "remedio",
+     "texto": "Antes de me receitar qualquer remédio, lembre que estes podem piorar meus sintomas:",
+     "itens": [
+      "Antialérgicos que dão sono (como prometazina e dexclorfeniramina)",
+      "Remédios para enjoo (como metoclopramida e bromoprida)",
+      "Vários antidepressivos e antipsicóticos",
+      "Meu tratamento atual: ______________________"
+     ]
+    }
+   ],
+   "fonte": "AASM 2024 (diretriz de tratamento da síndrome das pernas inquietas); IRLSSG (critérios de aumento)"
   }
  ],
-
  "Esquizofrenia": [
   {
    "id": "o-que-e-esquizofrenia",
@@ -153,17 +979,78 @@
    "subtitulo": "Uma doença que tem tratamento e em que a recuperação é possível",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "texto", "titulo": "O que é", "texto": "A esquizofrenia é uma doença do cérebro que muda a forma de perceber, pensar e sentir. Costuma começar entre o fim da adolescência e os 30 anos. Não é culpa da pessoa nem da família, e não é dupla personalidade.\n\nA doença tem fases: períodos de crise (surto), em que os sintomas ficam fortes, e períodos de estabilidade. Com tratamento contínuo, muitas pessoas voltam a estudar, trabalhar e conviver bem."},
-    {"tipo": "lista", "titulo": "Os sintomas se juntam em grupos", "itens": ["**Sintomas positivos** (coisas que aparecem): ouvir vozes que os outros não ouvem (alucinações), ter certezas que não correspondem à realidade, como achar que está sendo perseguido (delírios), fala e comportamento desorganizados.", "**Sintomas negativos** (coisas que diminuem): menos vontade, menos prazer, menos fala, expressão das emoções mais apagada, isolamento.", "**Sintomas cognitivos**: dificuldade de atenção, memória e planejamento.", "**Sintomas de humor**: tristeza, ansiedade."]},
-    {"tipo": "texto", "titulo": "Como se trata", "texto": "O tratamento tem várias partes que se somam:\n\n**Remédio antipsicótico**, tomado todos os dias ou em injeção de longa duração. Ele reduz os sintomas e, principalmente, **protege contra novas crises**. A melhora começa em dias a semanas; a completa pode levar meses. Parar o remédio é a principal causa de recaída.\n\n**Apoio psicossocial**: psicoeducação para a família, terapia, reabilitação, apoio para estudar e trabalhar. No SUS, o **CAPS** oferece esse cuidado.\n\n**Saúde do corpo**: alguns remédios aumentam peso, glicose e colesterol. Exames periódicos, atividade física, alimentação saudável e parar de fumar fazem diferença."},
-    {"tipo": "mitos", "titulo": "Mitos e fatos", "itens": [
-     {"mito": "Pessoas com esquizofrenia são perigosas.", "fato": "A grande maioria não é violenta. Elas têm mais risco de serem vítimas de violência do que de praticá-la."},
-     {"mito": "Se melhorou, pode parar o remédio.", "fato": "A melhora vem justamente do tratamento. Parar aumenta muito o risco de nova crise. Qualquer mudança deve ser combinada com a equipe."},
-     {"mito": "Maconha acalma e não faz mal.", "fato": "A maconha piora os sintomas e aumenta o risco de recaída."}
-    ]},
-    {"tipo": "anotar", "titulo": "Minhas anotações", "linhas_vazias": 4}
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "A esquizofrenia é uma doença do cérebro que muda a forma de perceber, pensar e sentir. Costuma começar entre o fim da adolescência e os 30 anos. Não é culpa da pessoa nem da família, e não é dupla personalidade.\n\nA doença tem fases: períodos de crise (surto), em que os sintomas ficam fortes, e períodos de estabilidade. Com tratamento contínuo, muitas pessoas voltam a estudar, trabalhar e conviver bem."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Os sintomas se juntam em grupos",
+     "itens": [
+      {
+       "icone": "cerebro",
+       "t": "Sintomas positivos",
+       "d": "Coisas que aparecem: ouvir vozes que os outros não ouvem (alucinações), certezas que não correspondem à realidade, como achar que está sendo perseguido (delírios), fala e comportamento desorganizados."
+      },
+      {
+       "icone": "pausa",
+       "t": "Sintomas negativos",
+       "d": "Coisas que diminuem: vontade, prazer, fala, expressão das emoções. Isolamento."
+      },
+      {
+       "icone": "livro",
+       "t": "Sintomas cognitivos",
+       "d": "Dificuldade de atenção, memória e planejamento."
+      },
+      {
+       "icone": "triste",
+       "t": "Sintomas de humor",
+       "d": "Tristeza, ansiedade."
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Como se trata",
+     "texto": "O tratamento tem várias partes que se somam:\n\n**Remédio antipsicótico**, tomado todos os dias ou em injeção de longa duração. Ele reduz os sintomas e, principalmente, **protege contra novas crises**. A melhora começa em dias a semanas; a completa pode levar meses. Parar o remédio é a principal causa de recaída.\n\n**Apoio psicossocial**: psicoeducação para a família, terapia, reabilitação, apoio para estudar e trabalhar. No SUS, o **CAPS** oferece esse cuidado.\n\n**Saúde do corpo**: alguns remédios aumentam peso, glicose e colesterol. Exames periódicos, atividade física, alimentação saudável e parar de fumar fazem diferença."
+    },
+    {
+     "tipo": "figura",
+     "figura": "sinapse",
+     "titulo": "Como o remédio age",
+     "legenda": "Os neurônios conversam por mensageiros químicos. Na psicose, a comunicação pela dopamina fica exagerada em algumas áreas, e o antipsicótico reduz esse excesso."
+    },
+    {
+     "tipo": "figura",
+     "figura": "caminho-recuperacao",
+     "titulo": "A recuperação é um caminho",
+     "legenda": "Dias ruins e até recaídas podem acontecer. Com tratamento contínuo, a tendência é melhorar."
+    },
+    {
+     "tipo": "mitos",
+     "titulo": "Mitos e fatos",
+     "itens": [
+      {
+       "mito": "Pessoas com esquizofrenia são perigosas.",
+       "fato": "A grande maioria não é violenta. Elas têm mais risco de serem vítimas de violência do que de praticá-la."
+      },
+      {
+       "mito": "Se melhorou, pode parar o remédio.",
+       "fato": "A melhora vem justamente do tratamento. Parar aumenta muito o risco de nova crise. Qualquer mudança deve ser combinada com a equipe."
+      },
+      {
+       "mito": "Maconha acalma e não faz mal.",
+       "fato": "A maconha piora os sintomas e aumenta o risco de recaída."
+      }
+     ]
+    }
    ],
-   "ajuda": ["Pensamentos de se machucar ou de morrer.", "Vozes mandando fazer algo perigoso.", "Recusa total de comer ou beber, ou confusão intensa."],
+   "ajuda": [
+    "Pensamentos de se machucar ou de morrer.",
+    "Vozes mandando fazer algo perigoso.",
+    "Recusa total de comer ou beber, ou confusão intensa."
+   ],
    "fonte": "APA 2020 (tratamento da esquizofrenia); NICE CG178"
   },
   {
@@ -171,15 +1058,78 @@
    "titulo": "Sinais de recaída: meu plano",
    "subtitulo": "Perceber cedo para agir cedo",
    "publico": "Paciente e família",
-   "figura": "semaforo",
-   "figura_legenda": "Verde: estável. Amarelo: sinais de alerta. Vermelho: crise.",
    "blocos": [
-    {"tipo": "texto", "titulo": "Por que fazer um plano", "texto": "Uma crise raramente começa de um dia para o outro. Em geral, dias ou semanas antes aparecem **sinais de alerta**, que costumam se repetir de uma crise para outra. Quando você e a família conhecem esses sinais e sabem o que fazer, muitas crises podem ser evitadas ou ficar mais leves. Preencha este plano junto com a equipe e deixe uma cópia com alguém de confiança."},
-    {"tipo": "semaforo", "titulo": "Meu semáforo", "verde": ["Durmo em horários regulares", "Tomo o remédio todos os dias", "Mantenho minhas atividades e contatos", "Pensamentos organizados, me sinto tranquilo"], "amarelo": ["Sono pior ou trocado", "Ficar mais fechado no quarto, evitar pessoas", "Desconfiança, sensação de que falam de mim", "Irritação, ansiedade, dificuldade de concentração", "Esquecer ou pular o remédio", "Uso de álcool ou maconha", "Vozes ou ideias estranhas voltando, mesmo fracas"], "vermelho": ["Vozes fortes ou mandando fazer coisas", "Pensamentos de me machucar ou de morrer", "Agressividade ou ameaças", "Dias sem dormir ou sem comer", "Muita confusão, não reconhecer lugares ou pessoas"]},
-    {"tipo": "tabela", "titulo": "O que fazer em cada cor", "colunas": ["Cor", "O que fazer"], "linhas": [["Verde", "Manter o tratamento, a rotina e as consultas."], ["Amarelo", "Falar com a equipe ou o CAPS **nos próximos dias**, antes da consulta marcada. Reforçar o sono e o remédio, evitar álcool e drogas, diminuir o estresse."], ["Vermelho", "Procurar ajuda **no mesmo dia**: CAPS, UPA, pronto-socorro ou SAMU 192."]]},
-    {"tipo": "anotar", "titulo": "Meus sinais pessoais e contatos", "texto": "Meus primeiros sinais das últimas crises. Quem avisar. Telefone da equipe ou do CAPS.", "linhas_vazias": 6}
+    {
+     "tipo": "texto",
+     "titulo": "Por que fazer um plano",
+     "texto": "Uma crise raramente começa de um dia para o outro. Em geral, dias ou semanas antes aparecem **sinais de alerta**, que costumam se repetir de uma crise para outra. Quando você e a família conhecem esses sinais e sabem o que fazer, muitas crises podem ser evitadas ou ficar mais leves. Preencha este plano junto com a equipe e deixe uma cópia com alguém de confiança."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-sinais-recaida",
+     "titulo": "A recaída avisa antes",
+     "legenda": "Os sinais precoces aparecem dias ou semanas antes. Avisar a equipe nesse momento evita a crise."
+    },
+    {
+     "tipo": "semaforo",
+     "titulo": "Meu semáforo",
+     "verde": [
+      "Durmo em horários regulares",
+      "Tomo o remédio todos os dias",
+      "Mantenho minhas atividades e contatos",
+      "Pensamentos organizados, me sinto tranquilo"
+     ],
+     "amarelo": [
+      "Sono pior ou trocado",
+      "Ficar mais fechado no quarto, evitar pessoas",
+      "Desconfiança, sensação de que falam de mim",
+      "Irritação, ansiedade, dificuldade de concentração",
+      "Esquecer ou pular o remédio",
+      "Uso de álcool ou maconha",
+      "Vozes ou ideias estranhas voltando, mesmo fracas"
+     ],
+     "vermelho": [
+      "Vozes fortes ou mandando fazer coisas",
+      "Pensamentos de me machucar ou de morrer",
+      "Agressividade ou ameaças",
+      "Dias sem dormir ou sem comer",
+      "Muita confusão, não reconhecer lugares ou pessoas"
+     ]
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "O que fazer em cada cor",
+     "itens": [
+      {
+       "t": "Verde: estou estável",
+       "d": "Manter o tratamento, a rotina e as consultas.",
+       "icone": "check"
+      },
+      {
+       "t": "Amarelo: apareceram sinais de alerta",
+       "d": "Falar com a equipe ou o CAPS **nos próximos dias**, antes da consulta marcada. Reforçar o sono e o remédio, evitar álcool e drogas, diminuir o estresse.",
+       "icone": "telefone"
+      },
+      {
+       "t": "Vermelho: crise",
+       "d": "Procurar ajuda **no mesmo dia**: CAPS, UPA, pronto-socorro ou SAMU 192.",
+       "icone": "hospital",
+       "alerta": true
+      }
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Meus sinais pessoais e contatos",
+     "texto": "Meus primeiros sinais das últimas crises. Quem avisar. Telefone da equipe ou do CAPS.",
+     "linhas_vazias": 6
+    }
    ],
-   "ajuda": ["Pensamentos de se machucar ou de tirar a própria vida.", "Vozes mandando fazer algo perigoso, agressividade.", "Dias sem dormir, sem comer ou sem beber."],
+   "ajuda": [
+    "Pensamentos de se machucar ou de tirar a própria vida.",
+    "Vozes mandando fazer algo perigoso, agressividade.",
+    "Dias sem dormir, sem comer ou sem beber."
+   ],
    "fonte": "APA 2020 (tratamento da esquizofrenia); NICE CG178 (planos de crise e prevenção de recaída)"
   },
   {
@@ -188,11 +1138,95 @@
    "subtitulo": "O remédio que dura semanas ou meses",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "texto", "titulo": "O que é", "texto": "Alguns antipsicóticos existem em forma de **injeção de longa duração** (também chamada de depósito). O remédio fica guardado no músculo e é liberado aos poucos. Conforme o remédio, a aplicação é feita a cada 2 semanas, a cada mês, ou até a cada alguns meses.\n\nNão é castigo nem sinal de que o caso é mais grave. É uma forma prática de manter o tratamento, e muitas pessoas preferem assim."},
-    {"tipo": "lista", "titulo": "Vantagens", "itens": ["Não precisa lembrar de tomar comprimido todo dia.", "A equipe sabe que o remédio está no corpo, o que ajuda a entender se ele funciona.", "Reduz o risco de recaída e de internação, principalmente em quem já teve dificuldade com os comprimidos.", "Menos discussões em casa sobre ter tomado ou não o remédio."]},
-    {"tipo": "texto", "titulo": "O que esperar", "texto": "A aplicação é feita por um profissional de saúde, no braço ou no glúteo, na unidade ou no CAPS. Pode haver dor, vermelhidão ou endurecimento no local por alguns dias. Os efeitos colaterais são parecidos com os do mesmo remédio em comprimido: sono, ganho de peso, rigidez ou tremor, inquietação, alterações menstruais ou na vida sexual. Conte à equipe tudo o que notar: muitos efeitos podem ser ajustados.\n\nComo o remédio age por muito tempo, os efeitos também demoram a passar. Por isso, costuma-se testar antes a forma em comprimido."},
-    {"tipo": "fazer", "titulo": "Cuidados", "sim": ["Anote a data da próxima aplicação e peça lembrete.", "Se perder a data, procure a equipe **o quanto antes**: a demora pode baixar o nível do remédio.", "Mantenha as consultas e os exames de peso, glicose e colesterol."], "nao": ["Deixar de ir à aplicação porque está bem.", "Tomar outros remédios, álcool ou drogas sem conversar com a equipe."]},
-    {"tipo": "tabela", "titulo": "Minhas aplicações", "colunas": ["Data", "Remédio", "Local (braço ou glúteo)", "Próxima data", "Observações"], "linhas": [], "linhas_vazias": 6}
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "Alguns antipsicóticos existem em forma de **injeção de longa duração** (também chamada de depósito). O remédio fica guardado no músculo e é liberado aos poucos. Conforme o remédio, a aplicação é feita a cada 2 semanas, a cada mês, ou até a cada alguns meses.\n\nNão é castigo nem sinal de que o caso é mais grave. É uma forma prática de manter o tratamento, e muitas pessoas preferem assim."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-injetavel",
+     "titulo": "Por que o injetável protege"
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Vantagens",
+     "itens": [
+      {
+       "icone": "calendario",
+       "t": "Sem comprimido diário",
+       "d": "Não precisa lembrar de tomar todo dia."
+      },
+      {
+       "icone": "check",
+       "t": "Certeza do tratamento",
+       "d": "A equipe sabe que o remédio está no corpo e entende melhor se ele funciona."
+      },
+      {
+       "icone": "escudo",
+       "t": "Proteção contra recaídas",
+       "d": "Menos crises e internações, principalmente em quem teve dificuldade com os comprimidos."
+      },
+      {
+       "icone": "familia",
+       "t": "Menos discussões em casa",
+       "d": "Sobre ter tomado ou não o remédio."
+      }
+     ]
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "Como costuma ser",
+     "itens": [
+      {
+       "quando": "Antes",
+       "o_que": "Em geral, testa-se o mesmo remédio em comprimido para ver se ele é bem tolerado."
+      },
+      {
+       "quando": "Início",
+       "o_que": "Alguns injetáveis pedem duas aplicações próximas ou comprimido junto por algumas semanas."
+      },
+      {
+       "quando": "Manutenção",
+       "o_que": "Aplicações a cada 2 semanas, 1 mês ou alguns meses, conforme o remédio."
+      },
+      {
+       "quando": "Com o tempo",
+       "o_que": "O nível no sangue fica estável e os efeitos também demoram a passar se o remédio for parado."
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "O que esperar",
+     "texto": "A aplicação é feita por um profissional de saúde, no braço ou no glúteo, na unidade ou no CAPS. Pode haver dor, vermelhidão ou endurecimento no local por alguns dias. Os efeitos colaterais são parecidos com os do mesmo remédio em comprimido: sono, ganho de peso, rigidez ou tremor, inquietação, alterações menstruais ou na vida sexual. Conte à equipe tudo o que notar: muitos efeitos podem ser ajustados."
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Cuidados",
+     "sim": [
+      "Anote a data da próxima aplicação e peça lembrete.",
+      "Se perder a data, procure a equipe **o quanto antes**: a demora pode baixar o nível do remédio.",
+      "Mantenha as consultas e os exames de peso, glicose e colesterol."
+     ],
+     "nao": [
+      "Deixar de ir à aplicação porque está bem.",
+      "Tomar outros remédios, álcool ou drogas sem conversar com a equipe."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Minhas aplicações",
+     "colunas": [
+      "Data",
+      "Remédio",
+      "Braço ou glúteo",
+      "Próxima data",
+      "Observações"
+     ],
+     "linhas": [],
+     "linhas_vazias": 10
+    }
    ],
    "fonte": "APA 2020 (tratamento da esquizofrenia); NICE CG178"
   },
@@ -202,17 +1236,221 @@
    "subtitulo": "Como ajudar sem se esgotar",
    "publico": "Família",
    "blocos": [
-    {"tipo": "texto", "titulo": "O clima em casa faz diferença", "texto": "Estudos mostram que o ambiente familiar influencia o risco de recaída. Os pesquisadores chamam de **emoção expressa** alta um clima com muitas **críticas**, **hostilidade** ou **superproteção** (preocupação e controle excessivos). Isso não quer dizer que a família cause a doença. Quer dizer que um ambiente mais calmo protege a pessoa.\n\nFamílias que participam de psicoeducação aprendem a lidar melhor com a doença, e as recaídas diminuem."},
-    {"tipo": "fazer", "titulo": "No dia a dia", "sim": ["Fale com calma, em frases curtas e claras, uma coisa de cada vez.", "Elogie os pequenos avanços e esforços.", "Diante de um delírio, não discuta nem concorde: diga que entende que aquilo assusta e fale sobre o sentimento.", "Combine regras simples da casa, com clareza e poucos itens.", "Dê espaço: a pessoa às vezes precisa ficar mais quieta.", "Aprenda os sinais de recaída e tenha um plano de crise.", "Cuide de você: descanso, lazer, apoio de amigos e grupos de família."], "nao": ["Criticar, chamar de preguiçoso ou comparar com outras pessoas.", "Gritar, ameaçar ou discutir em momentos de tensão.", "Fazer tudo pela pessoa ou vigiar o tempo todo.", "Mudar ou suspender o remédio sem a equipe.", "Carregar tudo sozinho."]},
-    {"tipo": "lista", "titulo": "Onde buscar apoio", "itens": ["**CAPS** da sua região: muitos oferecem grupos e atendimento para familiares.", "UBS para cuidar da saúde física.", "Associações de familiares de pessoas com transtornos mentais, que existem em várias cidades: pergunte no CAPS."]},
-    {"tipo": "destaque", "titulo": "Lembre", "texto": "Você não é culpado pela doença e não precisa ter todas as respostas. Pedir ajuda também é cuidar."},
-    {"tipo": "anotar", "titulo": "Nosso combinado em casa", "linhas_vazias": 4}
+    {
+     "tipo": "texto",
+     "titulo": "O clima em casa faz diferença",
+     "texto": "Estudos mostram que o ambiente familiar influencia o risco de recaída. Os pesquisadores chamam de **emoção expressa** alta um clima com muitas **críticas**, **hostilidade** ou **superproteção** (preocupação e controle excessivos). Isso não quer dizer que a família cause a doença. Quer dizer que um ambiente mais calmo protege a pessoa.\n\nFamílias que participam de psicoeducação aprendem a lidar melhor com a doença, e as recaídas diminuem."
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "No dia a dia",
+     "sim": [
+      "Fale com calma, em frases curtas e claras, uma coisa de cada vez.",
+      "Elogie os pequenos avanços e esforços.",
+      "Combine regras simples da casa, com clareza e poucos itens.",
+      "Dê espaço: a pessoa às vezes precisa ficar mais quieta.",
+      "Aprenda os sinais de recaída e tenha um plano de crise.",
+      "Cuide de você: descanso, lazer, apoio de amigos e grupos de família."
+     ],
+     "nao": [
+      "Criticar, chamar de preguiçoso ou comparar com outras pessoas.",
+      "Gritar, ameaçar ou discutir em momentos de tensão.",
+      "Fazer tudo pela pessoa ou vigiar o tempo todo.",
+      "Mudar ou suspender o remédio sem a equipe.",
+      "Carregar tudo sozinho."
+     ]
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Quando a pessoa conta um delírio ou fala das vozes",
+     "itens": [
+      {
+       "t": "Escute com calma",
+       "d": "Sem rir, sem se assustar na frente dela.",
+       "icone": "conversa"
+      },
+      {
+       "t": "Não discuta nem concorde",
+       "d": "Tentar provar que é mentira costuma aumentar a desconfiança.",
+       "icone": "mao"
+      },
+      {
+       "t": "Fale do sentimento",
+       "d": "\"Eu entendo que isso te assusta. Estou aqui com você.\"",
+       "icone": "coracao"
+      },
+      {
+       "t": "Há risco para ela ou para alguém?",
+       "sim": "procure ajuda no mesmo dia (CAPS, UPA, SAMU 192).",
+       "nao": "ofereça algo que acalme e avise a equipe dos sinais."
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "rede-apoio",
+     "titulo": "Nossa rede de apoio",
+     "legenda": "Escreva quem pode ajudar em cada círculo: família, amigos e vizinhos, serviços de saúde como o CAPS e a UBS."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Onde buscar apoio",
+     "itens": [
+      "**CAPS** da sua região: muitos oferecem grupos e atendimento para familiares.",
+      "UBS para cuidar da saúde física.",
+      "Associações de familiares de pessoas com transtornos mentais, que existem em várias cidades: pergunte no CAPS."
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Lembre",
+     "texto": "Você não é culpado pela doença e não precisa ter todas as respostas. Pedir ajuda também é cuidar."
+    }
    ],
-   "ajuda": ["A pessoa fala em se matar ou em se machucar.", "Agressividade ou risco para alguém da casa.", "Recusa de comer, beber ou sair do quarto por dias."],
+   "ajuda": [
+    "A pessoa fala em se matar ou em se machucar.",
+    "Agressividade ou risco para alguém da casa.",
+    "Recusa de comer, beber ou sair do quarto por dias."
+   ],
    "fonte": "NICE CG178 (intervenção familiar); APA 2020; estudos de emoção expressa (Leff e Vaughn; Butzlaff e Hooley, 1998)"
+  },
+  {
+   "id": "como-tomar-antipsicotico",
+   "titulo": "Como tomar o antipsicótico",
+   "subtitulo": "Dicas para não esquecer e o que esperar",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que tomar todos os dias",
+     "texto": "O antipsicótico age aos poucos e protege contra novas crises **enquanto está sendo usado**. Esquecer doses com frequência ou parar quando melhora são as principais causas de recaída. Se tomar o remédio está difícil, por esquecimento, efeito colateral ou porque você não concorda com ele, **conte à equipe**: sempre há algo a ajustar."
+    },
+    {
+     "tipo": "figura",
+     "figura": "curva-remedio",
+     "titulo": "O que esperar com o tempo",
+     "legenda": "Os efeitos colaterais costumam ser mais fortes no começo e diminuir. A melhora vem em dias a semanas; a completa pode levar meses."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Dicas para não esquecer",
+     "itens": [
+      {
+       "icone": "celular",
+       "t": "Alarme no celular",
+       "d": "No mesmo horário todos os dias."
+      },
+      {
+       "icone": "banho",
+       "t": "Junto de um hábito",
+       "d": "Depois de escovar os dentes ou do café da manhã."
+      },
+      {
+       "icone": "calendario",
+       "t": "Marcar no calendário",
+       "d": "Um X em cada dia tomado."
+      },
+      {
+       "icone": "familia",
+       "t": "Ajuda combinada",
+       "d": "Alguém de casa lembra, sem cobrança."
+      },
+      {
+       "icone": "lista",
+       "t": "Receita em dia",
+       "d": "Renove antes de acabar e confira a quantidade em casa."
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "organizador",
+     "titulo": "Organizador semanal",
+     "legenda": "Monte a semana de uma vez. Assim fica fácil ver se a dose do dia já foi tomada."
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Se esquecer uma dose",
+     "sim": [
+      "Tome assim que lembrar, se ainda estiver perto do horário.",
+      "Se já estiver perto da próxima dose, pule a esquecida e siga o horário normal.",
+      "Pergunte à equipe a regra certa para o seu remédio."
+     ],
+     "nao": [
+      "Tomar dose dobrada para compensar.",
+      "Parar o remédio porque se sente bem ou por causa de um efeito colateral, sem falar com a equipe."
+     ]
+    }
+   ],
+   "fonte": "APA 2020 (tratamento da esquizofrenia); NICE CG178 (adesão e prevenção de recaída)"
+  },
+  {
+   "id": "saude-do-corpo",
+   "titulo": "Saúde do corpo com antipsicótico",
+   "subtitulo": "Peso, glicose, colesterol e coração",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que cuidar do corpo",
+     "texto": "Alguns antipsicóticos aumentam o apetite, o peso, a glicose e o colesterol. Somados ao cigarro e à vida parada, esses efeitos aumentam o risco de diabetes e de doenças do coração. A boa notícia: **exames regulares e pequenas mudanças** fazem diferença, e a equipe pode ajustar o remédio se os números subirem."
+    },
+    {
+     "tipo": "figura",
+     "figura": "prato",
+     "titulo": "O prato equilibrado",
+     "legenda": "Metade do prato com verduras e legumes, um quarto com arroz, feijão ou outro carboidrato e um quarto com proteína."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Pequenas mudanças que ajudam",
+     "itens": [
+      {
+       "icone": "agua",
+       "t": "Água em vez de refrigerante",
+       "d": "Sucos industrializados também têm muito açúcar."
+      },
+      {
+       "icone": "caminhada",
+       "t": "Caminhar 30 minutos",
+       "d": "Na maioria dos dias, pode ser em partes de 10."
+      },
+      {
+       "icone": "comida",
+       "t": "Lanches planejados",
+       "d": "Frutas em vez de biscoitos e salgadinhos."
+      },
+      {
+       "icone": "cigarro",
+       "t": "Parar de fumar",
+       "d": "O SUS oferece tratamento gratuito. Avise a equipe, pois o cigarro muda o nível de alguns remédios."
+      },
+      {
+       "icone": "balanca",
+       "t": "Pesar todo mês",
+       "d": "Ganho rápido nos primeiros meses merece conversa com a equipe."
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meus exames",
+     "texto": "Em geral são feitos no início, depois de 3 meses e depois uma vez por ano, ou conforme a equipe pedir.",
+     "colunas": [
+      "Data",
+      "Peso",
+      "Cintura",
+      "Pressão",
+      "Glicose",
+      "Colesterol"
+     ],
+     "linhas": [],
+     "linhas_vazias": 6
+    }
+   ],
+   "fonte": "APA 2020 (tratamento da esquizofrenia); NICE CG178 (monitoramento de saúde física); Consenso ADA/APA de monitoramento metabólico"
   }
  ],
-
  "Esquizofrenia resistente": [
   {
    "id": "o-que-e-resistente",
@@ -220,10 +1458,62 @@
    "subtitulo": "O que é esquizofrenia resistente ao tratamento",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "texto", "titulo": "O que significa", "texto": "Cerca de 3 em cada 10 pessoas com esquizofrenia continuam com sintomas importantes mesmo depois de usar **pelo menos dois antipsicóticos diferentes**, em dose e tempo adequados, tomados corretamente. Isso se chama esquizofrenia resistente ao tratamento.\n\nResistente não quer dizer sem saída. Quer dizer que é hora de uma estratégia diferente."},
-    {"tipo": "passos", "titulo": "O que a equipe verifica antes", "itens": ["Se o remédio foi mesmo tomado todos os dias (às vezes com dosagem no sangue ou injeção por um período).", "Se as doses e o tempo foram suficientes.", "Se há uso de álcool, maconha ou outras drogas.", "Se o diagnóstico está correto e se há outra doença atrapalhando."]},
-    {"tipo": "texto", "titulo": "A clozapina", "texto": "A **clozapina** é o remédio com melhor resultado nessa situação. Muitas pessoas que não melhoraram com outros remédios melhoram com ela, e ela também reduz o risco de suicídio. Quanto antes for iniciada, melhor.\n\nEla exige mais cuidados: exames de sangue regulares e atenção a alguns sinais. Veja a ficha sobre a clozapina. A melhora pode levar de semanas a alguns meses, e a equipe pode dosar o nível do remédio no sangue para ajustar."},
-    {"tipo": "lista", "titulo": "Outras ajudas", "itens": ["Terapia cognitivo-comportamental para lidar com vozes e ideias que persistem.", "Reabilitação e apoio para atividades, estudo e trabalho no CAPS.", "Em alguns casos, a equipe pode associar outro remédio ou a eletroconvulsoterapia (ECT), um tratamento seguro feito com anestesia."]}
+    {
+     "tipo": "texto",
+     "titulo": "O que significa",
+     "texto": "Cerca de 3 em cada 10 pessoas com esquizofrenia continuam com sintomas importantes mesmo depois de usar **pelo menos dois antipsicóticos diferentes**, em dose e tempo adequados, tomados corretamente. Isso se chama esquizofrenia resistente ao tratamento.\n\nResistente não quer dizer sem saída. Quer dizer que é hora de uma estratégia diferente."
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "O caminho até a clozapina",
+     "itens": [
+      {
+       "t": "O remédio foi tomado todos os dias?",
+       "d": "Às vezes a equipe dosa o nível no sangue ou usa injeção por um período.",
+       "icone": "remedio"
+      },
+      {
+       "t": "Dose e tempo foram suficientes?",
+       "d": "Pelo menos dois antipsicóticos diferentes, cada um por algumas semanas em dose adequada.",
+       "icone": "relogio"
+      },
+      {
+       "t": "Há álcool, maconha ou outras drogas?",
+       "d": "Elas atrapalham o efeito do tratamento.",
+       "icone": "proibido"
+      },
+      {
+       "t": "O diagnóstico está correto?",
+       "d": "E há outra doença atrapalhando?",
+       "icone": "medico"
+      },
+      {
+       "t": "Se ainda houver sintomas importantes: clozapina",
+       "d": "Quanto antes for iniciada, melhor.",
+       "icone": "check"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "A clozapina",
+     "texto": "A **clozapina** é o remédio com melhor resultado nessa situação. Muitas pessoas que não melhoraram com outros remédios melhoram com ela, e ela também reduz o risco de suicídio. Quanto antes for iniciada, melhor.\n\nEla exige mais cuidados: exames de sangue regulares e atenção a alguns sinais. Veja a ficha sobre a clozapina. A melhora pode levar de semanas a alguns meses, e a equipe pode dosar o nível do remédio no sangue para ajustar."
+    },
+    {
+     "tipo": "figura",
+     "figura": "caminho-recuperacao",
+     "titulo": "Melhora não é linha reta",
+     "legenda": "Com a clozapina, a melhora costuma vir aos poucos, ao longo de semanas a meses, com altos e baixos."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Outras ajudas",
+     "itens": [
+      "Terapia cognitivo-comportamental para lidar com vozes e ideias que persistem.",
+      "Reabilitação e apoio para atividades, estudo e trabalho no CAPS.",
+      "Em alguns casos, a equipe pode associar outro remédio ou a eletroconvulsoterapia (ECT), um tratamento seguro feito com anestesia."
+     ]
+    }
    ],
    "fonte": "Critérios TRRIP (Howes et al., 2017); APA 2020; NICE CG178"
   },
@@ -233,13 +1523,71 @@
    "subtitulo": "Um remédio muito eficaz que pede alguns cuidados",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "texto", "titulo": "Por que tantos cuidados", "texto": "A clozapina ajuda muitas pessoas que não melhoraram com outros remédios. Ela tem alguns efeitos raros, mas graves, que podem ser evitados ou tratados cedo quando **paciente e família sabem o que observar**. A dose é aumentada devagar, ao longo de semanas."},
-    {"tipo": "texto", "titulo": "Exame de sangue (hemograma)", "texto": "Raramente, a clozapina pode baixar muito os **glóbulos brancos**, as células que defendem o corpo contra infecções. Por isso o hemograma é obrigatório: **toda semana nas primeiras 18 semanas** e depois **uma vez por mês** enquanto usar o remédio. A farmácia pode pedir o resultado para liberar a clozapina. Não falte aos exames."},
-    {"tipo": "semaforo", "titulo": "Sinais de alarme", "verde": ["Sono e baba à noite, que costumam melhorar com o tempo", "Leve tontura ao levantar", "Aumento do apetite"], "amarelo": ["**Intestino preso**: menos de 3 evacuações por semana ou fezes duras. Avise a equipe logo", "**Salivação** que incomoda muito", "Ganho de peso rápido, muita sede ou urinar muito", "Tremores ou pequenos trancos no corpo"], "vermelho": ["**Febre**, dor de garganta, feridas na boca ou sinais de infecção", "**Dor no peito**, falta de ar, coração disparado ou cansaço fora do comum, principalmente no primeiro mês", "Barriga inchada e dura, dor forte na barriga, vômitos ou dias sem evacuar", "Convulsão ou desmaio"]},
-    {"tipo": "fazer", "titulo": "Cuidados do dia a dia", "sim": ["Beba bastante água, coma frutas, verduras e fibras e mexa o corpo para prevenir intestino preso. A equipe pode indicar laxante.", "Para a baba noturna, use uma toalha sobre o travesseiro e durma de lado.", "Levante devagar da cama ou da cadeira.", "Avise a equipe se **começar ou parar de fumar**: o cigarro muda muito o nível da clozapina no sangue.", "Informe qualquer médico ou dentista que usa clozapina."], "nao": ["Parar de repente ou ficar mais de 2 dias sem tomar. Se isso acontecer, **não volte à dose de antes**: fale com a equipe, pois pode ser preciso recomeçar devagar.", "Tomar álcool ou remédios que dão sono sem orientação.", "Ignorar febre ou intestino preso achando que é bobagem."]},
-    {"tipo": "destaque", "titulo": "Lembre", "texto": "Febre, dor no peito ou intestino muito preso não significam que o remédio deve ser abandonado, mas precisam de avaliação **no mesmo dia**."}
+    {
+     "tipo": "texto",
+     "titulo": "Por que tantos cuidados",
+     "texto": "A clozapina ajuda muitas pessoas que não melhoraram com outros remédios. Ela tem alguns efeitos raros, mas graves, que podem ser evitados ou tratados cedo quando **paciente e família sabem o que observar**. A dose é aumentada devagar, ao longo de semanas."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Exame de sangue (hemograma)",
+     "texto": "Raramente, a clozapina pode baixar muito os **glóbulos brancos**, as células que defendem o corpo contra infecções. Por isso o hemograma é obrigatório: **toda semana nas primeiras 18 semanas** e depois **uma vez por mês** enquanto usar o remédio. A farmácia pode pedir o resultado para liberar a clozapina. Não falte aos exames."
+    },
+    {
+     "tipo": "figura",
+     "figura": "clozapina-exames",
+     "titulo": "Calendário dos exames",
+     "legenda": "Toda semana nas primeiras 18 semanas; depois, uma vez por mês enquanto usar o remédio."
+    },
+    {
+     "tipo": "semaforo",
+     "titulo": "Sinais de alarme",
+     "verde": [
+      "Sono e baba à noite, que costumam melhorar com o tempo",
+      "Leve tontura ao levantar",
+      "Aumento do apetite"
+     ],
+     "amarelo": [
+      "**Intestino preso**: menos de 3 evacuações por semana ou fezes duras. Avise a equipe logo",
+      "**Salivação** que incomoda muito",
+      "Ganho de peso rápido, muita sede ou urinar muito",
+      "Tremores ou pequenos trancos no corpo"
+     ],
+     "vermelho": [
+      "**Febre**, dor de garganta, feridas na boca ou sinais de infecção",
+      "**Dor no peito**, falta de ar, coração disparado ou cansaço fora do comum, principalmente no primeiro mês",
+      "Barriga inchada e dura, dor forte na barriga, vômitos ou dias sem evacuar",
+      "Convulsão ou desmaio"
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Cuidados do dia a dia",
+     "sim": [
+      "Beba bastante água, coma frutas, verduras e fibras e mexa o corpo para prevenir intestino preso. A equipe pode indicar laxante.",
+      "Para a baba noturna, use uma toalha sobre o travesseiro e durma de lado.",
+      "Levante devagar da cama ou da cadeira.",
+      "Avise a equipe se **começar ou parar de fumar**: o cigarro muda muito o nível da clozapina no sangue.",
+      "Informe qualquer médico ou dentista que usa clozapina."
+     ],
+     "nao": [
+      "Parar de repente ou ficar mais de 2 dias sem tomar. Se isso acontecer, **não volte à dose de antes**: fale com a equipe, pois pode ser preciso recomeçar devagar.",
+      "Tomar álcool ou remédios que dão sono sem orientação.",
+      "Ignorar febre ou intestino preso achando que é bobagem."
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Lembre",
+     "texto": "Febre, dor no peito ou intestino muito preso não significam que o remédio deve ser abandonado, mas precisam de avaliação **no mesmo dia**."
+    }
    ],
-   "ajuda": ["Febre, dor de garganta forte ou sinais de infecção: procure atendimento e diga que usa clozapina.", "Dor no peito, falta de ar ou coração disparado.", "Barriga inchada e dura, vômitos ou vários dias sem evacuar.", "Convulsão ou desmaio."],
+   "ajuda": [
+    "Febre, dor de garganta forte ou sinais de infecção: procure atendimento e diga que usa clozapina.",
+    "Dor no peito, falta de ar ou coração disparado.",
+    "Barriga inchada e dura, vômitos ou vários dias sem evacuar.",
+    "Convulsão ou desmaio."
+   ],
    "fonte": "Bula da clozapina (Anvisa); APA 2020; NICE CG178; Maudsley Prescribing Guidelines"
   },
   {
@@ -248,16 +1596,145 @@
    "subtitulo": "Exames, intestino e sinais para levar à consulta",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "texto", "titulo": "Como usar", "texto": "Anote cada exame e marque, dia a dia, se houve evacuação. Leve esta folha às consultas e à farmácia. Se passar de 2 a 3 dias sem evacuar, ou se aparecer febre, avise a equipe."},
-    {"tipo": "tabela", "titulo": "Hemogramas", "colunas": ["Data", "Resultado dos glóbulos brancos", "Resultado dos neutrófilos", "Liberado? (sim ou não)", "Observações"], "linhas": [], "linhas_vazias": 8},
-    {"tipo": "tabela", "titulo": "Intestino e sinais da semana", "colunas": ["Semana", "Dias com evacuação (seg a dom)", "Febre?", "Dor no peito ou falta de ar?", "Salivação (0 a 3)", "Sono (0 a 3)"], "linhas": [], "linhas_vazias": 8},
-    {"tipo": "checklist", "titulo": "Minha lista", "itens": ["Sei a data do próximo hemograma", "Tenho laxante ou fibras em casa, conforme orientado", "A família conhece os sinais de alarme", "Avisei a equipe se comecei ou parei de fumar", "Levo o registro às consultas"]}
+    {
+     "tipo": "texto",
+     "titulo": "Como usar",
+     "texto": "Anote cada hemograma e, na segunda tabela, marque dia a dia o intestino e os sinais. Leve esta folha às consultas e à farmácia. Se passar de 2 a 3 dias sem evacuar, ou se aparecer febre, avise a equipe."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Hemogramas",
+     "colunas": [
+      "Data",
+      "Leucócitos",
+      "Neutrófilos",
+      "Liberado?",
+      "Observações"
+     ],
+     "linhas": [],
+     "linhas_vazias": 12
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Intestino e sinais do dia",
+     "texto": "Salivação: 0 nenhuma, 1 leve, 2 moderada, 3 intensa.",
+     "colunas": [
+      "Data",
+      "Evacuou?",
+      "Fezes duras?",
+      "Febre?",
+      "Dor no peito ou falta de ar?",
+      "Salivação 0 a 3",
+      "Observações"
+     ],
+     "linhas": [],
+     "linhas_vazias": 14
+    },
+    {
+     "tipo": "checklist",
+     "titulo": "Minha lista",
+     "itens": [
+      "Sei a data do próximo hemograma",
+      "Tenho laxante ou fibras em casa, conforme orientado",
+      "A família conhece os sinais de alarme",
+      "Avisei a equipe se comecei ou parei de fumar",
+      "Levo o registro às consultas"
+     ]
+    }
    ],
-   "ajuda": ["Febre, dor no peito, falta de ar ou barriga inchada com dor: procure atendimento no mesmo dia."],
-   "fonte": "Bula da clozapina (Anvisa); Maudsley Prescribing Guidelines"
+   "ajuda": [
+    "Febre, dor no peito, falta de ar ou barriga inchada com dor: procure atendimento no mesmo dia."
+   ],
+   "fonte": "Bula da clozapina (Anvisa); Maudsley Prescribing Guidelines",
+   "figura": "clozapina-exames",
+   "figura_legenda": "Hemograma toda semana nas primeiras 18 semanas e depois uma vez por mês."
+  },
+  {
+   "id": "clozapina-cartao",
+   "titulo": "Clozapina: primeiros meses e cartão de bolso",
+   "subtitulo": "O que acontece no começo e quem precisa saber",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "figura": "clozapina-exames",
+     "titulo": "Os exames de sangue"
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "Os primeiros meses",
+     "itens": [
+      {
+       "quando": "Semanas 1 a 4",
+       "o_que": "A dose sobe devagar. Mais sono, baba e tontura são comuns. Atenção a **febre, dor no peito e falta de ar**, mais prováveis nesse período."
+      },
+      {
+       "quando": "Até a semana 18",
+       "o_que": "Hemograma **toda semana**. Cuidado diário com o intestino."
+      },
+      {
+       "quando": "Depois da semana 18",
+       "o_que": "Hemograma **uma vez por mês**, enquanto usar o remédio."
+      },
+      {
+       "quando": "Meses",
+       "o_que": "A melhora dos sintomas aparece aos poucos. A equipe pode dosar o nível no sangue para ajustar."
+      }
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Avise que usa clozapina",
+     "itens": [
+      {
+       "icone": "medico",
+       "t": "Qualquer médico",
+       "d": "Inclusive em consultas de rotina."
+      },
+      {
+       "icone": "mao",
+       "t": "Dentista",
+       "d": "Antes de procedimentos e antibióticos."
+      },
+      {
+       "icone": "hospital",
+       "t": "Pronto-socorro",
+       "d": "Em qualquer febre ou infecção."
+      },
+      {
+       "icone": "remedio",
+       "t": "Farmácia",
+       "d": "Antes de comprar qualquer remédio novo."
+      },
+      {
+       "icone": "cigarro",
+       "t": "A equipe, se mudar o cigarro",
+       "d": "Começar ou parar de fumar muda muito o nível da clozapina."
+      }
+     ]
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Uso clozapina",
+     "icone": "alerta",
+     "texto": "Em caso de febre, dor de garganta ou infecção, peça **hemograma com urgência**.",
+     "itens": [
+      "Dor no peito, falta de ar ou coração disparado: avaliar o coração.",
+      "Barriga inchada ou dias sem evacuar: risco de intestino parado.",
+      "Se fiquei mais de 2 dias sem tomar, não retome a dose antiga: fale com a equipe.",
+      "Mudança no hábito de fumar altera o nível no sangue.",
+      "Equipe: ______________________"
+     ]
+    }
+   ],
+   "ajuda": [
+    "Febre, dor de garganta forte ou sinais de infecção.",
+    "Dor no peito, falta de ar ou coração disparado.",
+    "Barriga inchada e dura, vômitos ou vários dias sem evacuar."
+   ],
+   "fonte": "Bula da clozapina (Anvisa); Maudsley Prescribing Guidelines; APA 2020"
   }
  ],
-
  "Sintomas negativos": [
   {
    "id": "o-que-sao-negativos",
@@ -265,11 +1742,63 @@
    "subtitulo": "Quando a vontade, o prazer e a expressão diminuem",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "texto", "titulo": "O que são", "texto": "Na esquizofrenia, além das vozes e das ideias estranhas, podem aparecer sintomas que **tiram** coisas da pessoa. Por isso se chamam negativos. Eles fazem parte da doença e não são falta de caráter, preguiça ou má vontade."},
-    {"tipo": "lista", "titulo": "Os principais", "itens": ["**Falta de vontade e de iniciativa** (avolição): dificuldade de começar e manter tarefas, até as simples, como tomar banho.", "**Menos prazer** (anedonia), sobretudo em esperar que algo seja bom.", "**Isolamento**: menos interesse em estar com pessoas.", "**Fala reduzida** (alogia): responde pouco, conversa curta.", "**Expressão apagada**: rosto, voz e gestos mostram menos as emoções, mesmo quando a pessoa sente."]},
-    {"tipo": "texto", "titulo": "Primeiro, procurar outras causas", "texto": "Coisas parecidas podem vir de **depressão**, de **efeitos do remédio** (sono demais, rigidez), de vozes ou medo que fazem a pessoa se fechar, do uso de álcool ou maconha e de muito tempo sem atividades. A equipe verifica essas causas, porque muitas têm solução direta."},
-    {"tipo": "texto", "titulo": "Como se trata", "texto": "Os remédios ajudam menos nesses sintomas do que nas vozes. A equipe pode ajustar a dose ou trocar o antipsicótico. O que mais ajuda são as **atividades**: treino de habilidades sociais, exercício físico, reabilitação e apoio para estudo e trabalho, que o CAPS pode oferecer. A melhora costuma ser lenta, em meses, e cada pequeno passo conta."},
-    {"tipo": "destaque", "titulo": "Para lembrar", "texto": "A expressão apagada não quer dizer que a pessoa não sente. Muitas vezes ela sente, mas não consegue mostrar."}
+    {
+     "tipo": "texto",
+     "titulo": "O que são",
+     "texto": "Na esquizofrenia, além das vozes e das ideias estranhas, podem aparecer sintomas que **tiram** coisas da pessoa. Por isso se chamam negativos. Eles fazem parte da doença e não são falta de caráter, preguiça ou má vontade."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Os principais",
+     "itens": [
+      {
+       "icone": "pausa",
+       "t": "Falta de vontade e de iniciativa",
+       "d": "Avolição: dificuldade de começar e manter tarefas, até as simples, como tomar banho."
+      },
+      {
+       "icone": "triste",
+       "t": "Menos prazer",
+       "d": "Anedonia, sobretudo em esperar que algo seja bom."
+      },
+      {
+       "icone": "casa",
+       "t": "Isolamento",
+       "d": "Menos interesse em estar com pessoas."
+      },
+      {
+       "icone": "conversa",
+       "t": "Fala reduzida",
+       "d": "Alogia: responde pouco, conversa curta."
+      },
+      {
+       "icone": "sorriso",
+       "t": "Expressão apagada",
+       "d": "Rosto, voz e gestos mostram menos as emoções, mesmo quando a pessoa sente."
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Primeiro, procurar outras causas",
+     "texto": "Coisas parecidas podem vir de **depressão**, de **efeitos do remédio** (sono demais, rigidez), de vozes ou medo que fazem a pessoa se fechar, do uso de álcool ou maconha e de muito tempo sem atividades. A equipe verifica essas causas, porque muitas têm solução direta."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Como se trata",
+     "texto": "Os remédios ajudam menos nesses sintomas do que nas vozes. A equipe pode ajustar a dose ou trocar o antipsicótico. O que mais ajuda são as **atividades**: treino de habilidades sociais, exercício físico, reabilitação e apoio para estudo e trabalho, que o CAPS pode oferecer. A melhora costuma ser lenta, em meses, e cada pequeno passo conta."
+    },
+    {
+     "tipo": "figura",
+     "figura": "caminho-recuperacao",
+     "titulo": "Pequenos avanços somam",
+     "legenda": "A melhora dos sintomas negativos é lenta, em meses, com dias melhores e piores."
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Para lembrar",
+     "texto": "A expressão apagada não quer dizer que a pessoa não sente. Muitas vezes ela sente, mas não consegue mostrar."
+    }
    ],
    "fonte": "EPA 2021 (guia de sintomas negativos); APA 2020"
   },
@@ -281,15 +1810,184 @@
    "figura": "rotina-dia",
    "figura_legenda": "Uma rotina simples, com poucos compromissos fixos, é o ponto de partida.",
    "blocos": [
-    {"tipo": "fazer", "titulo": "O que ajuda", "sim": ["Combinar **metas pequenas e concretas**: tomar banho antes do almoço, caminhar 10 minutos, ajudar a pôr a mesa.", "Montar juntos uma rotina com horários para acordar, comer e dormir.", "Convidar para atividades em vez de cobrar: fazer junto no começo.", "Elogiar o esforço, não só o resultado.", "Aumentar a exigência aos poucos, quando uma etapa ficar fácil.", "Buscar oficinas e grupos do CAPS."], "nao": ["Críticas e comparações (\"na sua idade, seu primo já...\").", "Longos sermões sobre o futuro.", "Fazer tudo pela pessoa.", "Exigir muitas mudanças ao mesmo tempo."]},
-    {"tipo": "tabela", "titulo": "Plano da semana", "texto": "Escolham juntos de 1 a 3 atividades por dia. Marque quando fizer.", "colunas": ["Dia", "Atividade 1", "Atividade 2", "Atividade 3", "Como foi"], "linhas": [["Segunda", "", "", "", ""], ["Terça", "", "", "", ""], ["Quarta", "", "", "", ""], ["Quinta", "", "", "", ""], ["Sexta", "", "", "", ""], ["Sábado", "", "", "", ""], ["Domingo", "", "", "", ""]]},
-    {"tipo": "destaque", "titulo": "E você?", "texto": "Conviver com sintomas negativos cansa. Reserve tempo para si e procure grupos de familiares."}
+    {
+     "tipo": "fazer",
+     "titulo": "O que ajuda",
+     "sim": [
+      "Combinar **metas pequenas e concretas**: tomar banho antes do almoço, caminhar 10 minutos, ajudar a pôr a mesa.",
+      "Montar juntos uma rotina com horários para acordar, comer e dormir.",
+      "Convidar para atividades em vez de cobrar: fazer junto no começo.",
+      "Elogiar o esforço, não só o resultado.",
+      "Aumentar a exigência aos poucos, quando uma etapa ficar fácil.",
+      "Buscar oficinas e grupos do CAPS."
+     ],
+     "nao": [
+      "Críticas e comparações (\"na sua idade, seu primo já...\").",
+      "Longos sermões sobre o futuro.",
+      "Fazer tudo pela pessoa.",
+      "Exigir muitas mudanças ao mesmo tempo."
+     ]
+    },
+    {
+     "tipo": "ciclo",
+     "titulo": "Fazer vem antes da vontade",
+     "texto": "Esperar a vontade aparecer para agir costuma não funcionar. Começar pequeno ajuda a vontade a vir depois.",
+     "nome": "Pequenos passos",
+     "itens": [
+      "Uma tarefa bem pequena",
+      "Sensação de conquista",
+      "Um pouco mais de energia",
+      "Próximo passo, um pouco maior"
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Plano da semana",
+     "texto": "Escolham juntos de 1 a 3 atividades por dia. Marque quando fizer.",
+     "colunas": [
+      "Dia",
+      "Atividade 1",
+      "Atividade 2",
+      "Atividade 3",
+      "Como foi"
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "E você?",
+     "texto": "Conviver com sintomas negativos cansa. Reserve tempo para si e procure grupos de familiares."
+    }
    ],
-   "ajuda": ["Tristeza profunda, falas sobre morte ou desistir da vida: procure a equipe no mesmo dia."],
+   "ajuda": [
+    "Tristeza profunda, falas sobre morte ou desistir da vida: procure a equipe no mesmo dia."
+   ],
    "fonte": "EPA 2021 (guia de sintomas negativos); NICE CG178"
+  },
+  {
+   "id": "rotina-autocuidado",
+   "titulo": "Minha rotina de autocuidado",
+   "subtitulo": "Cuidar de si aos pouquinhos",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Comece pelo básico",
+     "texto": "Quando falta vontade, até as tarefas simples parecem pesadas. Não precisa fazer tudo. Escolha **uma ou duas coisas por dia** e marque quando fizer. O que conta é a repetição, não a perfeição."
+    },
+    {
+     "tipo": "figura",
+     "figura": "rotina-dia",
+     "titulo": "Um dia com rotina"
+    },
+    {
+     "tipo": "icones",
+     "titulo": "As bases do dia",
+     "itens": [
+      {
+       "icone": "sol",
+       "t": "Levantar em horário fixo",
+       "d": "E abrir a janela."
+      },
+      {
+       "icone": "banho",
+       "t": "Banho e roupa limpa",
+       "d": "Mesmo que não vá sair."
+      },
+      {
+       "icone": "prato",
+       "t": "Três refeições",
+       "d": "Em horários parecidos."
+      },
+      {
+       "icone": "remedio",
+       "t": "Remédio no horário",
+       "d": "Junto de um hábito fixo."
+      },
+      {
+       "icone": "caminhada",
+       "t": "Mexer o corpo",
+       "d": "10 minutos de caminhada já contam."
+      },
+      {
+       "icone": "conversa",
+       "t": "Falar com alguém",
+       "d": "Uma mensagem ou ligação por dia."
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Atividades e como me senti",
+     "texto": "Anote uma atividade por dia e dê nota de 0 a 10 para o prazer (quanto gostou) e para a conquista (quanto sentiu que conseguiu).",
+     "colunas": [
+      "Data",
+      "O que fiz",
+      "Prazer 0 a 10",
+      "Conquista 0 a 10"
+     ],
+     "linhas": [],
+     "linhas_vazias": 7
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Coisas de que eu gostava e posso tentar de novo",
+     "linhas_vazias": 4
+    }
+   ],
+   "fonte": "EPA 2021 (guia de sintomas negativos); NICE CG178 (reabilitação psicossocial)"
   }
  ],
-
  "Transtorno esquizoafetivo": [
   {
    "id": "o-que-e-esquizoafetivo",
@@ -297,12 +1995,77 @@
    "subtitulo": "Quando psicose e humor caminham juntos",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "texto", "titulo": "O que é", "texto": "No transtorno esquizoafetivo, a pessoa tem **sintomas psicóticos** (ouvir vozes, ter certezas que não correspondem à realidade) e também **episódios de humor**: depressão, euforia (mania) ou os dois. A diferença para outras doenças é que as vozes ou as ideias aparecem também em períodos em que o humor está normal.\n\nPor isso o diagnóstico depende da história inteira da doença, e às vezes muda ao longo dos anos. Isso não quer dizer que houve erro: a equipe vai conhecendo melhor o quadro."},
-    {"tipo": "lista", "titulo": "Os dois tipos", "itens": ["**Tipo bipolar**: já houve pelo menos um episódio de mania (muita energia, pouca necessidade de sono, falar muito, gastos, ideias de grandeza).", "**Tipo depressivo**: só houve episódios de depressão (tristeza, falta de prazer, cansaço, culpa)."]},
-    {"tipo": "texto", "titulo": "Como se trata", "texto": "Em geral o tratamento combina um **antipsicótico** com um remédio para o humor: um **estabilizador do humor** no tipo bipolar ou um **antidepressivo** no tipo depressivo. Alguns remédios exigem exames de sangue. A melhora costuma levar semanas, e o tratamento é de longo prazo.\n\nTambém ajudam: rotina de sono regular, evitar álcool e drogas, psicoeducação para a família, terapia e atividades no CAPS. Quando os remédios não funcionam, a clozapina é uma opção eficaz."},
-    {"tipo": "destaque", "titulo": "Importante", "texto": "O risco de suicídio é maior nessa doença, sobretudo nas fases de depressão. Falar sobre isso com a equipe não aumenta o risco: ajuda a proteger."}
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "No transtorno esquizoafetivo, a pessoa tem **sintomas psicóticos** (ouvir vozes, ter certezas que não correspondem à realidade) e também **episódios de humor**: depressão, euforia (mania) ou os dois. A diferença para outras doenças é que as vozes ou as ideias aparecem também em períodos em que o humor está normal.\n\nPor isso o diagnóstico depende da história inteira da doença, e às vezes muda ao longo dos anos. Isso não quer dizer que houve erro: a equipe vai conhecendo melhor o quadro."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Os dois tipos",
+     "itens": [
+      "**Tipo bipolar**: já houve pelo menos um episódio de mania (muita energia, pouca necessidade de sono, falar muito, gastos, ideias de grandeza).",
+      "**Tipo depressivo**: só houve episódios de depressão (tristeza, falta de prazer, cansaço, culpa)."
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "escala-humor",
+     "titulo": "O humor vai de um extremo ao outro",
+     "legenda": "De menos 3 (depressão grave) a mais 3 (euforia grave). No tipo depressivo, as oscilações ficam só do lado de baixo."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Como se trata",
+     "texto": "Em geral o tratamento combina um **antipsicótico** com um remédio para o humor. Alguns remédios exigem exames de sangue. A melhora costuma levar semanas, e o tratamento é de longo prazo. Quando os remédios não funcionam, a clozapina é uma opção eficaz."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "As partes do tratamento",
+     "itens": [
+      {
+       "icone": "remedio",
+       "t": "Antipsicótico",
+       "d": "Para vozes e ideias estranhas, e para prevenir crises."
+      },
+      {
+       "icone": "balanca",
+       "t": "Remédio do humor",
+       "d": "Estabilizador no tipo bipolar ou antidepressivo no tipo depressivo."
+      },
+      {
+       "icone": "cama",
+       "t": "Sono regular",
+       "d": "Dormir pouco pode disparar uma crise."
+      },
+      {
+       "icone": "proibido",
+       "t": "Sem álcool e drogas",
+       "d": "Pioram o humor e a psicose."
+      },
+      {
+       "icone": "familia",
+       "t": "Família informada",
+       "d": "Psicoeducação e plano de crise."
+      },
+      {
+       "icone": "conversa",
+       "t": "Terapia e CAPS",
+       "d": "Apoio, atividades e reabilitação."
+      }
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Importante",
+     "texto": "O risco de suicídio é maior nessa doença, sobretudo nas fases de depressão. Falar sobre isso com a equipe não aumenta o risco: ajuda a proteger."
+    }
    ],
-   "ajuda": ["Pensamentos de morte ou de se machucar.", "Vozes mandando fazer algo perigoso.", "Dias sem dormir com agitação e gastos ou comportamentos arriscados."],
+   "ajuda": [
+    "Pensamentos de morte ou de se machucar.",
+    "Vozes mandando fazer algo perigoso.",
+    "Dias sem dormir com agitação e gastos ou comportamentos arriscados."
+   ],
    "fonte": "DSM-5-TR (APA, 2022); APA 2020 (tratamento da esquizofrenia); CANMAT/ISBD 2018"
   },
   {
@@ -310,19 +2073,188 @@
    "titulo": "Meu plano de sinais de alerta",
    "subtitulo": "Psicose, depressão e euforia",
    "publico": "Paciente e família",
-   "figura": "semaforo",
    "blocos": [
-    {"tipo": "texto", "titulo": "Por que", "texto": "No transtorno esquizoafetivo, a crise pode começar pelo humor ou pela psicose. Conhecer os primeiros sinais de cada lado ajuda a agir antes que tudo piore. Preencha com a equipe e com alguém de confiança."},
-    {"tipo": "semaforo", "titulo": "Meu semáforo", "verde": ["Sono regular", "Remédios em dia", "Humor estável, atividades mantidas"], "amarelo": ["Dormir bem menos e não sentir cansaço, falar mais, gastar mais (sinais de euforia)", "Desânimo, isolamento, choro, perda de interesse (sinais de depressão)", "Desconfiança, vozes ou ideias estranhas voltando", "Pular remédio, beber ou usar drogas"], "vermelho": ["Pensamentos de morte ou de se machucar", "Vozes mandando fazer coisas", "Dias sem dormir, agitação intensa, agressividade", "Não comer ou não sair da cama por dias"]},
-    {"tipo": "tabela", "titulo": "O que fazer", "colunas": ["Cor", "Ação"], "linhas": [["Verde", "Manter tratamento, rotina e consultas."], ["Amarelo", "Avisar a equipe ou o CAPS nos próximos dias. Proteger o sono, evitar álcool e drogas, reduzir o estresse."], ["Vermelho", "Procurar ajuda no mesmo dia: CAPS, UPA, pronto-socorro, SAMU 192."]]},
-    {"tipo": "tabela", "titulo": "Registro do humor", "texto": "Marque uma nota por dia: de menos 3 (muito deprimido) a mais 3 (muito eufórico). Anote também horas de sono e se houve vozes.", "colunas": ["Data", "Humor (menos 3 a mais 3)", "Horas de sono", "Vozes ou ideias estranhas?", "Remédios tomados?"], "linhas": [], "linhas_vazias": 10},
-    {"tipo": "anotar", "titulo": "Meus contatos", "linhas_vazias": 3}
+    {
+     "tipo": "texto",
+     "titulo": "Por que",
+     "texto": "No transtorno esquizoafetivo, a crise pode começar pelo humor ou pela psicose. Conhecer os primeiros sinais de cada lado ajuda a agir antes que tudo piore. Preencha com a equipe e com alguém de confiança."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-sinais-recaida",
+     "titulo": "A recaída avisa antes"
+    },
+    {
+     "tipo": "semaforo",
+     "titulo": "Meu semáforo",
+     "verde": [
+      "Sono regular",
+      "Remédios em dia",
+      "Humor estável, atividades mantidas"
+     ],
+     "amarelo": [
+      "Dormir bem menos e não sentir cansaço, falar mais, gastar mais (sinais de euforia)",
+      "Desânimo, isolamento, choro, perda de interesse (sinais de depressão)",
+      "Desconfiança, vozes ou ideias estranhas voltando",
+      "Pular remédio, beber ou usar drogas"
+     ],
+     "vermelho": [
+      "Pensamentos de morte ou de se machucar",
+      "Vozes mandando fazer coisas",
+      "Dias sem dormir, agitação intensa, agressividade",
+      "Não comer ou não sair da cama por dias"
+     ]
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "O que fazer",
+     "itens": [
+      {
+       "t": "Verde",
+       "d": "Manter tratamento, rotina e consultas.",
+       "icone": "check"
+      },
+      {
+       "t": "Amarelo",
+       "d": "Avisar a equipe ou o CAPS nos próximos dias. Proteger o sono, evitar álcool e drogas, reduzir o estresse.",
+       "icone": "telefone"
+      },
+      {
+       "t": "Vermelho",
+       "d": "Procurar ajuda no mesmo dia: CAPS, UPA, pronto-socorro, SAMU 192.",
+       "icone": "hospital",
+       "alerta": true
+      }
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Meus contatos",
+     "linhas_vazias": 3
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Como dar nota ao humor",
+     "cores": "humor",
+     "itens": [
+      {
+       "nivel": "-3",
+       "texto": "Muito deprimido: quase não sai da cama, sem esperança."
+      },
+      {
+       "nivel": "-2",
+       "texto": "Deprimido: tarefas muito difíceis."
+      },
+      {
+       "nivel": "-1",
+       "texto": "Um pouco para baixo, mas dá conta do dia."
+      },
+      {
+       "nivel": "0",
+       "texto": "Humor estável."
+      },
+      {
+       "nivel": "+1",
+       "texto": "Um pouco acelerado, mais animado que o normal."
+      },
+      {
+       "nivel": "+2",
+       "texto": "Eufórico ou irritado, dorme pouco, fala e gasta mais."
+      },
+      {
+       "nivel": "+3",
+       "texto": "Muito eufórico ou agitado, fora de controle."
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Registro do humor",
+     "texto": "Marque uma nota por dia, usando a escala acima. Anote também horas de sono e se houve vozes.",
+     "colunas": [
+      "Data",
+      "Humor -3 a +3",
+      "Horas de sono",
+      "Vozes ou ideias estranhas?",
+      "Remédios tomados?"
+     ],
+     "linhas": [],
+     "linhas_vazias": 14
+    }
    ],
-   "ajuda": ["Pensamentos de morte ou de se machucar.", "Vozes mandando fazer algo perigoso ou agressividade."],
+   "ajuda": [
+    "Pensamentos de morte ou de se machucar.",
+    "Vozes mandando fazer algo perigoso ou agressividade."
+   ],
    "fonte": "APA 2020; NICE CG178; CANMAT/ISBD 2018"
+  },
+  {
+   "id": "perguntas-consulta-esquizoafetivo",
+   "titulo": "Perguntas para levar à consulta",
+   "subtitulo": "Decidir o tratamento junto com a equipe",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "A consulta também é sua",
+     "texto": "O tratamento funciona melhor quando você entende o porquê de cada remédio e participa das decisões. Leve suas dúvidas anotadas, e, se quiser, uma pessoa de confiança."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Ideias de perguntas",
+     "itens": [
+      {
+       "icone": "remedio",
+       "t": "Sobre os remédios",
+       "d": "Para que serve cada um? Em quanto tempo devo notar melhora?"
+      },
+      {
+       "icone": "alerta",
+       "t": "Efeitos colaterais",
+       "d": "Quais são os mais comuns? O que faço se aparecerem?"
+      },
+      {
+       "icone": "lista",
+       "t": "Exames",
+       "d": "Quais exames preciso fazer e com que frequência?"
+      },
+      {
+       "icone": "calendario",
+       "t": "Tempo de tratamento",
+       "d": "Por quanto tempo vou precisar dos remédios?"
+      },
+      {
+       "icone": "telefone",
+       "t": "Crise",
+       "d": "Com quem falo se os sinais de alerta aparecerem?"
+      },
+      {
+       "icone": "escola",
+       "t": "Vida prática",
+       "d": "Posso trabalhar, estudar, dirigir, engravidar?"
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "balanca",
+     "titulo": "Pesar uma mudança de tratamento",
+     "legenda": "Antes de mudar ou parar um remédio, converse com a equipe sobre os ganhos e as perdas de cada lado."
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Minhas perguntas",
+     "linhas_vazias": 5
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Respostas e combinados",
+     "linhas_vazias": 4
+    }
+   ],
+   "fonte": "NICE CG178 (decisão compartilhada); APA 2020"
   }
  ],
-
  "Psicose no Parkinson": [
   {
    "id": "visoes-no-parkinson",
@@ -330,12 +2262,83 @@
    "subtitulo": "O que são e como a família pode ajudar",
    "publico": "Família",
    "blocos": [
-    {"tipo": "texto", "titulo": "O que acontece", "texto": "Ao longo da doença de Parkinson, muitas pessoas passam a **ver coisas que não estão lá**: pessoas, crianças ou animais dentro de casa, vultos pelo canto do olho, objetos que parecem virar outra coisa. Algumas sentem que há alguém ao lado. Outras passam a **desconfiar** sem motivo, por exemplo de traição, de roubo ou de estranhos em casa.\n\nIsso acontece por mudanças da própria doença e, muitas vezes, por **efeito dos remédios** do Parkinson. É mais comum em pessoas mais velhas, com problemas de visão ou de memória."},
-    {"tipo": "fazer", "titulo": "Como agir", "sim": ["Manter a calma e falar com tranquilidade.", "Acolher o medo: \"eu entendo que isso assusta, estou aqui\".", "Acender a luz e deixar a casa bem iluminada ao entardecer.", "Garantir óculos limpos e adequados.", "Anotar quando as visões acontecem e se houve mudança de remédio.", "Levar a lista completa de remédios às consultas."], "nao": ["Discutir ou tentar provar que a visão não é real.", "Rir ou brigar por causa das desconfianças.", "Mudar ou suspender remédios do Parkinson por conta própria: isso pode travar os movimentos."]},
-    {"tipo": "texto", "titulo": "Quando é urgente", "texto": "Se a confusão **começou de repente**, se há dias muito melhores e outros muito piores, sonolência ou agitação fora do comum, pode ser **delirium**, causado por infecção (de urina, pulmão), desidratação, prisão de ventre ou remédio novo. Isso precisa de avaliação médica rápida."},
-    {"tipo": "tabela", "titulo": "Registro", "colunas": ["Data e hora", "O que viu ou pensou", "Assustou?", "Remédio novo ou mudança?", "Outros sinais (febre, confusão)"], "linhas": [], "linhas_vazias": 7}
+    {
+     "tipo": "texto",
+     "titulo": "O que acontece",
+     "texto": "Ao longo da doença de Parkinson, muitas pessoas passam a **ver coisas que não estão lá**: pessoas, crianças ou animais dentro de casa, vultos pelo canto do olho, objetos que parecem virar outra coisa. Algumas sentem que há alguém ao lado. Outras passam a **desconfiar** sem motivo, por exemplo de traição, de roubo ou de estranhos em casa.\n\nIsso acontece por mudanças da própria doença e, muitas vezes, por **efeito dos remédios** do Parkinson. É mais comum em pessoas mais velhas, com problemas de visão ou de memória."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-parkinson",
+     "titulo": "Por que as visões aparecem"
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Quando aparece uma visão ou desconfiança",
+     "itens": [
+      {
+       "t": "Mantenha a calma",
+       "d": "Fale com tranquilidade e sem discutir se a visão é real.",
+       "icone": "respirar"
+      },
+      {
+       "t": "A pessoa está assustada?",
+       "sim": "acolha o medo (\"eu entendo que isso assusta, estou aqui\") e acenda a luz.",
+       "nao": "se ela sabe que não é real, muitas vezes basta anotar."
+      },
+      {
+       "t": "Começou de repente, com febre, confusão ou sonolência?",
+       "sim": "pode ser delirium: procure avaliação médica no mesmo dia.",
+       "nao": "anote no registro e leve à próxima consulta."
+      },
+      {
+       "t": "Nunca mude os remédios do Parkinson por conta própria",
+       "d": "Isso pode travar os movimentos.",
+       "icone": "alerta",
+       "alerta": true
+      }
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Como agir",
+     "sim": [
+      "Manter a calma e falar com tranquilidade.",
+      "Acolher o medo: \"eu entendo que isso assusta, estou aqui\".",
+      "Acender a luz e deixar a casa bem iluminada ao entardecer.",
+      "Garantir óculos limpos e adequados.",
+      "Anotar quando as visões acontecem e se houve mudança de remédio.",
+      "Levar a lista completa de remédios às consultas."
+     ],
+     "nao": [
+      "Discutir ou tentar provar que a visão não é real.",
+      "Rir ou brigar por causa das desconfianças.",
+      "Mudar ou suspender remédios do Parkinson por conta própria: isso pode travar os movimentos."
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Quando é urgente",
+     "texto": "Se a confusão **começou de repente**, se há dias muito melhores e outros muito piores, sonolência ou agitação fora do comum, pode ser **delirium**, causado por infecção (de urina, pulmão), desidratação, prisão de ventre ou remédio novo. Isso precisa de avaliação médica rápida."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Registro",
+     "colunas": [
+      "Data e hora",
+      "O que viu ou pensou",
+      "Assustou?",
+      "Mudou remédio?",
+      "Febre ou confusão?"
+     ],
+     "linhas": [],
+     "linhas_vazias": 7
+    }
    ],
-   "ajuda": ["Confusão que começou de repente, febre, parar de comer ou beber.", "Agressividade ou risco de queda por fugir das visões."],
+   "ajuda": [
+    "Confusão que começou de repente, febre, parar de comer ou beber.",
+    "Agressividade ou risco de queda por fugir das visões."
+   ],
    "fonte": "Critérios NINDS-NIMH (Ravina et al., 2007); MDS Evidence-Based Medicine Review 2019"
   },
   {
@@ -344,14 +2347,136 @@
    "subtitulo": "Alguns ajudam e outros podem piorar muito",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "passos", "titulo": "Como a equipe costuma tratar", "itens": ["Procurar e tratar causas clínicas, como infecção, desidratação ou prisão de ventre.", "Rever os remédios, reduzindo aos poucos os que mais causam visões e mantendo o que for essencial para o movimento. Isso é feito **só pela equipe**.", "Se houver problema de memória, alguns remédios para memória podem diminuir as visões.", "Se as visões ou desconfianças continuarem incomodando, usar um antipsicótico seguro para o Parkinson, em dose baixa."]},
-    {"tipo": "texto", "titulo": "Antipsicóticos: cuidado", "texto": "A maioria dos antipsicóticos **piora muito os movimentos** de quem tem Parkinson e pode ser perigosa. Os mais usados com segurança são a **quetiapina** e a **clozapina**, em doses baixas. A clozapina exige exames de sangue regulares.\n\nEvite remédios como haloperidol, risperidona e olanzapina, e também remédios para enjoo como metoclopramida e bromoprida. Em atendimentos de emergência ou internação, **avise sempre que a pessoa tem Parkinson**."},
-    {"tipo": "texto", "titulo": "Visões que não incomodam", "texto": "Quando a pessoa sabe que a visão não é real e ela não assusta, muitas vezes não é preciso remédio novo. A decisão é tomada junto com a equipe."},
-    {"tipo": "checklist", "titulo": "Leve para a consulta", "itens": ["Lista de todos os remédios, com doses e horários, inclusive os para bexiga, dor, sono e enjoo", "Mudanças de remédio nos últimos meses", "Registro das visões e desconfianças", "Mudanças na memória, no sono ou nos movimentos"]},
-    {"tipo": "anotar", "titulo": "Remédios que devem ser evitados para esta pessoa", "linhas_vazias": 3}
+    {
+     "tipo": "figura",
+     "figura": "pe-parkinson",
+     "titulo": "Um equilíbrio delicado"
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Como a equipe costuma tratar",
+     "itens": [
+      "Procurar e tratar causas clínicas, como infecção, desidratação ou prisão de ventre.",
+      "Rever os remédios, reduzindo aos poucos os que mais causam visões e mantendo o que for essencial para o movimento. Isso é feito **só pela equipe**.",
+      "Se houver problema de memória, alguns remédios para memória podem diminuir as visões.",
+      "Se as visões ou desconfianças continuarem incomodando, usar um antipsicótico seguro para o Parkinson, em dose baixa."
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Antipsicóticos: cuidado",
+     "texto": "A maioria dos antipsicóticos **piora muito os movimentos** de quem tem Parkinson e pode ser perigosa. Os mais usados com segurança são a **quetiapina** e a **clozapina**, em doses baixas. A clozapina exige exames de sangue regulares.\n\nEvite remédios como haloperidol, risperidona e olanzapina, e também remédios para enjoo como metoclopramida e bromoprida. Em atendimentos de emergência ou internação, **avise sempre que a pessoa tem Parkinson**."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Visões que não incomodam",
+     "texto": "Quando a pessoa sabe que a visão não é real e ela não assusta, muitas vezes não é preciso remédio novo. A decisão é tomada junto com a equipe."
+    },
+    {
+     "tipo": "checklist",
+     "titulo": "Leve para a consulta",
+     "itens": [
+      "Lista de todos os remédios, com doses e horários, inclusive os para bexiga, dor, sono e enjoo",
+      "Mudanças de remédio nos últimos meses",
+      "Registro das visões e desconfianças",
+      "Mudanças na memória, no sono ou nos movimentos"
+     ]
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Tenho doença de Parkinson",
+     "icone": "alerta",
+     "texto": "Tenho **sensibilidade grave a antipsicóticos**. Muitos deles podem piorar muito meus movimentos.",
+     "itens": [
+      "Evitar: haloperidol, risperidona, olanzapina.",
+      "Evitar para enjoo: metoclopramida e bromoprida.",
+      "Não suspender meus remédios do Parkinson de repente.",
+      "Remédios que uso: ______________________",
+      "Contato: ______________________"
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Remédios que devem ser evitados para esta pessoa",
+     "linhas_vazias": 3
+    }
    ],
-   "ajuda": ["Rigidez intensa, febre e confusão depois de um remédio novo ou de suspender remédio do Parkinson.", "Confusão súbita, sonolência excessiva ou quedas repetidas."],
+   "ajuda": [
+    "Rigidez intensa, febre e confusão depois de um remédio novo ou de suspender remédio do Parkinson.",
+    "Confusão súbita, sonolência excessiva ou quedas repetidas."
+   ],
    "fonte": "MDS Evidence-Based Medicine Review 2019; American Geriatrics Society Beers Criteria 2023"
+  },
+  {
+   "id": "casa-segura-parkinson",
+   "titulo": "Casa segura e rotina",
+   "subtitulo": "Ambiente que diminui visões, confusão e quedas",
+   "publico": "Família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O ambiente ajuda",
+     "texto": "Sombras, pouca luz, barulho e mudanças de rotina facilitam as visões e a confusão, principalmente ao entardecer. Pequenos ajustes na casa e na rotina deixam a pessoa mais segura e tranquila."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Ajustes na casa",
+     "itens": [
+      {
+       "icone": "luz",
+       "t": "Boa iluminação",
+       "d": "Acenda as luzes antes de escurecer; luz noturna no quarto e no caminho do banheiro."
+      },
+      {
+       "icone": "casa",
+       "t": "Menos sombras e objetos",
+       "d": "Roupas penduradas e objetos em cantos escuros viram \"pessoas\"."
+      },
+      {
+       "icone": "relogio",
+       "t": "Relógio e calendário à vista",
+       "d": "Ajudam a pessoa a se orientar."
+      },
+      {
+       "icone": "agua",
+       "t": "Água e intestino",
+       "d": "Desidratação e intestino preso aumentam a confusão."
+      },
+      {
+       "icone": "idoso",
+       "t": "Prevenir quedas",
+       "d": "Tire tapetes soltos, use barras de apoio e calçado firme."
+      },
+      {
+       "icone": "cama",
+       "t": "Sono regular",
+       "d": "Horários fixos, e pouco cochilo durante o dia."
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "iceberg",
+     "titulo": "Por trás da agitação",
+     "legenda": "Quando a pessoa fica agitada ou recusa ajuda, procure causas escondidas: dor, fome, intestino preso, infecção, medo."
+    },
+    {
+     "tipo": "checklist",
+     "titulo": "Rotina que ajuda",
+     "itens": [
+      "Remédios do Parkinson em horários certos todos os dias",
+      "Óculos limpos e aparelho auditivo, se usar",
+      "Atividades e visitas pela manhã, quando costuma estar melhor",
+      "Rotina calma ao entardecer",
+      "Cuidador também descansa e pede ajuda"
+     ]
+    }
+   ],
+   "ajuda": [
+    "Confusão que começou de repente, febre ou parar de comer e beber.",
+    "Queda com batida na cabeça ou dor forte."
+   ],
+   "fonte": "MDS Evidence-Based Medicine Review 2019; Critérios NINDS-NIMH (Ravina et al., 2007)"
   }
  ]
 }

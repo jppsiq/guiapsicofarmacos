@@ -4,22 +4,41 @@
    "fonte": "DSM-5-TR (APA, 2022): episódio depressivo maior no contexto de transtorno bipolar I ou II",
    "cid": "CID-10 F31.3, F31.4, F31.5; CID-11 6A60 (tipo I), 6A61 (tipo II)",
    "itens": [
-    {"r": "A", "t": "Cinco ou mais dos sintomas abaixo no mesmo período de 2 semanas, representando mudança em relação ao funcionamento prévio; pelo menos um deve ser humor deprimido ou perda de interesse ou prazer.", "sub": [
-     "Humor deprimido na maior parte do dia, quase todos os dias (em crianças e adolescentes pode ser irritável), por relato ou observação de terceiros.",
-     "Redução acentuada de interesse ou prazer em quase todas as atividades.",
-     "Perda ou ganho de peso significativo (mais de 5% em um mês) ou alteração do apetite quase diária.",
-     "Insônia ou hipersonia quase diária.",
-     "Agitação ou retardo psicomotor observável por outros, não apenas sensação subjetiva.",
-     "Fadiga ou perda de energia quase diária.",
-     "Sentimento de inutilidade ou culpa excessiva ou inapropriada (pode ser delirante).",
-     "Dificuldade de pensar, concentrar-se ou decidir, quase diária.",
-     "Pensamentos recorrentes de morte, ideação suicida (com ou sem plano) ou tentativa de suicídio."
-    ]},
-    {"r": "B", "t": "Os sintomas causam sofrimento clinicamente significativo ou prejuízo social, ocupacional ou em outra área importante."},
-    {"r": "C", "t": "O episódio não é atribuível a efeito fisiológico de substância ou a outra condição médica."},
-    {"r": "Bipolar I", "t": "Há pelo menos um episódio maníaco ao longo da vida (atual ou passado). O episódio depressivo não é exigido para o diagnóstico, mas ocorre na maioria dos pacientes."},
-    {"r": "Bipolar II", "t": "Há pelo menos um episódio hipomaníaco e pelo menos um episódio depressivo maior, sem nunca ter havido episódio maníaco; os sintomas depressivos ou a alternância imprevisível causam sofrimento ou prejuízo."},
-    {"r": "Exclusão", "t": "Os episódios não são mais bem explicados por transtorno esquizoafetivo nem se sobrepõem a esquizofrenia, transtorno esquizofreniforme, delirante ou outro transtorno psicótico."}
+    {
+     "r": "A",
+     "t": "Cinco ou mais dos sintomas abaixo no mesmo período de 2 semanas, representando mudança em relação ao funcionamento prévio; pelo menos um deve ser humor deprimido ou perda de interesse ou prazer.",
+     "sub": [
+      "Humor deprimido na maior parte do dia, quase todos os dias (em crianças e adolescentes pode ser irritável), por relato ou observação de terceiros.",
+      "Redução acentuada de interesse ou prazer em quase todas as atividades.",
+      "Perda ou ganho de peso significativo (mais de 5% em um mês) ou alteração do apetite quase diária.",
+      "Insônia ou hipersonia quase diária.",
+      "Agitação ou retardo psicomotor observável por outros, não apenas sensação subjetiva.",
+      "Fadiga ou perda de energia quase diária.",
+      "Sentimento de inutilidade ou culpa excessiva ou inapropriada (pode ser delirante).",
+      "Dificuldade de pensar, concentrar-se ou decidir, quase diária.",
+      "Pensamentos recorrentes de morte, ideação suicida (com ou sem plano) ou tentativa de suicídio."
+     ]
+    },
+    {
+     "r": "B",
+     "t": "Os sintomas causam sofrimento clinicamente significativo ou prejuízo social, ocupacional ou em outra área importante."
+    },
+    {
+     "r": "C",
+     "t": "O episódio não é atribuível a efeito fisiológico de substância ou a outra condição médica."
+    },
+    {
+     "r": "Bipolar I",
+     "t": "Há pelo menos um episódio maníaco ao longo da vida (atual ou passado). O episódio depressivo não é exigido para o diagnóstico, mas ocorre na maioria dos pacientes."
+    },
+    {
+     "r": "Bipolar II",
+     "t": "Há pelo menos um episódio hipomaníaco e pelo menos um episódio depressivo maior, sem nunca ter havido episódio maníaco; os sintomas depressivos ou a alternância imprevisível causam sofrimento ou prejuízo."
+    },
+    {
+     "r": "Exclusão",
+     "t": "Os episódios não são mais bem explicados por transtorno esquizoafetivo nem se sobrepõem a esquizofrenia, transtorno esquizofreniforme, delirante ou outro transtorno psicótico."
+    }
    ],
    "especificadores": [
     "Com características mistas: pelo menos 3 sintomas maníacos ou hipomaníacos durante a maioria dos dias do episódio (humor elevado, grandiosidade, loquacidade, fuga de ideias ou pensamento acelerado, aumento de energia ou atividade dirigida, envolvimento em atividades de risco, menor necessidade de sono). Irritabilidade, distraibilidade e agitação não contam por se sobreporem.",
@@ -73,14 +92,14 @@
    ]
   },
   "diferencial": [
-    "Transtorno depressivo maior unipolar: ausência de hipomania ou mania após anamnese com familiar; manter vigilância, pois parte dos casos se revela bipolar ao longo dos anos.",
-    "Depressão com características mistas: pode ocorrer em unipolar e bipolar; muda a escolha, pois antidepressivo isolado tende a piorar.",
-    "Transtorno de personalidade borderline: oscilações de horas, reativas a eventos interpessoais, sem episódios sustentados de dias com aumento de energia e menor necessidade de sono; as duas condições podem coexistir.",
-    "Ciclotimia: numerosos períodos hipomaníacos e depressivos subsindrômicos por 2 anos ou mais, sem episódio depressivo maior.",
-    "Transtorno esquizoafetivo: psicose de 2 semanas ou mais sem sintomas de humor.",
-    "Depressão induzida por substância (álcool, abstinência de cocaína e estimulantes, corticoides, interferona) ou por condição médica (hipotireoidismo, inclusive o induzido por lítio; doença de Parkinson; esclerose múltipla).",
-    "TDAH: desatenção e inquietação crônicas desde a infância, sem episodicidade.",
-    "Efeitos adversos: sedação e apatia por antipsicótico, acatisia confundida com ansiedade ou mistura."
+   "Transtorno depressivo maior unipolar: ausência de hipomania ou mania após anamnese com familiar; manter vigilância, pois parte dos casos se revela bipolar ao longo dos anos.",
+   "Depressão com características mistas: pode ocorrer em unipolar e bipolar; muda a escolha, pois antidepressivo isolado tende a piorar.",
+   "Transtorno de personalidade borderline: oscilações de horas, reativas a eventos interpessoais, sem episódios sustentados de dias com aumento de energia e menor necessidade de sono; as duas condições podem coexistir.",
+   "Ciclotimia: numerosos períodos hipomaníacos e depressivos subsindrômicos por 2 anos ou mais, sem episódio depressivo maior.",
+   "Transtorno esquizoafetivo: psicose de 2 semanas ou mais sem sintomas de humor.",
+   "Depressão induzida por substância (álcool, abstinência de cocaína e estimulantes, corticoides, interferona) ou por condição médica (hipotireoidismo, inclusive o induzido por lítio; doença de Parkinson; esclerose múltipla).",
+   "TDAH: desatenção e inquietação crônicas desde a infância, sem episodicidade.",
+   "Efeitos adversos: sedação e apatia por antipsicótico, acatisia confundida com ansiedade ou mistura."
   ],
   "manejo_diretrizes": [
    {
@@ -98,10 +117,22 @@
      "Após remissão, retirar o antidepressivo associado em cerca de 8 semanas, salvo em quem recaiu em retirada prévia; manter o agente que tratou a fase aguda na profilaxia."
     ],
     "linhas": [
-     {"linha": "Primeira linha", "texto": "Quetiapina; lurasidona em monoterapia ou associada a lítio ou valproato; lítio; lamotrigina em monoterapia ou associada; cariprazina (elevada na atualização de 2023)."},
-     {"linha": "Segunda linha", "texto": "Valproato; ISRS ou bupropiona associados; ECT; olanzapina com fluoxetina (dose de 6/25 a 12/50 mg; no Brasil, prescrever os dois separadamente)."},
-     {"linha": "Terceira linha", "texto": "Carbamazepina; olanzapina; lítio com valproato; associação de modafinila ou pramipexol; cetamina IV; EMT; fototerapia associada."},
-     {"linha": "Não recomendados", "texto": "Antidepressivo em monoterapia no bipolar I; aripiprazol em monoterapia; ziprasidona; lamotrigina com ácido fólico; mifepristona; levetiracetam."}
+     {
+      "linha": "Primeira linha",
+      "texto": "Quetiapina; lurasidona em monoterapia ou associada a lítio ou valproato; lítio; lamotrigina em monoterapia ou associada; cariprazina (elevada na atualização de 2023)."
+     },
+     {
+      "linha": "Segunda linha",
+      "texto": "Valproato; ISRS ou bupropiona associados; ECT; olanzapina com fluoxetina (dose de 6/25 a 12/50 mg; no Brasil, prescrever os dois separadamente)."
+     },
+     {
+      "linha": "Terceira linha",
+      "texto": "Carbamazepina; olanzapina; lítio com valproato; associação de modafinila ou pramipexol; cetamina IV; EMT; fototerapia associada."
+     },
+     {
+      "linha": "Não recomendados",
+      "texto": "Antidepressivo em monoterapia no bipolar I; aripiprazol em monoterapia; ziprasidona; lamotrigina com ácido fólico; mifepristona; levetiracetam."
+     }
     ]
    },
    {
@@ -138,18 +169,31 @@
    "fonte": "DSM-5-TR (APA, 2022): episódio maníaco",
    "cid": "CID-10 F30, F31.1, F31.2; CID-11 6A60",
    "itens": [
-    {"r": "A", "t": "Período distinto de humor anormal e persistentemente elevado, expansivo ou irritável, junto com aumento anormal e persistente de atividade ou energia, durando pelo menos 1 semana e presente na maior parte do dia, quase todos os dias (qualquer duração se houver internação)."},
-    {"r": "B", "t": "Durante esse período, 3 ou mais dos sintomas abaixo em grau significativo e representando mudança notável (4 se o humor for apenas irritável):", "sub": [
-     "Autoestima inflada ou grandiosidade.",
-     "Redução da necessidade de sono (sente-se descansado com 3 horas, por exemplo).",
-     "Mais falante que o habitual ou pressão para continuar falando.",
-     "Fuga de ideias ou sensação de pensamentos acelerados.",
-     "Distraibilidade, relatada ou observada.",
-     "Aumento da atividade dirigida a objetivos (social, profissional, escolar, sexual) ou agitação psicomotora (atividade sem finalidade).",
-     "Envolvimento excessivo em atividades com alto potencial de consequências dolorosas (compras, investimentos, indiscrições sexuais)."
-    ]},
-    {"r": "C", "t": "A alteração do humor causa prejuízo acentuado no funcionamento social ou ocupacional, ou exige internação para evitar dano a si ou a outros, ou há características psicóticas."},
-    {"r": "D", "t": "O episódio não é atribuível a efeito fisiológico de substância (droga, medicamento, outro tratamento) ou a outra condição médica."}
+    {
+     "r": "A",
+     "t": "Período distinto de humor anormal e persistentemente elevado, expansivo ou irritável, junto com aumento anormal e persistente de atividade ou energia, durando pelo menos 1 semana e presente na maior parte do dia, quase todos os dias (qualquer duração se houver internação)."
+    },
+    {
+     "r": "B",
+     "t": "Durante esse período, 3 ou mais dos sintomas abaixo em grau significativo e representando mudança notável (4 se o humor for apenas irritável):",
+     "sub": [
+      "Autoestima inflada ou grandiosidade.",
+      "Redução da necessidade de sono (sente-se descansado com 3 horas, por exemplo).",
+      "Mais falante que o habitual ou pressão para continuar falando.",
+      "Fuga de ideias ou sensação de pensamentos acelerados.",
+      "Distraibilidade, relatada ou observada.",
+      "Aumento da atividade dirigida a objetivos (social, profissional, escolar, sexual) ou agitação psicomotora (atividade sem finalidade).",
+      "Envolvimento excessivo em atividades com alto potencial de consequências dolorosas (compras, investimentos, indiscrições sexuais)."
+     ]
+    },
+    {
+     "r": "C",
+     "t": "A alteração do humor causa prejuízo acentuado no funcionamento social ou ocupacional, ou exige internação para evitar dano a si ou a outros, ou há características psicóticas."
+    },
+    {
+     "r": "D",
+     "t": "O episódio não é atribuível a efeito fisiológico de substância (droga, medicamento, outro tratamento) ou a outra condição médica."
+    }
    ],
    "especificadores": [
     "Com características mistas: pelo menos 3 sintomas depressivos durante a maioria dos dias do episódio (disforia, anedonia, retardo psicomotor, fadiga, culpa ou inutilidade, ideação suicida).",
@@ -197,14 +241,14 @@
    ]
   },
   "diferencial": [
-    "Mania ou hipomania induzida por substância ou medicamento: cocaína, anfetaminas, corticoides, levodopa, antidepressivos; os sintomas acompanham a exposição.",
-    "Mania secundária a condição médica: hipertireoidismo, lesões frontais ou do hemisfério direito, esclerose múltipla, HIV, neurossífilis, encefalite autoimune, doença de Cushing.",
-    "Esquizofrenia e transtorno esquizoafetivo: psicose fora dos episódios de humor; na mania a psicose tende a ser congruente e o afeto expansivo.",
-    "Hipomania: sem prejuízo acentuado, sem internação, sem psicose, 4 dias ou mais.",
-    "Delirium: flutuação do nível de consciência e da atenção, desorientação, causa clínica.",
-    "TDAH: curso crônico desde a infância, sem mudança episódica de sono e energia.",
-    "Transtorno de personalidade borderline ou antissocial: impulsividade e irritabilidade persistentes, reativas, sem episódio distinto.",
-    "Demência frontotemporal variante comportamental: desinibição com apatia e declínio progressivo após os 50 anos."
+   "Mania ou hipomania induzida por substância ou medicamento: cocaína, anfetaminas, corticoides, levodopa, antidepressivos; os sintomas acompanham a exposição.",
+   "Mania secundária a condição médica: hipertireoidismo, lesões frontais ou do hemisfério direito, esclerose múltipla, HIV, neurossífilis, encefalite autoimune, doença de Cushing.",
+   "Esquizofrenia e transtorno esquizoafetivo: psicose fora dos episódios de humor; na mania a psicose tende a ser congruente e o afeto expansivo.",
+   "Hipomania: sem prejuízo acentuado, sem internação, sem psicose, 4 dias ou mais.",
+   "Delirium: flutuação do nível de consciência e da atenção, desorientação, causa clínica.",
+   "TDAH: curso crônico desde a infância, sem mudança episódica de sono e energia.",
+   "Transtorno de personalidade borderline ou antissocial: impulsividade e irritabilidade persistentes, reativas, sem episódio distinto.",
+   "Demência frontotemporal variante comportamental: desinibição com apatia e declínio progressivo após os 50 anos."
   ],
   "manejo_diretrizes": [
    {
@@ -219,10 +263,22 @@
      "Escolher o agente agudo pensando na manutenção: preferir os que também têm eficácia profilática (lítio, quetiapina, valproato, aripiprazol, asenapina)."
     ],
     "linhas": [
-     {"linha": "Primeira linha (em ordem de hierarquia)", "texto": "Monoterapia com lítio, quetiapina, valproato, asenapina, aripiprazol, paliperidona, risperidona ou cariprazina; associação de lítio ou valproato com quetiapina, aripiprazol, risperidona ou asenapina."},
-     {"linha": "Segunda linha", "texto": "Olanzapina; carbamazepina; olanzapina com lítio ou valproato; lítio com valproato; ziprasidona; haloperidol; ECT."},
-     {"linha": "Terceira linha", "texto": "Carbamazepina ou oxcarbazepina associadas; clorpromazina; clonazepam; clozapina; tamoxifeno (inibidor da proteína quinase C, uso raro); EMT; alopurinol associado."},
-     {"linha": "Não recomendados", "texto": "Lamotrigina, topiramato, gabapentina, ômega-3, eslicarbazepina ou oxcarbazepina em monoterapia (evidência insuficiente); risperidona ou olanzapina associadas a carbamazepina (interação que reduz os níveis)."}
+     {
+      "linha": "Primeira linha (em ordem de hierarquia)",
+      "texto": "Monoterapia com lítio, quetiapina, valproato, asenapina, aripiprazol, paliperidona, risperidona ou cariprazina; associação de lítio ou valproato com quetiapina, aripiprazol, risperidona ou asenapina."
+     },
+     {
+      "linha": "Segunda linha",
+      "texto": "Olanzapina; carbamazepina; olanzapina com lítio ou valproato; lítio com valproato; ziprasidona; haloperidol; ECT."
+     },
+     {
+      "linha": "Terceira linha",
+      "texto": "Carbamazepina ou oxcarbazepina associadas; clorpromazina; clonazepam; clozapina; tamoxifeno (inibidor da proteína quinase C, uso raro); haloperidol com lítio ou valproato; EMT."
+     },
+     {
+      "linha": "Não recomendados",
+      "texto": "Lamotrigina, topiramato, gabapentina, ômega-3, alopurinol associado, eslicarbazepina ou oxcarbazepina em monoterapia (evidência insuficiente); risperidona ou olanzapina associadas a carbamazepina (interação que reduz os níveis)."
+     }
     ]
    },
    {
@@ -258,11 +314,26 @@
    "fonte": "DSM-5-TR (APA, 2022): transtorno bipolar I e II, especificadores de curso",
    "cid": "CID-10 F31 (F31.7 em remissão); CID-11 6A60, 6A61",
    "itens": [
-    {"r": "Bipolar I", "t": "Critérios preenchidos para pelo menos um episódio maníaco; episódios hipomaníacos ou depressivos podem ter ocorrido antes ou depois. Os episódios não são mais bem explicados por transtorno esquizoafetivo nem sobrepostos a outro transtorno psicótico."},
-    {"r": "Bipolar II", "t": "Pelo menos um episódio hipomaníaco e pelo menos um depressivo maior, sem episódio maníaco em nenhum momento; sintomas depressivos ou alternância imprevisível causam sofrimento ou prejuízo; excluídos transtorno esquizoafetivo e outros psicóticos."},
-    {"r": "Remissão parcial", "t": "Sintomas do último episódio ainda presentes, mas sem preencher critérios completos, ou período sem sintomas significativos com duração inferior a 2 meses."},
-    {"r": "Remissão completa", "t": "Nos últimos 2 meses, nenhum sinal ou sintoma significativo do transtorno."},
-    {"r": "Ciclagem rápida", "t": "Pelo menos 4 episódios (mania, hipomania ou depressão maior) em 12 meses, separados por remissão parcial ou completa de pelo menos 2 meses ou por virada para a polaridade oposta."}
+    {
+     "r": "Bipolar I",
+     "t": "Critérios preenchidos para pelo menos um episódio maníaco; episódios hipomaníacos ou depressivos podem ter ocorrido antes ou depois. Os episódios não são mais bem explicados por transtorno esquizoafetivo nem sobrepostos a outro transtorno psicótico."
+    },
+    {
+     "r": "Bipolar II",
+     "t": "Pelo menos um episódio hipomaníaco e pelo menos um depressivo maior, sem episódio maníaco em nenhum momento; sintomas depressivos ou alternância imprevisível causam sofrimento ou prejuízo; excluídos transtorno esquizoafetivo e outros psicóticos."
+    },
+    {
+     "r": "Remissão parcial",
+     "t": "Sintomas do último episódio ainda presentes, mas sem preencher critérios completos, ou período sem sintomas significativos com duração inferior a 2 meses."
+    },
+    {
+     "r": "Remissão completa",
+     "t": "Nos últimos 2 meses, nenhum sinal ou sintoma significativo do transtorno."
+    },
+    {
+     "r": "Ciclagem rápida",
+     "t": "Pelo menos 4 episódios (mania, hipomania ou depressão maior) em 12 meses, separados por remissão parcial ou completa de pelo menos 2 meses ou por virada para a polaridade oposta."
+    }
    ],
    "especificadores": [
     "Episódio atual ou mais recente: maníaco, hipomaníaco, depressivo ou não especificado.",
@@ -305,14 +376,14 @@
    ]
   },
   "diferencial": [
-    "Sintomas residuais versus nova recorrência: residuais nunca desapareceram; recorrência surge após remissão e pede ajuste do plano.",
-    "Hipotireoidismo ou hiperparatireoidismo induzidos por lítio: fadiga, lentificação e humor deprimido; dosar TSH e cálcio.",
-    "Toxicidade por lítio: tremor grosseiro, disartria, ataxia, confusão; pode ser confundida com piora psiquiátrica.",
-    "Acatisia por antipsicótico (aripiprazol, cariprazina, lurasidona): inquietação confundida com hipomania, mistura ou ansiedade.",
-    "Sedação, apatia e parkinsonismo por antipsicótico: confundidos com depressão residual.",
-    "Uso de substâncias: episódios induzidos ou precipitados, instabilidade.",
-    "Transtorno de personalidade borderline comórbido: oscilações rápidas e reativas que não são ciclagem.",
-    "Comprometimento cognitivo persistente do transtorno bipolar, que não responde a ajustes do estabilizador."
+   "Sintomas residuais versus nova recorrência: residuais nunca desapareceram; recorrência surge após remissão e pede ajuste do plano.",
+   "Hipotireoidismo ou hiperparatireoidismo induzidos por lítio: fadiga, lentificação e humor deprimido; dosar TSH e cálcio.",
+   "Toxicidade por lítio: tremor grosseiro, disartria, ataxia, confusão; pode ser confundida com piora psiquiátrica.",
+   "Acatisia por antipsicótico (aripiprazol, cariprazina, lurasidona): inquietação confundida com hipomania, mistura ou ansiedade.",
+   "Sedação, apatia e parkinsonismo por antipsicótico: confundidos com depressão residual.",
+   "Uso de substâncias: episódios induzidos ou precipitados, instabilidade.",
+   "Transtorno de personalidade borderline comórbido: oscilações rápidas e reativas que não são ciclagem.",
+   "Comprometimento cognitivo persistente do transtorno bipolar, que não responde a ajustes do estabilizador."
   ],
   "manejo_diretrizes": [
    {
@@ -323,15 +394,27 @@
      "Lamotrigina previne sobretudo recorrências depressivas e tem pouca proteção contra mania: combinar com lítio ou antipsicótico no bipolar I.",
      "Associações de lítio ou valproato com quetiapina ou aripiprazol reduzem recorrências mais que a monoterapia em quem precisou da associação na fase aguda.",
      "Antipsicótico de depósito (aripiprazol mensal, risperidona quinzenal) quando há baixa adesão e predomínio maníaco.",
-     "Bipolar II: quetiapina é a única primeira linha; lítio, lamotrigina e venlafaxina são segunda linha; outros antidepressivos em monoterapia ficam como opção de terceira linha em casos selecionados, sem ciclagem rápida ou sintomas mistos.",
+     "Bipolar II (manutenção): quetiapina, lítio e lamotrigina são primeira linha; venlafaxina é segunda linha; carbamazepina, valproato, escitalopram, fluoxetina, outros antidepressivos e risperidona ficam como terceira linha em casos selecionados, sem ciclagem rápida ou sintomas mistos.",
      "Não usar antidepressivos de rotina na manutenção; se o paciente recaiu na retirada, manter sob cobertura antimaníaca.",
      "Psicoeducação (em grupo, como o modelo de Colom), terapia focada na família, terapia interpessoal e de ritmos sociais e TCC são associadas ao fármaco para reduzir recorrências."
     ],
     "linhas": [
-     {"linha": "Primeira linha", "texto": "Lítio; quetiapina; valproato; lamotrigina; asenapina; aripiprazol oral ou mensal; quetiapina ou aripiprazol associados a lítio ou valproato."},
-     {"linha": "Segunda linha", "texto": "Olanzapina; risperidona de depósito; risperidona associada; carbamazepina; paliperidona; lurasidona ou ziprasidona associadas a lítio ou valproato."},
-     {"linha": "Terceira linha", "texto": "Aripiprazol com lamotrigina; clozapina associada; gabapentina associada; olanzapina com fluoxetina."},
-     {"linha": "Não recomendados", "texto": "Perfenazina com tricíclico; antidepressivos em monoterapia no bipolar I."}
+     {
+      "linha": "Primeira linha",
+      "texto": "Lítio; quetiapina; valproato; lamotrigina; asenapina; aripiprazol oral ou mensal; quetiapina ou aripiprazol associados a lítio ou valproato."
+     },
+     {
+      "linha": "Segunda linha",
+      "texto": "Olanzapina; risperidona de depósito; risperidona associada; carbamazepina; paliperidona; lurasidona ou ziprasidona associadas a lítio ou valproato."
+     },
+     {
+      "linha": "Terceira linha",
+      "texto": "Aripiprazol com lamotrigina; clozapina associada; gabapentina associada; olanzapina com fluoxetina."
+     },
+     {
+      "linha": "Não recomendados",
+      "texto": "Perfenazina; antidepressivos tricíclicos; antidepressivos em monoterapia no bipolar I."
+     }
     ]
    },
    {
@@ -370,14 +453,38 @@
    "fonte": "Definições da nomenclatura de Silverman et al. (2007) e da C-SSRS (Posner et al., 2011); DSM-5-TR (APA, 2022), que codifica comportamento suicida atual e história de comportamento suicida entre as condições que podem ser foco de atenção clínica",
    "cid": "CID-10 X60 a X84 (lesão autoprovocada intencional); CID-11 MB26.A (ideação suicida), MB23.S (tentativa de suicídio)",
    "itens": [
-    {"r": "Ideação passiva", "t": "Desejo de estar morto ou de não acordar, sem pensamento de se matar."},
-    {"r": "Ideação ativa", "t": "Pensamentos de se matar, graduados na C-SSRS: sem método; com método, sem intenção de agir; com alguma intenção, sem plano; com plano específico e intenção."},
-    {"r": "Tentativa de suicídio", "t": "Comportamento autoinfligido, potencialmente lesivo, com pelo menos alguma intenção de morrer, não fatal; pode ou não resultar em lesão. A intenção pode ser inferida pelo comportamento ou circunstâncias."},
-    {"r": "Tentativa interrompida", "t": "A pessoa inicia o ato, mas é impedida por fator externo antes de haver lesão."},
-    {"r": "Tentativa abortada", "t": "A pessoa começa a dar passos para a tentativa, mas desiste por conta própria antes de se ferir."},
-    {"r": "Atos preparatórios", "t": "Ações para preparar a tentativa além de verbalizar: juntar comprimidos, obter arma, escrever carta de despedida, doar bens."},
-    {"r": "Autolesão sem intenção suicida", "t": "Lesão autoinfligida sem intenção de morrer, geralmente para aliviar emoções; o DSM-5-TR a descreve na Seção III. É forte fator de risco para tentativa futura."},
-    {"r": "Suicídio", "t": "Morte autoinfligida com evidência, explícita ou implícita, de intenção de morrer."}
+    {
+     "r": "Ideação passiva",
+     "t": "Desejo de estar morto ou de não acordar, sem pensamento de se matar."
+    },
+    {
+     "r": "Ideação ativa",
+     "t": "Pensamentos de se matar, graduados na C-SSRS: sem método; com método, sem intenção de agir; com alguma intenção, sem plano; com plano específico e intenção."
+    },
+    {
+     "r": "Tentativa de suicídio",
+     "t": "Comportamento autoinfligido, potencialmente lesivo, com pelo menos alguma intenção de morrer, não fatal; pode ou não resultar em lesão. A intenção pode ser inferida pelo comportamento ou circunstâncias."
+    },
+    {
+     "r": "Tentativa interrompida",
+     "t": "A pessoa inicia o ato, mas é impedida por fator externo antes de haver lesão."
+    },
+    {
+     "r": "Tentativa abortada",
+     "t": "A pessoa começa a dar passos para a tentativa, mas desiste por conta própria antes de se ferir."
+    },
+    {
+     "r": "Atos preparatórios",
+     "t": "Ações para preparar a tentativa além de verbalizar: juntar comprimidos, obter arma, escrever carta de despedida, doar bens."
+    },
+    {
+     "r": "Autolesão sem intenção suicida",
+     "t": "Lesão autoinfligida sem intenção de morrer, geralmente para aliviar emoções; o DSM-5-TR a descreve na Seção III. É forte fator de risco para tentativa futura."
+    },
+    {
+     "r": "Suicídio",
+     "t": "Morte autoinfligida com evidência, explícita ou implícita, de intenção de morrer."
+    }
    ],
    "especificadores": [
     "Transtorno de comportamento suicida (DSM-5-TR, Seção III, condição para estudo adicional): tentativa de suicídio nos últimos 24 meses, excluídas ideação isolada, atos preparatórios e autolesão sem intenção; em curso se até 12 meses e em remissão inicial se entre 12 e 24 meses."
@@ -422,13 +529,13 @@
    ]
   },
   "diferencial": [
-    "Autolesão sem intenção suicida: ato para regular emoção, sem desejo de morrer; aumenta o risco futuro e merece o mesmo cuidado.",
-    "Ideação passiva ou pensamentos sobre morte no luto e na velhice: sem desejo de se matar, mas monitorar evolução.",
-    "Pensamentos intrusivos de causar dano a si no TOC: egodistônicos, temidos e evitados, sem desejo de morrer; não indicam risco aumentado e não devem levar a internação por engano.",
-    "Superdosagem acidental (confusão, erro de medicação, uso recreativo): esclarecer a intenção com o paciente e testemunhas.",
-    "Comportamento de risco sem intenção de morrer (direção perigosa, uso de substâncias) e acidentes que podem encobrir suicídio.",
-    "Ameaças instrumentais em crise interpessoal: ainda assim, avaliar integralmente; não descartar como 'chamar atenção'.",
-    "Acatisia induzida por fármaco: inquietação intolerável com ideação; melhora com redução do agente e betabloqueador."
+   "Autolesão sem intenção suicida: ato para regular emoção, sem desejo de morrer; aumenta o risco futuro e merece o mesmo cuidado.",
+   "Ideação passiva ou pensamentos sobre morte no luto e na velhice: sem desejo de se matar, mas monitorar evolução.",
+   "Pensamentos intrusivos de causar dano a si no TOC: egodistônicos, temidos e evitados, sem desejo de morrer; não indicam risco aumentado e não devem levar a internação por engano.",
+   "Superdosagem acidental (confusão, erro de medicação, uso recreativo): esclarecer a intenção com o paciente e testemunhas.",
+   "Comportamento de risco sem intenção de morrer (direção perigosa, uso de substâncias) e acidentes que podem encobrir suicídio.",
+   "Ameaças instrumentais em crise interpessoal: ainda assim, avaliar integralmente; não descartar como 'chamar atenção'.",
+   "Acatisia induzida por fármaco: inquietação intolerável com ideação; melhora com redução do agente e betabloqueador."
   ],
   "manejo_diretrizes": [
    {
@@ -445,7 +552,7 @@
    {
     "fonte": "VA/DoD (diretriz de avaliação e manejo do risco de suicídio, 2019)",
     "pontos": [
-     "Rastrear universalmente com instrumento validado (como a C-SSRS) e, se positivo, fazer avaliação de risco que integre fatores de risco, sinais de alerta e fatores protetores.",
+     "Rastrear com instrumento validado (item 9 do PHQ-9 na versão de 2019; a versão de 2024 sugere o rastreador da C-SSRS) e, se positivo, fazer avaliação de risco que integre fatores de risco, sinais de alerta e fatores protetores.",
      "Intervenções psicoterápicas com efeito em comportamento suicida: TCC focada em suicídio (cerca de 10 sessões, reduziu reincidência em aproximadamente metade no estudo de Brown 2005), DBT em transtorno de personalidade borderline com autolesão recente, e considerar CAMS.",
      "Intervenção de plano de segurança (Stanley-Brown) em 6 passos: sinais de alerta; estratégias próprias de enfrentamento; pessoas e lugares que distraem; pessoas a quem pedir ajuda; profissionais e serviços de crise (no Brasil, CVV 188, SAMU 192, CAPS); tornar o ambiente seguro. Com contato telefônico de seguimento, reduziu comportamento suicida em cerca de 45%.",
      "Aconselhamento sobre meios letais: armas guardadas fora de casa ou travadas, descarte de estoques de medicamentos, familiar como guardião dos comprimidos.",
@@ -475,11 +582,26 @@
    }
   ],
   "populacoes": [
-   {"grupo": "Crianças e adolescentes", "texto": "Autolesão sem intenção suicida é comum e precede tentativas; envolver família no plano de segurança e na restrição de meios; DBT-A tem a melhor evidência; alerta de ideação no início de antidepressivos exige retorno semanal no primeiro mês; fluoxetina e escitalopram são os mais estudados."},
-   {"grupo": "Idosos", "texto": "Maior letalidade das tentativas e menor verbalização; homens viúvos, isolados, com dor, doença incapacitante ou início de dependência têm risco alto; perguntar ativamente e checar estoques de medicamentos e armas."},
-   {"grupo": "Gestação e pós-parto", "texto": "Suicídio é causa importante de morte materna no primeiro ano após o parto; rastrear em todas as consultas; psicose puerperal e depressão grave exigem avaliação imediata; ECT é segura na gestação."},
-   {"grupo": "Esquizofrenia", "texto": "Maior risco no início da doença, após alta e com insight e desesperança; clozapina tem efeito antissuicida."},
-   {"grupo": "Uso de substâncias", "texto": "Intoxicação aumenta impulsividade e letalidade; reavaliar o risco após a desintoxicação, antes da alta."}
+   {
+    "grupo": "Crianças e adolescentes",
+    "texto": "Autolesão sem intenção suicida é comum e precede tentativas; envolver família no plano de segurança e na restrição de meios; DBT-A tem a melhor evidência; alerta de ideação no início de antidepressivos exige retorno semanal no primeiro mês; fluoxetina e escitalopram são os mais estudados."
+   },
+   {
+    "grupo": "Idosos",
+    "texto": "Maior letalidade das tentativas e menor verbalização; homens viúvos, isolados, com dor, doença incapacitante ou início de dependência têm risco alto; perguntar ativamente e checar estoques de medicamentos e armas."
+   },
+   {
+    "grupo": "Gestação e pós-parto",
+    "texto": "Suicídio é causa importante de morte materna no primeiro ano após o parto; rastrear em todas as consultas; psicose puerperal e depressão grave exigem avaliação imediata; ECT é segura na gestação."
+   },
+   {
+    "grupo": "Esquizofrenia",
+    "texto": "Maior risco no início da doença, após alta e com insight e desesperança; clozapina tem efeito antissuicida."
+   },
+   {
+    "grupo": "Uso de substâncias",
+    "texto": "Intoxicação aumenta impulsividade e letalidade; reavaliar o risco após a desintoxicação, antes da alta."
+   }
   ],
   "duracao": "O risco é maior nos primeiros dias a meses após alta ou tentativa: agendar retorno em até 7 dias (idealmente 48 a 72 horas) e manter contato próximo por pelo menos 3 a 12 meses. Reavaliar a ideação a cada consulta enquanto persistirem os fatores de risco e revisar o plano de segurança sempre que houver mudança clínica. O lítio usado com fim antissuicida deve ser mantido a longo prazo e, se retirado, de forma gradual."
  }

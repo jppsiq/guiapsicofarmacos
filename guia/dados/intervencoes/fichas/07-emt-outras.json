@@ -1,0 +1,516 @@
+{
+ "id": "emt-outras",
+ "nome": "EMT em outras indicações: alucinações, sintomas negativos, tabagismo e dor",
+ "nome_curto": "EMT em outras indicações",
+ "siglas": [
+  "EMT"
+ ],
+ "sinonimos": [
+  "EMT nas alucinações auditivas",
+  "EMT temporoparietal",
+  "EMT nos sintomas negativos",
+  "EMT no tabagismo",
+  "EMT na dor",
+  "EMT no córtex motor",
+  "EMT na dependência de cocaína",
+  "EMT no TEPT"
+ ],
+ "grupo": "magnetica",
+ "situacao": "R",
+ "situacao_nota": "Conjunto heterogêneo. A dor neuropática tem a melhor evidência (nível A) e é reconhecida pela SBNC, assim como a fibromialgia e a dependência de nicotina; as alucinações auditivas constam da Resolução CFM 1.986/2012, mas a SBNC propôs em 2026 retirá-las por evidência insuficiente; sintomas negativos, dependência de cocaína e TEPT são usos off-label ou investigacionais.",
+ "evidencia_global": "B",
+ "relacionadas": [
+  "emt-fundamentos",
+  "emt-profunda",
+  "tdcs",
+  "ect"
+ ],
+ "resumo": {
+  "uma_frase": "Aplicações da estimulação magnética fora da depressão e do TOC, cada uma com alvo, frequência e nível de evidência próprios.",
+  "paragrafo": "Quatro aplicações são as mais usadas em psiquiatria e nas áreas de fronteira. Nas **alucinações auditivas** persistentes, a estimulação de 1 Hz da junção temporoparietal esquerda tem efeito pequeno e pouco durável. Nos **sintomas negativos** da esquizofrenia, a alta frequência no pré-frontal dorsolateral esquerdo tem efeito pequeno a moderado. No **tabagismo**, a estimulação do pré-frontal lateral e da ínsula, precedida de provocação da fissura, dobrou a taxa de abstinência no maior ensaio. Na **dor neuropática crônica** e na fibromialgia, a alta frequência no córtex motor tem a evidência mais sólida de todo o grupo.",
+  "para_quem": "Pacientes com esses quadros que não responderam aos tratamentos de primeira linha, como adjuvante, e nunca como substituto da clozapina na esquizofrenia resistente, do tratamento farmacológico e comportamental do tabagismo ou da abordagem multimodal da dor.",
+  "como_e_feito": "Sessões diárias de 15 a 30 minutos por 2 a 6 semanas, com alvo e frequência conforme a indicação."
+ },
+ "comparador": {
+  "sessoes": "10 a 30, conforme a indicação",
+  "duracao": "15 a 30 minutos",
+  "anestesia": "Nenhuma",
+  "inicio_efeito": "1 a 4 semanas",
+  "resposta": "Alucinações: efeito pequeno. Tabagismo: abstinência de 28% contra 12%. Dor: 30% de alívio em um terço a metade dos pacientes",
+  "remissao": "·",
+  "durabilidade": "Semanas; a dor exige sessões de manutenção",
+  "custo": "Como a EMT",
+  "acesso": "Clínicas privadas e serviços de dor e de pesquisa"
+ },
+ "visao_geral": {
+  "texto": "A lógica é a mesma em todas as indicações: identificar uma região cortical acessível cuja atividade anormal se relacione ao sintoma e aplicar o padrão que a corrija. Nas alucinações auditivas, o córtex temporoparietal esquerdo (áreas de percepção da fala) está hiperativo durante as vozes, e por isso recebe estimulação inibitória. Nos sintomas negativos, o pré-frontal dorsolateral está hipoativo, e recebe estimulação excitatória. No tabagismo e em outras dependências, busca-se reforçar o controle pré-frontal sobre a fissura e modular a ínsula. Na dor, a estimulação do córtex motor ativa, por suas projeções, sistemas descendentes de modulação da dor.\n\nO nível de evidência cai à medida que se afasta da depressão e da dor neuropática, e os efeitos tendem a ser parciais e de duração limitada. Essas aplicações fazem sentido como tentativa adjuvante, com alvo de sintoma definido, medida objetiva antes e depois e critério claro de interrupção.",
+  "historia": "A estimulação temporoparietal para alucinações foi proposta por Ralph Hoffman em 1999. A estimulação do córtex motor para dor derivou da estimulação epidural, descrita por Tsubokawa em 1991, e foi adaptada para a EMT por Lefaucheur a partir de 2001. Os ensaios em dependência ganharam corpo na década de 2010."
+ },
+ "mecanismo": {
+  "texto": "**Alucinações auditivas.** Estudos de imagem mostram ativação do giro temporal superior posterior, da junção temporoparietal e da área de Broca durante as vozes, e conectividade frontotemporal alterada. A estimulação de 1 Hz reduz a excitabilidade do córtex temporoparietal e, em respondedores, o fluxo nessa região.\n\n**Sintomas negativos.** A hipofrontalidade e a redução da liberação de dopamina no córtex e no estriado sustentam o uso de alta frequência no pré-frontal esquerdo, que aumenta a atividade local e a liberação de dopamina no estriado.\n\n**Tabagismo e outras dependências.** A fissura envolve hiperatividade de regiões de saliência (ínsula, cíngulo anterior, estriado ventral) e controle pré-frontal insuficiente. A estimulação de alta frequência do pré-frontal lateral reduz a fissura induzida por pistas e o consumo; a provocação prévia ativa a rede que se quer modificar.\n\n**Dor.** A estimulação de alta frequência do córtex motor primário ativa projeções para o tálamo, o cíngulo anterior, a ínsula e a substância cinzenta periaquedutal, com liberação de opioides endógenos e restauração de mecanismos de inibição intracortical que estão reduzidos na dor crônica. O efeito analgésico não depende de contração muscular e ocorre com intensidade abaixo do limiar motor.",
+  "pontos": [
+   "Alucinações: 1 Hz inibitório no temporoparietal esquerdo",
+   "Sintomas negativos: alta frequência no pré-frontal dorsolateral esquerdo",
+   "Tabagismo: alta frequência no pré-frontal lateral e ínsula, com provocação da fissura",
+   "Dor: alta frequência no córtex motor contralateral"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Dor neuropática",
+   "populacao": "Dor neuropática crônica, central ou periférica",
+   "papel": "A",
+   "evidencia": "A",
+   "status": "off-label",
+   "texto": "Alta frequência (10 a 20 Hz) no córtex motor contralateral à dor: nível A (eficácia definida) no consenso europeu. Alívio de 30% ou mais em um terço a metade dos pacientes, com duração de dias a semanas após uma série, o que exige manutenção. Reconhecida pela SBNC.",
+   "fontes": [
+    "lefaucheur2020",
+    "attal2021",
+    "baptista2019",
+    "sbnc2026"
+   ]
+  },
+  {
+   "condicao": "Fibromialgia",
+   "populacao": "Dor difusa refratária",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Alta frequência no córtex motor esquerdo melhora a dor e a qualidade de vida (nível B); a estimulação do pré-frontal esquerdo melhora sobretudo fadiga e humor.",
+   "fontes": [
+    "lefaucheur2020",
+    "sbnc2026"
+   ]
+  },
+  {
+   "condicao": "Tabagismo",
+   "populacao": "Adultos motivados, com falha de tratamentos de primeira linha",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Ensaio multicêntrico com bobina H4 e provocação da fissura: abstinência contínua de 4 semanas em 28% contra 12%. Com bobina em 8, a alta frequência no pré-frontal esquerdo reduz o consumo e a fissura em metanálises, com efeito menor sobre a abstinência.",
+   "fontes": [
+    "zangen2021",
+    "sbnc2026"
+   ]
+  },
+  {
+   "condicao": "Esquizofrenia resistente",
+   "populacao": "Alucinações auditivas persistentes apesar de antipsicóticos",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "aprovada",
+   "texto": "As primeiras metanálises mostraram efeito moderado; ensaios maiores e mais bem cegados foram negativos, e o efeito combinado atual é pequeno e de curta duração. Nível C no consenso europeu. Consta da Resolução CFM 1.986/2012, mas a SBNC recomenda a retirada. Considerar apenas quando as vozes persistem com clozapina e a ECT não é possível.",
+   "fontes": [
+    "slotema2014",
+    "lefaucheur2020",
+    "sbnc2026"
+   ]
+  },
+  {
+   "condicao": "Sintomas negativos",
+   "populacao": "Esquizofrenia estável com sintomas negativos predominantes",
+   "papel": "U",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Alta frequência no pré-frontal dorsolateral esquerdo: efeito pequeno a moderado em metanálises (diferença padronizada de cerca de 0,5 a 0,6), maior com 10 Hz, intensidade acima de 100% do limiar e cursos de 3 semanas ou mais. O maior ensaio multicêntrico foi negativo. Nível C no consenso europeu.",
+   "fontes": [
+    "aleman2018",
+    "wobrock2015"
+   ]
+  },
+  {
+   "condicao": "Cocaína e estimulantes",
+   "populacao": "Dependência de cocaína",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Estudos pequenos com alta frequência no pré-frontal esquerdo mostram redução de fissura e de uso; ensaios maiores em andamento.",
+   "fontes": [
+    "terraneo2016"
+   ]
+  },
+  {
+   "condicao": "TEPT",
+   "populacao": "TEPT crônico",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Estimulação do pré-frontal dorsolateral direito, de alta ou de baixa frequência, com efeito moderado em metanálises de ensaios pequenos; a alta frequência tem nível B (eficácia provável) no consenso europeu.",
+   "fontes": [
+    "lefaucheur2020"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Equipamentos de EMT superficial registrados; bobina H4 sem registro vigente.",
+  "cfm": "Resolução CFM 1.986/2012: reconhece as alucinações auditivas nas esquizofrenias; as demais indicações são tratadas como experimentais. Posicionamento da SBNC (2026): eficácia comprovada para dor neuropática crônica, fibromialgia e dependência de nicotina; recomenda retirar as alucinações auditivas. Enquanto a resolução não é atualizada, dor, tabagismo e sintomas negativos são usos off-label.",
+  "servico_equipe": "Como para a EMT. Na dor, idealmente em serviço multidisciplinar.",
+  "sus": "Disponível apenas em centros de pesquisa e alguns serviços universitários de dor.",
+  "privado": "Fora do rol da ANS.",
+  "consentimento": "Termo com a situação normativa de cada indicação e a expectativa de efeito parcial.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia": [
+  {
+   "desfecho": "Dor neuropática: intensidade da dor",
+   "comparador": "Estimulação simulada (ensaio multicêntrico, 25 semanas)",
+   "resultado": "Redução significativa da dor com estimulação do córtex motor; sem efeito com estimulação pré-frontal",
+   "nnt": "4 a 6 para 30% de alívio",
+   "durabilidade": "Mantida com sessões de manutenção a cada 3 semanas",
+   "fontes": [
+    "attal2021"
+   ]
+  },
+  {
+   "desfecho": "Tabagismo: abstinência contínua de 4 semanas",
+   "comparador": "Estimulação simulada (n = 262)",
+   "resultado": "28% contra 12% entre os que completaram",
+   "nnt": "6 a 10",
+   "durabilidade": "Até 18 semanas",
+   "fontes": [
+    "zangen2021"
+   ]
+  },
+  {
+   "desfecho": "Alucinações auditivas: gravidade",
+   "comparador": "Estimulação simulada (metanálises)",
+   "resultado": "Diferença padronizada de 0,3 a 0,45 nos estudos de 1 Hz temporoparietal esquerdo; ensaios maiores negativos",
+   "nnt": "·",
+   "durabilidade": "Perda do efeito em cerca de 1 mês",
+   "fontes": [
+    "slotema2014"
+   ]
+  },
+  {
+   "desfecho": "Sintomas negativos",
+   "comparador": "Estimulação simulada (metanálise de 22 ensaios)",
+   "resultado": "Diferença padronizada de 0,64; ensaio multicêntrico com 175 pacientes sem diferença",
+   "nnt": "·",
+   "durabilidade": "Poucos dados",
+   "fontes": [
+    "aleman2018",
+    "wobrock2015"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "As da EMT (ver a ficha de fundamentos). Pontos específicos:",
+  "absolutas": [
+   {
+    "item": "Metal ferromagnético ou dispositivo eletrônico na cabeça",
+    "conduta": "Não realizar."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Clozapina e associações de antipsicóticos (alucinações e sintomas negativos)",
+    "conduta": "Para alucinações usa-se 1 Hz, de menor risco. Para sintomas negativos com alta frequência, dose estável, intensidade conservadora e nível sérico conhecido."
+   },
+   {
+    "item": "Abstinência de álcool ou de sedativos, uso de estimulantes (dependências)",
+    "conduta": "Aguardar a estabilização; o limiar convulsivo está reduzido."
+   },
+   {
+    "item": "Psicose em descompensação aguda, agitação",
+    "conduta": "Estabilizar antes; a cooperação é necessária."
+   },
+   {
+    "item": "Dor por lesão cortical extensa no local do alvo",
+    "conduta": "Resultado menor; avaliar com neurologia."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "anamnese": [
+   "Triagem de segurança da EMT",
+   "Alucinações: frequência, duração, sofrimento e adesão à clozapina",
+   "Sintomas negativos: excluir causas secundárias (depressão, parkinsonismo, sedação, isolamento)",
+   "Tabagismo: tentativas prévias, fármacos em uso, gatilhos da fissura",
+   "Dor: diagnóstico da dor neuropática, localização e tratamentos prévios"
+  ],
+  "exames": [
+   "Nenhum de rotina; nível sérico de clozapina quando em uso"
+  ],
+  "avaliacao": [
+   "Definir o sintoma-alvo e a medida",
+   "Localizar o alvo: TP3, F3 ou área motora correspondente à região dolorosa"
+  ],
+  "escalas_basais": [
+   "Alucinações: itens de alucinação da PANSS ou escala específica de alucinações auditivas",
+   "Sintomas negativos: subescala negativa da PANSS",
+   "Tabagismo: Fagerström, cigarros por dia, monóxido de carbono expirado ou cotinina",
+   "Dor: escala numérica de 0 a 10 e questionário de dor neuropática"
+  ],
+  "ajuste_farmacos": "Manter antipsicóticos e demais fármacos em dose estável. No tabagismo, a EMT pode ser associada a reposição de nicotina ou a vareniclina.",
+  "ref_compartilhado": [
+   "seguranca-emt"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Estimulador com bobina em 8; bobina H4 para o protocolo do ensaio de tabagismo.",
+  "passos": [
+   {
+    "titulo": "Alucinações auditivas",
+    "texto": "Alvo TP3: ponto médio entre T3 e P3, à esquerda. Estimulação de 1 Hz, 90% a 100% do limiar motor, 900 a 1.200 pulsos (15 a 20 minutos), por 10 a 20 sessões. Protocolos concentrados aplicam 2 sessões por dia por 1 a 2 semanas.",
+    "figura": "emt-alvo-temporoparietal"
+   },
+   {
+    "titulo": "Sintomas negativos",
+    "texto": "Alvo F3. 10 Hz, 110% do limiar motor, 1.000 a 2.000 pulsos por sessão, 15 a 20 sessões em 3 a 4 semanas."
+   },
+   {
+    "titulo": "Tabagismo",
+    "texto": "Provocação da fissura por 5 minutos (pedir que imagine o gatilho mais forte, manusear o maço, ouvir roteiro gravado). Em seguida, com bobina H4: 10 Hz, 120% do limiar motor, trens de 3 segundos com 15 segundos de pausa, 1.800 pulsos. Com bobina em 8: 10 a 20 Hz em F3, 110% do limiar, 2.000 pulsos. Quinze sessões diárias em 3 semanas e 1 sessão semanal por mais 3 semanas, com data de parada combinada e apoio comportamental breve.",
+    "figura": "emt-tabagismo-alvos"
+   },
+   {
+    "titulo": "Dor",
+    "texto": "Alvo: córtex motor primário contralateral à dor (área da mão para dor de face ou de membro superior; o mesmo ponto é usado na maior parte dos protocolos, mesmo para dor em outras regiões). Bobina paralela à linha média, com o cabo para trás. 10 a 20 Hz, 80% a 90% do limiar motor, 1.500 a 3.000 pulsos. Indução com 5 a 10 sessões diárias, seguida de manutenção.",
+    "figura": "emt-dor-m1"
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Alucinações auditivas",
+    "valor": "1 Hz; 90% a 100% do limiar; 900 a 1.200 pulsos; TP3",
+    "nota": "10 a 20 sessões"
+   },
+   {
+    "nome": "Sintomas negativos",
+    "valor": "10 Hz; 110% do limiar; 1.000 a 2.000 pulsos; F3",
+    "nota": "15 a 20 sessões"
+   },
+   {
+    "nome": "Tabagismo",
+    "valor": "10 Hz; 120% do limiar; 1.800 pulsos; pré-frontal lateral e ínsula, após provocação",
+    "nota": "18 sessões em 6 semanas"
+   },
+   {
+    "nome": "Dor neuropática",
+    "valor": "10 a 20 Hz; 80% a 90% do limiar; 1.500 a 3.000 pulsos; córtex motor contralateral",
+    "nota": "Indução diária e manutenção"
+   },
+   {
+    "nome": "Fibromialgia",
+    "valor": "10 Hz; 80% a 90% do limiar; córtex motor esquerdo",
+    "nota": "Indução e manutenção mensal"
+   }
+  ],
+  "individualizacao": "Nas alucinações, a localização por imagem funcional durante as vozes foi proposta, sem vantagem consistente sobre o ponto TP3. Na dor, a resposta a uma série curta (5 a 10 sessões) define se vale manter; pacientes com dor de face respondem melhor. No tabagismo, a provocação deve ser personalizada."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Série de teste",
+    "sessoes": "10 a 15",
+    "frequencia": "5 por semana (ou 2 por dia nas alucinações)",
+    "objetivo": "Verificar se há resposta mensurável no sintoma-alvo."
+   },
+   {
+    "nome": "Complemento",
+    "sessoes": "Até 20 a 30",
+    "frequencia": "5 por semana",
+    "objetivo": "Só para quem mostrou melhora na série de teste."
+   },
+   {
+    "nome": "Manutenção (dor)",
+    "sessoes": "Indefinido",
+    "frequencia": "Semanal, depois a cada 2 a 4 semanas",
+    "objetivo": "O efeito analgésico dura dias a semanas e precisa de reforço."
+   }
+  ],
+  "criterios_resposta": "Alucinações: redução de 30% ou mais na escala de alucinações. Sintomas negativos: redução de 20% na subescala negativa. Tabagismo: abstinência confirmada. Dor: redução de 30% (clinicamente relevante) ou de 50% (boa resposta) na escala numérica.",
+  "quando_trocar": "Sem resposta após a série de teste: encerrar. Não prolongar cursos sem benefício medido."
+ },
+ "efeitos_adversos_texto": "Os da EMT (ver a ficha de fundamentos), com particularidades conforme o alvo.",
+ "efeitos_adversos": [
+  {
+   "nome": "Dor e contração no local (temporoparietal)",
+   "frequencia": "Comum",
+   "descricao": "A estimulação sobre o músculo temporal provoca contração da mandíbula a cada pulso, sensação de batida na orelha e, às vezes, dor no ouvido e no dente do mesmo lado.",
+   "manejo": "Reduzir a intensidade, deslocar levemente a bobina, protetor auricular bem ajustado."
+  },
+  {
+   "nome": "Contração da mão ou da face (córtex motor)",
+   "frequencia": "Evitável",
+   "descricao": "Abalos do membro contralateral se a intensidade ultrapassar o limiar.",
+   "manejo": "Manter a intensidade em 80% a 90% do limiar."
+  },
+  {
+   "nome": "Piora transitória de alucinações ou de ansiedade",
+   "frequencia": "Incomum",
+   "descricao": "Aumento passageiro das vozes ou inquietação nas primeiras sessões.",
+   "manejo": "Observar; interromper se persistir."
+  },
+  {
+   "nome": "Crise convulsiva",
+   "frequencia": "Rara",
+   "gravidade": "grave",
+   "descricao": "Atenção a pacientes em uso de clozapina e em abstinência de substâncias.",
+   "manejo": "Ver a ficha de fundamentos."
+  }
+ ],
+ "manutencao": {
+  "texto": "Só a dor tem esquema de manutenção apoiado em ensaios. Nas demais indicações, o benefício, quando ocorre, é reavaliado de forma periódica.",
+  "esquemas": [
+   "Dor: 1 sessão por semana no primeiro mês, depois a cada 2 a 4 semanas",
+   "Alucinações: nova série na recaída, se a primeira foi claramente eficaz",
+   "Tabagismo: sessões semanais por 3 semanas após a fase diária, com apoio comportamental"
+  ],
+  "farmacoterapia": "Manter antipsicótico (em especial a clozapina), tratamento farmacológico do tabagismo e analgesia multimodal."
+ },
+ "populacoes": [
+  {
+   "grupo": "Idosos",
+   "nivel": "aceitavel",
+   "texto": "Na dor, sem particularidades. Na esquizofrenia, dados escassos."
+  },
+  {
+   "grupo": "Gestação",
+   "nivel": "cautela",
+   "texto": "Dados limitados fora da depressão."
+  },
+  {
+   "grupo": "Uso de clozapina",
+   "nivel": "cautela",
+   "texto": "Preferir baixa frequência; dose estável."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar qual sintoma se quer melhorar e como ele será medido.",
+   "Dar a expectativa correta: benefício parcial, em parte dos pacientes, e que pode não durar.",
+   "Combinar um número de sessões de teste e o critério para continuar ou parar.",
+   "Reforçar que o tratamento principal (clozapina, tratamento do tabagismo, tratamento da dor) continua."
+  ],
+  "mitos": [
+   {
+    "mito": "A estimulação magnética faz as vozes desaparecerem",
+    "fato": "Em parte dos pacientes, as vozes ficam menos frequentes ou menos intensas por algumas semanas. O efeito é modesto."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Quantas sessões até saber se funciona?",
+    "r": "Em geral 10 a 15. Se não houver melhora mensurável, não vale continuar."
+   }
+  ]
+ },
+ "escalas": [
+  {
+   "nome": "PANSS",
+   "escala_id": "panss",
+   "uso": "Itens de alucinação e subescala negativa, antes e depois."
+  },
+  {
+   "nome": "BPRS",
+   "escala_id": "bprs",
+   "uso": "Alternativa mais breve."
+  },
+  {
+   "nome": "Fagerström",
+   "escala_id": "ftnd",
+   "uso": "Dependência de nicotina na linha de base."
+  },
+  {
+   "nome": "CGI",
+   "escala_id": "cgi",
+   "uso": "Em todas as indicações."
+  }
+ ],
+ "pontos_chave": [
+  "Dor neuropática: 10 a 20 Hz no córtex motor contralateral, abaixo do limiar motor; melhor evidência do grupo (nível A), com necessidade de manutenção.",
+  "Tabagismo: alta frequência no pré-frontal lateral e ínsula após provocação da fissura; abstinência de 28% contra 12%.",
+  "Alucinações auditivas: 1 Hz no ponto TP3; efeito pequeno e pouco durável, apesar de constar da norma do CFM.",
+  "Sintomas negativos: 10 Hz em F3; efeito pequeno a moderado, com ensaio multicêntrico negativo.",
+  "Sempre como adjuvante, com série de teste e critério de interrupção."
+ ],
+ "figuras": [
+  {
+   "id": "emt-alvo-temporoparietal",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Alvo temporoparietal esquerdo nas alucinações auditivas.** Vista lateral esquemática.",
+   "fonte": "ponto TP3 conforme Hoffman et al. (2003)"
+  },
+  {
+   "id": "emt-tabagismo-alvos",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Alvos no tabagismo.** Pré-frontal lateral e ínsula. Vista lateral esquemática.",
+   "fonte": "Zangen et al. (2021)"
+  },
+  {
+   "id": "emt-dor-m1",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Córtex motor primário como alvo na dor.** Vista lateral esquemática.",
+   "fonte": "Lefaucheur et al. (2020)"
+  }
+ ],
+ "referencias": [
+  {
+   "id": "lefaucheur2020",
+   "ref": "Lefaucheur JP, Aleman A, Baeken C, et al. Evidence-based guidelines on the therapeutic use of repetitive transcranial magnetic stimulation (rTMS): an update (2014-2018). Clin Neurophysiol 2020;131(2):474-528.",
+   "tipo": "diretriz",
+   "ano": 2020
+  },
+  {
+   "id": "sbnc2026",
+   "ref": "Sociedade Brasileira de Neurofisiologia Clínica. Posicionamento da SBNC sobre as técnicas de neuromodulação não invasivas. São Paulo: SBNC; 6 fev 2026.",
+   "tipo": "normativa",
+   "ano": 2026
+  },
+  {
+   "id": "baptista2019",
+   "ref": "Baptista AF, Fernandes AMBL, Sá KN, et al. Latin American and Caribbean consensus on noninvasive central nervous system neuromodulation for chronic pain management (LAC2-NIN-CP). Pain Rep 2019;4(1):e692.",
+   "tipo": "diretriz",
+   "ano": 2019
+  },
+  {
+   "id": "attal2021",
+   "ref": "Attal N, Poindessous-Jazat F, De Chauvigny E, et al. Repetitive transcranial magnetic stimulation for neuropathic pain: a randomized multicentre sham-controlled trial. Brain 2021;144(11):3328-3339.",
+   "tipo": "ensaio",
+   "ano": 2021
+  },
+  {
+   "id": "zangen2021",
+   "ref": "Zangen A, Moshe H, Martinez D, et al. Repetitive transcranial magnetic stimulation for smoking cessation: a pivotal multicenter double-blind randomized controlled trial. World Psychiatry 2021;20(3):397-404.",
+   "tipo": "ensaio",
+   "ano": 2021
+  },
+  {
+   "id": "slotema2014",
+   "ref": "Slotema CW, Blom JD, van Lutterveld R, et al. Review of the efficacy of transcranial magnetic stimulation for auditory verbal hallucinations. Biol Psychiatry 2014;76(2):101-110.",
+   "tipo": "metanalise",
+   "ano": 2014
+  },
+  {
+   "id": "hoffman2003",
+   "ref": "Hoffman RE, Hawkins KA, Gueorguieva R, et al. Transcranial magnetic stimulation of left temporoparietal cortex and medication-resistant auditory hallucinations. Arch Gen Psychiatry 2003;60(1):49-56.",
+   "tipo": "ensaio",
+   "ano": 2003
+  },
+  {
+   "id": "aleman2018",
+   "ref": "Aleman A, Enriquez-Geppert S, Knegtering H, Dlabac-de Lange JJ. Moderate effects of noninvasive brain stimulation of the frontal cortex on improving negative symptoms in schizophrenia: meta-analysis of controlled trials. Neurosci Biobehav Rev 2018;89:111-118.",
+   "tipo": "metanalise",
+   "ano": 2018
+  },
+  {
+   "id": "wobrock2015",
+   "ref": "Wobrock T, Guse B, Cordes J, et al. Left prefrontal high-frequency repetitive transcranial magnetic stimulation for the treatment of schizophrenia with predominant negative symptoms: a sham-controlled, randomized multicenter trial. Biol Psychiatry 2015;77(11):979-988.",
+   "tipo": "ensaio",
+   "ano": 2015
+  },
+  {
+   "id": "terraneo2016",
+   "ref": "Terraneo A, Leggio L, Saladini M, et al. Transcranial magnetic stimulation of dorsolateral prefrontal cortex reduces cocaine use: a pilot study. Eur Neuropsychopharmacol 2016;26(1):37-44.",
+   "tipo": "ensaio",
+   "ano": 2016
+  }
+ ]
+}

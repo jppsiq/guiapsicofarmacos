@@ -1,0 +1,940 @@
+{
+ "id": "tdcs",
+ "nome": "Estimulação transcraniana por corrente contínua (tDCS)",
+ "nome_curto": "tDCS",
+ "siglas": [
+  "tDCS",
+  "ETCC"
+ ],
+ "sinonimos": [
+  "estimulação elétrica transcraniana por corrente contínua",
+  "transcranial direct current stimulation",
+  "neuromodulação por corrente contínua",
+  "tDCS domiciliar"
+ ],
+ "grupo": "eletrica",
+ "situacao": "E",
+ "situacao_nota": "Equipamentos registrados na Anvisa e técnica reconhecida pela SBNC (2026) para depressão. Não há resolução do CFM específica. Oferecida em clínicas privadas e em centros de pesquisa, vários deles brasileiros; sem cobertura pelo SUS ou pelo rol da ANS.",
+ "evidencia_global": "A",
+ "relacionadas": [
+  "emtr-depressao",
+  "tacs-ces",
+  "nervos-cranianos",
+  "emt-outras"
+ ],
+ "resumo": {
+  "uma_frase": "Corrente elétrica contínua de baixa intensidade (1 a 2 mA) aplicada por dois eletrodos no couro cabeludo, que modula a excitabilidade do córtex sem provocar disparos nem crise.",
+  "paragrafo": "A tDCS é a técnica de neuromodulação mais simples, barata e portátil, e boa parte da evidência em depressão vem de ensaios brasileiros. O efeito antidepressivo é real e menor que o da EMT: em metanálise de dados individuais, a resposta foi de 31% contra 19% com a estimulação simulada. No maior ensaio, a tDCS foi superior ao placebo, mas não alcançou a não inferioridade em relação ao escitalopram. Funciona melhor em depressão leve a moderada, pouco resistente, e associada a antidepressivo. A possibilidade de uso domiciliar supervisionado é sua principal promessa, com resultados ainda divergentes.",
+  "para_quem": "Depressão maior unipolar, leve a moderada, sem sintomas psicóticos: pacientes que não toleram ou não desejam fármacos (incluindo gestantes), como potencialização do antidepressivo, ou quando a EMT não é acessível. Uso investigacional em alucinações auditivas, dor, dependências e reabilitação.",
+  "como_e_feito": "Dois eletrodos em esponja umedecida, fixados por faixa: ânodo em F3 e cátodo em F4. Corrente de 2 mA por 30 minutos, com o paciente sentado e acordado, 5 vezes por semana por 2 a 3 semanas, depois sessões espaçadas."
+ },
+ "comparador": {
+  "sessoes": "15 a 22 em 6 a 10 semanas (10 a 15 diárias e sessões semanais ou quinzenais)",
+  "duracao": "20 a 30 minutos",
+  "anestesia": "Nenhuma",
+  "inicio_efeito": "2 a 6 semanas; mais lento que o da EMT",
+  "resposta": "31% (simulada 19%); 40% a 60% quando associada a sertralina",
+  "remissao": "20% (simulada 12%)",
+  "durabilidade": "Mesmo com sessões de manutenção, um quarto a metade recai em 6 meses; menos com sessões mais frequentes",
+  "custo": "Baixo: equipamento simples e sessão sem médico em tempo integral",
+  "acesso": "Clínicas privadas e centros de pesquisa; aparelhos de uso domiciliar em expansão"
+ },
+ "visao_geral": {
+  "texto": "Um gerador a bateria faz passar uma corrente constante de 1 a 2 mA entre dois eletrodos de 25 a 35 cm² colocados no couro cabeludo. A maior parte da corrente é desviada pela pele e pelo crânio; a fração que chega ao córtex produz um campo de menos de 1 V/m, cerca de cem vezes menor que o de um pulso de EMT e insuficiente para disparar um neurônio em repouso. O que a corrente faz é deslocar em frações de milivolt o potencial de membrana: sob o ânodo, os neurônios piramidais ficam um pouco mais próximos do limiar de disparo; sob o cátodo, um pouco mais distantes. Por isso se diz que a técnica é neuromoduladora, e não neuroestimuladora, e que seu efeito depende da atividade que já está em curso no tecido.\n\nA montagem mais usada na depressão coloca o ânodo sobre o pré-frontal dorsolateral esquerdo (F3) e o cátodo sobre o direito (F4), para aumentar a atividade à esquerda e reduzi-la à direita, na mesma lógica da EMT.",
+  "historia": "A polarização do córtex com corrente contínua foi estudada em animais nos anos 1960 e usada em depressão de forma pouco sistemática. A técnica moderna nasceu em 2000, quando Michael Nitsche e Walter Paulus mostraram, em Göttingen, que 1 mA por alguns minutos altera a excitabilidade motora por até 1 hora. Felipe Fregni e Paulo Boggio conduziram os primeiros ensaios em depressão em 2006, e André Brunoni, na Universidade de São Paulo, liderou os ensaios SELECT-TDCS (2013) e ELECT-TDCS (2017), referências internacionais. Em 2026, a SBNC incluiu a tDCS em seu posicionamento, com a depressão como indicação de eficácia comprovada."
+ },
+ "mecanismo": {
+  "texto": "O efeito imediato é a polarização da membrana, que não envolve sinapses. O efeito que persiste após a sessão depende de plasticidade sináptica: é abolido por bloqueadores de NMDA, prolongado por agonistas (D-cicloserina) e modificado por fármacos que atuam em canais de sódio e cálcio e em sistemas monoaminérgicos. Os ISRS aumentam e prolongam o efeito facilitador da estimulação anódica, o que oferece uma base fisiológica para a sinergia observada entre tDCS e sertralina. Os benzodiazepínicos atenuam o efeito.\n\nNa depressão, a montagem bifrontal aumenta a atividade do pré-frontal dorsolateral esquerdo e modifica a conectividade com o cíngulo anterior e a amígdala. O campo elétrico, porém, é difuso: modelos computacionais mostram que a corrente máxima passa entre os eletrodos, e não exatamente sob eles, e que a anatomia individual (espessura do crânio, líquor) faz a dose efetiva variar em até três vezes entre pessoas com a mesma corrente nominal. Essa variabilidade é uma das explicações para o efeito médio modesto.\n\nA relação entre dose e efeito não é linear: sessões mais longas ou correntes mais altas nem sempre aumentam o efeito, e podem invertê-lo.",
+  "pontos": [
+   "Não dispara neurônios: desloca o potencial de repouso",
+   "Ânodo facilita, cátodo dificulta o disparo sob o eletrodo",
+   "Efeito duradouro dependente de NMDA; ISRS potencializam, benzodiazepínicos atenuam",
+   "Campo difuso e dose efetiva muito variável entre pessoas"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão",
+   "populacao": "Adultos, episódio leve a moderado, sem resistência alta",
+   "papel": "2",
+   "evidencia": "A",
+   "status": "aprovada",
+   "texto": "Metanálise de dados individuais de 9 ensaios: resposta de 31% contra 19% e remissão de 20% contra 12%. Nível A (eficácia definida) no consenso internacional de 2021 e indicação reconhecida pela SBNC em 2026. O CANMAT 2023 a classifica como segunda linha. Em depressão resistente a vários fármacos, a resposta é menor.",
+   "fontes": [
+    "moffa2020",
+    "fregni2021",
+    "canmat2023",
+    "sbnc2026"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Associada a ISRS, desde o início",
+   "papel": "P",
+   "evidencia": "B",
+   "status": "aprovada",
+   "texto": "No ensaio SELECT-TDCS, a combinação de tDCS com sertralina 50 mg foi superior a cada tratamento isolado e ao placebo. Um ensaio alemão maior, com tDCS acrescentada a ISRS em uso, foi negativo, o que sugere que o benefício é maior quando os dois começam juntos.",
+   "fontes": [
+    "brunoni2013",
+    "burkhardt2023"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Comparada a escitalopram",
+   "papel": "A",
+   "evidencia": "A",
+   "status": "aprovada",
+   "texto": "ELECT-TDCS (245 pacientes): a tDCS foi superior ao placebo, mas não demonstrou não inferioridade em relação ao escitalopram 20 mg, que teve efeito numericamente maior. Mais virada maníaca no grupo da tDCS.",
+   "fontes": [
+    "brunoni2017"
+   ]
+  },
+  {
+   "condicao": "Depressão bipolar",
+   "populacao": "Adultos em uso de estabilizador",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Ensaio brasileiro com 59 pacientes: resposta de 68% contra 30% com a estimulação simulada em 6 semanas, sem aumento de virada.",
+   "fontes": [
+    "sampaio-junior2018"
+   ]
+  },
+  {
+   "condicao": "Depressão pós-parto",
+   "populacao": "Gestação e puerpério",
+   "papel": "A",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Ensaios pequenos mostram viabilidade e segurança na gestação, sem exposição fetal a fármacos. Opção quando a paciente recusa antidepressivo e não há acesso à EMT.",
+   "fontes": [
+    "vigod2019"
+   ]
+  },
+  {
+   "condicao": "Esquizofrenia resistente",
+   "populacao": "Alucinações auditivas persistentes",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Montagem frontotemporal esquerda, duas vezes ao dia por 5 dias: redução de 31% das alucinações no ensaio inicial, com replicações inconsistentes. Efeito pequeno em metanálises.",
+   "fontes": [
+    "brunelin2012",
+    "fregni2021"
+   ]
+  },
+  {
+   "condicao": "Sintomas negativos",
+   "populacao": "Esquizofrenia estável",
+   "papel": "U",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Ensaio brasileiro com 100 pacientes (montagem frontotemporal esquerda, 10 sessões em 5 dias): melhora dos sintomas negativos superior à da estimulação simulada, mantida por 12 semanas.",
+   "fontes": [
+    "valiengo2020"
+   ]
+  },
+  {
+   "condicao": "Dor crônica",
+   "populacao": "Dor neuropática, fibromialgia, enxaqueca",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Ânodo no córtex motor contralateral à dor: nível B (eficácia provável) para dor neuropática, fibromialgia e profilaxia de enxaqueca nos consensos, com efeito menor que o da EMT.",
+   "fontes": [
+    "fregni2021",
+    "baptista2019"
+   ]
+  },
+  {
+   "condicao": "Alcoolismo",
+   "populacao": "Fissura em dependências",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Estimulação pré-frontal bilateral reduz a fissura em estudos pequenos, vários deles brasileiros; efeito sobre abstinência incerto.",
+   "fontes": [
+    "fregni2021"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Há estimuladores de corrente contínua com registro na Anvisa, de fabricantes nacionais e estrangeiros, inclusive modelos destinados a uso domiciliar com supervisão. Como ressalta a SBNC, o registro de equipamentos dessa classe não exige prova de eficácia para cada indicação.",
+  "cfm": "Não existe resolução do CFM sobre tDCS. O posicionamento da SBNC de fevereiro de 2026 reconhece a depressão maior como indicação com eficácia comprovada, define a prescrição como ato exclusivo de médico com formação específica e propõe que a aplicação possa ser feita por profissional de saúde de nível superior treinado, sob supervisão e responsabilidade médica. Outros conselhos profissionais (fisioterapia, fonoaudiologia, psicologia) têm normas próprias para o uso em reabilitação.",
+  "servico_equipe": "Consultório ou ambulatório. Médico responsável pela indicação, pela prescrição da montagem e da dose e pelo acompanhamento; aplicador treinado para preparar a pele, posicionar os eletrodos e vigiar a sessão.",
+  "sus": "Sem financiamento; oferta em centros de pesquisa de universidades públicas.",
+  "privado": "Fora do rol da ANS. Custo por sessão menor que o da EMT.",
+  "consentimento": "Termo com os efeitos esperados na pele, o risco de queimadura e de virada do humor e o tamanho modesto do benefício. Para uso domiciliar, treinamento documentado e canal de contato.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia_texto": "A base de evidência é ampla e heterogênea. Os ensaios positivos concentram-se em pacientes com depressão de resistência baixa, com 2 mA, 30 minutos e 15 ou mais sessões. Dois pontos seguem em aberto: o benefício de acrescentar tDCS a um antidepressivo já em uso e a eficácia do uso domiciliar.",
+ "evidencia": [
+  {
+   "desfecho": "Resposta e remissão",
+   "comparador": "Estimulação simulada (dados individuais de 572 pacientes)",
+   "resultado": "Resposta de 31% contra 19%; remissão de 20% contra 12%",
+   "nnt": "9 para resposta; 13 para remissão",
+   "durabilidade": "·",
+   "fontes": [
+    "moffa2020"
+   ]
+  },
+  {
+   "desfecho": "MADRS em 6 semanas, desenho fatorial",
+   "comparador": "tDCS, sertralina, ambas ou placebo (SELECT-TDCS, n = 120)",
+   "resultado": "Combinação superior a todos os outros braços; tDCS isolada semelhante à sertralina 50 mg; resposta de 63% com a combinação",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "brunoni2013"
+   ]
+  },
+  {
+   "desfecho": "HAM-D em 10 semanas",
+   "comparador": "Escitalopram 20 mg e placebo (ELECT-TDCS, n = 245)",
+   "resultado": "Redução de 9,0 pontos com tDCS, 11,3 com escitalopram e 5,8 com placebo: superior ao placebo, sem demonstrar não inferioridade ao fármaco",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "brunoni2017"
+   ]
+  },
+  {
+   "desfecho": "tDCS acrescentada a ISRS em uso",
+   "comparador": "Estimulação simulada (DepressionDC, n = 160)",
+   "resultado": "Sem diferença em 6 semanas",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "burkhardt2023"
+   ]
+  },
+  {
+   "desfecho": "tDCS domiciliar com supervisão remota, 6 a 10 semanas",
+   "comparador": "Estimulação simulada",
+   "resultado": "Um ensaio positivo (remissão de 45% contra 22%) e um ensaio brasileiro negativo, com ou sem intervenção digital associada",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "woodham2025",
+    "borrione2024"
+   ]
+  },
+  {
+   "desfecho": "Recaída após resposta",
+   "comparador": "Seguimentos abertos",
+   "resultado": "Com manutenção, recaída em 6 meses de cerca de um quarto (2 sessões por semana) a metade (sessões semanais a mensais); resistência prévia prediz recaída",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "aparicio2019"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "absolutas": [
+   {
+    "item": "Lesão de pele, dermatite, ferida ou cicatriz recente sob os eletrodos",
+    "conduta": "Não aplicar no local; aguardar a cicatrização ou mudar a montagem."
+   },
+   {
+    "item": "Implante metálico ou eletrônico no crânio sob o trajeto da corrente (placas, clipes, estimulador cerebral, implante coclear)",
+    "conduta": "Não aplicar: o metal concentra corrente. Avaliar caso a caso com montagem distante."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Defeito craniano, craniotomia",
+    "conduta": "A falha óssea concentra a corrente no tecido abaixo: evitar eletrodos sobre a área."
+   },
+   {
+    "item": "Epilepsia",
+    "conduta": "Não há evidência de que a tDCS provoque crises em dose convencional; manter o anticonvulsivante e monitorar."
+   },
+   {
+    "item": "Marca-passo e cardiodesfibrilador",
+    "conduta": "A corrente fica restrita à cabeça nas montagens cefálicas; evitar eletrodo de retorno no tórax ou no ombro."
+   },
+   {
+    "item": "Transtorno bipolar sem estabilizador, história de virada",
+    "conduta": "Estabilizador antes de iniciar; vigiar sono e ativação."
+   },
+   {
+    "item": "Gestação",
+    "conduta": "Não é contraindicação: campo desprezível no útero. Usar com consentimento específico."
+   },
+   {
+    "item": "Pele muito sensível, cefaleia frequente",
+    "conduta": "Eletrodos maiores, mais soro, rampa mais lenta."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "anamnese": [
+   "Diagnóstico, gravidade e grau de resistência (a tDCS rende mais em quadros pouco resistentes)",
+   "História de mania ou hipomania",
+   "Lesões de pele, cirurgia craniana, implantes",
+   "Epilepsia",
+   "Medicações: benzodiazepínicos, anticonvulsivantes, antidepressivos",
+   "Para uso domiciliar: capacidade de seguir instruções, apoio em casa, acesso a contato remoto"
+  ],
+  "exames": [
+   "Nenhum de rotina"
+  ],
+  "avaliacao": [
+   "Inspeção do couro cabeludo e da pele da fronte",
+   "Medidas da cabeça para localizar F3 e F4 (mesmo método da EMT)",
+   "Sessão de teste com explicação das sensações"
+  ],
+  "escalas_basais": [
+   "MADRS, HAM-D ou PHQ-9",
+   "YMRS",
+   "CGI"
+  ],
+  "ajuste_farmacos": "Manter fármacos estáveis. Quando possível, reduzir benzodiazepínicos, que diminuem a resposta. Iniciar um ISRS junto com a tDCS, quando há indicação de fármaco, aproveita a sinergia demonstrada.",
+  "ref_compartilhado": [
+   "avaliacao-clinica-geral"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Estimulador de corrente contínua com limite de corrente e de tensão, rampa automática e medida de impedância; dois eletrodos de borracha condutora em esponjas de 25 a 35 cm²; solução salina; faixas ou touca de fixação. Aparelhos domiciliares trazem a montagem fixa em uma faixa de cabeça e controle por aplicativo.",
+  "passos": [
+   {
+    "titulo": "Preparo da pele e dos eletrodos",
+    "texto": "Inspecionar a pele; não raspar nem esfoliar com força, pois microlesões aumentam o risco de queimadura. Afastar o cabelo. Umedecer as esponjas com soro fisiológico até ficarem bem molhadas, sem escorrer (cerca de 6 mL por lado em esponja de 35 cm²): esponja seca é a principal causa de lesão de pele, e soro escorrendo cria uma ponte que desvia a corrente."
+   },
+   {
+    "titulo": "Posicionamento",
+    "texto": "Montagem bifrontal para depressão: ânodo (em geral o cabo vermelho) centrado em F3 e cátodo em F4. Um método prático, usado nos ensaios brasileiros, coloca as esponjas de 5 por 7 cm com a borda medial a cerca de 3,5 cm da linha média, de cada lado, na altura do ponto a 18% a 20% da distância násio-ínio acima do násio. Fixar com faixa firme, sem excesso de pressão, com contato uniforme de toda a esponja.",
+    "figura": "tdcs-montagens"
+   },
+   {
+    "titulo": "Verificação",
+    "texto": "Conferir a impedância indicada pelo aparelho (em geral abaixo de 10 kΩ). Impedância alta indica mau contato: acrescentar soro e reajustar."
+   },
+   {
+    "titulo": "Estimulação",
+    "texto": "Corrente de 2 mA, com rampa de subida de 15 a 30 segundos, por 30 minutos, e rampa de descida. O paciente sente formigamento, coceira ou leve ardor sob os eletrodos, sobretudo no primeiro minuto. Pode ler ou conversar, sentado; evitar dormir. Ardor forte ou dor: pausar, conferir a esponja e o contato.",
+    "figura": "tdcs-corrente"
+   },
+   {
+    "titulo": "Término e inspeção",
+    "texto": "Retirar os eletrodos e examinar a pele: vermelhidão uniforme que some em 1 hora é esperada; pontos esbranquiçados, bolhas ou crostas indicam queimadura e exigem suspender a aplicação no local. Lavar as esponjas e trocá-las com frequência."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Corrente",
+    "valor": "2 mA",
+    "nota": "1 mA em protocolos antigos, com menor efeito na depressão"
+   },
+   {
+    "nome": "Duração",
+    "valor": "30 minutos",
+    "nota": "20 minutos em alguns protocolos"
+   },
+   {
+    "nome": "Eletrodos",
+    "valor": "25 a 35 cm², esponja com soro fisiológico",
+    "nota": "Densidade de 0,057 a 0,08 mA/cm²; limite de segurança muito acima"
+   },
+   {
+    "nome": "Montagem na depressão",
+    "valor": "Ânodo em F3, cátodo em F4",
+    "nota": "Alternativa: cátodo supraorbital direito"
+   },
+   {
+    "nome": "Montagem nas alucinações",
+    "valor": "Ânodo entre F3 e Fp1, cátodo entre T3 e P3",
+    "nota": "2 mA, 20 minutos, 2 vezes ao dia, 5 dias"
+   },
+   {
+    "nome": "Montagem na dor",
+    "valor": "Ânodo em C3 ou C4 (contralateral à dor), cátodo supraorbital contralateral",
+    "nota": "2 mA, 20 minutos, 5 a 10 sessões"
+   },
+   {
+    "nome": "Intervalo entre sessões",
+    "valor": "Diário; se 2 por dia, pelo menos 3 horas",
+    "nota": "·"
+   }
+  ],
+  "individualizacao": "A principal decisão é de contexto: tDCS isolada, para quem não quer ou não pode usar fármaco, ou iniciada junto com um ISRS. Em pacientes em uso de benzodiazepínico em dose alta, a chance de resposta é menor. Sessões de 30 minutos a 2 mA por 3 semanas, seguidas de sessões espaçadas, reproduzem os ensaios positivos. Na modalidade domiciliar, a primeira sessão deve ser presencial, com treinamento, e as seguintes com supervisão remota e registro automático de adesão."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Fase aguda",
+    "sessoes": "15",
+    "frequencia": "1 por dia útil, 3 semanas",
+    "objetivo": "Dose inicial dos ensaios ELECT e SELECT (10 a 15 sessões diárias)."
+   },
+   {
+    "nome": "Consolidação",
+    "sessoes": "7",
+    "frequencia": "1 por semana até a semana 10",
+    "objetivo": "Completa as 22 sessões do ELECT-TDCS; a resposta continua a aumentar nesse período."
+   },
+   {
+    "nome": "Manutenção",
+    "sessoes": "Individualizado",
+    "frequencia": "Semanal ou quinzenal por 6 meses",
+    "objetivo": "Reduzir recaída em quem respondeu."
+   }
+  ],
+  "criterios_resposta": "Resposta: redução de 50% ou mais na escala; remissão: MADRS até 10 ou HAM-D até 7. Avaliar ao fim da 3ª, da 6ª e da 10ª semana: o efeito é mais lento que o da EMT.",
+  "quando_trocar": "Sem melhora de pelo menos 20% a 25% após 15 a 20 sessões: interromper e passar a antidepressivo (se não usado), EMT ou outra estratégia. Não prolongar em depressão grave ou com risco."
+ },
+ "efeitos_adversos_texto": "A tDCS em parâmetros convencionais não tem efeitos adversos graves descritos em dezenas de milhares de sessões. Os efeitos são cutâneos e transitórios; os dois que merecem vigilância são a queimadura por mau preparo e a virada do humor.",
+ "efeitos_adversos": [
+  {
+   "nome": "Formigamento, prurido e ardor sob os eletrodos",
+   "frequencia": "40% a 70% (30% a 40% com estimulação simulada)",
+   "descricao": "Sensação de formigamento, pinicar ou coceira, às vezes de leve ardor, que começa na rampa de subida, é mais intensa no primeiro minuto e diminui ou desaparece com a corrente estável. Mais percebida sob o cátodo e em pele seca.",
+   "mecanismo": "Estimulação de terminações nervosas cutâneas.",
+   "prevencao": "Esponja bem umedecida, contato uniforme, rampa de 30 segundos.",
+   "manejo": "Tranquilizar; se houver ardor forte ou dor em ponto localizado, pausar e reajustar."
+  },
+  {
+   "nome": "Vermelhidão da pele",
+   "frequencia": "Maioria dos pacientes",
+   "descricao": "Eritema uniforme com o formato da esponja, sem dor, que desaparece em 30 a 60 minutos.",
+   "mecanismo": "Vasodilatação local.",
+   "manejo": "Nenhum."
+  },
+  {
+   "nome": "Queimadura cutânea",
+   "frequencia": "Rara; associada a erro de técnica",
+   "gravidade": "moderada",
+   "descricao": "Pequenas lesões puntiformes ou em placa sob o eletrodo, esbranquiçadas ou escurecidas, que evoluem com crosta em dias. O paciente refere ardor ou queimação localizada durante a sessão, que não diminui com a corrente estável.",
+   "mecanismo": "Concentração de corrente em área pequena por esponja seca, contato parcial, eletrodo de borracha encostado na pele, pele lesada ou sessões repetidas sem inspeção.",
+   "prevencao": "Soro suficiente, inspeção antes e depois de cada sessão, troca de esponjas gastas, não aplicar sobre pele lesada, valorizar a queixa de ardor localizado.",
+   "manejo": "Suspender no local até cicatrizar; cuidado tópico; rever a técnica."
+  },
+  {
+   "nome": "Cefaleia e fadiga",
+   "frequencia": "10% a 15%",
+   "descricao": "Dor de cabeça leve e sensação de cansaço após a sessão, de curta duração.",
+   "manejo": "Analgésico simples se necessário."
+  },
+  {
+   "nome": "Fosfenos e tontura breve",
+   "frequencia": "No ligar e no desligar",
+   "descricao": "Clarão visual rápido ou sensação de tontura quando a corrente muda de forma abrupta, sobretudo com eletrodo perto da órbita.",
+   "prevencao": "Rampas de subida e descida.",
+   "manejo": "Nenhum."
+  },
+  {
+   "nome": "Virada maníaca ou hipomaníaca",
+   "frequencia": "Cerca de 3% a 4% contra 1% a 2% com estimulação simulada",
+   "gravidade": "moderada",
+   "descricao": "Redução da necessidade de sono, aceleração, irritabilidade e elevação do humor durante o curso. No ELECT-TDCS houve mais casos novos de mania com a tDCS que com escitalopram ou placebo; a associação com ISRS pode aumentar o risco.",
+   "prevencao": "Rastrear bipolaridade, estabilizador em bipolares, perguntar por sono e ativação a cada semana.",
+   "manejo": "Suspender as sessões, tratar a virada e rever o diagnóstico."
+  },
+  {
+   "nome": "Uso sem supervisão",
+   "frequencia": "Risco específico da modalidade domiciliar e de aparelhos de consumo",
+   "descricao": "Sessões mais longas ou mais frequentes que o prescrito, montagem errada, esponja seca e uso por terceiros.",
+   "prevencao": "Aparelhos com limite de sessões e registro, treinamento presencial, acompanhamento remoto.",
+   "manejo": "Rever a indicação da modalidade domiciliar."
+  }
+ ],
+ "interacoes_texto": "Vários psicofármacos modificam o efeito fisiológico da tDCS em estudos de excitabilidade motora; os dados clínicos são mais limitados, mas apontam na mesma direção para ISRS e benzodiazepínicos.",
+ "interacoes": [
+  {
+   "alvo": [
+    "sub:ISRS",
+    "sub:IRSN"
+   ],
+   "rotulo": "ISRS e IRSN",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Aumentam e prolongam o efeito facilitador da estimulação anódica. A combinação de tDCS com sertralina iniciadas juntas foi superior a cada uma isolada; pode aumentar um pouco o risco de virada.",
+   "conduta": "Manter ou iniciar junto; vigiar sinais de hipomania."
+  },
+  {
+   "alvo": [
+    "sub:Benzodiazepínico",
+    "sub:Droga Z"
+   ],
+   "rotulo": "Benzodiazepínicos e hipnóticos",
+   "acao": "reduzir",
+   "gravidade": "leve",
+   "texto": "Atenuam a plasticidade induzida pela tDCS; em análises dos ensaios brasileiros, o uso de benzodiazepínico associou-se a menor resposta.",
+   "conduta": "Reduzir de forma gradual antes do curso, quando possível."
+  },
+  {
+   "alvo": [
+    "carbamazepina",
+    "oxcarbazepina",
+    "lamotrigina",
+    "valproato",
+    "topiramato",
+    "x-fenitoina"
+   ],
+   "rotulo": "Anticonvulsivantes bloqueadores de canais de sódio",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "A carbamazepina aboliu o efeito da estimulação anódica em estudos fisiológicos; o impacto clínico não está estabelecido.",
+   "conduta": "Manter quando indicados; considerar ao interpretar ausência de resposta."
+  },
+  {
+   "alvo": [
+    "classe:antipsicoticos"
+   ],
+   "rotulo": "Antipsicóticos",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "O bloqueio de receptores D2 reduz efeitos de plasticidade da tDCS em estudos fisiológicos; nos ensaios em esquizofrenia, os pacientes estavam medicados.",
+   "conduta": "Manter."
+  },
+  {
+   "alvo": [
+    "litio"
+   ],
+   "rotulo": "Lítio",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Sem interação clínica conhecida; protege contra virada em bipolares.",
+   "conduta": "Manter."
+  },
+  {
+   "alvo": [
+    "sub:Estimulante",
+    "x-cafeina"
+   ],
+   "rotulo": "Estimulantes e cafeína",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Modificam a excitabilidade cortical e podem alterar a resposta de forma imprevisível.",
+   "conduta": "Manter o padrão habitual, de forma estável, durante o curso."
+  }
+ ],
+ "manutencao": {
+  "texto": "Mesmo com sessões de manutenção espaçadas (semanais a mensais), cerca de metade dos respondedores recaiu em 6 meses nos estudos de seguimento; com 2 sessões por semana, cerca de um quarto.",
+  "esquemas": [
+   "Sessões semanais por 3 meses e quinzenais por mais 3: recaídas concentradas na fase quinzenal (cerca de metade em 6 meses)",
+   "Manutenção domiciliar supervisionada, quando disponível",
+   "Reintrodução de curso diário na recaída"
+  ],
+  "farmacoterapia": "Antidepressivo mantido; em quem respondeu à tDCS isolada por recusa de fármaco, discutir psicoterapia e acompanhamento próximo."
+ },
+ "populacoes": [
+  {
+   "grupo": "Gestação",
+   "nivel": "aceitavel",
+   "texto": "Opção sem exposição fetal a fármacos, com dados de ensaios pequenos. Usar em depressão leve a moderada, com acompanhamento obstétrico habitual."
+  },
+  {
+   "grupo": "Lactação",
+   "nivel": "preferencial",
+   "texto": "Sem exposição do lactente."
+  },
+  {
+   "grupo": "Idosos",
+   "nivel": "aceitavel",
+   "texto": "Bem tolerada; a atrofia e o aumento de líquor reduzem a corrente que chega ao córtex, e o efeito pode ser menor. Atenção à pele fina."
+  },
+  {
+   "grupo": "Adolescentes",
+   "nivel": "cautela",
+   "texto": "Dados de segurança favoráveis em reabilitação e em estudos pequenos; sem evidência de eficácia em depressão."
+  },
+  {
+   "grupo": "Transtorno bipolar",
+   "nivel": "aceitavel",
+   "texto": "Com estabilizador; um ensaio brasileiro positivo."
+  },
+  {
+   "grupo": "Epilepsia",
+   "nivel": "cautela",
+   "texto": "Sem indício de provocar crises; manter o tratamento."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que é uma corrente elétrica muito fraca, que não dá choque nem provoca convulsão, e que ajusta a atividade de uma área do cérebro ligada ao humor.",
+   "Deixar claro que não tem relação com a eletroconvulsoterapia: a corrente é cerca de 400 vezes menor.",
+   "Descrever a sessão: duas esponjas úmidas na testa presas por uma faixa, 30 minutos sentado, formigamento e coceira no começo.",
+   "Dar expectativa realista: ajuda cerca de 1 em cada 3 pessoas, mais em depressão leve a moderada; o efeito é menor que o da estimulação magnética e o de alguns remédios, e pode somar com eles.",
+   "Pedir que avise sobre ardor forte em um ponto, feridas na pele, noites com pouco sono e muita energia.",
+   "Para uso em casa: ensinar a molhar as esponjas, posicionar a faixa e respeitar o número de sessões."
+  ],
+  "mitos": [
+   {
+    "mito": "É eletrochoque fraco",
+    "fato": "São tratamentos diferentes. A tDCS não provoca convulsão, não usa anestesia e não afeta a memória."
+   },
+   {
+    "mito": "Quanto mais sessões e mais tempo, melhor",
+    "fato": "Doses maiores não aumentam o efeito e podem invertê-lo ou lesar a pele."
+   },
+   {
+    "mito": "Aparelhos vendidos na internet servem para tratar depressão em casa",
+    "fato": "O tratamento exige equipamento registrado, prescrição e acompanhamento médico."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Dói?",
+    "r": "Não. A maioria sente formigamento ou coceira no início, que diminui em 1 minuto."
+   },
+   {
+    "p": "Posso trabalhar e dirigir depois?",
+    "r": "Sim."
+   },
+   {
+    "p": "Em quanto tempo faz efeito?",
+    "r": "Em geral entre a terceira e a sexta semana."
+   },
+   {
+    "p": "Substitui o remédio?",
+    "r": "Em alguns casos pode ser usada no lugar; nos estudos, o melhor resultado foi com os dois juntos."
+   }
+  ]
+ },
+ "materiais": [
+  {
+   "id": "tdcs-checklist-sessao",
+   "titulo": "tDCS: checklist de aplicação",
+   "subtitulo": "Preparo, montagem e inspeção da pele",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Para o aplicador, em todas as sessões.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Montagem prescrita",
+    "Corrente e duração"
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "Antes",
+     "estilo": "caixa",
+     "itens": [
+      "Pele íntegra nos dois locais (sem ferida, crosta ou vermelhidão persistente)",
+      "Sono, humor e ativação desde a última sessão perguntados",
+      "Esponjas limpas, bem umedecidas com soro, sem escorrer",
+      "Eletrodo de borracha totalmente dentro da esponja",
+      "Ânodo e cátodo nas posições prescritas; cabos conferidos",
+      "Faixa firme, contato uniforme",
+      "Impedância dentro do limite do aparelho"
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Durante e depois",
+     "estilo": "caixa",
+     "itens": [
+      "Rampa de subida concluída sem dor",
+      "Paciente acordado; queixa de ardor localizado investigada",
+      "Rampa de descida concluída",
+      "Pele inspecionada: vermelhidão uniforme (esperada) ou lesão (suspender no local)",
+      "Esponjas lavadas"
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Registro das sessões",
+     "colunas": [
+      "Nº e data",
+      "Corrente e tempo",
+      "Impedância",
+      "Sensações (0 a 10)",
+      "Pele ao final",
+      "Observações"
+     ],
+     "pesos": [
+      1,
+      1,
+      0.9,
+      1,
+      1.2,
+      2
+     ],
+     "linhas_vazias": 22,
+     "altura": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "tdcs-orientacoes-paciente",
+   "titulo": "Estimulação por corrente contínua (tDCS): orientações para o paciente",
+   "subtitulo": "O que é, o que esperar e cuidados",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na consulta de indicação.",
+   "campos_cabecalho": [
+    "Nome",
+    "Dias e horário"
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "A tDCS usa uma corrente elétrica muito fraca, aplicada por duas esponjas úmidas na cabeça, para ajustar a atividade de áreas do cérebro ligadas ao humor. Você fica acordado, sentado, e a sessão dura cerca de 30 minutos. Não é eletrochoque e não causa convulsão."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que é normal sentir",
+     "estilo": "caixa",
+     "itens": [
+      "Formigamento, coceira ou calor leve sob as esponjas, principalmente no começo.",
+      "Vermelhidão na pele por até 1 hora.",
+      "Dor de cabeça leve ou cansaço depois da sessão, em algumas pessoas."
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Cuidados",
+     "estilo": "caixa",
+     "itens": [
+      "Venha com o cabelo limpo e sem creme ou gel.",
+      "Avise se houver ferida, espinha inflamada ou irritação na testa ou no couro cabeludo.",
+      "Avise durante a sessão se sentir ardor forte em um ponto.",
+      "Não use bebida alcoólica em excesso e mantenha seus remédios como combinado.",
+      "Compareça a todas as sessões: o efeito depende da repetição."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Avise a equipe se houver",
+     "texto": "Ferida ou bolha no local das esponjas, muita energia com pouca necessidade de sono, irritação ou aceleração dos pensamentos, piora da tristeza ou pensamentos de se machucar.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Como está meu humor (anote 1 vez por semana)",
+     "texto": "De 0 (pior) a 10 (melhor).",
+     "de": 0,
+     "ate": 10,
+     "itens": [
+      "Semana 1",
+      "Semana 2",
+      "Semana 3",
+      "Semana 6",
+      "Semana 10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tdcs-roteiro-consentimento",
+   "titulo": "Roteiro de consentimento para tDCS",
+   "subtitulo": "Modelo para adaptar ao termo do serviço",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Antes da primeira sessão.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Indicação",
+    "Data"
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "Foi explicado e eu compreendi que",
+     "estilo": "caixa",
+     "itens": [
+      "A tDCS aplica uma corrente elétrica fraca no couro cabeludo, sem anestesia, em sessões repetidas.",
+      "Para depressão, os estudos mostram benefício em cerca de 1 em cada 3 pessoas, menor que o de outros tratamentos; para outras indicações, o uso é fora da norma e a evidência é menor.",
+      "Efeitos comuns: formigamento, coceira e vermelhidão no local, dor de cabeça leve.",
+      "Riscos incomuns: queimadura pequena na pele e mudança do humor para euforia ou irritação.",
+      "Informei sobre implantes, cirurgias na cabeça, problemas de pele e meus remédios.",
+      "Alternativas: medicamentos, psicoterapia, estimulação magnética.",
+      "Posso interromper a qualquer momento."
+     ]
+    },
+    {
+     "tipo": "assinaturas",
+     "titulo": "Assinaturas",
+     "itens": [
+      "Paciente",
+      "Médico (nome e CRM)"
+     ]
+    }
+   ]
+  }
+ ],
+ "escalas": [
+  {
+   "nome": "MADRS",
+   "escala_id": "madrs",
+   "uso": "Linha de base e semanas 3, 6 e 10."
+  },
+  {
+   "nome": "HAM-D 17",
+   "escala_id": "hamd17",
+   "uso": "Escala principal do ELECT-TDCS."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Semanal, sobretudo na modalidade domiciliar."
+  },
+  {
+   "nome": "YMRS",
+   "escala_id": "ymrs",
+   "uso": "Semanal: a virada é o efeito adverso clínico mais relevante."
+  },
+  {
+   "nome": "PANSS",
+   "escala_id": "panss",
+   "uso": "Quando o alvo são alucinações ou sintomas negativos."
+  }
+ ],
+ "escalas_compartilhado": [
+  "escalas-acompanhamento"
+ ],
+ "ferramentas": [
+  {
+   "id": "tdcs-densidade",
+   "secao": "tecnica"
+  }
+ ],
+ "pontos_chave": [
+  "Corrente de 2 mA por 30 minutos, ânodo em F3 e cátodo em F4, 15 sessões diárias e depois sessões espaçadas até 22.",
+  "Modula a excitabilidade, sem disparar neurônios nem provocar crise.",
+  "Depressão: resposta de 31% contra 19% (NNT 9). Superior ao placebo, sem não inferioridade ao escitalopram.",
+  "Melhor em depressão pouco resistente e iniciada junto com ISRS; benzodiazepínicos reduzem a resposta.",
+  "Efeitos adversos cutâneos e leves; vigiar queimadura por mau preparo e virada maníaca.",
+  "No Brasil: equipamentos registrados, reconhecida pela SBNC (2026) para depressão, sem resolução do CFM.",
+  "Modalidade domiciliar supervisionada: promissora, com ensaios de resultados opostos."
+ ],
+ "figuras": [
+  {
+   "id": "tdcs-montagens",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Montagens de eletrodos e direção da corrente.** Bifrontal, com cátodo supraorbital e frontotemporal esquerda, em vista superior. Esquema ilustrativo, sem escala.",
+   "fonte": "Brunoni et al. (2013 e 2017) e Brunelin et al. (2012)"
+  },
+  {
+   "id": "tdcs-corrente",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Perfil da corrente na sessão ativa e na simulada.** Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "eletrica-fluxo",
+   "secao": "indicacoes",
+   "legenda": "**Quando considerar estimulação elétrica não invasiva.** Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "eletrica-comparacao",
+   "secao": "visao",
+   "legenda": "**Formas de corrente na estimulação elétrica transcraniana.** tDCS, tACS, ruído aleatório e eletroterapia craniana. Esquema ilustrativo, sem escala."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "sbnc2026",
+   "ref": "Sociedade Brasileira de Neurofisiologia Clínica. Posicionamento da SBNC sobre as técnicas de neuromodulação não invasivas. São Paulo: SBNC; 6 fev 2026.",
+   "tipo": "normativa",
+   "ano": 2026
+  },
+  {
+   "id": "fregni2021",
+   "ref": "Fregni F, El-Hagrassy MM, Pacheco-Barrios K, et al. Evidence-based guidelines and secondary meta-analysis for the use of transcranial direct current stimulation in neurological and psychiatric disorders. Int J Neuropsychopharmacol 2021;24(4):256-313.",
+   "tipo": "diretriz",
+   "ano": 2021
+  },
+  {
+   "id": "canmat2023",
+   "ref": "Lam RW, Kennedy SH, Adams C, et al. CANMAT 2023 update on clinical guidelines for management of major depressive disorder in adults. Can J Psychiatry 2024;69(9):641-687.",
+   "tipo": "diretriz",
+   "ano": 2024
+  },
+  {
+   "id": "baptista2019",
+   "ref": "Baptista AF, Fernandes AMBL, Sá KN, et al. Latin American and Caribbean consensus on noninvasive central nervous system neuromodulation for chronic pain management (LAC2-NIN-CP). Pain Rep 2019;4(1):e692.",
+   "tipo": "diretriz",
+   "ano": 2019
+  },
+  {
+   "id": "brunoni2013",
+   "ref": "Brunoni AR, Valiengo L, Baccaro A, et al. The sertraline vs electrical current therapy for treating depression clinical study (SELECT-TDCS): results from a factorial, randomized, controlled trial. JAMA Psychiatry 2013;70(4):383-391.",
+   "tipo": "ensaio",
+   "ano": 2013
+  },
+  {
+   "id": "brunoni2017",
+   "ref": "Brunoni AR, Moffa AH, Sampaio-Junior B, et al. Trial of electrical direct-current therapy versus escitalopram for depression (ELECT-TDCS). N Engl J Med 2017;376(26):2523-2533.",
+   "tipo": "ensaio",
+   "ano": 2017
+  },
+  {
+   "id": "moffa2020",
+   "ref": "Moffa AH, Martin D, Alonzo A, et al. Efficacy and acceptability of transcranial direct current stimulation (tDCS) for major depressive disorder: an individual patient data meta-analysis. Prog Neuropsychopharmacol Biol Psychiatry 2020;99:109836.",
+   "tipo": "metanalise",
+   "ano": 2020
+  },
+  {
+   "id": "burkhardt2023",
+   "ref": "Burkhardt G, Kumpf U, Crispin A, et al. Transcranial direct current stimulation as an additional treatment to selective serotonin reuptake inhibitors in adults with major depressive disorder in Germany (DepressionDC): a triple-blind, randomised, sham-controlled, multicentre trial. Lancet 2023;402(10401):545-554.",
+   "tipo": "ensaio",
+   "ano": 2023
+  },
+  {
+   "id": "sampaio-junior2018",
+   "ref": "Sampaio-Junior B, Tortella G, Borrione L, et al. Efficacy and safety of transcranial direct current stimulation as an add-on treatment for bipolar depression: a randomized clinical trial. JAMA Psychiatry 2018;75(2):158-166.",
+   "tipo": "ensaio",
+   "ano": 2018
+  },
+  {
+   "id": "valiengo2020",
+   "ref": "Valiengo LDCL, Goerigk S, Gordon PC, et al. Efficacy and safety of transcranial direct current stimulation for treating negative symptoms in schizophrenia: a randomized clinical trial. JAMA Psychiatry 2020;77(2):121-129.",
+   "tipo": "ensaio",
+   "ano": 2020
+  },
+  {
+   "id": "brunelin2012",
+   "ref": "Brunelin J, Mondino M, Gassab L, et al. Examining transcranial direct-current stimulation (tDCS) as a treatment for hallucinations in schizophrenia. Am J Psychiatry 2012;169(7):719-724.",
+   "tipo": "ensaio",
+   "ano": 2012
+  },
+  {
+   "id": "woodham2025",
+   "ref": "Woodham RD, Selvaraj S, Lajmi N, et al. Home-based transcranial direct current stimulation treatment for major depressive disorder: a fully remote phase 2 randomized sham-controlled trial. Nat Med 2025;31(1):87-95.",
+   "tipo": "ensaio",
+   "ano": 2025
+  },
+  {
+   "id": "borrione2024",
+   "ref": "Borrione L, Cavendish BA, Aparicio LVM, et al. Home-use transcranial direct current stimulation for the treatment of a major depressive episode: a randomized clinical trial. JAMA Psychiatry 2024;81(4):329-337.",
+   "tipo": "ensaio",
+   "ano": 2024
+  },
+  {
+   "id": "aparicio2019",
+   "ref": "Aparicio LVM, Rosa V, Razza LM, et al. Transcranial direct current stimulation (tDCS) for preventing major depressive disorder relapse: results of a 6-month follow-up. Depress Anxiety 2019;36(3):262-268.",
+   "tipo": "artigo",
+   "ano": 2019
+  },
+  {
+   "id": "vigod2019",
+   "ref": "Vigod SN, Murphy KE, Dennis CL, et al. Transcranial direct current stimulation (tDCS) for depression in pregnancy: a pilot randomized controlled trial. Brain Stimul 2019;12(6):1475-1483.",
+   "tipo": "ensaio",
+   "ano": 2019
+  },
+  {
+   "id": "antal2017",
+   "ref": "Antal A, Alekseichuk I, Bikson M, et al. Low intensity transcranial electric stimulation: safety, ethical, legal regulatory and application guidelines. Clin Neurophysiol 2017;128(9):1774-1809.",
+   "tipo": "diretriz",
+   "ano": 2017
+  },
+  {
+   "id": "nitsche2000",
+   "ref": "Nitsche MA, Paulus W. Excitability changes induced in the human motor cortex by weak transcranial direct current stimulation. J Physiol 2000;527(Pt 3):633-639.",
+   "tipo": "artigo",
+   "ano": 2000
+  }
+ ]
+}

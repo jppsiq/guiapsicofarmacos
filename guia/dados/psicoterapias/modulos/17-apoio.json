@@ -1,0 +1,2267 @@
+{
+ "id": "apoio",
+ "nome": "Psicoterapia de apoio",
+ "siglas": [
+  "PA",
+  "ST",
+  "SPT"
+ ],
+ "sinonimos": [
+  "Psicoterapia suportiva",
+  "Terapia de apoio",
+  "Psicoterapia de suporte",
+  "Supportive psychotherapy",
+  "Aconselhamento de apoio",
+  "Manejo clínico de apoio",
+  "Psicoterapia de apoio breve"
+ ],
+ "familia": "psicodinamica-relacional",
+ "resumo": {
+  "o_que_e": "Psicoterapia que usa a relação terapêutica, a escuta empática, a validação, o reasseguramento realista, o encorajamento, a orientação e a psicoeducação para reduzir o sofrimento, fortalecer as defesas e as estratégias de enfrentamento adaptativas, manter ou recuperar o funcionamento e apoiar o paciente em crises, doenças e transições. Diferente da psicoterapia expressiva (psicodinâmica, TCC), não busca mudanças profundas de personalidade nem insight, e sim estabilidade, alívio e melhor uso dos recursos do paciente. É a base de grande parte do que o psiquiatra faz na consulta e a forma de psicoterapia mais usada no cuidado cotidiano, embora tenha menos ensaios que a TCC. Existem manuais (Winston, Rosenthal e Pinsker; Novalis, Rojcewicz e Peele; Pinsker) e variantes manualizadas, como a terapia centrada no presente (PCT) e o manejo psiquiátrico geral do transtorno borderline.",
+  "para_quem": "Praticamente qualquer paciente, em especial os que estão em crise, têm transtornos graves e persistentes (esquizofrenia, transtorno bipolar, depressão crônica), doenças clínicas, perdas, transições de vida, funcionamento mais frágil, baixa tolerância à ansiedade, pouca capacidade de reflexão ou que recusam ou não podem fazer psicoterapia estruturada. Também serve de base na fase inicial de qualquer tratamento e como acompanhamento de longo prazo, quando a psicoterapia estruturada foi concluída.",
+  "como_se_aplica": "Em sessões de 20 a 50 minutos (ou nas consultas psiquiátricas de 15 a 30 minutos), com frequência flexível (semanal, quinzenal, mensal), sem data de término fixa. O terapeuta é ativo, caloroso e direto: escuta, valida, esclarece, dá informação e orientação, oferece reasseguramento realista, ajuda a resolver problemas práticos, estimula atividades e relações saudáveis, contém emoções intensas e coordena a rede de apoio. Evita interpretações profundas e confrontos, e protege a aliança. Em crises, usa intervenção breve e plano de segurança. Em momentos de estabilidade, espaça as sessões e mantém o acompanhamento.",
+  "o_que_entregar": "Folhas para imprimir: Entendendo a psicoterapia de apoio, Meus pontos fortes e recursos, Minha rede de apoio, Minha rotina da semana, Quando as emoções ficam fortes, Registro de sentimentos e do que ajudou, Meu tratamento (remédios e dúvidas), Meu plano de segurança, Como apoiar quem está em sofrimento (para familiares), Meu plano de manutenção e O que quero conversar hoje."
+ },
+ "comparador": {
+  "foco": "Estabilizar, aliviar o sofrimento, fortalecer recursos e defesas adaptativas e manter o funcionamento, por meio da relação terapêutica, da orientação e do manejo do ambiente",
+  "n_sessoes": "Variável, de poucas sessões em crise a acompanhamento contínuo por meses ou anos, sem número fixo",
+  "duracao_sessao": "20 a 50 minutos, ou integrada à consulta psiquiátrica de 15 a 30 minutos",
+  "frequencia": "Semanal ou quinzenal na fase inicial e nas crises, com espaçamento para mensal ou trimestral na manutenção",
+  "formatos": [
+   "individual",
+   "grupo",
+   "digital"
+  ],
+  "tarefa_de_casa": false,
+  "treino_exigido": "Baixo a moderado: pode ser aplicada por psiquiatras, psicólogos, enfermeiros e outros profissionais de saúde mental com treinamento básico. Formação específica e supervisão melhoram a qualidade e a segurança",
+  "sus": "amplo",
+  "melhor_para": [
+   "Pacientes em crise, luto recente, adaptação a doença ou a mudança de vida",
+   "Transtornos mentais graves e persistentes, como esquizofrenia, transtorno bipolar e depressão crônica, como base do acompanhamento",
+   "Pacientes frágeis, com baixa tolerância à ansiedade, pouca reflexão ou funcionamento limitado",
+   "Fase inicial de qualquer tratamento, para criar aliança e estabilidade",
+   "Acompanhamento de longo prazo e manutenção depois de psicoterapias estruturadas"
+  ],
+  "limites": [
+   "Em quadros em que há psicoterapia estruturada com mais evidência (TCC em ansiedade, TOC, TEPT e depressão; DBT no borderline), o apoio isolado costuma ser menos eficaz em comparações diretas",
+   "Sem foco e sem metas claras, as sessões podem se tornar conversas sem direção, com risco de dependência e de cronificação",
+   "Depende de uma boa aliança e da qualidade do terapeuta, o que é difícil de padronizar e medir",
+   "Há menos ensaios controlados com manuais específicos do que para outras psicoterapias, e muitos estudos a usam apenas como comparação",
+   "Não trabalha de modo direto padrões profundos, traumas ou comportamentos-alvo, que podem exigir técnicas específicas"
+  ]
+ },
+ "visao_geral": {
+  "origem": "A psicoterapia de apoio tem origem na psicanálise e na psiquiatria dinâmica do século XX, quando se percebeu que muitos pacientes não toleravam a interpretação profunda e se beneficiavam de uma relação que sustentasse as defesas e a autoestima. Sistematizada por Wallerstein, Kernberg, Pinsker e outros, foi descrita em manuais para residentes e clínicos (Novalis 1993; Pinsker 1997; Winston 2004) e passou a ser usada em ensaios clínicos como forma de psicoterapia controlada e como comparador (Cuijpers 2012). Versões manualizadas incluem a terapia centrada no presente para TEPT (Frost 2014), o manejo psiquiátrico geral do transtorno borderline (Gunderson 2014) e a intervenção de plano de segurança (Stanley 2012). Os fatores comuns da psicoterapia, em especial a aliança, a empatia e o acordo sobre metas, têm papel central no resultado (Norcross 2018).",
+  "modelo": "O modelo parte de três ideias. Primeira, a relação terapêutica, por si só, é um fator terapêutico: ser ouvido, validado e tratado com respeito reduz o sofrimento e aumenta a esperança e a adesão. Segunda, muitos pacientes sofrem por falhas de adaptação (defesas frágeis, pouca habilidade de enfrentamento, ambiente hostil, perdas e estresses acumulados), e o terapeuta pode ajudar fortalecendo o que funciona, ensinando o que falta e modificando o que o ambiente oferece. Terceira, a intensidade da intervenção deve combinar com o paciente: quanto mais frágil ou em crise, mais apoio (empatia, reasseguramento, orientação, contenção); quanto mais estável e capaz de reflexão, mais técnicas expressivas e de exploração (Pinsker 1997; Winston 2004). A psicoterapia de apoio é diferente de simples conversa amistosa ou de conselho informal, porque tem objetivos, avaliação, plano e disciplina técnica.",
+  "conceitos": [
+   {
+    "termo": "Aliança terapêutica",
+    "texto": "Vínculo de colaboração entre paciente e terapeuta, com acordo sobre metas e tarefas. É um dos fatores que mais se associam ao resultado, e é o principal instrumento da psicoterapia de apoio."
+   },
+   {
+    "termo": "Validação",
+    "texto": "Reconhecimento de que os sentimentos e as reações do paciente fazem sentido a partir da sua história e da sua situação, sem concordar com tudo e sem julgar."
+   },
+   {
+    "termo": "Reasseguramento realista",
+    "texto": "Informação e tranquilização baseadas em fatos (o sintoma tem tratamento, a ansiedade passa, o paciente já superou outras crises). Evita falsas promessas e o reasseguramento vazio."
+   },
+   {
+    "termo": "Encorajamento",
+    "texto": "Estímulo a tentativas, ao uso de recursos e a pequenos passos, com reconhecimento do esforço e do progresso. Reforça a autoestima e a sensação de eficácia."
+   },
+   {
+    "termo": "Fortalecimento de defesas e de enfrentamento",
+    "texto": "Apoio às defesas e às estratégias adaptativas (humor, sublimação, supressão, busca de apoio, resolução de problemas) e redução das que causam dano (evitação extrema, uso de substâncias, agressão)."
+   },
+   {
+    "termo": "Modulação do afeto e contenção",
+    "texto": "Ajuda para regular emoções intensas: reduzir o ritmo, nomear o sentimento, oferecer estrutura e segurança, e evitar interpretações que aumentem a ansiedade."
+   },
+   {
+    "termo": "Orientação e psicoeducação",
+    "texto": "Informação e aconselhamento sobre o transtorno, o tratamento, os recursos e as decisões do paciente, sem impor soluções e respeitando a autonomia."
+   },
+   {
+    "termo": "Manejo ambiental",
+    "texto": "Intervenção sobre o contexto: família, trabalho, escola, moradia, serviços, benefícios e rede de apoio. Em transtornos graves, é uma parte central do cuidado."
+   },
+   {
+    "termo": "Continuum de técnicas de apoio e expressivas",
+    "texto": "Escolha de técnicas mais ou menos expressivas conforme o paciente e o momento. Pacientes frágeis ou em crise pedem técnicas de apoio, e pacientes mais estáveis toleram exploração e interpretação."
+   },
+   {
+    "termo": "Intervenção em crise",
+    "texto": "Conjunto de ações breves em momentos de risco ou descompensação: avaliar a segurança, estabilizar, restringir meios, acionar a rede, planejar os dias seguintes e retomar o acompanhamento."
+   },
+   {
+    "termo": "Tratamento aberto e flexível",
+    "texto": "Sem número fixo de sessões, com espaçamento gradual conforme a estabilidade. A continuidade do cuidado é parte do tratamento em transtornos persistentes."
+   },
+   {
+    "termo": "Manejo clínico",
+    "texto": "Conjunto de consultas médicas regulares com avaliação, psicoeducação, apoio e ajuste da medicação, usado como base do tratamento farmacológico e como comparador em ensaios de antidepressivos (Elkin 1989)."
+   }
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão",
+   "populacao": "Adultos com depressão leve a moderada, ou como base do acompanhamento junto com o antidepressivo",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "Em uma meta-análise de ensaios com terapia de apoio não diretiva para depressão em adultos, o efeito foi moderado em comparação com listas de espera e cuidado habitual, e menor do que o de outras psicoterapias em comparações diretas (Cuijpers 2012). Na distimia, a sertralina teve resposta superior à da terapia de apoio breve e da TIP isoladas (Markowitz 2005). No ensaio do NIMH, o grupo com placebo e manejo clínico apresentou melhora considerável, e a imipramina se destacou nos casos mais graves (Elkin 1989). Em diretrizes, a psicoterapia de apoio é usada como base do acompanhamento, e a TCC, a ativação comportamental e a TIP são preferidas como psicoterapias específicas (Parikh 2016).",
+   "fontes": [
+    "cuijpers2012",
+    "markowitz2005",
+    "elkin1989",
+    "parikh2016"
+   ]
+  },
+  {
+   "condicao": "TPB (borderline)",
+   "populacao": "Adultos com transtorno de personalidade borderline, em psicoterapia de apoio estruturada e manejo psiquiátrico geral",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "Em um ensaio com pacientes com transtorno borderline, a terapia focada na transferência, a DBT e a psicoterapia de apoio melhoraram a depressão, a ansiedade e o funcionamento, com a TFP e a DBT apresentando melhora em mais desfechos do que o apoio (Clarkin 2007). Em outro ensaio, a DBT e o manejo psiquiátrico geral (de base apoiadora, com educação e foco em relações e trabalho) tiveram resultados semelhantes em redução de comportamentos suicidas e autolesivos (McMain 2009). O manejo psiquiátrico geral é descrito em manual (Gunderson 2014) e é opção viável em serviços sem DBT ou MBT.",
+   "fontes": [
+    "clarkin2007",
+    "mcmain2009",
+    "gunderson2014"
+   ]
+  },
+  {
+   "condicao": "Esquizofrenia",
+   "populacao": "Adultos com esquizofrenia, como parte do cuidado continuado",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "C",
+   "papel": "S",
+   "evidencia_texto": "Uma revisão Cochrane de psicoterapia de apoio em esquizofrenia encontrou evidência de baixa qualidade, sem benefício claro em comparação com o cuidado habitual (Buckley 2015). Em um ensaio, uma intervenção de apoio ('befriending') teve resultados semelhantes aos da TCC ao fim do tratamento, com vantagem da TCC no seguimento (Sensky 2000). A aliança terapêutica se associa a melhor adesão e curso (Frank 1990). O apoio faz parte do cuidado integral, ao lado do antipsicótico, da psicoeducação e da reabilitação.",
+   "fontes": [
+    "buckley2015",
+    "sensky2000",
+    "frank1990"
+   ]
+  },
+  {
+   "condicao": "TEPT",
+   "populacao": "Adultos com TEPT, em terapia centrada no presente (PCT)",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "A terapia centrada no presente, uma psicoterapia de apoio manualizada que foca nos problemas atuais sem revisitar o trauma, reduziu os sintomas de TEPT em ensaios e meta-análise (Frost 2014). Em comparação direta, a exposição prolongada foi superior à PCT em mulheres com TEPT (Schnurr 2007). As terapias focadas no trauma (PE, CPT, EMDR) são preferidas, e a PCT é alternativa para quem recusa a exposição ou não a tolera (VA/DoD 2023).",
+   "fontes": [
+    "frost2014",
+    "schnurr2007",
+    "vadod2023"
+   ]
+  },
+  {
+   "condicao": "Suicídio",
+   "populacao": "Pessoas com ideação suicida ou tentativa recente, no manejo da crise e no seguimento",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "S",
+   "evidencia_texto": "A intervenção de plano de segurança, breve e baseada em apoio e em estratégias de enfrentamento, com acompanhamento por contato telefônico, foi associada a menos comportamentos suicidas e a maior engajamento no tratamento em pacientes atendidos em emergência (Stanley 2012; Stanley 2018). O plano é complementar ao tratamento do transtorno de base e à restrição de meios. No Brasil, a Política Nacional de Prevenção da Automutilação e do Suicídio orienta a notificação e o cuidado (Lei 13.819/2019).",
+   "fontes": [
+    "stanley2012",
+    "stanley2018",
+    "lei13819"
+   ]
+  },
+  {
+   "condicao": "Outros",
+   "populacao": "Pessoas em crises de vida, luto recente, transtorno de adaptação e adaptação a doenças clínicas e a fim de vida",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "D",
+   "papel": "A",
+   "evidencia_texto": "O uso da psicoterapia de apoio em crises, no transtorno de adaptação e no cuidado de pessoas com doenças clínicas se baseia em manuais, consenso e prática clínica, com poucos ensaios controlados específicos (Winston 2004; Novalis 1993; Pinsker 1997). É recomendada na atenção primária e em serviços de saúde mental como primeira abordagem de baixa intensidade (Brasil 2013).",
+   "fontes": [
+    "winston2004",
+    "novalis1993",
+    "pinsker1997",
+    "brasil2013"
+   ]
+  }
+ ],
+ "contraindicacoes": [
+  "Não há contraindicação absoluta. A psicoterapia de apoio é segura quando bem conduzida, e o risco está na ausência de avaliação, de metas e de acompanhamento do risco.",
+  "Em quadros com psicoterapia estruturada de maior evidência (TOC, TEPT, pânico, fobia social, anorexia, bulimia, uso de substâncias), o apoio isolado é insuficiente e deve ser usado como base ou em associação, e não como substituto.",
+  "Na dependência de substâncias, o apoio sem intervenção específica (entrevista motivacional, prevenção de recaída, tratamento farmacológico) tende a ser insuficiente.",
+  "Evite dependência prolongada e passiva do terapeuta: sem metas, a terapia pode manter o paciente em um papel de doente e adiar o uso de recursos próprios.",
+  "Evite reasseguramento excessivo ou prematuro em pacientes ansiosos, que pode reforçar a busca de segurança e impedir o enfrentamento."
+ ],
+ "encaminhar": [
+  "TOC, TEPT, pânico, fobia social, depressão persistente e transtornos alimentares com sintomas importantes: psicoterapia estruturada (TCC, TCC-E, exposição, PE, CPT, EMDR), associada ao tratamento farmacológico.",
+  "Transtorno borderline com autolesão, tentativas e instabilidade grave: DBT, MBT, terapia do esquema ou programa especializado, com manejo psiquiátrico.",
+  "Dependência de substâncias: CAPS AD, ambulatório de dependência, entrevista motivacional e prevenção de recaída.",
+  "Risco de suicídio com plano, tentativa recente ou intoxicação: avaliação psiquiátrica imediata, plano de segurança e internação, quando necessária.",
+  "Psicose aguda, mania e delirium: tratamento psiquiátrico, com avaliação clínica e, se preciso, internação.",
+  "Violência doméstica, abuso e vulnerabilidade social: articulação com CRAS, CREAS, Conselho Tutelar, Delegacia da Mulher e Ligue 180."
+ ],
+ "formato": {
+  "sessoes": "Sem número fixo. Em crises, de 1 a 6 sessões breves; em ajustes e perdas, de 6 a 20 sessões; em transtornos persistentes, acompanhamento por meses ou anos, com espaçamento. Integra-se à consulta psiquiátrica e ao tratamento dividido.",
+  "duracao": "20 a 50 minutos por sessão individual (15 a 30 minutos quando integrada à consulta); 60 a 90 minutos em grupo.",
+  "frequencia": "Semanal ou quinzenal na fase inicial e nas crises, com espaçamento para mensal ou trimestral na manutenção.",
+  "modalidades": [
+   "Psicoterapia de apoio individual aberta",
+   "Consulta psiquiátrica com componente de apoio (manejo clínico)",
+   "Intervenção breve em crise, com plano de segurança",
+   "Grupo de apoio e de psicoeducação",
+   "Terapia centrada no presente (PCT) para TEPT",
+   "Manejo psiquiátrico geral no transtorno borderline",
+   "Acompanhamento remoto por telefone ou vídeo"
+  ],
+  "fases": [
+   {
+    "nome": "Avaliação e contrato",
+    "sessoes": "Sessões 1 e 2",
+    "objetivo": "Avaliar o quadro, o risco, os recursos e as metas, e combinar o formato do acompanhamento."
+   },
+   {
+    "nome": "Estabilização e vínculo",
+    "sessoes": "Primeiras 4 a 8 sessões",
+    "objetivo": "Construir a aliança, aliviar o sofrimento, regular as emoções, organizar a rotina e envolver a rede de apoio."
+   },
+   {
+    "nome": "Fase de trabalho e manutenção",
+    "sessoes": "Meses, conforme a necessidade",
+    "objetivo": "Fortalecer enfrentamento e recursos, resolver problemas práticos, lidar com perdas e transições, acompanhar o tratamento e o funcionamento."
+   },
+   {
+    "nome": "Espaçamento e término flexível",
+    "sessoes": "Quando houver estabilidade",
+    "objetivo": "Espaçar as sessões, preparar o plano de manutenção e combinar quando e como retomar o contato."
+   }
+  ]
+ },
+ "roteiro": [
+  {
+   "etapa": "Avaliação e contrato (sessões 1 e 2)",
+   "objetivo": "Avaliar o quadro, os recursos e o risco, e combinar metas e formato.",
+   "conteudo": [
+    "Escutar a história e o motivo da procura, e avaliar sintomas, risco de suicídio, uso de substâncias, funcionamento e rede de apoio",
+    "Levantar pontos fortes, defesas e estratégias de enfrentamento que o paciente já usa",
+    "Definir 2 a 3 metas realistas e práticas, e a frequência e a duração das sessões",
+    "Apresentar a psicoterapia de apoio com linguagem simples e combinar como o terapeuta e o psiquiatra trabalharão"
+   ],
+   "tarefa": "Ler Entendendo a psicoterapia de apoio e anotar os pontos fortes e as pessoas de apoio.",
+   "materiais": [
+    "entendendo-apoio",
+    "pontos-fortes"
+   ],
+   "tecnicas": [
+    "avaliacao-formulacao-apoio",
+    "alianca-validacao"
+   ]
+  },
+  {
+   "etapa": "Estabilização e vínculo (primeiras 4 a 8 sessões)",
+   "objetivo": "Aliviar o sofrimento, regular as emoções e construir a rotina e a rede de apoio.",
+   "conteudo": [
+    "Validar o sofrimento e oferecer reasseguramento realista e encorajamento",
+    "Ensinar estratégias para emoções intensas (respiração, nomear o sentimento, ancoragem no presente)",
+    "Organizar a rotina de sono, refeições, movimento e contatos",
+    "Mapear e acionar a rede de apoio, e orientar o paciente sobre o transtorno e o tratamento"
+   ],
+   "tarefa": "Preencher Minha rede de apoio e Minha rotina da semana, e usar Quando as emoções ficam fortes.",
+   "materiais": [
+    "rede-apoio",
+    "rotina-semana",
+    "quando-emocoes-fortes"
+   ],
+   "tecnicas": [
+    "reasseguramento-encorajamento",
+    "psicoeducacao-orientacao",
+    "modulacao-afeto"
+   ]
+  },
+  {
+   "etapa": "Fase de trabalho e manutenção (meses)",
+   "objetivo": "Fortalecer enfrentamento e funcionamento e acompanhar o tratamento.",
+   "conteudo": [
+    "Apoiar defesas e estratégias adaptativas e reduzir as que causam dano",
+    "Esclarecer percepções distorcidas e testar a realidade com delicadeza",
+    "Resolver problemas práticos e acionar serviços (trabalho, benefícios, moradia, escola)",
+    "Acompanhar o tratamento, a adesão, os efeitos adversos e as dúvidas sobre o fármaco"
+   ],
+   "tarefa": "Preencher Registro de sentimentos e do que ajudou e Meu tratamento.",
+   "materiais": [
+    "registro-sentimentos",
+    "meu-tratamento"
+   ],
+   "tecnicas": [
+    "defesas-enfrentamento",
+    "esclarecimento-realidade",
+    "manejo-ambiental-rede"
+   ]
+  },
+  {
+   "etapa": "Crise e risco (a qualquer momento)",
+   "objetivo": "Garantir a segurança, estabilizar e retomar o acompanhamento.",
+   "conteudo": [
+    "Avaliar o risco de modo direto, com a C-SSRS quando houver ideação",
+    "Construir o plano de segurança, restringir meios e acionar a rede",
+    "Aumentar a frequência de contato e articular a equipe e a família",
+    "Retomar o plano e revisar o que desencadeou a crise"
+   ],
+   "tarefa": "Preencher Meu plano de segurança e entregar Como apoiar quem está em sofrimento aos familiares, com autorização.",
+   "materiais": [
+    "plano-seguranca",
+    "familia-apoio"
+   ],
+   "tecnicas": [
+    "crise-plano-seguranca"
+   ]
+  },
+  {
+   "etapa": "Espaçamento e término flexível",
+   "objetivo": "Manter os ganhos e deixar claro como retomar o contato.",
+   "conteudo": [
+    "Espaçar as sessões conforme a estabilidade e o funcionamento",
+    "Revisar os sinais de alerta e as estratégias que funcionam",
+    "Combinar quando e como voltar, e quem acompanha o tratamento",
+    "Planejar a retirada ou a manutenção do fármaco com o psiquiatra"
+   ],
+   "tarefa": "Preencher Meu plano de manutenção.",
+   "materiais": [
+    "plano-manutencao"
+   ],
+   "tecnicas": [
+    "espacamento-termino"
+   ]
+  },
+  {
+   "etapa": "Aplicação na consulta psiquiátrica",
+   "objetivo": "Usar o apoio como base da consulta de 15 a 30 minutos.",
+   "conteudo": [
+    "Acolher e validar nos primeiros minutos, antes de falar de fármacos",
+    "Combinar a pauta da consulta (o que o paciente quer tratar) e a do médico (risco, adesão, efeitos adversos)",
+    "Dar orientação clara e curta, e checar o entendimento",
+    "Fechar com resumo, plano, próximos passos e retorno"
+   ],
+   "tarefa": "Preencher O que quero conversar hoje antes das consultas.",
+   "materiais": [
+    "o-que-conversar"
+   ],
+   "tecnicas": [
+    "apoio-consulta"
+   ]
+  }
+ ],
+ "tecnicas": [
+  {
+   "id": "avaliacao-formulacao-apoio",
+   "nome": "Avaliação, formulação e metas na psicoterapia de apoio",
+   "tambem_chamada": [
+    "Avaliação inicial",
+    "Levantamento de recursos",
+    "Metas realistas",
+    "Contrato de apoio"
+   ],
+   "o_que_e": "Procedimento das primeiras sessões em que o terapeuta avalia o quadro clínico, o risco, o funcionamento, os pontos fortes (relações, habilidades, valores, fé, trabalho, interesses), as defesas e as estratégias de enfrentamento que o paciente já usa, os estressores atuais e a rede de apoio, e transforma isso em uma formulação simples e em metas realistas, de curto prazo. Em vez de buscar a causa profunda, procura entender o que desorganizou o paciente agora, o que ainda funciona e o que pode ser fortalecido. O contrato define a frequência, o papel do terapeuta, o que fazer em crise e como o tratamento será revisto.",
+   "quando_usar": "Nas sessões 1 e 2 de qualquer acompanhamento, e a cada 3 ou 6 meses para revisar as metas.",
+   "passos": [
+    "Escute o motivo da procura em poucas palavras do paciente: “O que mais incomoda agora? O que o trouxe hoje?”. Deixe que fale sem interrupção por alguns minutos e observe o ritmo, as emoções e as defesas.",
+    "Avalie o quadro clínico e o risco: sintomas, ideação suicida (C-SSRS, quando houver), uso de álcool e drogas, psicose, mania, sono, apetite, medicações e doenças clínicas. Use o PHQ-9 e o GAD-7 como linha de base.",
+    "Levante o funcionamento: trabalho ou estudo, moradia, renda, relações, lazer, cuidado de si e dos outros. Use o WHODAS, quando disponível, e identifique o que piorou e o que se manteve.",
+    "Pesquise os pontos fortes e os recursos: o que o paciente faz bem, o que já o ajudou em momentos difíceis, quem pode apoiá-lo, valores, fé e interesses. Escreva em Meus pontos fortes e recursos junto com ele.",
+    "Identifique os estressores (perdas, conflitos, doença, dívidas, mudanças) e as estratégias de enfrentamento usadas, separando as que ajudam (conversar, caminhar, orar, trabalhar) das que pioram (álcool, isolamento, agressão, evitação extrema).",
+    "Formule em uma ou duas frases: “O senhor está com depressão depois da perda do emprego e do afastamento da família, e ainda mantém a rotina de trabalho voluntário e o apoio de uma irmã”. Cheque com o paciente se faz sentido.",
+    "Defina 2 a 3 metas práticas e realistas (dormir melhor, voltar a sair de casa, conversar com um familiar, retomar o trabalho), com prazos curtos. Evite metas amplas como “ser feliz” ou “superar o passado”.",
+    "Combine o contrato: frequência, duração, o papel do terapeuta e do psiquiatra, o que fazer em crise e como entrar em contato. Entregue Entendendo a psicoterapia de apoio."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Eu quero entender o que está acontecendo com você e também o que ainda está funcionando. Antes de falar do que está mal, me conte: o que você ainda consegue fazer e o que o ajudou em outras épocas difíceis?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu gosto de cuidar das plantas e converso com a minha vizinha. Antes, quando eu ficava mal, caminhar me ajudava."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso é importante. Esses são pontos fortes que vamos usar. Pelo que você contou, a perda do seu marido e a mudança de casa vieram juntas, e o seu corpo e o seu humor sentiram. O que você gostaria que estivesse diferente daqui a um mês?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Dormir melhor e sair de casa pelo menos duas vezes por semana."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ótimo, duas metas concretas. Vamos nos ver toda semana, por 30 minutos, e eu vou acompanhar o seu sono e o seu humor. Se a tristeza piorar ou você tiver pensamentos de morte, você me avisa e a gente combina o que fazer."
+    }
+   ],
+   "cuidados": [
+    "Nunca deixe de avaliar o risco de suicídio e de violência, mesmo em quadros que parecem leves. Pergunte de modo direto e sem julgamento.",
+    "Evite formular o problema só pela falha: inclua sempre o que o paciente tem de recurso, para fortalecer a esperança e a autoestima.",
+    "Metas muito ambiciosas geram frustração. Prefira passos pequenos e verificáveis, ajustados ao nível de funcionamento.",
+    "Combine desde o início o que será feito em crise e o contato de emergência, em vez de improvisar depois.",
+    "Registre a formulação, as metas e o contrato, e revise quando houver mudança do quadro."
+   ],
+   "versao_curta": "Em 5 minutos: “O que mais incomoda? O que ainda funciona? Quem apoia? Qual a meta para as próximas semanas? Se piorar, o que faremos?”.",
+   "materiais": [
+    "entendendo-apoio",
+    "pontos-fortes"
+   ]
+  },
+  {
+   "id": "alianca-validacao",
+   "nome": "Aliança terapêutica, escuta empática e validação",
+   "tambem_chamada": [
+    "Relação terapêutica",
+    "Escuta ativa",
+    "Validação emocional",
+    "Presença empática"
+   ],
+   "o_que_e": "Conjunto de atitudes e intervenções que criam e mantêm uma relação de confiança: atenção plena ao paciente, escuta sem pressa, tom caloroso e respeitoso, reconhecimento de que os sentimentos fazem sentido, reflexo do que foi dito, perguntas abertas e transparência sobre o que será feito. Na psicoterapia de apoio, a relação é o principal instrumento e o ponto de partida de todas as outras técnicas. A validação não significa concordar com tudo, e sim reconhecer a experiência do paciente como compreensível, e é sempre combinada com esperança e proposta de ação.",
+   "quando_usar": "Em todas as sessões, nos primeiros minutos, e em especial quando o paciente chega angustiado, com raiva, envergonhado, desconfiado ou em crise, e após rupturas.",
+   "passos": [
+    "Receba o paciente com atenção ao que ele traz: contato visual, tom calmo, nome, e uma abertura simples (“Como você está hoje?”). Deixe o celular e o computador de lado nos primeiros minutos.",
+    "Escute sem interromper e observe o que fica sem ser dito: a voz, o corpo, o tema que ele evita. Use sinais de escuta (“Hum”, “Entendo”, acenos) e silêncio curto.",
+    "Reflita o que ouviu em frases curtas, com o sentimento: “Parece que você se sentiu muito sozinho quando ela saiu”. Cheque: “Eu entendi certo?”.",
+    "Valide o sentimento a partir da situação: “Faz sentido você estar assustado, depois de tudo o que passou” ou “Qualquer pessoa ficaria cansada com essa carga”. Evite “não é para tanto” e “você não deveria se sentir assim”.",
+    "Normalize quando for verdadeiro: “É comum sentir culpa depois de uma perda” e “Muita gente com depressão sente que é um peso”. Isso reduz a vergonha e a sensação de ser diferente.",
+    "Reconheça os esforços e os pontos fortes: “Mesmo cansado, você veio à consulta. Isso mostra empenho”. O reconhecimento deve ser específico e sincero.",
+    "Combine validação com direção: “Faz sentido sentir isso, e eu quero ajudar você a encontrar maneiras de lidar. Vamos olhar o que está ao seu alcance esta semana?”.",
+    "Monitore a aliança: “Como você se sente sendo atendido aqui? Há algo que eu possa fazer diferente?”. Se houver ruptura, reconheça, peça desculpas quando cabe e repare."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "paciente",
+     "texto": "Eu me sinto um fracasso. Minha filha não fala comigo, perdi o emprego e agora estou aqui, perdendo o seu tempo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Você passou por muita coisa de uma vez, e faz sentido se sentir sobrecarregado e machucado. Não está perdendo o meu tempo: este é o lugar certo para falar disso."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu tenho vergonha. Nunca pensei que ia precisar de ajuda."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Precisar de ajuda não é fracasso. Muitas pessoas, em momentos assim, buscam apoio, e você fez isso. Vamos olhar, passo a passo, o que está ao seu alcance."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Obrigado. Eu estava com medo de ser julgado."
+    }
+   ],
+   "cuidados": [
+    "Não use a validação como substituto da avaliação de risco ou da orientação. Valide e depois examine.",
+    "Evite o reasseguramento automático (“vai ficar tudo bem”) sem entender a situação. Pode soar como se o sofrimento não fosse levado a sério.",
+    "Não finja concordância com crenças delirantes ou com comportamentos de risco. Valide o sentimento (“Deve ser assustador”), e não o conteúdo.",
+    "Cuide dos limites: calor humano não é amizade. Mantenha o enquadre, o sigilo e a ética.",
+    "Atenção à sobrecarga do terapeuta: o apoio prolongado a casos graves exige supervisão e cuidado de si."
+   ],
+   "versao_curta": "Em 1 minuto: “Faz sentido você se sentir assim. Você não está sozinho. Vamos pensar juntos no que pode ajudar”.",
+   "materiais": []
+  },
+  {
+   "id": "reasseguramento-encorajamento",
+   "nome": "Reasseguramento realista e encorajamento",
+   "tambem_chamada": [
+    "Tranquilização",
+    "Instilação de esperança",
+    "Reforço positivo",
+    "Apoio à autoestima"
+   ],
+   "o_que_e": "Técnicas para reduzir a ansiedade e aumentar a esperança e a confiança do paciente por meio de informações verdadeiras e de reconhecimento. O reasseguramento realista afirma o que se sabe (o sintoma tem causa conhecida, o exame está normal, a maioria das pessoas melhora, o paciente já superou outras crises) e dispensa promessas vazias. O encorajamento estimula o paciente a tentar, reconhece esforços e progressos e valoriza capacidades. Ambas as técnicas devem ser dosadas: o excesso de reasseguramento reforça a busca de segurança em pacientes ansiosos e hipocondríacos.",
+   "quando_usar": "Em crises, na fase inicial do tratamento, diante de medo do diagnóstico ou do medicamento, após uma recaída ou uma piora, e quando o paciente se desvaloriza ou desiste.",
+   "passos": [
+    "Escute o medo ou a desesperança antes de tranquilizar. Pergunte o que o paciente teme exatamente: “O que você receia que aconteça?”. A tranquilização só funciona se responder ao medo real.",
+    "Informe fatos que sejam verdadeiros e relevantes: “Esse tipo de palpitação é muito comum em quadros de ansiedade e não indica problema no coração, como mostram os exames”. Evite generalizações (“tudo vai dar certo”).",
+    "Use a história do paciente como evidência: “Você já passou por uma crise parecida e saiu dela. O que ajudou na época?”. Isso é mais convincente do que a promessa do terapeuta.",
+    "Dê esperança com base em dados: “A maioria das pessoas com depressão melhora com o tratamento, e vamos acompanhar passo a passo”. Combine o horizonte de tempo (“costuma levar algumas semanas”).",
+    "Reconheça esforços e progressos específicos: “Você conseguiu sair de casa três vezes essa semana. Isso é importante”. Dê crédito ao paciente, e não só ao tratamento.",
+    "Estimule pequenos passos e tentativas: “O que você acha de tentar caminhar 10 minutos amanhã?”. Combine, e na sessão seguinte reveja o resultado, mesmo quando for parcial.",
+    "Em pacientes ansiosos, limite o reasseguramento repetido: “Já conversamos sobre isso e o exame estava normal. Vamos pensar em como conviver com a dúvida, em vez de procurar outra garantia”.",
+    "Cheque o efeito: “Isso ajudou? Como você está se sentindo agora?”. Se o paciente continuar aflito, volte à escuta e à validação."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "paciente",
+     "texto": "Toda vez que o coração dispara, eu acho que vou morrer. Já fui ao pronto-socorro quatro vezes."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Imagino o susto que isso causa. Os exames que você fez mostram que o seu coração está saudável. O que você sente é típico de uma crise de ansiedade, que é desconfortável e passa em alguns minutos."
+    },
+    {
+     "quem": "paciente",
+     "texto": "E se um dia for de verdade?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É uma dúvida compreensível. O seu cardiologista avaliou e não encontrou doença. Vamos aprender o que fazer quando a crise vier, e eu quero que você me conte como foi na próxima semana."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Hoje eu consegui respirar devagar e a crise passou. Fiquei orgulhoso."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Parabéns, foi você quem fez isso. Isso mostra que você já tem uma ferramenta para lidar com o susto."
+    }
+   ],
+   "cuidados": [
+    "Não prometa o que não pode garantir (“não vai acontecer de novo”). A confiança se constrói com honestidade.",
+    "Não use o reasseguramento para evitar falar de emoções ou de assuntos difíceis.",
+    "Evite elogios genéricos ou exagerados, que soam falsos. Reconheça comportamentos específicos e atuais.",
+    "Em ansiedade de saúde e em TOC, o reasseguramento repetido mantém o ciclo de dúvida. Limite e trabalhe com técnicas específicas (TCC, exposição).",
+    "Respeite a ambivalência: o paciente pode precisar de tempo para acreditar em informações novas."
+   ],
+   "versao_curta": "Em 1 minuto: “O que você sente tem explicação e tratamento. Você já superou outras crises. Vamos dar um passo pequeno esta semana e conferir juntos”.",
+   "materiais": []
+  },
+  {
+   "id": "psicoeducacao-orientacao",
+   "nome": "Psicoeducação, orientação e aconselhamento",
+   "tambem_chamada": [
+    "Informação ao paciente",
+    "Educação em saúde mental",
+    "Aconselhamento prático",
+    "Orientação sobre o tratamento"
+   ],
+   "o_que_e": "Oferta de informação clara, correta e adaptada sobre o transtorno (causas, sintomas, curso), o tratamento (fármacos, psicoterapia, tempo de ação, efeitos adversos), os sinais de alerta e os recursos disponíveis, e de orientação sobre decisões e problemas do cotidiano (sono, trabalho, relações, uso de substâncias, benefícios), respeitando a autonomia do paciente. O terapeuta de apoio é um educador e um guia, e não um autoritário: oferece opções, explica os prós e contras, e deixa a decisão com o paciente, exceto em situações de risco.",
+   "quando_usar": "No início do tratamento, ao dar o diagnóstico, ao iniciar ou trocar fármacos, antes de decisões importantes, e sempre que o paciente ou a família tiverem dúvidas, crenças equivocadas ou estigma.",
+   "passos": [
+    "Pergunte o que o paciente já sabe e pensa: “O que você entende sobre o que está acontecendo com você?”. Corrija mitos com cuidado (“depressão é fraqueza”, “remédio vicia”, “psicose é loucura perigosa”).",
+    "Explique em linguagem simples e em partes pequenas: o que é o transtorno, quais são os sintomas, como costuma evoluir, quais tratamentos existem e o que se espera. Use exemplos e, quando útil, desenhos.",
+    "Explique o fármaco: para que serve, em quanto tempo age, quais efeitos adversos são comuns e o que fazer, por quanto tempo será usado e o que acontece se parar de repente. Entregue por escrito em Meu tratamento.",
+    "Informe sobre o que o paciente e a família podem fazer: sono regular, atividade física, evitar álcool, manter a rotina, reconhecer sinais de recaída e procurar ajuda.",
+    "Ofereça orientação prática para problemas concretos (atestado, retorno ao trabalho, benefícios do INSS, CRAS, grupos de apoio, escola), e acione a rede quando necessário.",
+    "Apresente opções em vez de ordens: “Há duas maneiras de lidar com isso. A primeira tem estas vantagens e desvantagens. A segunda, estas. O que lhe parece mais viável?”. Mostre a sua recomendação, e deixe claro que a decisão é do paciente.",
+    "Cheque o entendimento: “Para ter certeza de que fui claro, pode me contar com as suas palavras o que combinamos?”. Repita e simplifique.",
+    "Revise a informação em outros encontros. Pacientes em sofrimento retêm pouco do que ouvem, e a repetição melhora a adesão."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "paciente",
+     "texto": "Eu não quero tomar remédio de tarja preta. Meu primo ficou viciado."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É uma preocupação importante. Vou explicar a diferença: o remédio que estou recomendando não causa dependência. Há outros, como alguns calmantes, que podem causar, e por isso eu os evito ou uso por pouco tempo."
+    },
+    {
+     "quem": "paciente",
+     "texto": "E vou ter que tomar para sempre?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Em geral, usamos por seis meses a um ano depois de você melhorar, e depois avaliamos a retirada com calma. Você não precisa decidir tudo hoje. O que ainda lhe preocupa?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Tenho medo de ficar sem sentir nada."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso pode acontecer com alguns remédios, e se acontecer, nós ajustamos. Você me avisa e conversamos."
+    }
+   ],
+   "cuidados": [
+    "Não sobrecarregue com informações. Priorize 2 ou 3 pontos por sessão e repita.",
+    "Evite jargões e termos técnicos, e use as palavras do paciente. Adapte o conteúdo ao nível de escolaridade e à cultura.",
+    "Respeite crenças religiosas e culturais sobre a doença. Integre-as, quando possível, ao plano de cuidado.",
+    "Não imponha decisões de vida (separar, mudar de emprego) em momentos de crise. Ajude a examinar as opções e a adiar decisões irreversíveis.",
+    "Quando o paciente tiver capacidade de decisão comprometida (psicose, mania, delirium), envolva a família e ajuste o grau de orientação e de proteção."
+   ],
+   "versao_curta": "Em 2 minutos: “O que você tem é X, que tem tratamento. O remédio age em Y semanas. Os efeitos mais comuns são Z. Se tiver dúvida, ligue”.",
+   "materiais": [
+    "meu-tratamento"
+   ]
+  },
+  {
+   "id": "defesas-enfrentamento",
+   "nome": "Fortalecimento de defesas e de estratégias de enfrentamento",
+   "tambem_chamada": [
+    "Ego support",
+    "Apoio às defesas adaptativas",
+    "Enfrentamento adaptativo",
+    "Resolução de problemas de apoio"
+   ],
+   "o_que_e": "Procedimento em que o terapeuta identifica as defesas e as estratégias de enfrentamento do paciente, reforça as que funcionam (humor, sublimação, supressão, busca de apoio, atividade, fé, resolução de problemas) e ajuda a reduzir ou substituir as que causam dano (evitação extrema, uso de álcool e drogas, isolamento, agressão, ruminação, negação grave). Ao contrário da psicoterapia dinâmica, o apoio não desmonta defesas, e sim as respeita, sobretudo em pacientes frágeis, e ensina alternativas práticas, com foco no cotidiano.",
+   "quando_usar": "Na fase de trabalho, depois de estabelecida a aliança, e quando o paciente repete formas de lidar com os problemas que pioram a situação, ou perde estratégias úteis por causa da doença.",
+   "passos": [
+    "Pergunte como o paciente lida com as dificuldades: “Quando você fica muito nervoso ou triste, o que costuma fazer?”. Peça exemplos recentes e concretos.",
+    "Classifique com ele, sem julgamento: o que ajuda (caminhar, conversar, orar, trabalhar, cuidar de plantas, ouvir música) e o que ajuda no curto prazo e prejudica no longo (álcool, comer demais, ficar isolado, evitar o problema).",
+    "Reconheça e reforce as estratégias úteis: “O que você faz de caminhar pela manhã é bom para o humor. Vamos procurar manter”. Quando a doença tiver reduzido essas estratégias, ajude a retomá-las em escala menor.",
+    "Respeite as defesas que protegem de uma dor que o paciente ainda não suporta (negação parcial, racionalização, humor). Evite confrontos, sobretudo em pacientes frágeis, e use o tempo para fortalecer a segurança.",
+    "Ensine alternativas práticas para os pontos de maior dano: ao sentir raiva, esperar 10 minutos e respirar antes de responder; ao sentir fissura, ligar para uma pessoa de apoio; ao sentir tristeza, ir a um lugar com gente. Combine uma estratégia por vez.",
+    "Use a resolução de problemas em linguagem simples: definir o problema, listar opções, avaliar prós e contras, escolher, planejar o passo e rever. Ajude a quebrar problemas grandes em partes pequenas.",
+    "Acompanhe os resultados na sessão seguinte e ajuste: “O que funcionou? O que não funcionou? O que você mudaria?”. Reconheça o esforço, mesmo quando o resultado for parcial.",
+    "Registre as estratégias que funcionam em Registro de sentimentos e do que ajudou, para consultar nos momentos de crise."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quando você fica muito irritado com o seu irmão, o que costuma fazer?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu grito e depois saio batendo a porta. Depois bebo uns copos para esfriar a cabeça."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Sair da situação pode ser uma boa forma de evitar uma briga pior. O álcool, por outro lado, costuma piorar o humor e a relação no dia seguinte. O que você acha de manter a saída e trocar o álcool por uma caminhada?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Posso tentar. Mas me dá vontade de beber na hora."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É compreensível. Vamos combinar um plano: ao sair, você liga para a sua esposa ou caminha por 15 minutos. Na próxima semana você me conta como foi."
+    }
+   ],
+   "cuidados": [
+    "Não ataque defesas de pacientes frágeis, psicóticos ou em crise. Reforce as saudáveis e introduza mudanças aos poucos.",
+    "Evite moralizar o uso de álcool, drogas ou comportamentos de risco. Trate como estratégias com custo e benefício, e encaminhe para tratamento específico, quando houver dependência.",
+    "Ao propor alternativas, respeite recursos, cultura e rede do paciente. Estratégias que dependem de dinheiro, tempo ou apoio que ele não tem serão abandonadas.",
+    "Não sugira substituir um comportamento de risco por outro que cause dor ou choque físico. Use estratégias de calma, contato e atividade.",
+    "Avalie o risco em momentos de crise, e retome o plano de segurança quando necessário."
+   ],
+   "versao_curta": "Em 2 minutos: “O que você faz quando está mal? O que ajuda? O que piora? Vamos manter o que ajuda e testar uma alternativa para o que piora”.",
+   "materiais": [
+    "registro-sentimentos"
+   ]
+  },
+  {
+   "id": "modulacao-afeto",
+   "nome": "Modulação do afeto e contenção de emoções intensas",
+   "tambem_chamada": [
+    "Regulação emocional de apoio",
+    "Ancoragem no presente",
+    "Contenção",
+    "Acalmar na sessão"
+   ],
+   "o_que_e": "Conjunto de intervenções para ajudar o paciente a reduzir a intensidade de emoções que o dominam (pânico, raiva, desespero, vergonha, luto agudo, flashbacks) e voltar a pensar com clareza. O terapeuta oferece uma presença calma, estrutura e segurança, reduz o ritmo, nomeia o que acontece, usa respiração e ancoragem sensorial no ambiente e, quando necessário, interrompe temas que aumentam a desorganização. O objetivo é conter, e não explorar: a exploração do afeto fica para quando o paciente estiver estável.",
+   "quando_usar": "Quando o paciente chega ou fica muito angustiado, chora de modo incontrolável, mostra agitação, dissocia, tem raiva intensa ou crise de pânico, e quando o tema da sessão ultrapassa o que ele tolera.",
+   "passos": [
+    "Mantenha o seu próprio ritmo calmo: voz baixa, fala lenta, postura aberta. Seu tom regula o paciente. Se necessário, ofereça água e um lugar confortável.",
+    "Nomeie e valide o que vê: “Você está muito aflito agora, e isso faz sentido. Vamos desacelerar juntos”. Evite mandar “se acalmar”, que costuma aumentar a tensão.",
+    "Convide o paciente à respiração lenta: “Vamos respirar juntos: puxe o ar pelo nariz contando até 4, solte devagar pela boca contando até 6. Vamos repetir por um minuto”. Ofereça fazer junto, no mesmo ritmo.",
+    "Use a ancoragem no presente: “Olhe ao redor e me diga cinco coisas que você vê. Agora quatro coisas que escuta. Sinta os pés no chão e as mãos apoiadas na cadeira”. Mantenha a atenção no aqui e agora.",
+    "Dê nome ao que aconteceu e normalize, sem ser técnico: “Isso foi uma onda de ansiedade muito forte. Ela sobe, chega ao máximo e depois desce, mesmo sem fazermos nada”.",
+    "Quando o paciente estiver mais calmo, diminua o tema: “Vamos deixar esse assunto para outro dia e olhar o que você precisa agora”. Foque em algo prático (água, família, plano das próximas horas).",
+    "Ensine uma versão para casa e treine na sessão. Entregue Quando as emoções ficam fortes e peça que o paciente a use e relate o resultado.",
+    "Avalie o risco após a crise (suicídio, agressão) e combine o plano: quem estará com ele, como entrar em contato, o que fazer se piorar."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "paciente",
+     "texto": "(chorando, respirando rápido) Eu não aguento mais, eu não consigo parar de chorar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Estou aqui com você. Você está muito aflito, e isso é compreensível. Vamos respirar juntos, bem devagar. Puxe o ar pelo nariz... agora solte pela boca. De novo."
+    },
+    {
+     "quem": "paciente",
+     "texto": "(respirando mais devagar) Estou um pouco melhor."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ótimo. Agora olhe para a sala e me diga três coisas que você vê."
+    },
+    {
+     "quem": "paciente",
+     "texto": "A janela, a minha bolsa, o quadro da parede."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Muito bem. Estamos aqui, na sala, e você está seguro. A onda já está baixando. Vamos devagar, e decidimos juntos se hoje falamos disso ou de outra coisa."
+    }
+   ],
+   "cuidados": [
+    "Não aprofunde emoções intensas em pacientes em crise, com psicose, risco de suicídio ou dissociação. O objetivo é estabilizar.",
+    "Evite o contato físico sem permissão, sobretudo em pacientes com história de trauma. Pergunte antes.",
+    "Respiração lenta pode causar tontura em alguns pacientes. Ofereça pausas e respiração normal.",
+    "Não use dor ou desconforto físico como forma de regular emoções. Use ancoragem sensorial segura, respiração e contato.",
+    "Após uma crise, ofereça tempo para o paciente se recompor antes de ir embora e combine um contato de seguimento."
+   ],
+   "versao_curta": "Em 2 minutos: respire junto com o paciente (4 para dentro, 6 para fora), peça que descreva 3 coisas que vê e que sinta os pés no chão, e diga que a onda vai baixar.",
+   "materiais": [
+    "quando-emocoes-fortes"
+   ]
+  },
+  {
+   "id": "esclarecimento-realidade",
+   "nome": "Esclarecimento, redirecionamento e teste de realidade",
+   "tambem_chamada": [
+    "Clarificação",
+    "Reenquadramento de apoio",
+    "Questionamento gentil",
+    "Teste de realidade"
+   ],
+   "o_que_e": "Intervenções para ajudar o paciente a ver a situação com mais clareza e equilíbrio, sem confrontá-lo nem interpretar o inconsciente. O terapeuta pede detalhes, esclarece o que ficou confuso, resume e organiza o relato, oferece outro ponto de vista como hipótese, questiona com delicadeza interpretações extremas ou catastróficas (“ninguém gosta de mim”) e redireciona a conversa quando ela se torna repetitiva ou se afasta das metas. Em pacientes psicóticos, o teste de realidade é feito sem discutir o conteúdo do delírio, e focando no sofrimento e na função.",
+   "quando_usar": "Quando o paciente tem pensamentos extremos, interpreta mal situações sociais, repete o mesmo assunto sem avançar, toma decisões impulsivas por uma leitura distorcida da realidade, ou tem pensamentos suspeitos ou delirantes leves.",
+   "passos": [
+    "Escute até entender a lógica do paciente: “Me conte o que aconteceu, passo a passo”. Peça detalhes concretos (quem disse o quê, quando, como foi) para separar fato de interpretação.",
+    "Resuma e organize: “Vamos ver se entendi. Você mandou a mensagem, ela demorou a responder, e você pensou que ela estava com raiva”. O resumo costuma mostrar ao paciente que são etapas diferentes.",
+    "Valide o sentimento antes de questionar: “Faz sentido ter ficado inseguro”. Só depois, faça uma pergunta aberta: “Que outras explicações poderia haver para a demora?”.",
+    "Ofereça outra perspectiva como hipótese, e não como correção: “Eu fico pensando se ela pode estar ocupada. O que você acha?”. Respeite se o paciente discordar, e guarde a ideia para voltar mais tarde.",
+    "Questione pensamentos extremos com frases como “sempre”, “nunca”, “ninguém”: “Existe alguém que se importa com você? Houve algum dia em que foi diferente?”. Busque exceções e evidências.",
+    "Redirecione quando o relato repete: “Você já me contou isso, e vejo o quanto o incomoda. Vamos pensar no que pode ser feito esta semana?”. Volte às metas combinadas.",
+    "Em delírios e alucinações, não discuta nem concorde. Diga: “Eu não vejo isso, mas percebo que é muito real e assustador para você. Vamos pensar no que ajuda você a ficar mais tranquilo”. Reforce o tratamento.",
+    "Acompanhe o efeito: se o paciente ficar mais tranquilo ou flexível, continue. Se ficar irritado ou desconfiado, volte à validação e à escuta."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "paciente",
+     "texto": "Meu chefe me chamou na sala. Eu sei que vai me demitir, estou perdido."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Imagino o susto que isso causa. O que ele disse exatamente?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Disse só que queria conversar amanhã."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Então, até agora, o que sabemos é que ele marcou uma conversa. O que mais pode ser que ele queira falar?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Pode ser sobre o projeto novo. Mas eu já me acostumei com o pior."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Entendo. Vamos separar: o que você sabe, o que você imagina e o que pode fazer para se preparar. O que você acha de anotar suas dúvidas para a conversa de amanhã?"
+    }
+   ],
+   "cuidados": [
+    "Não ridicularize nem discuta com crenças delirantes. Evite concordar ou corrigir, e valide o sofrimento.",
+    "Evite confronto direto e “aulas” de lógica. O questionamento deve ser curioso e respeitoso.",
+    "Em pacientes ansiosos, o questionamento pode virar mais reasseguramento. Combine com técnicas de TCC quando necessário.",
+    "Evite interpretar motivos inconscientes. Fique em fatos, sentimentos e opções.",
+    "Se o paciente se sentir invalidado, volte a ouvir e a reconhecer o sentimento antes de qualquer questionamento."
+   ],
+   "versao_curta": "Em 2 minutos: “O que aconteceu, passo a passo? O que você sabe e o que imagina? Que outra explicação poderia haver? O que podemos fazer?”.",
+   "materiais": []
+  },
+  {
+   "id": "manejo-ambiental-rede",
+   "nome": "Manejo ambiental, rede de apoio e articulação de serviços",
+   "tambem_chamada": [
+    "Intervenção no ambiente",
+    "Mapa da rede",
+    "Articulação com a família",
+    "Referência e contrarreferência"
+   ],
+   "o_que_e": "Conjunto de ações para modificar o contexto em que o paciente vive e mobilizar recursos que reduzam o estresse e aumentem o apoio: conversar com a família, orientar o trabalho e a escola, buscar benefícios, moradia e serviços sociais, organizar a rede de atenção (UBS, CAPS, ambulatório, CRAS, CREAS, grupos de apoio, serviços de cultura e lazer, instituições religiosas) e coordenar o cuidado entre os profissionais. Em transtornos graves, a intervenção no ambiente costuma ser tão importante quanto o trabalho individual com o paciente.",
+   "quando_usar": "Em casos de isolamento, família sobrecarregada, desemprego, dívidas, violência, moradia precária, uso de substâncias, adesão ruim, risco de suicídio e em pacientes com transtorno grave e persistente.",
+   "passos": [
+    "Mapeie a rede junto com o paciente: pessoas próximas, vizinhos, colegas, grupos, serviços e instituições. Preencha Minha rede de apoio, marcando quem ajuda em cada situação (emocional, prática, urgente).",
+    "Avalie o ambiente: quem mora com o paciente, como é a convivência, há violência, críticas excessivas, abuso de substâncias, falta de recursos? Identifique o que pode ser mudado e o que não pode.",
+    "Com autorização do paciente, converse com a família. Explique o transtorno, o tratamento, os sinais de alerta e como ajudar, e escute a sobrecarga dos cuidadores. Entregue Como apoiar quem está em sofrimento.",
+    "Acione serviços para necessidades práticas: CRAS (benefícios, programas), INSS (afastamento, BPC, aposentadoria por incapacidade), serviço social, assistência jurídica, escola, conselho tutelar, delegacia da mulher e Ligue 180 em casos de violência.",
+    "Facilite a retomada de papéis e atividades: trabalho adaptado, voluntariado, oficinas, grupos, atividades religiosas ou culturais, e acompanhe a participação.",
+    "Coordene o cuidado: combine com o psiquiatra, o psicólogo, a atenção primária e o CAPS quem faz o quê, como se comunicam e quando se reúnem. Evite que o paciente receba orientações conflitantes.",
+    "Planeje a continuidade em transições (alta, mudança de cidade, mudança de serviço), com encaminhamento escrito, contato com o próximo serviço e verificação do comparecimento.",
+    "Reavalie a rede e o ambiente periodicamente e valorize o papel dos cuidadores e dos pares."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos desenhar a sua rede: quem são as pessoas ou os lugares que podem ajudar quando você está mal?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Minha irmã, uma amiga da igreja, e o posto de saúde. Eu não gosto de incomodar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Pedir ajuda não é incomodar, é usar a rede que você construiu. Se você me autorizar, eu converso com a sua irmã para ela entender como pode apoiar."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Pode, só não conte tudo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Combinado. Vamos decidir juntos o que será compartilhado. E que tal visitar o CRAS da sua região para ver sobre o benefício que você mencionou?"
+    }
+   ],
+   "cuidados": [
+    "Respeite o sigilo: compartilhe informações só com autorização, com exceção das previstas em lei e na ética (risco grave à vida).",
+    "Cuidado com o excesso de cuidado: a família pode superproteger, e isso reduz a autonomia. Estimule o papel ativo do paciente.",
+    "Avalie a presença de violência doméstica antes de promover reuniões familiares. Em caso de risco, priorize a segurança e a rede de proteção.",
+    "Reconheça os limites do que pode ser resolvido: há problemas estruturais (pobreza, desemprego, moradia) que a psicoterapia não resolve. Articule serviços e políticas públicas.",
+    "Registre contatos, encaminhamentos e retornos, e acompanhe se o paciente chegou aos serviços."
+   ],
+   "versao_curta": "Em 3 minutos: “Quem pode ajudar você? Quem mora com você? Que serviço pode apoiar? Posso conversar com a sua família? Vamos combinar quem faz o quê”.",
+   "materiais": [
+    "rede-apoio",
+    "familia-apoio"
+   ]
+  },
+  {
+   "id": "crise-plano-seguranca",
+   "nome": "Intervenção em crise e plano de segurança",
+   "tambem_chamada": [
+    "Plano de segurança de Stanley e Brown",
+    "Manejo de crise suicida",
+    "Restrição de meios",
+    "Cartão de crise"
+   ],
+   "o_que_e": "Intervenção breve e estruturada para pessoas com ideação suicida, tentativa recente ou crise emocional grave. Inclui avaliar o risco de modo direto (C-SSRS), escutar e validar o sofrimento, construir com o paciente um plano de segurança com passos práticos e sequenciais (sinais de alerta, estratégias que o paciente pode usar sozinho, pessoas e lugares para distrair, pessoas a quem pedir ajuda, profissionais e serviços e como tornar o ambiente seguro), restringir o acesso a meios, envolver a família e combinar o seguimento. O plano de segurança é uma intervenção de apoio, complementar ao tratamento do transtorno de base, e não substitui a avaliação psiquiátrica nem a internação, quando indicada.",
+   "quando_usar": "Em toda situação com ideação suicida, tentativa recente, alta de emergência ou internação, e em momentos de risco aumentado (perda, conflito, recaída, retirada de fármacos). Pode ser usado na consulta de 15 a 30 minutos.",
+   "passos": [
+    "Pergunte de modo direto e sem rodeios: “Você tem pensado em se matar? Há quanto tempo? Já fez algo ou tem um plano?”. Use a C-SSRS para estruturar. Perguntar não aumenta o risco, e a calma do terapeuta tranquiliza.",
+    "Escute e valide o sofrimento: “Parece que a dor é tão grande que a morte aparece como saída. Obrigado por me contar”. Explore o que tornou a situação insuportável e o que ainda segura o paciente (pessoas, filhos, fé, projetos).",
+    "Avalie o risco imediato: plano, método, acesso a meios, intenção, tentativas anteriores, uso de álcool e drogas, psicose, desesperança, apoio. Em risco alto (plano, intenção, meio disponível, intoxicação), não deixe o paciente sozinho e providencie avaliação psiquiátrica imediata e, se necessário, internação.",
+    "Construa o plano de segurança em seis passos, com a letra do paciente, na primeira pessoa: (1) sinais de alerta, (2) o que posso fazer sozinho para me distrair e me acalmar, (3) pessoas e lugares que ajudam a distrair, (4) pessoas a quem posso pedir ajuda, (5) profissionais e serviços que posso procurar (CAPS, UPA, SAMU 192, CVV 188), (6) como deixar o ambiente seguro.",
+    "Escolha estratégias do passo 2 que sejam realistas e seguras: caminhar, ouvir música, tomar um banho morno, cuidar de plantas ou de animais, rezar, escrever, cozinhar, respirar devagar. Evite estratégias que envolvam dor, desconforto físico ou riscos.",
+    "Restrinja os meios: combine com o paciente e a família a guarda de armas, medicamentos em excesso e agrotóxicos fora do alcance, e a dispensa de pequenas quantidades de fármacos perigosos em overdose (tricíclicos, lítio, benzodiazepínicos). Em risco alto, peça que a família fique presente.",
+    "Dê uma cópia do plano ao paciente (e, com autorização, à família), e peça que a fotografe e a deixe em lugar visível. Ensaie: “Se isso acontecer hoje à noite, qual será o primeiro passo?”.",
+    "Combine o seguimento: contato por telefone em 24 a 72 horas, retorno em poucos dias, revisão do plano, tratamento da depressão, psicose, uso de substâncias ou outro quadro de base. Registre tudo e, quando previsto, notifique conforme a lei (Lei 13.819/2019)."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você disse que às vezes acha que seria melhor não estar aqui. Isso quer dizer que você pensa em se matar?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Penso, principalmente à noite, quando a casa fica em silêncio."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Obrigado por me contar. Deve ser muito pesado. Você já pensou em como faria? Tem algo em casa que poderia usar?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Tenho os remédios da minha mãe. Mas nunca tentei."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos fazer um plano para as noites difíceis. Quais são os sinais de que a crise vem vindo?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Fico pensando que sou um peso, e começo a chorar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Perfeito. Esse é o seu primeiro sinal de alerta. O que você poderia fazer quando isso começar, antes de a dor aumentar?"
+    }
+   ],
+   "cuidados": [
+    "Não faça promessas de sigilo absoluto. Diga que o sigilo cede em risco grave, e explique como a família será envolvida.",
+    "O plano de segurança não substitui o tratamento do transtorno de base nem a internação em risco iminente. Reavalie o risco em todas as consultas.",
+    "O “contrato de não suicídio” (promessa verbal de não se matar) não tem eficácia comprovada e não deve substituir o plano.",
+    "Não proponha substituir o impulso por dor ou desconforto físico. Use estratégias de calma, contato, atividade e distração.",
+    "Em casos com autolesão, valide a função da autolesão (aliviar a dor emocional), reduza o acesso a meios e proponha alternativas seguras e acompanhamento específico (DBT, terapia focada em autolesão).",
+    "Preste atenção ao risco após a alta e em datas críticas (aniversários, perdas, fim de semana). O contato de seguimento é parte do cuidado."
+   ],
+   "versao_curta": "Em 5 minutos: pergunte direto, valide, avalie o risco, escreva 6 passos (alerta, estratégias, distração, pessoas, serviços, ambiente seguro), restrinja os meios e marque o retorno.",
+   "materiais": [
+    "plano-seguranca"
+   ]
+  },
+  {
+   "id": "espacamento-termino",
+   "nome": "Espaçamento das sessões, manutenção e término flexível",
+   "tambem_chamada": [
+    "Fase de manutenção",
+    "Acompanhamento espaçado",
+    "Alta com porta aberta",
+    "Plano de manutenção"
+   ],
+   "o_que_e": "Procedimento de reduzir gradualmente a frequência das sessões quando o paciente estiver estável, manter um vínculo de segurança e preparar um plano claro para sinais de alerta e retomada. Em transtornos persistentes, o apoio contínuo, mesmo em intervalos de semanas ou meses, previne recaídas, reinternações e perda de seguimento. Em problemas agudos, a alta é planejada, com a possibilidade de retorno sem burocracia. O término é flexível e centrado no funcionamento, e não na data.",
+   "quando_usar": "Quando as metas forem atingidas ou o paciente estiver estável por algumas semanas, em transtornos persistentes na fase de manutenção, e antes de mudanças de serviço, de terapeuta ou de rotina.",
+   "passos": [
+    "Revise o percurso com o paciente: “Quando começamos, você estava assim. Agora está assim”. Reconheça as mudanças e o papel do paciente em cada uma.",
+    "Proponha o espaçamento: “Vamos passar de semanal para quinzenal, e se estiver bem, para mensal”. Explique que isso é sinal de melhora, e não de abandono.",
+    "Identifique os sinais de alerta e os gatilhos de recaída (sono, isolamento, irritação, uso de álcool, abandono do fármaco, conflitos, datas) e as ações para cada sinal. Preencha Meu plano de manutenção.",
+    "Combine as regras de retomada: “Se aparecer algum desses sinais, você me liga ou marca uma consulta em até 48 horas”. Garanta a possibilidade de contato fácil, sem sentimento de incômodo.",
+    "Revise o tratamento farmacológico: manter, reduzir ou suspender, com plano e prazo. Em transtornos recorrentes ou graves, discuta a manutenção do fármaco por tempo prolongado.",
+    "Explore as emoções do espaçamento e do fim: alívio, medo, tristeza, sensação de abandono. Valide e reforce a segurança: “Você sabe como me encontrar se precisar”.",
+    "Em mudanças de serviço, faça encaminhamento escrito, contato com o próximo profissional e confirme o comparecimento. Não faça altas abruptas em pacientes frágeis.",
+    "Depois do término, mantenha contatos breves de seguimento (telefone, mensagem, consulta de revisão em 3 ou 6 meses), conforme o caso."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você está bem há dois meses, trabalhando e dormindo melhor. Que tal espaçarmos as nossas conversas para uma vez por mês?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Fico com medo de piorar quando não vir você toda semana."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É um medo comum. Vamos escrever juntos um plano com os sinais de que você precisa de mais ajuda e o que fazer. Se aparecerem, você me procura e a gente volta ao ritmo semanal."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Então não é uma despedida."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Não é. É um passo a mais. A porta continua aberta."
+    }
+   ],
+   "cuidados": [
+    "Não espace nem encerre quando houver risco de suicídio, piora recente, crise ou falta de rede de apoio.",
+    "Em transtornos graves e persistentes, a continuidade do cuidado é parte do tratamento, e a alta definitiva nem sempre é uma meta.",
+    "Evite a retirada simultânea de psicoterapia e de fármaco. Mude uma coisa de cada vez e acompanhe.",
+    "Cuidado com dependência do terapeuta: use o espaçamento como oportunidade de reforçar autonomia e rede.",
+    "Combine uma data de revisão do plano, para que o paciente não fique sem seguimento."
+   ],
+   "versao_curta": "Em 2 minutos: “Você está estável. Vamos espaçar. Estes são os seus sinais de alerta. Se aparecerem, me procure em até 48 horas”.",
+   "materiais": [
+    "plano-manutencao"
+   ]
+  },
+  {
+   "id": "apoio-consulta",
+   "nome": "Apoio na consulta psiquiátrica de 15 a 30 minutos",
+   "tambem_chamada": [
+    "Manejo clínico de apoio",
+    "Consulta breve centrada no paciente",
+    "Pauta compartilhada",
+    "Consulta com apoio"
+   ],
+   "o_que_e": "Modo de conduzir a consulta psiquiátrica breve com os princípios da psicoterapia de apoio: abertura acolhedora, pauta combinada entre paciente e médico, escuta e validação, orientação clara e curta, avaliação de risco, adesão e efeitos adversos, e fechamento com resumo, plano e retorno. Não exige tempo extra, e sim estrutura e atenção, e se associa a melhor aliança, adesão e satisfação. É o modo mais comum de psicoterapia de apoio no Brasil, em ambulatórios, UBS e CAPS.",
+   "quando_usar": "Em todas as consultas de acompanhamento, e como base do tratamento farmacológico.",
+   "passos": [
+    "Abertura (1 a 2 minutos): cumprimente pelo nome, pergunte como o paciente está e como foi o período desde a última consulta. Deixe que ele fale sem interrupção por cerca de um minuto.",
+    "Combine a pauta: “Hoje eu quero ver o sono, o humor e a medicação. O que você quer que a gente converse?”. Anote os pontos do paciente, e priorize 2 ou 3 itens.",
+    "Avalie o essencial (5 a 8 minutos): sintomas e escalas (PHQ-9, GAD-7), risco de suicídio, adesão, efeitos adversos, uso de álcool e drogas, sono e funcionamento. Pergunte pela família e pelo trabalho.",
+    "Escute e valide em um ou dois momentos da consulta: reconheça uma emoção ou um esforço do paciente. Mesmo 30 segundos de atenção plena mudam a qualidade da relação.",
+    "Oriente e esclareça: explique o plano, a medicação e as mudanças, em frases curtas, sem jargão. Cheque o entendimento: “Pode me dizer como vai tomar?”. Entregue Meu tratamento.",
+    "Trate uma meta prática por consulta (dormir à noite, sair de casa, falar com a irmã, reduzir o álcool) e combine o passo para a semana.",
+    "Feche com um resumo (1 a 2 minutos): o que combinamos, o que fazer se piorar, quando voltar e como contatar. Pergunte: “Ficou alguma dúvida?”.",
+    "Registre as metas e o plano, e comece a consulta seguinte por eles. Convide o paciente a preencher O que quero conversar hoje antes de vir."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Bom dia, Maria. Como foi a sua semana, desde que nos vimos?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Foi difícil. Dormi pouco e a minha filha brigou comigo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Imagino que tenha sido pesado. Hoje eu quero ver o sono e o remédio, e também ter um tempo para falar da sua filha. Está bem?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Está."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos começar pelo sono. Quantas horas você dormiu por noite e como foi o efeito do remédio?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Para fechar: vamos manter a dose, você tenta deitar no mesmo horário e conversar com a sua filha em um momento calmo. Na volta, me conta como foi. Se piorar o desânimo ou tiver pensamentos ruins, ligue antes."
+    }
+   ],
+   "cuidados": [
+    "Não deixe a avaliação de risco e a revisão da medicação para o fim. Faça no meio da consulta, com o paciente ainda atento.",
+    "Evite ser só prescritor: mesmo em consultas curtas, uma frase de validação e uma meta prática mudam a adesão.",
+    "Controle o tempo sem apressar: avise “Temos 10 minutos” e combine o que cabe. O que não couber vai para a próxima consulta.",
+    "Em pacientes que falam muito ou trazem temas diversos, use a pauta e o redirecionamento gentil.",
+    "Observe a sua própria reação (cansaço, irritação, pena excessiva) e reflita sobre o que ela diz da relação."
+   ],
+   "versao_curta": "Em 1 minuto: abra com atenção, combine a pauta, valide uma emoção, oriente em frases curtas, feche com resumo e retorno.",
+   "materiais": [
+    "o-que-conversar"
+   ]
+  }
+ ],
+ "frases_chave": [
+  {
+   "momento": "Abertura e aliança",
+   "frases": [
+    "Como você está hoje? Como foi a sua semana desde que nos vimos?",
+    "O que mais incomoda você agora? Vamos começar por aí.",
+    "Obrigado por ter vindo. Eu sei que não é fácil falar disso.",
+    "Eu quero entender o que está acontecendo com você e também o que ainda está funcionando.",
+    "Você pode me dizer a qualquer momento se algo que eu disser incomodar."
+   ]
+  },
+  {
+   "momento": "Validação",
+   "frases": [
+    "Faz sentido você se sentir assim, depois de tudo o que passou.",
+    "Qualquer pessoa ficaria cansada com uma carga como essa.",
+    "Muita gente se sente assim nessa situação. Você não está sozinho.",
+    "Precisar de ajuda não é fraqueza. Você fez algo importante ao vir aqui.",
+    "Eu levo a sério o que você está me contando."
+   ]
+  },
+  {
+   "momento": "Reasseguramento e esperança",
+   "frases": [
+    "O que você sente tem explicação e tem tratamento. A maioria das pessoas melhora.",
+    "Você já passou por momentos difíceis e saiu deles. O que ajudou naquela época?",
+    "Eu não posso prometer que será rápido, mas eu vou acompanhar você passo a passo.",
+    "Esse sintoma é comum, desconfortável e passa. Não indica que você esteja enlouquecendo.",
+    "Você deu um passo importante esta semana. Vamos reconhecer isso."
+   ]
+  },
+  {
+   "momento": "Orientação e psicoeducação",
+   "frases": [
+    "O que você entende sobre o que está acontecendo com você?",
+    "Vou explicar o que é a sua doença, o que esperamos do tratamento e o que você pode fazer.",
+    "O remédio costuma levar de 2 a 4 semanas para agir. Os efeitos mais comuns são esses, e eles tendem a diminuir.",
+    "Há duas opções. Vou explicar as vantagens e desvantagens de cada uma, e você decide comigo.",
+    "Para ter certeza de que fui claro, pode me contar com as suas palavras o que combinamos?"
+   ]
+  },
+  {
+   "momento": "Enfrentamento e metas",
+   "frases": [
+    "O que você costuma fazer quando está muito mal? O que ajuda e o que piora?",
+    "O que você fazia antes que lhe fazia bem e que poderia retomar, mesmo em menor escala?",
+    "Qual é um passo pequeno que você consegue dar esta semana?",
+    "Vamos combinar uma meta só e ver como foi na próxima consulta.",
+    "Quem pode ajudar você nisso? Posso conversar com essa pessoa, se você autorizar?"
+   ]
+  },
+  {
+   "momento": "Emoções intensas",
+   "frases": [
+    "Estou aqui com você. Vamos desacelerar juntos.",
+    "Vamos respirar devagar: pelo nariz contando até quatro, e soltando pela boca contando até seis.",
+    "Olhe ao redor e me diga cinco coisas que você vê. Sinta os pés no chão.",
+    "Essa onda vai subir, chegar ao máximo e depois descer. Vamos ficar aqui até ela passar.",
+    "Vamos deixar esse assunto para outro dia e olhar o que você precisa agora."
+   ]
+  },
+  {
+   "momento": "Risco e crise",
+   "frases": [
+    "Às vezes, quando alguém sofre tanto, pensa em morrer. Você tem pensado em se matar?",
+    "Obrigado por me contar. Você pensou em como faria? Tem acesso a algo?",
+    "O que ainda segura você? Quem ou o que faz você querer continuar?",
+    "Vamos montar juntos um plano para os momentos mais difíceis. Quais são os primeiros sinais de alerta?",
+    "Se a situação piorar, ligue para o CVV (188), para o SAMU (192) ou vá à UPA ou ao CAPS. Eu também quero saber."
+   ]
+  },
+  {
+   "momento": "Fechamento, espaçamento e retomada",
+   "frases": [
+    "Vamos resumir o que combinamos hoje. O que você vai fazer esta semana?",
+    "Você está estável. Posso propor espaçar as nossas consultas, e isso é um sinal de melhora.",
+    "Estes são os seus sinais de alerta. Se aparecerem, me procure em até dois dias.",
+    "A porta continua aberta. Voltar a procurar ajuda não é fracasso.",
+    "Quer deixar alguma pergunta para a próxima vez?"
+   ]
+  }
+ ],
+ "na_consulta": {
+  "principio": "A psicoterapia de apoio é o modo natural de conduzir a consulta psiquiátrica: acolher, combinar a pauta, avaliar o essencial, validar, orientar com clareza e fechar com um plano. Mesmo em 15 minutos, é possível incluir uma frase de validação, uma pergunta sobre o funcionamento, uma meta prática e um fechamento com resumo. A consistência dessa estrutura melhora a aliança, a adesão e a satisfação do paciente, sem aumentar o tempo da consulta.",
+  "roteiro": [
+   {
+    "tempo": "2 min",
+    "acao": "Acolher, perguntar como foi o período e ouvir sem interromper por cerca de um minuto.",
+    "fala": "Bom dia. Como foi a sua semana desde que nos vimos? O que mais pesou?"
+   },
+   {
+    "tempo": "1 min",
+    "acao": "Combinar a pauta com o paciente e o médico.",
+    "fala": "Hoje eu quero ver o sono, o humor e a medicação. O que você quer que a gente converse?"
+   },
+   {
+    "tempo": "5 min",
+    "acao": "Avaliar sintomas, risco de suicídio, adesão, efeitos adversos e funcionamento, com escalas quando útil.",
+    "fala": "Como estão o sono e o ânimo? Você teve pensamentos de morte? Está tomando o remédio como combinamos? Algum efeito incomodou?"
+   },
+   {
+    "tempo": "2 min",
+    "acao": "Validar uma emoção ou um esforço do paciente.",
+    "fala": "Imagino como foi difícil. Mesmo assim, você veio e tentou. Isso mostra empenho."
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Orientar sobre o diagnóstico, o plano e o fármaco, em frases curtas, e checar o entendimento.",
+    "fala": "Vamos manter a dose por mais duas semanas. O efeito completo costuma aparecer em até 4 semanas. Pode me dizer como vai tomar?"
+   },
+   {
+    "tempo": "2 min",
+    "acao": "Combinar uma meta prática, o plano de segurança, quando necessário, e o retorno.",
+    "fala": "Qual passo pequeno você consegue dar esta semana? Se piorar ou tiver pensamentos ruins, ligue antes. Nos vemos em duas semanas."
+   }
+  ],
+  "limites": [
+   "A consulta com apoio não substitui a psicoterapia estruturada quando há indicação clara (TCC, exposição, DBT, TIP). Encaminhe e acompanhe.",
+   "Em risco de suicídio, psicose, mania, intoxicação ou violência, priorize a segurança e o manejo específico antes de qualquer outra pauta.",
+   "Evite o reasseguramento repetido em pacientes ansiosos e com ansiedade de saúde. Estabeleça limites e use técnicas específicas.",
+   "Evite conselhos sobre decisões de vida (separação, demissão) em momentos de crise. Ajude a examinar as opções e a adiar decisões irreversíveis.",
+   "Documente metas, plano de segurança e orientações, e retome-os na consulta seguinte."
+  ]
+ },
+ "medidas": [
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Acompanha os sintomas depressivos a cada 2 a 4 semanas, orienta a resposta ao tratamento e ajuda a espaçar ou intensificar o acompanhamento.",
+   "referencia": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med 2001;16(9):606-613."
+  },
+  {
+   "nome": "GAD-7",
+   "escala_id": "gad7",
+   "uso": "Rastreia e acompanha a ansiedade, útil nas consultas de manutenção e no acompanhamento de pacientes em crise.",
+   "referencia": "Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. Arch Intern Med 2006;166(10):1092-1097."
+  },
+  {
+   "nome": "C-SSRS (Escala Columbia de gravidade de ideação suicida)",
+   "escala_id": "cssrs",
+   "uso": "Estrutura a avaliação de ideação e comportamento suicida. Use na avaliação inicial, em crises, após alta e sempre que houver desesperança, perdas ou piora.",
+   "referencia": "Posner K, Brown GK, Stanley B, et al. The Columbia-Suicide Severity Rating Scale: initial validity and internal consistency findings from three multisite studies with adolescents and adults. Am J Psychiatry 2011;168(12):1266-1277."
+  },
+  {
+   "nome": "WHODAS 2.0",
+   "escala_id": "whodas",
+   "uso": "Mede a funcionalidade (cognição, mobilidade, cuidado pessoal, relações, atividades de vida e participação), alvo principal da psicoterapia de apoio.",
+   "referencia": "Organização Mundial da Saúde. Measuring health and disability: manual for WHO Disability Assessment Schedule (WHODAS 2.0). Genebra: OMS; 2010."
+  },
+  {
+   "nome": "CGI (Impressão clínica global)",
+   "escala_id": "cgi",
+   "uso": "Escala breve de gravidade e melhora global, útil no acompanhamento de transtornos graves e persistentes em serviços com pouco tempo de consulta.",
+   "referencia": "Guy W. ECDEU assessment manual for psychopharmacology. Rockville: National Institute of Mental Health; 1976."
+  },
+  {
+   "nome": "PCL-5",
+   "escala_id": "pcl5",
+   "uso": "Acompanha os sintomas de TEPT durante a terapia centrada no presente e o apoio a sobreviventes de trauma.",
+   "referencia": "Weathers FW, Litz BT, Keane TM, Palmieri PA, Marx BP, Schnurr PP. The PTSD Checklist for DSM-5 (PCL-5). Boston: National Center for PTSD; 2013."
+  },
+  {
+   "nome": "WAI (Inventário de aliança de trabalho)",
+   "escala_id": null,
+   "uso": "Avalia a aliança terapêutica na visão do paciente e do terapeuta. Aplique no início e a cada 4 a 6 sessões, e use para detectar rupturas.",
+   "referencia": "Horvath AO, Greenberg LS. Development and validation of the Working Alliance Inventory. J Couns Psychol 1989;36(2):223-233.",
+   "onde_obter": "Instrumento com direitos de autor, com versões em vários idiomas. Confirme a versão em português e as condições de uso."
+  },
+  {
+   "nome": "MOS-SSS (Escala de apoio social do Medical Outcomes Study)",
+   "escala_id": null,
+   "uso": "Autorrelato do apoio social percebido (emocional, material, afetivo, informação e interação social positiva). Ajuda a planejar o manejo da rede de apoio.",
+   "referencia": "Sherbourne CD, Stewart AL. The MOS social support survey. Soc Sci Med 1991;32(6):705-714.",
+   "onde_obter": "Instrumento publicado, com versão em português validada no Brasil (Griep e colaboradores, 2005). Confirme a versão e as condições de uso."
+  }
+ ],
+ "dificuldades": {
+  "resistencias": [
+   {
+    "situacao": "O paciente quer só desabafar, sem metas, e as sessões não avançam",
+    "manejo": "Valide o desabafo, mas retome as metas com delicadeza: “Isso é importante, e vamos ver o que você pode fazer em relação a isso”. Proponha uma meta por sessão e acompanhe o resultado. Se persistir, revise o contrato e o foco."
+   },
+   {
+    "situacao": "Pede conselhos e quer que o terapeuta decida tudo",
+    "manejo": "Ofereça opções e a sua recomendação, e deixe a decisão com o paciente, exceto em situações de risco. Explique: “Eu ajudo você a pensar, e a decisão é sua”. Em pacientes muito dependentes, dê passos pequenos e aumente a autonomia aos poucos."
+   },
+   {
+    "situacao": "Dependência do terapeuta e dificuldade de espaçar ou encerrar",
+    "manejo": "Reconheça o valor do vínculo, explique o espaçamento como sinal de melhora, ofereça contatos breves e um plano de retomada. Reforce a rede e as atividades fora do tratamento. Em transtornos persistentes, a continuidade pode ser parte do plano."
+   },
+   {
+    "situacao": "Reasseguramento excessivo: o paciente pede garantias repetidas",
+    "manejo": "Dê uma resposta clara e objetiva, e estabeleça limites: “Já falamos sobre isso, e a resposta continua a mesma. Vamos pensar em como viver com essa dúvida”. Encaminhe para TCC, em ansiedade de saúde e TOC."
+   },
+   {
+    "situacao": "Desesperança e sentimento de que nada adianta",
+    "manejo": "Valide, avalie o risco de suicídio, busque exceções e recursos (“O que já ajudou?”), proponha uma meta mínima e discuta o tratamento biológico. Evite prometer cura rápida. Mostre a diferença entre o que depende e o que não depende do paciente."
+   },
+   {
+    "situacao": "Faltas e abandono do tratamento",
+    "manejo": "Faça contato ativo (telefone, mensagem, visita da equipe), sem culpar. Pergunte o que dificultou (custo, tempo, medo, vergonha, efeitos adversos). Ofereça horários flexíveis e consultas mais curtas. Em transtornos graves, acione a equipe de saúde da família e o CAPS."
+   },
+   {
+    "situacao": "Família crítica, superprotetora ou ausente",
+    "manejo": "Convide a família para uma sessão com autorização do paciente. Ofereça psicoeducação, escute a sobrecarga e proponha combinados (como falar, como ajudar). Em caso de violência, priorize a segurança e a rede de proteção."
+   },
+   {
+    "situacao": "O paciente usa álcool ou drogas para lidar com o sofrimento",
+    "manejo": "Acolha sem moralizar, avalie o padrão de uso e ofereça intervenção breve ou entrevista motivacional. Encaminhe para tratamento específico (CAPS AD, ambulatório de dependência) quando houver dependência. Mantenha a aliança."
+   },
+   {
+    "situacao": "O terapeuta se sente sobrecarregado, irritado ou sem esperança",
+    "manejo": "Reconheça a contratransferência, discuta em supervisão e equipe, estabeleça limites claros e distribua o cuidado. Evite assumir toda a responsabilidade pelo paciente. O apoio prolongado a casos graves exige cuidado do cuidador."
+   }
+  ],
+  "erros": [
+   "Fazer apoio sem avaliação, sem metas e sem revisão, o que mantém o paciente em conversa sem direção.",
+   "Reasseguramento falso ou excessivo, que reforça a busca de segurança e reduz a credibilidade do terapeuta.",
+   "Dar conselhos diretos sobre decisões de vida em crise, em vez de ajudar a examinar as opções.",
+   "Não avaliar o risco de suicídio, de violência e de uso de substâncias de modo sistemático.",
+   "Usar o apoio como substituto de psicoterapias estruturadas ou de tratamentos específicos quando há indicação clara.",
+   "Interpretar o inconsciente, confrontar defesas ou aprofundar emoções em pacientes frágeis ou em crise.",
+   "Usar o “contrato de não suicídio” no lugar do plano de segurança e do tratamento do transtorno de base.",
+   "Encerrar ou espaçar de modo abrupto em transtornos persistentes, sem plano de retomada e sem coordenar o cuidado."
+  ]
+ },
+ "farmaco": {
+  "interacao": "A psicoterapia de apoio e o tratamento farmacológico se complementam e são, em grande medida, indissociáveis na prática psiquiátrica: o manejo clínico de apoio é a base sobre a qual o fármaco é prescrito, acompanhado e ajustado. No ensaio do NIMH, o grupo com placebo e manejo clínico apresentou melhora considerável, e o fármaco se destacou nos casos mais graves (Elkin 1989). A aliança se associa a melhor adesão e curso na esquizofrenia (Frank 1990). Pontos práticos: (1) dedique tempo a explicar o fármaco, o prazo de ação e os efeitos adversos, e escute as crenças do paciente sobre ele; (2) acompanhe a adesão com perguntas diretas e sem julgamento; (3) use escalas simples (PHQ-9, GAD-7, CGI) para decidir ajustes; (4) em transtornos graves, não retire o fármaco apenas porque o paciente está estável, e discuta a manutenção; (5) evite polifarmácia sem alvo definido e benzodiazepínicos prolongados como substituto de apoio; (6) em risco de suicídio, combine o plano de segurança com a restrição de meios e a escolha de fármacos menos letais em overdose.",
+  "combinacoes": [
+   {
+    "condicao": "Depressão",
+    "tipo": "sinergia",
+    "titulo": "Manejo clínico de apoio e antidepressivo",
+    "texto": "No ensaio do NIMH, o placebo com manejo clínico levou a melhora importante, e o antidepressivo (imipramina) teve vantagem em depressão mais grave (Elkin 1989). Isso mostra que a qualidade da relação e do acompanhamento faz parte do efeito do tratamento. Associe o antidepressivo ao manejo de apoio (consultas regulares, psicoeducação, metas, escalas) e, em depressão moderada a grave, encaminhe também para psicoterapia estruturada. Na distimia, a sertralina teve melhor resposta que a terapia de apoio breve e a TIP isoladas (Markowitz 2005).",
+    "farmacos": [
+     "sertralina",
+     "escitalopram",
+     "venlafaxina"
+    ],
+    "classes": [
+     "antidepressivos"
+    ]
+   },
+   {
+    "condicao": "Esquizofrenia",
+    "tipo": "sinergia",
+    "titulo": "Aliança, apoio e antipsicótico na esquizofrenia",
+    "texto": "Na esquizofrenia, o antipsicótico é o tratamento central, e a aliança terapêutica se associa a melhor adesão e curso (Frank 1990). A psicoterapia de apoio tem evidência limitada como tratamento isolado (Buckley 2015), mas é indispensável no acompanhamento: ajuda a entender os efeitos adversos, a reduzir o estigma, a manter o fármaco, a organizar a rotina e a envolver a família. Combine o apoio com psicoeducação, reabilitação e, quando indicado, antipsicótico injetável de longa duração.",
+    "farmacos": [
+     "risperidona",
+     "aripiprazol",
+     "olanzapina",
+     "clozapina"
+    ],
+    "classes": [
+     "antipsicoticos"
+    ]
+   },
+   {
+    "condicao": "TPB (borderline)",
+    "tipo": "cuidado",
+    "titulo": "Borderline: apoio, manejo psiquiátrico geral e cuidado com a polifarmácia",
+    "texto": "No manejo psiquiátrico geral do transtorno borderline, a psicoterapia de apoio estruturada tem resultados semelhantes aos da DBT em redução de comportamentos suicidas e autolesivos (McMain 2009). Não há fármaco específico para o transtorno, e a polifarmácia sem alvo sintomático claro aumenta o risco de efeitos adversos e de overdose. Trate depressão, ansiedade e impulsividade conforme as diretrizes, limite benzodiazepínicos e prescreva pequenas quantidades de medicamentos perigosos em overdose durante crises.",
+    "farmacos": [
+     "lamotrigina",
+     "quetiapina",
+     "sertralina"
+    ],
+    "classes": [
+     "antidepressivos",
+     "antipsicoticos",
+     "estabilizadores"
+    ]
+   },
+   {
+    "condicao": "Suicídio",
+    "tipo": "cuidado",
+    "titulo": "Risco de suicídio: restrição de meios e escolha de fármacos",
+    "texto": "Combine com o paciente e a família a guarda dos medicamentos e de outros meios, e prescreva quantidades pequenas de fármacos perigosos em overdose (antidepressivos tricíclicos, lítio, benzodiazepínicos associados a álcool). O lítio em transtornos do humor e a clozapina na esquizofrenia se associam a menor risco de suicídio (Cipriani 2013; Meltzer 2003), e a escolha do fármaco deve considerar esse benefício. O plano de segurança e o seguimento por contato telefônico são complementares ao tratamento do transtorno de base (Stanley 2018).",
+    "farmacos": [
+     "litio",
+     "clozapina",
+     "amitriptilina",
+     "nortriptilina"
+    ],
+    "classes": [
+     "estabilizadores",
+     "antipsicoticos",
+     "antidepressivos"
+    ]
+   },
+   {
+    "condicao": "TEPT",
+    "tipo": "sinergia",
+    "titulo": "Terapia centrada no presente e ISRS no TEPT",
+    "texto": "A terapia centrada no presente é alternativa para quem recusa ou não tolera a exposição, e a PE foi superior à PCT em comparação direta (Schnurr 2007; Frost 2014). Os ISRS (sertralina e paroxetina) são opção farmacológica de primeira linha quando a psicoterapia focada no trauma não está disponível ou o paciente prefere o fármaco (VA/DoD 2023). Combine PCT e ISRS, quando houver sintomas importantes, e reavalie a indicação de terapia focada no trauma quando o paciente estiver mais estável.",
+    "farmacos": [
+     "sertralina",
+     "paroxetina"
+    ],
+    "classes": [
+     "antidepressivos"
+    ]
+   },
+   {
+    "condicao": "Dependência de benzodiazepínicos",
+    "tipo": "retirada",
+    "titulo": "Apoio psicológico na retirada gradual de benzodiazepínicos",
+    "texto": "A redução gradual e supervisionada de benzodiazepínicos, associada a intervenções psicológicas, aumentou o sucesso da retirada em meta-análise (Parr 2009). O apoio regular, a psicoeducação sobre sintomas de retirada (insônia, ansiedade, tremor), o plano de redução com prazos e o reforço de estratégias de enfrentamento fazem parte do manejo. Reduza em etapas, com pausas quando necessário, e não suspenda de modo abrupto.",
+    "farmacos": [
+     "diazepam",
+     "clonazepam",
+     "alprazolam",
+     "lorazepam"
+    ],
+    "classes": [
+     "ansioliticos"
+    ]
+   }
+  ]
+ },
+ "formacao": {
+  "caminho": "A psicoterapia de apoio faz parte da formação básica de psiquiatras (residência), psicólogos clínicos, enfermeiros de saúde mental e demais profissionais de saúde mental. Costuma ser ensinada na residência e em cursos de psicoterapia, com leitura dos manuais (Winston 2004; Novalis 1993; Pinsker 1997), discussão de casos, observação de consultas e supervisão. Existem treinamentos específicos em intervenção em crise e plano de segurança (Stanley e Brown), em terapia centrada no presente para TEPT e em manejo psiquiátrico geral do transtorno borderline. A capacitação em escuta, em comunicação e em acolhimento é oferecida também por programas de atenção primária e de saúde mental na comunidade.",
+  "supervisao": "A supervisão trabalha a avaliação, a formulação, a escolha das técnicas (mais ou menos expressivas), a aliança, o manejo de risco e a contratransferência. A gravação de consultas, com consentimento, a discussão de casos e a supervisão por pares ajudam a manter a qualidade e a prevenir o desgaste profissional, sobretudo em serviços com grande demanda.",
+  "regulamentacao": "No Brasil, a psicoterapia não tem lei específica de regulamentação. Psicólogos e psiquiatras são os profissionais reconhecidos pelos respectivos conselhos (CFP e CFM), e a prescrição de fármacos é restrita a médicos. A Política Nacional de Prevenção da Automutilação e do Suicídio (Lei 13.819/2019) prevê a notificação de tentativas e de automutilação. Confira o registro profissional e pergunte sobre a formação e a supervisão.",
+  "onde_encontrar": "Unidades básicas de saúde, equipes de saúde da família, equipes multiprofissionais (eMulti), CAPS, ambulatórios de saúde mental, serviços de psicologia de hospitais e universidades, serviços-escola, residências de psiquiatria e psicologia, grupos de apoio e clínicas particulares. Ao encaminhar, pergunte sobre a frequência, o formato (individual ou grupo), os custos e como o serviço se articula com o acompanhamento psiquiátrico.",
+  "sus": "A psicoterapia de apoio está presente de modo amplo no SUS: é a base do cuidado em UBS, equipes de saúde da família, CAPS, ambulatórios de saúde mental e residências, geralmente integrada à consulta e a grupos terapêuticos, de acordo com a Rede de Atenção Psicossocial (Portaria 3.088/2011). O CVV (188), o SAMU (192), as UPAs e os CAPS são os principais pontos de apoio em crises. Em casos graves, o cuidado deve ser articulado entre a atenção primária, o CAPS, o ambulatório e, quando necessário, os leitos de saúde mental em hospital geral."
+ },
+ "materiais": [
+  {
+   "id": "entendendo-apoio",
+   "titulo": "Entendendo a psicoterapia de apoio",
+   "subtitulo": "Como funciona e o que esperar",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da psicoterapia de apoio descritos por Winston, Rosenthal e Pinsker (2004) e por Novalis, Rojcewicz e Peele (1993). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na primeira ou na segunda sessão, para ler em casa e conversar na sessão seguinte.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma e anote as dúvidas. Na próxima sessão, vamos conversar sobre o que você entendeu e o que espera."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Como funciona",
+     "texto": "A **psicoterapia de apoio** é uma conversa regular, **com respeito e sem julgamento**, para ajudar você a lidar com o sofrimento, a atravessar um momento difícil e a **usar melhor os seus recursos**. Não vamos mexer em tudo da sua vida. Vamos cuidar do que mais incomoda agora, com **metas pequenas e possíveis**.\n\nAs sessões podem ser semanais, quinzenais ou mensais, conforme a sua necessidade. Quando estiver mais estável, podemos espaçá-las, e **você poderá voltar quando precisar**."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que você pode esperar de mim",
+     "estilo": "marcador",
+     "itens": [
+      "Escuta com atenção, sem pressa e sem julgamento.",
+      "Informações claras sobre o que você tem e sobre o tratamento.",
+      "Ajuda para organizar problemas e escolher o próximo passo.",
+      "Apoio em momentos de crise, com um plano combinado."
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que combinamos que você pode fazer",
+     "estilo": "marcador",
+     "itens": [
+      "Vir às sessões e avisar quando não puder.",
+      "Contar com sinceridade como você está, inclusive pensamentos difíceis.",
+      "Tentar os pequenos passos que combinarmos e contar como foram.",
+      "Dizer se algo no tratamento incomodar ou não estiver ajudando."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "As minhas metas para as próximas semanas",
+     "itens": [
+      {
+       "rotulo": "Meta 1",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Meta 2",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Meta 3",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pontos-fortes",
+   "titulo": "Meus pontos fortes e recursos",
+   "subtitulo": "O que ainda funciona e o que me ajuda",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da psicoterapia de apoio descritos por Winston, Rosenthal e Pinsker (2004) e por Novalis, Rojcewicz e Peele (1993). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Nas primeiras sessões, para preencher com o terapeuta e reler nos dias difíceis.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva com as suas palavras. Mesmo nos momentos ruins, todos temos recursos. Se não lembrar de nada agora, deixe em branco e volte depois."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O que eu tenho",
+     "itens": [
+      {
+       "rotulo": "O que eu faço bem (no trabalho, em casa, com as pessoas)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que me ajudou em outros momentos difíceis",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Pessoas em quem eu confio",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que é importante para mim (família, fé, valores, projetos)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Coisas de que eu gosto, mesmo que hoje faça menos",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Para lembrar",
+     "texto": "Mesmo nos dias ruins, **eu ainda tenho recursos**. Eu já passei por momentos difíceis e saí deles. **Pedir ajuda é uma atitude forte.**",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Uma coisa pequena que posso fazer esta semana com esses recursos",
+     "itens": [
+      {
+       "rotulo": "",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rede-apoio",
+   "titulo": "Minha rede de apoio",
+   "subtitulo": "Quem e o que pode me ajudar",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da psicoterapia de apoio descritos por Winston, Rosenthal e Pinsker (2004) e por Novalis, Rojcewicz e Peele (1993). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na fase de estabilização, para preencher com o terapeuta e guardar à vista.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva as pessoas, os grupos e os serviços que podem ajudar você. Marque como cada um pode ajudar: emocional (E), prática (P) ou urgente (U)."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Pessoa, grupo ou serviço",
+      "Como pode me ajudar (E, P ou U)",
+      "Telefone ou onde encontrar"
+     ],
+     "pesos": [
+      2.6,
+      2.4,
+      2
+     ],
+     "linhas": [
+      [
+       "Exemplo: minha irmã, Ana",
+       "E e P: escuta e leva à consulta",
+       "(85) 00000-0000"
+      ]
+     ],
+     "linhas_vazias": 7,
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para pensar",
+     "itens": [
+      {
+       "rotulo": "Quem eu gostaria de ter mais perto, ou grupos que poderia procurar (igreja, associação, oficinas)",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Telefones úteis",
+     "texto": "**CVV: 188** (apoio emocional, 24 horas, gratuito). **SAMU: 192.** **Polícia: 190.** **Ligue 180** (violência contra a mulher). **Disque 100** (direitos humanos). Procure também o **CAPS**, a **UBS** ou a **UPA** da sua região.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "rotina-semana",
+   "titulo": "Minha rotina da semana",
+   "subtitulo": "Sono, refeições, movimento e contato com pessoas",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da psicoterapia de apoio descritos por Winston, Rosenthal e Pinsker (2004) e por Novalis, Rojcewicz e Peele (1993). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na fase de estabilização, para preencher todos os dias e levar à consulta.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Anote, em poucas palavras, como foi cada dia. Não precisa ser perfeito. O objetivo é ver o que ajuda e o que atrapalha o seu humor."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Dia",
+      "Dormi (horas)",
+      "Refeições (quantas)",
+      "Movimento ou atividade",
+      "Falei com alguém?",
+      "Algo que me fez bem",
+      "Humor (0 a 10)"
+     ],
+     "pesos": [
+      0.9,
+      0.9,
+      1,
+      1.8,
+      1.1,
+      1.9,
+      0.8
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Na semana",
+     "itens": [
+      {
+       "rotulo": "O que ajudou mais o meu humor",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Uma mudança pequena que vou tentar na próxima semana",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quando-emocoes-fortes",
+   "titulo": "Quando as emoções ficam fortes",
+   "subtitulo": "Passos para acalmar o corpo e a cabeça",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da psicoterapia de apoio descritos por Winston, Rosenthal e Pinsker (2004) e por Novalis, Rojcewicz e Peele (1993). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na fase de estabilização, para praticar na sessão e usar em casa.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Treine esses passos enquanto estiver calmo. Quando a emoção vier forte, siga um passo de cada vez. A onda sobe, chega ao máximo e depois desce."
+   ],
+   "blocos": [
+    {
+     "tipo": "passos",
+     "titulo": "Passo a passo",
+     "itens": [
+      "**Pare e perceba:** diga a si mesmo “estou com muita ansiedade (ou raiva, tristeza)”. Dar nome ajuda.",
+      "**Respire devagar por 1 minuto:** puxe o ar pelo nariz contando até 4 e solte pela boca contando até 6.",
+      "**Sinta o presente:** olhe ao redor e diga 5 coisas que vê, 4 que escuta e 3 que toca. Sinta os pés no chão.",
+      "**Procure companhia ou um lugar seguro:** fale com alguém de confiança ou vá para um lugar tranquilo.",
+      "**Faça algo calmo:** tomar água, um banho morno, ouvir música, caminhar devagar, rezar, cuidar de uma planta."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "O que mais me ajuda",
+     "itens": [
+      {
+       "rotulo": "Coisas que me acalmam",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Pessoa que posso chamar na hora e o telefone",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Se pensar em me machucar ou em morrer",
+     "texto": "Procure ajuda **agora**. Ligue para o **CVV, 188** (24 horas), para o **SAMU, 192**, ou vá ao **CAPS** ou à **UPA** mais próxima. Peça a alguém de confiança que fique com você.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "registro-sentimentos",
+   "titulo": "Registro de sentimentos e do que ajudou",
+   "subtitulo": "Aprendendo o que me faz bem",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da psicoterapia de apoio descritos por Winston, Rosenthal e Pinsker (2004) e por Novalis, Rojcewicz e Peele (1993). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na fase de trabalho, para preencher durante a semana e levar à sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Quando um sentimento forte aparecer, anote em poucas palavras o que aconteceu, o que sentiu (de 0 a 10), o que fez e se ajudou. Isso mostra o que funciona para você."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Dia",
+      "O que aconteceu",
+      "O que senti (0 a 10)",
+      "O que eu fiz",
+      "Ajudou? (sim, pouco, não)"
+     ],
+     "pesos": [
+      0.9,
+      2.6,
+      1.4,
+      2.2,
+      1.2
+     ],
+     "linhas": [
+      [
+       "Exemplo: terça",
+       "Discuti com meu filho",
+       "Raiva (8), tristeza (6)",
+       "Saí para caminhar 15 minutos",
+       "Sim, a raiva baixou para 4"
+      ]
+     ],
+     "linhas_vazias": 8,
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Na semana",
+     "itens": [
+      {
+       "rotulo": "O que mais ajudou",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que eu quero tentar de diferente",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meu-tratamento",
+   "titulo": "Meu tratamento",
+   "subtitulo": "Meus remédios, dúvidas e combinados",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da psicoterapia de apoio descritos por Winston, Rosenthal e Pinsker (2004) e por Novalis, Rojcewicz e Peele (1993). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Ao iniciar ou mudar o tratamento, para preencher com o médico e levar em todas as consultas.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o seu médico. Leve esta folha às consultas e anote as dúvidas ao longo da semana. Não pare nem mude o remédio sozinho."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Remédio",
+      "Para que serve",
+      "Como tomo (dose e horário)",
+      "Efeitos que notei",
+      "Minhas dúvidas"
+     ],
+     "pesos": [
+      1.5,
+      1.8,
+      1.9,
+      1.9,
+      1.9
+     ],
+     "linhas": [],
+     "linhas_vazias": 5,
+     "altura": "alta"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Combinados",
+     "itens": [
+      {
+       "rotulo": "O que fazer se esquecer uma dose",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Quando devo ligar ou voltar antes da consulta",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Próxima consulta (data e horário)",
+       "meia": true,
+       "linhas": 1
+      },
+      {
+       "rotulo": "Contato do serviço",
+       "meia": true,
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Lembre-se",
+     "texto": "**Os remédios costumam levar algumas semanas para agir.** Se tiver efeitos que incomodam, **fale com o médico** antes de parar. Parar de repente pode piorar o quadro ou causar sintomas de retirada.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "plano-seguranca",
+   "titulo": "Meu plano de segurança",
+   "subtitulo": "Passos para os momentos em que eu me sentir muito mal",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na intervenção de plano de segurança descrita por Stanley e Brown (2012). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Em toda situação de risco, para preencher com o terapeuta e levar. Guarde uma foto no celular.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o terapeuta, com as suas palavras. Siga os passos em ordem, até o momento passar."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "Os seis passos",
+     "itens": [
+      {
+       "rotulo": "1. Meus sinais de alerta (pensamentos, sentimentos, situações)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "2. O que posso fazer sozinho para me acalmar e me distrair",
+       "linhas": 2
+      },
+      {
+       "rotulo": "3. Pessoas e lugares que me ajudam a distrair",
+       "linhas": 1
+      },
+      {
+       "rotulo": "4. Pessoas a quem posso pedir ajuda (nome e telefone)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "5. Profissionais e serviços que posso procurar (nome e telefone)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "6. Como deixar o ambiente mais seguro (o que guardar ou afastar, e quem ajuda)",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Telefones",
+     "texto": "**CVV: 188** (24 horas). **SAMU: 192.** Procure o **CAPS** ou a **UPA** mais próxima. Em perigo, **não fique sozinho**.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "familia-apoio",
+   "titulo": "Como apoiar quem está em sofrimento",
+   "subtitulo": "Orientações para familiares e pessoas próximas",
+   "modelo": "folha",
+   "publico": "familia",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da psicoterapia de apoio descritos por Winston, Rosenthal e Pinsker (2004) e por Novalis, Rojcewicz e Peele (1993). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Para familiares, no começo do tratamento e em crises, com a autorização do paciente.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma. Você não precisa resolver tudo. Estar presente, com paciência e respeito, já ajuda muito."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é bom saber",
+     "texto": "O sofrimento psíquico é uma **doença que tem tratamento**, e não frescura, fraqueza ou falta de vontade. A pessoa pode ficar irritada, se afastar ou parecer sem energia. Isso **não é contra você**. Com apoio e tratamento, a maioria melhora."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "O que ajuda e o que evitar",
+     "colunas": [
+      "Ajuda",
+      "Evite"
+     ],
+     "pesos": [
+      3,
+      3
+     ],
+     "linhas": [
+      [
+       "Escutar com calma, sem julgar e sem pressa.",
+       "Dizer “é só ter força de vontade” ou “você tem tudo para ser feliz”."
+      ],
+      [
+       "Perguntar: “como posso ajudar?” e respeitar a resposta.",
+       "Decidir tudo pela pessoa ou tratá-la como criança."
+      ],
+      [
+       "Apoiar o tratamento: consultas, remédios, terapia.",
+       "Dizer que o remédio vicia ou que a terapia é perda de tempo."
+      ],
+      [
+       "Convidar para atividades simples, sem forçar.",
+       "Cobrar, criticar ou comparar com os outros."
+      ],
+      [
+       "Cuidar de você também: descanso, apoio, ajuda.",
+       "Se sobrecarregar e esconder o que está sentindo."
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Sinais de risco: procure ajuda na hora",
+     "texto": "Fala em morte, em se matar ou em ser um peso; despede-se; dá objetos; fica muito agitada, sem dormir; usa mais álcool ou drogas; muda de comportamento de repente. **Não deixe a pessoa sozinha.** Retire objetos perigosos e medicamentos em excesso. Ligue para o **CVV, 188**, o **SAMU, 192**, ou vá ao **CAPS** ou à **UPA**.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "plano-manutencao",
+   "titulo": "Meu plano de manutenção",
+   "subtitulo": "Manter-me bem e saber quando pedir ajuda",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da psicoterapia de apoio descritos por Winston, Rosenthal e Pinsker (2004) e por Novalis, Rojcewicz e Peele (1993). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Quando as sessões forem espaçadas ou na alta, para preencher com o terapeuta e guardar à vista.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o terapeuta. Releia de vez em quando e sempre que notar sinais de que está piorando."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O que me mantém bem",
+     "itens": [
+      {
+       "rotulo": "Hábitos e atividades que ajudam (sono, movimento, contato, fé, lazer)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que aprendi que mais me ajuda",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Meus sinais de alerta e o que fazer",
+     "itens": [
+      {
+       "rotulo": "Primeiros sinais de que posso estar piorando (sono, isolamento, irritação, pensamentos, bebida)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que vou fazer ao notar esses sinais, e quem posso procurar (com telefone)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quando voltar à consulta (por exemplo, em até 2 dias após os sinais)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Próxima consulta de revisão",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Em perigo ou com vontade de me machucar",
+     "texto": "Ligue para o **CVV, 188** (24 horas), para o **SAMU, 192**, ou vá ao **CAPS** ou à **UPA** mais próxima.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "o-que-conversar",
+   "titulo": "O que quero conversar hoje",
+   "subtitulo": "Preparando a consulta",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da psicoterapia de apoio descritos por Winston, Rosenthal e Pinsker (2004) e por Novalis, Rojcewicz e Peele (1993). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Antes das consultas, para preencher em casa ou na sala de espera.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data da consulta"
+   ],
+   "instrucoes": [
+    "Preencha em poucos minutos, antes da consulta. Isso ajuda a aproveitar o tempo e a lembrar o que importa."
+   ],
+   "blocos": [
+    {
+     "tipo": "escala",
+     "titulo": "Como estive nesta semana",
+     "de": 0,
+     "ate": 10,
+     "rotulo_de": "nada",
+     "rotulo_ate": "muito",
+     "itens": [
+      "Tristeza ou desânimo",
+      "Ansiedade ou tensão",
+      "Dificuldade para dormir",
+      "Dificuldade para fazer as minhas tarefas"
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Desde a última consulta",
+     "itens": [
+      {
+       "rotulo": "O que melhorou e o que piorou",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Tomei os remédios como combinado? Notei algum efeito?",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para hoje",
+     "itens": [
+      {
+       "rotulo": "O que eu mais quero tratar hoje",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Dúvidas sobre o tratamento ou sobre os remédios",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Algo que tenho dificuldade de falar",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wai-indicacao",
+   "titulo": "WAI",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Working Alliance Inventory (WAI)",
+   "referencia": "Horvath AO, Greenberg LS. Development and validation of the Working Alliance Inventory. J Couns Psychol 1989;36(2):223-233.",
+   "onde_obter": "Instrumento com direitos de autor, com versões em vários idiomas. Confirme a versão em português e as condições de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Avalia a aliança terapêutica e ajuda a detectar rupturas durante o tratamento."
+  },
+  {
+   "id": "mos-indicacao",
+   "titulo": "MOS-SSS",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Escala de apoio social do Medical Outcomes Study (MOS-SSS)",
+   "referencia": "Sherbourne CD, Stewart AL. The MOS social support survey. Soc Sci Med 1991;32(6):705-714.",
+   "onde_obter": "Instrumento publicado, com versão em português validada no Brasil (Griep e colaboradores, 2005). Confirme a versão e as condições de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Mede o apoio social percebido e orienta o manejo da rede de apoio."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "winston2004",
+   "ref": "Winston A, Rosenthal RN, Pinsker H. Introduction to supportive psychotherapy. Washington: American Psychiatric Publishing; 2004.",
+   "tipo": "manual",
+   "ano": 2004
+  },
+  {
+   "id": "novalis1993",
+   "ref": "Novalis PN, Rojcewicz SJ, Peele R. Clinical manual of supportive psychotherapy. Washington: American Psychiatric Press; 1993.",
+   "tipo": "manual",
+   "ano": 1993
+  },
+  {
+   "id": "pinsker1997",
+   "ref": "Pinsker H. A primer of supportive psychotherapy. Hillsdale: Analytic Press; 1997.",
+   "tipo": "livro",
+   "ano": 1997
+  },
+  {
+   "id": "gunderson2014",
+   "ref": "Gunderson JG, Links PS. Handbook of good psychiatric management for borderline personality disorder. Washington: American Psychiatric Publishing; 2014.",
+   "tipo": "manual",
+   "ano": 2014
+  },
+  {
+   "id": "norcross2018",
+   "ref": "Norcross JC, Lambert MJ. Psychotherapy relationships that work III. Psychotherapy 2018;55(4):303-315.",
+   "tipo": "revisao",
+   "ano": 2018
+  },
+  {
+   "id": "cuijpers2012",
+   "ref": "Cuijpers P, Driessen E, Hollon SD, van Oppen P, Barth J, Andersson G. The efficacy of non-directive supportive therapy for adult depression: a meta-analysis. Clin Psychol Rev 2012;32(4):280-291.",
+   "tipo": "metanalise",
+   "ano": 2012
+  },
+  {
+   "id": "markowitz2005",
+   "ref": "Markowitz JC, Kocsis JH, Bleiberg KL, Christos PJ, Sacks M. A comparative trial of psychotherapy and pharmacotherapy for \"pure\" dysthymic patients. J Affect Disord 2005;89(1-3):167-175.",
+   "tipo": "ensaio",
+   "ano": 2005
+  },
+  {
+   "id": "elkin1989",
+   "ref": "Elkin I, Shea MT, Watkins JT, et al. National Institute of Mental Health Treatment of Depression Collaborative Research Program: general effectiveness of treatments. Arch Gen Psychiatry 1989;46(11):971-982.",
+   "tipo": "ensaio",
+   "ano": 1989
+  },
+  {
+   "id": "parikh2016",
+   "ref": "Parikh SV, Quilty LC, Ravitz P, et al. Canadian Network for Mood and Anxiety Treatments (CANMAT) 2016 clinical guidelines for the management of adults with major depressive disorder: section 2. Psychological treatments. Can J Psychiatry 2016;61(9):524-539.",
+   "tipo": "diretriz",
+   "ano": 2016
+  },
+  {
+   "id": "clarkin2007",
+   "ref": "Clarkin JF, Levy KN, Lenzenweger MF, Kernberg OF. Evaluating three treatments for borderline personality disorder: a multiwave study. Am J Psychiatry 2007;164(6):922-928.",
+   "tipo": "ensaio",
+   "ano": 2007
+  },
+  {
+   "id": "mcmain2009",
+   "ref": "McMain SF, Links PS, Gnam WH, et al. A randomized trial of dialectical behavior therapy versus general psychiatric management for borderline personality disorder. Am J Psychiatry 2009;166(12):1365-1374.",
+   "tipo": "ensaio",
+   "ano": 2009
+  },
+  {
+   "id": "buckley2015",
+   "ref": "Buckley LA, Maayan N, Soares-Weiser K, Adams CE. Supportive therapy for schizophrenia. Cochrane Database Syst Rev 2015;(4):CD004716.",
+   "tipo": "revisao",
+   "ano": 2015
+  },
+  {
+   "id": "sensky2000",
+   "ref": "Sensky T, Turkington D, Kingdon D, et al. A randomized controlled trial of cognitive-behavioral therapy for persistent symptoms in schizophrenia resistant to medication. Arch Gen Psychiatry 2000;57(2):165-172.",
+   "tipo": "ensaio",
+   "ano": 2000
+  },
+  {
+   "id": "frank1990",
+   "ref": "Frank AF, Gunderson JG. The role of the therapeutic alliance in the treatment of schizophrenia: relationship to course and outcome. Arch Gen Psychiatry 1990;47(3):228-236.",
+   "tipo": "artigo",
+   "ano": 1990
+  },
+  {
+   "id": "frost2014",
+   "ref": "Frost ND, Laska KM, Wampold BE. The evidence for present-centered therapy as a treatment for posttraumatic stress disorder. J Trauma Stress 2014;27(1):1-8.",
+   "tipo": "metanalise",
+   "ano": 2014
+  },
+  {
+   "id": "schnurr2007",
+   "ref": "Schnurr PP, Friedman MJ, Engel CC, et al. Cognitive behavioral therapy for posttraumatic stress disorder in women: a randomized controlled trial. JAMA 2007;297(8):820-830.",
+   "tipo": "ensaio",
+   "ano": 2007
+  },
+  {
+   "id": "vadod2023",
+   "ref": "Department of Veterans Affairs, Department of Defense. VA/DoD clinical practice guideline for the management of posttraumatic stress disorder and acute stress disorder. Washington: VA/DoD; 2023.",
+   "tipo": "diretriz",
+   "ano": 2023
+  },
+  {
+   "id": "stanley2012",
+   "ref": "Stanley B, Brown GK. Safety planning intervention: a brief intervention to mitigate suicide risk. Cogn Behav Pract 2012;19(2):256-264.",
+   "tipo": "artigo",
+   "ano": 2012
+  },
+  {
+   "id": "stanley2018",
+   "ref": "Stanley B, Brown GK, Brenner LA, et al. Comparison of the safety planning intervention with follow-up vs usual care of suicidal patients treated in the emergency department. JAMA Psychiatry 2018;75(9):894-900.",
+   "tipo": "ensaio",
+   "ano": 2018
+  },
+  {
+   "id": "cipriani2013",
+   "ref": "Cipriani A, Hawton K, Stebbings S, Geddes JR. Lithium in the prevention of suicide in mood disorders: updated systematic review and meta-analysis. BMJ 2013;346:f3646.",
+   "tipo": "metanalise",
+   "ano": 2013
+  },
+  {
+   "id": "meltzer2003",
+   "ref": "Meltzer HY, Alphs L, Green AI, et al. Clozapine treatment for suicidality in schizophrenia: International Suicide Prevention Trial (InterSePT). Arch Gen Psychiatry 2003;60(1):82-91.",
+   "tipo": "ensaio",
+   "ano": 2003
+  },
+  {
+   "id": "parr2009",
+   "ref": "Parr JM, Kavanagh DJ, Cahill L, Mitchell G, McD Young R. Effectiveness of current treatment approaches for benzodiazepine discontinuation: a meta-analysis. Addiction 2009;104(1):13-24.",
+   "tipo": "metanalise",
+   "ano": 2009
+  },
+  {
+   "id": "lei13819",
+   "ref": "Brasil. Lei nº 13.819, de 26 de abril de 2019. Institui a Política Nacional de Prevenção da Automutilação e do Suicídio. Diário Oficial da União, Brasília, 2019.",
+   "tipo": "normativa",
+   "ano": 2019
+  },
+  {
+   "id": "portaria3088",
+   "ref": "Brasil. Ministério da Saúde. Portaria nº 3.088, de 23 de dezembro de 2011. Institui a Rede de Atenção Psicossocial para pessoas com sofrimento ou transtorno mental e com necessidades decorrentes do uso de crack, álcool e outras drogas. Brasília: Ministério da Saúde; 2011.",
+   "tipo": "normativa",
+   "ano": 2011
+  },
+  {
+   "id": "brasil2013",
+   "ref": "Brasil. Ministério da Saúde. Saúde mental. Cadernos de Atenção Básica, n. 34. Brasília: Ministério da Saúde; 2013.",
+   "tipo": "normativa",
+   "ano": 2013
+  },
+  {
+   "id": "kroenke2001",
+   "ref": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med 2001;16(9):606-613.",
+   "tipo": "artigo",
+   "ano": 2001
+  },
+  {
+   "id": "spitzer2006",
+   "ref": "Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. Arch Intern Med 2006;166(10):1092-1097.",
+   "tipo": "artigo",
+   "ano": 2006
+  },
+  {
+   "id": "posner2011",
+   "ref": "Posner K, Brown GK, Stanley B, et al. The Columbia-Suicide Severity Rating Scale: initial validity and internal consistency findings from three multisite studies with adolescents and adults. Am J Psychiatry 2011;168(12):1266-1277.",
+   "tipo": "artigo",
+   "ano": 2011
+  },
+  {
+   "id": "horvath1989",
+   "ref": "Horvath AO, Greenberg LS. Development and validation of the Working Alliance Inventory. J Couns Psychol 1989;36(2):223-233.",
+   "tipo": "artigo",
+   "ano": 1989
+  },
+  {
+   "id": "sherbourne1991",
+   "ref": "Sherbourne CD, Stewart AL. The MOS social support survey. Soc Sci Med 1991;32(6):705-714.",
+   "tipo": "artigo",
+   "ano": 1991
+  },
+  {
+   "id": "griep2005",
+   "ref": "Griep RH, Chor D, Faerstein E, Werneck GL, Lopes CS. Validade de constructo de escala de apoio social do Medical Outcomes Study adaptada para o português no Estudo Pró-Saúde. Cad Saude Publica 2005;21(3):703-714.",
+   "tipo": "artigo",
+   "ano": 2005
+  }
+ ]
+}

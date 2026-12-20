@@ -1,0 +1,2473 @@
+{
+ "id": "pe-cpt",
+ "nome": "Exposição prolongada e terapia de processamento cognitivo (PE e CPT)",
+ "siglas": [
+  "PE",
+  "CPT",
+  "TCC-FT"
+ ],
+ "sinonimos": [
+  "Terapia de exposição prolongada",
+  "Prolonged exposure",
+  "Terapia de processamento cognitivo",
+  "Cognitive processing therapy",
+  "TCC focada no trauma",
+  "Terapia cognitivo-comportamental focada no trauma",
+  "Exposição imaginária e in vivo para TEPT"
+ ],
+ "familia": "trauma",
+ "resumo": {
+  "o_que_e": "Duas psicoterapias estruturadas, breves e de primeira linha para o TEPT, ambas parte das terapias cognitivo-comportamentais focadas no trauma. A exposição prolongada (PE), desenvolvida por Edna Foa, tem como núcleo o enfrentamento gradual e repetido do que foi evitado: situações, lugares e objetos seguros mas evitados (exposição in vivo) e a memória do trauma, revisitada em voz alta e em detalhes durante a sessão, gravada e ouvida em casa (exposição imaginária), seguida de conversa sobre o que mudou (processamento). Baseia-se na teoria do processamento emocional: a evitação mantém o medo, e o enfrentamento permite reaprender que a lembrança não é perigosa. A terapia de processamento cognitivo (CPT), desenvolvida por Patricia Resick, trabalha as crenças distorcidas sobre o trauma (“a culpa foi minha”, “não posso confiar em ninguém”), chamadas de pontos de travamento, com a escrita do significado do evento, o questionamento socrático, a identificação de padrões de pensamento problemáticos e a revisão de cinco temas (segurança, confiança, poder e controle, estima e intimidade). Ambas são recomendadas por diretrizes nacionais e internacionais como tratamento de primeira linha para o TEPT (WHO 2013; NICE 2018; Forbes 2020; VA/DoD 2023).",
+  "para_quem": "Adultos e adolescentes com TEPT, após eventos únicos ou repetidos (violência sexual, agressão, assalto, acidente, combate, desastre, perda traumática), com ou sem comorbidades como depressão, ansiedade e uso de substâncias. A PE costuma ser preferida quando o paciente tolera revisitar a memória e tem evitação importante, e a CPT, quando predominam culpa, vergonha, raiva e crenças sobre si e o mundo, ou quando o paciente prefere não relatar o trauma em detalhes (versão apenas cognitiva). Exige avaliação cuidadosa na psicose, no risco iminente de suicídio, na dissociação grave e na dependência ativa de substâncias, que pedem adaptações.",
+  "como_se_aplica": "A PE tem 8 a 15 sessões semanais de 90 minutos: psicoeducação sobre o trauma e racional da exposição, treino de respiração lenta, construção de uma hierarquia de situações evitadas, exposição in vivo como tarefa de casa, exposição imaginária em sessão (30 a 45 minutos, com gravação) e processamento posterior, e escuta diária da gravação. A CPT tem cerca de 12 sessões de 50 a 60 minutos: educação sobre o TEPT e declaração de impacto (o que o trauma significa para o paciente), ligação entre eventos, pensamentos e sentimentos (folha ABC), relato escrito do trauma (na versão completa), identificação e questionamento de pontos de travamento, padrões de pensamento e os cinco temas. Ambas têm tarefas de casa e são estruturadas por manual.",
+  "o_que_entregar": "Folhas para imprimir: Entendendo a terapia focada no trauma (PE e CPT), Respiração e calma, Escada de situações, Registro de exposição ao vivo, Registro de escuta da gravação, O que o trauma mudou em mim (declaração de impacto), Folha ABC (evento, pensamento e sentimento), Meus pontos de travamento, Padrões de pensamento que me prendem, Os cinco temas, Manter os ganhos e Como apoiar quem vive com as marcas de um trauma (para familiares)."
+ },
+ "comparador": {
+  "foco": "PE: reduzir a evitação e reprocessar emocionalmente a memória do trauma pela exposição prolongada. CPT: identificar e modificar crenças distorcidas sobre o trauma e seus efeitos",
+  "n_sessoes": "PE: 8 a 15 sessões. CPT: cerca de 12 sessões",
+  "duracao_sessao": "PE: 90 minutos. CPT: 50 a 60 minutos",
+  "frequencia": "Semanal, com possibilidade de duas vezes por semana em formatos intensivos",
+  "formatos": [
+   "individual",
+   "grupo",
+   "digital"
+  ],
+  "tarefa_de_casa": true,
+  "treino_exigido": "Alto: treinamento específico em PE e em CPT (oficinas, manual, supervisão de casos). Psiquiatras e psicólogos sem treinamento podem avaliar, psicoeducar, estabilizar e encaminhar",
+  "sus": "raro",
+  "melhor_para": [
+   "TEPT por evento único ou repetido, em adultos e adolescentes",
+   "Evitação importante de lugares, situações e lembranças (PE)",
+   "Culpa, vergonha, raiva e crenças negativas sobre si e o mundo (CPT)",
+   "Pacientes que preferem um tratamento breve, estruturado e com tarefas de casa",
+   "TEPT com comorbidades (depressão, ansiedade, uso de substâncias), com adaptações"
+  ],
+  "limites": [
+   "Exige treinamento específico, oferta limitada no SUS e adesão a tarefas e à exposição, o que pode ser difícil na depressão grave e na instabilidade",
+   "O abandono do tratamento é comum, em torno de 1 em cada 5 pacientes, embora semelhante ao de outras psicoterapias (Imel 2013)",
+   "A exposição provoca aumento transitório de sintomas, e a evitação, o medo de piorar e a vergonha levam muitos pacientes a recusar",
+   "Pacientes com psicose, risco de suicídio, dissociação grave, mania ou dependência ativa precisam de estabilização, adaptação ou outra abordagem inicial",
+   "Não trata violência em curso, falta de segurança e problemas sociais, que exigem articulação com a rede de proteção"
+  ]
+ },
+ "visao_geral": {
+  "origem": "A exposição para o trauma tem raízes na terapia comportamental do medo e nos estudos de condicionamento e extinção. Em 1986, Foa e Kozak formularam a teoria do processamento emocional, que fundamentou a PE para o TEPT, desenvolvida nos anos 1990 por Foa e colaboradores e testada em ensaios com vítimas de estupro, veteranos e civis (Foa 1986; Foa 2019). A CPT foi criada por Resick e Schnicke em 1992 para vítimas de violência sexual, combinando elementos cognitivos e a escrita sobre o evento (Resick 1992), e ganhou ensaios em diferentes populações e uma versão apenas cognitiva (Resick 2008; Resick 2017). Em comparações diretas, a PE e a CPT têm eficácia semelhante (Resick 2002; Schnurr 2022). Os dois tratamentos são recomendados como primeira linha por diretrizes internacionais (WHO 2013; NICE 2018; Forbes 2020; VA/DoD 2023).",
+  "modelo": "Na PE, o modelo é o do processamento emocional: após o trauma, a evitação de lembranças, situações e emoções mantém o medo, impede a correção de crenças (“o mundo é totalmente perigoso”, “eu não aguento lembrar”) e consolida o TEPT. A exposição repetida, prolongada e segura a lembranças e situações temidas ativa a estrutura de medo e permite incorporar informação corretiva (nada terrível acontece, a lembrança é tolerável, o mundo não é totalmente perigoso e eu sou capaz), com habituação e reaprendizagem (Foa 1986). Na CPT, o modelo é cognitivo: o trauma pode desafiar as crenças prévias (justo, seguro, previsível), e a pessoa se acomoda a ele com explicações distorcidas, como culpar-se, ou assimila o evento de modo a manter as crenças antigas, ou supergeneraliza as crenças a todas as situações. Esses pontos de travamento mantêm os sintomas e se modificam pelo questionamento socrático guiado e pela prática de novas formas de pensar (Resick 2017). Ambos os tratamentos reduzem a evitação, reorganizam o significado do evento e ensinam que lembrar e sentir não é perigoso.",
+  "conceitos": [
+   {
+    "termo": "Evitação",
+    "texto": "Comportamento de fugir de lembranças, pensamentos, emoções, lugares, pessoas e situações ligados ao trauma. Alivia a curto prazo, mas mantém o TEPT."
+   },
+   {
+    "termo": "Processamento emocional",
+    "texto": "Teoria de Foa e Kozak: a estrutura de medo precisa ser ativada e receber informação corretiva para mudar. A exposição repetida e prolongada permite a habituação e a modificação de crenças."
+   },
+   {
+    "termo": "Exposição in vivo",
+    "texto": "Enfrentamento gradual, repetido e planejado de situações, lugares e objetos seguros que o paciente evita por lembrarem o trauma."
+   },
+   {
+    "termo": "Exposição imaginária",
+    "texto": "Revisitar a memória do trauma em voz alta, no tempo presente, com detalhes, durante a sessão (30 a 45 minutos), com gravação para ouvir em casa."
+   },
+   {
+    "termo": "SUD (unidades subjetivas de desconforto)",
+    "texto": "Escala de 0 a 100 (ou de 0 a 10) usada para medir a intensidade do desconforto durante as exposições e orientar a hierarquia e o ritmo."
+   },
+   {
+    "termo": "Pontos quentes",
+    "texto": "Partes da memória com emoção mais intensa, que exigem mais atenção no processamento e na exposição imaginária."
+   },
+   {
+    "termo": "Pontos de travamento",
+    "texto": "Pensamentos e crenças que mantêm o paciente preso ao trauma: sobre culpa, responsabilidade, segurança, confiança, poder, estima e intimidade."
+   },
+   {
+    "termo": "Assimilação, acomodação e supergeneralização",
+    "texto": "Modos de lidar com o trauma na CPT: assimilar (mudar o evento para caber nas crenças, “a culpa foi minha”), acomodar (mudar as crenças de modo excessivo, “ninguém é confiável”) ou supergeneralizar (“todos os homens são perigosos”)."
+   },
+   {
+    "termo": "Questionamento socrático",
+    "texto": "Conjunto de perguntas abertas que ajudam o paciente a examinar a evidência, as alternativas e as consequências de um pensamento, sem lhe dizer o que pensar."
+   },
+   {
+    "termo": "Cinco temas",
+    "texto": "Áreas frequentemente afetadas pelo trauma e trabalhadas na CPT: segurança, confiança, poder e controle, estima e intimidade, em relação a si e aos outros."
+   },
+   {
+    "termo": "Racional do tratamento",
+    "texto": "Explicação clara, no início, sobre como o TEPT se mantém e por que o enfrentamento (PE) ou a mudança de crenças (CPT) ajudam, essencial para a adesão."
+   },
+   {
+    "termo": "Tratamento focado no trauma",
+    "texto": "Psicoterapias que trabalham diretamente a memória e o significado do trauma (PE, CPT, EMDR, TCC focada no trauma), com maior evidência do que as não focadas no trauma."
+   }
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "TEPT",
+   "populacao": "Adultos (e adolescentes, com adaptações) com TEPT por evento único ou repetido",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "Em meta-análise, a PE reduziu os sintomas de TEPT em comparação com lista de espera, aconselhamento de apoio, relaxamento e terapia centrada no presente, com efeitos grandes e semelhantes aos de outras terapias cognitivo-comportamentais (Powers 2010). A PE e a CPT têm as evidências mais fortes entre as psicoterapias para TEPT (Watts 2013; Bisson 2013). No ensaio de Resick e colaboradores, a CPT e a PE reduziram os sintomas de modo semelhante em mulheres vítimas de estupro, com ganhos mantidos no seguimento (Resick 2002). Em uma versão apenas cognitiva da CPT, sem o relato escrito, os resultados foram semelhantes aos da CPT completa (Resick 2008). A adição de reestruturação cognitiva à PE não aumentou o efeito (Foa 2005). A PE foi superior à terapia centrada no presente em mulheres veteranas e militares (Schnurr 2007) e não inferior à CPT em veteranos (Schnurr 2022). O abandono médio nos tratamentos de TEPT foi de cerca de 18%, semelhante nos tratamentos focados e não focados no trauma (Imel 2013). A OMS, o NICE, a ISTSS e a diretriz VA/DoD recomendam ambos como primeira linha (WHO 2013; NICE 2018; Forbes 2020; VA/DoD 2023).",
+   "fontes": [
+    "powers2010",
+    "watts2013",
+    "bisson2013",
+    "resick2002",
+    "resick2008",
+    "foa2005",
+    "schnurr2007",
+    "schnurr2022",
+    "imel2013",
+    "who2013",
+    "nice2018",
+    "forbes2020",
+    "vadod2023"
+   ]
+  },
+  {
+   "condicao": "Alcoolismo",
+   "populacao": "Adultos com TEPT e dependência de substâncias (álcool, cannabis, opioides e estimulantes), em programas integrados",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "Em um ensaio com adultos com TEPT e dependência de substâncias, uma terapia integrada com exposição (com componentes da PE) reduziu mais os sintomas de TEPT e o uso de substâncias do que o tratamento habitual da dependência (Mills 2012). Em um ensaio com dependência de álcool e TEPT, os grupos melhoraram os sintomas de TEPT e o consumo, a naltrexona reduziu o consumo de álcool, e a adição da PE não reduziu mais o consumo, mostrando que tratar o TEPT com exposição é viável nessa população (Foa 2013). O tratamento integrado exige adaptações, estabilização do uso e articulação com serviços de dependência.",
+   "fontes": [
+    "mills2012",
+    "foa2013"
+   ]
+  },
+  {
+   "condicao": "Esquizofrenia",
+   "populacao": "Pessoas com psicose e TEPT comórbido, estáveis e em tratamento",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "C",
+   "papel": "S",
+   "evidencia_texto": "Em um ensaio com pacientes com psicose e TEPT, a exposição prolongada e o EMDR reduziram os sintomas de TEPT em comparação com ausência de tratamento, sem piora da psicose (de Bont 2016). O estudo foi único e de porte moderado. A PE e a CPT exigem estabilidade psicótica, treinamento específico e coordenação com a equipe e com o antipsicótico.",
+   "fontes": [
+    "debont2016"
+   ]
+  }
+ ],
+ "contraindicacoes": [
+  "Risco iminente de suicídio, autolesão grave ou homicídio: priorize a segurança e a estabilização antes de iniciar a exposição ou o relato do trauma.",
+  "Violência ou ameaça em curso: priorize a proteção e a rede de apoio antes de trabalhar a memória.",
+  "Psicose ativa, mania e delirium: trate o quadro psiquiátrico e inicie o tratamento do trauma só com estabilidade e treinamento específico.",
+  "Dissociação grave (transtorno dissociativo de identidade, despersonalização e desrealização intensas, perda frequente do contato com o presente): use estabilização prolongada, técnicas de ancoragem e terapeuta experiente, e adapte a exposição.",
+  "Dependência ativa e grave de álcool e drogas sem tratamento: trate a dependência em programa integrado, com redução de risco, antes ou junto da exposição.",
+  "Falta de motivação ou de compreensão do racional: a exposição e as tarefas sem adesão podem aumentar o sofrimento. Investigue ambivalência e use entrevista motivacional."
+ ],
+ "encaminhar": [
+  "Risco de suicídio com plano, tentativa recente ou autolesão grave: avaliação psiquiátrica imediata, plano de segurança e internação, se necessária.",
+  "Dissociação intensa, trauma complexo com instabilidade grave: serviço especializado em trauma, com tratamento orientado por fases (estabilização, processamento, integração) e, quando disponível, DBT, terapia do esquema ou EMDR adaptado.",
+  "Psicose ou mania: estabilização psiquiátrica e retomada do tratamento do trauma depois.",
+  "Dependência de substâncias: CAPS AD ou ambulatório de dependência, com tratamento integrado.",
+  "Violência atual: articulação com CRAS, CREAS, delegacia da mulher, Ligue 180 e serviços de atenção à violência sexual (profilaxia, contracepção de emergência, acompanhamento).",
+  "Preferência do paciente: oferecer EMDR ou outra terapia focada no trauma, se for a escolha mais aceitável."
+ ],
+ "formato": {
+  "sessoes": "PE: 8 a 15 sessões de 90 minutos. CPT: cerca de 12 sessões de 50 a 60 minutos. Há formatos intensivos (diários, em 1 a 2 semanas), em grupo, por telessaúde e adaptações para adolescentes e para trauma complexo.",
+  "duracao": "PE: 90 minutos por sessão. CPT: 50 a 60 minutos (individual) ou 90 minutos (grupo).",
+  "frequencia": "Semanal, com possibilidade de duas vezes por semana, e sessões de reforço depois do término.",
+  "modalidades": [
+   "PE individual de 8 a 15 sessões",
+   "CPT individual de cerca de 12 sessões, com ou sem relato escrito (CPT-C)",
+   "PE e CPT em grupo",
+   "Formatos intensivos e por telessaúde",
+   "PE para adolescentes (PE-A)",
+   "Tratamento integrado para TEPT e dependência de substâncias",
+   "Tratamento orientado por fases em trauma complexo, com estabilização prévia"
+  ],
+  "fases": [
+   {
+    "nome": "Avaliação, psicoeducação e escolha",
+    "sessoes": "Sessões 1 e 2",
+    "objetivo": "Avaliar o TEPT e o risco, explicar o modelo e o racional, escolher entre PE e CPT e combinar o contrato."
+   },
+   {
+    "nome": "PE: preparação e exposição in vivo",
+    "sessoes": "Sessões 2 a 4 (e continua nas seguintes)",
+    "objetivo": "Ensinar respiração, construir a hierarquia de situações evitadas e começar o enfrentamento gradual como tarefa de casa."
+   },
+   {
+    "nome": "PE: exposição imaginária e processamento",
+    "sessoes": "Sessões 3 a 10 ou mais",
+    "objetivo": "Revisitar a memória em sessão, gravar, ouvir diariamente e processar o que muda, com atenção aos pontos quentes."
+   },
+   {
+    "nome": "CPT: educação, impacto, ABC e relato",
+    "sessoes": "Sessões 1 a 4",
+    "objetivo": "Explicar o TEPT, escrever o significado do trauma, ligar eventos, pensamentos e sentimentos e (versão completa) escrever o relato."
+   },
+   {
+    "nome": "CPT: pontos de travamento, padrões e cinco temas",
+    "sessoes": "Sessões 5 a 12",
+    "objetivo": "Questionar pontos de travamento, identificar padrões de pensamento e trabalhar segurança, confiança, poder e controle, estima e intimidade."
+   },
+   {
+    "nome": "Encerramento e manutenção",
+    "sessoes": "Última sessão e reforços",
+    "objetivo": "Rever o progresso, comparar sintomas e crenças com o início e planejar a manutenção dos ganhos e a prevenção de recaída."
+   }
+  ]
+ },
+ "roteiro": [
+  {
+   "etapa": "Avaliação, psicoeducação e escolha (sessões 1 e 2)",
+   "objetivo": "Avaliar, explicar o modelo e escolher entre PE e CPT.",
+   "conteudo": [
+    "Avaliar o TEPT (PCL-5, CAPS-5), a lista de eventos (LEC-5), a depressão (PHQ-9), o risco de suicídio (C-SSRS), a dissociação, o uso de substâncias, a segurança atual e o funcionamento",
+    "Explicar o que é o trauma e por que o TEPT se mantém (evitação, crenças), de modo simples, e apresentar a PE e a CPT",
+    "Escolher o tratamento com o paciente, conforme sintomas predominantes, preferências, tolerância e disponibilidade",
+    "Combinar o contrato, o plano de segurança e as tarefas de casa"
+   ],
+   "tarefa": "Ler Entendendo a terapia focada no trauma e praticar Respiração e calma.",
+   "materiais": [
+    "entendendo-pe-cpt",
+    "respiracao-calma"
+   ],
+   "tecnicas": [
+    "avaliacao-psicoeducacao-escolha"
+   ]
+  },
+  {
+   "etapa": "PE: exposição in vivo (sessões 2 a 4 e seguintes)",
+   "objetivo": "Reduzir a evitação de situações seguras mas temidas, de modo gradual.",
+   "conteudo": [
+    "Construir a hierarquia de situações evitadas com SUD de 0 a 100",
+    "Escolher o primeiro item (SUD 40 a 60) e planejar a tarefa de casa, com duração suficiente para a habituação",
+    "Registrar o SUD antes, no pico e depois, e o que o paciente aprendeu",
+    "Avançar na escada conforme o progresso e rever dificuldades"
+   ],
+   "tarefa": "Preencher Escada de situações e Registro de exposição ao vivo.",
+   "materiais": [
+    "escada-situacoes",
+    "registro-exposicao-vivo"
+   ],
+   "tecnicas": [
+    "exposicao-in-vivo"
+   ]
+  },
+  {
+   "etapa": "PE: exposição imaginária e processamento (sessões 3 a 10)",
+   "objetivo": "Revisitar e processar a memória do trauma.",
+   "conteudo": [
+    "Fazer a exposição imaginária em voz alta, no presente, com detalhes e emoções, por 30 a 45 minutos, com gravação e SUD a cada 5 minutos",
+    "Processar após a exposição: o que o paciente notou, o que mudou na compreensão do evento e de si",
+    "Identificar e trabalhar os pontos quentes nas sessões seguintes",
+    "Escutar a gravação diariamente e registrar"
+   ],
+   "tarefa": "Escutar a gravação todos os dias e preencher o Registro de escuta da gravação.",
+   "materiais": [
+    "registro-gravacao"
+   ],
+   "tecnicas": [
+    "exposicao-imaginaria",
+    "processamento-pontos-quentes"
+   ]
+  },
+  {
+   "etapa": "CPT: educação, impacto, ABC e relato (sessões 1 a 4)",
+   "objetivo": "Entender o significado do trauma e a ligação entre eventos, pensamentos e sentimentos.",
+   "conteudo": [
+    "Explicar o TEPT e o modelo cognitivo, e pedir a declaração de impacto (por que aconteceu, o que significa para si, os outros e o mundo)",
+    "Ensinar a ligação entre evento, pensamento e sentimento (folha ABC)",
+    "Pedir o relato escrito do trauma (versão completa) e ler com o paciente",
+    "Identificar pontos de travamento iniciais"
+   ],
+   "tarefa": "Escrever O que o trauma mudou em mim e preencher a Folha ABC.",
+   "materiais": [
+    "declaracao-impacto",
+    "folha-abc"
+   ],
+   "tecnicas": [
+    "declaracao-impacto",
+    "cadeia-abc",
+    "relato-escrito"
+   ]
+  },
+  {
+   "etapa": "CPT: pontos de travamento e padrões (sessões 5 a 8)",
+   "objetivo": "Questionar crenças que mantêm o TEPT e substituí-las por pensamentos mais equilibrados.",
+   "conteudo": [
+    "Usar o questionamento socrático para examinar pontos de travamento",
+    "Ensinar os padrões de pensamento problemáticos (supergeneralizar, catastrofizar, raciocínio emocional, leitura da mente)",
+    "Praticar novos pensamentos em situações do cotidiano",
+    "Ligar as mudanças de crença a mudanças de sentimento e comportamento"
+   ],
+   "tarefa": "Preencher Meus pontos de travamento e Padrões de pensamento que me prendem.",
+   "materiais": [
+    "pontos-travamento",
+    "padroes-pensamento"
+   ],
+   "tecnicas": [
+    "pontos-de-travamento",
+    "padroes-pensamento"
+   ]
+  },
+  {
+   "etapa": "CPT: cinco temas e encerramento (sessões 9 a 12)",
+   "objetivo": "Reorganizar crenças sobre segurança, confiança, poder e controle, estima e intimidade e planejar a manutenção.",
+   "conteudo": [
+    "Trabalhar cada tema em uma sessão, com folhas específicas e questionamento",
+    "Reescrever a declaração de impacto e comparar com a inicial",
+    "Rever sintomas e crenças (PCL-5, escalas) e o progresso",
+    "Planejar a manutenção e as sessões de reforço"
+   ],
+   "tarefa": "Preencher Os cinco temas e Manter os ganhos.",
+   "materiais": [
+    "cinco-temas",
+    "manter-ganhos"
+   ],
+   "tecnicas": [
+    "temas-cpt"
+   ]
+  },
+  {
+   "etapa": "Manejo de evitação, risco e abandono (todo o tratamento)",
+   "objetivo": "Sustentar a adesão e a segurança durante o tratamento.",
+   "conteudo": [
+    "Reconhecer sinais de evitação (faltas, atrasos, esquecimento das tarefas, mudança de assunto, uso de substâncias)",
+    "Reavaliar o risco de suicídio e a segurança a cada sessão",
+    "Ajustar o ritmo e a dosagem sem abandonar o foco no trauma",
+    "Acolher e normalizar piora transitória e reforçar o racional"
+   ],
+   "tarefa": "Preencher Manter os ganhos ao fim do tratamento.",
+   "materiais": [
+    "manter-ganhos"
+   ],
+   "tecnicas": [
+    "evitacao-risco-abandono"
+   ]
+  },
+  {
+   "etapa": "Aplicação na consulta psiquiátrica e no tratamento dividido",
+   "objetivo": "Avaliar, psicoeducar, tratar comorbidades e encaminhar para PE ou CPT.",
+   "conteudo": [
+    "Rastrear TEPT (PCL-5) e avaliar risco, dissociação e uso de substâncias",
+    "Explicar o que é a terapia focada no trauma e seu racional, em frases curtas",
+    "Tratar comorbidades e sintomas-alvo (sono, depressão, ansiedade) com o fármaco adequado, evitando benzodiazepínicos",
+    "Combinar papéis com o psicoterapeuta e acompanhar o paciente durante o tratamento"
+   ],
+   "tarefa": "Entregar Como apoiar quem vive com as marcas de um trauma aos familiares, quando houver autorização.",
+   "materiais": [
+    "familia-trauma"
+   ],
+   "tecnicas": [
+    "pe-cpt-consulta"
+   ]
+  }
+ ],
+ "tecnicas": [
+  {
+   "id": "avaliacao-psicoeducacao-escolha",
+   "nome": "Avaliação do TEPT, psicoeducação, racional e escolha entre PE e CPT",
+   "tambem_chamada": [
+    "Sessão 1 da PE e da CPT",
+    "Racional do tratamento",
+    "Psicoeducação sobre trauma",
+    "Escolha do tratamento"
+   ],
+   "o_que_e": "Procedimento das primeiras sessões em que o terapeuta avalia o TEPT, o risco e a segurança, explica o que é o trauma e como o TEPT se mantém (evitação e crenças), apresenta as duas terapias e escolhe com o paciente a mais adequada. O racional é o centro da adesão: o paciente precisa entender por que enfrentar a memória (PE) ou examinar as crenças (CPT) ajuda, e por que evitar mantém os sintomas. A sessão também define o contrato, as tarefas de casa e o plano de segurança.",
+   "quando_usar": "Nas sessões 1 e 2, antes de iniciar a exposição ou os exercícios cognitivos, e sempre que o paciente duvidar do tratamento ou quiser interrompê-lo.",
+   "passos": [
+    "Avalie os sintomas e o evento: aplique a LEC-5 (lista de eventos), o PCL-5 e, em serviços especializados, a CAPS-5. Peça apenas um resumo do evento, sem detalhes. Registre o evento-índice (o que mais perturba) e o tempo desde a ocorrência.",
+    "Avalie comorbidades e risco: PHQ-9, GAD-7, C-SSRS (suicídio), uso de álcool e drogas, psicose, mania, dissociação (DES-II), uso de fármacos e sono. Se houver risco iminente ou instabilidade, estabilize antes.",
+    "Avalie a segurança atual: o paciente está em segurança hoje? Há violência em curso, ameaça ou contato com o agressor? Se sim, priorize a proteção e a rede, e adie o tratamento da memória.",
+    "Explique, com linguagem simples, as reações comuns ao trauma (lembranças que voltam, pesadelos, alerta constante, irritação, culpa, evitação) e que não são sinal de loucura ou fraqueza, e que são uma resposta compreensível do cérebro e do corpo.",
+    "Explique como o TEPT se mantém: a evitação alivia na hora, mas impede perceber que a lembrança e as situações não são perigosas (modelo da PE), e as crenças distorcidas sobre o trauma (“foi minha culpa”, “não posso confiar”) mantêm a culpa e o medo (modelo da CPT). Use um exemplo do paciente.",
+    "Apresente as duas opções. PE: enfrentar de modo gradual situações evitadas e revisitar a memória em voz alta, com gravação. CPT: examinar com perguntas as crenças sobre o trauma, com exercícios escritos. Diga que ambas são eficazes, breves e estruturadas.",
+    "Escolha com o paciente: PE quando há evitação importante e disposição para revisitar a memória; CPT quando predominam culpa, vergonha, raiva e crenças, ou quando o paciente prefere não relatar o evento em detalhes (versão apenas cognitiva). Respeite a preferência e a disponibilidade de treinamento.",
+    "Combine o contrato: número de sessões, duração, tarefas de casa, sinal de parada, o que fazer em crise e o papel do psiquiatra. Entregue Entendendo a terapia focada no trauma e Respiração e calma."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Hoje eu não vou pedir que você conte o que aconteceu em detalhes. Vou explicar o que o trauma faz com a mente e o corpo e como o tratamento funciona."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu evito tudo o que me lembra daquele dia. Não passo mais pela rua, não vejo notícias."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É compreensível, e evitar alivia no momento. Só que, a longo prazo, o medo continua, porque o cérebro não aprende que essas situações são seguras. O tratamento ajuda a enfrentar, aos poucos, com um plano e comigo ao seu lado."
+    },
+    {
+     "quem": "paciente",
+     "texto": "E se eu passar mal?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "O desconforto sobe, e depois desce. Você pode parar quando quiser, e eu vou ensinar a respiração. Muitas pessoas sentem que passou um peso depois de algumas semanas."
+    }
+   ],
+   "cuidados": [
+    "Não exija detalhes do evento na avaliação. Isso pode ativar sintomas e levar ao abandono.",
+    "Avalie e trate o risco de suicídio, a dissociação e o uso de substâncias antes de iniciar a exposição.",
+    "O racional deve ser sincero: o tratamento envolve desconforto temporário e tarefas de casa, e não promessa de cura rápida.",
+    "Em trauma complexo, abuso na infância e dissociação, adapte a duração e a preparação. Considere tratamento orientado por fases.",
+    "Respeite a escolha do paciente. Se ele preferir EMDR ou outra terapia focada no trauma, ofereça e encaminhe."
+   ],
+   "versao_curta": "Em 3 minutos: “Depois do trauma, evitar alivia, mas mantém o medo. O tratamento ajuda a enfrentar a lembrança (PE) ou a mudar crenças como a culpa (CPT). É breve, estruturado e eficaz”.",
+   "materiais": [
+    "entendendo-pe-cpt",
+    "respiracao-calma"
+   ]
+  },
+  {
+   "id": "exposicao-in-vivo",
+   "nome": "Exposição in vivo: escada de situações e tarefas de casa",
+   "tambem_chamada": [
+    "Hierarquia de evitação",
+    "Exposição ao vivo",
+    "Enfrentamento gradual",
+    "Escada SUD"
+   ],
+   "o_que_e": "Procedimento da PE em que o paciente identifica situações, lugares, pessoas, objetos e atividades seguros mas evitados por lembrarem o trauma, ordena-os por desconforto (SUD, de 0 a 100) e os enfrenta de modo gradual, repetido e prolongado, como tarefa de casa, até que o desconforto diminua. O objetivo é que o paciente aprenda que a situação é segura, que o medo diminui sem fuga e que ele é capaz de lidar. Não inclui situações realmente perigosas.",
+   "quando_usar": "A partir da sessão 2 da PE e ao longo de todo o tratamento, e também em outros tratamentos do TEPT em que a evitação mantém o quadro.",
+   "passos": [
+    "Explique o racional: “Evitar o que lembra o trauma dá alívio, mas faz o mundo ficar cada vez menor. O enfrentamento gradual mostra que você consegue lidar e que as situações são seguras”. Diferencie evitação de cautela justificada.",
+    "Faça a lista de situações evitadas: lugares (rua, local do evento), pessoas, horários, atividades (dirigir, sair à noite), objetos, cheiros, sons, notícias, filmes, contato físico, datas. Peça pelo menos 10 itens, com exemplos do cotidiano.",
+    "Atribua o SUD (0 a 100) a cada item e ordene do menor ao maior. Preencha Escada de situações. Verifique se os itens são seguros, e retire os que envolvem perigo real.",
+    "Escolha o primeiro item, com SUD de 40 a 60, e planeje a tarefa de casa: o quê, onde, quando, com quem (se necessário) e por quanto tempo. A exposição deve durar o suficiente para o SUD cair (em geral, 30 a 45 minutos), sem sair antes por desconforto.",
+    "Treine a respiração lenta antes e depois da tarefa, mas não use como forma de fuga durante a exposição. Evite comportamentos de segurança que mantêm o medo (ir sempre acompanhado, ficar perto da saída, usar álcool).",
+    "Peça o Registro de exposição ao vivo: SUD antes, no pico e depois, a duração e o que o paciente aprendeu. Na sessão seguinte, revise o registro, reforce o esforço e discuta o que aconteceu, inclusive o que não funcionou.",
+    "Repita o mesmo item até o SUD cair pela metade ou menos, e avance para o próximo item da escada. Aumente a dificuldade ao longo das sessões, e combine ensaios na própria sessão (por exemplo, entrar em um local semelhante).",
+    "Acompanhe o progresso (PCL-5, número de situações enfrentadas, retomada de atividades) e dê crédito ao paciente. Ao fim, retome as situações de que ele mais sente falta."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos montar uma escada com as situações que você evita. Qual é mais fácil, e qual é a mais difícil?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Mais fácil, passar na rua do mercado de dia. Mais difícil, voltar ao lugar onde fui assaltado."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos começar pela rua do mercado, de dia. De 0 a 100, quanto desconforto você sente só de pensar?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Uns 50."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ótimo. Como tarefa, você vai passar lá por cerca de 30 minutos, de manhã, três vezes esta semana, e anotar o desconforto. Quando o medo subir, fique até ele baixar."
+    },
+    {
+     "quem": "paciente",
+     "texto": "E se eu quiser sair?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É natural. Respire e fique mais um pouco. Quando você fica, o corpo aprende que é seguro."
+    }
+   ],
+   "cuidados": [
+    "Escolha apenas situações seguras. Evite expor o paciente a perigos reais (áreas violentas, contato com o agressor).",
+    "Evite começar com itens muito difíceis. Comece com SUD médio e avance gradualmente.",
+    "Orientar a ficar na situação até o medo cair, em vez de fugir, é parte do tratamento. Se o paciente não tolerar, reduza o passo.",
+    "Cuidado com álcool e benzodiazepínicos antes da tarefa, que reduzem o aprendizado.",
+    "Em pacientes com dissociação, use ancoragem durante a exposição e avance mais devagar."
+   ],
+   "versao_curta": "Em 3 minutos: listar o que evita, dar SUD, escolher um item de 40 a 60, combinar quando e onde, ficar até o medo cair e registrar.",
+   "materiais": [
+    "escada-situacoes",
+    "registro-exposicao-vivo"
+   ]
+  },
+  {
+   "id": "exposicao-imaginaria",
+   "nome": "Exposição imaginária: revisitar a memória do trauma em sessão",
+   "tambem_chamada": [
+    "Revisitação",
+    "Relato em voz alta no presente",
+    "Imaginal exposure",
+    "Gravação da sessão"
+   ],
+   "o_que_e": "Procedimento central da PE em que o paciente, de olhos fechados ou abertos, descreve em voz alta, no tempo presente e em detalhes, a memória do trauma (o que viu, ouviu, cheirou, pensou, sentiu), por 30 a 45 minutos, enquanto o terapeuta acompanha e mede o SUD a cada 5 minutos. A sessão é gravada, e o paciente escuta a gravação diariamente. A repetição permite habituação, diferencia a lembrança do perigo real e organiza a memória. A exposição é seguida pelo processamento.",
+   "quando_usar": "A partir da sessão 3 da PE, em todas as sessões seguintes, depois da psicoeducação, da respiração e do início da exposição in vivo, quando o paciente estiver estável.",
+   "passos": [
+    "Prepare o paciente: relembre o racional, o sinal de parada e a respiração. Verifique o estado atual (SUD, sono, uso de substâncias, risco). Combine que o paciente continuará a falar mesmo se ficar emocionado, e que o terapeuta estará presente.",
+    "Escolha o evento-índice (o mais perturbador). Em eventos múltiplos, comece pelo que mais atrapalha e passe depois a outros. Combine o início e o fim da memória, incluindo o antes e o depois, se for útil.",
+    "Ligue o gravador e dê a instrução: “Vou pedir que feche os olhos e conte a lembrança do começo ao fim, como se estivesse acontecendo agora, no presente: ‘Estou saindo do trabalho...’. Descreva o que vê, ouve, sente e pensa”. Se o paciente preferir, pode manter os olhos abertos.",
+    "Acompanhe, com voz calma e poucas intervenções. Peça o SUD a cada 5 minutos (“De 0 a 100, quanto desconforto agora?”). Estimule detalhes com perguntas curtas: “O que você vê? O que sente no corpo? O que pensa?”.",
+    "Se o paciente se distanciar (falar no passado, resumir), incentive: “Volte para o momento, no presente”. Se ficar muito ativado ou dissociado, use ancoragem (olhar a sala, sentir os pés) e retome em seguida, sem encerrar abruptamente.",
+    "Se a memória terminar antes do tempo, peça que a conte de novo, do começo, com mais detalhes. Em geral, a exposição dura 30 a 45 minutos, com 2 ou 3 repetições. Registre o SUD inicial, o pico e o final.",
+    "Ao fim, ajude a voltar ao presente: respiração, ancoragem e uma pausa breve, antes do processamento. Reforce: “Você fez uma coisa muito difícil, e a gravação ficará com você”.",
+    "Peça que o paciente ouça a gravação todos os dias, em um lugar tranquilo, e registre em Registro de escuta da gravação. Combine o que fazer se o desconforto for intenso (parar, respirar, ligar)."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Feche os olhos, se quiser, e conte o que aconteceu, no presente, como se estivesse acontecendo agora. Comece pelo momento em que você saiu do trabalho."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Estou saindo do escritório, já é noite. Vejo um homem do outro lado da rua... estou com medo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "O que você sente no corpo agora?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "O coração está acelerado, as mãos tremem."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Continue. O que acontece em seguida?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "De 0 a 100, quanto desconforto agora?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Noventa."
+    }
+   ],
+   "cuidados": [
+    "Não inicie a exposição imaginária sem preparo, sem aliança e sem estabilidade. A exposição prematura pode aumentar o abandono.",
+    "Mantenha o paciente engajado, nem muito distante (dissociado) nem muito sobrecarregado. Ajuste o ritmo e use ancoragem quando preciso.",
+    "Evite interromper para consolar ou resumir. O foco é a lembrança, e o consolo vem no processamento.",
+    "Guarde e proteja as gravações. Oriente o paciente a ouvir em local privado e seguro, e a não compartilhar.",
+    "Reavalie o risco de suicídio após sessões intensas e combine o contato em caso de piora."
+   ],
+   "versao_curta": "Em 2 minutos: “Conte a lembrança no presente, com detalhes. Vou gravar. A cada 5 minutos pergunto o desconforto. Depois conversamos, e você escuta a gravação em casa”.",
+   "materiais": [
+    "registro-gravacao"
+   ]
+  },
+  {
+   "id": "processamento-pontos-quentes",
+   "nome": "Processamento, pontos quentes, progresso e encerramento da PE",
+   "tambem_chamada": [
+    "Processamento pós-exposição",
+    "Hotspots",
+    "Revisão do tratamento",
+    "Prevenção de recaída na PE"
+   ],
+   "o_que_e": "Procedimento que se segue à exposição imaginária: conversa de 15 a 20 minutos em que o paciente e o terapeuta refletem sobre a experiência, o que foi mais difícil, o que mudou na compreensão do evento e de si, e quais crenças surgiram (culpa, vergonha, perigo, incapacidade). Inclui a identificação e o trabalho com os pontos quentes (as partes mais difíceis da memória), a revisão do progresso e o encerramento do tratamento. O processamento ajuda a integrar a experiência e a reconhecer o quanto o paciente já avançou.",
+   "quando_usar": "Ao fim de cada sessão de exposição imaginária, e nas sessões finais, para revisar o progresso e planejar a manutenção.",
+   "passos": [
+    "Pergunte como o paciente se sentiu ao fazer a exposição: “Como foi para você? O que você notou?”. Valide a coragem e o esforço antes de discutir o conteúdo.",
+    "Explore o que foi mais difícil e o que foi mais fácil, e o que o paciente percebeu de novo (detalhes, emoções, pensamentos). Observe se a memória ficou mais organizada ou se a emoção diminuiu.",
+    "Identifique crenças que emergiram: culpa (“eu devia ter feito diferente”), perigo (“o mundo é perigoso”), incapacidade (“eu sou fraco”). Use perguntas abertas para examinar essas crenças, sem confrontar: “O que você sabia na hora? O que fazia sentido fazer naquele momento?”.",
+    "Identifique os pontos quentes: as partes mais perturbadoras da memória (por exemplo, o momento em que a arma apareceu). Nas sessões seguintes, foque a exposição imaginária nesses pontos, com mais detalhes, e depois processe o que aparece.",
+    "Revise a tarefa de casa: o registro da exposição ao vivo e a escuta da gravação (SUD inicial, pico e final). Mostre os dados: “O seu pico de desconforto passou de 90 para 70 em uma semana”.",
+    "Nas últimas sessões, volte à escada e à lista de atividades. Reveja as situações enfrentadas, as que ainda faltam e as que o paciente quer retomar. Faça uma exposição imaginária mais curta, e compare o SUD com o do início.",
+    "Na última sessão, revise o progresso (PCL-5, funcionamento, sono), o que o paciente aprendeu, as estratégias que ajudam e os sinais de recaída. Preencha Manter os ganhos e combine sessões de reforço.",
+    "Considere a continuidade do cuidado: tratamento de comorbidades, fármacos, grupos de apoio e acompanhamento. Não deixe o paciente sem plano em caso de piora."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você fez uma coisa muito difícil hoje. Como foi para você?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Foi pesado. Mas percebi que depois de contar tudo, o final não foi tão ruim quanto eu imaginava."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "O que você nota de diferente em relação a como pensava antes?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu achava que a culpa era minha por ter saído tarde. Hoje percebo que ele ia me assaltar de qualquer jeito."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso é importante. O que você sabia, na hora, e o que fazia sentido fazer?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu só queria chegar em casa. Fiz o que podia."
+    }
+   ],
+   "cuidados": [
+    "O processamento não é interrogatório nem interpretação. Use perguntas abertas e valide a experiência.",
+    "Evite oferecer reasseguramento prematuro (“não foi nada”). Valide o sofrimento e examine as crenças com curiosidade.",
+    "Garanta tempo para o processamento (15 a 20 minutos) e para o fechamento, e não deixe o paciente sair ativado.",
+    "Atenção a piora transitória entre as sessões. Revise as estratégias e o plano de segurança.",
+    "Ao encerrar, evite a ruptura abrupta: combine reforços e retorno em caso de piora."
+   ],
+   "versao_curta": "Em 3 minutos: “Como foi? O que você notou? O que mudou na forma de ver o que aconteceu? Qual foi a parte mais difícil (ponto quente)?”.",
+   "materiais": []
+  },
+  {
+   "id": "declaracao-impacto",
+   "nome": "CPT: educação sobre o TEPT e declaração de impacto",
+   "tambem_chamada": [
+    "Impact statement",
+    "Sessões 1 e 2 da CPT",
+    "Significado do evento",
+    "O que o trauma mudou"
+   ],
+   "o_que_e": "Procedimento das duas primeiras sessões da CPT. O terapeuta explica o TEPT e o modelo cognitivo (como o trauma desafia crenças e mantém sintomas), apresenta o formato e as tarefas de casa e pede a declaração de impacto: um texto curto e pessoal em que o paciente descreve por que acha que o evento aconteceu e o que ele significa para si, para os outros e para o mundo, em relação à segurança, à confiança, ao poder e controle, à estima e à intimidade. A declaração é a base para identificar pontos de travamento e será reescrita ao final.",
+   "quando_usar": "Nas sessões 1 e 2 da CPT, e ao fim do tratamento, para comparar a declaração inicial com a final.",
+   "passos": [
+    "Explique o que é o TEPT e as reações comuns, e o modelo cognitivo: “Quando algo muito grave acontece, a mente tenta entender por quê. Às vezes, a explicação que encontramos (como ‘a culpa foi minha’) nos mantém presos e sofrendo”.",
+    "Apresente o formato da CPT: cerca de 12 sessões, exercícios de casa, perguntas para examinar pensamentos, e que o objetivo não é esquecer o trauma, e sim entendê-lo e reduzir o peso das crenças. Diga que não é preciso relatar tudo em detalhes na versão cognitiva.",
+    "Peça um breve resumo do evento (sem detalhes) e das reações atuais. Meça o PCL-5 e, se possível, as crenças pós-traumáticas (PTCI).",
+    "Explique a declaração de impacto: “Escreva, com as suas palavras, por que você acha que isso aconteceu e o que significa para você, para os outros e para o mundo. Pense em segurança, confiança, poder e controle, estima e intimidade”. Entregue O que o trauma mudou em mim.",
+    "Combine o prazo (até a sessão seguinte) e normalize a dificuldade: “Se for muito difícil, escreva um pouco e traga”. Peça que o paciente leia o texto em voz alta ou que o terapeuta leia.",
+    "Na sessão 2, escute o texto com atenção, sem corrigir. Observe as crenças sobre culpa, responsabilidade, segurança, confiança, poder, estima e intimidade, e anote os possíveis pontos de travamento.",
+    "Pergunte: “O que mais chama a sua atenção ao ouvir o que escreveu?”. Resuma e use a expressão do paciente. Introduza a ligação entre evento, pensamento e sentimento, com um exemplo cotidiano.",
+    "Guarde o texto. Ao fim do tratamento, peça uma nova declaração e compare as duas, destacando as mudanças."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quero que você escreva, com as suas palavras, por que acha que isso aconteceu com você e o que isso mudou na forma como vê a si, as outras pessoas e o mundo."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu tenho medo de escrever e passar mal."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É compreensível. Escreva o que for possível, mesmo que seja pouco. Você não precisa contar o evento. Só o que ele significa para você hoje."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Na primeira página eu escrevi que eu nunca mais posso confiar em ninguém."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso é muito importante. Vamos olhar com cuidado essa ideia nas próximas sessões."
+    }
+   ],
+   "cuidados": [
+    "Não corrija nem discuta a declaração na primeira leitura. Escute e anote os pontos de travamento.",
+    "Se o paciente se recusar a escrever, ofereça alternativas (ditar, gravar, falar). Explore o medo.",
+    "Cuidado com risco de suicídio e desesperança nos textos. Pergunte e use a C-SSRS.",
+    "Mantenha sigilo e guarde o texto com segurança, pois pode conter material sensível.",
+    "Adapte ao nível de escolaridade e à cultura, com perguntas e exemplos acessíveis."
+   ],
+   "versao_curta": "Em 3 minutos: “Escreva por que isso aconteceu e o que significa para você, para os outros e para o mundo. Traga na próxima sessão”.",
+   "materiais": [
+    "declaracao-impacto"
+   ]
+  },
+  {
+   "id": "cadeia-abc",
+   "nome": "CPT: ligação entre evento, pensamento e sentimento (folha ABC)",
+   "tambem_chamada": [
+    "Folha ABC",
+    "Eventos, pensamentos e sentimentos",
+    "Sessão 3 da CPT",
+    "Registro de pensamentos"
+   ],
+   "o_que_e": "Técnica que ensina o paciente a perceber a relação entre um acontecimento (A), o pensamento que surge (B) e o sentimento e a reação que se seguem (C). Ao registrar situações do cotidiano, o paciente aprende que os sentimentos intensos são influenciados pelos pensamentos, e que alguns pensamentos podem ser examinados e modificados. É a base para identificar os pontos de travamento e para o questionamento. Na CPT, o foco inicial é em eventos do dia a dia, e não no trauma.",
+   "quando_usar": "Nas sessões 2 e 3 da CPT, como tarefa de casa, e sempre que o paciente tiver dificuldade em distinguir pensamentos de sentimentos.",
+   "passos": [
+    "Explique a ideia: “Entre o que acontece e o que sentimos, existe um pensamento. Quando muda o pensamento, muda o sentimento. Vamos aprender a perceber isso”. Use um exemplo neutro (um amigo não responde uma mensagem: ‘ele me odeia’ versus ‘ele está ocupado’).",
+    "Ensine a diferença entre pensamento (frase que a mente diz) e sentimento (uma palavra para a emoção: medo, raiva, culpa, tristeza, vergonha). Peça exemplos: “Qual foi o pensamento? E o sentimento?”.",
+    "Apresente a folha ABC: A (o que aconteceu), B (o que pensei), C (o que senti, de 0 a 100, e o que fiz). Entregue Folha ABC e preencha um exemplo na sessão, com uma situação cotidiana recente.",
+    "Peça que o paciente preencha pelo menos uma folha por dia, durante a semana, com situações pequenas (a chefia criticou, um vizinho não cumprimentou) e algumas ligadas ao trauma (lembranças, sustos).",
+    "Na sessão seguinte, revise as folhas: identifique pensamentos que se repetem, sentimentos fortes e situações em que o pensamento levou ao sentimento. Marque os pensamentos que parecem automáticos e extremos.",
+    "Mostre como pensamentos diferentes geram sentimentos diferentes: “Se você pensasse que ela está ocupada, o que sentiria?”. Estimule o paciente a testar novas versões.",
+    "Pergunte quais pensamentos mais aparecem sobre o trauma (“a culpa foi minha”, “eu devia ter...”). Eles serão tratados como pontos de travamento nas próximas sessões.",
+    "Reconheça o esforço e normalize a dificuldade: no início, muitos pacientes misturam pensamentos e sentimentos. Reforce que a prática melhora."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Na sua folha, você escreveu: ‘A: minha filha não respondeu à mensagem. B: ela não se importa comigo. C: tristeza, 80’. O que você acha que aconteceu?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Acho que ela estava ocupada, mas na hora eu senti que ela me ignorava."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Se você pensasse ‘ela está ocupada’, o que você sentiria?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Menos triste. Talvez 30."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Então o pensamento muda o sentimento. Vamos aprender a perceber esses pensamentos, e a examiná-los."
+    }
+   ],
+   "cuidados": [
+    "Não corrija o pensamento na hora. O objetivo é aprender a perceber, antes de modificar.",
+    "Evite concentrar-se apenas no trauma nesta etapa. Use eventos do cotidiano para treinar a habilidade.",
+    "Em pacientes com baixa escolaridade, use exemplos simples e desenhos, e adapte a folha.",
+    "Atenção ao risco: pensamentos de morte e culpa intensa pedem avaliação imediata.",
+    "Valorize as folhas feitas, mesmo incompletas."
+   ],
+   "versao_curta": "Em 2 minutos: “O que aconteceu? O que você pensou? O que sentiu e quanto (0 a 100)? Que outro pensamento seria possível?”.",
+   "materiais": [
+    "folha-abc"
+   ]
+  },
+  {
+   "id": "pontos-de-travamento",
+   "nome": "CPT: pontos de travamento e questionamento socrático",
+   "tambem_chamada": [
+    "Stuck points",
+    "Perguntas desafiadoras",
+    "Questionamento socrático",
+    "Reestruturação cognitiva na CPT"
+   ],
+   "o_que_e": "Procedimento central da CPT. Os pontos de travamento são pensamentos e crenças que mantêm o paciente preso ao trauma, como assimilações (“eu poderia ter evitado”, “a culpa foi minha”), acomodações excessivas (“nunca posso confiar em ninguém”) e supergeneralizações. O terapeuta ajuda a identificá-los (a partir da declaração de impacto, do relato e das folhas ABC) e usa o questionamento socrático para que o paciente examine a evidência, as alternativas e as consequências, e construa um pensamento mais equilibrado. O terapeuta não diz ao paciente em que acreditar.",
+   "quando_usar": "A partir da sessão 4 ou 5 da CPT, em toda a fase de trabalho, e em qualquer terapia do trauma em que culpa, vergonha e crenças distorcidas mantenham os sintomas.",
+   "passos": [
+    "Identifique os pontos de travamento: escute a declaração de impacto, o relato e as folhas ABC, e anote pensamentos como “a culpa foi minha”, “eu devia ter...”, “eu não posso confiar”, “o mundo é perigoso”. Peça que o paciente os liste, em Meus pontos de travamento.",
+    "Escolha um ponto de cada vez, começando por um ligado a culpa e responsabilidade. Pergunte: “Quanto você acredita nisso, de 0 a 100? Que sentimento ele traz?”.",
+    "Use perguntas socráticas, e não afirmações: “Que evidência você tem a favor? E contra?”, “O que você sabia na hora?”, “O que fazia sentido fazer naquela situação?”, “Quem foi o responsável pelo ato?”, “Se um amigo estivesse em seu lugar, o que você diria a ele?”.",
+    "Diferencie culpa (responsabilidade) de arrependimento, olhar retrospectivo e fatores fora do controle. Mostre que saber de uma coisa depois (viés retrospectivo) não é o mesmo que saber na hora.",
+    "Pergunte pelas consequências e pelas alternativas: “O que essa crença faz com a sua vida? Que outra forma de pensar seria mais equilibrada e mais próxima da realidade?”. Ajude o paciente a escrever o pensamento alternativo, em palavras dele.",
+    "Reavalie a crença e o sentimento: “Agora, quanto você acredita no pensamento antigo? E no novo? Como você se sente?”. Registre a mudança, mesmo pequena.",
+    "Peça que o paciente pratique em casa, escolha um ponto de travamento por semana e observe quando o pensamento antigo aparece. Retome na sessão seguinte.",
+    "Aborde, com cuidado, pontos de travamento persistentes: explore o medo de mudar a crença (por exemplo, a culpa dá sensação de controle), valide e continue questionando."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "paciente",
+     "texto": "Eu devia ter percebido. Se eu tivesse prestado atenção, não teria acontecido."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Quanto você acredita nisso, de 0 a 100, e que sentimento traz?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Noventa. Culpa e vergonha."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "O que você sabia na hora, antes de acontecer?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Nada. Eu confiava nele."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Hoje você sabe o que aconteceu. Na hora, não sabia. O que fazia sentido você fazer, com o que sabia?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Fazia sentido confiar. Mas ainda me sinto culpada."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Quem foi o responsável pelo que ele fez?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Ele."
+    }
+   ],
+   "cuidados": [
+    "Não dispute com o paciente nem imponha a conclusão. Perguntas, e não sermões. Aceite o ritmo.",
+    "Cuidado com a minimização: a culpa tem raízes emocionais, e o sofrimento deve ser validado antes de ser questionado.",
+    "Em casos em que o paciente teve parte real de responsabilidade (por exemplo, um acidente), trabalhe a responsabilidade proporcional, o arrependimento e o perdão, sem negar fatos.",
+    "Avalie o risco de suicídio quando a culpa e a vergonha forem intensas.",
+    "Se o paciente não avançar, reavalie as crenças subjacentes (medo de perder o controle, crença de merecer sofrer) e a aliança."
+   ],
+   "versao_curta": "Em 3 minutos: “Qual é o pensamento? Quanto você acredita (0 a 100)? Que evidência existe a favor e contra? O que você sabia na hora? O que diria a um amigo?”.",
+   "materiais": [
+    "pontos-travamento"
+   ]
+  },
+  {
+   "id": "relato-escrito",
+   "nome": "CPT: relato escrito do trauma",
+   "tambem_chamada": [
+    "Written account",
+    "Sessão 4 da CPT",
+    "Escrita do trauma",
+    "Relato do evento"
+   ],
+   "o_que_e": "Procedimento da versão completa da CPT em que o paciente escreve um relato do evento traumático, com o que viu, ouviu, sentiu e pensou, e o lê (em casa e na sessão). O relato expõe o paciente à memória e às emoções, e revela pontos de travamento que ainda não apareceram. Na versão apenas cognitiva (CPT-C), o relato é dispensado, e o trabalho se concentra nos pensamentos, com resultados semelhantes em um ensaio (Resick 2008). A escolha depende da preferência do paciente e da tolerância.",
+   "quando_usar": "Nas sessões 3 e 4 da CPT completa, e em pacientes que toleram e concordam em escrever. Dispense em pacientes que preferem a versão cognitiva ou que têm muita evitação.",
+   "passos": [
+    "Explique o objetivo: “Escrever o que aconteceu ajuda a lembrar de modo organizado, a sentir as emoções e a perceber os pensamentos que ficaram presos”. Diga que não é preciso escrever tudo de uma vez.",
+    "Dê instruções: “Escreva o que aconteceu, com o máximo de detalhes que conseguir, incluindo o que viu, ouviu, cheirou, sentiu e pensou. Se a memória for confusa, escreva o que lembra”. Aconselhe um lugar tranquilo e um horário protegido.",
+    "Combine o prazo (uma vez ou duas vezes por semana) e o plano de calma: respiração, pausa, conversa com alguém de confiança. Reforce que pode parar e retomar, e que deve avisar se piorar.",
+    "Na sessão, peça que o paciente leia o texto em voz alta (ou o terapeuta leia). Observe as emoções e os trechos em que há pausa, culpa, vergonha ou fuga. Ofereça apoio, sem interromper.",
+    "Pergunte: “O que você notou ao escrever e ao ler? O que foi mais difícil? O que você acha que pensava naquele momento?”. Identifique os pontos de travamento do texto (“eu devia ter...”, “foi minha culpa”).",
+    "Peça que o paciente reescreva com mais detalhes, se faltarem trechos importantes, ou que escreva um segundo relato. Explique que a repetição reduz a emoção.",
+    "Entre os relatos, trabalhe os pontos de travamento com o questionamento socrático e com as folhas.",
+    "Guarde o texto em segurança e, no fim, converse sobre o que mudou desde o primeiro relato."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quero que você escreva o que aconteceu, com os detalhes que conseguir, e inclua o que pensava e sentia na hora."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Tenho medo de não aguentar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Escreva um pouco por vez, e pare se for demais. Respire, e se precisar, me ligue. Na sessão, vamos ler juntos e eu vou estar com você."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Está bem."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ao ler o seu texto, o que você percebe sobre o que pensava na hora?"
+    }
+   ],
+   "cuidados": [
+    "Em pacientes que evitam intensamente, dissociam ou estão instáveis, use a versão apenas cognitiva e avance com cuidado.",
+    "O texto é confidencial e deve ser guardado com segurança, pelo terapeuta ou pelo paciente.",
+    "Alerte para a possibilidade de aumento transitório dos sintomas após escrever e oriente o uso das técnicas de calma.",
+    "Reavalie o risco de suicídio após a escrita e a leitura. Se houver risco, reduza o ritmo e reforce o plano de segurança.",
+    "Não exija que o paciente escreva sobre todos os eventos. Priorize o evento-índice."
+   ],
+   "versao_curta": "Em 2 minutos: “Escreva o que aconteceu, com o que viu, sentiu e pensou, e traga. Vamos ler juntos e ver os pensamentos que ficaram presos”.",
+   "materiais": []
+  },
+  {
+   "id": "padroes-pensamento",
+   "nome": "CPT: padrões de pensamento problemáticos e pensamentos mais equilibrados",
+   "tambem_chamada": [
+    "Padrões de pensamento",
+    "Distorções cognitivas na CPT",
+    "Crenças equilibradas",
+    "Sessões 6 e 7 da CPT"
+   ],
+   "o_que_e": "Técnica que ensina o paciente a reconhecer padrões de pensamento que se repetem e mantêm o TEPT: tirar conclusões sem evidência, exagerar ou minimizar, supergeneralizar a partir de um evento, ver apenas a parte negativa, ler a mente dos outros, raciocinar pela emoção (“eu me sinto culpado, então sou culpado”) e pensar em tudo ou nada. O terapeuta apresenta os padrões, o paciente identifica-os nos seus pensamentos e aprende a examiná-los e a construir pensamentos mais realistas, praticando no cotidiano.",
+   "quando_usar": "Nas sessões 6 e 7 da CPT, depois de iniciado o trabalho com pontos de travamento, e em outras terapias do trauma quando os padrões mantiverem o sofrimento.",
+   "passos": [
+    "Explique: “Quando passamos por um trauma, a mente cria atalhos que tentam nos proteger, mas que podem distorcer a realidade. Vamos aprender a reconhecê-los”. Entregue Padrões de pensamento que me prendem.",
+    "Apresente cada padrão com exemplos do cotidiano e do trauma: (1) tirar conclusões sem evidência (“ele não respondeu, então me odeia”); (2) exagerar ou minimizar; (3) supergeneralizar (“todos os homens são perigosos”); (4) ignorar partes importantes da situação; (5) ver tudo como bom ou ruim; (6) ler a mente; (7) raciocinar pela emoção.",
+    "Peça que o paciente retome as folhas ABC e os pontos de travamento e marque os padrões que reconhece em si. Pergunte: “Qual deles você mais usa? Em que situações?”.",
+    "Ajude a examinar um pensamento com perguntas: “Que evidência há? Há outra forma de ver? O que um amigo diria? O que é mais provável? Esse pensamento ajuda ou atrapalha?”. Construa um pensamento alternativo, equilibrado, em palavras do paciente.",
+    "Treine na sessão com uma situação real da semana. Peça que o paciente preencha a folha no momento em que perceber o pensamento (ou logo depois), e que anote como mudou o sentimento.",
+    "Ligue a mudança de pensamento à mudança de comportamento: “Se você pensasse assim, o que você faria de diferente?”. Planeje um pequeno passo para a semana.",
+    "Reconheça o esforço e lembre que a mudança de pensamentos é gradual. Estimule o paciente a perceber o progresso e a corrigir o próprio curso com gentileza.",
+    "Retome os pensamentos mais problemáticos nas sessões seguintes, com os cinco temas."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você escreveu: ‘Todos os homens são perigosos’. Qual padrão de pensamento você vê nisso?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Acho que supergeneralizar. Eu pensei que, como um homem me fez mal, todos são assim."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso mesmo. Que evidência há de que outros homens da sua vida foram seguros?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Meu irmão, meu chefe, o meu médico... nunca me fizeram mal."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Como você poderia reformular o pensamento de modo mais realista?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "‘Um homem me fez mal, e eu preciso ter cuidado, mas nem todos são perigosos’."
+    }
+   ],
+   "cuidados": [
+    "Não ridicularize os padrões. Muitos nasceram para proteger o paciente. Valide a função antes de questionar.",
+    "Evite pensamentos positivos forçados (“tudo vai ficar bem”). O pensamento alternativo deve ser equilibrado e realista.",
+    "Não use a técnica para negar um perigo real (violência em curso, ameaça). Distinga avaliação realista de distorção.",
+    "Adapte a linguagem e os exemplos à cultura e ao nível de escolaridade do paciente.",
+    "Observe a presença de culpa intensa ou desesperança, e avalie o risco de suicídio."
+   ],
+   "versao_curta": "Em 2 minutos: “Qual é o pensamento? Que padrão ele segue? Que evidência há? Qual seria um pensamento mais equilibrado?”.",
+   "materiais": [
+    "padroes-pensamento"
+   ]
+  },
+  {
+   "id": "temas-cpt",
+   "nome": "CPT: os cinco temas (segurança, confiança, poder e controle, estima e intimidade)",
+   "tambem_chamada": [
+    "Módulos de temas",
+    "Sessões 8 a 12 da CPT",
+    "Cinco áreas afetadas pelo trauma",
+    "Revisão da declaração de impacto"
+   ],
+   "o_que_e": "Etapa final da CPT, em que cada sessão trabalha um tema frequentemente afetado pelo trauma: segurança (em relação a si e aos outros), confiança (em si e nos outros), poder e controle, estima (o valor de si e dos outros) e intimidade (consigo e com os outros). O terapeuta ajuda o paciente a identificar crenças antigas e novas sobre cada tema, a questioná-las e a reconstruir crenças mais equilibradas, e a praticar comportamentos coerentes com elas. A última sessão inclui a reescrita da declaração de impacto e a comparação com a inicial.",
+   "quando_usar": "Nas sessões 8 a 12 da CPT, depois do trabalho com pontos de travamento e padrões de pensamento.",
+   "passos": [
+    "Apresente os cinco temas e explique que o trauma pode abalar crenças sobre cada um: “Depois do que aconteceu, muitas pessoas mudam o que pensam sobre segurança, confiança, controle, valor e proximidade”. Entregue Os cinco temas.",
+    "Segurança: explore crenças sobre perigo (“o mundo é totalmente perigoso”, “eu não estou seguro em lugar nenhum”). Diferencie perigo real de perigo exagerado, e planeje comportamentos de segurança razoáveis, sem exagero nem negligência.",
+    "Confiança: explore crenças sobre confiar em si (“eu não consigo julgar as pessoas”) e nos outros (“ninguém é confiável”). Ajude a equilibrar: confiar não é tudo ou nada, e se avalia em graus e em situações específicas.",
+    "Poder e controle: explore a sensação de impotência e a necessidade excessiva de controle. Distinga o que está sob controle do paciente e o que não está, e valorize o que ele fez para sobreviver.",
+    "Estima: explore crenças sobre o próprio valor (“eu sou fraco, sujo, sem valor”) e sobre o valor dos outros. Procure evidências do valor do paciente e atividades que o reforcem. Trabalhe vergonha e culpa com cuidado.",
+    "Intimidade: explore o medo de aproximação, o isolamento e a dificuldade com contato físico. Planeje passos graduais de aproximação (contatos, conversas, atividades) e a autocompaixão.",
+    "Peça que o paciente pratique em casa uma ação por tema, e discuta o resultado na sessão seguinte.",
+    "Na última sessão, peça uma nova declaração de impacto, compare com a primeira, revise o progresso (PCL-5) e planeje a manutenção. Preencha Manter os ganhos."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Hoje vamos falar de confiança. Antes do trauma, você confiava nas pessoas?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Confiava demais. Agora não confio em ninguém."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Parece uma passagem de tudo para nada. Se pensarmos em graus, em quem você confia um pouco, e por quê?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "No meu irmão, na minha psicóloga. E aos poucos, em uma colega."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso mostra que você ainda consegue avaliar quem é confiável. Qual seria uma forma mais equilibrada de dizer isso?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "‘Posso confiar em algumas pessoas, aos poucos, e posso me proteger’."
+    }
+   ],
+   "cuidados": [
+    "Não normalize o que foi violência e abuso. Reconheça a gravidade e trabalhe a crença, e não o fato.",
+    "No tema de intimidade, respeite os limites, o ritmo e a orientação do paciente, e evite pressão para contato físico ou sexual.",
+    "Atenção ao risco de recaída de sintomas ao trabalhar vergonha, e reavalie o risco de suicídio.",
+    "Em casos de violência em curso, a prioridade é a segurança, e não a reconstrução de confiança com o agressor.",
+    "Adapte os temas às crenças culturais e religiosas do paciente."
+   ],
+   "versao_curta": "Em 2 minutos: “Em qual tema o trauma mais mexeu: segurança, confiança, controle, valor ou proximidade? Que crença antiga e que crença mais equilibrada?”.",
+   "materiais": [
+    "cinco-temas",
+    "manter-ganhos"
+   ]
+  },
+  {
+   "id": "evitacao-risco-abandono",
+   "nome": "Evitação, risco, piora transitória e abandono do tratamento",
+   "tambem_chamada": [
+    "Manejo da adesão",
+    "Dropout",
+    "Engajamento",
+    "Resistência à exposição"
+   ],
+   "o_que_e": "Conjunto de estratégias para manter o paciente no tratamento focado no trauma. A evitação é o sintoma central do TEPT e aparece no tratamento como faltas, atrasos, esquecimento das tarefas, mudança de assunto, uso de substâncias e pedidos para pular a exposição. O terapeuta reconhece a evitação como parte do quadro, reforça o racional, ajusta o ritmo sem abandonar o foco, acolhe a piora transitória e acompanha o risco de suicídio. As taxas de abandono nos tratamentos de TEPT são de cerca de 1 em cada 5 pacientes, semelhantes às de tratamentos não focados no trauma (Imel 2013).",
+   "quando_usar": "Durante todo o tratamento, sobretudo nas semanas de exposição e de escrita do relato, e quando o paciente faltar, atrasar ou não cumprir as tarefas.",
+   "passos": [
+    "Reconheça a evitação como parte do TEPT, e não como falta de motivação ou resistência: “É natural que você sinta vontade de fugir. É o que o TEPT faz”. Evite críticas e cobranças.",
+    "Pergunte, sem acusar: “O que você notou antes de faltar? O que a tarefa despertou?”. Reconheça o medo (de piorar, de perder o controle, de se sentir culpado) e valide.",
+    "Reforce o racional com dados do próprio paciente: “Quando você enfrentou a rua do mercado, o desconforto caiu de 70 para 30. Isso mostra que funciona”. Revise as vantagens e as desvantagens de continuar.",
+    "Ajuste a dosagem sem abandonar o foco: divida a tarefa em passos menores, escolha itens menos difíceis na escada, reduza o tempo de exposição imaginária no início, escreva em partes. Evite desistir da exposição ou do relato por pena.",
+    "Acolha a piora transitória: normalize o aumento de sintomas nas primeiras sessões de exposição, oriente o uso de respiração e de ancoragem e acompanhe de perto. Se houver piora grave ou duradoura, reavalie o risco, a dissociação, o uso de substâncias e o ritmo.",
+    "Avalie o risco de suicídio a cada sessão ou quando houver desesperança, culpa intensa ou piora. Use a C-SSRS e o plano de segurança. Em risco alto, estabilize, aumente o contato e envolva a família e a equipe.",
+    "Faça contato ativo após faltas (telefone, mensagem), ofereça horários flexíveis e telessaúde e discuta barreiras práticas (transporte, trabalho, cuidado de filhos).",
+    "Em evitação persistente, use entrevista motivacional, explore ambivalência e considere mudar de abordagem (CPT, EMDR) ou combinar com o fármaco. Nunca encerre sem plano de continuidade."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Percebi que você faltou à última sessão e não fez a tarefa. O que aconteceu?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Tive muito medo de ouvir a gravação. Achei que ia passar mal."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Faz sentido ter medo. Isso mostra que a lembrança ainda mexe com você. O que você acha de ouvirmos o primeiro trecho juntos, aqui, e depois você ouve em casa só esse trecho?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Isso eu consigo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ótimo. E se for demais, você me liga. Vou acompanhar de perto esta semana."
+    }
+   ],
+   "cuidados": [
+    "Não critique nem puna o paciente por evitar. Isso aumenta a vergonha e o abandono.",
+    "Não reduza o tratamento a conversas de apoio por tempo indefinido. Mantenha o foco no trauma, com ritmo ajustado.",
+    "Avalie o uso de álcool, drogas e benzodiazepínicos como formas de evitação.",
+    "Em violência atual, priorize a segurança e a rede, e suspenda a exposição se houver ameaça.",
+    "Registre faltas, tarefas, SUD e risco, e use os dados para orientar o plano."
+   ],
+   "versao_curta": "Em 2 minutos: “Evitar faz parte do TEPT. O que você sentiu? Vamos reduzir o passo, sem desistir. Qual é o menor passo que você consegue dar esta semana?”.",
+   "materiais": []
+  },
+  {
+   "id": "pe-cpt-consulta",
+   "nome": "Terapia focada no trauma na consulta psiquiátrica e no tratamento dividido",
+   "tambem_chamada": [
+    "TEPT na consulta",
+    "Triagem de trauma",
+    "Psicoeducação breve",
+    "Tratamento dividido com PE ou CPT"
+   ],
+   "o_que_e": "Uso, pelo psiquiatra, de elementos da PE e da CPT na consulta de 15 a 30 minutos, sem aplicar os protocolos completos: perguntar sobre trauma e TEPT, medir sintomas (PCL-5), avaliar risco, dissociação e uso de substâncias, explicar que a evitação mantém o TEPT e que crenças como a culpa podem ser tratadas, incentivar o enfrentamento gradual de situações seguras, evitar benzodiazepínicos, tratar comorbidades, encaminhar para terapia focada no trauma e coordenar o tratamento dividido. O psiquiatra sem treinamento não conduz exposição imaginária nem relato escrito.",
+   "quando_usar": "Em pacientes com TEPT, trauma relatado, pesadelos, flashbacks, evitação, culpa ou hiperativação, e em pacientes em PE ou CPT com outro profissional.",
+   "passos": [
+    "Pergunte pelo trauma de modo breve e respeitoso: “Algo muito difícil ou assustador aconteceu com você? Você ainda tem lembranças, pesadelos ou evita lugares ou situações por causa disso?”. Não peça detalhes.",
+    "Rastreie TEPT com o PCL-5 e avalie depressão (PHQ-9), ansiedade (GAD-7), risco (C-SSRS), uso de álcool e drogas, dissociação, psicose e sono. Registre o escore para acompanhar.",
+    "Explique em poucas frases: “Depois de um evento assustador, o cérebro fica em alerta. Evitar alivia na hora, mas mantém o medo. Pensamentos como ‘a culpa foi minha’ também mantêm o sofrimento. Há tratamentos que ajudam a enfrentar a memória e a mudar esses pensamentos”.",
+    "Incentive o enfrentamento gradual de situações seguras, como tarefa simples entre as consultas: “Escolha uma coisa pequena que você evita e tente de novo, ficando até a ansiedade baixar. Anote como foi”. Entregue Escada de situações.",
+    "Trate o que for indicado: ISRS ou venlafaxina quando preciso, sono e pesadelos, comorbidades. Evite benzodiazepínicos e discuta a retirada gradual se já em uso.",
+    "Encaminhe para PE, CPT, EMDR ou TCC focada no trauma, conforme disponibilidade e preferência, e combine o contato com o terapeuta, com autorização do paciente. Defina os papéis: o psiquiatra cuida do fármaco e do risco, o terapeuta do trabalho com o trauma.",
+    "Durante o tratamento, acompanhe sintomas, adesão e risco. Acolha a piora transitória e estimule a continuidade. Evite desencorajar a exposição por excesso de proteção.",
+    "Oriente os familiares, com autorização, e entregue Como apoiar quem vive com as marcas de um trauma. Reavalie o PCL-5 a cada 4 a 8 semanas e ao fim do tratamento."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você disse que, desde o assalto, evita sair à noite e tem pesadelos. Isso é comum e tem tratamento."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Mas eu não quero falar disso. Prefiro esquecer."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É compreensível. Só que evitar faz o medo continuar. Existe uma terapia que ajuda a enfrentar aos poucos, no seu ritmo, e que tem boa eficácia. Posso indicar uma terapeuta."
+    },
+    {
+     "quem": "paciente",
+     "texto": "E o remédio?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Posso receitar um antidepressivo que ajuda nos sintomas, e vamos evitar calmantes, que podem atrapalhar o tratamento. Até a terapia começar, que tal tentar uma coisa pequena que você evita?"
+    }
+   ],
+   "cuidados": [
+    "O psiquiatra sem treinamento não deve conduzir exposição imaginária ou relato escrito. Encaminhe.",
+    "Evite pedir detalhes do trauma na consulta breve, que podem ativar sintomas sem apoio.",
+    "Evite benzodiazepínicos, e discuta retirada se já em uso.",
+    "Combine com o terapeuta o contato em crise, as mudanças de fármaco e o plano de segurança.",
+    "Respeite a preferência do paciente por EMDR ou outra terapia focada no trauma."
+   ],
+   "versao_curta": "Em 3 minutos: “Algo assustador aconteceu? Ainda o incomoda? Evitar alivia, mas mantém o medo. Há terapias que ajudam a enfrentar e a mudar pensamentos. Vou indicar uma e tratar o sono e os sintomas”.",
+   "materiais": [
+    "familia-trauma"
+   ]
+  }
+ ],
+ "frases_chave": [
+  {
+   "momento": "Perguntando sobre trauma e explicando o TEPT",
+   "frases": [
+    "Alguma coisa muito difícil ou assustadora aconteceu com você, que ainda o incomoda hoje? Você não precisa contar detalhes agora.",
+    "Depois de um evento assim, o corpo e a mente ficam em alerta. Pesadelos, sustos e vontade de evitar são reações conhecidas, e têm tratamento.",
+    "O que mais mudou na sua vida depois disso? O que você deixou de fazer, de frequentar ou de falar?",
+    "O TEPT se mantém porque a gente foge do que lembra o trauma. Fugir alivia na hora, mas deixa o medo no mesmo lugar.",
+    "Você não está fraco nem \"maluco\". Seu cérebro tentou protegê-lo, e agora podemos ajudá-lo a sair desse modo de alerta."
+   ]
+  },
+  {
+   "momento": "Apresentando a PE e a CPT",
+   "frases": [
+    "Existem duas terapias bem estudadas para o trauma. Em uma, a gente enfrenta aos poucos o que você evita. Na outra, a gente examina os pensamentos que o prendem ao que aconteceu.",
+    "Na exposição, você volta devagar para situações que são seguras, mas que você evita, e depois revisita a lembrança aqui comigo, com apoio.",
+    "Na terapia de processamento cognitivo, você escreve o que o trauma significou para você e a gente examina juntos as crenças que ficaram.",
+    "As duas têm de 8 a 15 sessões, com tarefas de casa. Dão trabalho, e funcionam melhor quando a gente faz o combinado entre as sessões.",
+    "Vamos escolher juntos qual faz mais sentido para você agora. Você pode mudar de ideia."
+   ]
+  },
+  {
+   "momento": "Explicando o racional da exposição",
+   "frases": [
+    "Quando a gente evita, o medo não tem chance de diminuir. Quando a gente enfrenta aos poucos, o cérebro aprende que a situação é segura e que dá para aguentar o desconforto.",
+    "O desconforto sobe, chega a um pico e, se a gente fica, ele cai sozinho. É assim que o medo diminui.",
+    "Ficar mal durante o exercício não significa que está dando errado. Costuma significar que está funcionando.",
+    "Nós vamos de baixo para cima na escada, sempre no seu ritmo. Você escolhe o próximo degrau.",
+    "Lembrar não é o mesmo que reviver. Você está aqui, hoje, em segurança, e a lembrança é só uma lembrança."
+   ]
+  },
+  {
+   "momento": "Conduzindo a exposição imaginária",
+   "frases": [
+    "Feche os olhos, se for confortável, e conte o que aconteceu no presente, como se estivesse acontecendo agora: eu estou, eu vejo, eu sinto.",
+    "Conte com detalhes: o que você vê, ouve, cheira, sente no corpo, pensa e sente por dentro.",
+    "De 0 a 100, quanto desconforto agora?",
+    "Fique com a lembrança. Você está indo bem. O que acontece em seguida?",
+    "Se for muito difícil, respire e continue, devagar. Eu estou aqui com você."
+   ]
+  },
+  {
+   "momento": "Processando depois da exposição",
+   "frases": [
+    "Como foi para você ter feito isso? O que você notou?",
+    "O que você aprendeu ao ficar com a lembrança até o fim?",
+    "Quais partes foram mais difíceis? Vamos voltar a elas na próxima vez.",
+    "O que você diria hoje sobre o que aconteceu, que não conseguia dizer antes?",
+    "Você aguentou. O que isso diz sobre a sua capacidade de enfrentar?"
+   ]
+  },
+  {
+   "momento": "Questionamento socrático na CPT",
+   "frases": [
+    "Que evidências você tem de que a culpa foi sua? E de que não foi?",
+    "Se um amigo ou uma amiga tivesse passado pelo mesmo, você pensaria o mesmo sobre ele?",
+    "O que você sabia na hora, e o que você só sabe agora? Você podia ter sabido?",
+    "Quem escolheu fazer o que foi feito? Quem era o responsável pela decisão de agredir?",
+    "Esse pensamento é 100% verdadeiro, ou há outras explicações? O que mudaria se você pensasse de outro jeito?"
+   ]
+  },
+  {
+   "momento": "Culpa, vergonha e crenças sobre si",
+   "frases": [
+    "Olhar para trás dá a impressão de que o desfecho era previsível. Na hora, você tinha menos informações e estava com medo.",
+    "Sentir culpa não prova que você fez algo errado. A culpa pode ser uma tentativa de ter controle sobre o que foi incontrolável.",
+    "Você fez o que conseguiu para sobreviver, e sobreviveu.",
+    "Você pode ter sentimentos contraditórios e ainda assim ser inocente do que aconteceu.",
+    "Que palavra você usa para si, que lhe foi dada por quem o machucou, e não por você?"
+   ]
+  },
+  {
+   "momento": "Evitação, atrasos e faltas",
+   "frases": [
+    "Notei que você faltou à última sessão. Às vezes a gente foge quando começa a chegar perto do que dói. Podemos conversar sobre isso?",
+    "O que passou pela sua cabeça antes de decidir não fazer o exercício?",
+    "Que parte do exercício parece grande demais? Podemos escolher um passo menor.",
+    "Eu sei que dá vontade de parar. É sinal de que estamos perto do que importa. Continuamos?",
+    "O que a evitação lhe deu esta semana, e o que ela lhe custou?"
+   ]
+  },
+  {
+   "momento": "Risco, segurança e piora transitória",
+   "frases": [
+    "É comum os sintomas aumentarem um pouco nas primeiras semanas. Isso costuma passar, e eu vou acompanhar você de perto.",
+    "Neste momento, você tem pensado em morrer ou em se machucar? Se sim, vamos montar um plano de segurança hoje.",
+    "Se ficar muito mal entre as sessões, ligue para mim, para o CVV (188), para o SAMU (192) ou procure o CAPS ou a UPA.",
+    "Você está em segurança hoje? Alguém o está ameaçando ou machucando agora?",
+    "Antes de terminar, vamos respirar juntos e voltar ao presente."
+   ]
+  },
+  {
+   "momento": "Encerramento e manutenção",
+   "frases": [
+    "Olhe de onde você começou, e onde está hoje. O que mudou?",
+    "Você aprendeu a enfrentar o que evitava e a examinar o que pensa. Agora, você é o seu próprio terapeuta.",
+    "Se os sintomas voltarem em um período de estresse, não significa que perdeu o que conquistou. Use as folhas e volte à terapia, se precisar.",
+    "O que você vai continuar fazendo a partir de hoje, para manter o que ganhou?",
+    "Sessões de reforço nos próximos meses ajudam a manter os ganhos. Vamos combinar a primeira?"
+   ]
+  }
+ ],
+ "na_consulta": {
+  "principio": "O psiquiatra pode fazer muito pelo paciente com TEPT mesmo sem aplicar a PE ou a CPT: reconhecer o quadro, medir os sintomas, avaliar risco, dissociação e uso de substâncias, explicar o que é o trauma e por que o tratamento focado no trauma funciona, tratar a comorbidade e o sono e encaminhar. Em consultas de 15 a 30 minutos, não se faz exposição imaginária nem relato escrito do trauma. Em tratamento dividido, o psiquiatra mantém o fármaco, o risco e a coordenação com o psicoterapeuta, e apoia a adesão às tarefas de casa.",
+  "roteiro": [
+   {
+    "tempo": "3 min",
+    "acao": "Acolher e perguntar sobre o trauma sem pedir detalhes.",
+    "fala": "Alguma coisa muito difícil ou assustadora aconteceu com você, que ainda o incomoda? Você não precisa contar o que foi agora. Basta me dizer o que mais pesa."
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Rastrear TEPT (PCL-5), depressão, risco, dissociação, uso de substâncias e segurança atual.",
+    "fala": "Vou fazer algumas perguntas rápidas. Você tem pensado em morrer ou em se machucar? Você usa álcool ou calmantes para dormir ou aguentar as lembranças? Você está em segurança hoje?"
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Normalizar e explicar a manutenção do TEPT pela evitação.",
+    "fala": "Depois de um evento assim, é comum evitar tudo que lembra. Isso alivia na hora, mas mantém o medo. O tratamento ajuda a enfrentar aos poucos, com apoio."
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Apresentar a PE e a CPT e entregar material.",
+    "fala": "Existem terapias de 8 a 15 sessões que ajudam muito: uma enfrenta aos poucos o que você evita, a outra trabalha os pensamentos sobre o trauma. Leve esta folha e a de respiração para casa."
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Decidir o fármaco, o sono e as comorbidades, e evitar benzodiazepínicos.",
+    "fala": "Posso receitar um antidepressivo que ajuda nos sintomas. Vamos evitar calmantes, que atrapalham o tratamento. Como está o seu sono? E os pesadelos?"
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Encaminhar, combinar papéis e marcar o retorno.",
+    "fala": "Vou indicar um terapeuta treinado em terapia focada no trauma. Com a sua autorização, vou conversar com ele. Nos vemos em duas semanas para ver como você está."
+   }
+  ],
+  "limites": [
+   "Não conduza exposição imaginária nem peça relato detalhado do trauma em consulta curta, sem treinamento e sem tempo para fechamento.",
+   "Evite perguntas detalhadas sobre o evento, que podem ativar sintomas sem preparo e sem contenção.",
+   "Em risco de suicídio, psicose, mania, intoxicação e violência em curso, priorize a segurança e o manejo específico.",
+   "Evite benzodiazepínicos no TEPT, e discuta a retirada gradual quando já em uso.",
+   "Combine com o psicoterapeuta o contato em crise, as mudanças de fármaco e quem avisa quem, e não incentive o paciente a evitar as tarefas de exposição."
+  ]
+ },
+ "medidas": [
+  {
+   "nome": "PCL-5 (Lista de verificação de TEPT para o DSM-5)",
+   "escala_id": "pcl5",
+   "uso": "Rastreia e acompanha a gravidade do TEPT. Aplique na avaliação inicial e a cada sessão ou a cada 2 a 4 semanas. Uma redução de 10 pontos ou mais costuma ser considerada mudança clinicamente relevante.",
+   "referencia": "Weathers FW, Litz BT, Keane TM, Palmieri PA, Marx BP, Schnurr PP. The PTSD Checklist for DSM-5 (PCL-5). Boston: National Center for PTSD; 2013."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Acompanha os sintomas depressivos, que coexistem com o TEPT. A depressão grave pode atrapalhar a adesão às tarefas e deve ser tratada junto.",
+   "referencia": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med 2001;16(9):606-613."
+  },
+  {
+   "nome": "GAD-7",
+   "escala_id": "gad7",
+   "uso": "Acompanha a ansiedade e a hiperativação ao longo do tratamento.",
+   "referencia": "Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. Arch Intern Med 2006;166(10):1092-1097."
+  },
+  {
+   "nome": "C-SSRS (Escala Columbia de gravidade de ideação suicida)",
+   "escala_id": "cssrs",
+   "uso": "Avalia ideação e comportamento suicida. Use na avaliação inicial e reavalie quando houver piora, desesperança ou aumento da culpa e da vergonha durante a exposição ou o relato.",
+   "referencia": "Posner K, Brown GK, Stanley B, et al. The Columbia-Suicide Severity Rating Scale: initial validity and internal consistency findings from three multisite studies with adolescents and adults. Am J Psychiatry 2011;168(12):1266-1277."
+  },
+  {
+   "nome": "WHODAS 2.0",
+   "escala_id": "whodas",
+   "uso": "Mede o funcionamento e a participação, e documenta a melhora na vida diária, além da redução de sintomas.",
+   "referencia": "Organização Mundial da Saúde. Measuring health and disability: manual for WHO Disability Assessment Schedule (WHODAS 2.0). Genebra: OMS; 2010."
+  },
+  {
+   "nome": "CAPS-5 (Escala de TEPT administrada pelo clínico)",
+   "escala_id": null,
+   "uso": "Entrevista estruturada, padrão-ouro para o diagnóstico e a gravidade do TEPT segundo o DSM-5. Útil em serviços especializados e em pesquisa, para a linha de base e para o desfecho.",
+   "referencia": "Weathers FW, Bovin MJ, Lee DJ, et al. The Clinician-Administered PTSD Scale for DSM-5 (CAPS-5): development and initial psychometric evaluation in military veterans. Psychol Assess 2018;30(3):383-395.",
+   "onde_obter": "Instrumento disponibilizado pelo National Center for PTSD, mediante solicitação. Confirme a versão em português e as condições de uso."
+  },
+  {
+   "nome": "PTCI (Inventário de cognições pós-traumáticas)",
+   "escala_id": null,
+   "uso": "Autorrelato de 33 itens que mede crenças negativas sobre si, o mundo e a autoculpa. Orienta a escolha dos pontos de travamento na CPT e permite acompanhar a mudança de crenças.",
+   "referencia": "Foa EB, Ehlers A, Clark DM, Tolin DF, Orsillo SM. The Posttraumatic Cognitions Inventory (PTCI): development and validation. Psychol Assess 1999;11(3):303-314.",
+   "onde_obter": "Instrumento publicado, com versões em vários idiomas. Confirme a versão em português e as condições de uso."
+  },
+  {
+   "nome": "LEC-5 (Lista de eventos de vida para o DSM-5)",
+   "escala_id": null,
+   "uso": "Lista de eventos potencialmente traumáticos, que ajuda a identificar o evento-índice e outros eventos, sem pedir detalhes. Aplique antes da PCL-5.",
+   "referencia": "Weathers FW, Blake DD, Schnurr PP, Kaloupek DG, Marx BP, Keane TM. The Life Events Checklist for DSM-5 (LEC-5). Boston: National Center for PTSD; 2013.",
+   "onde_obter": "Instrumento disponibilizado pelo National Center for PTSD, com adaptação transcultural para o português do Brasil (Lima e colaboradores, 2016). Confirme a versão e as condições de uso."
+  }
+ ],
+ "dificuldades": {
+  "resistencias": [
+   {
+    "situacao": "Medo intenso de lembrar o trauma e recusa da exposição",
+    "manejo": "Valide o medo e retome o racional: a evitação mantém o TEPT. Esclareça que não se começa pelo pior, que a escada é gradual e que o ritmo é combinado. Comece com itens de baixo desconforto, faça a respiração e use a gravação apenas depois de uma boa aliança. Explore as crenças por trás do medo (“vou enlouquecer”, “não vou aguentar”) e use a entrevista motivacional quando a ambivalência for grande. Ofereça a CPT sem relato escrito como alternativa."
+   },
+   {
+    "situacao": "Não faz as tarefas de casa (gravação, exposição ao vivo, folhas)",
+    "manejo": "Evite criticar. Investigue o que impediu, na sessão, passo a passo: tempo, medo, esquecimento, crença de que não vai funcionar. Reforce a importância das tarefas pelo racional, reduza o tamanho da tarefa, combine horário e lembrete e revise no começo da sessão seguinte. Sem tarefas, a PE e a CPT perdem muito do efeito."
+   },
+   {
+    "situacao": "Dissociação durante a exposição imaginária (olhar parado, voz monótona, perda do presente)",
+    "manejo": "Pare, reconecte com o presente (abrir os olhos, descrever a sala, sentir os pés no chão, contar o que vê e ouve), reduza a intensidade e use técnicas de ancoragem. Repita a exposição com olhos abertos e em partes menores, mantendo o foco. Se for frequente, volte à estabilização e avalie transtorno dissociativo e trauma complexo, com ritmo mais lento e terapeuta experiente."
+   },
+   {
+    "situacao": "O desconforto (SUD) não diminui na exposição",
+    "manejo": "Verifique se o paciente está envolvido de fato na lembrança (nem preso demais, nem distante) e se evita partes da memória. Aumente a duração, concentre-se nos pontos quentes, evite distrações e comportamentos de segurança, e reavalie ao longo de várias sessões, já que a habituação ocorre entre as sessões e não apenas dentro de cada uma. Revise o racional e investigue sentimentos de culpa e vergonha, que podem exigir trabalho cognitivo."
+   },
+   {
+    "situacao": "Predominam culpa, vergonha e raiva, e as crenças não mudam",
+    "manejo": "Dê mais espaço ao questionamento socrático e à CPT. Diferencie culpa (fiz algo errado) de vergonha (eu sou errado), responsabilidade de quem agiu de quem sofreu, e hindsight bias (saber depois). Evite discutir ou convencer. Pergunte, deixe o paciente concluir e trabalhe a raiva como reação à injustiça e a necessidade de proteção."
+   },
+   {
+    "situacao": "Não se sente à vontade para relatar o trauma em detalhes, em especial a violência sexual",
+    "manejo": "Ofereça a CPT em versão apenas cognitiva, sem o relato escrito, que teve resultados semelhantes (Resick 2008). Mantenha o ritmo e o consentimento a cada passo, deixe o paciente escolher o que e quando contar, e evite pressionar. Garanta a segurança do ambiente e a escolha do sexo do terapeuta, quando possível."
+   },
+   {
+    "situacao": "Piora transitória dos sintomas no começo (mais pesadelos, irritabilidade, choro)",
+    "manejo": "Antecipe e normalize no início: o aumento transitório é esperado e costuma passar em poucas semanas. Reavalie o risco de suicídio e o uso de álcool e drogas, reforce técnicas de calma e o contato entre as sessões e ajuste o ritmo sem abandonar o foco. Se a piora for intensa ou prolongada, reavalie a estabilização, a segurança atual e o diagnóstico."
+   },
+   {
+    "situacao": "Uso de álcool, drogas ou benzodiazepínicos para lidar com as lembranças",
+    "manejo": "Avalie o padrão de uso, ofereça intervenção breve e combine regras: não usar nas horas que antecedem a sessão e a exposição. Em dependência, use programa integrado (Mills 2012), com naltrexona ou outros fármacos quando indicado (Foa 2013). Discuta a retirada gradual de benzodiazepínicos, que atrapalham a aprendizagem da exposição."
+   },
+   {
+    "situacao": "Trauma em curso (violência doméstica, ameaça, local de risco)",
+    "manejo": "Priorize a proteção, a rede e o plano de segurança. Não inicie a exposição imaginária enquanto a ameaça persistir, já que as lembranças e os medos podem ser, em parte, realistas. Trabalhe estabilização, psicoeducação e articulação com serviços (CRAS, CREAS, Ligue 180, delegacia da mulher)."
+   },
+   {
+    "situacao": "Abandono precoce do tratamento",
+    "manejo": "O abandono ocorre em cerca de 1 em cada 5 pacientes (Imel 2013). Previna com um bom racional, aliança, contrato claro, lembretes, flexibilidade de horários e telessaúde, e discuta a dificuldade de comparecer como parte da evitação. Quando ocorrer, procure o paciente, acolha, e reoferça a retomada no ritmo que ele suportar."
+   }
+  ],
+  "erros": [
+   "Pular a psicoeducação e o racional, e começar a exposição ou o questionamento sem que o paciente entenda o porquê.",
+   "Deixar de reavaliar risco de suicídio, dissociação e uso de substâncias antes e durante o tratamento.",
+   "Encerrar a exposição imaginária cedo demais, ou conduzi-la com distrações, o que impede a habituação e reforça a evitação.",
+   "Usar a exposição in vivo com itens muito difíceis no começo, sem escada, sem plano e sem tarefas definidas.",
+   "Discutir ou convencer o paciente na CPT, em vez de perguntar, o que gera defesa e reforça as crenças.",
+   "Aceitar que as tarefas de casa não sejam feitas, ou não revisar as tarefas na sessão seguinte.",
+   "Reforçar comportamentos de segurança (evitar o local, usar sempre um acompanhante, usar benzodiazepínicos antes da exposição) e chamá-los de enfrentamento.",
+   "Aplicar a PE ou a CPT sem treinamento e sem supervisão, ou sem adaptar em psicose, dissociação grave e trauma complexo."
+  ]
+ },
+ "farmaco": {
+  "interacao": "No TEPT, a PE, a CPT e outras terapias focadas no trauma são tratamentos de primeira linha. Os fármacos (sertralina, paroxetina e venlafaxina) são alternativa, quando a psicoterapia não está disponível ou o paciente a recusa, ou complemento, quando há comorbidade (WHO 2013; NICE 2018; VA/DoD 2023). Em um ensaio com veteranos, a adição de sertralina à PE não trouxe vantagem clara em relação à PE isolada (Rauch 2019). Pontos práticos: (1) em TEPT, ofereça a psicoterapia focada no trauma como primeira escolha, e use o fármaco quando ela não está disponível, o paciente prefere ou há depressão, ansiedade ou insônia importantes; (2) evite benzodiazepínicos, que não são recomendados no TEPT e podem prejudicar a aprendizagem da exposição e o processamento emocional (VA/DoD 2023; Rothbaum 2014); (3) trate o sono e os pesadelos com higiene do sono, a própria psicoterapia e, quando indicado, prazosina, com evidência mista (Raskind 2018); (4) em dependência de álcool e TEPT, combine PE e naltrexona, com atenção ao consumo (Foa 2013); (5) em psicose, mantenha o antipsicótico e use a PE só com estabilidade clínica e treinamento (de Bont 2016); (6) combine com o psicoterapeuta as mudanças de fármaco durante o tratamento e discuta a retirada gradual depois de remissão sustentada.",
+  "combinacoes": [
+   {
+    "condicao": "TEPT",
+    "tipo": "sinergia",
+    "titulo": "PE ou CPT e ISRS no TEPT",
+    "texto": "Na maioria dos pacientes, a psicoterapia focada no trauma é a primeira escolha, e o ISRS (sertralina, paroxetina) ou a venlafaxina são opção quando ela não está disponível, o paciente prefere o fármaco ou há depressão e ansiedade importantes (NICE 2018; VA/DoD 2023). Em veteranos, a adição de sertralina à PE não trouxe vantagem clara em relação à PE isolada, e os grupos tiveram melhora clinicamente relevante (Rauch 2019). Quando os sintomas forem muito intensos ou houver comorbidades, a combinação é razoável, com reavaliação a cada 4 a 6 semanas e retirada do fármaco depois de remissão sustentada.",
+    "farmacos": [
+     "sertralina",
+     "paroxetina",
+     "venlafaxina"
+    ],
+    "classes": [
+     "antidepressivos"
+    ]
+   },
+   {
+    "condicao": "TEPT",
+    "tipo": "cuidado",
+    "titulo": "Benzodiazepínicos no TEPT e durante a exposição",
+    "texto": "Os benzodiazepínicos não são recomendados no TEPT, não previnem a instalação do quadro e podem prejudicar a aprendizagem emocional que sustenta a exposição. Em um ensaio de exposição com realidade virtual, o alprazolam se associou a resultados piores do que o placebo (Rothbaum 2014), e as diretrizes recomendam evitar esses fármacos (WHO 2013; VA/DoD 2023). Se o paciente já usa benzodiazepínicos, discuta a retirada gradual e supervisionada antes ou durante a PE e a CPT, explique o motivo e ofereça alternativas (psicoterapia, ISRS, técnicas de regulação). Evite doses antes das sessões e das exposições.",
+    "farmacos": [
+     "alprazolam",
+     "clonazepam",
+     "lorazepam",
+     "diazepam"
+    ],
+    "classes": [
+     "ansioliticos"
+    ]
+   },
+   {
+    "condicao": "TEPT",
+    "tipo": "potencializacao",
+    "titulo": "Pesadelos do TEPT: prazosina e a própria psicoterapia",
+    "texto": "A prazosina é usada para pesadelos relacionados ao TEPT, com resultados mistos: ensaios iniciais foram positivos, e um ensaio maior em veteranos não mostrou superioridade sobre o placebo (Raskind 2018). A diretriz VA/DoD sugere considerá-la para pesadelos (VA/DoD 2023). Se usar, comece com dose baixa à noite, monitore a pressão arterial e a tontura e reavalie o benefício. A PE e a CPT também reduzem os pesadelos, e a gravação ouvida em casa deve ser feita de dia, e não antes de dormir.",
+    "farmacos": [
+     "prazosina"
+    ],
+    "classes": [
+     "outros"
+    ]
+   },
+   {
+    "condicao": "Alcoolismo",
+    "tipo": "sinergia",
+    "titulo": "PE e naltrexona no TEPT com dependência de álcool",
+    "texto": "Em adultos com TEPT e dependência de álcool, os grupos melhoraram os sintomas de TEPT e o consumo, a naltrexona reduziu o consumo, e a adição da PE não reduziu mais o consumo, mostrando que a exposição é viável nessa população (Foa 2013). Na prática, use a naltrexona para a dependência (se não houver uso de opioides nem hepatopatia grave) e a PE para o TEPT, com articulação entre os serviços, estabilização do consumo e orientação para não usar álcool nas horas que antecedem a sessão e a exposição.",
+    "farmacos": [
+     "naltrexona"
+    ],
+    "classes": [
+     "dependencia"
+    ]
+   },
+   {
+    "condicao": "Esquizofrenia",
+    "tipo": "cuidado",
+    "titulo": "PE em pessoas com psicose: manter o antipsicótico",
+    "texto": "Em pessoas com psicose e TEPT comórbido, a PE foi usada sem piora dos sintomas psicóticos em um ensaio (de Bont 2016). O tratamento exige estabilidade clínica, aliança, treinamento específico e coordenação com a equipe. Mantenha o antipsicótico, acompanhe sintomas positivos, sono e risco, e interrompa a exposição imaginária se houver descompensação.",
+    "farmacos": [],
+    "classes": [
+     "antipsicoticos"
+    ]
+   }
+  ]
+ },
+ "formacao": {
+  "caminho": "A formação em PE e em CPT é feita em oficinas de treinamento de 2 a 4 dias, com manual de tratamento, treino de habilidades em sessões simuladas e consultoria de casos depois. Os manuais de referência (Foa 2019; Resick 2017) detalham cada sessão, as folhas e os roteiros. A PE e a CPT exigem prática supervisionada, com gravação e análise de sessões, para dominar a condução da exposição imaginária, o processamento e o questionamento socrático. O treinamento é destinado a psicólogos e psiquiatras e a outros profissionais de saúde mental habilitados. Há oficinas em português, oferecidas por grupos de TCC e de trauma, e cursos introdutórios em plataformas de ensino a distância.",
+  "supervisao": "A supervisão trabalha a escolha do tratamento, a condução do racional, a construção da escada, a exposição imaginária (duração, SUD, pontos quentes), o processamento, o questionamento socrático, as folhas de tarefas, o manejo de dissociação, risco e abandono e a fidelidade ao protocolo. Terapeutas sem supervisão tendem a encurtar a exposição ou a evitar o trauma junto com o paciente, o que reduz a eficácia.",
+  "regulamentacao": "No Brasil, a psicoterapia não tem lei específica de regulamentação, e a PE e a CPT são praticadas por profissionais com registro em seus conselhos (CFP e CFM). Confirme o registro profissional e pergunte se o terapeuta fez treinamento específico, se tem supervisão e como lida com risco, dissociação e tratamento farmacológico.",
+  "onde_encontrar": "Clínicas particulares, serviços de psicologia de hospitais e universidades, projetos de extensão e de pesquisa em trauma e violência, e grupos de terapia cognitivo-comportamental que mantêm listas de terapeutas treinados. Ao encaminhar, pergunte se o terapeuta faz PE, CPT ou outra terapia focada no trauma, se atende o público do paciente (adulto, adolescente, trauma complexo), e quais são os custos e a disponibilidade de horários, incluindo telessaúde.",
+  "sus": "A PE e a CPT são raras no SUS e aparecem em serviços universitários, projetos de extensão e alguns serviços especializados em trauma e violência. Na rede pública, o psiquiatra e a equipe podem usar a psicoeducação sobre o trauma, a respiração, a avaliação do risco, o fármaco e o encaminhamento para terapias focadas no trauma disponíveis (TCC, PE, CPT, EMDR). Em situações de violência, articule CRAS, CREAS, Ligue 180 e os serviços de atenção à violência sexual."
+ },
+ "materiais": [
+  {
+   "id": "entendendo-pe-cpt",
+   "titulo": "Entendendo a terapia focada no trauma",
+   "subtitulo": "Exposição prolongada (PE) e terapia de processamento cognitivo (CPT)",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da exposição prolongada (Foa 2019) e da terapia de processamento cognitivo (Resick 2017). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na primeira ou na segunda sessão, para ler em casa e conversar na sessão seguinte.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma e anote as dúvidas. Você não precisa contar o que aconteceu em detalhes agora, e vai escolher o ritmo junto com o terapeuta."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que o trauma continua incomodando",
+     "texto": "Depois de um evento muito assustador, o corpo e a mente ficam **em alerta**. Para se proteger, a pessoa **foge** de lembranças, lugares, conversas e emoções, e passa a pensar coisas como “a culpa foi minha” ou “não estou seguro em lugar nenhum”.\n\nFugir alivia na hora, mas **mantém o medo e esses pensamentos** no mesmo lugar. As duas terapias abaixo ajudam a **sair desse ciclo**, e são muito bem estudadas."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Duas formas de tratar",
+     "colunas": [
+      "Terapia",
+      "Como funciona",
+      "Em casa"
+     ],
+     "pesos": [
+      1.5,
+      3.4,
+      2
+     ],
+     "linhas": [
+      [
+       "Exposição prolongada (PE)",
+       "Enfrentar aos poucos o que você evita: situações seguras e, com apoio, a lembrança do que aconteceu. Assim o medo diminui.",
+       "Praticar as situações e ouvir a gravação da sessão."
+      ],
+      [
+       "Processamento cognitivo (CPT)",
+       "Examinar, com perguntas, os pensamentos que prendem ao trauma (culpa, medo, desconfiança) e encontrar outros mais equilibrados.",
+       "Folhas para escrever e examinar pensamentos."
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que esperar",
+     "estilo": "marcador",
+     "itens": [
+      "São cerca de 8 a 15 sessões, uma por semana, com tarefas para fazer em casa.",
+      "Nas primeiras semanas, o desconforto pode aumentar um pouco. Isso é esperado e costuma passar.",
+      "Você pode parar e conversar quando quiser, e o terapeuta vai ajustar o ritmo.",
+      "Quem faz as tarefas e vai até o fim costuma melhorar bastante."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para conversarmos",
+     "itens": [
+      {
+       "rotulo": "O que me preocupa ou me deixa com dúvida",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que eu mais quero que mude na minha vida",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "respiracao-calma",
+   "titulo": "Respiração e calma",
+   "subtitulo": "Um jeito de baixar a tensão do corpo",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da exposição prolongada (Foa 2019) e da terapia de processamento cognitivo (Resick 2017). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na primeira ou na segunda sessão, para treinar na sessão e em casa.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Treine todos os dias, em um momento tranquilo. Anote como estava a tensão antes e depois, de 0 (nenhuma) a 10 (a maior possível)."
+   ],
+   "blocos": [
+    {
+     "tipo": "passos",
+     "titulo": "Como fazer",
+     "itens": [
+      "Sente-se com as costas apoiadas e os pés no chão. Se for confortável, feche os olhos.",
+      "**Puxe o ar pelo nariz**, devagar, contando até 4, e deixe a barriga encher.",
+      "**Solte pela boca**, bem devagar, contando até 6, como quem sopra uma vela sem apagá-la.",
+      "Repita por 3 a 5 minutos, e diga para si, ao soltar o ar, uma palavra calma (por exemplo: “calma” ou “aqui”)."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu treino da semana",
+     "colunas": [
+      "Dia",
+      "Quando pratiquei",
+      "Tensão antes (0 a 10)",
+      "Tensão depois (0 a 10)"
+     ],
+     "pesos": [
+      1.5,
+      2.2,
+      1.6,
+      1.6
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "baixa"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Importante",
+     "texto": "A respiração serve para **baixar a tensão** quando você precisar. Ela **não é para fugir** dos exercícios da terapia: nas exposições, o objetivo é **ficar** e perceber que o desconforto diminui sozinho.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "escada-situacoes",
+   "titulo": "Escada de situações",
+   "subtitulo": "Do mais fácil ao mais difícil de enfrentar",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da exposição prolongada (Foa 2019) e da terapia de processamento cognitivo (Resick 2017). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na segunda ou na terceira sessão, para preencher com o terapeuta.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o terapeuta. Liste situações, lugares e atividades que você evita porque lembram o trauma, mas que são seguras. Dê uma nota de 0 a 100 para o desconforto de cada uma."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Como montar",
+     "texto": "Escreva uma situação em cada degrau, **da mais difícil (em cima) à mais fácil (embaixo)**. Ao lado, a nota de **desconforto de 0 a 100**. Exemplo: “dirigir à noite: 70”; “passar na rua do assalto: 50”. O primeiro passo costuma ser um degrau com **nota de 40 a 60**."
+    },
+    {
+     "tipo": "etapas",
+     "n": 8,
+     "medida": "Desconforto (0 a 100)",
+     "rotulo": "Situação, da mais difícil (em cima) à mais fácil (embaixo)",
+     "itens": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Meu primeiro passo",
+     "itens": [
+      {
+       "rotulo": "Qual degrau vou enfrentar primeiro, onde e quando",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "registro-exposicao-vivo",
+   "titulo": "Registro de exposição ao vivo",
+   "subtitulo": "Enfrentar uma situação da escada e anotar o que aprendi",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da exposição prolongada (Foa 2019) e da terapia de processamento cognitivo (Resick 2017). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Depois de montar a escada, para preencher a cada exercício e levar à sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha um degrau da escada e fique na situação até o desconforto baixar, em geral por 30 a 45 minutos. Anote o desconforto de 0 a 100 antes, no pico e no fim."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Data e hora",
+      "Situação (degrau da escada)",
+      "Tempo que fiquei",
+      "Antes (0 a 100)",
+      "Pico (0 a 100)",
+      "Fim (0 a 100)",
+      "O que aprendi"
+     ],
+     "pesos": [
+      1.4,
+      2.4,
+      1.1,
+      0.9,
+      0.9,
+      0.9,
+      2.4
+     ],
+     "linhas": [
+      [
+       "Exemplo: 12/03, 18h",
+       "Caminhar na rua do mercado",
+       "40 min",
+       "60",
+       "75",
+       "30",
+       "Passou e nada ruim aconteceu"
+      ]
+     ],
+     "linhas_vazias": 7,
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para a próxima sessão",
+     "itens": [
+      {
+       "rotulo": "O que foi mais difícil",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que eu quero tentar na próxima vez",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Regras do exercício",
+     "texto": "**Fique** na situação até o desconforto baixar, sem fugir, sem usar álcool ou remédio antes e sem pedir ajuda para não sentir. Quanto mais repetir, **mais o medo diminui**. Se estiver em risco de verdade, **saia e se proteja**.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "registro-gravacao",
+   "titulo": "Registro de escuta da gravação",
+   "subtitulo": "Ouvir a gravação da sessão todos os dias",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da exposição prolongada (Foa 2019) e da terapia de processamento cognitivo (Resick 2017). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Depois da primeira exposição à memória, para preencher a cada escuta e levar à sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Ouça a gravação uma vez por dia, de dia, em um lugar tranquilo e privado, e não antes de dormir. Anote o desconforto de 0 a 100 no começo, no pico e no fim."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Dia",
+      "Ouvi? (sim ou não)",
+      "Início (0 a 100)",
+      "Pico (0 a 100)",
+      "Fim (0 a 100)",
+      "O que notei"
+     ],
+     "pesos": [
+      1.2,
+      1.2,
+      1,
+      1,
+      1,
+      3.2
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para a próxima sessão",
+     "itens": [
+      {
+       "rotulo": "Partes que mais me incomodaram",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que mudou na forma de ouvir ao longo da semana",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Se ficar muito difícil",
+     "texto": "Respire devagar, sinta os pés no chão e **continue ouvindo**, se puder. Se você tiver **pensamentos de se machucar ou de morrer**, ou ficar **muito mal por horas**, pare e ligue para o seu terapeuta, para o **CVV, 188**, para o **SAMU, 192**, ou procure o **CAPS** ou a **UPA**.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "declaracao-impacto",
+   "titulo": "O que o trauma mudou em mim",
+   "subtitulo": "Escrever com as minhas palavras",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da exposição prolongada (Foa 2019) e da terapia de processamento cognitivo (Resick 2017). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na primeira ou na segunda sessão da CPT, para escrever em casa e levar à sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva à mão, com as suas palavras. Não precisa ser bonito nem certo, e não precisa contar o que aconteceu em detalhes. Pense em como o evento mudou o que você pensa."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O que penso sobre o evento",
+     "itens": [
+      {
+       "rotulo": "Por que acho que isso aconteceu",
+       "linhas": 3
+      },
+      {
+       "rotulo": "O que o evento significa para mim e o que mudou na forma como eu me vejo",
+       "linhas": 3
+      },
+      {
+       "rotulo": "O que mudou na forma como vejo os outros (confiança, intimidade, segurança)",
+       "linhas": 3
+      },
+      {
+       "rotulo": "O que mudou na forma como vejo o mundo e o meu controle sobre as coisas",
+       "linhas": 3
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Lembre-se",
+     "texto": "Não há resposta certa. Escreva o que **realmente pensa hoje**, mesmo que pareça exagerado. Vamos ler juntos na sessão e **voltar a esta folha no fim do tratamento** para ver o que mudou.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "folha-abc",
+   "titulo": "Folha ABC",
+   "subtitulo": "Ligar o que aconteceu, o que pensei e o que senti",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da exposição prolongada (Foa 2019) e da terapia de processamento cognitivo (Resick 2017). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na terceira ou na quarta sessão da CPT, para preencher em casa e levar à sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha situações de qualquer assunto, ligadas ou não ao trauma. Preencha as três primeiras colunas na hora e a última depois, com calma."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Como preencher",
+     "texto": "**A:** o que aconteceu (situação). **B:** o que pensei na hora. **C:** o que senti (de 0 a 100) e o que fiz. **Outro jeito de pensar:** uma forma mais equilibrada de ver a mesma situação. O que sentimos vem **menos do fato e mais do que pensamos sobre ele**."
+    },
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "A: O que aconteceu",
+      "B: O que pensei",
+      "C: O que senti (0 a 100) e fiz",
+      "Outro jeito de pensar"
+     ],
+     "pesos": [
+      2,
+      2.2,
+      2.2,
+      2.2
+     ],
+     "linhas": [
+      [
+       "Exemplo: ouvi um estrondo na rua",
+       "Vai acontecer de novo",
+       "Medo 80. Fechei a janela e fiquei em casa",
+       "Pode ser um carro. Estou em segurança agora"
+      ]
+     ],
+     "linhas_vazias": 5,
+     "altura": "alta"
+    }
+   ]
+  },
+  {
+   "id": "pontos-travamento",
+   "titulo": "Meus pontos de travamento",
+   "subtitulo": "Pensamentos que me prendem ao trauma",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da exposição prolongada (Foa 2019) e da terapia de processamento cognitivo (Resick 2017). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na quinta sessão da CPT, para preencher com o terapeuta e em casa.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva um pensamento que o prende (por exemplo: “a culpa foi minha”) e examine-o com as perguntas abaixo. Dê uma nota de 0 a 100 para o quanto acredita nele, antes e depois."
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "Perguntas para examinar um pensamento",
+     "estilo": "marcador",
+     "itens": [
+      "Que provas tenho a favor deste pensamento? E contra?",
+      "Estou julgando pelo que sei hoje, e não pelo que sabia naquela hora?",
+      "Quem tinha a responsabilidade pelo que aconteceu?",
+      "Estou olhando só um lado, ou a situação toda?",
+      "O que eu diria a uma pessoa querida que pensasse assim?",
+      "Esse pensamento me ajuda, ou me mantém preso?"
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Pensamento que me prende",
+      "Quanto acredito (0 a 100)",
+      "Outro jeito de pensar",
+      "Quanto acredito agora (0 a 100)"
+     ],
+     "pesos": [
+      3,
+      1.2,
+      3,
+      1.2
+     ],
+     "linhas": [
+      [
+       "Exemplo: eu devia ter evitado",
+       "90",
+       "Eu não podia saber. Quem decidiu agredir foi o agressor",
+       "30"
+      ]
+     ],
+     "linhas_vazias": 4,
+     "altura": "alta"
+    }
+   ]
+  },
+  {
+   "id": "padroes-pensamento",
+   "titulo": "Padrões de pensamento que me prendem",
+   "subtitulo": "Reconhecer e trocar por pensamentos mais equilibrados",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da exposição prolongada (Foa 2019) e da terapia de processamento cognitivo (Resick 2017). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Na sexta ou na sétima sessão da CPT, para ler e preencher em casa.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia os padrões e marque, na tabela de baixo, os que mais aparecem nos seus pensamentos. Depois, escreva um jeito mais equilibrado de pensar."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "titulo": "Padrões comuns",
+     "colunas": [
+      "Padrão",
+      "O que é",
+      "Exemplo"
+     ],
+     "pesos": [
+      1.7,
+      2.6,
+      2.7
+     ],
+     "linhas": [
+      [
+       "Conclusão precipitada",
+       "Decidir como foi sem ter provas",
+       "Se eu tivesse reagido, nada teria acontecido"
+      ],
+      [
+       "Exagerar ou minimizar",
+       "Aumentar o que é ruim ou diminuir o que é bom",
+       "Estraguei tudo, não fiz nada certo"
+      ],
+      [
+       "Generalizar demais",
+       "Uma situação vira regra para todas",
+       "Todo mundo vai me machucar"
+      ],
+      [
+       "Tudo ou nada",
+       "Só existe o totalmente certo ou errado",
+       "Ou eu sou forte, ou sou fraco"
+      ],
+      [
+       "Ler a mente",
+       "Achar que sabe o que os outros pensam",
+       "Ele deve achar que a culpa foi minha"
+      ],
+      [
+       "Raciocínio emocional",
+       "Se sinto, deve ser verdade",
+       "Sinto culpa, então fui culpado"
+      ]
+     ],
+     "altura": "baixa"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meus exemplos",
+     "colunas": [
+      "Pensamento",
+      "Padrão",
+      "Outro jeito de pensar"
+     ],
+     "pesos": [
+      3,
+      1.6,
+      3
+     ],
+     "linhas": [],
+     "linhas_vazias": 4,
+     "altura": "normal"
+    }
+   ]
+  },
+  {
+   "id": "cinco-temas",
+   "titulo": "Os cinco temas",
+   "subtitulo": "Segurança, confiança, poder e controle, estima e intimidade",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da exposição prolongada (Foa 2019) e da terapia de processamento cognitivo (Resick 2017). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Da oitava à décima segunda sessão da CPT, para preencher em casa e levar à sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Para cada tema, escreva como você pensava antes do trauma, como pensa hoje e um jeito mais equilibrado de pensar. Pense em você e nos outros."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "O trauma costuma abalar cinco áreas: **segurança** (me proteger e proteger os outros), **confiança** (em mim e nos outros), **poder e controle** (o que eu consigo mudar), **estima** (o valor meu e dos outros) e **intimidade** (proximidade com os outros e comigo)."
+    },
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Tema",
+      "Como pensava antes",
+      "Como penso hoje",
+      "Jeito mais equilibrado"
+     ],
+     "pesos": [
+      1.5,
+      2.2,
+      2.2,
+      2.2
+     ],
+     "linhas": [
+      [
+       "Segurança",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Confiança",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Poder e controle",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Estima",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Intimidade",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "alta"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para pensar",
+     "itens": [
+      {
+       "rotulo": "Qual tema mais me afeta hoje, e o que posso fazer de diferente por causa disso",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "manter-ganhos",
+   "titulo": "Manter os ganhos",
+   "subtitulo": "Plano para depois do fim das sessões",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da exposição prolongada (Foa 2019) e da terapia de processamento cognitivo (Resick 2017). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Nas últimas sessões, para preencher com o terapeuta e guardar.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o terapeuta. Releia de tempos em tempos, e use quando passar por períodos de estresse ou quando os sintomas voltarem."
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "O que vou continuar fazendo",
+     "estilo": "caixa",
+     "itens": [
+      "Enfrentar situações da escada ao menos uma vez por semana.",
+      "Notar pensamentos que me prendem e examiná-los com perguntas.",
+      "Usar a respiração e outras formas de me acalmar, sem fugir das situações.",
+      "Manter o tratamento, as consultas e o uso correto dos remédios.",
+      "Evitar álcool e outras drogas para lidar com lembranças."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Meu plano",
+     "itens": [
+      {
+       "rotulo": "O que consegui nesta terapia",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que ainda evito e quero enfrentar",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Sinais de que estou voltando atrás",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que farei se os sintomas voltarem, e quem posso procurar",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Procure ajuda se",
+     "texto": "Os sintomas voltarem com força, você perder o interesse pela vida, usar mais álcool ou drogas ou tiver **pensamentos de se machucar ou de morrer**. Ligue para o seu terapeuta, para o **CVV, 188**, para o **SAMU, 192**, ou procure o **CAPS** ou a **UPA**.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "familia-trauma",
+   "titulo": "Como apoiar quem vive com as marcas de um trauma",
+   "subtitulo": "Orientações para familiares e pessoas próximas",
+   "modelo": "folha",
+   "publico": "familia",
+   "origem": "adaptacao",
+   "creditos": "Baseado em princípios da exposição prolongada (Foa 2019) e da terapia de processamento cognitivo (Resick 2017). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Para familiares, no início do tratamento, com a autorização do paciente.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma. Você não precisa resolver tudo. Estar presente, com paciência e respeito, já ajuda muito."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é bom saber",
+     "texto": "Depois de um evento muito assustador, o corpo e a mente podem ficar em **alerta o tempo todo**. A pessoa pode ter pesadelos, sustos, irritação, afastar-se de lugares e conversas, ou parecer distante. Isso **não é contra você**. É uma reação conhecida, e **tem tratamento**.\n\nNo tratamento, a pessoa vai **enfrentar aos poucos** o que evita e **examinar pensamentos** sobre o que aconteceu. Nas primeiras semanas, ela pode ficar mais sensível. É esperado, e costuma passar."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "O que ajuda e o que evitar",
+     "colunas": [
+      "Ajuda",
+      "Evite"
+     ],
+     "pesos": [
+      3,
+      3
+     ],
+     "linhas": [
+      [
+       "Escutar com calma, sem pressionar a contar detalhes.",
+       "Insistir para falar do que aconteceu ou dizer “já passou, esqueça”."
+      ],
+      [
+       "Incentivar as tarefas da terapia e comemorar cada passo.",
+       "Fazer as tarefas pela pessoa ou cobrar com críticas."
+      ],
+      [
+       "Respeitar o ritmo e ajudar a dar passos pequenos.",
+       "Forçar a pessoa a enfrentar o que a assusta, sem combinar."
+      ],
+      [
+       "Avisar antes de tocar, de mudar planos ou de surpresas.",
+       "Fazer surpresas, barulhos fortes ou tocar de repente."
+      ],
+      [
+       "Cuidar de você também: descanso, apoio, ajuda.",
+       "Se sobrecarregar e esconder o que está sentindo."
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Sinais de risco: procure ajuda na hora",
+     "texto": "Fala em morte, em se matar ou em ser um peso; despede-se; fica muito agitada ou sem dormir; usa mais álcool ou drogas; muda de comportamento de repente. **Não deixe a pessoa sozinha.** Ligue para o **CVV, 188**, o **SAMU, 192**, ou vá ao **CAPS** ou à **UPA**. Em violência atual, **Ligue 180** ou **190**.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "caps5-indicacao",
+   "titulo": "CAPS-5",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Clinician-Administered PTSD Scale for DSM-5 (CAPS-5)",
+   "referencia": "Weathers FW, Bovin MJ, Lee DJ, et al. The Clinician-Administered PTSD Scale for DSM-5 (CAPS-5): development and initial psychometric evaluation in military veterans. Psychol Assess 2018;30(3):383-395.",
+   "onde_obter": "Instrumento disponibilizado pelo National Center for PTSD, mediante solicitação. Confirme a versão em português e as condições de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Entrevista estruturada para diagnóstico e gravidade do TEPT em serviços especializados."
+  },
+  {
+   "id": "ptci-indicacao",
+   "titulo": "PTCI",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Posttraumatic Cognitions Inventory (PTCI)",
+   "referencia": "Foa EB, Ehlers A, Clark DM, Tolin DF, Orsillo SM. The Posttraumatic Cognitions Inventory (PTCI): development and validation. Psychol Assess 1999;11(3):303-314.",
+   "onde_obter": "Instrumento publicado, com versões em vários idiomas. Confirme a versão em português e as condições de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Mede crenças negativas sobre si, o mundo e a autoculpa, e orienta o trabalho com pontos de travamento na CPT."
+  },
+  {
+   "id": "lec5-indicacao",
+   "titulo": "LEC-5",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Life Events Checklist for DSM-5 (LEC-5)",
+   "referencia": "Weathers FW, Blake DD, Schnurr PP, Kaloupek DG, Marx BP, Keane TM. The Life Events Checklist for DSM-5 (LEC-5). Boston: National Center for PTSD; 2013.",
+   "onde_obter": "Instrumento disponibilizado pelo National Center for PTSD, com adaptação transcultural para o português do Brasil (Lima e colaboradores, 2016). Confirme a versão e as condições de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Identifica eventos potencialmente traumáticos e o evento-índice, sem exigir detalhes."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "foa1986",
+   "ref": "Foa EB, Kozak MJ. Emotional processing of fear: exposure to corrective information. Psychol Bull 1986;99(1):20-35.",
+   "tipo": "artigo",
+   "ano": 1986
+  },
+  {
+   "id": "foa2019",
+   "ref": "Foa EB, Hembree EA, Rothbaum BO, Rauch SAM. Prolonged exposure therapy for PTSD: emotional processing of traumatic experiences, therapist guide. 2ª ed. Nova York: Oxford University Press; 2019.",
+   "tipo": "manual",
+   "ano": 2019
+  },
+  {
+   "id": "resick1992",
+   "ref": "Resick PA, Schnicke MK. Cognitive processing therapy for sexual assault victims. J Consult Clin Psychol 1992;60(5):748-756.",
+   "tipo": "artigo",
+   "ano": 1992
+  },
+  {
+   "id": "resick2017",
+   "ref": "Resick PA, Monson CM, Chard KM. Cognitive processing therapy for PTSD: a comprehensive manual. Nova York: Guilford Press; 2017.",
+   "tipo": "manual",
+   "ano": 2017
+  },
+  {
+   "id": "powers2010",
+   "ref": "Powers MB, Halpern JM, Ferenschak MP, Gillihan SJ, Foa EB. A meta-analytic review of prolonged exposure for posttraumatic stress disorder. Clin Psychol Rev 2010;30(6):635-641.",
+   "tipo": "metanalise",
+   "ano": 2010
+  },
+  {
+   "id": "watts2013",
+   "ref": "Watts BV, Schnurr PP, Mayo L, Young-Xu Y, Weeks WB, Friedman MJ. Meta-analysis of the efficacy of treatments for posttraumatic stress disorder. J Clin Psychiatry 2013;74(6):e541-e550.",
+   "tipo": "metanalise",
+   "ano": 2013
+  },
+  {
+   "id": "bisson2013",
+   "ref": "Bisson JI, Roberts NP, Andrew M, Cooper R, Lewis C. Psychological therapies for chronic post-traumatic stress disorder (PTSD) in adults. Cochrane Database Syst Rev 2013;(12):CD003388.",
+   "tipo": "revisao",
+   "ano": 2013
+  },
+  {
+   "id": "resick2002",
+   "ref": "Resick PA, Nishith P, Weaver TL, Astin MC, Feuer CA. A comparison of cognitive-processing therapy with prolonged exposure and a waiting condition for the treatment of chronic posttraumatic stress disorder in female rape victims. J Consult Clin Psychol 2002;70(4):867-879.",
+   "tipo": "ensaio",
+   "ano": 2002
+  },
+  {
+   "id": "resick2008",
+   "ref": "Resick PA, Galovski TE, Uhlmansiek MO, Scher CD, Clum GA, Young-Xu Y. A randomized clinical trial to dismantle components of cognitive processing therapy for posttraumatic stress disorder in female victims of interpersonal violence. J Consult Clin Psychol 2008;76(2):243-258.",
+   "tipo": "ensaio",
+   "ano": 2008
+  },
+  {
+   "id": "foa2005",
+   "ref": "Foa EB, Hembree EA, Cahill SP, et al. Randomized trial of prolonged exposure for posttraumatic stress disorder with and without cognitive restructuring: outcome at academic and community clinics. J Consult Clin Psychol 2005;73(5):953-964.",
+   "tipo": "ensaio",
+   "ano": 2005
+  },
+  {
+   "id": "schnurr2007",
+   "ref": "Schnurr PP, Friedman MJ, Engel CC, et al. Cognitive behavioral therapy for posttraumatic stress disorder in women: a randomized controlled trial. JAMA 2007;297(8):820-830.",
+   "tipo": "ensaio",
+   "ano": 2007
+  },
+  {
+   "id": "schnurr2022",
+   "ref": "Schnurr PP, Chard KM, Ruzek JI, et al. Comparison of prolonged exposure vs cognitive processing therapy for treatment of posttraumatic stress disorder among US veterans: a randomized clinical trial. JAMA Netw Open 2022;5(1):e2136921.",
+   "tipo": "ensaio",
+   "ano": 2022
+  },
+  {
+   "id": "imel2013",
+   "ref": "Imel ZE, Laska K, Jakupcak M, Simpson TL. Meta-analysis of dropout in treatments for posttraumatic stress disorder. J Consult Clin Psychol 2013;81(3):394-404.",
+   "tipo": "metanalise",
+   "ano": 2013
+  },
+  {
+   "id": "mills2012",
+   "ref": "Mills KL, Teesson M, Back SE, et al. Integrated exposure-based therapy for co-occurring posttraumatic stress disorder and substance dependence: the COPE randomized controlled trial. JAMA 2012;308(7):690-699.",
+   "tipo": "ensaio",
+   "ano": 2012
+  },
+  {
+   "id": "foa2013",
+   "ref": "Foa EB, Yusko DA, McLean CP, et al. Concurrent naltrexone and prolonged exposure therapy for patients with comorbid alcohol dependence and PTSD: a randomized clinical trial. JAMA 2013;310(5):488-495.",
+   "tipo": "ensaio",
+   "ano": 2013
+  },
+  {
+   "id": "debont2016",
+   "ref": "de Bont PAJM, van den Berg DPG, van der Vleugel BM, et al. Prolonged exposure and EMDR for PTSD v. a no-treatment control in patients with psychosis: a randomized clinical trial. Psychol Med 2016;46(11):2411-2421.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "rauch2019",
+   "ref": "Rauch SAM, Kim HM, Powell C, et al. Efficacy of prolonged exposure therapy, sertraline hydrochloride, and their combination among combat veterans with posttraumatic stress disorder: a randomized clinical trial. JAMA Psychiatry 2019;76(2):117-126.",
+   "tipo": "ensaio",
+   "ano": 2019
+  },
+  {
+   "id": "rothbaum2014",
+   "ref": "Rothbaum BO, Price M, Jovanovic T, et al. A randomized, double-blind evaluation of D-cycloserine or alprazolam combined with virtual reality exposure therapy for posttraumatic stress disorder in Iraq and Afghanistan War veterans. Am J Psychiatry 2014;171(6):640-648.",
+   "tipo": "ensaio",
+   "ano": 2014
+  },
+  {
+   "id": "raskind2018",
+   "ref": "Raskind MA, Peskind ER, Chow B, et al. Trial of prazosin for post-traumatic stress disorder in military veterans. N Engl J Med 2018;378(6):507-517.",
+   "tipo": "ensaio",
+   "ano": 2018
+  },
+  {
+   "id": "who2013",
+   "ref": "Organização Mundial da Saúde. Guidelines for the management of conditions specifically related to stress. Genebra: OMS; 2013.",
+   "tipo": "diretriz",
+   "ano": 2013
+  },
+  {
+   "id": "nice2018",
+   "ref": "National Institute for Health and Care Excellence. Post-traumatic stress disorder. NICE guideline NG116. Londres: NICE; 2018.",
+   "tipo": "diretriz",
+   "ano": 2018
+  },
+  {
+   "id": "forbes2020",
+   "ref": "Forbes D, Bisson JI, Monson CM, Berliner L, editors. Effective treatments for PTSD: practice guidelines from the International Society for Traumatic Stress Studies. 3ª ed. Nova York: Guilford Press; 2020.",
+   "tipo": "diretriz",
+   "ano": 2020
+  },
+  {
+   "id": "vadod2023",
+   "ref": "Department of Veterans Affairs, Department of Defense. VA/DoD clinical practice guideline for the management of posttraumatic stress disorder and acute stress disorder. Washington: VA/DoD; 2023.",
+   "tipo": "diretriz",
+   "ano": 2023
+  },
+  {
+   "id": "weathers2013",
+   "ref": "Weathers FW, Litz BT, Keane TM, Palmieri PA, Marx BP, Schnurr PP. The PTSD Checklist for DSM-5 (PCL-5). Boston: National Center for PTSD; 2013.",
+   "tipo": "artigo",
+   "ano": 2013
+  },
+  {
+   "id": "weathers2013lec",
+   "ref": "Weathers FW, Blake DD, Schnurr PP, Kaloupek DG, Marx BP, Keane TM. The Life Events Checklist for DSM-5 (LEC-5). Boston: National Center for PTSD; 2013.",
+   "tipo": "artigo",
+   "ano": 2013
+  },
+  {
+   "id": "lima2016",
+   "ref": "Lima EP, Vasconcelos AG, Berger W, et al. Cross-cultural adaptation of the Posttraumatic Stress Disorder Checklist 5 (PCL-5) and Life Events Checklist 5 (LEC-5) for the Brazilian context. Trends Psychiatry Psychother 2016;38(4):207-215.",
+   "tipo": "artigo",
+   "ano": 2016
+  },
+  {
+   "id": "weathers2018",
+   "ref": "Weathers FW, Bovin MJ, Lee DJ, et al. The Clinician-Administered PTSD Scale for DSM-5 (CAPS-5): development and initial psychometric evaluation in military veterans. Psychol Assess 2018;30(3):383-395.",
+   "tipo": "artigo",
+   "ano": 2018
+  },
+  {
+   "id": "foa1999",
+   "ref": "Foa EB, Ehlers A, Clark DM, Tolin DF, Orsillo SM. The Posttraumatic Cognitions Inventory (PTCI): development and validation. Psychol Assess 1999;11(3):303-314.",
+   "tipo": "artigo",
+   "ano": 1999
+  },
+  {
+   "id": "kroenke2001",
+   "ref": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med 2001;16(9):606-613.",
+   "tipo": "artigo",
+   "ano": 2001
+  },
+  {
+   "id": "spitzer2006",
+   "ref": "Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. Arch Intern Med 2006;166(10):1092-1097.",
+   "tipo": "artigo",
+   "ano": 2006
+  },
+  {
+   "id": "posner2011",
+   "ref": "Posner K, Brown GK, Stanley B, et al. The Columbia-Suicide Severity Rating Scale: initial validity and internal consistency findings from three multisite studies with adolescents and adults. Am J Psychiatry 2011;168(12):1266-1277.",
+   "tipo": "artigo",
+   "ano": 2011
+  }
+ ]
+}

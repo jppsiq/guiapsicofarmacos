@@ -14,14 +14,39 @@
      "texto": "No transtorno de compulsão alimentar, a pessoa tem **episódios** em que come uma quantidade muito grande de comida em pouco tempo, com a sensação de **perder o controle**: não consegue parar nem escolher o que ou quanto come.\n\nDepois vêm vergonha, culpa e tristeza. Diferente da bulimia, a pessoa não vomita nem usa laxantes de forma regular. É um problema de saúde comum e tratável, e **não é falta de força de vontade**."
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Como costuma ser um episódio",
      "itens": [
-      "Comer muito mais rápido que o normal.",
-      "Comer até ficar desconfortavelmente cheio.",
-      "Comer sem sentir fome no corpo.",
-      "Comer escondido, por vergonha da quantidade.",
-      "Sentir culpa, nojo de si ou tristeza depois."
+      {
+       "icone": "relogio",
+       "t": "Rápido",
+       "d": "Comer muito mais rápido que o normal."
+      },
+      {
+       "icone": "prato",
+       "t": "Muito",
+       "d": "Comer até ficar desconfortavelmente cheio."
+      },
+      {
+       "icone": "comida",
+       "t": "Sem fome",
+       "d": "Comer sem sentir fome no corpo."
+      },
+      {
+       "icone": "casa",
+       "t": "Escondido",
+       "d": "Comer sozinho, por vergonha da quantidade."
+      },
+      {
+       "icone": "triste",
+       "t": "Depois",
+       "d": "Culpa, nojo de si ou tristeza."
+      },
+      {
+       "icone": "mao",
+       "t": "Sem controle",
+       "d": "Sensação de não conseguir parar."
+      }
      ]
     },
     {
@@ -30,13 +55,29 @@
      "texto": "Depois de um episódio, é comum prometer uma dieta muito rígida ou pular refeições. A fome acumulada e a sensação de estar \"proibido\" de comer certos alimentos aumentam a chance de um novo episódio. Emoções difíceis, estresse, tédio e solidão também funcionam como gatilhos. Por isso, **comer com regularidade** é parte central do tratamento."
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Como se trata",
      "itens": [
-      "**Terapia cognitivo-comportamental (TCC)**: é o tratamento de primeira escolha. Ensina a comer com regularidade, a reconhecer gatilhos e a lidar com as emoções sem usar a comida.",
-      "**Remédios**: podem ajudar em alguns casos. A lisdexanfetamina é o remédio com melhor estudo; topiramato e alguns antidepressivos são alternativas. Cada um tem efeitos colaterais e cuidados, que a equipe vai explicar.",
-      "**Saúde do corpo**: pressão, glicose, colesterol e peso são acompanhados junto, sem culpa e sem dietas radicais.",
-      "**Outras condições**: depressão e ansiedade são comuns junto com a compulsão e também merecem tratamento."
+      {
+       "icone": "conversa",
+       "t": "Terapia (TCC)",
+       "d": "Primeira escolha. Ensina a comer com regularidade, reconhecer gatilhos e lidar com as emoções sem usar a comida."
+      },
+      {
+       "icone": "remedio",
+       "t": "Remédios",
+       "d": "Ajudam em alguns casos. A lisdexanfetamina é o mais estudado; topiramato e alguns antidepressivos são alternativas."
+      },
+      {
+       "icone": "coracao",
+       "t": "Saúde do corpo",
+       "d": "Pressão, glicose, colesterol e peso acompanhados sem culpa e sem dieta radical."
+      },
+      {
+       "icone": "cerebro",
+       "t": "Humor e ansiedade",
+       "d": "Depressão e ansiedade são comuns junto e também merecem tratamento."
+      }
      ]
     },
     {
@@ -58,6 +99,12 @@
      ]
     },
     {
+     "tipo": "figura",
+     "figura": "caminho-recuperacao",
+     "titulo": "A melhora não é uma linha reta",
+     "legenda": "Dias bons e dias difíceis se alternam, mas a tendência é melhorar com o tratamento."
+    },
+    {
      "tipo": "destaque",
      "titulo": "Lembre",
      "texto": "A melhora costuma levar alguns meses. Recaídas acontecem e fazem parte do caminho. Fale com a equipe sobre o que está difícil, sem vergonha."
@@ -74,8 +121,8 @@
    "titulo": "Alimentação regular: 3 refeições e 2 a 3 lanches",
    "subtitulo": "Comer em horários previsíveis protege contra a compulsão",
    "publico": "Paciente",
-   "figura": "rotina-dia",
-   "figura_legenda": "Um ritmo com intervalos de 3 a 4 horas entre as refeições.",
+   "figura": "refeicoes-dia",
+   "figura_legenda": "Três refeições e dois a três lanches, a cada 3 a 4 horas.",
    "blocos": [
     {
      "tipo": "texto",
@@ -111,6 +158,12 @@
      ]
     },
     {
+     "tipo": "figura",
+     "figura": "prato",
+     "titulo": "Um prato variado, sem proibições",
+     "legenda": "Um guia simples para o almoço e o jantar. Não é dieta: inclui todos os grupos de alimentos."
+    },
+    {
      "tipo": "tabela",
      "titulo": "Meu diário alimentar",
      "texto": "Marque um X na coluna \"Compulsão\" quando sentir perda de controle. Na última coluna, anote o que estava sentindo ou acontecendo antes.",
@@ -118,15 +171,52 @@
       "Dia e hora",
       "O que comi e bebi",
       "Onde e com quem",
-      "Compulsão",
-      "O que senti ou aconteceu antes"
+      "Compulsão (X)",
+      "O que senti antes"
      ],
-     "linhas_vazias": 8
+     "linhas_vazias": 14
     },
     {
-     "tipo": "anotar",
+     "tipo": "tabela",
      "titulo": "Meus horários combinados",
-     "linhas_vazias": 4
+     "texto": "Preencha com a equipe. Deixe um alarme no celular para cada horário.",
+     "colunas": [
+      "Refeição",
+      "Horário",
+      "O que costumo comer"
+     ],
+     "linhas": [
+      [
+       "Café da manhã",
+       "",
+       ""
+      ],
+      [
+       "Lanche da manhã",
+       "",
+       ""
+      ],
+      [
+       "Almoço",
+       "",
+       ""
+      ],
+      [
+       "Lanche da tarde",
+       "",
+       ""
+      ],
+      [
+       "Jantar",
+       "",
+       ""
+      ],
+      [
+       "Ceia (se preciso)",
+       "",
+       ""
+      ]
+     ]
     }
    ],
    "fonte": "Fairburn, TCC aprimorada (CBT-E); NICE NG69 2017; APA Practice Guideline for Eating Disorders 2023"
@@ -156,37 +246,343 @@
      ]
     },
     {
-     "tipo": "passos",
-     "titulo": "Quando perceber a vontade",
+     "tipo": "fluxo",
+     "titulo": "Quando a vontade aperta",
      "itens": [
-      "Pare e dê um nome: \"é a vontade de compulsão, ela vai passar\".",
-      "Pergunte: estou com fome de verdade? Se estiver, coma a refeição ou o lanche planejado.",
-      "Se não for fome, adie por 20 minutos e escolha uma atividade da lista abaixo.",
-      "Saia do ambiente onde está a comida.",
-      "Se o episódio acontecer, não se castigue: volte à próxima refeição no horário, sem pular."
+      {
+       "t": "Pare e dê um nome",
+       "d": "\"É a vontade de compulsão. Ela vai passar.\"",
+       "icone": "pausa"
+      },
+      {
+       "t": "Estou com fome de verdade?",
+       "sim": "coma a refeição ou o lanche planejado, sentado e sem pressa.",
+       "nao": "siga para o próximo passo."
+      },
+      {
+       "t": "Adie por 20 minutos",
+       "d": "Olhe o relógio. Não precisa decidir nada agora.",
+       "icone": "relogio"
+      },
+      {
+       "t": "Saia de perto da comida",
+       "d": "Mude de cômodo ou saia de casa.",
+       "icone": "caminhada"
+      },
+      {
+       "t": "Faça uma coisa da sua lista",
+       "d": "Banho, caminhada, ligar para alguém, respirar devagar.",
+       "icone": "lista"
+      },
+      {
+       "t": "Se o episódio acontecer",
+       "d": "Não se castigue e não compense. Volte à próxima refeição no horário combinado.",
+       "icone": "coracao"
+      }
      ]
     },
     {
-     "tipo": "checklist",
-     "titulo": "Coisas que posso fazer no lugar",
+     "tipo": "icones",
+     "titulo": "Coisas que costumam ajudar no lugar",
      "itens": [
-      "Sair para caminhar.",
-      "Tomar banho.",
-      "Ligar ou mandar mensagem para alguém.",
-      "Escovar os dentes.",
-      "Fazer uma respiração lenta por alguns minutos.",
-      "Ouvir música, desenhar, arrumar algo.",
-      "Escrever o que estou sentindo."
+      {
+       "icone": "caminhada",
+       "t": "Caminhar"
+      },
+      {
+       "icone": "banho",
+       "t": "Tomar banho"
+      },
+      {
+       "icone": "telefone",
+       "t": "Falar com alguém"
+      },
+      {
+       "icone": "respirar",
+       "t": "Respirar devagar"
+      },
+      {
+       "icone": "musica",
+       "t": "Ouvir música"
+      },
+      {
+       "icone": "livro",
+       "t": "Escrever o que sinto"
+      }
      ]
     },
     {
      "tipo": "anotar",
      "titulo": "Meu plano pessoal",
-     "texto": "Escreva as 3 coisas que mais funcionam para você e quem pode ajudar.",
+     "texto": "Escreva as 3 coisas que mais funcionam para você e quem pode ajudar nesses momentos.",
+     "linhas_vazias": 6
+    }
+   ],
+   "fonte": "Fairburn, TCC aprimorada (CBT-E); NICE NG69 2017",
+   "figura": "onda-fissura",
+   "figura_legenda": "A vontade forte de comer também funciona como uma onda: sobe, chega ao pico e desce em poucos minutos.",
+   "figura_posicao": "fim"
+  },
+  {
+   "id": "habitos-sem-dieta",
+   "titulo": "Cuidar do corpo sem dieta radical",
+   "subtitulo": "Hábitos que ajudam a compulsão e a saúde ao mesmo tempo",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que não começar por uma dieta",
+     "texto": "Dietas muito restritas deixam o corpo com fome e a cabeça presa na comida \"proibida\". Para quem tem compulsão, isso costuma **aumentar** os episódios. O caminho mais seguro é primeiro **comer com regularidade** e reduzir os episódios. A perda de peso, quando indicada, vem depois e com acompanhamento.\n\nAs dicas abaixo cuidam da saúde sem aumentar a vontade de comer escondido."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Hábitos que protegem",
+     "itens": [
+      {
+       "icone": "relogio",
+       "t": "Horários regulares",
+       "d": "3 refeições e 2 a 3 lanches."
+      },
+      {
+       "icone": "agua",
+       "t": "Água",
+       "d": "No lugar de refrigerante e suco adoçado."
+      },
+      {
+       "icone": "caminhada",
+       "t": "Movimento",
+       "d": "Algo de que goste, quase todo dia, sem castigo."
+      },
+      {
+       "icone": "cama",
+       "t": "Sono",
+       "d": "Dormir mal aumenta a fome no dia seguinte."
+      },
+      {
+       "icone": "tela",
+       "t": "Comer sem tela",
+       "d": "Assim você percebe a saciedade."
+      },
+      {
+       "icone": "alcool",
+       "t": "Pouco álcool",
+       "d": "Bebida solta o controle e abre o apetite."
+      },
+      {
+       "icone": "familia",
+       "t": "Comer junto",
+       "d": "Refeições em companhia, quando possível."
+      },
+      {
+       "icone": "balanca",
+       "t": "Balança com calma",
+       "d": "Pesar no máximo uma vez por semana, se a equipe indicar."
+      },
+      {
+       "icone": "sorriso",
+       "t": "Gentileza",
+       "d": "Falar consigo como falaria com um amigo."
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "prato",
+     "titulo": "Montando o prato",
+     "legenda": "Um jeito simples de variar, sem contar calorias e sem proibir alimentos."
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Faça e evite",
+     "sim": [
+      "Planejar compras com lista.",
+      "Deixar frutas lavadas e à vista.",
+      "Guardar os alimentos que mais disparam episódios em pequenas porções.",
+      "Comemorar pequenas conquistas sem usar comida."
+     ],
+     "nao": [
+      "Remédios, chás ou fórmulas para emagrecer por conta própria.",
+      "Pular refeições para \"compensar\".",
+      "Comparar seu corpo com o de outras pessoas nas redes sociais.",
+      "Transformar exercício em punição."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Minha semana",
+     "texto": "Marque com X o que conseguiu em cada dia. Não é prova: serve para conversar com a equipe.",
+     "colunas": [
+      "Dia",
+      "Não pulei refeições",
+      "Movimento",
+      "Dormi bem",
+      "Sem episódio",
+      "Observação"
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "fonte": "Fairburn, TCC aprimorada (CBT-E); NICE NG69 2017; Guia Alimentar para a População Brasileira (Ministério da Saúde, 2014)"
+  },
+  {
+   "id": "remedio-na-compulsao",
+   "titulo": "Remédio na compulsão alimentar: o que saber",
+   "subtitulo": "Como tomar, o que esperar e o que avisar",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Para que serve o remédio",
+     "texto": "O remédio pode diminuir o número de episódios e a vontade intensa de comer. Ele funciona melhor **junto com a terapia** e com a alimentação regular, e não no lugar delas.\n\nO mais estudado é a **lisdexanfetamina**, um estimulante tomado pela manhã. Outras opções são o topiramato e alguns antidepressivos. A escolha depende da sua saúde, de outros remédios e do que você prefere."
+    },
+    {
+     "tipo": "figura",
+     "figura": "refeicoes-dia",
+     "titulo": "O remédio funciona melhor com refeições regulares"
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "O que esperar",
+     "itens": [
+      {
+       "quando": "Antes de começar",
+       "o_que": "A equipe mede pressão e batimentos e pergunta sobre coração, humor e uso de substâncias."
+      },
+      {
+       "quando": "Primeiras semanas",
+       "o_que": "A dose é ajustada aos poucos pela equipe. Efeitos colaterais costumam aparecer aqui."
+      },
+      {
+       "quando": "Após 1 a 3 meses",
+       "o_que": "Dá para avaliar se os episódios diminuíram. Leve o diário alimentar."
+      },
+      {
+       "quando": "Ao longo do tempo",
+       "o_que": "Consultas regulares para rever o benefício e os efeitos."
+      }
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Efeitos que podem aparecer (lisdexanfetamina)",
+     "itens": [
+      {
+       "icone": "agua",
+       "t": "Boca seca",
+       "d": "Beba água ao longo do dia."
+      },
+      {
+       "icone": "lua",
+       "t": "Insônia",
+       "d": "Por isso se toma pela manhã."
+      },
+      {
+       "icone": "coracao",
+       "t": "Coração acelerado",
+       "d": "A equipe confere pressão e pulso."
+      },
+      {
+       "icone": "termometro",
+       "t": "Ansiedade ou irritação",
+       "d": "Conte se aparecer."
+      },
+      {
+       "icone": "prato",
+       "t": "Menos apetite",
+       "d": "Mantenha os horários das refeições mesmo assim."
+      },
+      {
+       "icone": "cerebro",
+       "t": "Dor de cabeça",
+       "d": "Costuma melhorar com o tempo."
+      }
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Como tomar com segurança",
+     "sim": [
+      "Tomar sempre no horário combinado, de manhã.",
+      "Guardar o remédio em local seguro, longe de outras pessoas: é um remédio controlado.",
+      "Avisar a equipe sobre outros remédios, inclusive para gripe e emagrecimento."
+     ],
+     "nao": [
+      "Mudar a dose por conta própria.",
+      "Usar para emagrecer ou para \"render mais\".",
+      "Compartilhar com outras pessoas.",
+      "Misturar com álcool ou outras drogas estimulantes."
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Perguntas para levar à consulta",
      "linhas_vazias": 5
     }
    ],
-   "fonte": "Fairburn, TCC aprimorada (CBT-E); NICE NG69 2017"
+   "ajuda": [
+    "Dor no peito, falta de ar ou desmaio.",
+    "Coração muito acelerado ou irregular que não passa.",
+    "Ver ou ouvir coisas que os outros não percebem, ou desconfiança intensa.",
+    "Pensamentos de se machucar ou de não querer mais viver."
+   ],
+   "fonte": "APA Practice Guideline for Eating Disorders 2023; McElroy et al., JAMA Psychiatry 2015; Maudsley Prescribing Guidelines 2025"
   }
  ],
  "Bulimia nervosa": [
@@ -195,8 +591,6 @@
    "titulo": "Bulimia nervosa: o que é e como se trata",
    "subtitulo": "Um ciclo que tem saída",
    "publico": "Paciente e família",
-   "figura": "ciclo-compulsao",
-   "figura_legenda": "Restrição, compulsão, purgação e culpa se alimentam umas às outras.",
    "blocos": [
     {
      "tipo": "texto",
@@ -209,13 +603,47 @@
      "texto": "Depois de compensar, vem a promessa de uma dieta rígida. A fome e a restrição levam a nova compulsão, e a culpa leva a nova compensação.\n\nUm ponto importante: **vomitar e usar laxantes não eliminam a maior parte do que foi comido**. Os laxantes quase não reduzem calorias; eles tiram água e sais minerais do corpo. Ou seja, a compensação traz riscos e não resolve o que promete."
     },
     {
-     "tipo": "lista",
+     "tipo": "ciclo",
+     "titulo": "O ciclo da bulimia",
+     "nome": "Um ciclo que se alimenta",
+     "itens": [
+      "Dieta rígida ou jejum",
+      "Fome e vontade intensa",
+      "Compulsão",
+      "Vômito ou laxante",
+      "Culpa e vergonha",
+      "Promessa de nova dieta"
+     ]
+    },
+    {
+     "tipo": "icones",
      "titulo": "Como se trata",
      "itens": [
-      "**Terapia cognitivo-comportamental (TCC) específica para bulimia**: é o tratamento de escolha. Trabalha alimentação regular, gatilhos, pensamentos sobre peso e forma e prevenção de recaída.",
-      "**Remédio**: a fluoxetina tem estudos que mostram redução de compulsões e vômitos, em doses mais altas que as usadas na depressão. Outros remédios podem ser usados conforme o caso. A bupropiona não é indicada na bulimia porque aumenta o risco de convulsão.",
-      "**Cuidados com o corpo**: exames de sangue (principalmente o potássio), eletrocardiograma quando indicado e acompanhamento com dentista.",
-      "**Família**: em adolescentes, a participação da família ajuda muito."
+      {
+       "icone": "conversa",
+       "t": "TCC para bulimia",
+       "d": "Tratamento de escolha: alimentação regular, gatilhos, peso e forma, prevenção de recaída."
+      },
+      {
+       "icone": "remedio",
+       "t": "Fluoxetina",
+       "d": "Reduz compulsões e vômitos, em doses mais altas que na depressão. Bupropiona não é indicada (risco de convulsão)."
+      },
+      {
+       "icone": "coracao",
+       "t": "Exames",
+       "d": "Potássio no sangue e eletrocardiograma quando indicado."
+      },
+      {
+       "icone": "sorriso",
+       "t": "Dentista",
+       "d": "O ácido do vômito desgasta os dentes."
+      },
+      {
+       "icone": "familia",
+       "t": "Família",
+       "d": "Em adolescentes, a participação da família ajuda muito."
+      }
      ]
     },
     {
@@ -260,6 +688,47 @@
      "texto": "Vômitos, laxantes e diuréticos fazem o corpo perder água e sais minerais, principalmente o **potássio**. Potássio baixo pode causar fraqueza, câimbras e **alterações perigosas nos batimentos do coração**. O ácido do vômito desgasta os dentes e irrita o esôfago. O uso prolongado de laxantes deixa o intestino preguiçoso.\n\nContar para a equipe com que frequência isso acontece não é motivo de vergonha. É o que permite pedir os exames certos e proteger você."
     },
     {
+     "tipo": "figura",
+     "figura": "pe-purgacao",
+     "titulo": "O que a purgação faz com o corpo"
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Onde o corpo sente",
+     "itens": [
+      {
+       "icone": "coracao",
+       "t": "Coração",
+       "d": "Potássio baixo pode alterar os batimentos."
+      },
+      {
+       "icone": "mao",
+       "t": "Músculos",
+       "d": "Fraqueza e câimbras."
+      },
+      {
+       "icone": "sorriso",
+       "t": "Dentes e garganta",
+       "d": "Desgaste do esmalte, sensibilidade, rouquidão."
+      },
+      {
+       "icone": "agua",
+       "t": "Água e sais",
+       "d": "Desidratação, tontura, inchaço."
+      },
+      {
+       "icone": "comida",
+       "t": "Intestino",
+       "d": "Laxantes por muito tempo deixam o intestino preguiçoso."
+      },
+      {
+       "icone": "cerebro",
+       "t": "Cabeça",
+       "d": "Cansaço, dificuldade de concentração."
+      }
+     ]
+    },
+    {
      "tipo": "fazer",
      "titulo": "Cuidados enquanto você ainda tem vômitos",
      "sim": [
@@ -300,7 +769,7 @@
     {
      "tipo": "anotar",
      "titulo": "Dúvidas para a próxima consulta",
-     "linhas_vazias": 4
+     "linhas_vazias": 5
     }
    ],
    "ajuda": [
@@ -318,8 +787,8 @@
    "titulo": "Comer com regularidade e registrar",
    "subtitulo": "O diário é uma ferramenta da terapia, não um julgamento",
    "publico": "Paciente",
-   "figura": "rotina-dia",
-   "figura_legenda": "3 refeições e 2 a 3 lanches, sem longos jejuns.",
+   "figura": "refeicoes-dia",
+   "figura_legenda": "Três refeições e dois a três lanches, sem longos jejuns.",
    "blocos": [
     {
      "tipo": "texto",
@@ -345,15 +814,205 @@
       "O que comi e bebi",
       "C",
       "V ou L",
-      "O que senti ou aconteceu antes"
+      "O que senti antes"
      ],
-     "linhas_vazias": 8
+     "linhas_vazias": 14
     },
     {
      "tipo": "destaque",
      "titulo": "Depois de um episódio",
      "texto": "Não compense. Volte à próxima refeição no horário combinado. Isso quebra o ciclo."
+    },
+    {
+     "tipo": "figura",
+     "figura": "caminho-recuperacao",
+     "legenda": "Episódios podem voltar no caminho. O que conta é a direção ao longo das semanas."
     }
+   ],
+   "fonte": "Fairburn, TCC aprimorada (CBT-E); NICE NG69 2017"
+  },
+  {
+   "id": "familia-bulimia",
+   "titulo": "Para a família: como conversar e ajudar",
+   "subtitulo": "Apoio sem vigilância e sem briga",
+   "publico": "Família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que a pessoa costuma sentir",
+     "texto": "A bulimia costuma vir com muita **vergonha**. Por isso a pessoa esconde os episódios e pode negar quando alguém pergunta. Críticas, ameaças e vigilância aumentam o segredo. O que ajuda é uma conversa calma, que mostre preocupação com a **pessoa** e não com o peso."
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Como puxar a conversa",
+     "itens": [
+      {
+       "t": "Escolha um bom momento",
+       "d": "Em particular, com tempo, longe das refeições e sem outras pessoas.",
+       "icone": "relogio"
+      },
+      {
+       "t": "Fale do que você viu e sentiu",
+       "d": "\"Tenho notado você indo ao banheiro depois de comer e fiquei preocupado.\"",
+       "icone": "conversa"
+      },
+      {
+       "t": "Escute sem julgar",
+       "d": "Não discuta peso, calorias ou aparência.",
+       "icone": "coracao"
+      },
+      {
+       "t": "Ela ou ele aceita procurar ajuda?",
+       "sim": "ofereça marcar a consulta e ir junto (UBS, CAPS ou serviço especializado).",
+       "nao": "deixe a porta aberta e volte ao assunto outro dia, com calma."
+      },
+      {
+       "t": "Sinais de risco no corpo ou falas de morte",
+       "d": "Procure atendimento no mesmo dia ou chame o SAMU 192.",
+       "icone": "alerta",
+       "alerta": true
+      }
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Atitudes que ajudam",
+     "sim": [
+      "Fazer refeições em família em horários regulares.",
+      "Elogiar qualidades que não têm a ver com o corpo.",
+      "Manter a rotina da casa e o bom humor sempre que possível.",
+      "Cuidar também de você e dos outros filhos."
+     ],
+     "nao": [
+      "Comentar o peso ou o corpo de ninguém.",
+      "Trancar o banheiro ou vigiar o tempo todo.",
+      "Chamar de frescura ou de falta de caráter.",
+      "Fazer dieta em família para \"dar exemplo\"."
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "rede-apoio",
+     "titulo": "Quem pode ajudar vocês",
+     "legenda": "Escreva nomes de pessoas e serviços em que a família pode se apoiar."
+    }
+   ],
+   "ajuda": [
+    "Desmaio, tontura forte ao levantar ou sensação de que vai desmaiar.",
+    "Coração muito lento, muito acelerado ou batendo de forma irregular; dor no peito.",
+    "Fraqueza muscular intensa, câimbras fortes ou formigamento que não passa.",
+    "Vômito com sangue ou dor forte na barriga.",
+    "Confusão, sonolência fora do comum ou convulsão.",
+    "Pensamentos de se machucar ou de não querer mais viver."
+   ],
+   "fonte": "NICE NG69 2017; APA Practice Guideline for Eating Disorders 2023"
+  },
+  {
+   "id": "manutencao-bulimia",
+   "titulo": "Meu plano para não voltar ao ciclo",
+   "subtitulo": "Prevenção de recaída depois da melhora",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Recaída não é voltar à estaca zero",
+     "texto": "Depois da melhora, é comum que momentos de estresse tragam de volta a vontade de restringir ou de compensar. Um deslize é um **sinal para usar o plano**, e não prova de fracasso. Quem já aprendeu as ferramentas consegue voltar ao caminho mais rápido."
+    },
+    {
+     "tipo": "figura",
+     "figura": "refeicoes-dia",
+     "titulo": "A base do plano: comer em horários regulares"
+    },
+    {
+     "tipo": "semaforo",
+     "titulo": "Meus sinais",
+     "verde": [
+      "Comendo em horários regulares.",
+      "Sem vômitos nem laxantes.",
+      "Peso e corpo ocupam pouco espaço no dia."
+     ],
+     "amarelo": [
+      "Pulando refeições ou começando dieta.",
+      "Me pesando muitas vezes.",
+      "Pensando muito no corpo depois de um comentário.",
+      "Estresse, provas, término, mudança."
+     ],
+     "vermelho": [
+      "Episódios de compulsão voltando.",
+      "Vômito ou laxante de novo.",
+      "Tontura, desmaio ou coração irregular.",
+      "Pensamentos de morte."
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "O que me mantém bem",
+     "itens": [
+      {
+       "icone": "relogio",
+       "t": "Comer no horário"
+      },
+      {
+       "icone": "lista",
+       "t": "Voltar ao diário se precisar"
+      },
+      {
+       "icone": "conversa",
+       "t": "Falar com alguém de confiança"
+      },
+      {
+       "icone": "cama",
+       "t": "Dormir bem"
+      },
+      {
+       "icone": "celular",
+       "t": "Menos redes de corpo e dieta"
+      },
+      {
+       "icone": "calendario",
+       "t": "Manter as consultas"
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu plano",
+     "colunas": [
+      "Se acontecer",
+      "Eu vou"
+     ],
+     "linhas": [
+      [
+       "Sinal amarelo",
+       ""
+      ],
+      [
+       "Um episódio de compulsão",
+       ""
+      ],
+      [
+       "Um vômito ou uso de laxante",
+       ""
+      ],
+      [
+       "Sinal vermelho",
+       ""
+      ]
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Pessoas e serviços que posso chamar",
+     "linhas_vazias": 4
+    }
+   ],
+   "ajuda": [
+    "Desmaio, tontura forte ao levantar ou sensação de que vai desmaiar.",
+    "Coração muito lento, muito acelerado ou batendo de forma irregular; dor no peito.",
+    "Fraqueza muscular intensa, câimbras fortes ou formigamento que não passa.",
+    "Vômito com sangue ou dor forte na barriga.",
+    "Confusão, sonolência fora do comum ou convulsão.",
+    "Pensamentos de se machucar ou de não querer mais viver."
    ],
    "fonte": "Fairburn, TCC aprimorada (CBT-E); NICE NG69 2017"
   }
@@ -376,13 +1035,45 @@
      "texto": "O cérebro com pouca energia fica mais rígido e ansioso, com pensamentos fixos em comida, peso e calorias. Isso piora o medo de comer, e o ciclo se fecha. Por isso, **recuperar o peso é parte do tratamento**, e não apenas o resultado dele.\n\nNo corpo, podem surgir frio, tontura, cabelo e unhas fracos, batimento lento, intestino preso, fim da menstruação e perda de massa óssea."
     },
     {
-     "tipo": "lista",
+     "tipo": "ciclo",
+     "titulo": "Como a desnutrição prende a pessoa",
+     "nome": "O ciclo da anorexia",
+     "itens": [
+      "Comer pouco",
+      "Cérebro sem energia",
+      "Mais medo e pensamentos fixos",
+      "Rituais e mais restrição"
+     ]
+    },
+    {
+     "tipo": "icones",
      "titulo": "Como se trata",
      "itens": [
-      "**Realimentação acompanhada**: recuperar o peso aos poucos, com plano alimentar e exames. Nos primeiros dias, o corpo precisa de monitorização, porque voltar a comer depois de muito tempo pode alterar sais minerais do sangue (síndrome de realimentação).",
-      "**Psicoterapia**: em crianças e adolescentes, o **tratamento baseado na família** é a primeira escolha. Em adultos, há terapias específicas, como a TCC aprimorada e o MANTRA.",
-      "**Remédios**: não existe remédio que cure a anorexia. Antidepressivos ajudam pouco enquanto o peso está baixo. Em alguns casos, um antipsicótico em dose baixa (olanzapina) ajuda com a ansiedade e o ganho de peso.",
-      "**Local do tratamento**: pode ser no ambulatório, no hospital-dia ou internação, conforme o risco para o corpo."
+      {
+       "icone": "prato",
+       "t": "Realimentação",
+       "d": "Recuperar o peso aos poucos, com plano alimentar e exames. Os primeiros dias exigem monitorização (síndrome de realimentação)."
+      },
+      {
+       "icone": "familia",
+       "t": "Família",
+       "d": "Em crianças e adolescentes, o tratamento baseado na família é a primeira escolha."
+      },
+      {
+       "icone": "conversa",
+       "t": "Terapia",
+       "d": "Em adultos: TCC aprimorada, MANTRA e outras terapias específicas."
+      },
+      {
+       "icone": "remedio",
+       "t": "Remédios",
+       "d": "Nenhum cura a anorexia. Às vezes, olanzapina em dose baixa ajuda um pouco no ganho de peso."
+      },
+      {
+       "icone": "hospital",
+       "t": "Local",
+       "d": "Ambulatório, hospital-dia ou internação, conforme o risco para o corpo."
+      }
      ]
     },
     {
@@ -402,6 +1093,12 @@
        "fato": "O risco médico depende também da velocidade da perda de peso, de vômitos e de exames. A avaliação deve ser feita cedo."
       }
      ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "caminho-recuperacao",
+     "titulo": "Recuperar leva tempo",
+     "legenda": "Altos e baixos fazem parte. A direção geral é o que importa."
     },
     {
      "tipo": "destaque",
@@ -431,12 +1128,21 @@
      "texto": "No tratamento baseado na família, indicado principalmente para crianças e adolescentes, **os pais ou responsáveis assumem, por um tempo, a tarefa de alimentar** o filho ou a filha, com apoio da equipe. A doença tira da pessoa a capacidade de escolher comer o suficiente. Enquanto isso, a família \"empresta\" essa capacidade.\n\nA família **não causou** a anorexia. Ela é chamada porque é quem mais pode ajudar."
     },
     {
-     "tipo": "passos",
+     "tipo": "linha_tempo",
      "titulo": "As três fases",
      "itens": [
-      "**Recuperar o peso**: os pais decidem o que, quanto e quando se come, e acompanham todas as refeições. A equipe orienta e acompanha o peso e a saúde.",
-      "**Devolver o controle aos poucos**: quando o peso melhora e as refeições ficam mais tranquilas, a pessoa volta a decidir parte da alimentação, passo a passo.",
-      "**Retomar a vida**: o foco passa para escola, amizades, independência e prevenção de recaídas."
+      {
+       "quando": "Fase 1",
+       "o_que": "**Recuperar o peso.** Os pais decidem o que, quanto e quando se come e acompanham as refeições. A equipe orienta e confere peso e saúde."
+      },
+      {
+       "quando": "Fase 2",
+       "o_que": "**Devolver o controle aos poucos.** Com peso melhor e refeições mais calmas, a pessoa volta a decidir parte da alimentação."
+      },
+      {
+       "quando": "Fase 3",
+       "o_que": "**Retomar a vida.** Escola, amizades, independência e prevenção de recaídas."
+      }
      ]
     },
     {
@@ -478,7 +1184,10 @@
      "texto": "Esse trabalho é cansativo. Revezem, peçam ajuda à equipe e ao CAPS ou à UBS da sua região, e reservem momentos de descanso."
     }
    ],
-   "fonte": "Lock e Le Grange, Treatment Manual for Anorexia Nervosa: A Family-Based Approach; NICE NG69 2017; APA 2023"
+   "fonte": "Lock e Le Grange, Treatment Manual for Anorexia Nervosa: A Family-Based Approach; NICE NG69 2017; APA 2023",
+   "figura": "rede-apoio",
+   "figura_legenda": "Revezem as tarefas. Anotem quem pode ajudar a família.",
+   "figura_posicao": "fim"
   },
   {
    "id": "hora-da-refeicao",
@@ -487,31 +1196,47 @@
    "publico": "Família",
    "blocos": [
     {
-     "tipo": "lista",
-     "titulo": "Antes",
+     "tipo": "linha_tempo",
+     "titulo": "Antes, durante e depois",
      "itens": [
-      "Planeje o cardápio com antecedência, de acordo com o que a equipe orientou. Não pergunte \"o que você quer comer?\".",
-      "Sirva o prato já pronto, na quantidade combinada.",
-      "Deixe a mesa tranquila: sem TV, sem celular, sem discussões pendentes."
+      {
+       "quando": "Antes",
+       "o_que": "Planeje o cardápio como a equipe orientou. Sirva o prato pronto. Mesa tranquila, sem TV nem celular. Não pergunte \"o que você quer comer?\"."
+      },
+      {
+       "quando": "Durante",
+       "o_que": "Assuntos leves, que não sejam comida, peso ou corpo. Poucas palavras, tom calmo. Tempo combinado para terminar, sem arrastar por horas."
+      },
+      {
+       "quando": "Depois",
+       "o_que": "Fique junto por 30 a 60 minutos com algo tranquilo: jogo, série, conversa. Isso reduz a vontade de vomitar ou se exercitar para compensar."
+      }
      ]
     },
     {
-     "tipo": "lista",
-     "titulo": "Durante",
+     "tipo": "fluxo",
+     "titulo": "Se houver resistência na mesa",
      "itens": [
-      "Fale de assuntos leves, que não sejam comida, peso ou corpo.",
-      "Se houver resistência, repita com calma: \"você precisa comer isso agora; eu vou ficar aqui com você\".",
-      "Não discuta com a doença nem entre em barganhas. Poucas palavras, tom calmo.",
-      "Combine um tempo razoável para terminar, sem pressa e sem arrastar por horas."
-     ]
-    },
-    {
-     "tipo": "lista",
-     "titulo": "Depois",
-     "itens": [
-      "Fique junto por um tempo (algo como 30 a 60 minutos) com uma atividade tranquila: jogo, série, conversa.",
-      "Isso reduz a vontade de vomitar ou de fazer exercício para compensar.",
-      "Se a refeição foi difícil, não retome a briga. Reconheça o esforço."
+      {
+       "t": "Fique calmo e presente",
+       "d": "\"Você precisa comer isso agora. Eu vou ficar aqui com você.\"",
+       "icone": "coracao"
+      },
+      {
+       "t": "Não negocie nem discuta",
+       "d": "Não troque o prato nem reduza a quantidade. Não responda aos argumentos da doença.",
+       "icone": "proibido"
+      },
+      {
+       "t": "Terminou dentro do tempo combinado?",
+       "sim": "reconheça o esforço, sem elogiar o corpo.",
+       "nao": "siga o que a equipe combinou para esse caso (por exemplo, um suplemento no lugar)."
+      },
+      {
+       "t": "Depois, sem retomar a briga",
+       "d": "Anote o que aconteceu para levar à equipe.",
+       "icone": "lista"
+      }
      ]
     },
     {
@@ -529,22 +1254,28 @@
     {
      "tipo": "anotar",
      "titulo": "O que funcionou em casa",
-     "linhas_vazias": 4
+     "linhas_vazias": 5
     }
    ],
-   "fonte": "Lock e Le Grange, Family-Based Treatment; NICE NG69 2017"
+   "fonte": "Lock e Le Grange, Family-Based Treatment; NICE NG69 2017",
+   "figura": "refeicoes-dia",
+   "figura_legenda": "Refeições e lanches em horários fixos, definidos com a equipe. As quantidades seguem o plano, não o apetite."
   },
   {
    "id": "sinais-de-risco-medico",
    "titulo": "Sinais de risco médico na anorexia",
    "subtitulo": "Quando procurar atendimento sem esperar a consulta",
    "publico": "Paciente e família",
-   "figura": "semaforo",
    "blocos": [
     {
      "tipo": "texto",
      "titulo": "Por que ficar atento",
      "texto": "A desnutrição afeta o coração, a pressão, a glicose e os sais minerais do sangue. Às vezes a pessoa parece bem, mas os exames mostram risco. Por isso a equipe pede **pesagem, pressão, frequência cardíaca, exames de sangue e eletrocardiograma** com regularidade.\n\nNo começo da realimentação, o corpo pode ter queda de fósforo, potássio e magnésio (síndrome de realimentação). Por isso, os primeiros dias de aumento da comida devem ser acompanhados de perto."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-anorexia-alerta",
+     "titulo": "Quando procurar atendimento no mesmo dia"
     },
     {
      "tipo": "semaforo",
@@ -570,14 +1301,44 @@
      ]
     },
     {
+     "tipo": "linha_tempo",
+     "titulo": "Primeiras semanas de realimentação",
+     "itens": [
+      {
+       "quando": "Antes",
+       "o_que": "Exames de sangue, eletrocardiograma, pressão e peso."
+      },
+      {
+       "quando": "Primeiros dias",
+       "o_que": "Aumento gradual da comida com exames frequentes de fósforo, potássio e magnésio."
+      },
+      {
+       "quando": "Semanas 1 a 2",
+       "o_que": "Período de maior risco da síndrome de realimentação. Seguir o plano à risca."
+      },
+      {
+       "quando": "Depois",
+       "o_que": "Ganho de peso contínuo, com consultas e exames regulares."
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "titulo": "Em caso de sinal vermelho",
      "texto": "Procure uma emergência ou chame o SAMU 192. Leve a lista de remédios e, se tiver, os últimos exames. Informe que se trata de uma pessoa com anorexia nervosa."
     },
     {
-     "tipo": "anotar",
-     "titulo": "Contatos da equipe e do serviço de referência",
-     "linhas_vazias": 4
+     "tipo": "cartao",
+     "titulo": "Estou em tratamento de anorexia nervosa",
+     "icone": "alerta",
+     "texto": "Em caso de desmaio, dor no peito, confusão ou fraqueza intensa, procure emergência ou ligue SAMU 192.",
+     "itens": [
+      "Meu nome: ______________________",
+      "Serviço que me acompanha: ______________________",
+      "Telefone da equipe: ______________________",
+      "Contato de família: ______________________",
+      "Remédios em uso: ______________________"
+     ]
     }
    ],
    "ajuda": [
@@ -589,6 +1350,77 @@
     "Pensamentos de se machucar ou de não querer mais viver."
    ],
    "fonte": "Medical Emergencies in Eating Disorders (MEED), RCPsych 2022; APA Practice Guideline for Eating Disorders 2023"
+  },
+  {
+   "id": "balanca-anorexia",
+   "titulo": "Vale a pena mudar? Minha balança",
+   "subtitulo": "Para pensar com calma nos ganhos e nas perdas",
+   "publico": "Paciente",
+   "figura": "balanca",
+   "figura_legenda": "Dos dois lados há coisas importantes. Olhar para elas com honestidade ajuda a decidir.",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "É normal ter dúvidas",
+     "texto": "Muitas pessoas com anorexia sentem que a doença as protege ou dá uma sensação de controle. Ao mesmo tempo, percebem o que ela está tirando: energia, amizades, estudos, planos. Ter essas duas vozes é **comum** e não é motivo de vergonha.\n\nEsta ficha não é para você decidir sozinho nem agora. É para levar à terapia e conversar."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Minha balança",
+     "texto": "Escreva o que a anorexia parece dar e o que ela tira de você.",
+     "colunas": [
+      "O que ela parece me dar",
+      "O que ela me tira"
+     ],
+     "linhas_vazias": 6
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Coisas que muitas pessoas dizem ter recuperado",
+     "itens": [
+      {
+       "icone": "familia",
+       "t": "Tempo com quem ama"
+      },
+      {
+       "icone": "escola",
+       "t": "Estudo e trabalho"
+      },
+      {
+       "icone": "cerebro",
+       "t": "Cabeça livre",
+       "d": "Menos pensamentos sobre comida."
+      },
+      {
+       "icone": "sol",
+       "t": "Energia",
+       "d": "Menos frio e cansaço."
+      },
+      {
+       "icone": "sorriso",
+       "t": "Leveza nas refeições"
+      },
+      {
+       "icone": "calendario",
+       "t": "Planos para o futuro"
+      }
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Um pequeno passo que eu topo dar nesta semana",
+     "linhas_vazias": 4
+    }
+   ],
+   "ajuda": [
+    "Desmaio, tontura forte ao levantar ou sensação de que vai desmaiar.",
+    "Coração muito lento, muito acelerado ou batendo de forma irregular; dor no peito.",
+    "Fraqueza muscular intensa, câimbras fortes ou formigamento que não passa.",
+    "Vômito com sangue ou dor forte na barriga.",
+    "Confusão, sonolência fora do comum ou convulsão.",
+    "Pensamentos de se machucar ou de não querer mais viver."
+   ],
+   "fonte": "Schmidt e Treasure, MANTRA; Miller e Rollnick, Entrevista Motivacional; NICE NG69 2017"
   }
  ],
  "Ganho de peso por psicofármacos": [
@@ -602,6 +1434,12 @@
      "tipo": "texto",
      "titulo": "Por que alguns remédios aumentam o peso",
      "texto": "Alguns remédios usados em saúde mental aumentam o **apetite** e mudam a forma como o corpo usa açúcar e gordura. Os que mais fazem isso são clozapina, olanzapina, mirtazapina, valproato e lítio, além de outros antipsicóticos e alguns antidepressivos.\n\nO ganho costuma ser **maior nos primeiros meses** e em pessoas jovens. Por isso, os cuidados devem começar junto com o remédio, e não só quando o peso já subiu. **Não pare o remédio por conta própria**: converse com a equipe, que tem várias opções."
+    },
+    {
+     "tipo": "figura",
+     "figura": "prato",
+     "titulo": "Um prato que ajuda",
+     "legenda": "Metade de verduras e legumes deixa a refeição mais farta e com menos calorias."
     },
     {
      "tipo": "fazer",
@@ -621,39 +1459,61 @@
      ]
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Movimento e rotina",
      "itens": [
-      "Procure se movimentar quase todos os dias: caminhar 30 minutos já ajuda. Se estiver parado há muito tempo, comece com 10 minutos.",
-      "Escolha algo de que goste: dança, bicicleta, futebol, academia ao ar livre.",
-      "Durma em horários regulares; noites mal dormidas aumentam a fome.",
-      "Parar de fumar protege o coração; o SUS oferece tratamento gratuito para o tabagismo."
+      {
+       "icone": "caminhada",
+       "t": "Caminhar",
+       "d": "30 minutos quase todo dia. Parado há muito tempo? Comece com 10."
+      },
+      {
+       "icone": "exercicio",
+       "t": "Algo de que goste",
+       "d": "Dança, bicicleta, futebol, academia ao ar livre."
+      },
+      {
+       "icone": "cama",
+       "t": "Sono regular",
+       "d": "Noites mal dormidas aumentam a fome."
+      },
+      {
+       "icone": "cigarro",
+       "t": "Parar de fumar",
+       "d": "O SUS oferece tratamento gratuito."
+      },
+      {
+       "icone": "agua",
+       "t": "Água",
+       "d": "No lugar de bebidas adoçadas."
+      },
+      {
+       "icone": "relogio",
+       "t": "Horários",
+       "d": "Refeições regulares, sem beliscar."
+      }
      ]
     },
     {
-     "tipo": "tabela",
+     "tipo": "linha_tempo",
      "titulo": "Exames que a equipe acompanha",
-     "colunas": [
-      "O quê",
-      "Quando"
-     ],
-     "linhas": [
-      [
-       "Peso",
-       "Antes de começar, todo mês nos 3 primeiros meses e depois a cada 3 meses"
-      ],
-      [
-       "Cintura",
-       "Antes de começar e depois periodicamente"
-      ],
-      [
-       "Pressão arterial",
-       "Nas consultas"
-      ],
-      [
-       "Glicose e colesterol no sangue",
-       "Antes de começar, por volta de 3 meses e depois uma vez por ano"
-      ]
+     "itens": [
+      {
+       "quando": "Antes de começar",
+       "o_que": "Peso, cintura, pressão, glicose e colesterol."
+      },
+      {
+       "quando": "Todo mês",
+       "o_que": "Peso nos 3 primeiros meses (com clozapina e olanzapina, às vezes toda semana no início)."
+      },
+      {
+       "quando": "Por volta de 3 meses",
+       "o_que": "Glicose e colesterol de novo."
+      },
+      {
+       "quando": "Depois",
+       "o_que": "Peso a cada 3 meses; exames de sangue uma vez por ano, ou antes se houver alteração."
+      }
      ]
     },
     {
@@ -663,17 +1523,19 @@
       "Data",
       "Peso (kg)",
       "Cintura (cm)",
+      "Pressão",
       "Observações"
      ],
-     "linhas_vazias": 7
+     "linhas_vazias": 12,
+     "texto": "Anote nas consultas ou uma vez por mês. Leve a folha para a equipe."
     }
    ],
+   "fonte": "Consenso ADA/APA 2004 de monitorização metabólica; Maudsley Prescribing Guidelines 2025",
    "ajuda": [
     "Muita sede, urinar muito, perda de peso rápida ou sonolência fora do comum, principalmente nas primeiras semanas de clozapina ou olanzapina: procure atendimento no mesmo dia e peça uma glicemia.",
     "Respiração ofegante, enjoo com dor na barriga ou confusão junto com esses sinais: vá à emergência e diga qual remédio está usando.",
     "Dor no peito, falta de ar ou inchaço nas pernas depois de começar um remédio novo."
-   ],
-   "fonte": "Consenso ADA/APA 2004 de monitorização metabólica; Maudsley Prescribing Guidelines 2025"
+   ]
   },
   {
    "id": "quando-o-peso-sobe",
@@ -687,13 +1549,56 @@
      "texto": "Um aumento de **5% ou mais** do peso que você tinha antes do remédio já é motivo para a equipe agir. Por exemplo, quem pesava 70 kg e passou a pesar 73,5 kg ou mais. Se o aumento vier muito rápido, no primeiro mês, é ainda mais importante avisar.\n\nAlimentação e atividade física continuam sendo a base, mas nem sempre bastam. Isso **não é falha sua**: o remédio tem um efeito real no apetite e no metabolismo."
     },
     {
-     "tipo": "lista",
-     "titulo": "O que pode ser feito",
+     "tipo": "figura",
+     "figura": "pe-peso",
+     "titulo": "O caminho que a equipe pode seguir"
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "Quando cada opção costuma entrar",
      "itens": [
-      "**Rever o remédio**: às vezes é possível trocar para outro com menor efeito no peso (por exemplo, aripiprazol, lurasidona ou ziprasidona). A troca é feita pela equipe, aos poucos, pesando o risco de a doença voltar.",
-      "**Metformina**: remédio usado no diabetes que tem os melhores estudos para frear o ganho de peso causado por antipsicóticos. Pode causar enjoo e diarreia no início.",
-      "**Análogos de GLP-1** (como semaglutida e liraglutida): remédios injetáveis para obesidade que mostraram bons resultados também em pessoas que usam antipsicóticos. Podem causar enjoo e intestino preso; o custo e o acesso variam.",
-      "**Outros**: em alguns casos a equipe pode propor topiramato ou associar aripiprazol à clozapina."
+      {
+       "quando": "Desde o início",
+       "o_que": "Alimentação, movimento, sono e monitorização. Com remédios de alto risco (como clozapina e olanzapina), a equipe pode já pensar em metformina junto."
+      },
+      {
+       "quando": "Ganho de 5% ou mais",
+       "o_que": "Rever o remédio: trocar por outro com menos efeito no peso, quando a doença permite."
+      },
+      {
+       "quando": "Troca não é possível",
+       "o_que": "Considerar **metformina**, principalmente se a glicose começou a subir."
+      },
+      {
+       "quando": "Obesidade ou peso ainda subindo",
+       "o_que": "Considerar **análogos de GLP-1** (semaglutida, liraglutida), conforme critérios de obesidade, acesso e custo."
+      }
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "O que a equipe pode propor",
+     "itens": [
+      {
+       "icone": "remedio",
+       "t": "Rever o remédio",
+       "d": "Trocar aos poucos para aripiprazol, lurasidona ou ziprasidona, pesando o risco de recaída."
+      },
+      {
+       "icone": "balanca",
+       "t": "Metformina",
+       "d": "Melhores estudos para frear o ganho por antipsicóticos. Pode dar enjoo e diarreia no início."
+      },
+      {
+       "icone": "medico",
+       "t": "Análogos de GLP-1",
+       "d": "Injetáveis para obesidade, com bons resultados também com antipsicóticos. Enjoo e intestino preso são comuns."
+      },
+      {
+       "icone": "lista",
+       "t": "Outras opções",
+       "d": "Topiramato ou associar aripiprazol à clozapina, em casos escolhidos."
+      }
      ]
     },
     {
@@ -702,12 +1607,144 @@
      "texto": "Não use remédios para emagrecer, chás ou fórmulas por conta própria. Alguns interagem com os remédios psiquiátricos ou podem piorar ansiedade, sono e humor."
     },
     {
+     "tipo": "destaque",
+     "titulo": "Sobre as doses",
+     "texto": "Metformina e análogos de GLP-1 são iniciados e ajustados **pela equipe**, com exames. Não aumente, diminua nem use a caneta de outra pessoa por conta própria."
+    },
+    {
      "tipo": "anotar",
      "titulo": "Perguntas para levar à consulta",
      "linhas_vazias": 5
     }
    ],
    "fonte": "Consenso ADA/APA 2004; Maudsley Prescribing Guidelines 2025"
+  },
+  {
+   "id": "minha-semana-saudavel",
+   "titulo": "Minha semana saudável com o remédio",
+   "subtitulo": "Pequenos hábitos, anotados dia a dia",
+   "publico": "Paciente",
+   "figura": "refeicoes-dia",
+   "figura_legenda": "Horários regulares ajudam a controlar a fome que alguns remédios aumentam.",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que anotar",
+     "texto": "Mudanças pequenas e repetidas funcionam melhor que dietas radicais. Anotar ajuda você a perceber o que já está dando certo e mostra à equipe onde é preciso mais apoio. Escolha **uma ou duas metas** por vez."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Ideias de metas",
+     "itens": [
+      {
+       "icone": "agua",
+       "t": "Trocar o refrigerante por água"
+      },
+      {
+       "icone": "caminhada",
+       "t": "Caminhar 20 a 30 minutos"
+      },
+      {
+       "icone": "prato",
+       "t": "Metade do prato com verduras"
+      },
+      {
+       "icone": "tela",
+       "t": "Comer longe da TV"
+      },
+      {
+       "icone": "comida",
+       "t": "Fruta no lanche"
+      },
+      {
+       "icone": "cama",
+       "t": "Deitar no mesmo horário"
+      }
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Minhas metas desta semana",
+     "linhas_vazias": 3
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Registro da semana",
+     "texto": "Marque com X o que conseguiu. Na última coluna, anote fome forte, beliscos ou o que atrapalhou.",
+     "colunas": [
+      "Dia",
+      "Meta 1",
+      "Meta 2",
+      "Movimento (min)",
+      "Fome forte (0 a 10)",
+      "Observação"
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Lembre",
+     "texto": "Não pare o remédio por causa do peso. Leve este registro à consulta: com ele, a equipe tem mais opções."
+    }
+   ],
+   "fonte": "Consenso ADA/APA 2004; Maudsley Prescribing Guidelines 2025; Guia Alimentar para a População Brasileira (Ministério da Saúde, 2014)"
   }
  ],
  "EPS e acatisia": [
@@ -721,6 +1758,11 @@
      "tipo": "texto",
      "titulo": "Por que acontece",
      "texto": "Os antipsicóticos agem na dopamina, uma substância do cérebro que também participa do controle dos movimentos. Por isso, alguns podem causar **efeitos nos músculos e nos movimentos**. São conhecidos pela sigla EPS (efeitos extrapiramidais). Eles têm tratamento, e avisar cedo faz diferença."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-movimentos",
+     "titulo": "Quando cada efeito costuma aparecer"
     },
     {
      "tipo": "tabela",
@@ -754,17 +1796,70 @@
      "texto": "A acatisia é muito desconfortável e às vezes é confundida com ansiedade ou piora da doença. Se você sente que \"não cabe na própria pele\", diga isso com essas palavras para a equipe. Ela pode aumentar a angústia e até pensamentos de se machucar, por isso **merece atenção rápida**. O tratamento costuma ser ajustar a dose, trocar o remédio ou acrescentar outro que alivie a inquietação."
     },
     {
+     "tipo": "escala",
+     "titulo": "Termômetro da inquietação",
+     "texto": "Use para contar à equipe o quanto a inquietação incomoda.",
+     "itens": [
+      {
+       "nivel": "0",
+       "texto": "Sem inquietação."
+      },
+      {
+       "nivel": "1",
+       "texto": "Leve: sinto por dentro, mas consigo ficar sentado."
+      },
+      {
+       "nivel": "2",
+       "texto": "Moderada: mexo as pernas, troco de posição, fica difícil ver TV ou comer sentado."
+      },
+      {
+       "nivel": "3",
+       "texto": "Forte: preciso levantar e andar; angústia grande. Avise a equipe logo."
+      },
+      {
+       "nivel": "4",
+       "texto": "Muito forte: não consigo ficar parado nem um minuto, desespero ou ideias de me machucar. Procure atendimento hoje."
+      }
+     ],
+     "sentido": "alto_ruim"
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Notei algo diferente nos movimentos",
+     "itens": [
+      {
+       "t": "Músculos travados com dificuldade para respirar ou engolir?",
+       "sim": "emergência ou SAMU 192 agora.",
+       "nao": "siga abaixo."
+      },
+      {
+       "t": "Inquietação forte com ideias de se machucar?",
+       "sim": "procure atendimento hoje.",
+       "nao": "siga abaixo."
+      },
+      {
+       "t": "Avise a equipe nos próximos dias",
+       "d": "Conte o que sente, desde quando e se mudou a dose.",
+       "icone": "telefone"
+      },
+      {
+       "t": "Continue o remédio como está",
+       "d": "Não pare nem aumente por conta própria.",
+       "icone": "remedio"
+      }
+     ]
+    },
+    {
      "tipo": "fazer",
-     "titulo": "O que fazer",
+     "titulo": "Faça e evite",
      "sim": [
-      "Avisar a equipe logo que notar algo diferente nos movimentos.",
-      "Descrever o que sente e quando começou.",
-      "Levar a lista de todos os remédios que usa."
+      "Levar a lista de todos os remédios que usa.",
+      "Usar o termômetro para descrever a inquietação."
      ],
      "nao": [
       "Parar o antipsicótico de repente.",
       "Aumentar a dose por achar que é piora da doença.",
-      "Usar remédio para os movimentos (como biperideno) por conta própria ou por anos sem reavaliação."
+      "Usar biperideno por conta própria ou por anos sem reavaliação."
      ]
     }
    ],
@@ -799,6 +1894,12 @@
      ]
     },
     {
+     "tipo": "figura",
+     "figura": "iceberg",
+     "titulo": "Nem toda agitação é a doença",
+     "legenda": "Por trás da inquietação pode estar um efeito do remédio, como a acatisia."
+    },
+    {
      "tipo": "fazer",
      "titulo": "Como ajudar",
      "sim": [
@@ -812,9 +1913,15 @@
      ]
     },
     {
-     "tipo": "anotar",
-     "titulo": "O que observei (data e descrição)",
-     "linhas_vazias": 5
+     "tipo": "tabela",
+     "titulo": "O que observei",
+     "colunas": [
+      "Data",
+      "O que vi",
+      "Mudou remédio ou dose?",
+      "Nota da inquietação (0 a 4)"
+     ],
+     "linhas_vazias": 7
     }
    ],
    "ajuda": [
@@ -823,6 +1930,83 @@
     "Falas de se machucar ou de morte."
    ],
    "fonte": "Maudsley Prescribing Guidelines 2025"
+  },
+  {
+   "id": "acatisia-diario",
+   "titulo": "Acatisia: medir e registrar a inquietação",
+   "subtitulo": "Quando o remédio deixa a pessoa sem conseguir ficar parada",
+   "publico": "Paciente e família",
+   "figura": "termometro",
+   "figura_legenda": "Use a mesma ideia do termômetro: quanto mais alta a nota, mais rápido avisar a equipe.",
+   "figura_posicao": "fim",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Como é a acatisia",
+     "texto": "A acatisia é uma **inquietação por dentro**, uma sensação de \"não caber na própria pele\". A pessoa precisa mexer as pernas, levantar, andar de um lado para o outro. Ela costuma aparecer dias a semanas depois de começar ou aumentar um antipsicótico, e às vezes com antidepressivos.\n\nÉ fácil confundir com ansiedade ou piora da doença. Por isso, registrar ajuda a equipe a decidir: baixar a dose, trocar o remédio ou acrescentar outro que alivia (como propranolol ou mirtazapina em dose baixa)."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Sinais que se veem",
+     "itens": [
+      {
+       "icone": "caminhada",
+       "t": "Andar sem parar"
+      },
+      {
+       "icone": "mao",
+       "t": "Mexer mãos e pernas"
+      },
+      {
+       "icone": "pausa",
+       "t": "Não conseguir ficar sentado"
+      },
+      {
+       "icone": "cama",
+       "t": "Dificuldade para deitar e dormir"
+      },
+      {
+       "icone": "triste",
+       "t": "Angústia e irritação"
+      },
+      {
+       "icone": "relogio",
+       "t": "Começou após mudar o remédio"
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu registro de 2 semanas",
+     "texto": "Nota de 0 (nada) a 4 (muito forte). Anote o horário do remédio e o que ajudou.",
+     "colunas": [
+      "Data",
+      "Nota (0 a 4)",
+      "Horário do remédio",
+      "Pior momento do dia",
+      "O que ajudou"
+     ],
+     "linhas_vazias": 14
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Tenho sensibilidade a antipsicóticos",
+     "icone": "alerta",
+     "texto": "Já tive efeitos nos movimentos (acatisia ou distonia) com antipsicóticos.",
+     "itens": [
+      "Remédio que causou: ______________________",
+      "O que aconteceu: ______________________",
+      "O que ajudou: ______________________",
+      "Equipe: ______________________"
+     ]
+    }
+   ],
+   "ajuda": [
+    "Inquietação muito forte com desespero ou pensamentos de se machucar.",
+    "Músculos travados com dificuldade para respirar ou engolir.",
+    "Febre alta com rigidez muscular forte, suor e confusão."
+   ],
+   "fonte": "Barnes Akathisia Rating Scale (Barnes, 1989); Maudsley Prescribing Guidelines 2025"
   }
  ],
  "Hiperprolactinemia": [
@@ -838,25 +2022,71 @@
      "texto": "A prolactina é um hormônio que, entre outras funções, produz o leite depois do parto. Alguns remédios, principalmente certos antipsicóticos (como risperidona, paliperidona, amissulprida, sulpirida e haloperidol), podem **aumentar a prolactina**. Quando ela fica alta por muito tempo, os hormônios sexuais caem.\n\nMuita gente sente vergonha de falar disso ou acha que não tem relação com o remédio. Tem, e **existe o que fazer**."
     },
     {
-     "tipo": "checklist",
+     "tipo": "figura",
+     "figura": "pe-prolactina",
+     "titulo": "Por que acontece"
+    },
+    {
+     "tipo": "icones",
      "titulo": "Sinais para contar à equipe",
      "itens": [
-      "Menstruação irregular ou que parou.",
-      "Saída de leite ou líquido pelas mamas.",
-      "Aumento ou dor nas mamas (também em homens).",
-      "Menos desejo sexual.",
-      "Dificuldade de ereção ou para chegar ao orgasmo.",
-      "Dificuldade para engravidar."
+      {
+       "icone": "calendario",
+       "t": "Menstruação",
+       "d": "Irregular ou parou."
+      },
+      {
+       "icone": "bebe",
+       "t": "Leite nas mamas",
+       "d": "Saída de leite ou líquido, sem estar amamentando."
+      },
+      {
+       "icone": "coracao",
+       "t": "Mamas",
+       "d": "Aumento ou dor, também em homens."
+      },
+      {
+       "icone": "cama",
+       "t": "Desejo",
+       "d": "Menos vontade de ter relações."
+      },
+      {
+       "icone": "mao",
+       "t": "Ereção e orgasmo",
+       "d": "Dificuldade de ereção ou para chegar ao orgasmo."
+      },
+      {
+       "icone": "familia",
+       "t": "Fertilidade",
+       "d": "Dificuldade para engravidar."
+      }
      ]
     },
     {
-     "tipo": "lista",
+     "tipo": "fluxo",
      "titulo": "O que a equipe pode fazer",
      "itens": [
-      "Pedir um exame de sangue da prolactina e outros exames, como teste de gravidez e tireoide.",
-      "Diminuir a dose ou trocar por um remédio que mexe menos com a prolactina.",
-      "Associar um segundo remédio que ajuda a baixar a prolactina.",
-      "Se o valor for muito alto ou houver dor de cabeça e alteração da visão, investigar a hipófise com exame de imagem."
+      {
+       "t": "Exame de sangue",
+       "d": "Prolactina, teste de gravidez e tireoide, entre outros.",
+       "icone": "termometro"
+      },
+      {
+       "t": "A causa é o remédio?",
+       "sim": "ajustar a dose ou trocar por outro que mexe menos com a prolactina (a troca é planejada).",
+       "nao": "investigar outras causas."
+      },
+      {
+       "t": "Não dá para trocar?",
+       "d": "Associar um segundo remédio que ajuda a baixar a prolactina, como aripiprazol em dose baixa.",
+       "icone": "remedio"
+      },
+      {
+       "t": "Valor muito alto, dor de cabeça ou visão alterada",
+       "d": "Exame de imagem da hipófise.",
+       "icone": "alerta",
+       "alerta": true
+      }
      ]
     },
     {
@@ -879,6 +2109,55 @@
     "Dor de cabeça forte e persistente com alteração da visão."
    ],
    "fonte": "Endocrine Society Clinical Practice Guideline 2011; Maudsley Prescribing Guidelines 2025"
+  },
+  {
+   "id": "registro-prolactina",
+   "titulo": "Perguntas e registro para a consulta",
+   "subtitulo": "Chegar preparado torna a conversa mais fácil",
+   "publico": "Paciente",
+   "figura": "sinapse",
+   "figura_legenda": "Alguns antipsicóticos bloqueiam a dopamina também na hipófise, e a prolactina sobe.",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que levar anotado",
+     "texto": "É comum ficar sem jeito de falar sobre menstruação, mamas ou sexo na consulta. Levar as perguntas escritas ajuda. Você pode simplesmente entregar esta folha à equipe."
+    },
+    {
+     "tipo": "checklist",
+     "titulo": "Perguntas que posso fazer",
+     "itens": [
+      "Meu remédio pode aumentar a prolactina?",
+      "Preciso fazer o exame de prolactina?",
+      "Existe opção que mexa menos com isso?",
+      "Quanto tempo leva para melhorar depois de uma troca?",
+      "Que método para evitar gravidez combina com meu tratamento?",
+      "Isso pode afetar meus ossos?"
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu registro mensal",
+     "texto": "Marque S (sim) ou N (não) e anote detalhes.",
+     "colunas": [
+      "Mês",
+      "Menstruação normal?",
+      "Leite ou dor nas mamas?",
+      "Desejo ou ereção mudou?",
+      "Observações"
+     ],
+     "linhas_vazias": 6
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Outras dúvidas",
+     "linhas_vazias": 4
+    }
+   ],
+   "ajuda": [
+    "Dor de cabeça forte e persistente com alteração da visão."
+   ],
+   "fonte": "Endocrine Society Clinical Practice Guideline 2011; Maudsley Prescribing Guidelines 2025"
   }
  ],
  "Discinesia tardia": [
@@ -894,6 +2173,29 @@
      "texto": "A discinesia tardia são **movimentos que a pessoa não controla**, que podem aparecer depois de meses ou anos de uso de antipsicóticos e de alguns remédios para enjoo (como metoclopramida). O nome \"tardia\" vem daí: ela surge tarde.\n\nÉ mais comum com antipsicóticos mais antigos, em pessoas mais velhas e em mulheres, mas pode acontecer com qualquer antipsicótico. Muitas vezes a própria pessoa não percebe, e quem nota é a família."
     },
     {
+     "tipo": "figura",
+     "figura": "pe-movimentos",
+     "titulo": "Quando cada efeito costuma aparecer"
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "Quando costuma aparecer",
+     "itens": [
+      {
+       "quando": "Primeiros dias",
+       "o_que": "Distonia aguda (músculos travados). Não é discinesia tardia."
+      },
+      {
+       "quando": "Semanas",
+       "o_que": "Acatisia e parkinsonismo."
+      },
+      {
+       "quando": "Meses a anos",
+       "o_que": "**Discinesia tardia**: movimentos repetitivos de boca, língua, rosto ou corpo."
+      }
+     ]
+    },
+    {
      "tipo": "checklist",
      "titulo": "Como pode aparecer",
      "itens": [
@@ -906,13 +2208,29 @@
      ]
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "O que a equipe faz",
      "itens": [
-      "Examina os movimentos regularmente, muitas vezes com uma escala própria.",
-      "Revê a necessidade, a dose e o tipo de antipsicótico. Trocar para clozapina ou quetiapina pode ajudar.",
-      "Suspende, se possível, remédios que pioram o quadro, como biperideno e outros anticolinérgicos.",
-      "Existem remédios específicos para discinesia tardia em outros países, mas eles ainda não estão disponíveis no Brasil."
+      {
+       "icone": "lista",
+       "t": "Examina com escala",
+       "d": "Pelo menos uma vez por ano, ou mais em quem tem risco."
+      },
+      {
+       "icone": "remedio",
+       "t": "Revê o antipsicótico",
+       "d": "Dose e tipo. Trocar para clozapina ou quetiapina pode ajudar."
+      },
+      {
+       "icone": "proibido",
+       "t": "Tira o que piora",
+       "d": "Biperideno e outros anticolinérgicos, se possível."
+      },
+      {
+       "icone": "medico",
+       "t": "Remédios específicos",
+       "d": "A deutetrabenazina já tem registro no Brasil; o acesso ainda é limitado pelo custo."
+      }
      ]
     },
     {
@@ -935,6 +2253,73 @@
     }
    ],
    "fonte": "DSM-5-TR (APA, 2022); APA Practice Guideline for Schizophrenia 2020; Maudsley Prescribing Guidelines 2025"
+  },
+  {
+   "id": "registro-discinesia",
+   "titulo": "Para a família: observar e registrar os movimentos",
+   "subtitulo": "Quem convive costuma perceber primeiro",
+   "publico": "Família",
+   "figura": "iceberg",
+   "figura_legenda": "Um movimento estranho pode ter várias causas. Registrar ajuda a equipe a descobrir qual.",
+   "figura_posicao": "fim",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que a família ajuda",
+     "texto": "Na discinesia tardia, a própria pessoa muitas vezes **não percebe** os movimentos. Eles podem piorar com estresse e sumir durante o sono. Observar com calma, sem chamar atenção na frente de outras pessoas, e contar à equipe é uma grande ajuda."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Onde olhar",
+     "itens": [
+      {
+       "icone": "sorriso",
+       "t": "Boca e língua",
+       "d": "Mastigar sem comida, língua para fora, estalar os lábios."
+      },
+      {
+       "icone": "luz",
+       "t": "Olhos e rosto",
+       "d": "Piscar muito, caretas."
+      },
+      {
+       "icone": "mao",
+       "t": "Mãos e dedos",
+       "d": "Movimentos como tocar piano."
+      },
+      {
+       "icone": "caminhada",
+       "t": "Pés e tronco",
+       "d": "Balançar o corpo ou os quadris, bater os pés."
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Registro de observações",
+     "colunas": [
+      "Data",
+      "Parte do corpo",
+      "Como é o movimento",
+      "Atrapalha? (S ou N)",
+      "Observação"
+     ],
+     "linhas_vazias": 7
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Como ajudar",
+     "sim": [
+      "Filmar com o celular, com permissão da pessoa, para mostrar à equipe.",
+      "Contar sobre remédios para enjoo ou estômago em uso."
+     ],
+     "nao": [
+      "Fazer piada ou chamar atenção em público.",
+      "Parar o antipsicótico por conta própria."
+     ]
+    }
+   ],
+   "fonte": "AIMS (Guy, 1976); APA Practice Guideline for Schizophrenia 2020; Maudsley Prescribing Guidelines 2025"
   }
  ],
  "Disfunção sexual": [
@@ -950,6 +2335,11 @@
      "texto": "Mudanças na vida sexual são um dos efeitos mais comuns de alguns remédios, principalmente dos antidepressivos (como sertralina, fluoxetina, paroxetina, escitalopram, venlafaxina e duloxetina). Podem afetar **até metade das pessoas** que usam esses remédios. Alguns antipsicóticos também podem causar, por aumento da prolactina.\n\nMuita gente desiste do tratamento por isso e não conta ao médico. Falar sobre o assunto é normal na consulta e **abre caminho para soluções**."
     },
     {
+     "tipo": "figura",
+     "figura": "pe-sexual",
+     "titulo": "O que pode ser feito"
+    },
+    {
      "tipo": "checklist",
      "titulo": "O que pode acontecer",
      "itens": [
@@ -961,19 +2351,62 @@
      ]
     },
     {
-     "tipo": "texto",
+     "tipo": "icones",
      "titulo": "Nem sempre é só o remédio",
-     "texto": "A própria depressão e a ansiedade diminuem o desejo. Álcool, cigarro, diabetes, pressão alta, outros remédios, cansaço e problemas no relacionamento também contam. A equipe vai olhar para tudo isso junto com você."
+     "texto": "A equipe vai olhar para tudo isso junto com você.",
+     "itens": [
+      {
+       "icone": "triste",
+       "t": "Depressão e ansiedade",
+       "d": "Diminuem o desejo por si mesmas."
+      },
+      {
+       "icone": "alcool",
+       "t": "Álcool e drogas"
+      },
+      {
+       "icone": "cigarro",
+       "t": "Cigarro"
+      },
+      {
+       "icone": "coracao",
+       "t": "Diabetes e pressão alta"
+      },
+      {
+       "icone": "cama",
+       "t": "Cansaço e sono ruim"
+      },
+      {
+       "icone": "conversa",
+       "t": "Relacionamento",
+       "d": "Conflitos e pouca conversa."
+      }
+     ]
     },
     {
-     "tipo": "lista",
+     "tipo": "fluxo",
      "titulo": "Opções que a equipe pode discutir",
      "itens": [
-      "Aguardar algumas semanas, pois às vezes o efeito diminui.",
-      "Ajustar a dose.",
-      "Trocar para um remédio com menos efeito sexual (como bupropiona, mirtazapina, vortioxetina ou agomelatina).",
-      "Associar outro remédio que ajuda a reduzir o efeito.",
-      "Usar remédio para a ereção, quando indicado."
+      {
+       "t": "Esperar algumas semanas",
+       "d": "Às vezes o efeito diminui sozinho.",
+       "icone": "calendario"
+      },
+      {
+       "t": "Ajustar a dose",
+       "d": "Sempre com a equipe.",
+       "icone": "remedio"
+      },
+      {
+       "t": "Trocar de remédio",
+       "d": "Por um com menos efeito sexual, como bupropiona, mirtazapina, vortioxetina ou agomelatina.",
+       "icone": "chave"
+      },
+      {
+       "t": "Associar outro remédio",
+       "d": "Que reduz o efeito, ou remédio para ereção quando indicado.",
+       "icone": "medico"
+      }
      ]
     },
     {
@@ -995,6 +2428,59 @@
     }
    ],
    "fonte": "DSM-5-TR (APA, 2022); CANMAT 2023; Maudsley Prescribing Guidelines 2025"
+  },
+  {
+   "id": "conversar-sexualidade",
+   "titulo": "Como falar de sexo na consulta",
+   "subtitulo": "Frases prontas e um registro simples",
+   "publico": "Paciente",
+   "figura": "curva-remedio",
+   "figura_legenda": "Alguns efeitos diminuem com as semanas; outros não. Por isso vale acompanhar e contar.",
+   "figura_posicao": "fim",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Você pode começar assim",
+     "texto": "Muita gente não sabe como tocar no assunto. A equipe está acostumada e não vai julgar. Frases simples já bastam:\n\n\"Desde que comecei o remédio, minha vida sexual mudou.\"\n\n\"Estou com menos vontade\" ou \"estou demorando muito para chegar ao orgasmo\".\n\n\"Pensei em parar o remédio por causa disso.\""
+    },
+    {
+     "tipo": "checklist",
+     "titulo": "O que mudou para mim",
+     "itens": [
+      "Vontade",
+      "Excitação ou lubrificação",
+      "Ereção",
+      "Orgasmo",
+      "Ejaculação",
+      "Isso afeta meu relacionamento"
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu registro",
+     "texto": "Anote a cada semana. Nota de 0 (muito ruim) a 10 (como antes do remédio).",
+     "colunas": [
+      "Semana",
+      "Vontade (0 a 10)",
+      "Orgasmo (0 a 10)",
+      "Humor (0 a 10)",
+      "Observações"
+     ],
+     "linhas_vazias": 8
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Para entregar na consulta",
+     "icone": "conversa",
+     "texto": "Quero conversar sobre efeitos do remédio na minha vida sexual.",
+     "itens": [
+      "Remédio: ______________________",
+      "Desde quando: ______________________",
+      "O que mudou: ______________________"
+     ]
+    }
+   ],
+   "fonte": "CANMAT 2023; Maudsley Prescribing Guidelines 2025"
   }
  ],
  "Sialorreia": [
@@ -1010,23 +2496,59 @@
      "texto": "Excesso de saliva é um efeito muito comum da clozapina, e **costuma piorar à noite**. O remédio aumenta a saliva e diminui o reflexo de engolir. Não é perigoso na maioria das vezes, mas incomoda, dá vergonha e pode levar a engasgos. Por isso, merece ser tratado e não apenas tolerado."
     },
     {
-     "tipo": "lista",
+     "tipo": "figura",
+     "figura": "pe-salivacao",
+     "titulo": "Dicas práticas"
+    },
+    {
+     "tipo": "icones",
      "titulo": "Dicas para a noite",
      "itens": [
-      "Coloque uma toalha sobre o travesseiro.",
-      "Durma de lado e com a cabeceira um pouco mais alta.",
-      "Pergunte à equipe se é possível mudar o horário ou a divisão da dose noturna."
+      {
+       "icone": "cama",
+       "t": "Toalha no travesseiro",
+       "d": "Protege e facilita a troca."
+      },
+      {
+       "icone": "lua",
+       "t": "Dormir de lado",
+       "d": "Com a cabeceira um pouco mais alta."
+      },
+      {
+       "icone": "relogio",
+       "t": "Horário da dose",
+       "d": "Pergunte se dá para mudar a divisão da dose da noite."
+      }
      ]
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Dicas para o dia",
      "itens": [
-      "Mascar chiclete sem açúcar estimula a pessoa a engolir com mais frequência.",
-      "Lembre-se de engolir a saliva de vez em quando, principalmente ao conversar.",
-      "Leve um lenço no bolso.",
-      "Lave e seque bem a pele ao redor da boca para evitar assaduras.",
-      "Mantenha a higiene da boca e as visitas ao dentista."
+      {
+       "icone": "sorriso",
+       "t": "Chiclete sem açúcar",
+       "d": "Estimula a engolir com mais frequência."
+      },
+      {
+       "icone": "conversa",
+       "t": "Lembrar de engolir",
+       "d": "Principalmente ao conversar."
+      },
+      {
+       "icone": "mao",
+       "t": "Lenço no bolso"
+      },
+      {
+       "icone": "banho",
+       "t": "Pele seca",
+       "d": "Lave e seque ao redor da boca para evitar assaduras."
+      },
+      {
+       "icone": "medico",
+       "t": "Dentista",
+       "d": "Higiene da boca em dia."
+      }
      ]
     },
     {
@@ -1038,12 +2560,106 @@
      "tipo": "destaque",
      "titulo": "Intestino preso também importa",
      "texto": "A clozapina costuma prender o intestino, às vezes de forma grave. Conte à equipe se estiver há mais de 2 ou 3 dias sem evacuar."
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Uso clozapina: sinais de alarme",
+     "icone": "alerta",
+     "texto": "Procure atendimento no mesmo dia e mostre este cartão se tiver:",
+     "itens": [
+      "Febre, dor de garganta ou feridas na boca (infecção).",
+      "Vários dias sem evacuar, barriga inchada ou dor forte.",
+      "Dor no peito, falta de ar ou coração disparado, principalmente nos primeiros 2 meses.",
+      "Tosse com catarro e febre depois de engasgos.",
+      "Convulsão ou sonolência muito forte.",
+      "Meu próximo exame de sangue: ____/____/______"
+     ]
     }
    ],
    "ajuda": [
     "Febre, tosse com catarro ou falta de ar (pode ser pneumonia por engasgo).",
     "Engasgos frequentes ou dificuldade para engolir.",
     "Barriga inchada e dura, dor forte, vômitos ou vários dias sem evacuar."
+   ],
+   "fonte": "Maudsley Prescribing Guidelines 2025; Meyer e Stahl, The Clozapine Handbook 2019"
+  },
+  {
+   "id": "cartao-clozapina",
+   "titulo": "Clozapina: exames e sinais de alarme",
+   "subtitulo": "O cuidado que torna o remédio seguro",
+   "publico": "Paciente e família",
+   "figura": "clozapina-exames",
+   "figura_legenda": "O calendário do hemograma. Sem o resultado, a farmácia não entrega o remédio.",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que tantos cuidados",
+     "texto": "A clozapina é um dos remédios mais eficazes para a esquizofrenia que não melhorou com outros tratamentos. Em poucas pessoas, ela pode baixar as **células de defesa do sangue**, prender muito o **intestino** ou inflamar o **coração** no início. Os exames e a atenção aos sinais tornam esses riscos raros e manejáveis."
+    },
+    {
+     "tipo": "semaforo",
+     "titulo": "Sinais do dia a dia",
+     "verde": [
+      "Salivação à noite, sonolência leve, tontura ao levantar que passa.",
+      "Exames em dia."
+     ],
+     "amarelo": [
+      "2 a 3 dias sem evacuar.",
+      "Salivação com engasgos.",
+      "Ganho de peso rápido.",
+      "Esqueceu doses por 2 dias ou mais: não retome sozinho, ligue para a equipe."
+     ],
+     "vermelho": [
+      "Febre, dor de garganta, feridas na boca.",
+      "Barriga dura e dolorida, vômitos.",
+      "Dor no peito, falta de ar, coração disparado.",
+      "Convulsão."
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Hábitos que protegem",
+     "itens": [
+      {
+       "icone": "agua",
+       "t": "Água e fibras",
+       "d": "Frutas, verduras, feijão."
+      },
+      {
+       "icone": "caminhada",
+       "t": "Movimento",
+       "d": "Ajuda o intestino a funcionar."
+      },
+      {
+       "icone": "calendario",
+       "t": "Exames na data",
+       "d": "Hemograma conforme o calendário."
+      },
+      {
+       "icone": "cigarro",
+       "t": "Cigarro",
+       "d": "Parar ou voltar a fumar muda o nível do remédio. Avise a equipe."
+      }
+     ]
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Uso clozapina",
+     "icone": "alerta",
+     "texto": "Em caso de febre, dor no peito, falta de ar ou intestino parado, procure atendimento e mostre este cartão.",
+     "itens": [
+      "Nome: ______________________",
+      "Serviço: ______________________",
+      "Telefone da equipe: ______________________",
+      "Último hemograma: ____/____/______"
+     ]
+    }
+   ],
+   "ajuda": [
+    "Febre, dor de garganta ou feridas na boca.",
+    "Dor no peito, falta de ar ou coração disparado.",
+    "Barriga inchada e dura, dor forte, vômitos ou vários dias sem evacuar.",
+    "Convulsão."
    ],
    "fonte": "Maudsley Prescribing Guidelines 2025; Meyer e Stahl, The Clozapine Handbook 2019"
   }
@@ -1054,7 +2670,7 @@
    "titulo": "Tremor causado por remédios e o lítio",
    "subtitulo": "Quando é esperado e quando é sinal de alerta",
    "publico": "Paciente e família",
-   "figura": "semaforo",
+   "figura": "litio-faixa",
    "blocos": [
     {
      "tipo": "texto",
@@ -1062,23 +2678,54 @@
      "texto": "Alguns remédios podem causar um **tremor fino nas mãos**, que aparece mais quando você segura algo, escreve ou estica os braços. Os mais ligados a isso são o **lítio**, o valproato e alguns antidepressivos.\n\nCom o lítio, o tremor fino é comum no início do tratamento e muitas vezes diminui com o tempo. Ele não significa, sozinho, que há algo errado. Mas um **tremor forte e grosseiro** pode ser sinal de que o nível de lítio no sangue está alto demais."
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "O que pode piorar o tremor",
      "itens": [
-      "Café, chá-preto, chimarrão, refrigerantes de cola e energéticos.",
-      "Ansiedade, estresse e cansaço.",
-      "Álcool e a ressaca.",
-      "Dose mais alta ou nível de lítio mais alto."
+      {
+       "icone": "cafe",
+       "t": "Cafeína",
+       "d": "Café, chá-preto, chimarrão, cola, energético."
+      },
+      {
+       "icone": "termometro",
+       "t": "Ansiedade e estresse"
+      },
+      {
+       "icone": "cama",
+       "t": "Cansaço e sono ruim"
+      },
+      {
+       "icone": "alcool",
+       "t": "Álcool e ressaca"
+      },
+      {
+       "icone": "remedio",
+       "t": "Dose ou nível mais alto"
+      }
      ]
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "O que pode ajudar",
      "itens": [
-      "Reduzir a cafeína.",
-      "Tomar o remédio sempre do jeito que foi prescrito.",
-      "Fazer os exames de nível de lítio nas datas marcadas.",
-      "A equipe pode ajustar a dose, o horário ou a forma do remédio, ou indicar outro remédio para o tremor (como propranolol)."
+      {
+       "icone": "proibido",
+       "t": "Menos cafeína"
+      },
+      {
+       "icone": "relogio",
+       "t": "Tomar como prescrito"
+      },
+      {
+       "icone": "calendario",
+       "t": "Exames na data",
+       "d": "Nível de lítio no sangue."
+      },
+      {
+       "icone": "medico",
+       "t": "Ajustes pela equipe",
+       "d": "Dose, horário, forma do remédio ou propranolol."
+      }
      ]
     },
     {
@@ -1109,7 +2756,80 @@
     "Tremor grosseiro com vômitos, diarreia, desequilíbrio, fala enrolada ou confusão em quem usa lítio.",
     "Sonolência forte ou convulsão."
    ],
-   "fonte": "DSM-5-TR (APA, 2022); CANMAT/ISBD 2018; Maudsley Prescribing Guidelines 2025"
+   "fonte": "DSM-5-TR (APA, 2022); CANMAT/ISBD 2018; Maudsley Prescribing Guidelines 2025",
+   "figura_legenda": "Tremor forte e grosseiro pode indicar que o lítio passou da faixa segura.",
+   "figura_posicao": "fim"
+  },
+  {
+   "id": "registro-tremor",
+   "titulo": "Meu registro do tremor",
+   "subtitulo": "Ajuda a equipe a separar o tremor esperado do sinal de alerta",
+   "publico": "Paciente e família",
+   "figura": "litio-faixa",
+   "figura_legenda": "Para quem usa lítio: o nível no sangue orienta a equipe.",
+   "blocos": [
+    {
+     "tipo": "escala",
+     "titulo": "Quanto o tremor atrapalha",
+     "itens": [
+      {
+       "nivel": "0",
+       "texto": "Sem tremor."
+      },
+      {
+       "nivel": "1",
+       "texto": "Leve: percebo, mas ninguém nota."
+      },
+      {
+       "nivel": "2",
+       "texto": "Moderado: derrama líquido ou a letra muda."
+      },
+      {
+       "nivel": "3",
+       "texto": "Forte: difícil comer, beber ou escrever. Avise a equipe."
+      },
+      {
+       "nivel": "4",
+       "texto": "Grosseiro, com vômitos, diarreia, desequilíbrio ou confusão: emergência."
+      }
+     ],
+     "sentido": "alto_ruim"
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Teste simples em casa",
+     "texto": "Uma vez por semana, escreva seu nome e desenhe uma espiral no mesmo papel. Compare as semanas e leve à consulta. Faça sempre no mesmo horário, de preferência antes do café."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Registro de 2 semanas",
+     "colunas": [
+      "Data",
+      "Nota (0 a 4)",
+      "Café ou álcool?",
+      "Diarreia, vômito ou calor?",
+      "Observações"
+     ],
+     "linhas_vazias": 14
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Uso lítio",
+     "icone": "alerta",
+     "texto": "Evite anti-inflamatórios e diuréticos sem falar com a equipe. Beba água, principalmente no calor.",
+     "itens": [
+      "Sinais de excesso: tremor forte, vômitos, diarreia, fala enrolada, andar cambaleante, confusão.",
+      "Nesses casos: não tome a próxima dose e procure emergência.",
+      "Último nível de lítio: ________ em ____/____/______",
+      "Telefone da equipe: ______________________"
+     ]
+    }
+   ],
+   "ajuda": [
+    "Tremor grosseiro com vômitos, diarreia, desequilíbrio, fala enrolada ou confusão em quem usa lítio.",
+    "Sonolência forte ou convulsão."
+   ],
+   "fonte": "CANMAT/ISBD 2018; Maudsley Prescribing Guidelines 2025"
   }
  ]
 }

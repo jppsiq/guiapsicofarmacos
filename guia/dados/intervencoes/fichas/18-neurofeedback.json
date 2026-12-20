@@ -1,0 +1,571 @@
+{
+ "id": "neurofeedback",
+ "nome": "Neurofeedback e biofeedback",
+ "nome_curto": "Neurofeedback",
+ "siglas": [
+  "NFB",
+  "EEG-NF",
+  "HRV-BF"
+ ],
+ "sinonimos": [
+  "neurorretroalimentação",
+  "biofeedback de EEG",
+  "neuroterapia",
+  "biofeedback de variabilidade da frequência cardíaca",
+  "fMRI neurofeedback"
+ ],
+ "grupo": "autorregulacao",
+ "situacao": "X",
+ "situacao_nota": "Amplamente ofertado em clínicas privadas no Brasil, mas com eficácia específica não demonstrada nos ensaios cegos para a principal indicação anunciada (TDAH). Não há resolução do CFM que o reconheça como tratamento; os equipamentos de EEG e de biofeedback têm regularização na Anvisa como dispositivos de registro. O biofeedback periférico tem evidência melhor como adjuvante em ansiedade e cefaleia.",
+ "evidencia_global": "C",
+ "relacionadas": [
+  "tdcs",
+  "nervos-cranianos"
+ ],
+ "farmacos_ficha": [
+  "metilfenidato",
+  "lisdexanfetamina"
+ ],
+ "resumo": {
+  "uma_frase": "Treino em que o paciente vê em tempo real um sinal do próprio corpo (EEG, frequência cardíaca, tensão muscular) e aprende a modificá-lo; no TDAH, os ensaios com avaliação cega não mostram benefício além do placebo.",
+  "paragrafo": "O neurofeedback registra a atividade elétrica cerebral e devolve ao paciente, como imagem ou som, uma medida dela, recompensando mudanças na direção desejada. São 20 a 40 sessões. Estudos abertos e avaliações de pais mostram melhora no TDAH; quando o avaliador não sabe o tratamento recebido, ou quando o controle é um neurofeedback simulado, a diferença desaparece. Em TEPT, depressão e ansiedade, os dados são preliminares. O biofeedback periférico, sobretudo o de variabilidade da frequência cardíaca com respiração lenta, tem efeito moderado sobre ansiedade e estresse como adjuvante. São técnicas seguras; o principal dano é o custo e o atraso de tratamentos eficazes.",
+  "para_quem": "Biofeedback periférico: adjuvante em ansiedade, sintomas de estresse, cefaleia tensional e enxaqueca. Neurofeedback de EEG: opção de eficácia não comprovada no TDAH, a ser discutida com franqueza com famílias que a procuram; em pesquisa para TEPT, depressão e dependências.",
+  "como_e_feito": "Eletrodos no couro cabeludo (ou sensores de pulso, respiração ou músculo) ligados a um programa que transforma o sinal em um jogo ou animação. O paciente tenta, por tentativa e erro, manter o sinal na faixa recompensada. Sessões de 30 a 60 minutos, 1 a 3 vezes por semana."
+ },
+ "comparador": {
+  "sessoes": "Neurofeedback: 20 a 40; biofeedback de frequência cardíaca: 4 a 10, com prática diária",
+  "duracao": "30 a 60 minutos",
+  "anestesia": "Não",
+  "inicio_efeito": "Semanas",
+  "resposta": "TDAH: sem diferença do controle em avaliação cega; ansiedade (biofeedback): efeito moderado",
+  "remissao": "Sem dados consistentes",
+  "durabilidade": "Incerta",
+  "custo": "Alto pelo número de sessões; sem cobertura obrigatória",
+  "acesso": "Clínicas privadas; oferta sem padronização"
+ },
+ "visao_geral": {
+  "texto": "A ideia é atraente: se um transtorno se associa a um padrão de atividade cerebral, treinar o cérebro a mudar esse padrão trataria o transtorno sem remédio. No TDAH, o padrão seria o excesso de ondas lentas (teta) e a falta de ondas rápidas (beta) em regiões frontais e centrais. Trinta anos de pesquisa trouxeram duas conclusões. As pessoas conseguem aprender a modificar o sinal treinado. E a melhora clínica observada não depende de o retorno ser verdadeiro: grupos que recebem um sinal simulado melhoram tanto quanto.\n\nIsso indica que o benefício vem de fatores inespecíficos: dezenas de horas de atenção individual, treino de ficar parado e concentrado, expectativa da família e do paciente, e o aparato tecnológico, que é um placebo potente. Além disso, a premissa enfraqueceu: a razão teta/beta elevada não se confirmou como marcador confiável de TDAH.\n\nO biofeedback periférico é mais simples e mais sólido. Ensinar o paciente a respirar a cerca de seis ciclos por minuto, com o traçado da frequência cardíaca na tela, aumenta a variabilidade da frequência e o tônus vagal e reduz sintomas de ansiedade. Funciona como uma técnica de relaxamento com retorno objetivo.",
+  "historia": "O condicionamento operante de ritmos do EEG foi demonstrado em gatos por Barry Sterman nos anos 1960 e aplicado à epilepsia. Joel Lubar adaptou o método ao TDAH nos anos 1970. A difusão comercial antecedeu os ensaios controlados, que só a partir de 2010 passaram a usar controles simulados e avaliadores cegos. O neurofeedback por ressonância funcional em tempo real surgiu nos anos 2000."
+ },
+ "mecanismo": {
+  "texto": "O princípio é o condicionamento operante. O sinal é medido, um parâmetro é extraído em tempo real e convertido em retorno perceptível, e o retorno funciona como reforço quando o parâmetro se move na direção definida. Com a repetição, o padrão recompensado se torna mais frequente.\n\nOs protocolos de EEG mais usados são: redução da razão teta/beta em Cz ou Fz; aumento do ritmo sensório-motor (12 a 15 Hz) em C3 ou C4; treino de potenciais corticais lentos, em que o paciente alterna entre negativar e positivar o potencial; e alfa/teta com olhos fechados, usado em trauma e dependências. Nos protocolos de ressonância funcional, o sinal é a atividade de uma região (amígdala, ínsula, cíngulo anterior) ou a conectividade entre regiões.\n\nNo biofeedback de variabilidade da frequência cardíaca, a respiração lenta na frequência de ressonância do barorreflexo (cerca de 0,1 Hz) produz oscilações amplas da frequência cardíaca, aumenta a sensibilidade do barorreflexo e a atividade vagal, com efeito sobre regiões centrais de regulação autonômica e emocional.",
+  "pontos": [
+   "Condicionamento operante de um sinal fisiológico mostrado em tempo real",
+   "EEG: teta/beta, ritmo sensório-motor, potenciais corticais lentos, alfa/teta",
+   "Ressonância funcional em tempo real: regiões profundas, uso em pesquisa",
+   "Variabilidade da frequência cardíaca: respiração a cerca de 6 por minuto e aumento do tônus vagal",
+   "Grande componente inespecífico: atenção, expectativa, treino de autocontrole"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "TDAH",
+   "populacao": "Crianças e adolescentes; adultos",
+   "papel": "X",
+   "evidencia": "A",
+   "status": "off-label",
+   "texto": "Metanálise de 38 ensaios randomizados (n = 2.472) não encontrou benefício sobre sintomas de TDAH quando o avaliador provavelmente não conhecia o tratamento (diferença padronizada de 0,04). O maior ensaio com controle simulado (n = 142) não mostrou superioridade em 13 e em 25 meses; os dois grupos melhoraram muito. Diretrizes europeias e o NICE não recomendam o neurofeedback como tratamento do TDAH.",
+   "fontes": [
+    "westwood2025",
+    "ican2021",
+    "cortese2016",
+    "nice2018"
+   ]
+  },
+  {
+   "condicao": "Transtornos de ansiedade",
+   "populacao": "Adultos com ansiedade e sintomas de estresse",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Biofeedback de variabilidade da frequência cardíaca: metanálise de 24 estudos mostrou redução grande de ansiedade e estresse autorrelatados, com comparadores heterogêneos; outra, com 58 estudos, encontrou efeito pequeno a moderado em vários desfechos. Útil como adjuvante de psicoterapia.",
+   "fontes": [
+    "goessl2017",
+    "lehrer2020"
+   ]
+  },
+  {
+   "condicao": "TEPT",
+   "populacao": "Adultos com TEPT crônico",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Ensaios pequenos de neurofeedback de EEG contra lista de espera mostram redução de sintomas; ensaios com controle simulado são poucos. Classificado como intervenção emergente em diretrizes de trauma.",
+   "fontes": [
+    "vanderkolk2016",
+    "istss2019"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Adultos com depressão maior",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Neurofeedback da amígdala por ressonância funcional, com evocação de memórias positivas, reduziu sintomas em ensaio com controle ativo (n = 36). Depende de equipamento de pesquisa.",
+   "fontes": [
+    "young2017"
+   ]
+  },
+  {
+   "condicao": "Cefaleia e enxaqueca",
+   "populacao": "Cefaleia tensional e enxaqueca",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Biofeedback de eletromiografia e de temperatura tem efeito moderado na prevenção, comparável ao de relaxamento, em metanálises.",
+   "fontes": [
+    "nestoriuc2008"
+   ]
+  },
+  {
+   "condicao": "Insônia",
+   "populacao": "Insônia crônica",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Ensaio com controle simulado não mostrou efeito específico do neurofeedback sobre o sono.",
+   "fontes": [
+    "schabus2017"
+   ]
+  },
+  {
+   "condicao": "Epilepsia",
+   "populacao": "Epilepsia refratária",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Metanálise de estudos pequenos sugere redução de crises com treino de ritmo sensório-motor ou de potenciais lentos; qualidade baixa.",
+   "fontes": [
+    "tan2009"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Equipamentos de EEG e de biofeedback são regularizados como dispositivos de registro e de treinamento; a regularização do aparelho não equivale a reconhecimento de eficácia terapêutica para um transtorno.",
+  "cfm": "Não há resolução que reconheça o neurofeedback como tratamento de transtornos mentais. O Conselho Federal de Psicologia admite o biofeedback como recurso técnico do psicólogo. A formação dos aplicadores no mercado é heterogênea e sem certificação oficial.",
+  "servico_equipe": "Clínicas privadas de psicologia, neuropsicologia e medicina. Não exige estrutura hospitalar.",
+  "sus": "Não disponível.",
+  "privado": "Sem cobertura obrigatória. Pacotes de 20 a 40 sessões têm custo total alto. A propaganda costuma prometer tratamento sem remédio para TDAH, autismo, ansiedade e outros, com apoio em mapeamento cerebral por EEG quantitativo, que não tem validade diagnóstica em psiquiatria.",
+  "consentimento": "A família deve ser informada de que os estudos cegos no TDAH não mostram efeito além do placebo, do custo total previsto e das alternativas com eficácia demonstrada.",
+  "ref_compartilhado": []
+ },
+ "evidencia_texto": "A história da evidência no TDAH é um exemplo de como o desenho do estudo muda a conclusão. Ensaios com avaliação por pais e professores que sabem do tratamento mostram efeito moderado. Ensaios com avaliadores provavelmente cegos mostram efeito próximo de zero. Ensaios com neurofeedback simulado mostram melhora grande e igual nos dois braços. A metanálise mais recente e ampla confirma esse padrão e encontra apenas um pequeno ganho em velocidade de processamento, de significado clínico duvidoso. Na análise restrita a protocolos considerados padrão (9 ensaios), houve ganho pequeno em avaliação provavelmente cega (diferença padronizada de 0,21), abaixo do limiar de relevância clínica.\n\nNos demais transtornos, a evidência é de ensaios pequenos, muitos com lista de espera como controle, o que superestima o efeito. O biofeedback de variabilidade da frequência cardíaca tem mais estudos e resultados mais consistentes, embora também com controles fracos.",
+ "evidencia": [
+  {
+   "desfecho": "Sintomas de TDAH, avaliador provavelmente cego",
+   "comparador": "Metanálise de 38 ensaios (n = 2.472)",
+   "resultado": "Diferença padronizada de 0,04, sem significância; sem efeito sobre desatenção ou hiperatividade isoladas",
+   "nnt": "·",
+   "durabilidade": "Sem efeito no seguimento",
+   "fontes": [
+    "westwood2025"
+   ]
+  },
+  {
+   "desfecho": "Desatenção em 13 e 25 meses",
+   "comparador": "Neurofeedback teta/beta contra simulado, 38 sessões (n = 142)",
+   "resultado": "Melhora grande e equivalente nos dois grupos",
+   "nnt": "·",
+   "durabilidade": "25 meses",
+   "fontes": [
+    "ican2021"
+   ]
+  },
+  {
+   "desfecho": "Sintomas de TDAH, avaliador não cego contra cego",
+   "comparador": "Metanálise de 13 ensaios",
+   "resultado": "Efeito de 0,35 com avaliadores próximos; 0,15 e não significativo com avaliadores cegos",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "cortese2016"
+   ]
+  },
+  {
+   "desfecho": "Ansiedade e estresse",
+   "comparador": "Metanálise de biofeedback de variabilidade da frequência cardíaca (24 estudos)",
+   "resultado": "Tamanho de efeito de 0,83 entre grupos",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "goessl2017"
+   ]
+  },
+  {
+   "desfecho": "Sintomas de TEPT",
+   "comparador": "Neurofeedback contra lista de espera (n = 52)",
+   "resultado": "Perda do diagnóstico em 73% contra 32%",
+   "nnt": "·",
+   "durabilidade": "1 mês",
+   "fontes": [
+    "vanderkolk2016"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "Não há contraindicações médicas formais. As restrições são de indicação.",
+  "absolutas": [],
+  "relativas": [
+   {
+    "item": "Substituição de tratamento eficaz (estimulante no TDAH moderado a grave, psicoterapia focada no trauma, antidepressivo em depressão grave)",
+    "conduta": "Não indicar como alternativa; se a família optar, manter o tratamento com evidência."
+   },
+   {
+    "item": "Epilepsia",
+    "conduta": "Protocolos que aumentam frequências lentas devem ser evitados; conduzir com neurologista."
+   },
+   {
+    "item": "Psicose ativa, dissociação grave",
+    "conduta": "Protocolos alfa/teta com olhos fechados podem intensificar sintomas."
+   },
+   {
+    "item": "Dificuldade financeira",
+    "conduta": "Considerar o custo de oportunidade."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "texto": "O ponto central da avaliação é o diagnóstico bem feito e a conversa honesta sobre expectativas.",
+  "anamnese": [
+   "Diagnóstico confirmado por avaliação clínica, e não por EEG quantitativo",
+   "Tratamentos de primeira linha já oferecidos e motivos de recusa",
+   "Expectativas da família e do paciente",
+   "Crises convulsivas"
+  ],
+  "exames": [
+   "Nenhum necessário",
+   "O EEG quantitativo não é requisito nem tem valor diagnóstico para TDAH ou outros transtornos psiquiátricos"
+  ],
+  "avaliacao": [
+   "Definir metas mensuráveis e prazo para reavaliar (por exemplo, 20 sessões)",
+   "Escalas preenchidas por professor ou por outro informante que não acompanha o treino"
+  ],
+  "escalas_basais": [
+   "SNAP-IV ou ASRS no TDAH",
+   "GAD-7 em ansiedade",
+   "PCL-5 em TEPT"
+  ],
+  "ajuste_farmacos": "Não suspender psicofármacos para iniciar. A retirada de estimulante para substituir por neurofeedback não tem respaldo.",
+  "ref_compartilhado": []
+ },
+ "tecnica": {
+  "equipamento": "Amplificador de EEG com 1 a 19 canais e programa de retorno em tempo real; ou sensores de fotopletismografia, cinta respiratória, eletromiografia e temperatura para o biofeedback periférico.",
+  "passos": [
+   {
+    "titulo": "Registro",
+    "texto": "Eletrodo ativo na posição definida pelo protocolo (Cz, Fz, C3 ou C4 no sistema 10-20), com referência e terra em mastoide ou lóbulo da orelha. Controle de impedância e de artefatos de piscar e de movimento.",
+    "figura": "neurofeedback-alca"
+   },
+   {
+    "titulo": "Processamento e limiares",
+    "texto": "O programa calcula em tempo real a potência nas faixas escolhidas e define limiares, ajustados para que o paciente seja recompensado em 60% a 80% do tempo."
+   },
+   {
+    "titulo": "Retorno",
+    "texto": "O parâmetro controla um jogo, um vídeo que clareia ou escurece, ou um som. O paciente é orientado a encontrar o estado mental que faz o retorno avançar, sem instrução explícita de como."
+   },
+   {
+    "titulo": "Generalização",
+    "texto": "Blocos sem retorno, para treinar a habilidade sem a tela, e tarefas para casa e para a escola."
+   },
+   {
+    "titulo": "Biofeedback de frequência cardíaca",
+    "texto": "Identifica-se a frequência respiratória que produz a maior oscilação da frequência cardíaca (entre 4,5 e 6,5 por minuto). O paciente respira nesse ritmo com guia visual por 10 a 20 minutos e pratica em casa duas vezes ao dia."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Teta/beta",
+    "valor": "Reduzir 4 a 8 Hz e aumentar 13 a 20 Hz em Cz ou Fz",
+    "nota": "TDAH; 30 a 40 sessões"
+   },
+   {
+    "nome": "Ritmo sensório-motor",
+    "valor": "Aumentar 12 a 15 Hz em C3, Cz ou C4",
+    "nota": "TDAH, epilepsia, insônia"
+   },
+   {
+    "nome": "Potenciais corticais lentos",
+    "valor": "Alternar negativação e positivação em Cz",
+    "nota": "TDAH, epilepsia"
+   },
+   {
+    "nome": "Alfa/teta",
+    "valor": "Olhos fechados, Pz",
+    "nota": "Trauma e dependências"
+   },
+   {
+    "nome": "Variabilidade da frequência cardíaca",
+    "valor": "Respiração a cerca de 6 por minuto, 20 minutos, 2 vezes ao dia",
+    "nota": "Ansiedade e estresse"
+   }
+  ],
+  "individualizacao": "A escolha de protocolo por mapeamento com EEG quantitativo é prática comercial comum, sem demonstração de que melhore o resultado."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Neurofeedback de EEG",
+    "sessoes": "20 a 40",
+    "frequencia": "1 a 3 por semana",
+    "objetivo": "Aprendizado do controle do sinal; reavaliação clínica na metade do curso."
+   },
+   {
+    "nome": "Biofeedback de frequência cardíaca",
+    "sessoes": "4 a 10",
+    "frequencia": "Semanal, com prática diária em casa",
+    "objetivo": "Autonomia na técnica de respiração."
+   }
+  ],
+  "criterios_resposta": "Melhora em escala preenchida por informante que não acompanha o treino, e em funcionamento escolar ou de trabalho. A mudança do sinal de EEG não é desfecho clínico.",
+  "quando_trocar": "Sem ganho clínico objetivo após 20 sessões, encerrar. No TDAH, oferecer ou retomar o tratamento de primeira linha desde o início."
+ },
+ "anestesia_monitorizacao": {
+  "texto": "Não se aplica.",
+  "farmacos": [],
+  "monitorar": [
+   "Evolução clínica por escalas a cada 10 sessões",
+   "Efeitos adversos leves"
+  ],
+  "criterios_alta": []
+ },
+ "efeitos_adversos_texto": "Técnicas seguras. Os danos relevantes são indiretos.",
+ "efeitos_adversos": [
+  {
+   "nome": "Cansaço, cefaleia e irritabilidade após a sessão",
+   "frequencia": "Ocasionais",
+   "descricao": "Sensação de esforço mental, dor de cabeça leve, sonolência ou, em crianças, agitação no fim do dia.",
+   "mecanismo": "Atenção sustentada prolongada.",
+   "manejo": "Sessões mais curtas."
+  },
+  {
+   "nome": "Tontura e formigamento no biofeedback respiratório",
+   "frequencia": "Ocasionais no início",
+   "descricao": "Cabeça leve e formigamento nas mãos quando o paciente respira fundo demais.",
+   "mecanismo": "Hiperventilação.",
+   "manejo": "Respirar lento e raso, sem aumentar o volume."
+  },
+  {
+   "nome": "Emergência de lembranças e sintomas dissociativos",
+   "frequencia": "Rara; protocolos alfa/teta",
+   "gravidade": "moderada",
+   "descricao": "Em estado de relaxamento profundo com olhos fechados, pacientes com trauma podem ter imagens intrusivas e sensação de irrealidade.",
+   "mecanismo": "Estado hipnagógico.",
+   "manejo": "Interromper; conduzir apenas com terapeuta habilitado em trauma."
+  },
+  {
+   "nome": "Custo e atraso de tratamento eficaz",
+   "frequencia": "O dano mais comum",
+   "gravidade": "moderada",
+   "descricao": "Meses de sessões e gasto elevado enquanto a criança segue com prejuízo escolar e social que responderia a tratamento com evidência.",
+   "mecanismo": "Substituição de intervenções eficazes.",
+   "prevencao": "Informação franca antes de começar; prazo definido para reavaliação.",
+   "manejo": "Manter o tratamento de primeira linha em paralelo."
+  }
+ ],
+ "interacoes_texto": "Não há interações farmacológicas. Alguns fármacos alteram o sinal treinado.",
+ "interacoes": [
+  {
+   "alvo": [
+    "sub:Estimulante"
+   ],
+   "rotulo": "Estimulantes",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Reduzem a potência teta e melhoram a atenção, o que facilita o treino. Não há razão para suspendê-los.",
+   "conduta": "Manter."
+  },
+  {
+   "alvo": [
+    "sub:Benzodiazepínico"
+   ],
+   "rotulo": "Benzodiazepínicos",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "Aumentam a atividade beta no EEG e reduzem a capacidade de aprendizado, o que pode confundir o treino.",
+   "conduta": "Registrar o uso; evitar dose antes da sessão."
+  },
+  {
+   "alvo": [
+    "propranolol"
+   ],
+   "rotulo": "Betabloqueadores",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "Alteram a frequência cardíaca e sua variabilidade, o que muda a leitura do biofeedback cardíaco.",
+   "conduta": "Considerar na interpretação."
+  }
+ ],
+ "manutencao": {
+  "texto": "Defensores descrevem efeitos que persistem após o fim do treino. Nos ensaios controlados, a melhora persistiu igualmente nos grupos de controle. No biofeedback respiratório, o benefício depende de manter a prática.",
+  "esquemas": [
+   "Sessões de reforço, sem evidência",
+   "Prática diária de respiração lenta no biofeedback cardíaco"
+  ],
+  "farmacoterapia": "Segue as indicações habituais do transtorno."
+ },
+ "populacoes": [
+  {
+   "grupo": "Crianças com TDAH",
+   "nivel": "evitar",
+   "texto": "Não recomendado como tratamento. Se a família insistir, não substituir intervenções eficazes e definir prazo de reavaliação."
+  },
+  {
+   "grupo": "Gestantes",
+   "nivel": "aceitavel",
+   "texto": "Biofeedback respiratório é opção segura para ansiedade."
+  },
+  {
+   "grupo": "Idosos",
+   "nivel": "aceitavel",
+   "texto": "Sem restrição; evidência escassa para queixas cognitivas."
+  },
+  {
+   "grupo": "Autismo",
+   "nivel": "evitar",
+   "texto": "Sem evidência de eficácia sobre sintomas centrais, apesar da oferta comercial."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Reconhecer o que motiva a procura: desejo de evitar remédio, medo de efeitos adversos, promessa de tratar a causa.",
+   "Explicar com clareza o resultado dos estudos: as crianças melhoram, mas melhoram igualmente com o treino falso. O efeito vem da atenção e da expectativa.",
+   "Informar que o mapeamento cerebral não faz diagnóstico de TDAH.",
+   "Apresentar o que funciona: treino parental, intervenções escolares e medicação, com seus riscos reais.",
+   "Se a família decidir fazer, combinar metas, prazo e a manutenção dos demais tratamentos.",
+   "Para ansiedade, apresentar o biofeedback respiratório como um treino de relaxamento com retorno visual, que pode ser feito com aplicativos e sensores simples."
+  ],
+  "mitos": [
+   {
+    "mito": "O neurofeedback reprograma o cérebro e trata a causa do TDAH",
+    "fato": "Os estudos com controle adequado não mostram efeito específico sobre os sintomas."
+   },
+   {
+    "mito": "O mapeamento cerebral mostra o TDAH",
+    "fato": "Não há exame de EEG validado para diagnosticar TDAH; o diagnóstico é clínico."
+   },
+   {
+    "mito": "É melhor porque não tem efeitos colaterais",
+    "fato": "Um tratamento sem efeito específico também tem custo: dinheiro, tempo e meses sem tratamento eficaz."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Meu filho melhorou com o neurofeedback. Foi placebo?",
+    "r": "A melhora pode ser real. O que os estudos mostram é que ela ocorre também com o treino simulado, ou seja, vem da atenção individual, da rotina e da expectativa. Vale manter o que ajuda e somar o que tem eficácia comprovada."
+   },
+   {
+    "p": "Existe alguma situação em que vale a pena?",
+    "r": "O biofeedback de respiração e frequência cardíaca é uma boa ferramenta auxiliar para ansiedade. O neurofeedback de EEG pode ser uma escolha informada de quem recusa as demais opções, com prazo e metas definidos."
+   }
+  ]
+ },
+ "materiais": [],
+ "escalas": [
+  {
+   "nome": "SNAP-IV",
+   "escala_id": "snapiv",
+   "uso": "TDAH em crianças; pedir a versão do professor."
+  },
+  {
+   "nome": "ASRS",
+   "escala_id": "asrs",
+   "uso": "TDAH em adultos."
+  },
+  {
+   "nome": "GAD-7",
+   "escala_id": "gad7",
+   "uso": "Ansiedade, no biofeedback respiratório."
+  }
+ ],
+ "pontos_chave": [
+  "Treino por condicionamento operante de um sinal fisiológico mostrado em tempo real.",
+  "TDAH: metanálise com 38 ensaios não mostra benefício em avaliação cega; controle simulado melhora tanto quanto. Não recomendado por diretrizes.",
+  "EEG quantitativo não diagnostica TDAH nem orienta tratamento.",
+  "Biofeedback de variabilidade da frequência cardíaca: adjuvante com efeito moderado em ansiedade.",
+  "TEPT e depressão: dados preliminares, em pesquisa.",
+  "Seguro; o dano é o custo e o atraso de tratamento eficaz. Informar a família com franqueza."
+ ],
+ "figuras": [
+  {
+   "id": "neurofeedback-alca",
+   "secao": "tecnica",
+   "legenda": "**Alça de neurofeedback.** O sinal é registrado, processado e devolvido ao paciente em tempo real; o aprendizado ocorre por tentativa e erro. No biofeedback, o sinal é periférico e a alça é a mesma. Esquema ilustrativo, sem escala."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "westwood2025",
+   "ref": "Westwood SJ, Aggensteiner PM, Kaiser A, et al. Neurofeedback for attention-deficit/hyperactivity disorder: a systematic review and meta-analysis. JAMA Psychiatry 2025;82(2):118-129.",
+   "tipo": "metanalise",
+   "ano": 2025
+  },
+  {
+   "id": "ican2021",
+   "ref": "Neurofeedback Collaborative Group. Double-blind placebo-controlled randomized clinical trial of neurofeedback for attention-deficit/hyperactivity disorder with 13-month follow-up. J Am Acad Child Adolesc Psychiatry 2021;60(7):841-855.",
+   "tipo": "ensaio",
+   "ano": 2021
+  },
+  {
+   "id": "cortese2016",
+   "ref": "Cortese S, Ferrin M, Brandeis D, et al. Neurofeedback for attention-deficit/hyperactivity disorder: meta-analysis of clinical and neuropsychological outcomes from randomized controlled trials. J Am Acad Child Adolesc Psychiatry 2016;55(6):444-455.",
+   "tipo": "metanalise",
+   "ano": 2016
+  },
+  {
+   "id": "nice2018",
+   "ref": "National Institute for Health and Care Excellence. Attention deficit hyperactivity disorder: diagnosis and management. NICE guideline NG87. 2018, atualizada em 2019.",
+   "tipo": "diretriz",
+   "ano": 2018
+  },
+  {
+   "id": "goessl2017",
+   "ref": "Goessl VC, Curtiss JE, Hofmann SG. The effect of heart rate variability biofeedback training on stress and anxiety: a meta-analysis. Psychol Med 2017;47(15):2578-2586.",
+   "tipo": "metanalise",
+   "ano": 2017
+  },
+  {
+   "id": "lehrer2020",
+   "ref": "Lehrer P, Kaur K, Sharma A, et al. Heart rate variability biofeedback improves emotional and physical health and performance: a systematic review and meta analysis. Appl Psychophysiol Biofeedback 2020;45(3):109-129.",
+   "tipo": "metanalise",
+   "ano": 2020
+  },
+  {
+   "id": "vanderkolk2016",
+   "ref": "van der Kolk BA, Hodgdon H, Gapen M, et al. A randomized controlled study of neurofeedback for chronic PTSD. PLoS One 2016;11(12):e0166752.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "istss2019",
+   "ref": "International Society for Traumatic Stress Studies. Posttraumatic stress disorder prevention and treatment guidelines: methodology and recommendations. 2019.",
+   "tipo": "diretriz",
+   "ano": 2019
+  },
+  {
+   "id": "young2017",
+   "ref": "Young KD, Siegle GJ, Zotev V, et al. Randomized clinical trial of real-time fMRI amygdala neurofeedback for major depressive disorder: effects on symptoms and autobiographical memory recall. Am J Psychiatry 2017;174(8):748-755.",
+   "tipo": "ensaio",
+   "ano": 2017
+  },
+  {
+   "id": "nestoriuc2008",
+   "ref": "Nestoriuc Y, Martin A, Rief W, Andrasik F. Biofeedback treatment for headache disorders: a comprehensive efficacy review. Appl Psychophysiol Biofeedback 2008;33(3):125-140.",
+   "tipo": "metanalise",
+   "ano": 2008
+  },
+  {
+   "id": "schabus2017",
+   "ref": "Schabus M, Griessenberger H, Gnjezda MT, et al. Better than sham? A double-blind placebo-controlled neurofeedback study in primary insomnia. Brain 2017;140(4):1041-1052.",
+   "tipo": "ensaio",
+   "ano": 2017
+  },
+  {
+   "id": "tan2009",
+   "ref": "Tan G, Thornby J, Hammond DC, et al. Meta-analysis of EEG biofeedback in treating epilepsy. Clin EEG Neurosci 2009;40(3):173-179.",
+   "tipo": "metanalise",
+   "ano": 2009
+  }
+ ]
+}

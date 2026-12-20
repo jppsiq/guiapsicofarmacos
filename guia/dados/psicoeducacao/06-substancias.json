@@ -12,14 +12,52 @@
      "texto": "O **transtorno por uso de álcool** acontece quando a bebida passa a controlar a vida da pessoa: ela bebe mais do que planejava, tenta parar e não consegue, sente vontade forte de beber (a **fissura**) e continua bebendo mesmo com prejuízos na saúde, no trabalho ou em casa.\n\nNão é falta de caráter nem de força de vontade. O álcool muda o funcionamento do cérebro, principalmente as áreas ligadas ao prazer e ao controle dos impulsos. Por isso é uma condição de saúde, que tem tratamento."
     },
     {
-     "tipo": "lista",
+     "tipo": "ciclo",
+     "titulo": "Como o álcool prende a pessoa",
+     "nome": "O ciclo do beber",
+     "texto": "O alívio que a bebida traz dura pouco e cobra um preço. Com o tempo, a pessoa passa a beber para aliviar o mal-estar que o próprio álcool causou.",
+     "itens": [
+      "Beber para aliviar",
+      "Alívio rápido",
+      "Ressaca, culpa e tremor",
+      "Ansiedade e fissura",
+      "Beber de novo"
+     ]
+    },
+    {
+     "tipo": "icones",
      "titulo": "Sinais comuns",
      "itens": [
-      "Precisar beber cada vez mais para sentir o mesmo efeito.",
-      "Tremor, suor, enjoo ou ansiedade pela manhã, que melhoram ao beber.",
-      "Esconder a bebida ou mentir sobre quanto bebe.",
-      "Deixar de lado família, trabalho ou lazer por causa do álcool.",
-      "Brigas, acidentes, esquecimentos (apagões) depois de beber."
+      {
+       "icone": "alcool",
+       "t": "Tolerância",
+       "d": "Precisar beber cada vez mais para sentir o mesmo efeito."
+      },
+      {
+       "icone": "sol",
+       "t": "Mal-estar pela manhã",
+       "d": "Tremor, suor, enjoo ou ansiedade que melhoram ao beber."
+      },
+      {
+       "icone": "chave",
+       "t": "Segredo",
+       "d": "Esconder a bebida ou mentir sobre quanto bebe."
+      },
+      {
+       "icone": "familia",
+       "t": "Perdas",
+       "d": "Deixar de lado família, trabalho ou lazer por causa do álcool."
+      },
+      {
+       "icone": "carro",
+       "t": "Acidentes e brigas",
+       "d": "Brigas, quedas, acidentes e esquecimentos (apagões)."
+      },
+      {
+       "icone": "pausa",
+       "t": "Não consegue parar",
+       "d": "Tenta diminuir ou parar e não consegue."
+      }
      ]
     },
     {
@@ -49,6 +87,12 @@
        "fato": "Recaídas são comuns no caminho. Elas mostram o que precisa ser ajustado no plano."
       }
      ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "caminho-recuperacao",
+     "titulo": "A melhora não é uma linha reta",
+     "legenda": "Na recuperação há subidas e descidas. O que importa é a direção do caminho ao longo dos meses."
     },
     {
      "tipo": "texto",
@@ -83,7 +127,7 @@
      "titulo": "Meus gatilhos",
      "texto": "Gatilhos são pessoas, lugares, horários, emoções ou situações que despertam a vontade de beber. Anote os seus e o que você pode fazer no lugar.",
      "colunas": [
-      "Gatilho (situação, lugar, pessoa, emoção)",
+      "Gatilho",
       "O que costuma acontecer",
       "O que vou fazer no lugar"
      ],
@@ -94,18 +138,42 @@
        "Combinar academia ou ir direto para casa"
       ]
      ],
-     "linhas_vazias": 5
+     "linhas_vazias": 6
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "O que fazer quando a fissura chegar",
      "itens": [
-      "**Adie:** diga a si mesmo \"vou esperar 20 minutos\". Olhe o relógio.",
-      "**Saia** do lugar ou da situação de risco.",
-      "**Distraia-se:** caminhe, tome um banho, beba água ou um suco, coma alguma coisa.",
-      "**Fale com alguém** da sua lista de apoio.",
-      "**Lembre** dos seus motivos para mudar (escreva-os no fim desta ficha).",
-      "**Respire devagar:** puxe o ar em 4 segundos, segure 2, solte em 6."
+      {
+       "icone": "relogio",
+       "t": "Adie",
+       "d": "Diga a si mesmo \"vou esperar 20 minutos\" e olhe o relógio."
+      },
+      {
+       "icone": "caminhada",
+       "t": "Saia",
+       "d": "Afaste-se do lugar ou da situação de risco."
+      },
+      {
+       "icone": "agua",
+       "t": "Distraia-se",
+       "d": "Beba água ou suco, coma algo, tome um banho, caminhe."
+      },
+      {
+       "icone": "telefone",
+       "t": "Fale com alguém",
+       "d": "Ligue para uma pessoa da sua lista de apoio."
+      },
+      {
+       "icone": "coracao",
+       "t": "Lembre seus motivos",
+       "d": "Releia os motivos que você escreveu no fim desta ficha."
+      },
+      {
+       "icone": "respirar",
+       "t": "Respire devagar",
+       "d": "Puxe o ar em 4 segundos, segure 2, solte em 6."
+      }
      ]
     },
     {
@@ -121,6 +189,19 @@
       "Testar se consegue \"beber só um pouco\" sem combinar com a equipe.",
       "Ficar muito tempo com fome, raiva, sozinho ou cansado.",
       "Carregar dinheiro sobrando em momentos de risco."
+     ]
+    },
+    {
+     "tipo": "ciclo",
+     "titulo": "Como um lapso vira recaída",
+     "nome": "Ciclo da recaída",
+     "texto": "Conhecer esse caminho ajuda a interromper em qualquer ponto. O mais importante é não deixar a culpa virar motivo para continuar bebendo.",
+     "itens": [
+      "Situação de risco",
+      "\"Só um não faz mal\"",
+      "Primeiro gole (lapso)",
+      "\"Já estraguei tudo\"",
+      "Beber mais (recaída)"
      ]
     },
     {
@@ -147,6 +228,11 @@
      "tipo": "texto",
      "titulo": "Remédio ajuda, mas não faz tudo sozinho",
      "texto": "Os remédios para o álcool funcionam melhor quando usados **junto** com terapia, grupos e apoio da família. Eles não tiram a vontade de mudar, mas deixam o caminho mais leve. Quem escolhe o remédio é a equipe, conversando com você."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-alcool-remedios",
+     "titulo": "Dois remédios, dois jeitos de agir"
     },
     {
      "tipo": "tabela",
@@ -208,9 +294,31 @@
      ]
     },
     {
-     "tipo": "destaque",
+     "tipo": "texto",
      "titulo": "Leve esta informação sempre",
-     "texto": "Anote na carteira ou no celular o nome do remédio que você usa. Em uma emergência, a equipe de saúde precisa saber, principalmente se você usa naltrexona (muda o efeito de remédios para dor)."
+     "texto": "Recorte o cartão do remédio que você usa e guarde na carteira. Em uma emergência, a equipe de saúde precisa saber, principalmente se você usa naltrexona (muda o efeito de remédios para dor)."
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Eu uso naltrexona",
+     "icone": "remedio",
+     "texto": "Nome: ______________________  Telefone de contato: ______________",
+     "itens": [
+      "Remédios opioides para dor (morfina, tramadol, codeína) podem **não funcionar** e exigem cuidado especial.",
+      "Não use metadona nem outros opioides sem avisar o médico.",
+      "Em cirurgia ou emergência, mostre este cartão à equipe."
+     ]
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Eu uso dissulfiram",
+     "icone": "alerta",
+     "texto": "Nome: ______________________  Telefone de contato: ______________",
+     "itens": [
+      "Não posso ingerir **nenhum álcool**, nem em remédios, xaropes ou comidas.",
+      "Se eu tiver vermelhidão, falta de ar, vômitos ou pressão baixa após contato com álcool, é uma **reação ao dissulfiram**.",
+      "O efeito dura até 2 semanas depois da última dose."
+     ]
     }
    ],
    "ajuda": [
@@ -254,6 +362,12 @@
      "texto": "O **Al-Anon** é um grupo de ajuda mútua para familiares e amigos de pessoas com problemas com álcool. Lá você encontra pessoas que passam pelo mesmo e aprende a colocar limites sem culpa. Os CAPS AD também costumam acolher familiares.\n\nSe houver violência, proteja-se primeiro. Sua segurança e a das crianças vêm antes de qualquer conversa."
     },
     {
+     "tipo": "figura",
+     "figura": "rede-apoio",
+     "titulo": "Sua rede de apoio",
+     "legenda": "Escreva nos círculos quem pode apoiar você: pessoas próximas, grupos (como o Al-Anon) e serviços de saúde."
+    },
+    {
      "tipo": "semaforo",
      "titulo": "Sinais de alerta",
      "verde": [
@@ -285,6 +399,183 @@
     "Pensamentos de se machucar ou de não querer viver."
    ],
    "fonte": "Abordagem CRAFT (Smith e Meyers); NICE CG115"
+  },
+  {
+   "id": "diario-bebida",
+   "titulo": "Meu diário da bebida",
+   "subtitulo": "Anotar para enxergar o próprio padrão",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que anotar",
+     "texto": "Muitas pessoas se surpreendem quando anotam quanto bebem. O diário mostra **quanto**, **quando** e **por que** você bebe, e ajuda você e a equipe a montar um plano. Anote no mesmo dia, sem se julgar."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-dose-padrao",
+     "titulo": "O que é uma dose"
+    },
+    {
+     "tipo": "icones",
+     "titulo": "O que é uma dose",
+     "texto": "Cada item abaixo tem mais ou menos a mesma quantidade de álcool. Use essa medida para contar as doses.",
+     "itens": [
+      {
+       "icone": "alcool",
+       "t": "1 lata de cerveja",
+       "d": "350 ml."
+      },
+      {
+       "icone": "alcool",
+       "t": "1 taça de vinho",
+       "d": "150 ml."
+      },
+      {
+       "icone": "alcool",
+       "t": "1 dose de destilado",
+       "d": "45 ml de cachaça, vodca ou uísque."
+      },
+      {
+       "icone": "lista",
+       "t": "Garrafa de cerveja",
+       "d": "Uma garrafa de 600 ml vale quase 2 doses."
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu registro de duas semanas",
+     "texto": "Se não bebeu no dia, escreva 0 nas doses. A vontade vai de 0 (nenhuma) a 10 (muito forte).",
+     "colunas": [
+      "Data",
+      "Doses",
+      "Onde e com quem",
+      "Como eu me sentia",
+      "Vontade (0 a 10)",
+      "O que fiz no lugar"
+     ],
+     "linhas": [],
+     "linhas_vazias": 14
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Como está minha vontade de beber",
+     "texto": "Use esta régua para dar a nota da vontade.",
+     "itens": [
+      {
+       "nivel": "9 a 10",
+       "texto": "Vontade muito forte, difícil de controlar. Use seu plano de fissura e chame alguém agora."
+      },
+      {
+       "nivel": "6 a 8",
+       "texto": "Vontade forte. Saia da situação de risco e faça algo no lugar."
+      },
+      {
+       "nivel": "3 a 5",
+       "texto": "Vontade média. Distraia-se e lembre seus motivos."
+      },
+      {
+       "nivel": "0 a 2",
+       "texto": "Pouca ou nenhuma vontade."
+      }
+     ],
+     "sentido": "alto_ruim"
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Leve à consulta",
+     "texto": "Leve o diário para a equipe. Juntos vocês podem ver os dias e situações de mais risco e ajustar o tratamento."
+    }
+   ],
+   "fonte": "NICE CG115; OMS (AUDIT); NIAAA e CISA (dose padrão de cerca de 14 g de álcool)"
+  },
+  {
+   "id": "recuperacao-alcool",
+   "titulo": "O que melhora quando você para de beber",
+   "subtitulo": "Os ganhos aparecem aos poucos",
+   "publico": "Paciente e família",
+   "figura": "caminho-recuperacao",
+   "figura_legenda": "Recaídas e dias difíceis fazem parte do caminho. A tendência, com tratamento, é melhorar.",
+   "figura_posicao": "fim",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Vale a pena esperar",
+     "texto": "Os primeiros dias sem álcool costumam ser os mais difíceis. Depois, o corpo e a mente começam a se recuperar. Conhecer esses ganhos ajuda a atravessar as semanas iniciais."
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "Linha do tempo da recuperação",
+     "itens": [
+      {
+       "quando": "Primeiros dias",
+       "o_que": "Pode haver abstinência. Faça a parada com acompanhamento da equipe."
+      },
+      {
+       "quando": "2 a 4 semanas",
+       "o_que": "Sono, apetite e disposição começam a melhorar. A ansiedade e a tristeza causadas pelo álcool diminuem."
+      },
+      {
+       "quando": "1 a 3 meses",
+       "o_que": "Pressão arterial e exames do fígado costumam melhorar. Memória e concentração ficam melhores."
+      },
+      {
+       "quando": "1 ano",
+       "o_que": "Mais saúde, dinheiro e confiança em casa. A cada mês sem beber, o risco de recaída tende a diminuir."
+      }
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Cuidados que ajudam a recuperação",
+     "itens": [
+      {
+       "icone": "cama",
+       "t": "Sono",
+       "d": "Horários regulares para deitar e levantar."
+      },
+      {
+       "icone": "prato",
+       "t": "Alimentação",
+       "d": "Refeições regulares e a vitamina B1 que a equipe indicar."
+      },
+      {
+       "icone": "exercicio",
+       "t": "Movimento",
+       "d": "Caminhadas e atividade física leve."
+      },
+      {
+       "icone": "conversa",
+       "t": "Grupos",
+       "d": "AA, CAPS AD, terapia."
+      },
+      {
+       "icone": "medico",
+       "t": "Consultas",
+       "d": "Mesmo quando estiver bem."
+      },
+      {
+       "icone": "sorriso",
+       "t": "Prazeres sem álcool",
+       "d": "Retomar hobbies, música, esportes, fé, amizades."
+      }
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "O que eu já ganhei desde que parei",
+     "linhas_vazias": 5
+    }
+   ],
+   "ajuda": [
+    "Convulsão, confusão mental, falar coisas sem sentido ou não reconhecer pessoas.",
+    "Ver ou ouvir coisas que não existem, com agitação, suor intenso e tremor forte.",
+    "Vômitos que não param, vômito com sangue ou fezes pretas.",
+    "Andar cambaleando, olhos com movimentos estranhos e confusão (pode ser falta de vitamina B1).",
+    "Pensamentos de se machucar ou de não querer viver."
+   ],
+   "fonte": "NICE CG115; APA 2018"
   }
  ],
  "Abstinência alcoólica": [
@@ -300,36 +591,52 @@
      "texto": "Quando uma pessoa bebe muito e por muito tempo, o cérebro se acostuma com o álcool. Se ela para ou reduz de repente, o cérebro fica \"acelerado\": é a **síndrome de abstinência**.\n\nNa maior parte das vezes o quadro é leve. Mas em algumas pessoas pode ser **grave**, com convulsões e **delirium tremens** (um estado de confusão mental intensa). Por isso parar de beber, para quem bebe muito, deve ser feito com acompanhamento."
     },
     {
-     "tipo": "tabela",
+     "tipo": "linha_tempo",
      "titulo": "Quando os sintomas aparecem",
-     "colunas": [
-      "Tempo após a última dose",
-      "O que pode acontecer"
-     ],
-     "linhas": [
-      [
-       "6 a 24 horas",
-       "Tremor, suor, ansiedade, enjoo, coração acelerado, insônia."
-      ],
-      [
-       "12 a 48 horas",
-       "Risco de **convulsão**. Algumas pessoas veem ou ouvem coisas que não existem."
-      ],
-      [
-       "48 a 96 horas",
-       "Risco de **delirium tremens**: confusão, agitação, alucinações, febre, suor intenso. É uma emergência."
-      ]
+     "itens": [
+      {
+       "quando": "6 a 24 horas",
+       "o_que": "Tremor, suor, ansiedade, enjoo, coração acelerado, insônia."
+      },
+      {
+       "quando": "12 a 48 horas",
+       "o_que": "Risco de **convulsão**. Algumas pessoas veem ou ouvem coisas que não existem."
+      },
+      {
+       "quando": "48 a 96 horas",
+       "o_que": "Risco de **delirium tremens**: confusão, agitação, alucinações, febre, suor intenso. É uma emergência."
+      }
      ]
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Quem tem mais risco",
      "itens": [
-      "Quem já teve convulsão ou delirium tremens em outra parada.",
-      "Quem bebe grande quantidade todos os dias há muito tempo.",
-      "Quem tem doença no fígado, infecção, pancreatite ou bateu a cabeça.",
-      "Quem também usa calmantes ou outras drogas.",
-      "Pessoas idosas."
+      {
+       "icone": "alerta",
+       "t": "Já teve antes",
+       "d": "Convulsão ou delirium tremens em outra parada."
+      },
+      {
+       "icone": "calendario",
+       "t": "Bebe muito, todo dia",
+       "d": "Grande quantidade, há muito tempo."
+      },
+      {
+       "icone": "hospital",
+       "t": "Outras doenças",
+       "d": "Fígado, infecção, pancreatite ou batida na cabeça."
+      },
+      {
+       "icone": "remedio",
+       "t": "Mistura",
+       "d": "Também usa calmantes ou outras drogas."
+      },
+      {
+       "icone": "idoso",
+       "t": "Idade",
+       "d": "Pessoas idosas."
+      }
      ]
     },
     {
@@ -350,7 +657,10 @@
     "Andar cambaleando, olhos com movimentos estranhos e confusão (pode ser falta de vitamina B1).",
     "Pensamentos de se machucar ou de não querer viver."
    ],
-   "fonte": "ASAM 2020 (manejo da abstinência alcoólica); NICE CG100"
+   "fonte": "ASAM 2020 (manejo da abstinência alcoólica); NICE CG100",
+   "figura": "abstinencia-alcool",
+   "figura_legenda": "Os sintomas aparecem em horas e os riscos mais graves se concentram entre o 1º e o 4º dia sem beber.",
+   "figura_posicao": "fim"
   },
   {
    "id": "sinais-perigo-abstinencia-alcool",
@@ -396,6 +706,12 @@
      ]
     },
     {
+     "tipo": "figura",
+     "figura": "posicao-lateral",
+     "titulo": "Posição lateral de segurança",
+     "legenda": "Depois que os movimentos pararem, deixe a pessoa de lado, com a cabeça apoiada, até ela acordar e a ajuda chegar."
+    },
+    {
      "tipo": "fazer",
      "titulo": "Nos primeiros dias",
      "sim": [
@@ -424,6 +740,112 @@
     "Pensamentos de se machucar ou de não querer viver."
    ],
    "fonte": "ASAM 2020; NICE CG100"
+  },
+  {
+   "id": "parar-beber-com-seguranca",
+   "titulo": "Parar de beber com segurança",
+   "subtitulo": "Como decidir onde e como fazer a parada",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Planejar faz diferença",
+     "texto": "Parar de beber é uma ótima decisão. Para quem bebe muito todos os dias, a parada deve ser **planejada com a equipe**, porque a abstinência pode ser perigosa. O roteiro abaixo ajuda a entender o caminho."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-abstinencia-alcool",
+     "titulo": "O que pode acontecer e quando",
+     "legenda": "Quem bebe muito todo dia não deve parar sozinho: procure a equipe."
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Roteiro da parada",
+     "itens": [
+      {
+       "t": "Você bebe todos os dias, em grande quantidade, há semanas ou mais?",
+       "sim": "Não pare sozinho. Procure a equipe, a UBS ou o CAPS AD para planejar.",
+       "nao": "Converse mesmo assim com a equipe sobre a melhor forma de parar."
+      },
+      {
+       "t": "Já teve convulsão, delirium tremens, doença grave ou usa outros calmantes?",
+       "sim": "A parada costuma ser feita em **internação**.",
+       "nao": "Muitas vezes é possível parar em casa, com acompanhamento próximo."
+      },
+      {
+       "t": "Parada em casa",
+       "d": "Com remédios da equipe por poucos dias, vitamina B1 e alguém por perto o tempo todo.",
+       "icone": "casa"
+      },
+      {
+       "t": "Retornos marcados",
+       "d": "A equipe revê os sintomas em poucos dias e ajusta o plano.",
+       "icone": "calendario"
+      },
+      {
+       "t": "Convulsão, confusão, alucinações ou febre?",
+       "d": "Ligue **192 (SAMU)** imediatamente.",
+       "icone": "telefone",
+       "alerta": true
+      }
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Nos dias da parada",
+     "itens": [
+      {
+       "icone": "agua",
+       "t": "Líquidos",
+       "d": "Água e sucos várias vezes ao dia."
+      },
+      {
+       "icone": "prato",
+       "t": "Refeições leves",
+       "d": "Pouco e várias vezes."
+      },
+      {
+       "icone": "remedio",
+       "t": "Remédios certos",
+       "d": "Só os combinados, nos horários certos."
+      },
+      {
+       "icone": "familia",
+       "t": "Companhia",
+       "d": "Alguém por perto, principalmente à noite."
+      },
+      {
+       "icone": "proibido",
+       "t": "Sem álcool",
+       "d": "Nem \"um golinho para acalmar\"."
+      },
+      {
+       "icone": "carro",
+       "t": "Sem dirigir",
+       "d": "Nem usar fogão ou subir em lugares altos."
+      }
+     ]
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Estou parando de beber",
+     "icone": "alerta",
+     "texto": "Nome: ______________________  Telefone de contato: ______________",
+     "itens": [
+      "Estou em retirada do álcool desde ____/____.",
+      "Remédios em uso: ______________________________",
+      "Se eu tiver convulsão, confusão ou alucinações, ligue **192**."
+     ]
+    }
+   ],
+   "ajuda": [
+    "Convulsão, confusão mental, falar coisas sem sentido ou não reconhecer pessoas.",
+    "Ver ou ouvir coisas que não existem, com agitação, suor intenso e tremor forte.",
+    "Vômitos que não param, vômito com sangue ou fezes pretas.",
+    "Andar cambaleando, olhos com movimentos estranhos e confusão (pode ser falta de vitamina B1).",
+    "Pensamentos de se machucar ou de não querer viver."
+   ],
+   "fonte": "ASAM 2020; NICE CG100"
   }
  ],
  "Dependência de opioides": [
@@ -437,6 +859,18 @@
      "tipo": "texto",
      "titulo": "O que são opioides",
      "texto": "Opioides são substâncias que aliviam a dor e dão sensação de bem-estar. Incluem remédios (morfina, codeína, tramadol, oxicodona, fentanil, metadona) e drogas como a heroína.\n\nCom o uso repetido, o corpo se acostuma (**tolerância**) e passa a precisar da substância para não passar mal (**abstinência**). Na **dependência**, a pessoa perde o controle sobre o uso, mesmo com prejuízos. Isso pode começar até com um remédio receitado para dor."
+    },
+    {
+     "tipo": "ciclo",
+     "titulo": "O ciclo da dependência",
+     "nome": "Uso e abstinência",
+     "itens": [
+      "Usar o opioide",
+      "Alívio e bem-estar",
+      "O efeito passa",
+      "Abstinência e fissura",
+      "Usar de novo para aliviar"
+     ]
     },
     {
      "tipo": "texto",
@@ -467,14 +901,39 @@
      ]
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Cuidados com a metadona",
      "itens": [
-      "Tome no horário combinado e **nunca** divida ou venda a sua dose: para quem não está acostumado, ela pode ser fatal.",
-      "Guarde longe de crianças. Uma pequena quantidade pode matar uma criança.",
-      "Evite álcool, calmantes (como clonazepam, diazepam) e remédios para dormir sem falar com a equipe.",
-      "Avise todos os médicos que você usa metadona. Ela interage com muitos remédios e pode alterar o ritmo do coração (a equipe pode pedir eletrocardiograma).",
-      "Avise se tiver desmaios, palpitações ou sonolência forte."
+      {
+       "icone": "relogio",
+       "t": "Horário combinado",
+       "d": "Tome todos os dias, no horário e na dose combinados."
+      },
+      {
+       "icone": "proibido",
+       "t": "Não divida nem venda",
+       "d": "Para quem não está acostumado, a metadona pode ser fatal."
+      },
+      {
+       "icone": "bebe",
+       "t": "Longe de crianças",
+       "d": "Uma pequena quantidade pode matar uma criança."
+      },
+      {
+       "icone": "alcool",
+       "t": "Sem misturas",
+       "d": "Evite álcool, calmantes e remédios para dormir sem falar com a equipe."
+      },
+      {
+       "icone": "coracao",
+       "t": "Coração",
+       "d": "Pode alterar o ritmo do coração. A equipe pode pedir eletrocardiograma."
+      },
+      {
+       "icone": "medico",
+       "t": "Avise os médicos",
+       "d": "Ela interage com muitos remédios. Conte se tiver desmaios ou palpitações."
+      }
      ]
     }
    ],
@@ -499,14 +958,34 @@
      "texto": "**Redução de danos** é uma forma de cuidado que busca diminuir os riscos para quem ainda usa, sem exigir que a pessoa pare antes de receber ajuda. Estar vivo e com saúde é o primeiro passo para qualquer mudança."
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Quando o risco de sobredose é maior",
      "itens": [
-      "**Depois de um tempo sem usar** (internação, prisão, desintoxicação): a tolerância cai.",
-      "Misturar com **álcool, calmantes** (benzodiazepínicos) ou gabapentina/pregabalina.",
-      "Usar sozinho, trancado ou em lugar desconhecido.",
-      "Droga de origem desconhecida, que pode conter **fentanil** (muito mais forte).",
-      "Trocar a forma de uso (por exemplo, passar a injetar)."
+      {
+       "icone": "calendario",
+       "t": "Depois de um tempo sem usar",
+       "d": "Após internação, prisão ou desintoxicação a tolerância cai."
+      },
+      {
+       "icone": "alcool",
+       "t": "Misturas",
+       "d": "Com álcool, calmantes, gabapentina ou pregabalina."
+      },
+      {
+       "icone": "casa",
+       "t": "Usar sozinho",
+       "d": "Trancado ou em lugar desconhecido."
+      },
+      {
+       "icone": "alerta",
+       "t": "Origem desconhecida",
+       "d": "A droga pode conter **fentanil**, muito mais forte."
+      },
+      {
+       "icone": "mao",
+       "t": "Mudar a forma de uso",
+       "d": "Por exemplo, passar a injetar."
+      }
      ]
     },
     {
@@ -542,16 +1021,52 @@
      ]
     },
     {
-     "tipo": "passos",
+     "tipo": "fluxo",
      "titulo": "O que fazer numa sobredose",
      "itens": [
-      "Chame a pessoa em voz alta e esfregue o meio do peito com força.",
-      "Se não acordar, ligue **192 (SAMU)** e diga que a pessoa não responde e respira mal.",
-      "Se tiver **naloxona** (o remédio que reverte a sobredose) e souber usar, aplique conforme orientado.",
-      "Se não estiver respirando, siga as orientações do SAMU para respiração ou massagem no peito.",
-      "Se respirar, deite de lado (posição de recuperação) e não saia de perto.",
-      "O efeito da naloxona pode passar antes do efeito do opioide: a pessoa **precisa ser avaliada** no hospital."
+      {
+       "t": "Chame alto e esfregue o meio do peito com força",
+       "icone": "mao"
+      },
+      {
+       "t": "A pessoa acordou e está respirando bem?",
+       "sim": "Não deixe sozinha, mantenha acordada e observe.",
+       "nao": "Siga os próximos passos agora."
+      },
+      {
+       "t": "Ligue 192 (SAMU)",
+       "d": "Diga que a pessoa não responde e respira mal.",
+       "icone": "telefone",
+       "alerta": true
+      },
+      {
+       "t": "Tem naloxona?",
+       "sim": "Aplique como foi ensinado.",
+       "nao": "Siga as orientações do SAMU."
+      },
+      {
+       "t": "Não está respirando?",
+       "d": "Siga as orientações do SAMU para respiração ou massagem no peito.",
+       "icone": "respirar",
+       "alerta": true
+      },
+      {
+       "t": "Respira, mas não acorda bem?",
+       "d": "Deite de lado (posição lateral de segurança) e não saia de perto.",
+       "icone": "cama"
+      },
+      {
+       "t": "Sempre levar ao hospital",
+       "d": "O efeito da naloxona pode passar antes do efeito do opioide.",
+       "icone": "hospital"
+      }
      ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "posicao-lateral",
+     "titulo": "Posição lateral de segurança",
+     "legenda": "De lado, com a cabeça apoiada e a via do ar livre, até a ajuda chegar."
     },
     {
      "tipo": "destaque",
@@ -615,10 +1130,21 @@
      "texto": "Use **menos**, **não use sozinho**, não misture com álcool ou calmantes, e volte ao tratamento o quanto antes. Um lapso não apaga o que você conquistou."
     },
     {
+     "tipo": "figura",
+     "figura": "caminho-recuperacao",
+     "titulo": "Um lapso não apaga o caminho",
+     "legenda": "A recuperação tem altos e baixos. Voltar ao tratamento depressa protege a vida."
+    },
+    {
+     "tipo": "figura",
+     "figura": "rede-apoio",
+     "titulo": "Minha rede de apoio",
+     "legenda": "Escreva quem você pode procurar: pessoas próximas, grupo (como Narcóticos Anônimos), CAPS AD e equipe."
+    },
+    {
      "tipo": "anotar",
-     "titulo": "Meu plano",
-     "texto": "Meus motivos para continuar. Pessoas e serviços que posso procurar (nomes e telefones).",
-     "linhas_vazias": 6
+     "titulo": "Meus motivos para continuar",
+     "linhas_vazias": 4
     }
    ],
    "ajuda": [
@@ -628,6 +1154,104 @@
     "Pensamentos de se machucar ou de não querer viver."
    ],
    "fonte": "Marlatt e Gordon (prevenção de recaída); ASAM 2020"
+  },
+  {
+   "id": "metadona-como-tomar",
+   "titulo": "Metadona: como tomar com segurança",
+   "subtitulo": "Um remédio que protege a vida, se usado do jeito certo",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Para que serve",
+     "texto": "A **metadona** é um opioide de ação longa. Tomada uma vez por dia, na dose certa, ela tira a abstinência e diminui a fissura sem dar a \"onda\". Assim a pessoa consegue cuidar da saúde, da família e do trabalho. É o tratamento que mais reduz mortes na dependência de opioides."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-metadona",
+     "titulo": "Por que não aumentar por conta própria"
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "Como o tratamento costuma andar",
+     "itens": [
+      {
+       "quando": "Início",
+       "o_que": "Começa com dose baixa. A metadona se acumula no corpo nos primeiros dias."
+      },
+      {
+       "quando": "Primeiras 2 semanas",
+       "o_que": "Período de **mais risco** de sonolência e sobredose. A dose sobe devagar, só com a equipe."
+      },
+      {
+       "quando": "Semanas seguintes",
+       "o_que": "A equipe ajusta até a fissura e a abstinência ficarem controladas."
+      },
+      {
+       "quando": "Meses a anos",
+       "o_que": "Dose estável e acompanhamento. Qualquer redução é lenta e planejada juntos."
+      }
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "No dia a dia",
+     "sim": [
+      "Tomar no horário combinado, todos os dias.",
+      "Avisar a equipe se sentir sonolência forte, tontura, desmaio ou palpitação.",
+      "Contar sobre qualquer remédio novo, inclusive antibióticos e remédios para HIV ou convulsão.",
+      "Guardar em local trancado, longe de crianças."
+     ],
+     "nao": [
+      "Tomar dose extra por conta própria quando a fissura aparecer.",
+      "Misturar com álcool, calmantes ou outros opioides.",
+      "Dirigir no início ou em dias de sonolência.",
+      "Emprestar, vender ou trocar a dose."
+     ]
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Sonolência: quando se preocupar",
+     "texto": "Olhe para a pessoa, principalmente nas primeiras semanas ou depois de aumento de dose.",
+     "itens": [
+      {
+       "nivel": "Grave",
+       "texto": "Não acorda, respira devagar ou ronca de forma estranha. Ligue **192**."
+      },
+      {
+       "nivel": "Alerta",
+       "texto": "Cochila no meio da conversa, fala enrolada. Não deixe sozinho e avise a equipe no mesmo dia."
+      },
+      {
+       "nivel": "Leve",
+       "texto": "Um pouco sonolento, mas acorda e conversa bem. Conte na próxima consulta."
+      },
+      {
+       "nivel": "Normal",
+       "texto": "Acordado, conversando normalmente."
+      }
+     ],
+     "sentido": "primeiro_ruim"
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Eu uso metadona",
+     "icone": "remedio",
+     "texto": "Nome: ______________________  Serviço: ______________________",
+     "itens": [
+      "Dose diária: ________ mg. Telefone da equipe: ______________",
+      "Não receitar opioides, calmantes ou remédios que alteram o ritmo do coração sem consultar minha equipe.",
+      "Em sonolência profunda ou respiração lenta, ligue **192**."
+     ]
+    }
+   ],
+   "ajuda": [
+    "Pessoa que não acorda, respira muito devagar ou ronca de forma estranha, com lábios ou unhas arroxeados: ligue 192 imediatamente.",
+    "Pupilas muito pequenas (como a ponta de um alfinete) junto com sonolência profunda.",
+    "Febre, dor no peito, falta de ar ou inchaço e vermelhidão no local de injeção.",
+    "Pensamentos de se machucar ou de não querer viver."
+   ],
+   "fonte": "OMS 2009; ASAM 2020"
   }
  ],
  "Abstinência de opioides": [
@@ -643,41 +1267,68 @@
      "texto": "Quando alguém que usa opioides todos os dias para ou reduz de repente, o corpo reage com a **abstinência**. É um quadro muito desconfortável, parecido com uma gripe forte com diarreia, mas **raramente põe a vida em risco** em adultos saudáveis. O perigo maior vem depois: a vontade de usar e a sobredose por perda de tolerância."
     },
     {
-     "tipo": "lista",
+     "tipo": "figura",
+     "figura": "pe-abstinencia-opioide",
+     "titulo": "Quando começa e quando passa",
+     "legenda": "Com metadona ou buprenorfina, os tempos são mais longos."
+    },
+    {
+     "tipo": "icones",
      "titulo": "Sintomas comuns",
      "itens": [
-      "Nariz escorrendo, olhos lacrimejando, bocejos.",
-      "Arrepios, suor, pupilas dilatadas.",
-      "Dores no corpo, cólicas, diarreia, enjoo e vômitos.",
-      "Ansiedade, irritação, tristeza, insônia.",
-      "Vontade intensa de usar."
+      {
+       "icone": "agua",
+       "t": "Nariz e olhos",
+       "d": "Nariz escorrendo, olhos lacrimejando, bocejos."
+      },
+      {
+       "icone": "termometro",
+       "t": "Arrepios e suor",
+       "d": "Pele arrepiada, suor, pupilas dilatadas."
+      },
+      {
+       "icone": "comida",
+       "t": "Barriga",
+       "d": "Cólicas, diarreia, enjoo e vômitos."
+      },
+      {
+       "icone": "mao",
+       "t": "Dores",
+       "d": "Dores nos músculos e nos ossos."
+      },
+      {
+       "icone": "cama",
+       "t": "Mente e sono",
+       "d": "Ansiedade, irritação, tristeza, insônia."
+      },
+      {
+       "icone": "alerta",
+       "t": "Fissura",
+       "d": "Vontade intensa de usar."
+      }
      ]
     },
     {
-     "tipo": "tabela",
-     "titulo": "Tempo aproximado",
-     "texto": "Varia conforme a substância e a pessoa.",
-     "colunas": [
-      "Tipo de opioide",
-      "Quando começa",
-      "Quanto dura"
-     ],
-     "linhas": [
-      [
-       "Ação curta (heroína, morfina, tramadol)",
-       "6 a 12 horas após a última dose",
-       "Pior em 1 a 3 dias, melhora em cerca de 1 semana"
-      ],
-      [
-       "Ação longa (metadona)",
-       "1 a 2 dias",
-       "Pode durar 2 semanas ou mais"
-      ],
-      [
-       "Após a fase aguda",
-       "",
-       "Cansaço, insônia, desânimo e fissura podem durar semanas"
-      ]
+     "tipo": "linha_tempo",
+     "titulo": "Como costuma evoluir",
+     "texto": "Exemplo para opioides de ação curta (heroína, morfina, tramadol). Com metadona, os sintomas começam em 1 a 2 dias e podem durar 2 semanas ou mais.",
+     "itens": [
+      {
+       "quando": "6 a 12 horas",
+       "o_que": "Os primeiros sintomas aparecem."
+      },
+      {
+       "quando": "1 a 3 dias",
+       "o_que": "Fase mais forte."
+      },
+      {
+       "quando": "Cerca de 1 semana",
+       "o_que": "Os sintomas físicos melhoram."
+      },
+      {
+       "quando": "Semanas seguintes",
+       "o_que": "Cansaço, insônia, desânimo e fissura ainda podem aparecer."
+      }
      ]
     },
     {
@@ -764,6 +1415,12 @@
      "tipo": "texto",
      "titulo": "Cuide de você também",
      "texto": "Grupos de familiares, como os ligados a Narcóticos Anônimos, e o acolhimento de familiares nos CAPS AD podem ajudar a lidar com o cansaço e o medo."
+    },
+    {
+     "tipo": "figura",
+     "figura": "rede-apoio",
+     "titulo": "Quem apoia quem apoia",
+     "legenda": "Escreva quem pode ajudar você e a pessoa em tratamento: família, amigos, grupos e serviços como o CAPS AD."
     }
    ],
    "ajuda": [
@@ -773,6 +1430,71 @@
     "Pensamentos de se machucar ou de não querer viver."
    ],
    "fonte": "OMS 2009; abordagem CRAFT (Smith e Meyers)"
+  },
+  {
+   "id": "depois-desintoxicacao-opioides",
+   "titulo": "Depois da desintoxicação: o próximo passo",
+   "subtitulo": "O momento de mais risco merece um plano",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "destaque",
+     "titulo": "Por que isso importa",
+     "texto": "Depois de alguns dias sem usar, o corpo **perde a tolerância**. Se a pessoa voltar a usar a quantidade antiga, pode ter **sobredose**. Por isso a desintoxicação precisa terminar com um plano de continuidade."
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Caminho depois da desintoxicação",
+     "itens": [
+      {
+       "t": "Terminou a fase aguda",
+       "d": "Os sintomas físicos melhoraram, mas a fissura ainda pode aparecer.",
+       "icone": "check"
+      },
+      {
+       "t": "Escolher com a equipe o tratamento de continuidade",
+       "d": "Manutenção com metadona, naltrexona (para quem está muito motivado) ou acompanhamento próximo no CAPS AD.",
+       "icone": "medico"
+      },
+      {
+       "t": "Terapia, grupos e rotina",
+       "d": "TCC, Narcóticos Anônimos, trabalho, sono e alimentação.",
+       "icone": "conversa"
+      },
+      {
+       "t": "Voltou a usar?",
+       "sim": "Use menos, nunca sozinho, sem misturar, e procure a equipe logo.",
+       "nao": "Continue o plano e comemore cada semana."
+      },
+      {
+       "t": "Sonolência profunda ou respiração lenta?",
+       "d": "Ligue **192** imediatamente.",
+       "icone": "telefone",
+       "alerta": true
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "onda-fissura",
+     "titulo": "A fissura depois da desintoxicação",
+     "legenda": "Ela sobe, chega ao pico e passa, em geral em 15 a 30 minutos. Cada onda atravessada deixa a próxima mais fraca."
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Meu plano de continuidade",
+     "texto": "Tratamento combinado, próxima consulta, pessoas que posso chamar.",
+     "linhas_vazias": 5
+    }
+   ],
+   "ajuda": [
+    "Pessoa que não acorda, respira muito devagar ou ronca de forma estranha, com lábios ou unhas arroxeados: ligue 192 imediatamente.",
+    "Pupilas muito pequenas (como a ponta de um alfinete) junto com sonolência profunda.",
+    "Febre, dor no peito, falta de ar ou inchaço e vermelhidão no local de injeção.",
+    "Pensamentos de se machucar ou de não querer viver.",
+    "Vômitos ou diarreia que impedem de beber líquidos, tontura ao levantar, pouca urina (desidratação)."
+   ],
+   "fonte": "OMS 2009; ASAM 2020"
   }
  ],
  "Tabagismo": [
@@ -831,12 +1553,39 @@
      ]
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Sintomas de abstinência (passam em 2 a 4 semanas)",
      "itens": [
-      "Irritação, ansiedade, dificuldade de concentração.",
-      "Vontade forte de fumar, mais apetite, insônia.",
-      "Tosse temporária, prisão de ventre."
+      {
+       "icone": "cerebro",
+       "t": "Irritação e ansiedade",
+       "d": "Dificuldade de concentração."
+      },
+      {
+       "icone": "cigarro",
+       "t": "Vontade de fumar",
+       "d": "Vem em ondas e passa em minutos."
+      },
+      {
+       "icone": "comida",
+       "t": "Mais apetite",
+       "d": "Tenha lanches saudáveis à mão."
+      },
+      {
+       "icone": "cama",
+       "t": "Sono",
+       "d": "Insônia nos primeiros dias."
+      },
+      {
+       "icone": "respirar",
+       "t": "Tosse",
+       "d": "Temporária, é o pulmão se limpando."
+      },
+      {
+       "icone": "agua",
+       "t": "Intestino preso",
+       "d": "Beba água e coma fibras."
+      }
      ]
     },
     {
@@ -874,6 +1623,19 @@
      "texto": "Pessoas com depressão, esquizofrenia, transtorno bipolar e outros transtornos mentais fumam mais e morrem mais cedo, principalmente por doenças ligadas ao cigarro (coração, pulmão, câncer). O cigarro é a **principal causa evitável de morte** nesse grupo."
     },
     {
+     "tipo": "ciclo",
+     "titulo": "A falsa calma do cigarro",
+     "nome": "Ciclo da nicotina",
+     "texto": "A sensação de calma vem de aliviar a abstinência que o próprio cigarro criou.",
+     "itens": [
+      "Fumar",
+      "Alívio rápido",
+      "A nicotina cai no sangue",
+      "Irritação e ansiedade",
+      "Vontade de fumar"
+     ]
+    },
+    {
      "tipo": "mitos",
      "titulo": "Mitos e fatos",
      "itens": [
@@ -883,7 +1645,7 @@
       },
       {
        "mito": "Quem tem transtorno mental não consegue parar.",
-       "fato": "Consegue, sim. Com apoio e remédio, as taxas de sucesso são parecidas com as de outras pessoas."
+       "fato": "Consegue, sim. Pode exigir mais tentativas, mas o apoio e os remédios aumentam as chances de parar tanto quanto nas outras pessoas."
       },
       {
        "mito": "Parar vai piorar minha doença.",
@@ -918,13 +1680,24 @@
       "Oferecer cigarro como recompensa ou para \"acalmar\".",
       "Criticar se houver lapso: incentive a tentar de novo."
      ]
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Parei de fumar",
+     "icone": "cigarro",
+     "texto": "Nome: ______________________  Parei em: ____/____/______",
+     "itens": [
+      "Uso: ______________________________",
+      "Parar de fumar pode **aumentar o nível** de clozapina, olanzapina e outros remédios no sangue.",
+      "Minha equipe precisa rever as doses. Telefone: ______________"
+     ]
     }
    ],
    "ajuda": [
     "Convulsão, desmaio ou confusão mental depois de parar de fumar, especialmente em quem usa clozapina.",
     "Pensamentos de se machucar ou de não querer viver."
    ],
-   "fonte": "Ensaio EAGLES (Anthony e cols., 2016); NICE NG209; INCA"
+   "fonte": "Ensaio EAGLES (Anthenelli e cols., 2016); NICE NG209; INCA"
   },
   {
    "id": "balanca-decisao-fumar",
@@ -998,10 +1771,167 @@
     {
      "tipo": "anotar",
      "titulo": "O que me faria subir a nota",
+     "linhas_vazias": 5
+    }
+   ],
+   "fonte": "Miller e Rollnick (entrevista motivacional); INCA",
+   "figura": "balanca",
+   "figura_legenda": "Dos dois lados há coisas boas e ruins. A decisão é sua, e ver tudo junto ajuda a enxergar o que pesa mais."
+  },
+  {
+   "id": "beneficios-parar-fumar",
+   "titulo": "O que acontece quando você para de fumar",
+   "subtitulo": "O corpo começa a se recuperar em minutos",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "figura": "pe-parar-fumar",
+     "titulo": "O corpo começa a se recuperar logo"
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Nunca é tarde",
+     "texto": "Os benefícios começam logo depois do último cigarro e continuam por anos, em qualquer idade, mesmo para quem fuma há muito tempo."
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "Linha do tempo dos benefícios",
+     "itens": [
+      {
+       "quando": "20 minutos",
+       "o_que": "A pressão e os batimentos do coração começam a baixar."
+      },
+      {
+       "quando": "24 horas",
+       "o_que": "O monóxido de carbono do sangue volta ao normal e o oxigênio chega melhor ao corpo."
+      },
+      {
+       "quando": "2 semanas",
+       "o_que": "Circulação e fôlego melhoram. Paladar e olfato voltam a ficar mais apurados."
+      },
+      {
+       "quando": "1 ano",
+       "o_que": "O risco de doença do coração cai para cerca da metade do de quem continua fumando."
+      },
+      {
+       "quando": "Anos depois",
+       "o_que": "O risco de derrame, câncer e doenças do pulmão continua caindo."
+      }
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Ganhos no dia a dia",
+     "itens": [
+      {
+       "icone": "dinheiro",
+       "t": "Dinheiro",
+       "d": "O que ia para o cigarro fica com você."
+      },
+      {
+       "icone": "respirar",
+       "t": "Fôlego",
+       "d": "Subir escadas e caminhar ficam mais fáceis."
+      },
+      {
+       "icone": "sorriso",
+       "t": "Humor",
+       "d": "Ansiedade e humor costumam melhorar após as primeiras semanas."
+      },
+      {
+       "icone": "familia",
+       "t": "Família",
+       "d": "Casa sem fumaça protege crianças e outros moradores."
+      },
+      {
+       "icone": "comida",
+       "t": "Sabores e cheiros",
+       "d": "A comida fica mais gostosa."
+      },
+      {
+       "icone": "coracao",
+       "t": "Coração",
+       "d": "Menos risco de infarto e derrame."
+      }
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "O que eu quero ganhar ao parar",
      "linhas_vazias": 4
     }
    ],
-   "fonte": "Miller e Rollnick (entrevista motivacional); INCA"
+   "fonte": "INCA e Ministério da Saúde; OMS; U.S. Surgeon General 2020"
+  },
+  {
+   "id": "registro-cigarros",
+   "titulo": "Conhecer meus cigarros",
+   "subtitulo": "Registro para preparar o dia D",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Como usar",
+     "texto": "Nos dias antes de parar, anote cada cigarro, na hora em que acender. Você vai descobrir quais cigarros são \"automáticos\" e quais são os mais difíceis. Isso ajuda a planejar o que fazer no lugar."
+    },
+    {
+     "tipo": "figura",
+     "figura": "onda-fissura",
+     "titulo": "A vontade passa"
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Gatilhos mais comuns",
+     "itens": [
+      {
+       "icone": "cafe",
+       "t": "Café",
+       "d": "Troque por suco ou chá nos primeiros dias."
+      },
+      {
+       "icone": "prato",
+       "t": "Depois de comer",
+       "d": "Levante da mesa e escove os dentes."
+      },
+      {
+       "icone": "alcool",
+       "t": "Bebida",
+       "d": "Um gatilho forte: evite no início."
+      },
+      {
+       "icone": "triste",
+       "t": "Estresse",
+       "d": "Respire devagar, caminhe um pouco."
+      },
+      {
+       "icone": "telefone",
+       "t": "Ao telefone",
+       "d": "Segure uma caneta ou uma bolinha."
+      },
+      {
+       "icone": "pausa",
+       "t": "Pausas e tédio",
+       "d": "Tenha algo para mastigar ou fazer com as mãos."
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu registro de cigarros",
+     "texto": "Uma linha para cada cigarro. Vontade de 0 (nenhuma) a 10 (muito forte).",
+     "colunas": [
+      "Hora",
+      "Onde e com quem",
+      "O que eu sentia",
+      "Vontade (0 a 10)",
+      "O que posso fazer no lugar"
+     ],
+     "linhas": [],
+     "linhas_vazias": 14
+    }
+   ],
+   "fonte": "INCA e Ministério da Saúde (PCDT do Tabagismo); NICE NG209"
   }
  ],
  "Cocaína e estimulantes": [
@@ -1017,14 +1947,46 @@
      "texto": "Estimulantes são substâncias que \"aceleram\" o cérebro e o corpo: **cocaína** (pó), **crack**, anfetaminas e metanfetamina, e alguns remédios para emagrecer ou para TDAH quando usados fora da orientação médica.\n\nEles dão energia e euforia por pouco tempo. Depois vem a \"queda\": cansaço, tristeza, irritação e uma **fissura** muito forte, que puxa para usar de novo. No crack esse ciclo é muito rápido, o que explica por que é tão difícil parar."
     },
     {
-     "tipo": "lista",
+     "tipo": "ciclo",
+     "titulo": "Subida e queda",
+     "nome": "Ciclo do estimulante",
+     "itens": [
+      "Usar",
+      "Euforia e energia",
+      "Queda: cansaço e tristeza",
+      "Fissura muito forte",
+      "Usar de novo"
+     ]
+    },
+    {
+     "tipo": "icones",
      "titulo": "Riscos para a saúde",
      "itens": [
-      "Coração: infarto, arritmias e derrame, mesmo em pessoas jovens.",
-      "Mente: ansiedade, pânico, desconfiança intensa, alucinações (psicose), depressão depois do uso.",
-      "Nariz, pulmões, dentes e pele machucados.",
-      "Infecções como HIV, hepatites e sífilis.",
-      "Problemas de dinheiro, trabalho e relacionamentos."
+      {
+       "icone": "coracao",
+       "t": "Coração",
+       "d": "Infarto, arritmias e derrame, mesmo em pessoas jovens."
+      },
+      {
+       "icone": "cerebro",
+       "t": "Mente",
+       "d": "Ansiedade, pânico, desconfiança intensa, alucinações, depressão depois do uso."
+      },
+      {
+       "icone": "respirar",
+       "t": "Corpo",
+       "d": "Nariz, pulmões, dentes e pele machucados."
+      },
+      {
+       "icone": "escudo",
+       "t": "Infecções",
+       "d": "HIV, hepatites e sífilis."
+      },
+      {
+       "icone": "dinheiro",
+       "t": "Vida",
+       "d": "Problemas de dinheiro, trabalho e relacionamentos."
+      }
      ]
     },
     {
@@ -1050,6 +2012,12 @@
        "fato": "Internação ajuda em crises, mas a recuperação acontece principalmente no dia a dia, com acompanhamento contínuo."
       }
      ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "caminho-recuperacao",
+     "titulo": "Recuperação é possível",
+     "legenda": "O caminho tem altos e baixos. Cada período sem uso fortalece a recuperação."
     }
    ],
    "ajuda": [
@@ -1073,17 +2041,45 @@
      "texto": "Nem todo mundo consegue ou quer parar de uma vez. **Redução de danos** é cuidar para que o uso cause o menor prejuízo possível, enquanto você decide os próximos passos. Você merece cuidado em qualquer fase."
     },
     {
-     "tipo": "fazer",
+     "tipo": "icones",
      "titulo": "Cuidados práticos",
-     "sim": [
-      "Usar menos quantidade e com intervalos maiores.",
-      "Beber água, comer e dormir. Passar dias sem comer e sem dormir aumenta muito os riscos.",
-      "Usar material próprio: canudo, cachimbo e piteira só seus (compartilhar transmite hepatite).",
-      "Cuidar dos lábios e do nariz: manteiga de cacau, soro fisiológico.",
-      "Usar preservativo e fazer testes de HIV, sífilis e hepatites na UBS ou no CAPS AD.",
-      "Estar com alguém de confiança e ter um combinado de como voltar para casa."
-     ],
-     "nao": [
+     "itens": [
+      {
+       "icone": "relogio",
+       "t": "Menos e com intervalo",
+       "d": "Usar menos quantidade e com intervalos maiores."
+      },
+      {
+       "icone": "agua",
+       "t": "Água e comida",
+       "d": "Passar dias sem comer e sem dormir aumenta muito os riscos."
+      },
+      {
+       "icone": "cama",
+       "t": "Descanso",
+       "d": "Durma e faça pausas."
+      },
+      {
+       "icone": "mao",
+       "t": "Material só seu",
+       "d": "Canudo, cachimbo e piteira próprios. Compartilhar transmite hepatite."
+      },
+      {
+       "icone": "escudo",
+       "t": "Proteção",
+       "d": "Preservativo e testes de HIV, sífilis e hepatites na UBS ou no CAPS AD."
+      },
+      {
+       "icone": "familia",
+       "t": "Companhia",
+       "d": "Esteja com alguém de confiança e combine como voltar para casa."
+      }
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Evite",
+     "itens": [
       "Misturar com álcool: a combinação forma uma substância mais tóxica para o coração.",
       "Misturar com outros estimulantes, energéticos ou remédios sem saber a interação.",
       "Usar sozinho ou em lugares perigosos.",
@@ -1105,6 +2101,12 @@
       "Dor no peito, falta de ar, convulsão, febre alta, confusão, alucinações ou agressividade.",
       "Ligue **192**. No atendimento, conte o que foi usado: isso ajuda a salvar vidas."
      ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "posicao-lateral",
+     "titulo": "Se a pessoa desmaiar e estiver respirando",
+     "legenda": "Deite de lado, com a cabeça apoiada, ligue 192 e não saia de perto."
     },
     {
      "tipo": "texto",
@@ -1147,6 +2149,30 @@
      ]
     },
     {
+     "tipo": "escala",
+     "titulo": "Minha régua da fissura",
+     "texto": "Dê uma nota para a vontade. Saber o nível ajuda a escolher o que fazer.",
+     "itens": [
+      {
+       "nivel": "9 a 10",
+       "texto": "Muito forte. Saia do lugar agora e ligue para alguém do seu plano."
+      },
+      {
+       "nivel": "6 a 8",
+       "texto": "Forte. Afaste-se do gatilho, adie 20 minutos, faça algo com o corpo."
+      },
+      {
+       "nivel": "3 a 5",
+       "texto": "Média. Distraia-se e lembre seus motivos."
+      },
+      {
+       "nivel": "0 a 2",
+       "texto": "Fraca ou nenhuma. Siga o dia e cuide da rotina."
+      }
+     ],
+     "sentido": "alto_ruim"
+    },
+    {
      "tipo": "tabela",
      "titulo": "Meus gatilhos",
      "colunas": [
@@ -1173,9 +2199,10 @@
      ]
     },
     {
-     "tipo": "anotar",
+     "tipo": "figura",
+     "figura": "rede-apoio",
      "titulo": "Pessoas e lugares de apoio",
-     "linhas_vazias": 4
+     "legenda": "Escreva quem você pode chamar e onde pode ir nos momentos de risco (CAPS AD, grupo, pessoas de confiança)."
     }
    ],
    "ajuda": [
@@ -1186,6 +2213,73 @@
     "Pensamentos de se machucar ou de não querer viver, comuns na \"fissura\" e na \"ressaca\" depois do uso."
    ],
    "fonte": "Marlatt e Gordon (prevenção de recaída); NICE CG51"
+  },
+  {
+   "id": "familia-estimulantes",
+   "titulo": "Para a família: cocaína e crack",
+   "subtitulo": "Como ajudar, proteger-se e reconhecer emergências",
+   "publico": "Família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Vocês não estão sozinhos",
+     "texto": "Conviver com alguém que usa cocaína ou crack traz medo, raiva e cansaço. A dependência é uma condição de saúde e tem tratamento. A família pode ajudar muito, mas não precisa (nem consegue) resolver tudo sozinha."
+    },
+    {
+     "tipo": "figura",
+     "figura": "iceberg",
+     "titulo": "O que se vê e o que está por baixo",
+     "legenda": "Mentiras, sumiços e irritação são a parte visível. Por baixo costumam estar fissura, vergonha, tristeza e medo."
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "O que costuma ajudar",
+     "sim": [
+      "Conversar quando a pessoa não estiver sob efeito, com calma e falando de fatos.",
+      "Elogiar cada passo em direção ao tratamento.",
+      "Ir junto ao CAPS AD ou à UBS, se a pessoa aceitar.",
+      "Proteger o dinheiro e objetos de valor da casa, sem humilhar."
+     ],
+     "nao": [
+      "Discutir com a pessoa sob efeito ou na \"queda\".",
+      "Dar dinheiro vivo que pode ir para a droga.",
+      "Ameaças que você não vai cumprir.",
+      "Esconder situações de violência."
+     ]
+    },
+    {
+     "tipo": "semaforo",
+     "titulo": "Quando buscar ajuda",
+     "verde": [
+      "Em tratamento, indo às consultas, períodos sem uso.",
+      "Mantenha o apoio."
+     ],
+     "amarelo": [
+      "Voltou a usar, passa dias sem dormir, some de casa, está muito triste depois do uso.",
+      "Converse com calma e procure o CAPS AD ou a equipe."
+     ],
+     "vermelho": [
+      "Dor no peito, convulsão, febre alta, confusão.",
+      "Desconfiança extrema, alucinações, agressividade.",
+      "Fala em morrer ou em se machucar.",
+      "Ligue **192**. Se houver violência, proteja-se primeiro."
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "rede-apoio",
+     "titulo": "A rede de apoio da família",
+     "legenda": "Grupos de familiares, o CAPS AD e pessoas de confiança ajudam a carregar o peso."
+    }
+   ],
+   "ajuda": [
+    "Dor ou aperto no peito, falta de ar ou coração muito disparado.",
+    "Convulsão, desmaio, fraqueza de um lado do corpo, fala enrolada ou dor de cabeça muito forte e súbita.",
+    "Febre alta, corpo muito quente e agitação intensa.",
+    "Desconfiança extrema, ver ou ouvir coisas, agressividade.",
+    "Pensamentos de se machucar ou de não querer viver, comuns na \"fissura\" e na \"ressaca\" depois do uso."
+   ],
+   "fonte": "Abordagem CRAFT (Smith e Meyers); NICE CG51; Ministério da Saúde (RAPS)"
   }
  ],
  "Dependência de benzodiazepínicos": [
@@ -1201,14 +2295,46 @@
      "texto": "Os **benzodiazepínicos** são remédios usados para ansiedade, insônia e convulsões. Alguns nomes comuns: clonazepam, diazepam, alprazolam, lorazepam, bromazepam. Remédios para dormir como o zolpidem têm riscos parecidos.\n\nEles funcionam bem por **pouco tempo** (em geral poucas semanas). Com o uso prolongado, o corpo se acostuma: o efeito diminui (**tolerância**) e a pessoa passa mal quando tenta parar (**dependência física**). Isso não quer dizer que você fez algo errado: acontece com muita gente que usa pelo tempo que foi receitado."
     },
     {
-     "tipo": "lista",
+     "tipo": "ciclo",
+     "titulo": "Como a tolerância se forma",
+     "nome": "Ciclo da tolerância",
+     "itens": [
+      "Tomar o calmante",
+      "Alívio da ansiedade",
+      "O corpo se acostuma",
+      "Ansiedade volta entre as doses",
+      "Sensação de precisar de mais"
+     ]
+    },
+    {
+     "tipo": "icones",
      "titulo": "Problemas do uso por muito tempo",
      "itens": [
-      "Memória e concentração piores, sensação de \"lentidão\".",
-      "Mais **quedas** e fraturas, principalmente em idosos.",
-      "Mais acidentes de trânsito.",
-      "Ansiedade e insônia que voltam entre as doses.",
-      "Risco grave quando misturado com álcool ou opioides: a respiração pode parar."
+      {
+       "icone": "cerebro",
+       "t": "Memória",
+       "d": "Memória e concentração piores, sensação de lentidão."
+      },
+      {
+       "icone": "idoso",
+       "t": "Quedas",
+       "d": "Mais quedas e fraturas, principalmente em idosos."
+      },
+      {
+       "icone": "carro",
+       "t": "Trânsito",
+       "d": "Mais acidentes."
+      },
+      {
+       "icone": "relogio",
+       "t": "Efeito curto",
+       "d": "Ansiedade e insônia voltam entre as doses."
+      },
+      {
+       "icone": "alerta",
+       "t": "Misturas perigosas",
+       "d": "Com álcool ou opioides a respiração pode parar."
+      }
      ]
     },
     {
@@ -1258,14 +2384,52 @@
      "texto": "Você e a equipe montam um plano de redução. Em geral a dose cai em **pequenos degraus** a cada 2 a 4 semanas. O processo costuma levar **meses**, e está tudo bem. Às vezes a equipe troca o remédio por outro de efeito mais longo (como diazepam ou clonazepam), que facilita reduções suaves.\n\nNo final, os degraus costumam ficar ainda menores, porque as últimas reduções podem ser as mais difíceis."
     },
     {
-     "tipo": "lista",
+     "tipo": "linha_tempo",
+     "titulo": "Como costuma ser o caminho",
+     "itens": [
+      {
+       "quando": "Antes",
+       "o_que": "Você e a equipe combinam o plano e, às vezes, trocam para um calmante de efeito longo."
+      },
+      {
+       "quando": "Cada degrau",
+       "o_que": "Pode haver sintomas leves por alguns dias, que depois melhoram."
+      },
+      {
+       "quando": "A cada 2 a 4 semanas",
+       "o_que": "Se estiver bem, desce mais um degrau. Se não, pausa."
+      },
+      {
+       "quando": "Últimos degraus",
+       "o_que": "Reduções menores e mais lentas, até parar."
+      }
+     ]
+    },
+    {
+     "tipo": "icones",
      "titulo": "O que pode aparecer a cada degrau",
      "texto": "Esses sintomas costumam ser leves e passageiros, e melhoram em alguns dias.",
      "itens": [
-      "Ansiedade, irritação, inquietação.",
-      "Dificuldade para dormir.",
-      "Tremor, suor, coração acelerado.",
-      "Sensibilidade maior a luz e barulho, dores musculares."
+      {
+       "icone": "cerebro",
+       "t": "Ansiedade",
+       "d": "Irritação, inquietação."
+      },
+      {
+       "icone": "cama",
+       "t": "Sono",
+       "d": "Dificuldade para dormir."
+      },
+      {
+       "icone": "coracao",
+       "t": "Corpo",
+       "d": "Tremor, suor, coração acelerado."
+      },
+      {
+       "icone": "luz",
+       "t": "Sensibilidade",
+       "d": "Luz e barulho incomodam mais, dores musculares."
+      }
      ]
     },
     {
@@ -1297,7 +2461,7 @@
       "Outros sintomas"
      ],
      "linhas": [],
-     "linhas_vazias": 10
+     "linhas_vazias": 14
     },
     {
      "tipo": "destaque",
@@ -1336,6 +2500,12 @@
      ]
     },
     {
+     "tipo": "figura",
+     "figura": "organizador",
+     "titulo": "Organizador semanal de comprimidos",
+     "legenda": "Separar as doses da semana, conforme o plano da equipe, evita esquecimentos e doses a mais."
+    },
+    {
      "tipo": "semaforo",
      "titulo": "Sinais de alerta",
      "verde": [
@@ -1367,6 +2537,90 @@
     "Pensamentos de se machucar ou de não querer viver."
    ],
    "fonte": "Diretriz conjunta de retirada de benzodiazepínicos (2025); Critérios de Beers (AGS 2023)"
+  },
+  {
+   "id": "ansiedade-sono-sem-calmante",
+   "titulo": "Cuidar da ansiedade e do sono sem o calmante",
+   "subtitulo": "Ferramentas para usar durante e depois da redução",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Outros caminhos",
+     "texto": "O calmante aliviava a ansiedade e ajudava a dormir. Ao reduzir, é importante ter **outras ferramentas** para esses momentos. Elas funcionam melhor quando praticadas todo dia, e não só na hora da crise."
+    },
+    {
+     "tipo": "figura",
+     "figura": "respiracao",
+     "titulo": "Respiração lenta",
+     "legenda": "Puxe o ar em 4 segundos, segure 2 e solte devagar em 6. Repita por alguns minutos."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Para dormir melhor",
+     "itens": [
+      {
+       "icone": "relogio",
+       "t": "Horário fixo",
+       "d": "Levantar sempre no mesmo horário, mesmo após noite ruim."
+      },
+      {
+       "icone": "cama",
+       "t": "Cama é para dormir",
+       "d": "Sem sono por muito tempo? Levante e volte quando der sono."
+      },
+      {
+       "icone": "tela",
+       "t": "Menos telas",
+       "d": "Desligue celular e TV 1 hora antes."
+      },
+      {
+       "icone": "cafe",
+       "t": "Café só cedo",
+       "d": "Evite café, chá preto e refrigerante à tarde."
+      },
+      {
+       "icone": "sol",
+       "t": "Luz de manhã",
+       "d": "Pegue sol logo cedo e movimente-se de dia."
+      },
+      {
+       "icone": "proibido",
+       "t": "Sem álcool",
+       "d": "Não troque o calmante pela bebida."
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "onda-panico",
+     "titulo": "A ansiedade também passa",
+     "legenda": "Mesmo forte, a crise de ansiedade chega ao pico em poucos minutos e depois desce, sem precisar de remédio extra."
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Estou reduzindo meu calmante",
+     "icone": "remedio",
+     "texto": "Nome: ______________________  Telefone da equipe: ______________",
+     "itens": [
+      "Calmante: ________________  Dose atual: ________",
+      "Não devo parar de repente: há risco de convulsão.",
+      "Em convulsão, confusão ou alucinações, ligue **192**."
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "O que mais me acalma",
+     "linhas_vazias": 4
+    }
+   ],
+   "ajuda": [
+    "Convulsão, confusão mental ou alucinações durante a redução.",
+    "Sonolência muito forte, respiração lenta ou dificuldade para acordar, principalmente se misturou com álcool ou opioides.",
+    "Queda com batida na cabeça em pessoa idosa.",
+    "Pensamentos de se machucar ou de não querer viver."
+   ],
+   "fonte": "NICE NG215; AASM 2021 (TCC para insônia); Diretriz conjunta de retirada de benzodiazepínicos (2025)"
   }
  ],
  "Cannabis": [
@@ -1382,20 +2636,63 @@
      "texto": "Sim. Uma parte das pessoas que usam maconha desenvolve o **transtorno por uso de cannabis**: usa mais do que queria, não consegue diminuir, deixa de lado estudos, trabalho ou relações, e continua mesmo com prejuízos. O risco é maior em quem começa jovem e usa todos os dias, e com produtos de **THC alto** (a substância que dá a \"onda\")."
     },
     {
-     "tipo": "lista",
+     "tipo": "figura",
+     "figura": "pe-cannabis",
+     "titulo": "Os principais riscos"
+    },
+    {
+     "tipo": "icones",
      "titulo": "Riscos para a saúde mental",
      "itens": [
-      "Piora da memória, da atenção e da motivação, principalmente no uso diário.",
-      "Ansiedade e crises de pânico.",
-      "Pode desencadear ou piorar **psicoses** (ver ou ouvir coisas, desconfiança), sobretudo em quem tem histórico familiar.",
-      "Piora do transtorno bipolar e da depressão.",
-      "O cérebro de adolescentes e jovens é mais sensível."
+      {
+       "icone": "cerebro",
+       "t": "Memória e motivação",
+       "d": "Pioram principalmente no uso diário."
+      },
+      {
+       "icone": "coracao",
+       "t": "Ansiedade",
+       "d": "Crises de ansiedade e pânico."
+      },
+      {
+       "icone": "alerta",
+       "t": "Psicose",
+       "d": "Pode desencadear ou piorar, sobretudo com histórico familiar."
+      },
+      {
+       "icone": "triste",
+       "t": "Humor",
+       "d": "Piora do transtorno bipolar e da depressão."
+      },
+      {
+       "icone": "escola",
+       "t": "Jovens",
+       "d": "O cérebro de adolescentes e jovens é mais sensível."
+      }
      ]
     },
     {
-     "tipo": "texto",
+     "tipo": "linha_tempo",
      "titulo": "A abstinência",
-     "texto": "Quem usa todos os dias e para pode sentir **irritação, ansiedade, insônia, sonhos estranhos, falta de apetite e inquietação**. Esses sintomas começam em 1 a 2 dias, são mais fortes na primeira semana e costumam passar em **1 a 2 semanas**. Não é perigoso, mas é desconfortável e é uma causa comum de recaída. Saber que passa ajuda."
+     "texto": "Quem usa todos os dias e para pode sentir irritação, ansiedade, insônia, sonhos estranhos, falta de apetite e inquietação. Não é perigoso, mas é desconfortável e é uma causa comum de recaída. Saber que passa ajuda.",
+     "itens": [
+      {
+       "quando": "1 a 2 dias",
+       "o_que": "Os sintomas começam."
+      },
+      {
+       "quando": "Primeira semana",
+       "o_que": "Fase mais forte: irritação e sono ruim."
+      },
+      {
+       "quando": "1 a 2 semanas",
+       "o_que": "A maior parte dos sintomas passa."
+      },
+      {
+       "quando": "Semanas seguintes",
+       "o_que": "Sono e sonhos podem levar um pouco mais para normalizar."
+      }
+     ]
     },
     {
      "tipo": "texto",
@@ -1478,7 +2775,7 @@
       "Dia",
       "Usei? Quanto?",
       "Onde e com quem",
-      "Como eu estava antes",
+      "Como estava antes",
       "Como fiquei depois"
      ],
      "linhas": [
@@ -1544,7 +2841,88 @@
      "linhas_vazias": 5
     }
    ],
-   "fonte": "Miller e Rollnick (entrevista motivacional); NICE CG51"
+   "fonte": "Miller e Rollnick (entrevista motivacional); NICE CG51",
+   "figura": "balanca",
+   "figura_legenda": "Colocar vantagens e desvantagens lado a lado ajuda a ver o que pesa mais para você."
+  },
+  {
+   "id": "familia-cannabis",
+   "titulo": "Para a família: conversar sobre maconha",
+   "subtitulo": "Diálogo sem briga e sinais que pedem atenção",
+   "publico": "Família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Conversar funciona melhor que brigar",
+     "texto": "Sermões e ameaças costumam afastar. Uma conversa calma, com interesse genuíno, aumenta a chance de a pessoa refletir sobre o próprio uso e aceitar ajuda."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Dicas para a conversa",
+     "itens": [
+      {
+       "icone": "relogio",
+       "t": "Hora certa",
+       "d": "Quando a pessoa não estiver sob efeito e vocês estiverem calmos."
+      },
+      {
+       "icone": "conversa",
+       "t": "Pergunte e escute",
+       "d": "\"O que a maconha traz de bom para você? E de ruim?\""
+      },
+      {
+       "icone": "coracao",
+       "t": "Fale de você",
+       "d": "\"Eu fico preocupado quando vejo você sem dormir.\""
+      },
+      {
+       "icone": "lista",
+       "t": "Fatos, não rótulos",
+       "d": "Evite \"drogado\" ou \"vagabundo\". Fale do que aconteceu."
+      },
+      {
+       "icone": "check",
+       "t": "Valorize mudanças",
+       "d": "Elogie cada passo, mesmo pequeno."
+      },
+      {
+       "icone": "medico",
+       "t": "Ofereça ajuda",
+       "d": "Ir junto ao CAPS AD, à UBS ou a uma consulta."
+      }
+     ]
+    },
+    {
+     "tipo": "semaforo",
+     "titulo": "Sinais que pedem atenção",
+     "verde": [
+      "Conversa aberta sobre o uso, mantém estudos, trabalho e relações.",
+      "Siga conversando e apoiando."
+     ],
+     "amarelo": [
+      "Usa todos os dias, abandona estudos ou trabalho, isola-se, dorme mal.",
+      "Busque avaliação na UBS, no CAPS AD ou com a equipe."
+     ],
+     "vermelho": [
+      "Ouve vozes, vê coisas, desconfiança intensa, fala desorganizada.",
+      "Vômitos repetidos e intensos com dor na barriga.",
+      "Fala em morrer ou em se machucar.",
+      "Procure atendimento no mesmo dia ou ligue **192**."
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "rede-apoio",
+     "titulo": "Com quem a família pode contar",
+     "legenda": "Anote pessoas, grupos e serviços que podem apoiar vocês."
+    }
+   ],
+   "ajuda": [
+    "Ver ou ouvir coisas que não existem, desconfiança intensa, confusão.",
+    "Vômitos repetidos e intensos com dor na barriga em quem usa muito (pode ser uma síndrome ligada ao uso pesado).",
+    "Pensamentos de se machucar ou de não querer viver."
+   ],
+   "fonte": "Miller e Rollnick (entrevista motivacional); abordagem CRAFT (Smith e Meyers); NICE CG51"
   }
  ],
  "Jogo patológico": [
@@ -1560,15 +2938,51 @@
      "texto": "O **transtorno do jogo** acontece quando apostar deixa de ser diversão e passa a controlar a vida. Vale para cassinos, bingos, loterias, jogo do bicho e, cada vez mais, **apostas on-line** e jogos no celular.\n\nO jogo ativa o sistema de recompensa do cérebro de modo parecido com as drogas. A pessoa pensa no jogo o tempo todo, aposta cada vez mais e tenta **recuperar o que perdeu** apostando de novo. Não é falta de caráter: é uma condição de saúde, com tratamento."
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Sinais de alerta",
      "itens": [
-      "Apostar valores cada vez maiores para sentir a mesma emoção.",
-      "Ficar irritado quando tenta diminuir.",
-      "Voltar para \"recuperar\" o que perdeu.",
-      "Mentir sobre quanto joga ou perde.",
-      "Pedir dinheiro emprestado, fazer dívidas ou vender coisas para jogar.",
-      "Jogar para fugir de tristeza, ansiedade ou problemas."
+      {
+       "icone": "dinheiro",
+       "t": "Apostas maiores",
+       "d": "Valores cada vez mais altos para sentir a mesma emoção."
+      },
+      {
+       "icone": "triste",
+       "t": "Irritação",
+       "d": "Fica irritado quando tenta diminuir."
+      },
+      {
+       "icone": "relogio",
+       "t": "Correr atrás",
+       "d": "Volta para \"recuperar\" o que perdeu."
+      },
+      {
+       "icone": "chave",
+       "t": "Segredo",
+       "d": "Mente sobre quanto joga ou perde."
+      },
+      {
+       "icone": "casa",
+       "t": "Dívidas",
+       "d": "Pede emprestado, faz dívidas ou vende coisas para jogar."
+      },
+      {
+       "icone": "celular",
+       "t": "Fuga",
+       "d": "Joga para fugir de tristeza, ansiedade ou problemas."
+      }
+     ]
+    },
+    {
+     "tipo": "ciclo",
+     "titulo": "O ciclo do jogo",
+     "nome": "Correr atrás das perdas",
+     "itens": [
+      "Apostar e sentir emoção",
+      "Perder",
+      "Vontade de recuperar",
+      "Apostar mais alto",
+      "Dívidas, culpa e segredo"
      ]
     },
     {
@@ -1615,6 +3029,11 @@
      "texto": "A vontade de jogar costuma ser muito forte e rápida. Quanto **mais difícil** for chegar ao dinheiro e à aposta, maior a chance de a vontade passar antes de você agir. Barreiras não são castigo: são uma forma de proteger você nos momentos de fraqueza, escolhida por você mesmo."
     },
     {
+     "tipo": "figura",
+     "figura": "pe-barreiras",
+     "titulo": "Quatro barreiras"
+    },
+    {
      "tipo": "checklist",
      "titulo": "Bloqueios de acesso às apostas",
      "itens": [
@@ -1638,9 +3057,54 @@
      ]
     },
     {
+     "tipo": "fluxo",
+     "titulo": "Roteiro para o dia do pagamento",
+     "itens": [
+      {
+       "t": "O dinheiro entrou",
+       "d": "O dia do pagamento é um dos momentos de mais risco.",
+       "icone": "dinheiro"
+      },
+      {
+       "t": "Pague primeiro as contas fixas",
+       "d": "Aluguel, luz, água, parcelas combinadas.",
+       "icone": "lista"
+      },
+      {
+       "t": "Separe o dinheiro da semana",
+       "d": "O restante fica na conta controlada ou com a pessoa de confiança.",
+       "icone": "chave"
+      },
+      {
+       "t": "Veio a vontade de apostar?",
+       "sim": "Ligue para sua pessoa de apoio e espere 20 minutos longe do celular.",
+       "nao": "Siga o dia e comemore."
+      },
+      {
+       "t": "Apostou mesmo assim?",
+       "d": "Conte à equipe e a quem apoia você. Ajuste os bloqueios, sem se punir.",
+       "icone": "telefone",
+       "alerta": true
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "titulo": "Dívidas",
-     "texto": "Faça uma lista de todas as dívidas, com valor e credor. Não tente pagá-las jogando. Procure renegociar com calma; órgãos de defesa do consumidor, como o Procon, e alguns bancos oferecem orientação para renegociação.\n\nEvite agiotas: o risco de ameaças é grande. Se isso já aconteceu, conte à equipe e a alguém de confiança."
+     "texto": "Não tente pagar dívidas jogando. Procure renegociar com calma; órgãos de defesa do consumidor, como o Procon, e alguns bancos oferecem orientação para renegociação.\n\nEvite agiotas: o risco de ameaças é grande. Se isso já aconteceu, conte à equipe e a alguém de confiança."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Minhas dívidas",
+     "texto": "Liste todas, com calma, junto com alguém de confiança.",
+     "colunas": [
+      "Com quem devo",
+      "Valor",
+      "Parcela e vencimento",
+      "Plano para negociar"
+     ],
+     "linhas": [],
+     "linhas_vazias": 6
     },
     {
      "tipo": "fazer",
@@ -1679,14 +3143,34 @@
    "figura_legenda": "A vontade de apostar sobe e desce como uma onda. Esperar é uma das melhores ferramentas.",
    "blocos": [
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Gatilhos comuns",
      "itens": [
-      "Dia do pagamento ou dinheiro extra na mão.",
-      "Propagandas de apostas, jogos de futebol na TV, grupos de palpites.",
-      "Estresse, tédio, solidão, discussões.",
-      "Álcool.",
-      "Uma perda recente (vontade de \"recuperar\") ou um ganho (\"estou com sorte\")."
+      {
+       "icone": "dinheiro",
+       "t": "Dinheiro na mão",
+       "d": "Dia do pagamento ou dinheiro extra."
+      },
+      {
+       "icone": "tela",
+       "t": "Propagandas",
+       "d": "Anúncios, jogos na TV, grupos de palpites."
+      },
+      {
+       "icone": "triste",
+       "t": "Emoções",
+       "d": "Estresse, tédio, solidão, discussões."
+      },
+      {
+       "icone": "alcool",
+       "t": "Álcool",
+       "d": "Diminui o controle."
+      },
+      {
+       "icone": "balanca",
+       "t": "Perdas e ganhos",
+       "d": "Vontade de \"recuperar\" ou sensação de \"estou com sorte\"."
+      }
      ]
     },
     {
@@ -1708,6 +3192,10 @@
       [
        "\"Eu entendo de futebol, é diferente.\"",
        "Conhecimento não controla o resultado, e as cotações das apostas já são calculadas para a casa lucrar."
+      ],
+      [
+       "",
+       ""
       ],
       [
        "",
@@ -1740,9 +3228,10 @@
      "linhas_vazias": 7
     },
     {
-     "tipo": "anotar",
+     "tipo": "figura",
+     "figura": "rede-apoio",
      "titulo": "Pessoas que posso chamar",
-     "linhas_vazias": 3
+     "legenda": "Escreva quem você pode procurar quando a vontade vier: pessoas de confiança, Jogadores Anônimos, CAPS, equipe."
     }
    ],
    "ajuda": [
@@ -1751,6 +3240,79 @@
     "Uso pesado de álcool ou drogas junto com o jogo."
    ],
    "fonte": "TCC para transtorno do jogo (Ladouceur e cols.); Marlatt e Gordon (prevenção de recaída)"
+  },
+  {
+   "id": "familia-jogo",
+   "titulo": "Para a família: quando alguém joga demais",
+   "subtitulo": "Proteger a casa e apoiar o tratamento",
+   "publico": "Família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que a família sente",
+     "texto": "Descobrir dívidas e mentiras ligadas ao jogo costuma trazer raiva, vergonha e sensação de traição. Esses sentimentos são compreensíveis. O transtorno do jogo é uma condição de saúde, e o tratamento funciona melhor quando a família se protege e apoia ao mesmo tempo."
+    },
+    {
+     "tipo": "figura",
+     "figura": "iceberg",
+     "titulo": "Por baixo do jogo",
+     "legenda": "Mentiras, dívidas e sumiços são a ponta do iceberg. Por baixo costumam estar fissura, vergonha, tristeza e a ideia de \"recuperar\" o que perdeu."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Passos que protegem a família",
+     "itens": [
+      {
+       "icone": "chave",
+       "t": "Senhas e contas",
+       "d": "Separe contas e troque senhas do dinheiro da casa."
+      },
+      {
+       "icone": "conversa",
+       "t": "Combinar juntos",
+       "d": "Bloqueios decididos com a pessoa, de forma transparente."
+      },
+      {
+       "icone": "proibido",
+       "t": "Não pagar dívidas de jogo sem plano",
+       "d": "Isso costuma alimentar o ciclo."
+      },
+      {
+       "icone": "medico",
+       "t": "Tratamento",
+       "d": "Incentive consultas, TCC e grupos como Jogadores Anônimos."
+      },
+      {
+       "icone": "coracao",
+       "t": "Cuide de você",
+       "d": "Procure apoio para a família também."
+      }
+     ]
+    },
+    {
+     "tipo": "semaforo",
+     "titulo": "Sinais de alerta",
+     "verde": [
+      "Em tratamento, bloqueios mantidos, conversa aberta sobre dinheiro.",
+      "Elogie o esforço e mantenha os combinados."
+     ],
+     "amarelo": [
+      "Voltou a apostar, pede dinheiro sem explicar, some por horas com o celular.",
+      "Converse com calma, reveja os bloqueios e avise a equipe."
+     ],
+     "vermelho": [
+      "Fala em se matar, em \"sumir\" ou que a família estaria melhor sem ele.",
+      "Ameaças de agiotas.",
+      "Ligue **192** ou **188 (CVV)** e não deixe a pessoa sozinha."
+     ]
+    }
+   ],
+   "ajuda": [
+    "Pensamentos de se matar, de \"sumir\" ou de que a família estaria melhor sem você. Pessoas com problemas de jogo e dívidas têm risco maior: fale na hora.",
+    "Ameaças de agiotas ou de pessoas a quem deve dinheiro.",
+    "Uso pesado de álcool ou drogas junto com o jogo."
+   ],
+   "fonte": "DSM-5-TR; abordagem CRAFT adaptada ao jogo; TCC para transtorno do jogo"
   }
  ]
 }

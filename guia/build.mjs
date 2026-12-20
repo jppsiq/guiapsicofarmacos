@@ -1,6 +1,8 @@
 // Build do Guia de Psicofármacos
-// Uso: node build.mjs   →  gera dist/guia-psicofarmacos.html (offline, arquivo único)
-//                          e dist/artifact.html (versão publicável, sem o esqueleto <html>)
+// Uso: node build.mjs [-v]
+//   gera dist/web/ (site publicado no Vercel: index.html, escalas.html, sw.js, manifesto, fontes e ícones),
+//   dist/guia-psicofarmacos.html (arquivo único) e dist/artifact.html.
+// Interface: src/estilos/*.css e src/app/*.js, concatenados em ordem. Página: src/pagina/.
 import fs from 'node:fs';
 import path from 'node:path';
 const R = path.dirname(new URL(import.meta.url).pathname);
@@ -102,7 +104,7 @@ if (fs.existsSync(stDir)) for (const arq of fs.readdirSync(stDir).filter(a => a.
   let d; try { d = rd('dados/stahl/' + arq); } catch (e) { erros.push(`JSON inválido em dados/stahl/${arq}: ${e.message}`); continue; }
   for (const [id, v] of Object.entries(d)) { if (id.startsWith('_')) continue; const f = byIdF[id]; if (!f) { erros.push(`stahl/${arq}: id "${id}" não existe`); continue; }
     f.stahl = v; const fonte = 'Stahl SM. Prescriber’s Guide: Stahl’s Essential Psychopharmacology, 6.ª ed. Cambridge University Press, 2017';
-    f.fontes = [...(f.fontes || []).filter(x => !/Prescriber/.test(x)), fonte]; }
+    f.fontes = f.fontes || []; if (!f.fontes.some(x => /Prescriber/.test(x))) f.fontes.push(fonte); }
 }
 // camada do motor de interações (dados/motor): farmacocinética detalhada e ajustes farmacodinâmicos
 const pkM = rd('dados/motor/farmacocinetica.json'), pdM = rd('dados/motor/farmacodinamica.json');
@@ -128,8 +130,8 @@ equivalencias.tabelas.forEach(t => t.itens.forEach(i => { if (!ids.has(i.id) && 
 
 // psicoeducação (dados/psicoeducacao/*.json): { "Condição": [fichas] }
 const psicoeducacao = {};
-const PE_FIGS = ['janela-sono','ciclo-ansiedade','ciclo-toc','ciclo-compulsao','ciclo-panico','humor-bipolar','curva-remedio','onda-fissura','escada-exposicao','respiracao','reducao-gradual','semaforo','rotina-dia'];
-const PE_TIPOS = ['texto','lista','passos','checklist','fazer','semaforo','mitos','tabela','destaque','anotar'];
+const PE_FIGS = ['abstinencia-alcool','balanca','caminho-recuperacao','ciclo-ansiedade','ciclo-compulsao','ciclo-panico','ciclo-toc','clozapina-exames','curva-remedio','escada-exposicao','escala-humor','humor-bipolar','iceberg','janela-sono','litio-faixa','onda-fissura','organizador','rede-apoio','reducao-gradual','refeicoes-dia','respiracao','rotina-dia','semaforo','sinapse','termometro','triangulo-tcc'];
+const PE_TIPOS = ['texto','lista','passos','checklist','fazer','semaforo','mitos','tabela','destaque','anotar','cartao','ciclo','escala','figura','fluxo','icones','linha_tempo'];
 const peDir = path.join(R, 'dados/psicoeducacao');
 if (fs.existsSync(peDir)) for (const arq of fs.readdirSync(peDir).filter(a => a.endsWith('.json')).sort()) {
   let d; try { d = rd('dados/psicoeducacao/' + arq); } catch (e) { erros.push(`JSON inválido em dados/psicoeducacao/${arq}: ${e.message}`); continue; }
@@ -144,20 +146,74 @@ if (fs.existsSync(peDir)) for (const arq of fs.readdirSync(peDir).filter(a => a.
 if (erros.length) { console.error('ERROS:\n' + erros.join('\n')); process.exit(1); }
 if (avisos.length && process.argv.includes('-v')) console.warn('Avisos:\n' + avisos.join('\n'));
 
-const dados = { meta, classes, farmacos, equivalencias, trocas, pares, clinicos, condicoes, psicoeducacao };
-const json = JSON.stringify(dados).replace(/</g, '\\u003c');
-const css = fs.readFileSync(path.join(R, 'src/app.css'), 'utf8');
-const js = fs.readFileSync(path.join(R, 'src/app.js'), 'utf8');
-const fonts = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">';
+// partes que vivem em pastas próprias: psicoterapias, intervenções, busca e referências
+const lerPasta = (dir, filtro = a => a.endsWith('.json')) => fs.existsSync(path.join(R, dir)) ? fs.readdirSync(path.join(R, dir)).filter(filtro).sort() : [];
+const psicoterapias = {
+  indice: rd('dados/psicoterapias/_indice.json'),
+  modulos: lerPasta('dados/psicoterapias/modulos').map(a => rd('dados/psicoterapias/modulos/' + a)),
+  decisao: rd('dados/psicoterapias/_decisao.json'),
+};
+const busca = rd('dados/busca.json');
+const referencias = rd('dados/referencias.json');
+const intervencoes = {
+  indice: rd('dados/intervencoes/_indice.json'),
+  compartilhados: rd('dados/intervencoes/_compartilhados.json'),
+  decisao: rd('dados/intervencoes/_decisao.json'),
+  fichas: lerPasta('dados/intervencoes/fichas').map(a => rd('dados/intervencoes/fichas/' + a)),
+};
+const figurasIntervencoes = Object.fromEntries(lerPasta('dados/intervencoes/figuras', a => a.endsWith('.svg'))
+  .map(a => [a.replace(/\.svg$/, ''), fs.readFileSync(path.join(R, 'dados/intervencoes/figuras', a), 'utf8')]));
+{ const idsPs = new Set(psicoterapias.modulos.map(m => m.id)); if (idsPs.size !== psicoterapias.modulos.length) erros.push('psicoterapias: id de módulo repetido');
+  const idsIv = new Set(intervencoes.fichas.map(m => m.id)); if (idsIv.size !== intervencoes.fichas.length) erros.push('intervencoes: id de ficha repetido'); }
+if (erros.length) { console.error('ERROS:\n' + erros.join('\n')); process.exit(1); }
+
+const dados = { meta, classes, farmacos, equivalencias, trocas, pares, clinicos, condicoes, psicoeducacao, psicoterapias, busca, referencias };
+// dentro de <script>, "</" vira "<\/" para não fechar a tag
+const emScript = o => JSON.stringify(o).replace(/<\//g, '<\\/');
+const lerJunto = dir => lerPasta(dir, a => /\.(css|js)$/.test(a)).map(a => fs.readFileSync(path.join(R, dir, a), 'utf8')).join('');
+const css = lerJunto('src/estilos');
+const js = lerJunto('src/app');
+const pag = a => fs.readFileSync(path.join(R, 'src/pagina', a), 'utf8');
+const preencher = (molde, m) => molde.replace(/\{\{([A-Z_]+)\}\}/g, (x, k) => { if (!(k in m)) throw new Error('marcador sem valor: ' + k); return m[k]; });
+const blocos = {
+  CSS: css, DADOS: emScript(dados), DADOS_INTERVENCOES: emScript(intervencoes), FIGURAS_INTERVENCOES: emScript(figurasIntervencoes),
+  PRE: pag('pre-escalas-url.js'), JS: js, POS_ROTULOS: pag('pos-rotulos-sumario.js'), POS_SW: pag('pos-service-worker.js'),
+};
+
+// ---------- dist/web: site publicado ----------
+const W = path.join(R, 'dist/web');
+fs.mkdirSync(W, { recursive: true });
+const index = preencher(pag('index.molde.html'), blocos);
+fs.writeFileSync(path.join(W, 'index.html'), index);
+// escalas: aplicação Psicometria Clínica compilada (src/escalas), com os estilos do guia editáveis
+const escMolde = fs.readFileSync(path.join(R, 'src/escalas/escalas-compilado.html'), 'utf8');
+const escalas = escMolde.replace('/*GUIA_AJUSTE*/', () => fs.readFileSync(path.join(R, 'src/escalas/guia-ajuste.css'), 'utf8'))
+  .replace('/*GUIA_TEMA*/', () => fs.readFileSync(path.join(R, 'src/escalas/guia-tema.css'), 'utf8'));
+fs.writeFileSync(path.join(W, 'escalas.html'), escalas);
+fs.copyFileSync(path.join(R, 'src/pagina/manifest.webmanifest'), path.join(W, 'manifest.webmanifest'));
+for (const [de, para] of [['src/fontes', 'fontes'], ['src/icones', 'icones']]) {
+  fs.rmSync(path.join(W, para), { recursive: true, force: true }); fs.mkdirSync(path.join(W, para), { recursive: true });
+  for (const a of lerPasta(de, () => true)) fs.copyFileSync(path.join(R, de, a), path.join(W, para, a));
+}
+// service worker: a versão muda a cada build para renovar o cache
+const versao = process.env.GUIA_VERSAO || ('guia-' + new Date().toISOString().slice(0, 16).replace('T', '-').replace(':', ''));
+const ativos = ['./', 'index.html', 'escalas.html', 'manifest.webmanifest', ...lerPasta('src/icones', () => true).map(a => 'icones/' + a), ...lerPasta('src/fontes', () => true).map(a => 'fontes/' + a)];
+const sw = `const V='${versao}';const A=${JSON.stringify(ativos).replace(/","/g, '", "')};
+self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(A)).then(()=>self.skipWaiting()));});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()));});
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).then(res=>{if(res.ok&&new URL(e.request.url).origin===location.origin){const cp=res.clone();caches.open(V).then(c=>c.put(e.request,cp));}return res;}).catch(()=>caches.match('index.html'))));});
+`;
+fs.writeFileSync(path.join(W, 'sw.js'), sw);
+
+// ---------- arquivo único (abre sem internet; escalas e fontes vêm do site) ----------
+const SITE = 'https://guiapsicofarmacos.vercel.app/';
 const b64 = f => fs.readFileSync(path.join(R, 'src/icones', f)).toString('base64');
 const ico32 = 'data:image/png;base64,' + b64('icon32.png'), ico180 = 'data:image/png;base64,' + b64('icon180.png');
-const icones = `<link rel="icon" type="image/png" sizes="32x32" href="${ico32}">\n<link rel="apple-touch-icon" sizes="180x180" href="${ico180}">`;
-const icoScript = `<script>(function(){try{var h=document.head;h.querySelectorAll('link[rel~="icon"]').forEach(function(l){if(!l.dataset.guia)l.remove();});[['icon','32x32','${ico32}'],['apple-touch-icon','180x180','${ico180}']].forEach(function(a){var l=document.createElement('link');l.rel=a[0];l.type='image/png';l.sizes=a[1];l.href=a[2];l.dataset.guia='1';h.appendChild(l);});}catch(e){}})();</script>`;
-const corpo = `<div id="app"></div>\n<script type="application/json" id="dados">${json}</script>\n<script>${js}</script>`;
-
-fs.mkdirSync(path.join(R, 'dist'), { recursive: true });
-const full = `<!doctype html>\n<html lang="pt-BR">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n<title>Guia de Psicofármacos</title>\n${icones}\n${fonts}\n<style>${css}</style>\n</head>\n<body>\n${corpo}\n</body>\n</html>\n`;
-fs.writeFileSync(path.join(R, 'dist/guia-psicofarmacos.html'), full);
-const art = `<title>Guia de Psicofármacos</title>\n${icones}\n${icoScript}\n${fonts}\n<style>${css}</style>\n${corpo}\n`;
+const unico = preencher(pag('index.molde.html'), { ...blocos, PRE: `window.ESCALAS_URL='${SITE}escalas.html';`, POS_SW: '' })
+  .replace('<link rel="manifest" href="manifest.webmanifest">\n', '')
+  .replace('href="icones/icon32.png"', `href="${ico32}"`).replace('href="icones/icon180.png"', `href="${ico180}"`)
+  .replace('href="fontes/fontes.css"', `href="${SITE}fontes/fontes.css"`);
+fs.writeFileSync(path.join(R, 'dist/guia-psicofarmacos.html'), unico);
+const art = unico.replace(/^[\s\S]*?<title>/, '<title>').replace(/<\/head>\n<body>\n/, '').replace(/\n<\/body>\n<\/html>\n$/, '\n');
 fs.writeFileSync(path.join(R, 'dist/artifact.html'), art);
-console.log(`OK: ${farmacos.length} fichas, ${classes.length} classes, ${pares.length} pares. ${avisos.length} avisos (use -v para listar). Tamanho: ${(full.length / 1024).toFixed(0)} KB`);
+console.log(`OK: ${farmacos.length} fichas, ${classes.length} classes, ${pares.length} pares, ${Object.keys(condicoes).length} condições, ${psicoterapias.modulos.length} psicoterapias, ${intervencoes.fichas.length} intervenções. ${avisos.length} avisos (use -v para listar). index.html: ${(index.length / 1024).toFixed(0)} KB`);

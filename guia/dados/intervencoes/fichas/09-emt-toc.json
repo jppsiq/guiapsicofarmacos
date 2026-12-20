@@ -1,0 +1,390 @@
+{
+ "id": "emt-toc",
+ "nome": "EMT no transtorno obsessivo-compulsivo",
+ "nome_curto": "EMT no TOC",
+ "siglas": [
+  "EMT-TOC"
+ ],
+ "sinonimos": [
+  "estimulação magnética no TOC",
+  "área motora suplementar",
+  "pré-SMA",
+  "pré-frontal dorsomedial",
+  "bobina H7"
+ ],
+ "grupo": "magnetica",
+ "situacao": "R",
+ "situacao_nota": "Eficácia moderada demonstrada em metanálises e em um ensaio multicêntrico. No Brasil, o TOC não consta da Resolução CFM 1.986/2012 (uso off-label de EMT superficial); a SBNC reconheceu a indicação em 2026. O protocolo com bobina H7 esbarra na falta de registro do equipamento.",
+ "evidencia_global": "B",
+ "relacionadas": [
+  "emt-fundamentos",
+  "emt-profunda",
+  "dbs",
+  "neurocirurgia-ablativa"
+ ],
+ "resumo": {
+  "uma_frase": "Estimulação de nós corticais da alça córtico-estriado-tálamo-cortical (área motora suplementar, pré-frontal medial ou orbitofrontal) como adjuvante em TOC que não respondeu a ISRS e a exposição com prevenção de resposta.",
+  "paragrafo": "Ao contrário da depressão, no TOC o pré-frontal dorsolateral não é o melhor alvo. Os protocolos com evidência são a estimulação inibitória (1 Hz) da área motora suplementar e pré-suplementar, bilateral, e a estimulação de alta frequência do pré-frontal dorsomedial e do cíngulo anterior com bobina H7 ou em duplo cone, precedida de provocação dos sintomas. As metanálises mostram redução média de 2 a 4 pontos na Y-BOCS além da estimulação simulada e resposta em 30% a 45% dos pacientes. É uma opção de potencialização de eficácia moderada, não invasiva, que se situa antes das estratégias neurocirúrgicas.",
+  "para_quem": "Adultos com TOC moderado a grave, com falha de pelo menos um ou dois ISRS em dose alta por 12 semanas e de terapia de exposição com prevenção de resposta, em geral após tentativa de potencialização com antipsicótico.",
+  "como_e_feito": "Sessões diárias de 20 a 30 minutos por 4 a 6 semanas, com os fármacos mantidos, de preferência associadas a exposição."
+ },
+ "comparador": {
+  "sessoes": "20 a 30, 5 por semana",
+  "duracao": "20 a 30 minutos",
+  "anestesia": "Nenhuma",
+  "inicio_efeito": "3 a 6 semanas",
+  "resposta": "30% a 45% (simulada 10% a 20%)",
+  "remissao": "Incomum; o objetivo é resposta parcial",
+  "durabilidade": "Benefício mantido por 1 a 3 meses nos ensaios; dados de longo prazo escassos",
+  "custo": "Como a EMT",
+  "acesso": "Clínicas com experiência no alvo; uso off-label"
+ },
+ "visao_geral": {
+  "texto": "O modelo neurobiológico do TOC descreve uma hiperatividade da alça que liga o córtex orbitofrontal e o cíngulo anterior ao estriado, ao pálido e ao tálamo, e de volta ao córtex. Essa alça gera sinais persistentes de erro e de ameaça (as obsessões) e favorece comportamentos repetitivos que os aliviam (as compulsões). Como o estriado e o tálamo estão fora do alcance da EMT, a estratégia é modular os nós corticais acessíveis.\n\nTrês alvos concentram os estudos. A **área motora suplementar e pré-suplementar**, na linha média, é hiperexcitável no TOC e participa do controle inibitório de ações; a estimulação de 1 Hz busca reduzir essa hiperexcitabilidade. O **pré-frontal dorsomedial e o cíngulo anterior dorsal**, mais profundos, são alcançados com bobina H7 ou bobina em duplo cone. O **córtex orbitofrontal** é alcançado, com dificuldade, por bobina em 8 inclinada ou duplo cone, com 1 Hz. O pré-frontal dorsolateral, alvo dos primeiros estudos, teve resultados inconsistentes.",
+  "historia": "Os primeiros ensaios, no fim dos anos 1990, usaram o pré-frontal dorsolateral com resultados negativos ou fracos. Mantovani e colaboradores introduziram o alvo da área motora suplementar em 2006. O ensaio multicêntrico com bobina H7 foi publicado em 2019."
+ },
+ "mecanismo": {
+  "texto": "No TOC há redução da inibição intracortical e hiperexcitabilidade do córtex motor e pré-motor, que se correlacionam com a gravidade. A estimulação de 1 Hz da área motora suplementar restaura medidas de inibição cortical em paralelo com a melhora clínica e reduz, por conexões, a atividade do estriado e do orbitofrontal. Na estimulação do pré-frontal medial e do cíngulo, o objetivo é modificar a atividade de monitoramento de erro; a provocação de sintomas imediatamente antes ativa a rede e, pela hipótese de dependência de estado, torna-a mais suscetível à plasticidade.",
+  "pontos": [
+   "Alça córtico-estriado-tálamo-cortical hiperativa",
+   "1 Hz na área motora suplementar: reduz hiperexcitabilidade",
+   "20 Hz no pré-frontal medial e cíngulo, após provocação de sintomas",
+   "O pré-frontal dorsolateral não é o alvo preferencial"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "TOC",
+   "populacao": "Adultos; falha de ISRS e de exposição com prevenção de resposta",
+   "papel": "U",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Metanálises de mais de 25 ensaios mostram efeito moderado sobre a Y-BOCS (diferença padronizada de 0,5 a 0,65), com os melhores resultados para 1 Hz na área motora suplementar e para alta frequência no pré-frontal medial. Resposta em cerca de 35% a 45% contra 10% a 20% com estimulação simulada. No consenso europeu, apenas nível C (eficácia possível), para baixa frequência no pré-frontal dorsolateral direito; os demais alvos ficaram sem recomendação.",
+   "fontes": [
+    "fitzsimmons2022",
+    "carmi2019",
+    "lefaucheur2020"
+   ]
+  },
+  {
+   "condicao": "Tiques e Tourette",
+   "populacao": "Adultos e adolescentes com tiques refratários, com ou sem TOC",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "1 Hz na área motora suplementar bilateral: estudos abertos com redução de tiques; ensaios controlados pequenos com resultados mistos.",
+   "fontes": [
+    "lefaucheur2020"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "EMT superficial com equipamentos registrados. Bobina H7 sem registro vigente (ver a ficha de EMT profunda). Bobinas em duplo cone de alguns fabricantes têm registro.",
+  "cfm": "O TOC não está entre as indicações da Resolução CFM 1.986/2012, que trata a EMT superficial em outras indicações como experimental. O posicionamento da SBNC de 2026 inclui o TOC entre as indicações com eficácia comprovada e pede a atualização da norma. Na prática, uso off-label, com consentimento específico.",
+  "servico_equipe": "Como para a EMT; idealmente em serviço com psicoterapeuta treinado em exposição.",
+  "sus": "Não disponível fora de pesquisa.",
+  "privado": "Fora do rol da ANS.",
+  "consentimento": "Termo com a declaração de uso off-label e a expectativa de benefício parcial.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia": [
+  {
+   "desfecho": "Y-BOCS, todos os alvos",
+   "comparador": "Estimulação simulada (metanálise)",
+   "resultado": "Diferença padronizada de 0,5 a 0,65; redução média adicional de 2 a 4 pontos",
+   "nnt": "5 a 6 para resposta",
+   "durabilidade": "Mantida em 4 a 12 semanas",
+   "fontes": [
+    "fitzsimmons2022"
+   ]
+  },
+  {
+   "desfecho": "1 Hz na área motora suplementar",
+   "comparador": "Estimulação simulada",
+   "resultado": "Redução de 25% na Y-BOCS contra 12% em 4 semanas; resposta de 67% contra 22% no ensaio inicial pequeno; estudos posteriores com efeito menor",
+   "nnt": "·",
+   "durabilidade": "Até 3 meses",
+   "fontes": [
+    "mantovani2010"
+   ]
+  },
+  {
+   "desfecho": "Bobina H7 com provocação",
+   "comparador": "Estimulação simulada (n = 99)",
+   "resultado": "Resposta de 38% contra 11%; redução da Y-BOCS de 6,0 contra 3,3 pontos",
+   "nnt": "4",
+   "durabilidade": "45% contra 18% após 1 mês",
+   "fontes": [
+    "carmi2019"
+   ]
+  },
+  {
+   "desfecho": "Pré-frontal dorsolateral",
+   "comparador": "Estimulação simulada",
+   "resultado": "Resultados inconsistentes; efeito menor que nos outros alvos",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "fitzsimmons2022"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "As da EMT (ver a ficha de fundamentos).",
+  "absolutas": [
+   {
+    "item": "Metal ferromagnético ou dispositivo eletrônico na cabeça",
+    "conduta": "Não realizar."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Clomipramina em dose alta, associação com antipsicóticos de baixa potência",
+    "conduta": "Reduzem o limiar convulsivo: preferir 1 Hz na área motora suplementar; dose estável."
+   },
+   {
+    "item": "Depressão grave ou risco de suicídio associados",
+    "conduta": "Tratar o quadro mais urgente primeiro."
+   },
+   {
+    "item": "Insight ausente ou recusa de qualquer exposição",
+    "conduta": "Resultado provavelmente menor; alinhar expectativas."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "anamnese": [
+   "Confirmar adequação dos tratamentos prévios: ISRS em dose máxima por 12 semanas, clomipramina, potencialização com antipsicótico, exposição com prevenção de resposta com terapeuta treinado",
+   "Dimensões de sintomas e lista de gatilhos para a provocação",
+   "Comorbidades: depressão, tiques, acumulação, espectro autista",
+   "Triagem de segurança"
+  ],
+  "exames": [
+   "Nenhum de rotina"
+  ],
+  "avaliacao": [
+   "Hierarquia breve de gatilhos (para o protocolo com provocação)",
+   "Combinação com o terapeuta sobre a continuidade da exposição durante o curso"
+  ],
+  "escalas_basais": [
+   "Y-BOCS (gravidade e lista de sintomas)",
+   "CGI",
+   "Escala de depressão"
+  ],
+  "ajuste_farmacos": "Manter ISRS, clomipramina e antipsicótico em dose estável por pelo menos 8 semanas antes e durante o curso.",
+  "ref_compartilhado": [
+   "seguranca-emt"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Estimulador com bobina em 8 (área motora suplementar e orbitofrontal) ou bobina em duplo cone ou H7 (pré-frontal medial e cíngulo).",
+  "passos": [
+   {
+    "titulo": "Limiar motor",
+    "texto": "Medir o limiar motor de repouso da mão, nos dois hemisférios, e usar o menor. Para alvos mediais profundos, usa-se o limiar motor da perna (contração do tibial anterior ou do pé)."
+   },
+   {
+    "titulo": "Localização da área motora suplementar",
+    "texto": "Na linha média, a 15% da distância násio-ínio à frente do vértice (Cz), o que corresponde a cerca de 5 cm em adultos. A bobina em 8 é centrada nesse ponto com o cabo para trás, ao longo da linha média, de modo a estimular os dois hemisférios.",
+    "figura": "emt-toc-circuito"
+   },
+   {
+    "titulo": "Protocolo de 1 Hz na área motora suplementar",
+    "texto": "1 Hz, 100% a 110% do limiar motor, 1.200 pulsos contínuos (20 minutos), 5 vezes por semana por 4 a 6 semanas."
+   },
+   {
+    "titulo": "Protocolo do pré-frontal medial com provocação",
+    "texto": "Provocação individual de 3 a 5 minutos até desconforto moderado; em seguida, 20 Hz, 100% do limiar motor da perna, trens de 2 segundos com 20 segundos de pausa, 2.000 pulsos, sobre o ponto 4 cm à frente da área motora da perna. Seis semanas, 29 sessões."
+   },
+   {
+    "titulo": "Protocolo orbitofrontal",
+    "texto": "1 Hz, 80% a 100% do limiar motor, 1.200 pulsos, sobre Fp1 ou Fp2, com a bobina inclinada. É o alvo mais desconfortável, pela proximidade da órbita e dos músculos frontais."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Área motora suplementar",
+    "valor": "1 Hz; 100% a 110% do limiar; 1.200 pulsos",
+    "nota": "Bilateral, na linha média"
+   },
+   {
+    "nome": "Pré-frontal medial e cíngulo",
+    "valor": "20 Hz; 100% do limiar da perna; 2.000 pulsos; com provocação",
+    "nota": "Bobina H7 ou duplo cone"
+   },
+   {
+    "nome": "Orbitofrontal",
+    "valor": "1 Hz; 80% a 100% do limiar; 1.200 pulsos",
+    "nota": "Estudos pequenos"
+   },
+   {
+    "nome": "Curso",
+    "valor": "20 a 30 sessões",
+    "nota": "Resposta mais lenta que na depressão"
+   }
+  ],
+  "individualizacao": "Com bobina em 8, o protocolo de 1 Hz na área motora suplementar é o mais acessível, o mais bem tolerado e o de menor risco de crise, o que importa em pacientes que usam clomipramina. Pacientes com tiques associados tendem a responder melhor a esse alvo. A associação com sessões de exposição, antes ou logo depois da estimulação, é recomendável."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Curso agudo",
+    "sessoes": "20 a 30",
+    "frequencia": "5 por semana",
+    "objetivo": "Redução de 25% a 35% na Y-BOCS."
+   },
+   {
+    "nome": "Seguimento",
+    "sessoes": "Avaliação em 4 e 12 semanas",
+    "frequencia": "·",
+    "objetivo": "Parte da melhora aparece após o fim do curso."
+   }
+  ],
+  "criterios_resposta": "Resposta: redução de 35% ou mais na Y-BOCS com CGI de melhora de 1 ou 2. Resposta parcial: 25% a 34%. O ensaio com H7 usou 30%.",
+  "quando_trocar": "Sem redução de pelo menos 15% a 20% após 20 sessões: trocar o alvo ou encerrar. Em TOC grave e incapacitante por 5 anos ou mais, com falha de todas as etapas, discutir neurocirurgia (DBS ou capsulotomia) em centro especializado."
+ },
+ "efeitos_adversos_texto": "Os da EMT (ver a ficha de fundamentos), com particularidades conforme o alvo.",
+ "efeitos_adversos": [
+  {
+   "nome": "Cefaleia e desconforto local",
+   "frequencia": "Comuns",
+   "descricao": "Na linha média, a sensação é de batida no topo da cabeça, com pouca contração muscular e boa tolerância. No orbitofrontal, há contração da testa e da pálpebra e dor na órbita.",
+   "manejo": "Analgésico simples; ajuste de intensidade."
+  },
+  {
+   "nome": "Contração dos membros inferiores",
+   "frequencia": "Com alvos mediais em intensidade alta",
+   "descricao": "Abalos das pernas ou dos pés a cada pulso, por dispersão para a área motora da perna.",
+   "manejo": "Reduzir a intensidade ou deslocar a bobina para a frente."
+  },
+  {
+   "nome": "Aumento transitório da ansiedade",
+   "frequencia": "Esperado no protocolo com provocação",
+   "descricao": "Desconforto durante a provocação de sintomas, que cede após a sessão.",
+   "manejo": "Ajustar a intensidade do gatilho ao nível moderado."
+  },
+  {
+   "nome": "Crise convulsiva",
+   "frequencia": "Rara",
+   "gravidade": "grave",
+   "descricao": "Risco maior com alta frequência e com clomipramina.",
+   "manejo": "Ver a ficha de fundamentos."
+  }
+ ],
+ "manutencao": {
+  "texto": "Não há esquema validado. O benefício persiste por 1 a 3 meses nos ensaios.",
+  "esquemas": [
+   "Sessões de reforço semanais ou quinzenais, de forma empírica",
+   "Novo curso na recaída",
+   "Exposição com prevenção de resposta continuada"
+  ],
+  "farmacoterapia": "Manter ISRS em dose alta e a potencialização em uso."
+ },
+ "populacoes": [
+  {
+   "grupo": "Adolescentes",
+   "nivel": "cautela",
+   "texto": "Poucos dados; 1 Hz na área motora suplementar é o protocolo mais estudado em jovens com tiques."
+  },
+  {
+   "grupo": "Gestação",
+   "nivel": "aceitavel",
+   "texto": "Opção quando se quer evitar o aumento de fármacos; dados escassos."
+  },
+  {
+   "grupo": "Idosos",
+   "nivel": "aceitavel",
+   "texto": "Sem particularidades além das da EMT."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que, no TOC, a estimulação magnética é um reforço do tratamento, não um substituto do remédio e da terapia de exposição.",
+   "Dar expectativa realista: cerca de 1 em cada 3 pessoas tem melhora clara; o alívio costuma ser parcial.",
+   "Se o protocolo incluir provocação, explicar por que os sintomas são ativados antes da sessão.",
+   "Informar que o uso é fora da norma do CFM, com base em estudos."
+  ],
+  "mitos": [
+   {
+    "mito": "É o mesmo tratamento usado para depressão",
+    "fato": "O local estimulado e os parâmetros são diferentes."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Posso fazer a terapia de exposição ao mesmo tempo?",
+    "r": "Sim, e é recomendável."
+   }
+  ]
+ },
+ "escalas": [
+  {
+   "nome": "Y-BOCS",
+   "escala_id": "ybocs",
+   "uso": "Linha de base, sessões 10 e 20, fim do curso e 4 e 12 semanas depois."
+  },
+  {
+   "nome": "CGI",
+   "escala_id": "cgi",
+   "uso": "Compõe o critério de resposta."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Depressão associada."
+  }
+ ],
+ "pontos_chave": [
+  "No TOC, os alvos são a área motora suplementar (1 Hz) e o pré-frontal medial com cíngulo (20 Hz, após provocação), e não o pré-frontal dorsolateral.",
+  "Efeito moderado: resposta em 30% a 45%, redução adicional de 2 a 4 pontos na Y-BOCS.",
+  "Adjuvante a ISRS em dose alta e à exposição com prevenção de resposta, que devem ser mantidos.",
+  "Área motora suplementar: linha média, 15% da distância násio-ínio à frente de Cz; 1.200 pulsos a 1 Hz.",
+  "Uso off-label no Brasil; reconhecido pela SBNC em 2026."
+ ],
+ "figuras": [
+  {
+   "id": "emt-toc-circuito",
+   "secao": "mecanismo",
+   "legenda": "**Alça córtico-estriado-tálamo-cortical e alvos corticais no TOC.** Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "emt-bobinas",
+   "secao": "visao",
+   "legenda": "**Bobina em 8 e bobina H.** A bobina H alcança regiões mais profundas, com menor focalidade; no TOC, a bobina H7 estimula o pré-frontal dorsomedial e o cíngulo anterior."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "fitzsimmons2022",
+   "ref": "Fitzsimmons SMDD, van der Werf YD, van Campen AD, et al. Repetitive transcranial magnetic stimulation for obsessive-compulsive disorder: a systematic review and pairwise/network meta-analysis. J Affect Disord 2022;302:302-312.",
+   "tipo": "metanalise",
+   "ano": 2022
+  },
+  {
+   "id": "carmi2019",
+   "ref": "Carmi L, Tendler A, Bystritsky A, et al. Efficacy and safety of deep transcranial magnetic stimulation for obsessive-compulsive disorder: a prospective multicenter randomized double-blind placebo-controlled trial. Am J Psychiatry 2019;176(11):931-938.",
+   "tipo": "ensaio",
+   "ano": 2019
+  },
+  {
+   "id": "mantovani2010",
+   "ref": "Mantovani A, Simpson HB, Fallon BA, et al. Randomized sham-controlled trial of repetitive transcranial magnetic stimulation in treatment-resistant obsessive-compulsive disorder. Int J Neuropsychopharmacol 2010;13(2):217-227.",
+   "tipo": "ensaio",
+   "ano": 2010
+  },
+  {
+   "id": "lefaucheur2020",
+   "ref": "Lefaucheur JP, Aleman A, Baeken C, et al. Evidence-based guidelines on the therapeutic use of repetitive transcranial magnetic stimulation (rTMS): an update (2014-2018). Clin Neurophysiol 2020;131(2):474-528.",
+   "tipo": "diretriz",
+   "ano": 2020
+  },
+  {
+   "id": "sbnc2026",
+   "ref": "Sociedade Brasileira de Neurofisiologia Clínica. Posicionamento da SBNC sobre as técnicas de neuromodulação não invasivas. São Paulo: SBNC; 6 fev 2026.",
+   "tipo": "normativa",
+   "ano": 2026
+  }
+ ]
+}

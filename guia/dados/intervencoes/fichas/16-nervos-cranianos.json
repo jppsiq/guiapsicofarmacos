@@ -1,0 +1,414 @@
+{
+ "id": "nervos-cranianos",
+ "nome": "Estimulação transcutânea de nervos cranianos: vago auricular e trigêmeo",
+ "nome_curto": "Vago auricular e trigêmeo",
+ "siglas": [
+  "taVNS",
+  "eTNS",
+  "tVNS"
+ ],
+ "sinonimos": [
+  "estimulação transcutânea auricular do nervo vago",
+  "estimulação do nervo vago não invasiva",
+  "estimulação externa do nervo trigêmeo",
+  "estimulação do trigêmeo no TDAH",
+  "tVNS cervical"
+ ],
+ "grupo": "eletrica",
+ "situacao": "X",
+ "situacao_nota": "Técnicas com evidência preliminar ou negativa em psiquiatria. Não há norma do CFM nem indicação psiquiátrica reconhecida no Brasil; equipamentos de eletroestimulação transcutânea têm registro na Anvisa para outras finalidades. Uso em transtornos mentais deve ocorrer em pesquisa.",
+ "evidencia_global": "C",
+ "relacionadas": [
+  "vns",
+  "tdcs",
+  "tacs-ces"
+ ],
+ "resumo": {
+  "uma_frase": "Estimulação elétrica de baixa intensidade, pela pele, de ramos do vago na orelha ou do trigêmeo na fronte, para alcançar núcleos do tronco encefálico sem cirurgia.",
+  "paragrafo": "A ideia é reproduzir, sem implante, a via de entrada da estimulação do nervo vago. A estimulação auricular do vago tem ensaios pequenos e de qualidade baixa em depressão, com efeito modesto. A estimulação do trigêmeo ganhou atenção com um ensaio positivo em crianças com TDAH, publicado em 2019, mas um ensaio britânico maior, publicado no início de 2026, não mostrou diferença em relação à estimulação simulada. Nenhuma das duas tem, hoje, lugar na prática clínica psiquiátrica.",
+  "para_quem": "Participantes de pesquisa. Na prática, apenas como informação para responder a pacientes e famílias que perguntam sobre esses dispositivos.",
+  "como_e_feito": "Vago auricular: eletrodo na concha da orelha esquerda, 30 a 60 minutos, 1 a 2 vezes ao dia, em casa. Trigêmeo: adesivo com dois eletrodos na fronte, ligado a um gerador pequeno, durante o sono, todas as noites."
+ },
+ "comparador": {
+  "sessoes": "Diárias, por 4 a 12 semanas",
+  "duracao": "Vago auricular: 30 a 60 min. Trigêmeo: cerca de 8 horas, durante o sono",
+  "anestesia": "Nenhuma",
+  "inicio_efeito": "Semanas, se houver",
+  "resposta": "Sem estimativa confiável",
+  "remissao": "·",
+  "durabilidade": "Desconhecida",
+  "custo": "Custo do dispositivo",
+  "acesso": "Sem oferta assistencial reconhecida no Brasil para indicações psiquiátricas"
+ },
+ "visao_geral": {
+  "texto": "O **ramo auricular do nervo vago** é o único ramo cutâneo do vago. Inerva a cimba da concha de forma quase exclusiva e, com outros nervos, a cavidade da concha e a face interna do trago. Suas fibras aferentes projetam-se para o núcleo do trato solitário, a mesma estação das fibras estimuladas pelo implante cervical. A estimulação auricular busca, portanto, o efeito do implante sem cirurgia. Uma variante usa eletrodos no pescoço, sobre o trajeto do vago, e é empregada em cefaleias.\n\nO **nervo trigêmeo** conduz a sensibilidade da face; seus ramos supraorbital e supratroclear são superficiais na fronte. Os núcleos do trigêmeo no tronco conectam-se com o núcleo do trato solitário, o locus coeruleus e a formação reticular, o que justificou testar a estimulação em epilepsia, depressão e TDAH.",
+  "historia": "A estimulação auricular do vago foi proposta por Ventureyra em 2000. Ensaios em depressão surgiram na década de 2010, sobretudo na Alemanha e na China. A estimulação do trigêmeo foi desenvolvida por DeGiorgio e Cook, na Califórnia, primeiro para epilepsia e depois para depressão e TDAH."
+ },
+ "mecanismo": {
+  "texto": "Nos dois casos, o estímulo periférico ativa núcleos do tronco encefálico e, a partir deles, sistemas moduladores difusos. A imagem funcional durante a estimulação auricular mostra ativação do núcleo do trato solitário e do locus coeruleus e alteração de atividade na amígdala, na ínsula, no hipocampo e no pré-frontal medial, padrão parecido com o do implante vagal. Há também efeito autonômico (aumento do tônus vagal cardíaco) e anti-inflamatório (via colinérgica). Na estimulação do trigêmeo em crianças com TDAH, a resposta clínica do primeiro ensaio associou-se a aumento de atividade frontal no EEG.\n\nA limitação central é a dose: não há como saber quanto do estímulo cutâneo chega às fibras vagais ou trigeminais de interesse, e os parâmetros foram transpostos do implante, sem estudos de dose.",
+  "pontos": [
+   "Via de entrada: núcleo do trato solitário e núcleos do trigêmeo",
+   "Efeito por sistemas noradrenérgico, serotoninérgico e colinérgico",
+   "Dose efetiva incerta"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão",
+   "populacao": "Estimulação auricular do vago em depressão leve a moderada",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Ensaios pequenos, vários sem cegamento adequado, mostram redução de sintomas maior que a da estimulação simulada, com efeito pequeno a moderado em metanálises e risco de viés alto. Não consta das diretrizes como opção recomendada.",
+   "fontes": [
+    "tan2023",
+    "rong2016"
+   ]
+  },
+  {
+   "condicao": "TDAH",
+   "populacao": "Estimulação do trigêmeo em crianças de 8 a 12 anos, sem medicação",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Ensaio de 4 semanas com 62 crianças mostrou redução de sintomas com tamanho de efeito de 0,5, semelhante ao de fármacos não estimulantes. Um ensaio multicêntrico britânico com 150 crianças e adolescentes, com controle simulado mais rigoroso, não encontrou diferença. A evidência atual não sustenta o uso.",
+   "fontes": [
+    "mcgough2019",
+    "conway2025"
+   ]
+  },
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Estimulação do trigêmeo como adjuvante",
+   "papel": "U",
+   "evidencia": "D",
+   "status": "investigacional",
+   "texto": "Estudos abertos e ensaios pequenos, alguns brasileiros, com resultados preliminares.",
+   "fontes": [
+    "shiozawa2015"
+   ]
+  },
+  {
+   "condicao": "Epilepsia",
+   "populacao": "Epilepsia refratária (indicação neurológica)",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "A estimulação auricular do vago e a do trigêmeo reduziram a frequência de crises em ensaios pequenos; uso restrito em neurologia.",
+   "fontes": [
+    "tan2023"
+   ]
+  },
+  {
+   "condicao": "Cefaleia e enxaqueca",
+   "populacao": "Estimulação vagal cervical não invasiva e estimulação supraorbital (indicação neurológica)",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "É o campo com a melhor evidência para esses dispositivos: tratamento agudo e profilaxia de enxaqueca e de cefaleia em salvas. Citada para contexto.",
+   "fontes": [
+    "tan2023"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Eletroestimuladores transcutâneos (TENS) e alguns dispositivos específicos têm registro, em geral para dor e cefaleia. Não se identificou dispositivo com indicação registrada para depressão ou TDAH.",
+  "cfm": "Sem norma. O posicionamento da SBNC de 2026 não incluiu essas técnicas, por falta de evidência suficiente.",
+  "servico_equipe": "Em pesquisa: treinamento do paciente ou do responsável para uso domiciliar e acompanhamento periódico.",
+  "sus": "Não disponível.",
+  "privado": "Dispositivos importados ou adaptados são oferecidos fora de protocolos, sem respaldo normativo.",
+  "consentimento": "Termo de pesquisa. No caso de crianças, consentimento dos responsáveis e assentimento.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia": [
+  {
+   "desfecho": "Depressão, estimulação auricular do vago",
+   "comparador": "Estimulação simulada (metanálises de ensaios pequenos)",
+   "resultado": "Redução de sintomas com efeito pequeno a moderado; certeza baixa",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "tan2023"
+   ]
+  },
+  {
+   "desfecho": "TDAH, escala de sintomas em 4 semanas",
+   "comparador": "Estimulação simulada (n = 62)",
+   "resultado": "Tamanho de efeito de 0,5 a favor da estimulação ativa",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "mcgough2019"
+   ]
+  },
+  {
+   "desfecho": "TDAH, escala de sintomas em 4 semanas",
+   "comparador": "Estimulação simulada (n = 150)",
+   "resultado": "Sem diferença entre os grupos",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "conway2025"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "absolutas": [
+   {
+    "item": "Lesão de pele no local do eletrodo",
+    "conduta": "Não aplicar."
+   },
+   {
+    "item": "Implante eletrônico ativo na cabeça ou no pescoço (implante coclear, estimulador vagal implantado)",
+    "conduta": "Não aplicar."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Bradicardia, bloqueio atrioventricular, síncope vasovagal recorrente (estimulação vagal)",
+    "conduta": "Avaliação cardiológica; evitar."
+   },
+   {
+    "item": "Marca-passo",
+    "conduta": "Evitar a estimulação cervical; auricular com cautela."
+   },
+   {
+    "item": "Neuralgia do trigêmeo, enxaqueca com alodinia (estimulação do trigêmeo)",
+    "conduta": "Pode piorar a dor."
+   },
+   {
+    "item": "Gestação",
+    "conduta": "Sem dados."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "anamnese": [
+   "Doença cardíaca e síncope",
+   "Lesões de pele, dermatite de contato a adesivos",
+   "Implantes"
+  ],
+  "exames": [
+   "ECG se houver suspeita de alteração de condução (estimulação vagal)"
+  ],
+  "avaliacao": [
+   "Treinamento de uso com o paciente ou o responsável",
+   "Definição da intensidade: abaixo do limiar de dor"
+  ],
+  "escalas_basais": [
+   "Escala do transtorno-alvo (PHQ-9, MADRS; escala de sintomas de TDAH)"
+  ],
+  "ajuste_farmacos": "Sem ajuste específico.",
+  "ref_compartilhado": [
+   "avaliacao-clinica-geral"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Gerador portátil de pulsos e eletrodo auricular (pequenas esferas ou clipe) ou adesivo frontal descartável com dois eletrodos.",
+  "passos": [
+   {
+    "titulo": "Estimulação auricular do vago",
+    "texto": "Limpar a pele. Posicionar o eletrodo na cimba da concha da orelha esquerda (o lado esquerdo é preferido por tradição, para evitar fibras vagais direitas que inervam o nó sinusal, embora os dados não mostrem efeito cardíaco relevante). Ajustar a intensidade até uma sensação nítida de formigamento, sem dor.",
+    "figura": "tavns-orelha"
+   },
+   {
+    "titulo": "Parâmetros da estimulação auricular",
+    "texto": "Frequência de 20 a 25 Hz, pulsos de 200 a 300 µs, intensidade de 0,5 a 5 mA conforme a sensibilidade, em ciclos (por exemplo, 30 segundos ligado e 30 desligado), por 30 a 60 minutos, 1 a 2 vezes ao dia."
+   },
+   {
+    "titulo": "Estimulação do trigêmeo",
+    "texto": "À noite, limpar a fronte e colar o adesivo na linha média, acima das sobrancelhas, de modo que os dois eletrodos fiquem sobre os ramos supraorbitais. Ligar o gerador e ajustar a intensidade ao nível confortável (2 a 4 mA). Usar durante o sono e retirar pela manhã.",
+    "figura": "etns-trigemio"
+   },
+   {
+    "titulo": "Parâmetros da estimulação do trigêmeo",
+    "texto": "120 Hz, pulsos de 250 µs, ciclos de 30 segundos ligado e 30 segundos desligado, cerca de 8 horas por noite, por 4 semanas ou mais."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Vago auricular",
+    "valor": "20 a 25 Hz; 200 a 300 µs; 0,5 a 5 mA; 30 a 60 min, 1 a 2 vezes ao dia",
+    "nota": "Cimba da concha esquerda"
+   },
+   {
+    "nome": "Trigêmeo",
+    "valor": "120 Hz; 250 µs; 2 a 4 mA; 30 s ligado, 30 s desligado; cerca de 8 h por noite",
+    "nota": "Adesivo frontal bilateral"
+   }
+  ],
+  "individualizacao": "Não há dados que orientem individualização."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Uso diário",
+    "sessoes": "4 a 12 semanas",
+    "frequencia": "Todos os dias",
+    "objetivo": "Período dos ensaios; sem dados de manutenção."
+   }
+  ],
+  "criterios_resposta": "Os da escala do transtorno-alvo.",
+  "quando_trocar": "Sem benefício em 4 a 8 semanas: interromper. Diante de TDAH ou depressão com indicação de tratamento, não adiar as opções estabelecidas."
+ },
+ "efeitos_adversos_texto": "Bem toleradas; os efeitos são locais.",
+ "efeitos_adversos": [
+  {
+   "nome": "Irritação da pele e dor local",
+   "frequencia": "Comuns, leves",
+   "descricao": "Vermelhidão, coceira e sensibilidade na orelha ou na fronte; na estimulação noturna do trigêmeo, marca do adesivo pela manhã.",
+   "manejo": "Reduzir a intensidade, alternar a posição, hidratar a pele."
+  },
+  {
+   "nome": "Cefaleia e fadiga",
+   "frequencia": "Cerca de 10% a 15% com a estimulação do trigêmeo",
+   "descricao": "Dor de cabeça leve e cansaço diurno nas primeiras semanas.",
+   "manejo": "Em geral transitórios."
+  },
+  {
+   "nome": "Aumento do apetite e do peso",
+   "frequencia": "Relatado no ensaio de TDAH",
+   "descricao": "Ganho discreto de peso em 4 semanas, sem repercussão clínica.",
+   "manejo": "Acompanhar."
+  },
+  {
+   "nome": "Tontura, palpitação, bradicardia",
+   "frequencia": "Raros com a estimulação vagal",
+   "descricao": "Sensação de cabeça leve durante a estimulação.",
+   "manejo": "Interromper e avaliar."
+  }
+ ],
+ "interacoes": [
+  {
+   "alvo": [
+    "propranolol",
+    "x-metoprolol",
+    "x-atenolol",
+    "x-verapamil",
+    "x-diltiazem",
+    "x-digoxina",
+    "sub:Inibidor de colinesterase"
+   ],
+   "rotulo": "Fármacos bradicardizantes",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "Soma teórica de efeito vagal sobre a frequência cardíaca com a estimulação do vago.",
+   "conduta": "Medir pulso nas primeiras sessões."
+  }
+ ],
+ "manutencao": {
+  "texto": "Sem dados.",
+  "esquemas": [],
+  "farmacoterapia": "Manter o tratamento estabelecido do transtorno de base."
+ },
+ "populacoes": [
+  {
+   "grupo": "Crianças e adolescentes",
+   "nivel": "evitar",
+   "texto": "A estimulação do trigêmeo foi estudada em crianças com TDAH, com resultado negativo no ensaio maior. Não substitui o tratamento farmacológico e comportamental."
+  },
+  {
+   "grupo": "Gestação",
+   "nivel": "evitar",
+   "texto": "Sem dados."
+  },
+  {
+   "grupo": "Cardiopatia",
+   "nivel": "cautela",
+   "texto": "Avaliar antes da estimulação vagal."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que são aparelhos de estimulação pela pele, seguros, mas sem prova suficiente de que tratem depressão ou TDAH.",
+   "No TDAH, dizer que o estudo maior e mais rigoroso não mostrou benefício, e que os tratamentos com eficácia comprovada são os fármacos e as intervenções comportamentais.",
+   "Orientar a não substituir tratamento estabelecido por dispositivo comprado por conta própria."
+  ],
+  "mitos": [
+   {
+    "mito": "É um tratamento para TDAH sem remédio, aprovado e comprovado",
+    "fato": "Um estudo pequeno foi positivo e um estudo maior foi negativo. No Brasil, não há indicação reconhecida."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Faz mal tentar?",
+    "r": "O risco físico é baixo. O risco real é adiar um tratamento que funciona e gastar com algo sem eficácia demonstrada."
+   }
+  ]
+ },
+ "escalas": [
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Depressão."
+  },
+  {
+   "nome": "SNAP-IV",
+   "escala_id": "snapiv",
+   "uso": "Sintomas de TDAH em crianças."
+  }
+ ],
+ "pontos_chave": [
+  "Estimulação pela pele do ramo auricular do vago (cimba da concha) ou dos ramos supraorbitais do trigêmeo (fronte).",
+  "Racional: acesso ao núcleo do trato solitário, ao locus coeruleus e a redes límbicas sem cirurgia.",
+  "Depressão: evidência de baixa certeza. TDAH: ensaio pequeno positivo, ensaio maior negativo.",
+  "Seguras, com efeitos locais; sem indicação psiquiátrica reconhecida no Brasil."
+ ],
+ "figuras": [
+  {
+   "id": "tavns-orelha",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Estimulação auricular do nervo vago.** Local de estimulação na orelha e vias centrais. Esquema ilustrativo, sem escala.",
+   "fonte": "inervação auricular descrita por Peuker e Filler (2002)"
+  },
+  {
+   "id": "etns-trigemio",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Estimulação externa do nervo trigêmeo.** Adesivo frontal e vias centrais. Esquema ilustrativo, sem escala.",
+   "fonte": "parâmetros de McGough et al. (2019)"
+  }
+ ],
+ "referencias": [
+  {
+   "id": "tan2023",
+   "ref": "Tan C, Qiao M, Ma Y, et al. The efficacy and safety of transcutaneous auricular vagus nerve stimulation in the treatment of depressive disorder: a systematic review and meta-analysis of randomized controlled trials. J Affect Disord 2023;337:37-49.",
+   "tipo": "metanalise",
+   "ano": 2023
+  },
+  {
+   "id": "rong2016",
+   "ref": "Rong P, Liu J, Wang L, et al. Effect of transcutaneous auricular vagus nerve stimulation on major depressive disorder: a nonrandomized controlled pilot study. J Affect Disord 2016;195:172-179.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "mcgough2019",
+   "ref": "McGough JJ, Sturm A, Cowen J, et al. Double-blind, sham-controlled, pilot study of trigeminal nerve stimulation for attention-deficit/hyperactivity disorder. J Am Acad Child Adolesc Psychiatry 2019;58(4):403-411.",
+   "tipo": "ensaio",
+   "ano": 2019
+  },
+  {
+   "id": "conway2025",
+   "ref": "Conti AA, Bozhilova N, Eraydin IE, et al. External trigeminal nerve stimulation in youth with ADHD: a randomized, sham-controlled, phase 2b trial. Nat Med 2026. doi:10.1038/s41591-025-04075-x.",
+   "tipo": "ensaio",
+   "ano": 2026
+  },
+  {
+   "id": "shiozawa2015",
+   "ref": "Shiozawa P, da Silva ME, Netto GT, et al. Effect of a 10-day trigeminal nerve stimulation (TNS) protocol for treating major depressive disorder: a phase II, sham-controlled, randomized clinical trial. Epilepsy Behav 2015;44:23-26.",
+   "tipo": "ensaio",
+   "ano": 2015
+  },
+  {
+   "id": "peuker2002",
+   "ref": "Peuker ET, Filler TJ. The nerve supply of the human auricle. Clin Anat 2002;15(1):35-37.",
+   "tipo": "artigo",
+   "ano": 2002
+  }
+ ]
+}

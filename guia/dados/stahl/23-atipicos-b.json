@@ -27,8 +27,7 @@
     ],
     "exames": [
       "Monitorização metabólica padrão dos atípicos: IMC mensal por 3 meses e depois trimestral; PA, glicemia e lipídios em jejum em 3 meses e depois anualmente. O risco de diabetes e dislipidemia parece baixo, mas a monitorização continua indicada.",
-      "Hemograma frequente nos primeiros meses em quem tem leucopenia prévia ou neutropenia por fármaco; suspender se neutrófilos abaixo de 1.000/mm³.",
-      "Perguntar ativamente sobre impulsividade (jogo, compras, compulsão alimentar, sexualidade)."
+      "Hemograma frequente nos primeiros meses em quem tem leucopenia prévia ou neutropenia por fármaco; suspender se neutrófilos abaixo de 1.000/mm³."
     ],
     "mecanismo_ea": [
       "Agonismo parcial D2 estriatal: acatisia e outros efeitos motores.",
@@ -87,8 +86,6 @@
       "Disfagia: cautela em quem tem risco de pneumonia aspirativa."
     ],
     "pop": {
-      "renal": "Sem ajuste.",
-      "hepatica": "Sem ajuste.",
       "cardiaca": "Não estudado; cautela pelo risco de hipotensão ortostática.",
       "idosos": "Em geral sem ajuste, mas alguns toleram melhor doses menores. Aumento de mortalidade e de AVC em idosos com psicose associada à demência.",
       "criancas": "Aprovado nos EUA para esquizofrenia (13 anos ou mais), mania ou episódio misto (10 anos ou mais), irritabilidade no autismo (6 a 17 anos) e Tourette (6 a 18 anos). Tende a funcionar em doses menores; monitorar com mais frequência; risco de ganho de peso maior que em adultos.",
@@ -143,11 +140,41 @@
         "Lauroxila: 882 mg"
       ],
       "linhas": [
-        ["Metabolizador lento do CYP2D6", "300 mg", "Sem dado", "Sem ajuste", "Sem ajuste"],
-        ["Inibidor forte do CYP2D6 ou do 3A4", "300 mg", "200 mg", "441 mg", "662 mg"],
-        ["Metabolizador lento do 2D6 com inibidor do 3A4", "200 mg", "Sem dado", "441 mg", "441 mg"],
-        ["Inibidores do 2D6 e do 3A4 juntos", "200 mg", "160 mg", "Evitar", "Evitar"],
-        ["Indutor do CYP3A4", "Evitar", "Evitar", "Sem ajuste", "Sem ajuste"]
+        [
+          "Metabolizador lento do CYP2D6",
+          "300 mg",
+          "Sem dado",
+          "Sem ajuste",
+          "Sem ajuste"
+        ],
+        [
+          "Inibidor forte do CYP2D6 ou do 3A4",
+          "300 mg",
+          "200 mg",
+          "441 mg",
+          "662 mg"
+        ],
+        [
+          "Metabolizador lento do 2D6 com inibidor do 3A4",
+          "200 mg",
+          "Sem dado",
+          "441 mg",
+          "441 mg"
+        ],
+        [
+          "Inibidores do 2D6 e do 3A4 juntos",
+          "200 mg",
+          "160 mg",
+          "Evitar",
+          "Evitar"
+        ],
+        [
+          "Indutor do CYP3A4",
+          "Evitar",
+          "Evitar",
+          "Sem ajuste",
+          "Sem ajuste"
+        ]
       ],
       "nota": "Na lauroxila, quem usa 441 mg dispensa ajuste com inibidores, e com indutor do 3A4 a dose de 441 mg deve subir para 662 mg. Com indutor forte do 3A4, evitar o monoidratado pelo risco de níveis subterapêuticos."
     },
@@ -212,14 +239,35 @@
     ],
     "tabela": {
       "titulo": "Ajuste de dose do brexpiprazol por interação ou genótipo (Stahl 2017)",
-      "colunas": ["Situação", "Dose"],
+      "colunas": [
+        "Situação",
+        "Dose"
+      ],
       "linhas": [
-        ["Inibidor forte ou moderado do CYP3A4 (ex.: cetoconazol)", "Metade da dose usual"],
-        ["Inibidor forte ou moderado do CYP2D6 (ex.: quinidina) ou metabolizador lento do 2D6, na esquizofrenia", "Metade da dose usual"],
-        ["Inibidor forte do CYP2D6 (paroxetina, fluoxetina) na depressão adjuvante", "Sem ajuste"],
-        ["Inibidor do 3A4 junto com inibidor do 2D6", "Um quarto da dose usual"],
-        ["Inibidor do 3A4 em metabolizador lento do 2D6", "Um quarto da dose usual"],
-        ["Indutor forte do CYP3A4 (ex.: carbamazepina)", "Dobro da dose usual"]
+        [
+          "Inibidor forte ou moderado do CYP3A4 (ex.: cetoconazol)",
+          "Metade da dose usual"
+        ],
+        [
+          "Inibidor forte ou moderado do CYP2D6 (ex.: quinidina) ou metabolizador lento do 2D6, na esquizofrenia",
+          "Metade da dose usual"
+        ],
+        [
+          "Inibidor forte do CYP2D6 (paroxetina, fluoxetina) na depressão adjuvante",
+          "Sem ajuste"
+        ],
+        [
+          "Inibidor do 3A4 junto com inibidor do 2D6",
+          "Um quarto da dose usual"
+        ],
+        [
+          "Inibidor do 3A4 em metabolizador lento do 2D6",
+          "Um quarto da dose usual"
+        ],
+        [
+          "Indutor forte do CYP3A4 (ex.: carbamazepina)",
+          "Dobro da dose usual"
+        ]
       ],
       "nota": "Na depressão, os estudos já incluíam pacientes com inibidores fortes do 2D6, por isso a dose não precisa ser reduzida nesse caso."
     },
@@ -235,7 +283,6 @@
     "ea_graves": [
       "Hiperglicemia, às vezes extrema, com cetoacidose, coma hiperosmolar ou óbito (efeito de classe).",
       "Aumento de mortalidade e de eventos cerebrovasculares em idosos com psicose associada à demência.",
-      "Síndrome neuroléptica maligna (rara).",
       "Convulsões (raras)."
     ],
     "manejo": [
@@ -339,7 +386,6 @@
     "ea_graves": [
       "Hiperglicemia, às vezes extrema, com cetoacidose, coma hiperosmolar ou óbito (efeito de classe).",
       "Aumento de mortalidade e de eventos cerebrovasculares em idosos com psicose associada à demência.",
-      "Síndrome neuroléptica maligna (rara).",
       "Convulsões (raras)."
     ],
     "manejo": [
@@ -362,9 +408,6 @@
       "As meias-vidas longas da cariprazina e de seus dois metabólitos ativos sugerem que a suspensão abrupta é possível, com menor risco de psicose de rebote."
     ],
     "interacoes": [
-      "Ao iniciar inibidor forte do CYP3A4 em quem já usa cariprazina: reduzir a dose pela metade (de 4,5 mg para 1,5 ou 3 mg/dia; de 1,5 mg/dia para 1,5 mg em dias alternados).",
-      "Ao iniciar cariprazina em quem já usa inibidor forte do CYP3A4: 1,5 mg no dia 1, nenhuma dose no dia 2, 1,5 mg nos dias 3 e 4; máximo de 3 mg/dia.",
-      "Indutores do CYP3A4: associação não recomendada.",
       "Pode potencializar anti-hipertensivos.",
       "Pode antagonizar levodopa e agonistas dopaminérgicos."
     ],
@@ -377,7 +420,6 @@
       "Disfagia: cautela em quem tem risco de pneumonia aspirativa."
     ],
     "pop": {
-      "renal": "Leve a moderada (clearance de creatinina de 30 mL/min ou mais): sem ajuste. Grave ou terminal: não recomendada.",
       "hepatica": "Leve a moderada (Child-Pugh 5 a 9): sem ajuste. Grave: não recomendada.",
       "cardiaca": "Não estudada; usar com cautela.",
       "idosos": "Alguns toleram melhor doses menores. Aumento de mortalidade e de AVC em idosos com psicose associada à demência.",
@@ -446,7 +488,6 @@
       "Taquicardia e bloqueio atrioventricular de primeiro grau.",
       "Hiperglicemia, às vezes extrema, com cetoacidose, coma hiperosmolar ou óbito (efeito de classe).",
       "Aumento de mortalidade e de eventos cerebrovasculares em idosos com psicose associada à demência.",
-      "Síndrome neuroléptica maligna (rara).",
       "Convulsões (raras)."
     ],
     "manejo": [
@@ -473,7 +514,6 @@
     ],
     "interacoes": [
       "Inibidores do CYP3A4 (nefazodona, fluvoxamina, fluoxetina, cetoconazol) aumentam os níveis.",
-      "Contraindicada com inibidor forte (cetoconazol) ou indutor forte (rifampicina) do CYP3A4.",
       "Inibidor moderado do CYP3A4: início de 20 mg/dia, máximo de 80 mg/dia.",
       "Indutores moderados do CYP3A4 podem reduzir os níveis.",
       "Pode potencializar anti-hipertensivos.",
@@ -481,7 +521,6 @@
     ],
     "nao_usar": [
       "Uso de inibidor forte (ex.: cetoconazol) ou indutor forte (ex.: rifampicina) do CYP3A4.",
-      "História de angioedema.",
       "Alergia comprovada à lurasidona."
     ],
     "advertencias": [
@@ -564,7 +603,6 @@
       "Hipersensibilidade tipo 1: anafilaxia, angioedema, hipotensão, taquicardia, edema de língua, dispneia, sibilância, exantema.",
       "Hiperglicemia, às vezes extrema, com cetoacidose, coma hiperosmolar ou óbito (efeito de classe).",
       "Aumento de mortalidade e de eventos cerebrovasculares em idosos com psicose associada à demência.",
-      "Síndrome neuroléptica maligna (rara).",
       "Convulsões (raras)."
     ],
     "manejo": [
@@ -583,7 +621,6 @@
       "Dose única diária é teoricamente possível (meia-vida de 13 a 39 horas), mas pouco estudada e limitada pela pequena área sublingual.",
       "Pelo início rápido, pode ser usada como dose de resgate na agitação ou piora transitória de psicose ou mania, em vez de injeção."
     ],
-    "superdosagem": "Agitação e confusão.",
     "longo_prazo": "Não estudada, mas a manutenção costuma ser necessária na esquizofrenia e no transtorno bipolar.",
     "dependencia": "Não causa dependência.",
     "suspender": [
@@ -614,7 +651,6 @@
       "lactacao": "Excreção no leite desconhecida; recomendado suspender ou usar mamadeira. Se amamentar, vigiar o lactente."
     },
     "vantagens": [
-      "Quem precisa de efeito rápido sem titulação.",
       "Alternativa sublingual à injeção como resgate na agitação."
     ],
     "desvantagens": [

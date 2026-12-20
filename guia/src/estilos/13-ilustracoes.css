@@ -1,0 +1,253 @@
+/* =====================================================================
+   ILUSTRAÇÕES DIDÁTICAS
+   ===================================================================== */
+.il-fig{margin:14px 0 18px}
+.il-fig-s{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);padding:14px 16px;overflow-x:auto}
+.il-fig svg{display:block;width:100%;height:auto;min-width:460px;font-family:var(--f-ui)}
+.il-fig figcaption{font-size:.875rem;line-height:1.5;color:var(--ink-2);margin:8px 2px 0;max-width:90ch}
+.il-fig figcaption b{color:var(--ink)}
+.il-grade{stroke:var(--line);stroke-dasharray:2 4}
+.il-base{stroke:var(--line-2);stroke-width:1.2}
+.il-eixo{font-size:10.5px;fill:var(--ink-3)}
+.il-linha{fill:none;stroke:var(--accent);stroke-width:2.4;stroke-linejoin:round}
+.il-faixa{fill:color-mix(in srgb,var(--accent) 8%,transparent)}
+.il-media{stroke:var(--accent);stroke-dasharray:5 4;opacity:.55}
+.il-marco{stroke:var(--ink-3);stroke-dasharray:3 3}
+.il-rot{font-size:11px;font-weight:600;fill:var(--ink)}
+.il-rot2{font-size:10.5px;fill:var(--ink-2)}
+.il-pt{fill:var(--surface);stroke:var(--accent);stroke-width:2}
+.il-mini{font-size:10.5px;fill:var(--ink-3)}
+.il-tit{font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink-3)}
+.il-ponta{fill:var(--ink-3)}
+.il-trava{stroke:var(--sev-ci);stroke-width:2.4}
+.il-cent{fill:var(--accent)}
+.il-cent-t{font-size:13.5px;font-weight:600;fill:var(--accent-ink)}
+.il-enz{fill:var(--surface-2);stroke:var(--line-2)}
+.il-enz.p{fill:color-mix(in srgb,var(--accent) 14%,var(--surface));stroke:var(--accent)}
+.il-enz.inb{fill:color-mix(in srgb,var(--sev-ci) 10%,var(--surface));stroke:var(--sev-ci)}
+.il-enz.ind{fill:color-mix(in srgb,var(--ok) 12%,var(--surface));stroke:var(--ok)}
+.il-enz-t{font-size:12px;font-weight:600;fill:var(--ink)}
+.il-enz-s{font-weight:400;fill:var(--ink-2);font-size:11px}
+.il-chave{stroke:var(--accent);stroke-width:1.4}.il-chave.b{stroke:var(--ink-3)}
+.il-tick{stroke:var(--accent);stroke-width:1.6}
+.il-seta{fill:none;stroke:var(--ink-3);stroke-width:1.4}
+.il-seta.p{stroke:var(--accent);stroke-width:2.6}
+.il-seta.m{stroke-dasharray:4 4}
+.il-seta.inb{stroke:var(--sev-ci);stroke-width:2}
+.il-seta.ind{stroke:var(--ok);stroke-width:2}
+
+/* perfil de efeitos */
+.il-perfil .il-fig-s{padding:12px 16px 10px;overflow:visible}
+.ilp-h{display:grid;grid-template-columns:minmax(150px,210px) minmax(150px,1fr) 84px;gap:12px;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);padding:0 0 6px;border-bottom:1px solid var(--line)}
+.ilp-lg{text-transform:none;letter-spacing:0;font-weight:500;display:flex;align-items:center;gap:6px;justify-content:flex-end;white-space:nowrap}
+.ilp-lg i{width:2px;height:14px;background:var(--ink);border-radius:2px}
+.ilp-r{display:grid;grid-template-columns:minmax(150px,210px) minmax(150px,1fr) 84px;gap:12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.ilp-r:last-child{border-bottom:0}
+.ilp-l{font-size:.875rem;font-weight:500}
+.ilp-t{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;height:12px}
+.ilp-t i{border-radius:4px;background:var(--surface-3)}
+.ilp-r.n1 .ilp-t i.f{background:var(--sev-mo)} .ilp-r.n2 .ilp-t i.f{background:var(--sev-gr)} .ilp-r.n3 .ilp-t i.f{background:var(--sev-ci)}
+.ilp-m{position:absolute;top:-4px;bottom:-4px;left:var(--m);width:2px;margin-left:-1px;background:var(--ink);border-radius:2px;box-shadow:0 0 0 2px var(--surface)}
+.ilp-v{font-size:.75rem;color:var(--ink-3);text-align:right}
+.ilp-r.n0 .ilp-l,.ilp-r.n0 .ilp-v{color:var(--ink-3)}
+@media (max-width:700px){.ilp-h,.ilp-r{grid-template-columns:minmax(110px,1fr) minmax(110px,1.2fr);}.ilp-v,.ilp-h>span:nth-child(2){display:none}.ilp-h{grid-template-columns:1fr auto}}
+
+/* condições: mapa da conduta */
+.il-mapa .ilm-g{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:10px}
+.ilm-c{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);padding:12px 12px 10px;min-width:0}
+.ilm-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 2px 8px}
+.ilm-h b{font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.ilm-h span{font-size:.75rem;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.ilm-c.p1{background:color-mix(in srgb,var(--accent) 6%,var(--surface));border-color:color-mix(in srgb,var(--accent) 30%,var(--line))}
+.ilm-c.pU .ilm-h b,.ilm-c.pS .ilm-h b{color:var(--ink-2)}
+.ilm-l{display:flex;flex-wrap:wrap;gap:6px}
+.ilm-f{display:inline-flex;align-items:center;gap:6px;padding:4px 9px 4px 7px;border-radius:999px;background:var(--surface);border:1px solid var(--line-2);color:var(--ink);text-decoration:none;font-size:.8125rem;font-weight:500;white-space:nowrap}
+.ilm-f:hover{border-color:var(--cc);color:var(--ink)}
+.ilm-f i{width:9px;height:9px;border-radius:50%;background:var(--cc);flex:none}
+.ilm-e{font-size:.5625rem;letter-spacing:1px;color:var(--ink-3)}
+@media (max-width:900px){.il-mapa .ilm-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.il-mapa .ilm-g{grid-template-columns:1fr}}
+
+/* condições: fases */
+.ilf-b{fill:color-mix(in srgb,var(--accent) calc(var(--o)*100%),var(--surface));stroke:color-mix(in srgb,var(--accent) 30%,var(--line))}
+.ilf-n{font-size:13px;font-weight:600;fill:var(--ink)}
+.ilf-d{font-size:10.5px;fill:var(--ink-2)}
+.ilf-c{fill:none;stroke:var(--accent);stroke-width:2.6;stroke-linecap:round}
+
+/* condições: escolha por perfil */
+.il-esc{display:flex;flex-direction:column;gap:8px}
+.ile-r{display:grid;grid-template-columns:minmax(180px,250px) 1fr;gap:14px;align-items:start;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.ile-se span{display:block;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.ile-se b{font-weight:600;font-size:.9375rem;line-height:1.35}
+.ile-o{display:flex;flex-direction:column;gap:6px}
+.ile-g{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.ile-ic{width:22px;height:22px;border-radius:7px;display:grid;place-items:center;font-size:.75rem;font-weight:700;color:#fff;flex:none}
+.ile-g.ok .ile-ic{background:var(--ok)} .ile-g.no .ile-ic{background:var(--sev-ci)}
+.ile-c{display:inline-block;padding:3px 10px;border-radius:999px;font-size:.8125rem;font-weight:500;text-decoration:none;line-height:1.4}
+.ile-c.ok{background:color-mix(in srgb,var(--ok) 11%,var(--surface));color:color-mix(in srgb,var(--ok) 75%,var(--ink));border:1px solid color-mix(in srgb,var(--ok) 30%,transparent)}
+.ile-c.no{background:color-mix(in srgb,var(--sev-ci) 9%,var(--surface));color:color-mix(in srgb,var(--sev-ci) 75%,var(--ink));border:1px solid color-mix(in srgb,var(--sev-ci) 28%,transparent)}
+a.ile-c:hover{text-decoration:underline}
+@media (max-width:700px){.ile-r{grid-template-columns:1fr;gap:8px}}
+
+/* condições: algoritmo mais visual */
+.calg .ca-box{border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));border-radius:16px;box-shadow:var(--shadow);padding:12px 14px;grid-template-columns:34px minmax(0,1fr)}
+.calg li:first-child .ca-box{background:color-mix(in srgb,var(--accent) 6%,var(--surface))}
+.ca-n{width:30px;height:30px;font-size:.9375rem;color:var(--accent-ink)}
+.ca-seta{margin-left:30px;border-left:2px solid color-mix(in srgb,var(--accent) 40%,var(--line))}
+.ca-seta::after{border-top-color:color-mix(in srgb,var(--accent) 40%,var(--line))}
+.ca-seta span{display:inline-block;background:var(--surface-2);border-radius:10px;padding:4px 10px;font-size:.8125rem}
+.cfases{margin-top:4px}
+
+/* psicoterapias: formato em números */
+.ilps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:0 0 16px}
+.ilps-t{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.ilps-ic{width:34px;height:34px;border-radius:10px;background:var(--accent-2);color:var(--accent);display:grid;place-items:center;margin-bottom:4px}
+.ilps-ic svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ilps-ic.s{width:24px;height:24px;border-radius:7px;margin:0}
+.ilps-ic.s svg{width:14px;height:14px}
+.ilps-k{font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.ilps-t b{font-size:.9375rem;font-weight:600;line-height:1.35}
+.ilps-f{grid-column:span 2}
+.ilps-f>div{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.ilps-fm{display:inline-flex;align-items:center;gap:6px;padding:3px 10px 3px 4px;border-radius:999px;background:var(--surface-2);font-size:.8125rem;font-weight:500}
+@media (max-width:560px){.ilps-f{grid-column:auto}}
+
+/* psicoterapias: etapas */
+.ilr{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,1fr);gap:0;overflow-x:auto;padding:4px 2px 6px}
+.ilr-i{position:relative;padding:34px 12px 0 0}
+.ilr-i::before{content:"";position:absolute;left:14px;right:0;top:13px;height:3px;background:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.ilr-i:last-child::before{display:none}
+.ilr-n{position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:700;font-size:.8125rem;z-index:1;box-shadow:0 0 0 4px var(--surface)}
+.ilr-s{display:block;font-size:.6875rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+.ilr-i b{display:block;font-size:.875rem;font-weight:600;line-height:1.35}
+.il-rot .il-fig-s,.il-cons .il-fig-s{padding:16px}
+.il-rot{margin-top:4px}
+.il-rot>.ilr{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);padding:16px 16px 14px}
+@media (max-width:700px){.ilr{grid-auto-flow:row;grid-auto-columns:auto}.ilr-i{padding:0 0 14px 40px}.ilr-i::before{left:13px;right:auto;top:28px;bottom:0;width:3px;height:auto}.ilr-n{top:0}}
+
+/* psicoterapias: consulta em minutos */
+.il-cons>.ilc-bar{display:flex;gap:3px;height:34px;border-radius:12px;overflow:hidden}
+.ilc-bar span{background:var(--c);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:600;min-width:0;white-space:nowrap;overflow:hidden}
+.ilc-l{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:6px 16px}
+.ilc-l li{display:flex;gap:8px;align-items:baseline;font-size:.8125rem;color:var(--ink-2)}
+.ilc-l li i{width:10px;height:10px;border-radius:3px;background:var(--c);flex:none;transform:translateY(1px)}
+.ilc-l li b{color:var(--ink);white-space:nowrap}
+
+/* psicoterapias: mapa da evidência */
+.il-evm>.ilv{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);padding:8px 16px}
+.ilv-r{display:grid;grid-template-columns:minmax(150px,1.2fr) minmax(120px,1fr) minmax(110px,auto);gap:12px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.ilv-r:last-child{border-bottom:0}
+.ilv-c{font-size:.875rem;font-weight:500;line-height:1.3}
+.ilv-c small{display:block;color:var(--ink-3);font-size:.75rem;font-weight:400}
+.ilv-b{height:10px;border-radius:6px;background:var(--surface-3);overflow:hidden}
+.ilv-b i{display:block;height:100%;border-radius:6px;background:var(--accent)}
+.ilv-b.eB i{opacity:.7}.ilv-b.eC i{opacity:.45}
+.ilv-p{font-size:.75rem;font-weight:600;color:var(--ink-2);text-align:right}
+.ilv-p.p1{color:var(--accent)}
+@media (max-width:600px){.ilv-r{grid-template-columns:1fr 1fr}.ilv-p{grid-column:1 / -1;text-align:left;margin-top:-4px}}
+
+@media print{
+  .il-fig-s,.ilm-c,.ilps-t,.il-rot>.ilr,.il-evm>.ilv{box-shadow:none}
+  .il-fig{break-inside:avoid}
+  .il-fig svg{min-width:0}
+}
+
+/* figuras conceituais */
+.fg .fg-b{fill:var(--surface);stroke:var(--line-2);stroke-width:1.2}
+.fg .fg-b.a{fill:color-mix(in srgb,var(--accent) 12%,var(--surface));stroke:color-mix(in srgb,var(--accent) 70%,var(--surface))}
+.fg .fg-b.f{fill:var(--accent);stroke:none}
+.fg .fg-b.s1{fill:color-mix(in srgb,var(--s1) 12%,var(--surface));stroke:color-mix(in srgb,var(--s1) 65%,var(--surface))}
+.fg .fg-b.s2{fill:color-mix(in srgb,var(--s2) 12%,var(--surface));stroke:color-mix(in srgb,var(--s2) 65%,var(--surface))}
+.fg .fg-b.s3{fill:color-mix(in srgb,var(--s3) 12%,var(--surface));stroke:color-mix(in srgb,var(--s3) 65%,var(--surface))}
+.fg .fg-b.r{fill:color-mix(in srgb,var(--sev-ci) 9%,var(--surface));stroke:color-mix(in srgb,var(--sev-ci) 60%,var(--surface))}
+.fg .fg-b.g{fill:color-mix(in srgb,var(--ok) 10%,var(--surface));stroke:color-mix(in srgb,var(--ok) 60%,var(--surface))}
+.fg .fg-b.n{fill:var(--surface-2);stroke:var(--line-2);stroke-dasharray:4 3}
+.fg .fg-t{font-weight:600;fill:var(--ink)}
+.fg .fg-t.f{fill:var(--accent-ink)}
+.fg .fg-s{fill:var(--ink-2)}
+.fg .fg-s.f{fill:var(--accent-ink);opacity:.85}
+.fg .fg-x{font-size:11.5px;fill:var(--ink-2)}
+.fg .fg-x.r{fill:var(--sev-ci);font-weight:600}
+.fg .fg-x.g{fill:var(--ok);font-weight:600}
+.fg .fg-x.a{fill:var(--accent);font-weight:600}
+.fg .fg-x.m{fill:var(--ink-3)}
+.fg .fg-c{font-size:12px;font-weight:600;fill:var(--ink-3)}
+.fg .fg-l{fill:none;stroke:var(--ink-3);stroke-width:1.5}
+.fg .fg-l.a{stroke:var(--accent);stroke-width:1.8}
+.fg .fg-l.r{stroke:var(--sev-ci);stroke-width:1.8}
+.fg .fg-l.g{stroke:var(--ok);stroke-width:1.8}
+.fg .fg-ponta{fill:var(--ink-3)} .fg .fg-ponta.a{fill:var(--accent)} .fg .fg-ponta.r{fill:var(--sev-ci)} .fg .fg-ponta.g{fill:var(--ok)}
+.fg .fg-n{fill:var(--accent)} .fg .fg-nt{font-size:10.5px;font-weight:700;fill:var(--accent-ink)}
+.fg .fg-base{stroke:var(--line-2);stroke-width:1.2}
+.fg .fg-lim{stroke:var(--sev-ci);stroke-width:1.4;stroke-dasharray:6 4}
+.fg .fg-cv{fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.fg .fg-cv.a{stroke:var(--accent)} .fg .fg-cv.r{stroke:var(--sev-ci)} .fg .fg-cv.g{stroke:var(--ok);stroke-dasharray:6 4} .fg .fg-cv.s1{stroke:var(--s1)} .fg .fg-cv.s2{stroke:var(--s2)} .fg .fg-cv.s3{stroke:var(--s3)} .fg .fg-cv.m{stroke:var(--ink-3)}
+.fg .fg-zona{fill:color-mix(in srgb,var(--sev-ci) 6%,transparent)}
+.fg .fg-tri{fill:color-mix(in srgb,var(--accent) 5%,transparent);stroke:color-mix(in srgb,var(--accent) 45%,var(--line));stroke-width:1.6}
+.fg-fig .il-fig-s{padding:12px 14px}
+.fg .fg-grade{stroke:var(--line);stroke-dasharray:2 4}
+.fg .fg-pt{fill:var(--surface);stroke:var(--accent);stroke-width:2}
+.fg .fg-pt.r{stroke:var(--sev-ci)} .fg .fg-pt.g{stroke:var(--ok)}
+.fg .fg-faixa.m1{fill:color-mix(in srgb,var(--sev-ci) 8%,transparent)} .fg .fg-faixa.m2{fill:color-mix(in srgb,var(--accent) 7%,transparent)} .fg .fg-faixa.m3{fill:color-mix(in srgb,var(--s1) 8%,transparent)}
+.fg .fg-x.s1{fill:var(--s1);font-weight:600} .fg .fg-x.s3{fill:var(--s3);font-weight:600}
+.fg .fg-lg.a{fill:var(--accent)} .fg .fg-lg.s1{fill:var(--s1)} .fg .fg-lg.s3{fill:var(--s3)}
+.fg .fg-lg.s2{fill:var(--s2)}
+.fg .fg-sc{fill:var(--surface);stroke:var(--line-2);stroke-width:1.4}
+.fg .fg-sc.a{fill:color-mix(in srgb,var(--accent) 16%,var(--surface));stroke:var(--accent)}
+.fg .fg-sc.r{fill:color-mix(in srgb,var(--sev-ci) 12%,var(--surface));stroke:var(--sev-ci)}
+.fg .fg-sc.g{fill:color-mix(in srgb,var(--ok) 12%,var(--surface));stroke:var(--ok)}
+.fg .fg-sc.n{fill:var(--surface-2);stroke:var(--line-2)}
+.fg .fg-anel{fill:none;stroke:color-mix(in srgb,var(--accent) 35%,var(--line));stroke-width:1.4}
+.fg .fg-anel.n0{fill:color-mix(in srgb,var(--accent) 3%,transparent)} .fg .fg-anel.n2{fill:color-mix(in srgb,var(--accent) 7%,transparent)}
+/* passo a passo das técnicas: trilha numerada */
+.ps-passos{list-style:none;counter-reset:pp;margin:8px 0 12px;padding:0}
+.ps-passos li{counter-increment:pp;position:relative;padding:2px 0 14px 44px;margin:0}
+.ps-passos li::before{content:counter(pp);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:700;font-size:.8125rem;box-shadow:0 0 0 4px var(--accent-2)}
+.ps-passos li::after{content:"";position:absolute;left:13px;top:32px;bottom:2px;width:2px;background:color-mix(in srgb,var(--accent) 30%,var(--line))}
+.ps-passos li:last-child::after{display:none}
+.ps-passos li:last-child{padding-bottom:2px}
+@media print{.ps-passos li::before{box-shadow:none;background:none;color:#000;border:1.5px solid #000}}
+/* radar de interações */
+.il-radar{--g0:var(--sev-ci);--g1:var(--sev-gr);--g2:var(--sev-mo);--g3:var(--sev-le)}
+.irr-top{display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);padding:14px 16px;margin-bottom:10px}
+.irr-n{display:flex;align-items:baseline;gap:8px;min-width:200px}
+.irr-n b{font-family:var(--f-display);font-size:2rem;font-weight:600;line-height:1}
+.irr-n span{font-size:.8125rem;color:var(--ink-2);max-width:20ch;line-height:1.3}
+.irr-bar{flex:1;min-width:240px;display:flex;gap:3px;height:30px;border-radius:10px;overflow:hidden}
+.irr-bar span{display:flex;align-items:center;justify-content:center;gap:4px;color:#fff;font-size:.75rem;white-space:nowrap;overflow:hidden;min-width:0;padding:0 6px}
+.irr-bar .g0{background:var(--g0)}.irr-bar .g1{background:var(--g1)}.irr-bar .g2{background:var(--g2)}.irr-bar .g3{background:var(--g3)}
+.irr-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.irr-c{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:10px 12px 12px;box-shadow:var(--shadow)}
+.irr-c.p0{border-color:color-mix(in srgb,var(--g0) 45%,var(--line));background:color-mix(in srgb,var(--g0) 4%,var(--surface))}
+.irr-h{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.irr-h i{width:10px;height:10px;border-radius:50%;flex:none}
+.irr-h i.g0{background:var(--g0)}.irr-h i.g1{background:var(--g1)}.irr-h i.g2{background:var(--g2)}.irr-h i.g3{background:var(--g3)}
+.irr-h b{font-size:.875rem;font-weight:600;flex:1;line-height:1.25}
+.irr-h span{font-size:.75rem;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.irr-l{display:flex;flex-wrap:wrap;gap:5px}
+.irc{display:inline-block;padding:2px 9px;border-radius:999px;font-size:.75rem;font-weight:500;text-decoration:none;border:1px solid;line-height:1.5}
+.irc.g0{color:color-mix(in srgb,var(--g0) 85%,var(--ink));border-color:color-mix(in srgb,var(--g0) 40%,transparent);background:color-mix(in srgb,var(--g0) 10%,var(--surface))}
+.irc.g1{color:color-mix(in srgb,var(--g1) 85%,var(--ink));border-color:color-mix(in srgb,var(--g1) 40%,transparent);background:color-mix(in srgb,var(--g1) 10%,var(--surface))}
+.irc.g2{color:color-mix(in srgb,var(--g2) 80%,var(--ink));border-color:color-mix(in srgb,var(--g2) 40%,transparent);background:color-mix(in srgb,var(--g2) 9%,var(--surface))}
+.irc.g3{color:var(--ink-2);border-color:var(--line-2);background:var(--surface-2)}
+.irc.mais{color:var(--ink-3);border-color:transparent;background:none}
+a.irc:hover{text-decoration:underline}
+@media print{.irr-top,.irr-c{box-shadow:none}}
+.irr-bw{flex:1;min-width:240px}
+.irr-bw .irr-bar{min-width:0}
+.irr-lg{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px;font-size:.75rem;color:var(--ink-3)}
+.irr-lg span{display:inline-flex;align-items:center;gap:5px}
+.irr-lg i{width:9px;height:9px;border-radius:3px}
+.irr-lg i.g0{background:var(--sev-ci)}.irr-lg i.g1{background:var(--sev-gr)}.irr-lg i.g2{background:var(--sev-mo)}.irr-lg i.g3{background:var(--sev-le)}
+.fg .fg-faixa.m0{fill:color-mix(in srgb,var(--ink) 4%,transparent)}
+/* figuras da psicoeducação: papel branco, paleta clara fixa, destaque na cor da aba */
+.pe-fig .fg{--surface:#fff;--surface-2:#F2F1EE;--surface-3:#E7E5E0;--ink:#1D2521;--ink-2:#4A5650;--ink-3:#6B7570;--line:#DDD8CE;--line-2:#C9C3B8;
+  --accent:var(--pa);--accent-ink:#fff;--s1:#3B5BDB;--s2:#0CA678;--s3:#AE3EC9;--sev-ci:#C0392B;--ok:#2F8F5B;font-family:var(--f-ui)}
+.pe-fig .fg{max-width:600px}
+.fg .fg-x.s2{fill:var(--s2);font-weight:600}
+@media (max-width:700px){.irr-c:nth-child(n+7){display:none}.irr-top{padding:12px}.irr-n b{font-size:1.6rem}}
+.il-halo,.fg-halo{paint-order:stroke;stroke:var(--surface);stroke-width:4px;stroke-linejoin:round}
+.fg .fg-lg.r{fill:var(--sev-ci)}
+/* semáforo: amarelo e laranja */
+.fg .fg-b.am{fill:color-mix(in srgb,#d8a21c 14%,var(--surface));stroke:color-mix(in srgb,#d8a21c 70%,var(--surface))}
+.fg .fg-b.lj{fill:color-mix(in srgb,#e06d1f 13%,var(--surface));stroke:color-mix(in srgb,#e06d1f 70%,var(--surface))}

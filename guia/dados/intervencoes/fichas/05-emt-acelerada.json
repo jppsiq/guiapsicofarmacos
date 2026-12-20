@@ -1,0 +1,429 @@
+{
+ "id": "emt-acelerada",
+ "nome": "Protocolos acelerados e guiados por neuroimagem (SNT)",
+ "nome_curto": "EMT acelerada",
+ "siglas": [
+  "SNT",
+  "SAINT",
+  "aTMS"
+ ],
+ "sinonimos": [
+  "EMT acelerada",
+  "iTBS acelerado",
+  "Stanford Neuromodulation Therapy",
+  "Stanford Accelerated Intelligent Neuromodulation Therapy",
+  "neuromodulação guiada por conectividade"
+ ],
+ "grupo": "magnetica",
+ "situacao": "X",
+ "situacao_nota": "Evidência controlada ainda restrita a ensaios pequenos. No Brasil, várias sessões diárias de iTBS podem ser oferecidas com equipamentos registrados, mas o protocolo completo (alvo individual por ressonância funcional, com o algoritmo proprietário) não está disponível como produto; o uso é off-label e deve ser apresentado ao paciente como tal.",
+ "evidencia_global": "B",
+ "relacionadas": [
+  "theta-burst",
+  "emt-fundamentos",
+  "emtr-depressao",
+  "cetamina"
+ ],
+ "resumo": {
+  "uma_frase": "Várias sessões de theta burst intermitente por dia, com intervalo entre elas, concentradas em 5 dias, com alvo pré-frontal definido para cada paciente por ressonância funcional.",
+  "paragrafo": "O protocolo de Stanford combina três mudanças em relação à EMT convencional: dose alta por sessão (1.800 pulsos de iTBS), dez sessões por dia com 50 minutos de intervalo (90.000 pulsos em 5 dias) e localização do alvo pelo ponto do pré-frontal dorsolateral esquerdo mais anticorrelacionado com o cíngulo subgenual na ressonância funcional de cada paciente. No ensaio controlado, com 29 pacientes, 79% remitiram em até 4 semanas contra 13% com a estimulação simulada, com resposta já nos primeiros dias. O resultado é notável, mas vem de amostra pequena e de um único centro; a durabilidade e a contribuição de cada componente ainda não estão estabelecidas.",
+  "para_quem": "Em caráter de exceção: depressão resistente sem sintomas psicóticos em que se precisa de resposta em dias e a ECT ou a cetamina não são viáveis ou aceitas, ou pacientes que não podem comparecer diariamente por 6 semanas.",
+  "como_e_feito": "Ressonância estrutural e funcional prévia; 5 dias consecutivos com 10 sessões de cerca de 10 minutos por dia, uma a cada hora, sob neuronavegação."
+ },
+ "comparador": {
+  "sessoes": "50 em 5 dias (10 por dia)",
+  "duracao": "Cerca de 10 min por sessão; dia de tratamento de 10 horas",
+  "anestesia": "Nenhuma",
+  "inicio_efeito": "2 a 5 dias",
+  "resposta": "Cerca de 85% em 4 semanas no ensaio controlado (simulada 27%)",
+  "remissao": "79% em até 4 semanas (simulada 13%); 46% no dia 28",
+  "durabilidade": "Incerta: cerca de 45% a 60% mantêm a resposta em 1 mês; perda progressiva em 3 a 6 meses sem manutenção",
+  "custo": "Muito alto: neuroimagem, neuronavegação e ocupação do aparelho por uma semana",
+  "acesso": "Poucos centros oferecem versões adaptadas; protocolo original indisponível no Brasil"
+ },
+ "visao_geral": {
+  "texto": "Os protocolos acelerados partem de duas observações fisiológicas. A primeira é que sessões repetidas de theta burst no mesmo dia, separadas por 50 a 90 minutos, somam seus efeitos, enquanto sessões muito próximas podem se anular. A segunda é que a dose total de pulsos parece importar mais que o número de semanas. Daí a ideia de entregar em 5 dias o equivalente a muitas semanas de tratamento.\n\nO termo abrange protocolos muito diferentes: de 2 a 3 sessões por dia por 2 a 3 semanas, com localização convencional, até o protocolo de Stanford, com 10 sessões diárias e alvo por conectividade. Só este último tem resultado de magnitude excepcional, e não se sabe quanto dele se deve ao esquema acelerado, à dose alta ou à precisão do alvo. Ensaios que aceleraram apenas o calendário, sem os outros dois elementos, tiveram resultados semelhantes aos da EMT diária convencional.",
+  "historia": "Esquemas com várias sessões por dia são estudados desde 2010 (Holtzheimer). O grupo de Nolan Williams, em Stanford, publicou em 2020 a série aberta com 90% de remissão e, em 2022, o ensaio controlado. O protocolo passou a ser comercializado em outros países como sistema integrado de software e ressonância."
+ },
+ "mecanismo": {
+  "texto": "O alvo individual busca a conexão funcional mais forte, e de sinal negativo, entre o pré-frontal dorsolateral esquerdo e o cíngulo anterior subgenual. Análises retrospectivas de ensaios convencionais mostraram que pacientes estimulados, por acaso, mais perto desse ponto tiveram melhor resposta, o que sustenta a hipótese de que parte da variabilidade da EMT se deve a erro de alvo. Como a posição desse ponto varia em alguns centímetros entre pessoas, ele só pode ser encontrado com ressonância funcional em repouso e algoritmo de análise.\n\nO intervalo de 50 minutos vem de estudos de plasticidade em fatias de hipocampo, em que estímulos espaçados em cerca de 1 hora consolidam a potenciação sináptica de forma cumulativa. A intensidade é de 90% do limiar motor de repouso, corrigida pela profundidade do alvo em relação ao córtex motor, o que resulta, na prática, em intensidade efetiva variável entre pacientes.",
+  "pontos": [
+   "Alvo: subregião do pré-frontal dorsolateral esquerdo mais anticorrelacionada com o cíngulo subgenual",
+   "Espaçamento de 50 minutos entre sessões para somar efeitos de plasticidade",
+   "Dose total alta (90.000 pulsos) em tempo curto"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Adultos sem sintomas psicóticos",
+   "papel": "U",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Um ensaio controlado pequeno com efeito grande e rápido. O CANMAT 2023 cita os protocolos acelerados como promissores, sem recomendação de linha. Considerar apenas quando a rapidez é essencial e as alternativas rápidas estabelecidas (ECT, cetamina, escetamina) não são possíveis.",
+   "fontes": [
+    "cole2022",
+    "cole2020",
+    "canmat2023"
+   ]
+  },
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Esquemas de 2 a 5 sessões por dia com alvo convencional",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Eficácia final semelhante à da EMT diária, com resposta um pouco mais precoce em alguns estudos. Úteis para encurtar o curso por razões logísticas.",
+   "fontes": [
+    "fitzgerald2018",
+    "chen2023"
+   ]
+  },
+  {
+   "condicao": "Suicídio",
+   "populacao": "Ideação suicida em depressão resistente",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Redução rápida da ideação nos estudos de Stanford, como desfecho secundário. Sem ensaio dedicado.",
+   "fontes": [
+    "cole2022"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Estimuladores com theta burst e sistemas de neuronavegação têm registro. O sistema integrado que executa o algoritmo de alvo por conectividade não foi identificado entre os produtos registrados no país.",
+  "cfm": "A Resolução CFM 1.986/2012 não prevê esquemas acelerados. A aplicação de várias sessões diárias de EMT superficial para depressão está dentro da indicação reconhecida, mas com parâmetros que excedem os dos ensaios que embasaram a norma: tratar como uso off-label de protocolo, com consentimento específico.",
+  "servico_equipe": "Além do exigido para a EMT: ressonância de 3 tesla com sequência funcional em repouso, capacidade de processamento, neuronavegação, aparelho com refrigeração para uso contínuo e equipe para acompanhar o paciente durante 10 horas por dia.",
+  "sus": "Não disponível.",
+  "privado": "Oferta restrita, em versões adaptadas; sem cobertura.",
+  "consentimento": "Termo que explicite o caráter emergente, o tamanho pequeno dos ensaios, a incerteza sobre a duração do efeito e as diferenças entre o protocolo oferecido e o original.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia_texto": "Dois estudos do mesmo grupo sustentam o protocolo de Stanford. A série aberta incluiu 21 pacientes e o ensaio controlado foi encerrado na análise interina com 29. Estudos de outros centros com protocolos semelhantes, em geral abertos, relatam remissão entre 30% e 60%.",
+ "evidencia": [
+  {
+   "desfecho": "Remissão (MADRS até 10) em até 4 semanas",
+   "comparador": "Estimulação simulada (n = 29)",
+   "resultado": "79% contra 13%; redução média da MADRS de 53% contra 11% em 4 semanas",
+   "nnt": "2",
+   "durabilidade": "No dia 28, 46% em remissão",
+   "fontes": [
+    "cole2022"
+   ]
+  },
+  {
+   "desfecho": "Remissão em série aberta",
+   "comparador": "Sem controle (n = 21)",
+   "resultado": "90% ao fim dos 5 dias; 60% mantinham resposta em 1 mês",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "cole2020"
+   ]
+  },
+  {
+   "desfecho": "Aceleração sem alvo individual",
+   "comparador": "EMT diária convencional",
+   "resultado": "Sem diferença de eficácia final; resposta um pouco mais rápida",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "fitzgerald2018"
+   ]
+  },
+  {
+   "desfecho": "Protocolos acelerados em conjunto",
+   "comparador": "Metanálise",
+   "resultado": "Superiores à estimulação simulada, com heterogeneidade alta e sem superioridade demonstrada sobre a EMT diária",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "chen2023"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "As da EMT e as da ressonância magnética. O risco de crise com dose diária alta não parece maior nos dados disponíveis, mas a experiência é limitada.",
+  "absolutas": [
+   {
+    "item": "Metal ferromagnético ou dispositivo eletrônico na cabeça; contraindicação à ressonância",
+    "conduta": "Não realizar."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Epilepsia, lesão cerebral, fármacos que reduzem o limiar",
+    "conduta": "Evitar: não há dados de segurança com 18.000 pulsos por dia nesses grupos."
+   },
+   {
+    "item": "Depressão psicótica, catatonia, risco iminente de suicídio em paciente que precise de internação",
+    "conduta": "ECT."
+   },
+   {
+    "item": "Transtorno bipolar",
+    "conduta": "Sem dados controlados; risco de virada com dose alta de estimulação excitatória."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "anamnese": [
+   "Triagem de segurança da EMT e da ressonância",
+   "Confirmação de resistência e ausência de psicose",
+   "Disponibilidade para 5 dias inteiros"
+  ],
+  "exames": [
+   "Ressonância estrutural e funcional em repouso, com processamento para definir o alvo"
+  ],
+  "avaliacao": [
+   "Registro da cabeça para neuronavegação",
+   "Medida do limiar motor e cálculo da intensidade corrigida pela profundidade"
+  ],
+  "escalas_basais": [
+   "MADRS e HAM-D",
+   "C-SSRS",
+   "CGI"
+  ],
+  "ajuste_farmacos": "Fármacos estáveis por 4 semanas antes. Reduzir benzodiazepínicos previamente.",
+  "ref_compartilhado": [
+   "seguranca-emt",
+   "estadiamento-resistencia"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Estimulador com theta burst e bobina refrigerada para uso prolongado, neuronavegação com a ressonância do paciente, poltrona confortável e espaço de descanso entre as sessões.",
+  "passos": [
+   {
+    "titulo": "Definição do alvo",
+    "texto": "A ressonância funcional em repouso é processada para identificar, no pré-frontal dorsolateral esquerdo, a subregião com a anticorrelação mais forte com o cíngulo subgenual, ponderada pela profundidade e pelo tamanho do agrupamento. Na falta do algoritmo, serviços usam coordenadas de grupo derivadas dos mesmos estudos (pré-frontal anterolateral), com neuronavegação pela ressonância estrutural, o que não equivale ao protocolo original."
+   },
+   {
+    "titulo": "Intensidade",
+    "texto": "90% do limiar motor de repouso, ajustada pela diferença de profundidade entre o alvo e o córtex motor (intensidade maior se o alvo for mais profundo), com teto de 120%."
+   },
+   {
+    "titulo": "Sessão",
+    "texto": "Três blocos de iTBS em sequência, 1.800 pulsos, em cerca de 10 minutos, com a bobina mantida sobre o alvo pela neuronavegação."
+   },
+   {
+    "titulo": "Dia de tratamento",
+    "texto": "Dez sessões, uma a cada hora, com 50 minutos de intervalo, em que o paciente descansa, se alimenta e caminha. Total de 18.000 pulsos por dia.",
+    "figura": "emt-protocolos-tempo"
+   },
+   {
+    "titulo": "Curso",
+    "texto": "Cinco dias consecutivos, 90.000 pulsos. Avaliação com escala ao fim de cada dia; pacientes que remitem antes do quinto dia completam o curso no protocolo original."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Padrão",
+    "valor": "iTBS, 1.800 pulsos por sessão",
+    "nota": "Três vezes a sessão padrão de 600 pulsos"
+   },
+   {
+    "nome": "Sessões",
+    "valor": "10 por dia, por 5 dias",
+    "nota": "Intervalo de 50 minutos"
+   },
+   {
+    "nome": "Intensidade",
+    "valor": "90% do limiar motor de repouso, corrigida pela profundidade",
+    "nota": "Teto de 120%"
+   },
+   {
+    "nome": "Alvo",
+    "valor": "Pré-frontal dorsolateral esquerdo definido por conectividade funcional",
+    "nota": "Individual"
+   },
+   {
+    "nome": "Total",
+    "valor": "90.000 pulsos",
+    "nota": "Cinco vezes a dose de um curso de 6 semanas de iTBS de 600 pulsos por dia (18.000 pulsos)"
+   }
+  ],
+  "individualizacao": "Versões reduzidas (3 a 5 sessões por dia por 1 a 2 semanas, com alvo F3 ou coordenada de grupo) são as mais viáveis no Brasil; devem ser apresentadas como protocolos acelerados adaptados, com expectativa de resultado próxima à da EMT convencional, e não à do ensaio de Stanford."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Preparo",
+    "sessoes": "1 a 2 visitas",
+    "frequencia": "·",
+    "objetivo": "Ressonância, definição do alvo, limiar motor e consentimento."
+   },
+   {
+    "nome": "Curso",
+    "sessoes": "50",
+    "frequencia": "10 por dia, 5 dias",
+    "objetivo": "Remissão em dias."
+   },
+   {
+    "nome": "Seguimento",
+    "sessoes": "Avaliações semanais por 4 semanas",
+    "frequencia": "·",
+    "objetivo": "Detectar perda de resposta e definir manutenção ou novo curso."
+   }
+  ],
+  "criterios_resposta": "Remissão: MADRS até 10. No ensaio, a maior parte dos que remitiram o fez entre o terceiro e o quinto dia ou nas 4 semanas seguintes.",
+  "quando_trocar": "Sem resposta ao fim de 4 semanas: tratar como falha de EMT e considerar ECT ou cetamina. Não há dados sobre repetir o curso em não respondedores."
+ },
+ "efeitos_adversos_texto": "Nos estudos, o perfil foi o da EMT, sem crises convulsivas e sem prejuízo cognitivo em testes. A experiência total ainda é pequena.",
+ "efeitos_adversos": [
+  {
+   "nome": "Fadiga",
+   "frequencia": "Comum",
+   "descricao": "Cansaço ao fim de cada dia de 10 horas de tratamento, com sensação de cabeça pesada.",
+   "manejo": "Pausas com descanso real, alimentação e hidratação; avisar antes."
+  },
+  {
+   "nome": "Cefaleia e desconforto no local",
+   "frequencia": "Maioria dos pacientes no primeiro e no segundo dia",
+   "descricao": "Dor no ponto de estimulação e cefaleia que se acumulam ao longo do dia e melhoram nos dias seguintes.",
+   "manejo": "Analgésico simples programado nos primeiros dias."
+  },
+  {
+   "nome": "Ansiedade, ativação e hipomania",
+   "frequencia": "Incomum; sem dados em bipolares",
+   "descricao": "Inquietação e redução do sono durante a semana de tratamento.",
+   "manejo": "Monitorar sono e humor diariamente; interromper se houver hipomania."
+  },
+  {
+   "nome": "Crise convulsiva",
+   "frequencia": "Não observada nos ensaios; amostra insuficiente para estimar",
+   "gravidade": "grave",
+   "descricao": "Ver a ficha de fundamentos.",
+   "manejo": "Protocolo de crise do serviço."
+  }
+ ],
+ "manutencao": {
+  "texto": "É a principal lacuna. Parte dos remitidos perde a resposta entre 1 e 3 meses.",
+  "esquemas": [
+   "Farmacoterapia e psicoterapia mantidas",
+   "Sessões de reforço (por exemplo, 1 dia de várias sessões por mês) em estudo",
+   "Repetição do curso na recaída: dados abertos sugerem que quem respondeu volta a responder"
+  ],
+  "farmacoterapia": "Manter o antidepressivo; não há dados sobre fármacos que prolonguem o efeito."
+ },
+ "populacoes": [
+  {
+   "grupo": "Idosos",
+   "nivel": "cautela",
+   "texto": "Poucos dados; a carga diária é exigente."
+  },
+  {
+   "grupo": "Adolescentes, gestantes",
+   "nivel": "evitar",
+   "texto": "Sem dados."
+  },
+  {
+   "grupo": "Transtorno bipolar",
+   "nivel": "evitar",
+   "texto": "Sem dados controlados; risco de virada."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que é uma forma concentrada de estimulação magnética, com resultado muito bom em um estudo pequeno, ainda em confirmação.",
+   "Esclarecer o que o serviço de fato oferece e no que difere do protocolo original.",
+   "Descrever a semana de tratamento: 10 horas por dia, sessões de 10 minutos a cada hora.",
+   "Dizer que a duração do efeito é incerta e que pode ser preciso repetir ou manter com outros tratamentos."
+  ],
+  "mitos": [
+   {
+    "mito": "Cura a depressão em 5 dias",
+    "fato": "No estudo, a maioria melhorou rápido, mas quase metade já não estava em remissão após 1 mês. O resultado veio de menos de 30 pacientes."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "É o mesmo tratamento divulgado como SAINT?",
+    "r": "Só se o alvo for definido pela ressonância funcional de cada paciente, com o método do estudo. Versões com várias sessões por dia e alvo convencional são diferentes e têm resultado esperado menor."
+   }
+  ]
+ },
+ "escalas": [
+  {
+   "nome": "MADRS",
+   "escala_id": "madrs",
+   "uso": "Linha de base, fim de cada dia e semanalmente por 4 semanas."
+  },
+  {
+   "nome": "C-SSRS",
+   "escala_id": "cssrs",
+   "uso": "Ideação suicida, diariamente durante o curso."
+  },
+  {
+   "nome": "YMRS",
+   "escala_id": "ymrs",
+   "uso": "Vigilância de ativação."
+  }
+ ],
+ "ferramentas": [
+  {
+   "id": "calendario-emt",
+   "secao": "protocolo"
+  }
+ ],
+ "pontos_chave": [
+  "Protocolo de Stanford: iTBS de 1.800 pulsos, 10 sessões por dia com 50 min de intervalo, 5 dias, 90% do limiar motor, alvo por conectividade com o cíngulo subgenual.",
+  "Ensaio controlado com 29 pacientes: remissão de 79% contra 13%. Evidência ainda limitada a um centro.",
+  "Acelerar o calendário sem alvo individual e sem dose alta dá resultado semelhante ao da EMT diária.",
+  "Durabilidade incerta; sem esquema de manutenção definido.",
+  "No Brasil, uso off-label de protocolo; o sistema original não está disponível."
+ ],
+ "figuras": [
+  {
+   "id": "emt-protocolos-tempo",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Protocolo clássico e protocolo acelerado.** Distribuição das sessões no tempo. Esquema ilustrativo, sem escala.",
+   "fonte": "Cole et al. (2020 e 2022)"
+  },
+  {
+   "id": "snt-dia",
+   "secao": "tecnica",
+   "legenda": "**Um dia de protocolo acelerado.** Dez sessões de iTBS de 1.800 pulsos, uma por hora, com 50 minutos de intervalo, no alvo definido pela anticorrelação com o cíngulo subgenual. Horários ilustrativos."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "cole2020",
+   "ref": "Cole EJ, Stimpson KH, Bentzley BS, et al. Stanford Accelerated Intelligent Neuromodulation Therapy for treatment-resistant depression. Am J Psychiatry 2020;177(8):716-726.",
+   "tipo": "ensaio",
+   "ano": 2020
+  },
+  {
+   "id": "cole2022",
+   "ref": "Cole EJ, Phillips AL, Bentzley BS, et al. Stanford Neuromodulation Therapy (SNT): a double-blind randomized controlled trial. Am J Psychiatry 2022;179(2):132-141.",
+   "tipo": "ensaio",
+   "ano": 2022
+  },
+  {
+   "id": "fitzgerald2018",
+   "ref": "Fitzgerald PB, Hoy KE, Elliot D, et al. Accelerated repetitive transcranial magnetic stimulation in the treatment of depression. Neuropsychopharmacology 2018;43(7):1565-1572.",
+   "tipo": "ensaio",
+   "ano": 2018
+  },
+  {
+   "id": "chen2023",
+   "ref": "Chen L, Klooster DCW, Tik M, et al. Accelerated repetitive transcranial magnetic stimulation to treat major depression: the past, present, and future. Harv Rev Psychiatry 2023;31(3):142-161.",
+   "tipo": "revisao",
+   "ano": 2023
+  },
+  {
+   "id": "fox2012",
+   "ref": "Fox MD, Buckner RL, White MP, et al. Efficacy of transcranial magnetic stimulation targets for depression is related to intrinsic functional connectivity with the subgenual cingulate. Biol Psychiatry 2012;72(7):595-603.",
+   "tipo": "artigo",
+   "ano": 2012
+  },
+  {
+   "id": "canmat2023",
+   "ref": "Lam RW, Kennedy SH, Adams C, et al. CANMAT 2023 update on clinical guidelines for management of major depressive disorder in adults. Can J Psychiatry 2024;69(9):641-687.",
+   "tipo": "diretriz",
+   "ano": 2024
+  }
+ ]
+}

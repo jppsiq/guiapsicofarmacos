@@ -1,0 +1,816 @@
+{
+ "id": "neurocirurgia-ablativa",
+ "nome": "Neurocirurgia ablativa: capsulotomia, cingulotomia e outras lesões",
+ "nome_curto": "Neurocirurgia ablativa",
+ "siglas": [
+  "NCP"
+ ],
+ "sinonimos": [
+  "psicocirurgia",
+  "neuropsicocirurgia",
+  "capsulotomia anterior",
+  "capsulotomia ventral gama",
+  "cingulotomia",
+  "tractotomia subcaudada",
+  "leucotomia límbica",
+  "radiocirurgia gamma knife",
+  "ultrassom focalizado guiado por ressonância",
+  "termocoagulação por radiofrequência"
+ ],
+ "grupo": "invasiva",
+ "situacao": "R",
+ "situacao_nota": "Procedimentos irreversíveis, reservados a casos extremos de TOC e, mais raramente, de depressão. No Brasil, exigem o rito dos arts. 19 e 20 da Resolução CFM 2.057/2013 (laudos independentes, consentimento, aprovação da Câmara Técnica e do plenário do CRM) e são vedados em internação involuntária sem autorização judicial. Realizados em poucos centros, um deles responsável pelo único ensaio controlado de radiocirurgia no TOC.",
+ "evidencia_global": "B",
+ "relacionadas": [
+  "dbs",
+  "emt-toc"
+ ],
+ "resumo": {
+  "uma_frase": "Lesões pequenas e precisas, feitas por estereotaxia, em feixes que ligam o córtex frontal a estruturas límbicas e estriatais, para TOC e depressão graves que não responderam a nenhum outro tratamento.",
+  "paragrafo": "As quatro operações clássicas (capsulotomia anterior, cingulotomia anterior, tractotomia subcaudada e leucotomia límbica) têm em comum a interrupção de conexões frontolímbicas. A mais usada hoje é a capsulotomia ventral, feita por radiocirurgia com raios gama, por termocoagulação ou, mais recentemente, por ultrassom focalizado guiado por ressonância. No TOC refratário, cerca de metade a dois terços dos pacientes respondem, em populações sem outra alternativa, com melhora que se instala ao longo de meses. Não têm relação com a lobotomia do passado: as lesões são de poucos milímetros, o alvo é definido por imagem e as funções intelectuais são preservadas. São, porém, irreversíveis, e por isso cercadas de salvaguardas éticas e legais.",
+  "para_quem": "Os mesmos critérios da DBS: TOC grave, com 5 anos ou mais de doença, incapacitante, com falha de todos os tratamentos adequados. A lesão é preferida quando o paciente não pode ou não quer manter um implante, quando não há acesso a programação e seguimento contínuos, ou após falha ou complicação da DBS.",
+  "como_e_feito": "Procedimento único. Radiocirurgia: ambulatorial, sem incisão, com efeito em meses. Termocoagulação: duas trepanações, internação curta, efeito mais rápido. Ultrassom focalizado: sem incisão, com cabeça raspada e paciente acordado dentro da ressonância."
+ },
+ "comparador": {
+  "sessoes": "Procedimento único (raramente, complementação)",
+  "duracao": "Radiocirurgia e ultrassom: algumas horas, ambulatorial ou 1 dia. Termocoagulação: 2 a 3 dias de internação",
+  "anestesia": "Local com sedação (arco estereotáxico); geral em alguns casos de termocoagulação",
+  "inicio_efeito": "Termocoagulação e ultrassom: semanas a meses. Radiocirurgia: 3 a 12 meses",
+  "resposta": "Capsulotomia no TOC: 50% a 60%. Cingulotomia: 30% a 45%",
+  "remissao": "Minoria; o objetivo é resposta",
+  "durabilidade": "Permanente na maior parte dos respondedores; seguimentos de mais de 10 anos",
+  "custo": "Alto, em procedimento único, sem custos de equipamento implantado",
+  "acesso": "Poucos centros de neurocirurgia funcional e de radiocirurgia; exige aprovação do CRM"
+ },
+ "visao_geral": {
+  "texto": "A **capsulotomia anterior** secciona fibras do braço anterior da cápsula interna, por onde passam as conexões entre o córtex orbitofrontal e o cíngulo anterior e o tálamo dorsomedial. A versão atual, capsulotomia ventral, limita a lesão à porção ventral, com menos efeitos adversos. A **cingulotomia anterior** lesa, dos dois lados, o cíngulo anterior dorsal e o feixe do cíngulo, e foi a operação mais usada na América do Norte. A **tractotomia subcaudada** interrompe fibras entre o orbitofrontal e estruturas subcorticais abaixo da cabeça do caudado, e a **leucotomia límbica** combina as duas últimas.\n\nA lesão pode ser produzida por três meios. Na **termocoagulação por radiofrequência**, um eletrodo é levado ao alvo por trepanação e sua ponta é aquecida. Na **radiocirurgia**, cerca de 200 feixes de radiação gama convergem no alvo, sem abertura do crânio; a necrose se forma ao longo de meses. No **ultrassom focalizado guiado por ressonância**, centenas de transdutores concentram energia acústica no alvo, com medida da temperatura em tempo real, também sem incisão, e a lesão é imediata.",
+  "historia": "A leucotomia pré-frontal de Egas Moniz (1935) e a lobotomia de Freeman e Watts, aplicadas de forma indiscriminada a dezenas de milhares de pessoas, produziram dano grave e deixaram a marca histórica que justifica as salvaguardas atuais. As técnicas estereotáxicas surgiram em 1947 (Spiegel e Wycis); Talairach e, depois, Lars Leksell desenvolveram a capsulotomia, e Leksell criou a radiocirurgia. No Brasil, o grupo da Universidade de São Paulo publicou em 2014 o único ensaio randomizado, duplo-cego e controlado por procedimento simulado de capsulotomia ventral por raios gama no TOC."
+ },
+ "mecanismo": {
+  "texto": "A lesão interrompe, de forma permanente, um segmento da alça córtico-estriado-tálamo-cortical hiperativa no TOC. Após a capsulotomia, a imagem funcional mostra queda do metabolismo no córtex orbitofrontal, no cíngulo anterior, no caudado e no tálamo, proporcional à melhora clínica. O intervalo de meses até o efeito máximo, mesmo quando a lesão é imediata, indica que o benefício depende de reorganização secundária do circuito (degeneração de fibras e adaptação das regiões desconectadas) e de reaprendizado, e é por isso que a terapia de exposição deve ser retomada depois da cirurgia.\n\nAnálises de conectividade mostram que os feixes interrompidos pelas lesões eficazes coincidem com os estimulados pela DBS eficaz: as duas técnicas atuam sobre a mesma via, uma de modo reversível e a outra de modo definitivo.",
+  "pontos": [
+   "Interrupção permanente de fibras frontotalâmicas e frontoestriatais",
+   "Efeito clínico tardio, por reorganização do circuito",
+   "Mesma via visada pela DBS"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "TOC",
+   "populacao": "TOC grave, crônico e refratário em adultos",
+   "papel": "U",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Capsulotomia: resposta em 50% a 60% em metanálises de séries, com redução média de cerca de 50% na Y-BOCS. No ensaio brasileiro controlado de capsulotomia ventral por raios gama, 2 de 8 pacientes responderam em 12 meses contra nenhum no grupo simulado; no seguimento aberto, 7 de 12 responderam. Comparações indiretas sugerem eficácia semelhante ou um pouco superior à da DBS, com menos necessidade de seguimento.",
+   "fontes": [
+    "lopes2014",
+    "brown2016",
+    "kumar2019"
+   ]
+  },
+  {
+   "condicao": "TOC",
+   "populacao": "Cingulotomia anterior",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Resposta completa em cerca de um terço e parcial em mais 15% nas séries de longo prazo, com perfil de efeitos adversos favorável; parte dos pacientes precisa de segunda lesão.",
+   "fontes": [
+    "dougherty2002",
+    "brown2016"
+   ]
+  },
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Depressão crônica com falha de todos os tratamentos, incluindo ECT",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Cingulotomia, capsulotomia e tractotomia subcaudada têm séries com resposta de 30% a 60%. Indicação excepcional, hoje rara, em centros com tradição na técnica.",
+   "fontes": [
+    "christmas2011",
+    "volpini2017"
+   ]
+  },
+  {
+   "condicao": "Impulsividade e agressividade",
+   "populacao": "Agressividade grave e refratária",
+   "papel": "X",
+   "evidencia": "D",
+   "status": "off-label",
+   "texto": "Hipotalamotomia e amigdalotomia foram usadas no passado. Sem base de evidência atual e com problemas éticos sérios de consentimento: não recomendadas.",
+   "fontes": [
+    "cfm2057"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Os equipamentos (arcos estereotáxicos, geradores de radiofrequência, unidades de radiocirurgia e sistemas de ultrassom focalizado guiado por ressonância) são registrados para uso neurocirúrgico geral ou para indicações neurológicas, como tremor. O uso em transtornos mentais não depende de registro específico, e sim da norma profissional.",
+  "cfm": "Resolução CFM 2.057/2013. Art. 19: a neuropsicocirurgia e quaisquer tratamentos invasivos e irreversíveis para doenças mentais não podem ser realizados em pacientes internados involuntária ou compulsoriamente, salvo com prévia autorização judicial e laudo médico fundamentado; nos demais casos, exigem consentimento esclarecido do paciente ou de seu responsável legal e aprovação da Câmara Técnica de Psiquiatria do CRM, homologada pelo plenário. Art. 20: a indicação é do médico assistente e deve ser respaldada por laudos de um psiquiatra e de um neurocirurgião pertencentes a serviços diferentes; exige diagnóstico pela CID, doença com pelo menos 5 anos de duração (prazo menor só com referendo de junta formada por psiquiatra e neurocirurgião, conforme a Resolução 2.165/2017) e refratariedade a todos os tratamentos psiquiátricos adequados.",
+  "servico_equipe": "Centro com neurocirurgia funcional estereotáxica ou radiocirurgia, psiquiatra com experiência em TOC refratário, avaliação neuropsicológica e psicoterapia de exposição para o pós-operatório.",
+  "sus": "Sem procedimento específico para indicação psiquiátrica; casos realizados em hospitais universitários, em pesquisa ou por decisão institucional.",
+  "privado": "Fora do rol da ANS para essa indicação.",
+  "consentimento": "É o ponto mais sensível. O consentimento deve ser obtido em várias consultas, com avaliação independente da capacidade, presença de familiar, explicação da irreversibilidade, dos riscos de mudança de comportamento, da chance de não resposta e das alternativas (incluindo DBS). A Lei 10.216/2001 garante o direito ao tratamento pelos meios menos invasivos possíveis: a indicação precisa demonstrar que eles foram esgotados.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia_texto": "Com exceção do ensaio brasileiro, a evidência vem de séries de casos e coortes de longo prazo. A consistência dos resultados entre centros e décadas, em pacientes com doença crônica e sem resposta a mais nada, dá peso a esses dados, mas a ausência de controles limita a estimativa do efeito.",
+ "evidencia": [
+  {
+   "desfecho": "TOC: resposta em 12 meses (capsulotomia ventral por raios gama)",
+   "comparador": "Radiocirurgia simulada, duplo-cego (n = 16)",
+   "resultado": "2 de 8 contra 0 de 8 (sem significância); redução mediana da Y-BOCS de 29% contra 6%; no seguimento de 54 meses, 7 de 12 respondedores",
+   "nnt": "·",
+   "durabilidade": "Mantida no seguimento",
+   "fontes": [
+    "lopes2014"
+   ]
+  },
+  {
+   "desfecho": "TOC: capsulotomia contra cingulotomia",
+   "comparador": "Revisão sistemática de 10 estudos (193 pacientes)",
+   "resultado": "Redução média da Y-BOCS de 51% com capsulotomia e 37% com cingulotomia; resposta completa em 54% contra 41%",
+   "nnt": "·",
+   "durabilidade": "Seguimentos de 1 a 5 anos",
+   "fontes": [
+    "brown2016"
+   ]
+  },
+  {
+   "desfecho": "TOC: capsulotomia contra DBS",
+   "comparador": "Comparação indireta",
+   "resultado": "Redução média da Y-BOCS de 50% com lesão e de 41% com DBS; eventos adversos em 44% dos casos com lesão e em 65% com DBS",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "kumar2019"
+   ]
+  },
+  {
+   "desfecho": "TOC: cingulotomia, seguimento de 32 meses",
+   "comparador": "Série de 44 pacientes",
+   "resultado": "32% respondedores completos e 14% parciais",
+   "nnt": "·",
+   "durabilidade": "Mantida",
+   "fontes": [
+    "dougherty2002"
+   ]
+  },
+  {
+   "desfecho": "TOC e depressão: capsulotomia por ultrassom focalizado",
+   "comparador": "Séries abertas",
+   "resultado": "Resposta em cerca de metade dos pacientes com TOC em 6 a 24 meses, sem prejuízo cognitivo em testes",
+   "nnt": "·",
+   "durabilidade": "Até 2 anos",
+   "fontes": [
+    "davidson2020"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "absolutas": [
+   {
+    "item": "Internação involuntária ou compulsória sem autorização judicial",
+    "conduta": "Vedação expressa da Resolução CFM 2.057/2013."
+   },
+   {
+    "item": "Ausência de consentimento válido",
+    "conduta": "Não realizar."
+   },
+   {
+    "item": "Refratariedade não demonstrada, ou doença com menos de 5 anos sem referendo de junta",
+    "conduta": "Completar os tratamentos; não realizar."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Transtorno de personalidade grave, uso de substâncias, psicose",
+    "conduta": "Piores resultados e maior risco de desinibição; em geral critérios de exclusão."
+   },
+   {
+    "item": "Lesão cerebral prévia, atrofia importante, demência",
+    "conduta": "Maior risco cognitivo."
+   },
+   {
+    "item": "Coagulopatia (termocoagulação)",
+    "conduta": "Preferir radiocirurgia ou ultrassom."
+   },
+   {
+    "item": "Crânio espesso ou de baixa transmissão acústica (ultrassom focalizado)",
+    "conduta": "Avaliar por tomografia; pode impedir que a temperatura de lesão seja atingida."
+   },
+   {
+    "item": "Radioterapia craniana prévia (radiocirurgia)",
+    "conduta": "Avaliar dose acumulada."
+   },
+   {
+    "item": "Paciente em que a reversibilidade é importante (jovem, diagnóstico com alguma dúvida)",
+    "conduta": "Preferir DBS."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "texto": "A avaliação é a mesma da DBS, com atenção redobrada ao consentimento, por se tratar de procedimento irreversível.",
+  "anamnese": [
+   "Critérios de gravidade, duração e refratariedade (ver o checklist da ficha de DBS)",
+   "Motivo da preferência pela lesão em relação à DBS",
+   "Personalidade pré-mórbida, impulsividade, uso de substâncias",
+   "Rede de apoio e plano de psicoterapia pós-operatória"
+  ],
+  "exames": [
+   "Ressonância de crânio de alta resolução; tractografia, quando disponível",
+   "Tomografia para estereotaxia e, no ultrassom focalizado, para medir a densidade do crânio",
+   "Avaliação neuropsicológica completa de base, com funções executivas",
+   "Exames pré-operatórios"
+  ],
+  "avaliacao": [
+   "Laudos de psiquiatra e de neurocirurgião de serviços diferentes",
+   "Avaliação independente da capacidade de consentir",
+   "Processo no CRM e homologação"
+  ],
+  "escalas_basais": [
+   "Y-BOCS",
+   "MADRS ou HAM-D",
+   "CGI e escala de funcionamento",
+   "Avaliação de apatia e de funções executivas (FAB e testes específicos)"
+  ],
+  "ajuste_farmacos": "Manter os psicofármacos. Suspender antiagregantes e anticoagulantes antes da termocoagulação.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Arco estereotáxico, software de planejamento e, conforme o método, gerador de radiofrequência com eletrodo de lesão, unidade de radiocirurgia com fontes de cobalto ou sistema de ultrassom focalizado acoplado à ressonância.",
+  "passos": [
+   {
+    "titulo": "Planejamento do alvo",
+    "texto": "Fixação do arco estereotáxico e aquisição de imagem. Na capsulotomia ventral, o alvo fica na porção ventral do braço anterior da cápsula interna, no plano coronal cerca de 8 a 10 mm à frente da comissura anterior, estendendo-se ao estriado ventral adjacente.",
+    "figura": "ablativa-alvos"
+   },
+   {
+    "titulo": "Termocoagulação",
+    "texto": "Duas trepanações frontais; eletrodo de 1 a 2 mm levado ao alvo; estimulação de teste para excluir efeitos motores; lesão a 70 a 80 °C por 60 a 90 segundos, repetida em 2 a 3 pontos ao longo do trajeto, de cada lado. O paciente permanece acordado ou sob sedação."
+   },
+   {
+    "titulo": "Radiocirurgia",
+    "texto": "Sem incisão. Dose máxima de 120 a 180 Gy, com um ou dois isocentros de 4 mm de cada lado, na porção ventral da cápsula. O paciente vai para casa no mesmo dia. A lesão aparece na ressonância em 2 a 6 meses e o efeito clínico acompanha esse prazo."
+   },
+   {
+    "titulo": "Ultrassom focalizado",
+    "texto": "Cabeça raspada, arco fixado e membrana com água resfriada sobre o couro cabeludo; paciente acordado dentro da ressonância. Sonicações de teste em baixa temperatura confirmam o ponto; em seguida, sonicações terapêuticas elevam o alvo a 51 a 56 °C. Lesão visível de imediato.",
+    "figura": "ablativa-metodos"
+   },
+   {
+    "titulo": "Pós-operatório",
+    "texto": "Imagem de controle; observação de humor, iniciativa, controle de esfíncteres e comportamento nas primeiras semanas (período de edema). Retomar a exposição com prevenção de resposta a partir de 1 a 3 meses, quando a ansiedade começa a ceder."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Capsulotomia por radiofrequência",
+    "valor": "70 a 80 °C por 60 a 90 s, 2 a 3 lesões por lado",
+    "nota": "Lesão de cerca de 4 a 5 mm de diâmetro e 15 a 20 mm de altura"
+   },
+   {
+    "nome": "Capsulotomia por raios gama",
+    "valor": "120 a 180 Gy, isocentro de 4 mm, 1 a 2 disparos por lado",
+    "nota": "Doses acima de 180 Gy e lesões maiores associam-se a mais edema e cistos"
+   },
+   {
+    "nome": "Capsulotomia por ultrassom focalizado",
+    "valor": "Temperatura no alvo de 51 a 56 °C",
+    "nota": "Depende da razão de densidade do crânio"
+   },
+   {
+    "nome": "Cingulotomia",
+    "valor": "Lesões bilaterais no cíngulo anterior dorsal, 20 a 25 mm atrás da ponta do corno frontal",
+    "nota": "Pode ser ampliada em segundo tempo"
+   }
+  ],
+  "individualizacao": "A escolha do método pesa o tempo até o efeito (mais longo na radiocirurgia), a tolerância a uma cirurgia aberta, as características do crânio e a disponibilidade local. Lesões menores e mais ventrais reduzem apatia e desinibição; a segunda lesão, se necessária, é feita meses depois."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Seleção e aprovação",
+    "sessoes": "Meses",
+    "frequencia": "·",
+    "objetivo": "Laudos, consentimento e homologação pelo CRM."
+   },
+   {
+    "nome": "Procedimento",
+    "sessoes": "1",
+    "frequencia": "·",
+    "objetivo": "Lesão bilateral."
+   },
+   {
+    "nome": "Seguimento",
+    "sessoes": "Consultas em 1, 3, 6 e 12 meses e anuais",
+    "frequencia": "·",
+    "objetivo": "Avaliar resposta, efeitos adversos e cognição; ressonância aos 3 a 12 meses."
+   },
+   {
+    "nome": "Reabilitação",
+    "sessoes": "20 ou mais sessões",
+    "frequencia": "Semanal",
+    "objetivo": "Exposição com prevenção de resposta e retomada funcional."
+   }
+  ],
+  "criterios_resposta": "Resposta: redução de 35% ou mais na Y-BOCS com CGI de melhora de 1 ou 2, avaliada aos 12 meses (até 24 meses na radiocirurgia).",
+  "quando_trocar": "Sem resposta após 12 a 24 meses, com lesão bem posicionada na imagem: discutir ampliação da lesão, segunda técnica ou DBS em outro alvo."
+ },
+ "anestesia_monitorizacao": {
+  "texto": "Anestesia local para a fixação do arco; sedação leve. Na termocoagulação e no ultrassom, o paciente acordado permite vigiar efeitos neurológicos durante a lesão.",
+  "farmacos": [
+   {
+    "nome": "Anestesia local e sedação",
+    "dose": "Conforme o serviço",
+    "nota": "Anestesia geral em casos selecionados de termocoagulação"
+   },
+   {
+    "nome": "Corticoide",
+    "dose": "Dexametasona por curto prazo",
+    "nota": "Usado para edema perilesional sintomático"
+   }
+  ],
+  "monitorar": [
+   "Exame neurológico durante e após a lesão",
+   "Imagem de controle",
+   "Humor, iniciativa e comportamento nas primeiras semanas"
+  ],
+  "criterios_alta": [
+   "Exame neurológico estável",
+   "Imagem sem sangramento",
+   "Orientações à família sobre sinais de edema: sonolência, confusão, cefaleia, apatia intensa, incontinência"
+  ]
+ },
+ "efeitos_adversos_texto": "Dependem do alvo, do volume e do método. Com lesões pequenas e ventrais, a maior parte é transitória, ligada ao edema das primeiras semanas (ou dos meses 3 a 12 na radiocirurgia).",
+ "efeitos_adversos": [
+  {
+   "nome": "Apatia, fadiga e redução da iniciativa",
+   "frequencia": "Transitória em 10% a 30%; persistente em menos de 5% a 10% com técnicas atuais",
+   "gravidade": "moderada",
+   "descricao": "Nas primeiras semanas, o paciente fica sonolento, lento, com pouca espontaneidade, deixa de iniciar conversas e atividades e precisa ser estimulado a cuidar de si. A família descreve que ele “fica parado”. Na maior parte, melhora em semanas a meses, à medida que o edema regride; lesões grandes ou muito anteriores e dorsais podem deixar apatia permanente.",
+   "mecanismo": "Interrupção de fibras frontoestriatais ligadas à motivação; edema perilesional.",
+   "prevencao": "Lesão restrita à porção ventral e de pequeno volume.",
+   "manejo": "Corticoide se houver edema; estimulação e reabilitação; tempo."
+  },
+  {
+   "nome": "Desinibição e mudanças de personalidade",
+   "frequencia": "Menos de 5% a 10%",
+   "gravidade": "grave",
+   "descricao": "Comentários inadequados, impulsividade, irritabilidade, gastos, perda de crítica social, às vezes euforia pueril. É o efeito mais temido, por ser o que mais lembra as sequelas das operações antigas.",
+   "mecanismo": "Extensão da lesão a fibras orbitofrontais.",
+   "prevencao": "Seleção (evitar impulsividade prévia), lesões pequenas.",
+   "manejo": "Estabilizador ou antipsicótico em dose baixa; manejo comportamental; em geral atenua com o tempo."
+  },
+  {
+   "nome": "Incontinência urinária e ganho de peso",
+   "frequencia": "Incontinência transitória em até 10% a 20% após termocoagulação; ganho de peso em 10% a 30%",
+   "descricao": "Perda urinária, sem perceber ou sem se importar, nas primeiras semanas; aumento do apetite com ganho de vários quilos ao longo de meses.",
+   "mecanismo": "Disfunção frontal medial transitória e alteração de saciedade.",
+   "manejo": "Idas programadas ao banheiro; orientação alimentar; costuma regredir."
+  },
+  {
+   "nome": "Cefaleia, edema e confusão transitória",
+   "frequencia": "Comuns nas primeiras semanas",
+   "descricao": "Dor de cabeça, sonolência, lentidão e, às vezes, confusão e desorientação por dias. Na radiocirurgia, o quadro pode aparecer meses depois, quando a lesão se forma.",
+   "manejo": "Corticoide; imagem."
+  },
+  {
+   "nome": "Complicações tardias da radiocirurgia",
+   "frequencia": "Cistos e edema tardio em 2% a 10%, conforme a dose",
+   "gravidade": "moderada",
+   "descricao": "Cefaleia nova, lentidão ou sinais focais anos após o procedimento, por cisto ou radionecrose na área irradiada.",
+   "prevencao": "Doses de até 150 a 180 Gy e poucos isocentros.",
+   "manejo": "Corticoide; drenagem ou fenestração do cisto, quando sintomático."
+  },
+  {
+   "nome": "Hemorragia, infecção e crise convulsiva",
+   "frequencia": "Hemorragia em 1% a 2% e crise em 1% a 3% após termocoagulação; ausentes ou raras nas técnicas sem incisão",
+   "gravidade": "grave",
+   "descricao": "Como em outros procedimentos estereotáxicos.",
+   "manejo": "Neurocirúrgico."
+  },
+  {
+   "nome": "Efeitos cognitivos",
+   "frequencia": "Sem prejuízo médio nas baterias de seguimento",
+   "descricao": "A inteligência, a memória e a linguagem são preservadas; melhora de funções executivas acompanha a melhora clínica. Lesões extensas podem prejudicar planejamento e flexibilidade.",
+   "prevencao": "Avaliação neuropsicológica antes e 12 meses depois."
+  },
+  {
+   "nome": "Suicídio",
+   "frequencia": "Relatado em 1% a 2% no seguimento",
+   "gravidade": "grave",
+   "descricao": "Em população de risco elevado, por vezes após frustração com a ausência de resposta.",
+   "prevencao": "Expectativas realistas e seguimento próximo no primeiro ano."
+  }
+ ],
+ "interacoes": [
+  {
+   "alvo": [
+    "x-varfarina",
+    "x-rivaroxabana",
+    "x-apixabana",
+    "x-dabigatrana",
+    "x-aas",
+    "x-clopidogrel"
+   ],
+   "rotulo": "Anticoagulantes e antiagregantes",
+   "acao": "suspender",
+   "gravidade": "grave",
+   "texto": "Risco de hemorragia na termocoagulação.",
+   "conduta": "Suspender antes do procedimento; nas técnicas sem incisão, decidir com a equipe."
+  },
+  {
+   "alvo": [
+    "sub:ISRS",
+    "clomipramina",
+    "classe:antipsicoticos"
+   ],
+   "rotulo": "ISRS, clomipramina e antipsicóticos",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "A cirurgia é adjuvante; os fármacos são mantidos e, em respondedores, podem ser reduzidos depois de 1 a 2 anos.",
+   "conduta": "Manter dose estável no primeiro ano."
+  },
+  {
+   "alvo": [
+    "sub:Benzodiazepínico",
+    "classe:antipsicoticos"
+   ],
+   "rotulo": "Sedativos no pós-operatório",
+   "acao": "ajustar",
+   "gravidade": "leve",
+   "texto": "Somam sonolência e lentidão no período de edema.",
+   "conduta": "Usar a menor dose nas primeiras semanas."
+  }
+ ],
+ "manutencao": {
+  "texto": "Não há sessões de manutenção: o efeito é permanente. O que se mantém é o tratamento de base.",
+  "esquemas": [
+   "Exposição com prevenção de resposta após a cirurgia",
+   "Consultas de seguimento por pelo menos 5 anos, com avaliação neuropsicológica aos 12 meses",
+   "Ressonância de controle; na radiocirurgia, vigilância tardia de cistos"
+  ],
+  "farmacoterapia": "Manter ISRS ou clomipramina; reduzir de forma gradual apenas após resposta sustentada."
+ },
+ "populacoes": [
+  {
+   "grupo": "Adolescentes",
+   "nivel": "contraindicado",
+   "texto": "Excluídos pelos critérios de duração e de irreversibilidade."
+  },
+  {
+   "grupo": "Idosos",
+   "nivel": "cautela",
+   "texto": "Maior risco de apatia e de confusão."
+  },
+  {
+   "grupo": "Gestação",
+   "nivel": "contraindicado",
+   "texto": "Adiar."
+  },
+  {
+   "grupo": "Pacientes internados involuntariamente",
+   "nivel": "contraindicado",
+   "texto": "Vedação normativa, salvo autorização judicial."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Reconhecer o peso histórico do tema e separar o procedimento atual da lobotomia: lesão de poucos milímetros, guiada por imagem, com preservação da inteligência e da personalidade na grande maioria.",
+   "Explicar o que a lesão faz: interrompe uma via que mantém o circuito das obsessões funcionando em excesso.",
+   "Dizer que é irreversível, e por isso só é considerado quando tudo o mais falhou, com avaliações independentes e aprovação do Conselho Regional de Medicina.",
+   "Dar números: cerca de metade a dois terços melhoram de forma importante; a melhora leva meses; uma parte não responde.",
+   "Descrever os efeitos possíveis nas primeiras semanas (sonolência, falta de iniciativa, perda de urina) e os raros efeitos duradouros (apatia, desinibição).",
+   "Comparar com a DBS: sem aparelho e sem ajustes, mas sem possibilidade de voltar atrás.",
+   "Reforçar que a terapia de exposição e os remédios continuam."
+  ],
+  "mitos": [
+   {
+    "mito": "É lobotomia",
+    "fato": "A lobotomia cortava grandes áreas do lobo frontal, sem imagem, em pessoas que muitas vezes não consentiam. A cirurgia atual faz uma lesão milimétrica em um ponto definido, em pacientes que consentem, após aprovação ética."
+   },
+   {
+    "mito": "A pessoa fica sem emoções",
+    "fato": "A inteligência, a memória e a afetividade são preservadas na grande maioria. Apatia ou desinibição duradouras são incomuns com as técnicas atuais."
+   },
+   {
+    "mito": "É proibida no Brasil",
+    "fato": "É permitida, com regras rígidas: laudos independentes, consentimento e aprovação do Conselho Regional de Medicina. É proibida em pessoas internadas contra a vontade, salvo com ordem judicial."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Quando vou notar melhora?",
+    "r": "Em geral entre 3 e 12 meses, mais tarde na radiocirurgia."
+   },
+   {
+    "p": "A radiocirurgia precisa abrir a cabeça?",
+    "r": "Não. Os feixes atravessam o crânio; você vai para casa no mesmo dia."
+   },
+   {
+    "p": "E se não funcionar?",
+    "r": "Pode-se ampliar a lesão ou considerar a estimulação cerebral profunda em outro ponto."
+   }
+  ]
+ },
+ "materiais": [
+  {
+   "id": "ablativa-roteiro-consentimento",
+   "titulo": "Roteiro de consentimento para neurocirurgia ablativa em transtorno mental",
+   "subtitulo": "Modelo para adaptar; não substitui o processo exigido pelo CRM",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Em consultas sucessivas, com familiar, antes do envio do processo ao CRM.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Responsável legal ou familiar",
+    "Data"
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "Foi explicado e eu compreendi que",
+     "estilo": "caixa",
+     "itens": [
+      "O procedimento produz uma lesão pequena e definitiva em uma região do cérebro e não pode ser desfeito.",
+      "É indicado porque meu quadro é grave, dura mais de 5 anos e não melhorou com os tratamentos adequados, que foram revistos.",
+      "Cerca de metade a dois terços das pessoas melhoram de forma importante; a melhora leva meses e pode não ocorrer.",
+      "Riscos nas primeiras semanas: sonolência, falta de iniciativa, confusão, dor de cabeça, perda de urina.",
+      "Riscos menos comuns e que podem durar: apatia, mudança de comportamento, ganho de peso, convulsão, sangramento, e, na radiocirurgia, cistos anos depois.",
+      "Existe a alternativa da estimulação cerebral profunda, que é ajustável e reversível, e a de continuar o tratamento atual.",
+      "Dois médicos de outros serviços, um psiquiatra e um neurocirurgião, avaliaram meu caso, e o Conselho Regional de Medicina precisa aprovar o procedimento.",
+      "Devo continuar os remédios e a terapia depois da cirurgia e comparecer ao seguimento.",
+      "Posso desistir a qualquer momento antes do procedimento."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Dúvidas e pontos discutidos em cada consulta",
+     "itens": [
+      {
+       "rotulo": "1ª consulta (data)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "2ª consulta (data)",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "assinaturas",
+     "titulo": "Assinaturas",
+     "itens": [
+      "Paciente",
+      "Familiar ou responsável legal",
+      "Médico assistente (nome e CRM)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ablativa-ficha-seguimento",
+   "titulo": "Ficha de seguimento após neurocirurgia ablativa",
+   "subtitulo": "Resposta, comportamento e cognição",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Uma folha por paciente.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Procedimento e método",
+    "Data"
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "titulo": "Avaliações",
+     "colunas": [
+      "Momento",
+      "Y-BOCS",
+      "Humor",
+      "Apatia e iniciativa",
+      "Desinibição",
+      "Peso",
+      "Esfíncteres",
+      "Imagem e conduta"
+     ],
+     "pesos": [
+      1,
+      0.7,
+      0.8,
+      1.1,
+      1,
+      0.6,
+      0.8,
+      1.8
+     ],
+     "linhas": [
+      [
+       "Antes",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2 semanas",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "1 mês",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3 meses",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "6 meses",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "12 meses",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "24 meses",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Avaliação neuropsicológica (antes e 12 meses)",
+     "itens": [
+      {
+       "rotulo": "",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "escalas": [
+  {
+   "nome": "Y-BOCS",
+   "escala_id": "ybocs",
+   "uso": "Linha de base e 3, 6, 12 e 24 meses."
+  },
+  {
+   "nome": "MADRS",
+   "escala_id": "madrs",
+   "uso": "Humor no seguimento."
+  },
+  {
+   "nome": "FAB",
+   "escala_id": "fab",
+   "uso": "Triagem de funções frontais antes e depois; não substitui a avaliação neuropsicológica."
+  },
+  {
+   "nome": "CGI",
+   "escala_id": "cgi",
+   "uso": "Compõe o critério de resposta."
+  },
+  {
+   "nome": "C-SSRS",
+   "escala_id": "cssrs",
+   "uso": "Risco de suicídio no seguimento."
+  }
+ ],
+ "pontos_chave": [
+  "Lesões estereotáxicas milimétricas e irreversíveis em feixes frontolímbicos: capsulotomia, cingulotomia, tractotomia subcaudada, leucotomia límbica.",
+  "Métodos: termocoagulação (aberta), radiocirurgia por raios gama (sem incisão, efeito em meses) e ultrassom focalizado (sem incisão, lesão imediata).",
+  "TOC refratário: resposta em 50% a 60% com capsulotomia; ensaio controlado brasileiro com radiocirurgia.",
+  "Efeitos transitórios frequentes: apatia, sonolência, incontinência. Efeitos persistentes incomuns: apatia, desinibição; cistos tardios na radiocirurgia.",
+  "Preferida à DBS quando não há condições de manter implante e seguimento; a DBS é preferida quando a reversibilidade importa.",
+  "Brasil: Resolução CFM 2.057/2013, arts. 19 e 20: vedada em internação involuntária; exige 5 anos de doença, refratariedade, laudos independentes, consentimento e aprovação do CRM."
+ ],
+ "figuras": [
+  {
+   "id": "ablativa-alvos",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Alvos das neurocirurgias ablativas clássicas.** Vista medial esquemática; a cápsula interna é lateral a esse plano e aparece em projeção. Esquema anatômico simplificado."
+  },
+  {
+   "id": "ablativa-metodos",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Métodos para produzir a lesão.** Termocoagulação, radiocirurgia e ultrassom focalizado. Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "neurocirurgia-fluxo-crm",
+   "secao": "regulatorio",
+   "legenda": "**Fluxo de aprovação no Brasil.** Esquema ilustrativo, sem escala.",
+   "fonte": "Resolução CFM 2.057/2013, arts. 19 e 20, e Resolução CFM 2.165/2017"
+  },
+  {
+   "id": "dec-toc-refratario",
+   "secao": "indicacoes",
+   "legenda": "**Quando considerar uma intervenção no TOC refratário.** Esquema ilustrativo, sem escala."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "cfm2057",
+   "ref": "Conselho Federal de Medicina. Resolução CFM nº 2.057/2013, arts. 19 e 20, com a redação da Resolução CFM nº 2.165/2017.",
+   "tipo": "normativa",
+   "ano": 2017
+  },
+  {
+   "id": "lopes2014",
+   "ref": "Lopes AC, Greenberg BD, Canteras MM, et al. Gamma ventral capsulotomy for obsessive-compulsive disorder: a randomized clinical trial. JAMA Psychiatry 2014;71(9):1066-1076.",
+   "tipo": "ensaio",
+   "ano": 2014
+  },
+  {
+   "id": "brown2016",
+   "ref": "Brown LT, Mikell CB, Youngerman BE, et al. Dorsal anterior cingulotomy and anterior capsulotomy for severe, refractory obsessive-compulsive disorder: a systematic review of observational studies. J Neurosurg 2016;124(1):77-89.",
+   "tipo": "revisao",
+   "ano": 2016
+  },
+  {
+   "id": "kumar2019",
+   "ref": "Kumar KK, Appelboom G, Lamsam L, et al. Comparative effectiveness of neuroablation and deep brain stimulation for treatment-resistant obsessive-compulsive disorder: a meta-analytic study. J Neurol Neurosurg Psychiatry 2019;90(4):469-473.",
+   "tipo": "metanalise",
+   "ano": 2019
+  },
+  {
+   "id": "dougherty2002",
+   "ref": "Dougherty DD, Baer L, Cosgrove GR, et al. Prospective long-term follow-up of 44 patients who received cingulotomy for treatment-refractory obsessive-compulsive disorder. Am J Psychiatry 2002;159(2):269-275.",
+   "tipo": "artigo",
+   "ano": 2002
+  },
+  {
+   "id": "christmas2011",
+   "ref": "Christmas D, Eljamel MS, Butler S, et al. Long term outcome of thermal anterior capsulotomy for chronic, treatment refractory depression. J Neurol Neurosurg Psychiatry 2011;82(6):594-600.",
+   "tipo": "artigo",
+   "ano": 2011
+  },
+  {
+   "id": "volpini2017",
+   "ref": "Volpini M, Giacobbe P, Cosgrove GR, et al. The history and future of ablative neurosurgery for major depressive disorder. Stereotact Funct Neurosurg 2017;95(4):216-228.",
+   "tipo": "revisao",
+   "ano": 2017
+  },
+  {
+   "id": "davidson2020",
+   "ref": "Davidson B, Hamani C, Rabin JS, et al. Magnetic resonance-guided focused ultrasound capsulotomy for refractory obsessive compulsive disorder and major depressive disorder: clinical and imaging results from two phase I trials. Mol Psychiatry 2020;25(9):1946-1957.",
+   "tipo": "ensaio",
+   "ano": 2020
+  },
+  {
+   "id": "miguel2019",
+   "ref": "Miguel EC, Lopes AC, McLaughlin NCR, et al. Evolution of gamma knife capsulotomy for intractable obsessive-compulsive disorder. Mol Psychiatry 2019;24(2):218-240.",
+   "tipo": "revisao",
+   "ano": 2019
+  }
+ ]
+}

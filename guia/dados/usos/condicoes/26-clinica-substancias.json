@@ -107,7 +107,7 @@
     "fonte": "VA/DoD Clinical Practice Guideline for the Management of Substance Use Disorders (2021)",
     "pontos": [
      "Rastrear todos os adultos com AUDIT-C anualmente; intervenção breve (feedback, aconselhamento e metas) para consumo de risco.",
-     "Para transtorno moderado a grave, recomenda acamprosato, naltrexona (oral ou injetável) ou topiramato; sugere gabapentina quando os anteriores não forem adequados.",
+     "Para transtorno moderado a grave, recomenda naltrexona (oral ou injetável) ou topiramato; sugere acamprosato ou dissulfiram; sugere gabapentina quando os de primeira linha não forem adequados.",
      "Psicoterapias com evidência: terapia de reforço comunitário, terapia cognitivo-comportamental, terapia comportamental de casal, entrevista motivacional (terapia de incremento motivacional), manejo de contingências e facilitação dos 12 passos.",
      "Oferecer tratamento independentemente da meta do paciente; a meta de redução é aceitável quando a abstinência não é aceita.",
      "Tratar o TEPT, a depressão e outros transtornos comórbidos de forma concomitante, sem exigir abstinência prévia."
@@ -271,7 +271,7 @@
     "fonte": "NICE CG100 (2010, atualizada em 2017)",
     "pontos": [
      "Clordiazepóxido ou carbamazepina em esquema fixo decrescente para a abstinência aguda; guiado por sintomas em internação com monitorização adequada.",
-     "Delirium tremens: lorazepam VO como primeira linha; se os sintomas persistirem ou a via oral for recusada, lorazepam parenteral, haloperidol ou olanzapina.",
+     "Delirium tremens: lorazepam VO como primeira linha; se os sintomas persistirem ou a via oral for recusada, lorazepam parenteral ou haloperidol.",
      "Convulsões: lorazepam de ação rápida; não usar fenitoína para convulsões de abstinência.",
      "Tiamina oral profilática para consumo nocivo com desnutrição; tiamina parenteral seguida de oral em quem está em desintoxicação hospitalar e tem risco de Wernicke.",
      "Jovens com menos de 16 anos e pessoas vulneráveis (idosos, sem teto, com comprometimento cognitivo): limiar mais baixo para internação."
@@ -390,7 +390,7 @@
    ],
    "instrumentos": [
     "TAPS ou pergunta única sobre drogas (\"quantas vezes no último ano usou droga ilícita ou remédio controlado por motivo não médico?\"): 1 ou mais é positivo.",
-    "DAST-10: 3 ou mais sugere problema moderado; 6 ou mais, grave.",
+    "DAST-10: 1 a 2 nível baixo; 3 a 5 moderado; 6 a 8 substancial; 9 a 10 grave.",
     "COMM (Current Opioid Misuse Measure) para pacientes em uso crônico de opioide para dor: 9 ou mais sugere uso indevido.",
     "Exame toxicológico de urina: imunoensaios comuns podem não detectar fentanil, metadona, buprenorfina, tramadol e oxicodona; solicitar painéis específicos."
    ]
@@ -409,8 +409,8 @@
      "Todos os fármacos aprovados (metadona, buprenorfina, naltrexona de liberação prolongada) devem estar disponíveis; a escolha é compartilhada com o paciente.",
      "Não exigir participação em psicoterapia nem abstinência de outras substâncias (incluindo benzodiazepínicos) como condição para iniciar ou manter o tratamento.",
      "Não há duração máxima recomendada: o tratamento com agonista deve ser mantido enquanto houver benefício; interrupções aumentam risco de recaída e morte.",
-     "Metadona: dose inicial de 10 a 30 mg, no máximo 40 mg no 1.º dia; aumentar 5 a 10 mg a cada 3 a 5 dias (acúmulo por meia-vida longa); dose de manutenção habitual de 60 a 120 mg/dia.",
-     "Buprenorfina: iniciar quando houver abstinência objetiva (COWS de 8 a 12 ou mais), com 2 a 4 mg SL e titulação até 8 a 16 mg no 1.º dia; manutenção de 16 mg/dia ou mais (até 24 mg; doses maiores são usadas no contexto de fentanil).",
+     "Metadona: dose inicial de 10 a 30 mg, no máximo 40 mg no 1.º dia; aumentar no máximo 10 mg a cada 5 dias, aproximadamente (acúmulo por meia-vida longa); dose de manutenção habitual de 60 a 120 mg/dia.",
+     "Buprenorfina: iniciar quando houver abstinência objetiva leve a moderada (COWS de 11 a 12 ou mais), com 2 a 4 mg SL e titulação até 8 a 16 mg no 1.º dia; manutenção de 16 mg/dia ou mais (até 24 mg; doses maiores são usadas no contexto de fentanil).",
      "Na era do fentanil, induções com microdoses (esquema de Berna) ou com doses altas reduzem a abstinência precipitada.",
      "Naltrexona de liberação prolongada exige 7 a 10 dias sem opioides de curta ação (10 a 14 dias para metadona); a forma oral tem pouca adesão e é reservada a pacientes muito motivados ou com supervisão.",
      "Oferecer naloxona para todos os pacientes e familiares; testar HIV, hepatites B e C, sífilis e tuberculose; vacinar para hepatites A e B.",
@@ -599,7 +599,7 @@
    {
     "fonte": "NICE CG52 (2007) e Maudsley 15.ª ed. (2025)",
     "pontos": [
-     "Metadona ou buprenorfina são a primeira escolha para desintoxicação; clonidina e lofexidina quando o paciente não quer agonista ou tem dependência leve ou incerta.",
+     "Metadona ou buprenorfina são a primeira escolha para desintoxicação; lofexidina quando o paciente não quer agonista ou tem dependência leve ou incerta. O NICE não recomenda clonidina de rotina (no Brasil, sem lofexidina, ela é o alfa-2 disponível e exige controle de pressão).",
      "Desintoxicação ambulatorial é a padrão; internação para quem tem comorbidade física ou psiquiátrica grave, uso de múltiplas substâncias com dependência (álcool, benzodiazepínicos) ou falha ambulatorial.",
      "Duração: até 4 semanas em internação e até 12 semanas em ambulatório.",
      "Não oferecer desintoxicação ultrarrápida nem sob sedação pesada.",
@@ -752,13 +752,13 @@
     "pontos": [
      "Abordagem cognitivo-comportamental em grupo ou individual: 4 sessões semanais estruturadas, seguidas de manutenção quinzenal e mensal até completar 12 meses.",
      "Farmacoterapia disponível no SUS: adesivo de nicotina (21, 14 e 7 mg), goma e pastilha de 2 mg, e bupropiona.",
-     "Indicações de farmacoterapia: 20 ou mais cigarros/dia, primeiro cigarro nos primeiros 30 minutos, Fagerström de 5 ou mais, tentativas prévias sem sucesso por abstinência, ausência de contraindicações.",
+     "Farmacoterapia associada ao aconselhamento é indicada para todos, podendo ser dispensada em quem não tem sintomas de abstinência, fuma 5 cigarros/dia ou menos, fuma o primeiro cigarro 1 hora ou mais após acordar ou tem Fagerström de 4 ou menos; a reposição de nicotina combinada (adesivo com goma ou pastilha) é o esquema preferencial.",
      "Método de parada abrupta ou gradual (redução ou adiamento), com data definida em até 2 semanas.",
      "Esquema do adesivo: 21 mg por 4 semanas, 14 mg por 4 semanas e 7 mg por 4 semanas, ajustando pela carga tabágica."
     ]
    },
    {
-    "fonte": "NICE NG209 (2021, atualizada em 2023) e Maudsley 15.ª ed. (2025)",
+    "fonte": "NICE NG209 (2021, atualizada em 2025) e Maudsley 15.ª ed. (2025)",
     "pontos": [
      "Oferecer a todos os fumantes com transtorno mental grave aconselhamento e farmacoterapia, inclusive na internação psiquiátrica (reposição de nicotina desde a admissão).",
      "Opções equivalentes para o paciente escolher: vareniclina, reposição de nicotina combinada, cigarro eletrônico com nicotina (no Reino Unido) e citisina.",
@@ -907,7 +907,7 @@
      "Manejo de contingências (incentivos concretos, como vales ou prêmios, por exames de urina negativos) é a intervenção psicossocial com maior efeito e deve ser o tratamento de base.",
      "Associar terapia de reforço comunitário, TCC e entrevista motivacional; envolver família.",
      "Não há fármaco aprovado; farmacoterapia off-label pode ser considerada de forma individual, informando o paciente sobre a evidência limitada.",
-     "Cocaína: considerar topiramato, bupropiona, psicoestimulantes de liberação prolongada (anfetamina, metilfenidato) especialmente com TDAH, e modafinila (melhor resposta em homens sem uso de álcool).",
+     "Cocaína: considerar topiramato, bupropiona, formulações de anfetamina de liberação prolongada (especialmente com TDAH), topiramato associado a sais mistos de anfetamina, e modafinila (em quem não tem transtorno por uso de álcool).",
      "Metanfetamina: naltrexona injetável com bupropiona (ADAPT-2; a forma injetável não está disponível no Brasil), mirtazapina 30 mg/dia, psicoestimulantes (metilfenidato de liberação prolongada) e topiramato.",
      "TDAH comórbido: tratar com estimulante de liberação prolongada sob supervisão (ou atomoxetina, bupropiona) em vez de negar tratamento.",
      "Redução de danos: kits para fumar e injetar, testes para fentanil em drogas, naloxona (contaminação de cocaína com fentanil), PrEP para HIV quando indicada.",
@@ -920,7 +920,7 @@
      },
      {
       "linha": "Farmacoterapia off-label (cocaína)",
-      "texto": "Topiramato 200 a 300 mg/dia (sobretudo com uso de álcool associado), bupropiona 300 mg/dia, modafinila 200 a 400 mg/dia, anfetamina de liberação prolongada (não disponível no Brasil) ou metilfenidato de liberação prolongada."
+      "texto": "Topiramato 200 a 300 mg/dia (sobretudo com uso de álcool associado), bupropiona 300 mg/dia, modafinila 200 a 400 mg/dia ou anfetamina de liberação prolongada (sais mistos e dexanfetamina, não disponíveis no Brasil); a diretriz não inclui o metilfenidato para cocaína."
      },
      {
       "linha": "Farmacoterapia off-label (metanfetamina)",

@@ -1,0 +1,435 @@
+{
+ "id": "theta-burst",
+ "nome": "Theta burst (iTBS e cTBS)",
+ "nome_curto": "Theta burst",
+ "siglas": [
+  "TBS",
+  "iTBS",
+  "cTBS"
+ ],
+ "sinonimos": [
+  "estimulação theta burst",
+  "theta burst intermitente",
+  "theta burst contínuo",
+  "EMT em salvas teta"
+ ],
+ "grupo": "magnetica",
+ "situacao": "E",
+ "situacao_nota": "Modalidade de EMT superficial, coberta pela Resolução CFM 1.986/2012 quando usada para depressão; realizada com os mesmos equipamentos registrados, desde que capazes de gerar salvas de 50 Hz. Disponível em clínicas privadas; fora do rol da ANS e do SUS.",
+ "evidencia_global": "A",
+ "relacionadas": [
+  "emt-fundamentos",
+  "emtr-depressao",
+  "emt-acelerada"
+ ],
+ "resumo": {
+  "uma_frase": "Padrão de estimulação em salvas de três pulsos a 50 Hz repetidas cinco vezes por segundo, que obtém em 3 minutos o efeito de uma sessão convencional de 20 a 37 minutos.",
+  "paragrafo": "O theta burst intermitente (iTBS) no pré-frontal dorsolateral esquerdo foi não inferior à estimulação de 10 Hz em ensaio com 414 pacientes, com as mesmas taxas de resposta e remissão, a mesma segurança e um pouco mais de desconforto local. Por multiplicar a capacidade de atendimento de cada aparelho, tornou-se o protocolo padrão em muitos serviços e é a base dos protocolos acelerados. O theta burst contínuo (cTBS), inibitório, é usado à direita e em outros alvos, com evidência menor.",
+  "para_quem": "As mesmas indicações da EMT repetitiva na depressão: episódio depressivo sem sintomas psicóticos com falha de pelo menos um antidepressivo.",
+  "como_e_feito": "Sessão diária de 3 minutos e 9 segundos (600 pulsos) sobre F3, a 120% do limiar motor de repouso, por 20 a 30 sessões."
+ },
+ "comparador": {
+  "sessoes": "20 a 30, 5 por semana",
+  "duracao": "iTBS: 3 min 9 s. cTBS: 40 s",
+  "anestesia": "Nenhuma",
+  "inicio_efeito": "2 a 4 semanas",
+  "resposta": "49% (igual a 47% com 10 Hz no ensaio THREE-D)",
+  "remissao": "32% (27% com 10 Hz)",
+  "durabilidade": "Semelhante à da EMT de 10 Hz",
+  "custo": "Em geral igual ou menor por sessão que o da EMT convencional",
+  "acesso": "Clínicas privadas; fora do rol da ANS"
+ },
+ "visao_geral": {
+  "texto": "O padrão theta burst imita o disparo de neurônios do hipocampo durante o aprendizado: salvas curtas de alta frequência (três pulsos a 50 Hz, ou seja, com 20 ms entre eles) que se repetem na frequência teta (5 Hz, uma salva a cada 200 ms). Esse padrão é especialmente eficaz para induzir plasticidade sináptica em preparações experimentais.\n\nA forma **intermitente** aplica 2 segundos de salvas (10 salvas, 30 pulsos) a cada 10 segundos, por 20 ciclos, num total de 600 pulsos em 190 segundos, e aumenta a excitabilidade cortical. A forma **contínua** aplica as mesmas salvas sem pausa, 600 pulsos em 40 segundos, e reduz a excitabilidade. A direção do efeito depende, portanto, só da presença das pausas, e pode se inverter com doses maiores ou com contração muscular durante a estimulação, o que explica parte da variabilidade entre pessoas.",
+  "historia": "O protocolo foi descrito em 2005 por Ying-Zu Huang e John Rothwell, em Londres, no córtex motor. Os primeiros ensaios em depressão são do início da década de 2010, e o ensaio canadense THREE-D, publicado em 2018, estabeleceu a não inferioridade do iTBS. A partir de 2020, os protocolos acelerados com várias sessões de iTBS por dia ampliaram o uso."
+ },
+ "mecanismo": {
+  "texto": "No córtex motor, 600 pulsos de iTBS aumentam a amplitude do potencial evocado por cerca de 20 a 30 minutos, e 600 pulsos de cTBS a reduzem por até 60 minutos. Esses efeitos dependem de receptores NMDA e de canais de cálcio, e são considerados análogos da potenciação e da depressão de longo prazo: as salvas de alta frequência ativam, ao mesmo tempo, um processo facilitador rápido e um inibidor mais lento, e as pausas do padrão intermitente permitem que o facilitador predomine.\n\nNo pré-frontal, o racional clínico é o mesmo da estimulação convencional: iTBS à esquerda como equivalente da alta frequência, cTBS à direita como equivalente da baixa frequência. A vantagem é a eficiência: o mesmo efeito com menos tempo e com menor número de pulsos por sessão. A resposta fisiológica é variável entre indivíduos, e uma minoria apresenta efeito oposto ao esperado.",
+  "pontos": [
+   "Salvas de 3 pulsos a 50 Hz, repetidas a 5 Hz",
+   "Intermitente (2 s ligado, 8 s desligado): excitatório",
+   "Contínuo (40 s sem pausa): inibitório",
+   "Efeito dependente de NMDA, análogo à plasticidade de longo prazo"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Adultos; falha de 1 a 3 antidepressivos",
+   "papel": "1",
+   "evidencia": "A",
+   "status": "aprovada",
+   "texto": "iTBS no pré-frontal dorsolateral esquerdo: não inferior à EMT de 10 Hz (resposta de 49% contra 47%, remissão de 32% contra 27%). Primeira linha no CANMAT 2023, junto com a alta frequência à esquerda e a baixa frequência à direita.",
+   "fontes": [
+    "blumberger2018",
+    "canmat2023"
+   ]
+  },
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Bilateral: cTBS à direita seguido de iTBS à esquerda",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "aprovada",
+   "texto": "Ensaios mostram superioridade sobre a estimulação simulada. Em idosos com depressão resistente, o theta burst bilateral foi não inferior à EMT bilateral convencional, com sessões muito mais curtas.",
+   "fontes": [
+    "li2014",
+    "blumberger2022"
+   ]
+  },
+  {
+   "condicao": "Depressão bipolar",
+   "populacao": "Adultos",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "aprovada",
+   "texto": "Um ensaio controlado de iTBS à esquerda na depressão bipolar foi interrompido por futilidade, com casos de hipomania no grupo ativo. Usar com cautela e com estabilizador.",
+   "fontes": [
+    "mcgirr2021"
+   ]
+  },
+  {
+   "condicao": "TOC",
+   "populacao": "cTBS na área motora suplementar ou no orbitofrontal",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Ensaios pequenos com resultados inconsistentes. Ver a ficha de EMT no TOC.",
+   "fontes": [
+    "lefaucheur2020"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Realizada com estimuladores registrados que tenham a função theta burst e bobina refrigerada.",
+  "cfm": "A Resolução CFM 1.986/2012 não menciona padrões de estimulação; o theta burst é uma forma de EMT superficial e, na depressão, está dentro do escopo da norma. O posicionamento da SBNC de 2026 lista o theta burst intermitente e o contínuo entre as variações de EMT repetitiva.",
+  "servico_equipe": "Como na ficha de fundamentos.",
+  "sus": "Sem financiamento.",
+  "privado": "Fora do rol da ANS.",
+  "consentimento": "Termo de consentimento da EMT.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia": [
+  {
+   "desfecho": "HAM-D após 4 a 6 semanas",
+   "comparador": "EMT de 10 Hz (THREE-D, 414 pacientes)",
+   "resultado": "iTBS não inferior: redução de 10,2 contra 10,1 pontos; resposta de 49% contra 47%; remissão de 32% contra 27%",
+   "nnt": "·",
+   "durabilidade": "Seguimento de 12 semanas sem diferença",
+   "fontes": [
+    "blumberger2018"
+   ]
+  },
+  {
+   "desfecho": "Dor durante a sessão",
+   "comparador": "EMT de 10 Hz",
+   "resultado": "Um pouco maior com iTBS (3,8 contra 3,4 em escala de 10), sem diferença em abandono",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "blumberger2018"
+   ]
+  },
+  {
+   "desfecho": "Theta burst contra estimulação simulada",
+   "comparador": "Metanálises",
+   "resultado": "Resposta de 36% contra 18%; efeito concentrado no iTBS à esquerda e no bilateral",
+   "nnt": "6",
+   "durabilidade": "·",
+   "fontes": [
+    "chu2021"
+   ]
+  },
+  {
+   "desfecho": "Theta burst bilateral em idosos",
+   "comparador": "EMT bilateral convencional (FOUR-D)",
+   "resultado": "Não inferior, com sessão de 4 minutos contra 47 minutos",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "blumberger2022"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "As da EMT (ver a ficha de fundamentos). As salvas de 50 Hz não aumentaram o risco de crise em relação ao protocolo de 10 Hz nos ensaios e nos registros.",
+  "absolutas": [
+   {
+    "item": "Metal ferromagnético ou dispositivo eletrônico na cabeça",
+    "conduta": "Não realizar."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Epilepsia, lesão cerebral, fármacos que reduzem o limiar",
+    "conduta": "Preferir 1 Hz ou cTBS à direita; intensidade conservadora."
+   },
+   {
+    "item": "Depressão bipolar",
+    "conduta": "Estabilizador e vigilância de hipomania."
+   },
+   {
+    "item": "Baixa tolerância à dor no local",
+    "conduta": "Subir a intensidade de forma gradual, de 80% a 120%, ao longo das primeiras sessões."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "anamnese": [
+   "A mesma da EMT repetitiva na depressão"
+  ],
+  "exames": [
+   "Nenhum de rotina"
+  ],
+  "avaliacao": [
+   "Triagem de segurança",
+   "Conferir se o aparelho e a bobina suportam o padrão na intensidade prescrita: em limiares motores altos, 120% pode ultrapassar a saída máxima para salvas de 50 Hz"
+  ],
+  "escalas_basais": [
+   "MADRS, HAM-D ou PHQ-9",
+   "CGI"
+  ],
+  "ajuste_farmacos": "Como na ficha de fundamentos: fármacos estáveis, redução prévia de benzodiazepínicos.",
+  "ref_compartilhado": [
+   "seguranca-emt"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Estimulador com função theta burst e bobina em 8 refrigerada.",
+  "passos": [
+   {
+    "titulo": "Limiar motor",
+    "texto": "Medir o limiar motor de repouso. O protocolo original de fisiologia usa 80% do limiar motor ativo; o protocolo clínico validado (THREE-D) usa 120% do limiar motor de repouso, e é o recomendado para depressão."
+   },
+   {
+    "titulo": "Alvo",
+    "texto": "F3 pelo método de Beam ou por neuronavegação, com a bobina a 45 graus da linha média."
+   },
+   {
+    "titulo": "iTBS",
+    "texto": "Salvas de 3 pulsos a 50 Hz, repetidas a 5 Hz, em trens de 2 segundos com 8 segundos de pausa; 20 trens; 600 pulsos; 3 minutos e 9 segundos. O paciente percebe pontadas rápidas em rajadas."
+   },
+   {
+    "titulo": "cTBS (quando indicado)",
+    "texto": "Em F4: as mesmas salvas sem pausa, 600 pulsos em 40 segundos. No esquema bilateral, aplica-se o cTBS à direita e, em seguida, o iTBS à esquerda."
+   },
+   {
+    "titulo": "Variações de dose",
+    "texto": "Sessões de 1.200 ou 1.800 pulsos (dois ou três blocos de iTBS) são usadas em alguns serviços e nos protocolos acelerados. Em sessão diária única, dobrar os pulsos não mostrou vantagem clara."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "iTBS",
+    "valor": "3 pulsos a 50 Hz, a cada 200 ms; 2 s ligado, 8 s desligado; 600 pulsos",
+    "nota": "3 min 9 s; alvo F3"
+   },
+   {
+    "nome": "cTBS",
+    "valor": "Mesmas salvas, contínuas; 600 pulsos",
+    "nota": "40 s; alvo F4"
+   },
+   {
+    "nome": "Intensidade",
+    "valor": "120% do limiar motor de repouso (ensaio THREE-D)",
+    "nota": "Alternativa do protocolo original: 80% do limiar motor ativo"
+   },
+   {
+    "nome": "Sessões",
+    "valor": "20 a 30, 5 por semana",
+    "nota": "·"
+   }
+  ],
+  "individualizacao": "Quando a dor limita a intensidade, vale mais chegar a 120% de forma gradual do que manter intensidade baixa por todo o curso. Pacientes que não respondem ao iTBS podem responder à troca por 1 Hz à direita ou por 10 Hz, embora não haja ensaio que defina a melhor sequência."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Curso agudo",
+    "sessoes": "20 a 30",
+    "frequencia": "1 por dia útil",
+    "objetivo": "Resposta e remissão; reavaliar nas sessões 10 e 20."
+   },
+   {
+    "nome": "Extensão ou troca",
+    "sessoes": "Até 30 a 36",
+    "frequencia": "1 por dia útil",
+    "objetivo": "Para resposta parcial; ou troca de protocolo se a melhora for inferior a 20%."
+   }
+  ],
+  "criterios_resposta": "Os mesmos da EMT repetitiva na depressão.",
+  "quando_trocar": "Menos de 20% de melhora após 15 a 20 sessões: trocar para 1 Hz à direita, bilateral ou 10 Hz, depois de conferir alvo e dose."
+ },
+ "efeitos_adversos_texto": "O perfil é o da EMT (ver a ficha de fundamentos).",
+ "efeitos_adversos": [
+  {
+   "nome": "Dor e desconforto local",
+   "frequencia": "Semelhante ou um pouco maior que com 10 Hz",
+   "descricao": "As salvas de 50 Hz produzem pontadas rápidas e intensas, em rajadas de 2 segundos, com contração brusca do músculo frontal e do temporal e, às vezes, choque no olho ou nos dentes do mesmo lado. A sessão curta compensa: o desconforto total é menor.",
+   "manejo": "Aumento gradual da intensidade nas primeiras 3 a 5 sessões; ajuste do ângulo da bobina."
+  },
+  {
+   "nome": "Cefaleia",
+   "frequencia": "Cerca de 65% relatam em algum momento do curso (64% com 10 Hz)",
+   "descricao": "Leve, de padrão tensional, nas horas seguintes às primeiras sessões.",
+   "manejo": "Analgésico simples."
+  },
+  {
+   "nome": "Crise convulsiva",
+   "frequencia": "Rara; 1 caso em 414 pacientes no ensaio THREE-D",
+   "gravidade": "grave",
+   "descricao": "Ver a ficha de fundamentos.",
+   "manejo": "Protocolo de crise do serviço."
+  }
+ ],
+ "manutencao": {
+  "texto": "Igual à da EMT repetitiva na depressão: manter a farmacoterapia e optar por manutenção programada ou por reintrodução na recaída.",
+  "esquemas": [
+   "Redução gradual ao fim do curso",
+   "Sessões mensais ou blocos mensais de sessões agrupadas",
+   "Reintrodução de 5 a 10 sessões na recaída"
+  ],
+  "farmacoterapia": "Antidepressivo em dose plena."
+ },
+ "populacoes": [
+  {
+   "grupo": "Idosos",
+   "nivel": "aceitavel",
+   "texto": "Theta burst bilateral foi não inferior à EMT bilateral convencional em idosos com depressão resistente."
+  },
+  {
+   "grupo": "Transtorno bipolar",
+   "nivel": "cautela",
+   "texto": "Ensaio negativo e casos de hipomania com iTBS à esquerda."
+  },
+  {
+   "grupo": "Gestação",
+   "nivel": "aceitavel",
+   "texto": "Sem dados específicos; a sessão curta é uma vantagem prática."
+  },
+  {
+   "grupo": "Adolescentes",
+   "nivel": "cautela",
+   "texto": "Estudos abertos pequenos; sem ensaio controlado adequado."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que é a mesma estimulação magnética, em um padrão mais rápido: a sessão dura 3 minutos.",
+   "Avisar que as batidas vêm em rajadas e podem incomodar mais nos primeiros dias.",
+   "Reforçar que o resultado é o mesmo da sessão longa."
+  ],
+  "mitos": [
+   {
+    "mito": "Sessão de 3 minutos é fraca demais para funcionar",
+    "fato": "Em ensaio com mais de 400 pacientes, o resultado foi igual ao da sessão de 37 minutos."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Por que nem todo lugar oferece?",
+    "r": "Depende de o aparelho ter essa função e de a equipe estar treinada no protocolo."
+   }
+  ]
+ },
+ "escalas": [
+  {
+   "nome": "MADRS",
+   "escala_id": "madrs",
+   "uso": "Linha de base e sessões 10, 20 e final."
+  },
+  {
+   "nome": "HAM-D 17",
+   "escala_id": "hamd17",
+   "uso": "Escala do ensaio THREE-D."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Semanal."
+  }
+ ],
+ "ferramentas": [
+  {
+   "id": "calendario-emt",
+   "secao": "protocolo"
+  }
+ ],
+ "pontos_chave": [
+  "iTBS: 3 pulsos a 50 Hz a cada 200 ms, 2 s ligado e 8 s desligado, 600 pulsos em 3 min 9 s, a 120% do limiar motor de repouso, em F3.",
+  "Não inferior à EMT de 10 Hz na depressão resistente (resposta de 49%, remissão de 32%).",
+  "cTBS: mesmas salvas sem pausa, 40 s, efeito inibitório; usado à direita.",
+  "Mesmo perfil de segurança da EMT; dor local um pouco maior, sessão muito mais curta.",
+  "Cautela na depressão bipolar."
+ ],
+ "figuras": [
+  {
+   "id": "emt-trens-pulsos",
+   "secao": "tecnica",
+   "legenda": "**Padrões de trens de pulsos.** Comparação entre 10 Hz, 1 Hz, iTBS e cTBS, com o detalhe de uma salva. Esquema ilustrativo, sem escala.",
+   "fonte": "Huang et al. (2005) e Blumberger et al. (2018)"
+  },
+  {
+   "id": "tbs-estrutura",
+   "secao": "tecnica",
+   "legenda": "**Do pulso à sessão.** Salvas de 3 pulsos a 50 Hz, repetidas a 5 Hz em trens de 2 segundos, com 8 segundos de pausa: 600 pulsos em 3 minutos e 9 segundos. No cTBS, as mesmas salvas correm sem pausa por 40 segundos."
+  },
+  {
+   "id": "emt-lateralidade",
+   "secao": "protocolo",
+   "legenda": "**Os três esquemas de lado e frequência.** Alta frequência ou iTBS no pré-frontal dorsolateral esquerdo (F3), excitatória; baixa frequência ou cTBS no direito (F4), inibitória; ou as duas na mesma sessão, começando pela direita. Esquema sem escala."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "huang2005",
+   "ref": "Huang YZ, Edwards MJ, Rounis E, et al. Theta burst stimulation of the human motor cortex. Neuron 2005;45(2):201-206.",
+   "tipo": "artigo",
+   "ano": 2005
+  },
+  {
+   "id": "blumberger2018",
+   "ref": "Blumberger DM, Vila-Rodriguez F, Thorpe KE, et al. Effectiveness of theta burst versus high-frequency repetitive transcranial magnetic stimulation in patients with depression (THREE-D): a randomised non-inferiority trial. Lancet 2018;391(10131):1683-1692.",
+   "tipo": "ensaio",
+   "ano": 2018
+  },
+  {
+   "id": "blumberger2022",
+   "ref": "Blumberger DM, Mulsant BH, Thorpe KE, et al. Effectiveness of standard sequential bilateral repetitive transcranial magnetic stimulation vs bilateral theta burst stimulation in older adults with depression: the FOUR-D randomized noninferiority clinical trial. JAMA Psychiatry 2022;79(11):1065-1073.",
+   "tipo": "ensaio",
+   "ano": 2022
+  },
+  {
+   "id": "li2014",
+   "ref": "Li CT, Chen MH, Juan CH, et al. Efficacy of prefrontal theta-burst stimulation in refractory depression: a randomized sham-controlled study. Brain 2014;137(Pt 7):2088-2098.",
+   "tipo": "ensaio",
+   "ano": 2014
+  },
+  {
+   "id": "chu2021",
+   "ref": "Chu HT, Cheng CM, Liang CS, et al. Efficacy and tolerability of theta-burst stimulation for major depression: a systematic review and meta-analysis. Prog Neuropsychopharmacol Biol Psychiatry 2021;106:110168.",
+   "tipo": "metanalise",
+   "ano": 2021
+  },
+  {
+   "id": "mcgirr2021",
+   "ref": "McGirr A, Vila-Rodriguez F, Cole J, et al. Efficacy of active vs sham intermittent theta burst transcranial magnetic stimulation for patients with bipolar depression: a randomized clinical trial. JAMA Netw Open 2021;4(3):e210963.",
+   "tipo": "ensaio",
+   "ano": 2021
+  },
+  {
+   "id": "canmat2023",
+   "ref": "Lam RW, Kennedy SH, Adams C, et al. CANMAT 2023 update on clinical guidelines for management of major depressive disorder in adults. Can J Psychiatry 2024;69(9):641-687.",
+   "tipo": "diretriz",
+   "ano": 2024
+  },
+  {
+   "id": "lefaucheur2020",
+   "ref": "Lefaucheur JP, Aleman A, Baeken C, et al. Evidence-based guidelines on the therapeutic use of repetitive transcranial magnetic stimulation (rTMS): an update (2014-2018). Clin Neurophysiol 2020;131(2):474-528.",
+   "tipo": "diretriz",
+   "ano": 2020
+  }
+ ]
+}

@@ -1,0 +1,782 @@
+{
+ "id": "privacao-sono",
+ "nome": "Privação terapêutica de sono e cronoterapia tripla",
+ "nome_curto": "Privação de sono",
+ "siglas": [
+  "TSD",
+  "TCT"
+ ],
+ "sinonimos": [
+  "terapia de vigília",
+  "wake therapy",
+  "privação total de sono",
+  "avanço de fase do sono",
+  "cronoterapia tripla",
+  "cronoterapêutica"
+ ],
+ "grupo": "cronoterapia",
+ "situacao": "E",
+ "situacao_nota": "Intervenção reconhecida em diretrizes e na literatura, sem necessidade de registro ou de norma específica. A barreira no Brasil é de organização: exige enfermaria ou hospital-dia com equipe treinada para manter o paciente acordado e para aplicar o esquema de sono e de luz dos dias seguintes.",
+ "evidencia_global": "B",
+ "relacionadas": [
+  "fototerapia",
+  "cetamina",
+  "ect"
+ ],
+ "farmacos_ficha": [
+  "litio"
+ ],
+ "resumo": {
+  "uma_frase": "Uma noite inteira sem dormir melhora a depressão em horas em cerca de metade dos pacientes; para que o efeito não se perca no sono seguinte, combina-se com avanço de fase do sono, luz matinal e, em bipolares, lítio.",
+  "paragrafo": "A privação de sono é o antidepressivo mais rápido que se conhece além da cetamina: a melhora aparece na madrugada ou na manhã seguinte à noite em claro. Isolada, tem pouca utilidade, porque até 80% dos respondedores recaem depois de dormir. A cronoterapia tripla resolve parte do problema ao somar três componentes: uma noite de vigília, três noites em que o horário de sono é adiantado e depois reposto aos poucos, e luz brilhante pela manhã. Em depressão bipolar, com lítio, séries grandes mostram resposta de 60% a 70% em uma semana, mantida em cerca de metade após um mês. É barata, não tem interações relevantes e é subutilizada.",
+  "para_quem": "Depressão bipolar em uso de estabilizador; depressão unipolar, sobretudo com variação diurna (pior pela manhã, melhor à noite); pacientes internados com necessidade de resposta rápida, inclusive com ideação suicida.",
+  "como_e_feito": "Em enfermaria ou hospital-dia: o paciente permanece acordado da manhã do dia 1 até a noite do dia 2 (cerca de 36 horas), dorme das 18 h à 1 h, depois das 20 h às 3 h, depois das 22 h às 5 h, e passa ao horário habitual. Recebe luz de 10.000 lux por 30 minutos toda manhã."
+ },
+ "comparador": {
+  "sessoes": "1 noite de vigília (ou 3 em uma semana) e 3 a 4 dias de ajuste do sono",
+  "duracao": "4 a 7 dias de protocolo; luz matinal por semanas",
+  "anestesia": "Não",
+  "inicio_efeito": "Horas: na madrugada ou na manhã após a vigília",
+  "resposta": "45% a 50% à vigília isolada; 60% a 70% em 1 semana com protocolo combinado em bipolares",
+  "remissao": "Cerca de 45% em 9 semanas com protocolo combinado e antidepressivo",
+  "durabilidade": "Isolada: recaída após o sono em até 80%. Combinada: resposta mantida em cerca de metade em 1 mês",
+  "custo": "Muito baixo; depende de tempo de equipe",
+  "acesso": "Possível em qualquer enfermaria organizada; pouco oferecida"
+ },
+ "visao_geral": {
+  "texto": "O sono e a depressão têm uma relação paradoxal. O deprimido dorme mal e se queixa disso, mas uma noite inteira sem dormir melhora o humor de muitos deles, e o sono seguinte traz a depressão de volta. Esse fenômeno é conhecido há mais de cinquenta anos e inspirou boa parte da pesquisa sobre antidepressivos rápidos.\n\nA dificuldade sempre foi transformar a observação em tratamento. Três recursos mudaram isso. O avanço de fase do sono mantém o paciente dormindo nas horas em que o sono não é depressogênico. A luz matinal estabiliza o novo horário. O lítio, e em menor grau os antidepressivos, sustenta a resposta. O conjunto é a cronoterapia tripla.\n\nA técnica exige pouco equipamento e bastante organização. Alguém precisa acompanhar o paciente durante a noite, impedir cochilos, que anulam o efeito, e garantir os horários dos dias seguintes. É mais fácil em enfermaria; em casa, depende de um familiar e de um paciente motivado.",
+  "historia": "A observação clínica foi publicada por Walter Schulte na Alemanha no fim dos anos 1960, e o primeiro estudo sistemático, por Pflug e Tölle em 1971. A combinação com avanço de fase foi descrita por Wehr e colegas em 1979. O grupo de Francesco Benedetti, em Milão, e o de Joseph Wu, na Califórnia, desenvolveram os protocolos combinados a partir dos anos 1990."
+ },
+ "mecanismo": {
+  "texto": "O modelo mais usado é o de dois processos. O processo S é a pressão de sono, que cresce durante a vigília e se dissipa no sono. O processo C é o ritmo circadiano de alerta. Na depressão, a pressão de sono seria insuficiente e o ritmo circadiano estaria desalinhado em relação ao sono. Uma noite em claro eleva o processo S acima do habitual; o primeiro sono o dissipa, e a depressão retorna.\n\nNo plano neurobiológico, a vigília prolongada aumenta a adenosina e a densidade de receptores A1, eleva a excitabilidade e a plasticidade cortical (o que se mede por EMT e por atividade de ondas lentas no sono seguinte) e aumenta a transmissão de serotonina, noradrenalina e dopamina. Há sobreposição com a cetamina: ambas elevam glutamato e sinalização de plasticidade de forma rápida, e ambas reduzem a hiperatividade do cíngulo anterior ventral em quem responde. A privação também reinicia a expressão de genes do relógio.\n\nO avanço de fase age no processo C: dormir mais cedo realinha o sono com o ritmo de temperatura e de cortisol. A luz matinal mantém esse avanço.",
+  "pontos": [
+   "Vigília prolongada eleva a pressão homeostática de sono e a plasticidade sináptica",
+   "Aumento de adenosina e de monoaminas; efeito sobre genes do relógio",
+   "Recaída com o sono de recuperação, inclusive com cochilos breves",
+   "Avanço de fase e luz matinal corrigem o desalinhamento circadiano",
+   "Lítio sustenta a resposta, possivelmente por ação sobre GSK-3 e o relógio"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão bipolar",
+   "populacao": "Depressão bipolar tipo I ou II, em uso de lítio ou outro estabilizador",
+   "papel": "2",
+   "evidencia": "B",
+   "status": "diretriz",
+   "texto": "Em série de 143 pacientes com depressão bipolar, a maioria resistente, três ciclos de vigília em uma semana com luz e lítio produziram resposta em 70%, mantida em 55% após 1 mês, com redução rápida da ideação suicida. Ensaio randomizado (n = 49) mostrou que a cronoterapia tripla somada a fármacos foi superior aos fármacos isolados por 7 semanas. Recomendada pela força-tarefa da ISBD para a depressão bipolar aguda.",
+   "fontes": [
+    "benedetti2014",
+    "wu2009",
+    "gottlieb2019"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Depressão maior unipolar, moderada a grave",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "diretriz",
+   "texto": "Metanálise de 66 estudos estimou resposta de 45% em ensaios randomizados e 50% em séries, sem diferença entre unipolares e bipolares. Em ensaio com 75 pacientes, vigília, luz e estabilização do sono somadas a duloxetina produziram remissão de 45,6% em 9 semanas, contra 23,1% com exercício, com vantagem desde a primeira semana. Metanálise restrita a ensaios com comparador equivalente não encontrou vantagem da privação isolada após 1 semana.",
+   "fontes": [
+    "boland2017",
+    "martiny2012",
+    "ioannou2021"
+   ]
+  },
+  {
+   "condicao": "Suicídio",
+   "populacao": "Internados com depressão e ideação suicida",
+   "papel": "A",
+   "evidencia": "C",
+   "status": "diretriz",
+   "texto": "Estudos abertos mostram queda da ideação em 2 a 4 dias com cronoterapia tripla, sem eventos graves. Dados preliminares, úteis quando ECT e cetamina não estão disponíveis.",
+   "fontes": [
+    "sahlem2014",
+    "benedetti2014"
+   ]
+  },
+  {
+   "condicao": "Depressão pós-parto",
+   "populacao": "Depressão na gestação e no pós-parto",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "diretriz",
+   "texto": "Estudos pequenos com privação parcial sugerem benefício; pouco usada pela privação de sono já imposta pelo cuidado do bebê.",
+   "fontes": [
+    "wirzjustice2013"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Não se aplica.",
+  "cfm": "Sem norma específica. É conduta médica de rotina, a ser registrada em prontuário com a indicação, o consentimento e o plano dos dias seguintes.",
+  "servico_equipe": "Enfermaria ou hospital-dia com profissional acordado durante a noite, atividades planejadas, caixa de luz e possibilidade de controlar os horários de sono. Em casa, apenas com paciente estável, sem risco de suicídio, com acompanhante e contato com a equipe.",
+  "sus": "Viável em enfermarias de psiquiatria e em CAPS III com acolhimento noturno; não há procedimento específico na tabela.",
+  "privado": "Sem custo de material; depende de rotina do serviço.",
+  "consentimento": "Verbal e registrado, com explicação do desconforto da noite em claro, do risco de virada e da necessidade de seguir os horários.",
+  "ref_compartilhado": []
+ },
+ "evidencia_texto": "Poucos tratamentos têm um efeito tão replicado e tão pouco aproveitado. A resposta rápida à vigília foi descrita em dezenas de estudos, com mais de 1.700 pacientes. As limitações são conhecidas: não há como cegar o paciente; a maioria dos estudos é aberta; a resposta foi medida no dia seguinte, antes do sono de recuperação; e os ensaios randomizados com controle adequado são poucos e pequenos. A evidência dos protocolos combinados é melhor em desenho e ainda limitada em tamanho. As revisões concluem que a privação isolada não tem efeito duradouro e que a combinação com luz, avanço de fase e fármaco produz resposta rápida, sustentada em parte dos pacientes.",
+ "evidencia": [
+  {
+   "desfecho": "Resposta no dia seguinte à vigília",
+   "comparador": "Metanálise de 66 estudos",
+   "resultado": "45% em ensaios randomizados; 50% em séries",
+   "nnt": "·",
+   "durabilidade": "Não avaliada",
+   "fontes": [
+    "boland2017"
+   ]
+  },
+  {
+   "desfecho": "Resposta em 1 semana e em 1 mês, depressão bipolar",
+   "comparador": "Série (n = 143): 3 vigílias, luz e lítio",
+   "resultado": "70% e 55%; virada maníaca em 1,4%",
+   "nnt": "·",
+   "durabilidade": "1 mês",
+   "fontes": [
+    "benedetti2014"
+   ]
+  },
+  {
+   "desfecho": "HAM-D ao longo de 7 semanas, depressão bipolar",
+   "comparador": "Cronoterapia tripla com fármacos contra fármacos (n = 49)",
+   "resultado": "Queda maior desde o dia 2, mantida por 7 semanas",
+   "nnt": "·",
+   "durabilidade": "7 semanas",
+   "fontes": [
+    "wu2009"
+   ]
+  },
+  {
+   "desfecho": "Remissão em 9 e 29 semanas, depressão maior",
+   "comparador": "Vigília, luz e estabilização do sono contra exercício, ambos com duloxetina (n = 75)",
+   "resultado": "45,6% contra 23,1% em 9 semanas; 61,9% contra 37,9% em 29 semanas",
+   "nnt": "Cerca de 4",
+   "durabilidade": "29 semanas",
+   "fontes": [
+    "martiny2012"
+   ]
+  },
+  {
+   "desfecho": "Sintomas em 5 a 7 dias",
+   "comparador": "Metanálise de cronoterapia combinada contra controles",
+   "resultado": "Diferença padronizada de 0,62 a favor da cronoterapia",
+   "nnt": "·",
+   "durabilidade": "Efeito menor e incerto após 1 semana",
+   "fontes": [
+    "humpston2020"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "As restrições decorrem do efeito ativador da vigília e de seu efeito sobre o limiar convulsivo.",
+  "absolutas": [
+   {
+    "item": "Epilepsia",
+    "conduta": "Não realizar: a privação de sono é desencadeante clássico de crises."
+   },
+   {
+    "item": "Mania, hipomania ou estado misto atual",
+    "conduta": "Não realizar."
+   },
+   {
+    "item": "Depressão psicótica",
+    "conduta": "Não realizar: pode agravar os sintomas psicóticos. ECT é o tratamento."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Transtorno bipolar sem estabilizador",
+    "conduta": "Iniciar o estabilizador antes, de preferência lítio."
+   },
+   {
+    "item": "Ciclagem rápida",
+    "conduta": "Risco maior de virada; avaliar caso a caso."
+   },
+   {
+    "item": "Transtorno de pânico e ansiedade intensa",
+    "conduta": "A vigília pode desencadear crises."
+   },
+   {
+    "item": "Doença cardiovascular instável, gestação de risco, doença clínica grave",
+    "conduta": "Evitar o estresse fisiológico; preferir fototerapia isolada."
+   },
+   {
+    "item": "Idosos frágeis",
+    "conduta": "Risco de queda e de confusão na madrugada; privação parcial como alternativa."
+   },
+   {
+    "item": "Atividades de risco no dia seguinte (dirigir, operar máquinas)",
+    "conduta": "Proibir durante o protocolo."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "texto": "Avaliação clínica breve e preparação prática da noite.",
+  "anamnese": [
+   "Crises convulsivas",
+   "Episódios de mania ou hipomania e sua relação com perda de sono",
+   "Sintomas psicóticos",
+   "Variação diurna do humor: melhora ao fim do dia prediz resposta",
+   "Horários habituais de sono",
+   "Uso de sedativos à noite"
+  ],
+  "exames": [
+   "Nenhum específico",
+   "Litemia se em uso de lítio"
+  ],
+  "avaliacao": [
+   "Explicar o protocolo dia a dia, com os horários por escrito",
+   "Planejar a noite: atividades, lanches leves, acompanhante",
+   "Definir quem observa sinais de virada"
+  ],
+  "escalas_basais": [
+   "HAM-D (a versão de 6 itens evita os itens de sono) ou MADRS",
+   "YMRS",
+   "C-SSRS"
+  ],
+  "ajuste_farmacos": "Manter antidepressivos e estabilizadores. Suspender ou adiar hipnóticos e antipsicóticos sedativos na noite de vigília; se indispensáveis, dar na hora do sono de recuperação. Em bipolares, lítio em nível terapêutico.",
+  "ref_compartilhado": []
+ },
+ "tecnica": {
+  "equipamento": "Sala comum iluminada, atividades (jogos, filmes, caminhadas pelo corredor, conversa), lanches, caixa de luz de 10.000 lux e folha de horários.",
+  "passos": [
+   {
+    "titulo": "Noite de vigília",
+    "texto": "O paciente acorda no horário habitual no dia 1 e permanece acordado durante todo o dia, a noite e o dia 2, até as 18 h. A madrugada entre 2 h e 5 h é a parte mais difícil: manter luz acesa, movimento e companhia. Nenhum cochilo, nem de minutos. Café em quantidade moderada é permitido. Muitos respondedores descrevem, entre 3 h e 6 h, uma mudança nítida: o peso diminui, o interesse volta, a fala fica mais fluente.",
+    "figura": "sono-dois-processos"
+   },
+   {
+    "titulo": "Avanço de fase",
+    "texto": "Na noite do dia 2, sono das 18 h à 1 h. No dia 3, das 20 h às 3 h. No dia 4, das 22 h às 5 h. A partir do dia 5, das 23 h às 6 h ou no horário habitual. Sem sono fora desses períodos.",
+    "figura": "crono-tripla"
+   },
+   {
+    "titulo": "Luz matinal",
+    "texto": "Caixa de luz de 10.000 lux por 30 minutos logo ao acordar em cada um dos dias do avanço de fase, e depois diariamente no horário habitual de despertar, por semanas. Alguns protocolos acrescentam 30 minutos de luz às 3 h durante a noite de vigília."
+   },
+   {
+    "titulo": "Variante com três vigílias",
+    "texto": "No protocolo de Milão para depressão bipolar, são três noites de vigília em uma semana (dias 1, 3 e 5), alternadas com noites de sono livre, com luz às 3 h nas noites em claro e pela manhã nos demais dias, sempre com lítio."
+   },
+   {
+    "titulo": "Privação parcial",
+    "texto": "Para quem não tolera a noite inteira: dormir das 21 h ou 22 h até 1 h ou 2 h e permanecer acordado daí em diante. O efeito é semelhante ou pouco menor; a privação da primeira metade da noite é menos eficaz."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Vigília",
+    "valor": "Cerca de 36 horas, sem cochilos",
+    "nota": "Total; ou parcial da segunda metade da noite"
+   },
+   {
+    "nome": "Avanço de fase",
+    "valor": "18 h à 1 h; 20 h às 3 h; 22 h às 5 h; horário habitual",
+    "nota": "Recuo de 2 horas por noite"
+   },
+   {
+    "nome": "Luz",
+    "valor": "10.000 lux por 30 minutos ao acordar",
+    "nota": "Manter por semanas"
+   },
+   {
+    "nome": "Fármaco de sustentação",
+    "valor": "Lítio em bipolares; antidepressivo em unipolares",
+    "nota": "Iniciado antes ou junto"
+   }
+  ],
+  "individualizacao": "Predizem resposta: variação diurna com melhora à noite, depressão bipolar, sintomas melancólicos, boa resposta em vigília anterior. Quem não melhora na primeira noite pode responder na segunda ou terceira do protocolo de três vigílias."
+ },
+ "protocolo": {
+  "texto": "O protocolo de uma vigília com avanço de fase ocupa 4 a 5 dias; a luz continua depois.",
+  "fases": [
+   {
+    "nome": "Dia 1 e noite 1",
+    "sessoes": "Vigília total",
+    "frequencia": "Uma vez",
+    "objetivo": "Resposta rápida."
+   },
+   {
+    "nome": "Dias 2 a 4",
+    "sessoes": "Sono adiantado, recuando 2 horas por noite",
+    "frequencia": "Diária",
+    "objetivo": "Impedir a recaída do sono de recuperação."
+   },
+   {
+    "nome": "Dia 5 em diante",
+    "sessoes": "Sono em horário regular e luz matinal",
+    "frequencia": "Diária, por semanas",
+    "objetivo": "Manter a resposta."
+   }
+  ],
+  "criterios_resposta": "Redução de 50% na HAM-D ou na MADRS (excluídos os itens de sono) na manhã após a vigília e no dia 5 ou 7. Reavaliar em 2 e 4 semanas.",
+  "quando_trocar": "Sem qualquer melhora após a vigília, ou recaída completa ao fim da primeira semana apesar do protocolo: seguir com as demais opções (potencialização, EMT, cetamina, ECT)."
+ },
+ "anestesia_monitorizacao": {
+  "texto": "Não se aplica. A observação é clínica, concentrada na noite de vigília e nos três dias seguintes.",
+  "farmacos": [],
+  "monitorar": [
+   "Manutenção da vigília, sem cochilos",
+   "Humor e ideação suicida na manhã seguinte",
+   "Sinais de virada: fala acelerada, euforia, irritabilidade, recusa a dormir no horário previsto",
+   "Cumprimento dos horários de sono e de luz"
+  ],
+  "criterios_alta": []
+ },
+ "efeitos_adversos_texto": "Os efeitos são os da falta de sono, limitados a um ou dois dias, e o risco de virada do humor.",
+ "efeitos_adversos": [
+  {
+   "nome": "Sonolência, cansaço e lentidão",
+   "frequencia": "Maioria, sobretudo em não respondedores",
+   "descricao": "Olhos pesados, bocejos, dificuldade de concentração e irritabilidade na madrugada e na tarde seguinte. Respondedores com frequência relatam o contrário: mais energia.",
+   "mecanismo": "Pressão homeostática de sono.",
+   "manejo": "Atividade, luz, companhia; sem dirigir."
+  },
+  {
+   "nome": "Cefaleia e mal-estar gastrointestinal",
+   "frequencia": "Comuns e leves",
+   "descricao": "Dor de cabeça em pressão e enjoo leve na manhã seguinte.",
+   "mecanismo": "Privação de sono.",
+   "manejo": "Analgésico comum, alimentação leve."
+  },
+  {
+   "nome": "Virada para hipomania ou mania",
+   "frequencia": "Bipolares: 4% a 6% (mania em cerca de 1% a 2%); rara em unipolares",
+   "gravidade": "moderada",
+   "descricao": "Na manhã após a vigília ou nos dias seguintes, o paciente passa de melhorado a acelerado: fala muito, ri, faz planos, fica irritável e não quer dormir no horário combinado.",
+   "mecanismo": "Efeito antidepressivo rápido e ativação dopaminérgica em pessoa vulnerável.",
+   "prevencao": "Estabilizador em uso; não aplicar em estado misto.",
+   "manejo": "Interromper o protocolo, permitir e induzir o sono, ajustar o estabilizador. Costuma ceder em poucos dias."
+  },
+  {
+   "nome": "Recaída após o sono",
+   "frequencia": "Até 80% com vigília isolada",
+   "descricao": "O paciente dorme, às vezes apenas um cochilo, e acorda com a depressão de volta, o que pode ser vivido com frustração intensa.",
+   "mecanismo": "Dissipação da pressão de sono.",
+   "prevencao": "Avanço de fase, luz, fármaco; avisar antes para que a recaída parcial não seja lida como fracasso.",
+   "manejo": "Completar o protocolo; repetir a vigília se previsto."
+  },
+  {
+   "nome": "Piora de ansiedade ou sintomas psicóticos",
+   "frequencia": "Incomum",
+   "gravidade": "moderada",
+   "descricao": "Crises de pânico na madrugada; em pacientes com psicose, aumento de desconfiança e de alterações perceptivas.",
+   "mecanismo": "Hiperativação.",
+   "prevencao": "Seleção adequada.",
+   "manejo": "Interromper e permitir o sono."
+  },
+  {
+   "nome": "Crise convulsiva",
+   "frequencia": "Rara fora da epilepsia",
+   "gravidade": "grave",
+   "descricao": "Crise tônico-clônica na madrugada ou na manhã seguinte.",
+   "mecanismo": "Redução do limiar convulsivo pela privação de sono.",
+   "prevencao": "Excluir epilepsia; cautela com bupropiona, clozapina e tricíclicos em dose alta.",
+   "manejo": "Conduta habitual; encerrar o protocolo."
+  }
+ ],
+ "interacoes_texto": "A cronoterapia não tem interações farmacocinéticas. Os fármacos importam por sustentar a resposta, por sedar ou por reduzir o limiar convulsivo.",
+ "interacoes": [
+  {
+   "alvo": [
+    "litio"
+   ],
+   "rotulo": "Lítio",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Aumenta e sustenta a resposta à privação de sono em bipolares e reduz o risco de virada.",
+   "conduta": "Manter em nível terapêutico; considerar iniciar antes do protocolo."
+  },
+  {
+   "alvo": [
+    "classe:antidepressivos"
+   ],
+   "rotulo": "Antidepressivos",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Ajudam a sustentar a resposta em unipolares. Em bipolares, a soma com a vigília aumenta o risco de virada.",
+   "conduta": "Manter em unipolares; em bipolares, apenas com estabilizador."
+  },
+  {
+   "alvo": [
+    "sub:Benzodiazepínico",
+    "sub:Droga Z",
+    "quetiapina",
+    "mirtazapina",
+    "trazodona"
+   ],
+   "rotulo": "Sedativos e hipnóticos",
+   "acao": "ajustar",
+   "gravidade": "moderada",
+   "texto": "Impedem a vigília; cochilos induzidos anulam o efeito.",
+   "conduta": "Omitir na noite de vigília e deslocar a tomada para o início do sono adiantado nos dias seguintes."
+  },
+  {
+   "alvo": [
+    "bupropiona",
+    "clozapina",
+    "sub:Tricíclico"
+   ],
+   "rotulo": "Fármacos que reduzem o limiar convulsivo",
+   "acao": "monitorar",
+   "gravidade": "moderada",
+   "texto": "Soma de risco com a privação de sono.",
+   "conduta": "Evitar o protocolo com doses altas ou outros fatores de risco para crise."
+  },
+  {
+   "alvo": [
+    "sub:Estimulante",
+    "modafinila"
+   ],
+   "rotulo": "Estimulantes e modafinila",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "Estudos pequenos usaram modafinila para sustentar a vigília, sem ganho claro de eficácia; aumentam o risco de ativação.",
+   "conduta": "Não usar de rotina."
+  }
+ ],
+ "manutencao": {
+  "texto": "A manutenção se apoia em três medidas: fármaco de sustentação, luz matinal diária e higiene do ritmo (horários regulares de sono, de refeições e de atividade). A vigília pode ser repetida em recaídas. Alguns serviços usam uma noite de vigília parcial por semana em respondedores, com pouca evidência.",
+  "esquemas": [
+   "Luz matinal diária por semanas a meses",
+   "Horário regular de sono, sem cochilos",
+   "Nova vigília em caso de recaída"
+  ],
+  "farmacoterapia": "Lítio em bipolares. Antidepressivo em unipolares, mantido conforme as regras habituais."
+ },
+ "populacoes": [
+  {
+   "grupo": "Transtorno bipolar",
+   "nivel": "preferencial",
+   "texto": "É a população com melhor evidência dos protocolos combinados, desde que com estabilizador."
+  },
+  {
+   "grupo": "Idosos",
+   "nivel": "cautela",
+   "texto": "Respondem, mas com mais risco de queda e de confusão na madrugada; preferir privação parcial e supervisão."
+  },
+  {
+   "grupo": "Adolescentes",
+   "nivel": "cautela",
+   "texto": "Estudos pequenos de cronoterapia combinada com resultados favoráveis; atenção à ciclagem."
+  },
+  {
+   "grupo": "Gestantes",
+   "nivel": "cautela",
+   "texto": "Preferir fototerapia isolada; privação parcial em casos selecionados."
+  },
+  {
+   "grupo": "Epilepsia",
+   "nivel": "contraindicado",
+   "texto": "Risco de crise."
+  },
+  {
+   "grupo": "Depressão psicótica",
+   "nivel": "evitar",
+   "texto": "Possível piora de sintomas psicóticos."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar o paradoxo: a insônia da depressão faz mal, mas uma noite inteira acordado, planejada e acompanhada, pode aliviar a depressão em horas.",
+   "Avisar que a melhora pode diminuir depois de dormir, e que os horários dos dias seguintes existem para evitar isso.",
+   "Deixar claro que não se pode cochilar, nem por minutos.",
+   "Entregar os horários por escrito e combinar quem acompanha.",
+   "Orientar familiares sobre sinais de aceleração."
+  ],
+  "mitos": [
+   {
+    "mito": "Se ficar sem dormir melhora, dormir pouco sempre vai me fazer bem",
+    "fato": "A privação crônica de sono piora o humor e, em bipolares, desencadeia mania. O tratamento é uma noite planejada, seguida de sono regular."
+   },
+   {
+    "mito": "A melhora de uma noite é ilusória",
+    "fato": "É real e mensurável. O desafio é mantê-la, e para isso existem o avanço de fase, a luz e o remédio."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Posso fazer sozinho em casa?",
+    "r": "Não é recomendado sem orientação. É preciso avaliar antes o risco de virada e de crise convulsiva, ter alguém acompanhando e seguir os horários dos dias seguintes."
+   },
+   {
+    "p": "E se eu cochilar?",
+    "r": "O efeito pode se perder. Por isso a noite é planejada com atividades e companhia. Se acontecer, avise a equipe; o protocolo pode ser retomado."
+   },
+   {
+    "p": "Posso tomar café?",
+    "r": "Sim, em quantidade moderada e até o início da tarde do segundo dia, para não atrapalhar o sono das 18 h."
+   }
+  ]
+ },
+ "materiais": [
+  {
+   "id": "crono-plano-paciente",
+   "titulo": "Cronoterapia tripla: plano dia a dia",
+   "subtitulo": "Horários de vigília, sono e luz",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na véspera do início, ao paciente e ao acompanhante.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data de início",
+    "Acompanhante"
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Este tratamento usa uma noite sem dormir, seguida de alguns dias com horário de sono adiantado e luz forte pela manhã. A melhora pode aparecer já na madrugada. Os horários dos dias seguintes servem para manter essa melhora."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Seus horários",
+     "colunas": [
+      "Dia",
+      "O que fazer",
+      "Sono permitido",
+      "Luz (30 min)"
+     ],
+     "pesos": [
+      0.6,
+      2.2,
+      1.2,
+      1.2
+     ],
+     "linhas": [
+      [
+       "1",
+       "Acorde no horário de sempre. Fique acordado o dia e a noite inteira.",
+       "Nenhum",
+       "Ao acordar"
+      ],
+      [
+       "2",
+       "Continue acordado até as 18 h. Sem cochilos.",
+       "18 h à 1 h",
+       "Pela manhã, por volta das 6 h"
+      ],
+      [
+       "3",
+       "Levante à 1 h. Dia normal, sem cochilos.",
+       "20 h às 3 h",
+       "À 1 h, ao levantar"
+      ],
+      [
+       "4",
+       "Levante às 3 h.",
+       "22 h às 5 h",
+       "Às 3 h, ao levantar"
+      ],
+      [
+       "5",
+       "Levante às 5 h.",
+       "23 h às 6 h",
+       "Às 5 h, ao levantar"
+      ],
+      [
+       "6 em diante",
+       "Mantenha horário fixo de dormir e acordar.",
+       "23 h às 6 h ou o combinado",
+       "Todos os dias, ao acordar"
+      ]
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Na noite em claro",
+     "itens": [
+      "Fique em ambiente iluminado e com companhia.",
+      "Movimente-se: caminhe, converse, jogue, assista a algo leve.",
+      "Não deite e não feche os olhos para descansar.",
+      "Faça lanches leves; café com moderação.",
+      "Não dirija nem use máquinas neste dia e no seguinte."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "estilo": "destaque",
+     "titulo": "Avise a equipe se",
+     "texto": "Você se sentir muito acelerado, eufórico ou irritado, não tiver vontade de dormir no horário marcado, tiver pensamentos de se machucar ou sentir qualquer mal-estar físico importante."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Se a tristeza voltar em parte depois de dormir, isso é esperado em algumas pessoas. Continue seguindo os horários e a luz."
+    }
+   ]
+  },
+  {
+   "id": "crono-registro-equipe",
+   "titulo": "Cronoterapia tripla: registro da equipe",
+   "subtitulo": "Checklist de indicação e folha de acompanhamento",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Para a enfermaria, no início do protocolo.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Diagnóstico",
+    "Estabilizador e nível"
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "Antes de iniciar",
+     "estilo": "caixa",
+     "itens": [
+      "Sem epilepsia nem crise convulsiva recente",
+      "Sem mania, hipomania ou estado misto",
+      "Sem sintomas psicóticos",
+      "Bipolar: estabilizador em uso",
+      "Sedativos noturnos omitidos ou reprogramados",
+      "Horários entregues por escrito ao paciente",
+      "Acompanhante e atividades da noite definidos",
+      "Caixa de luz disponível",
+      "Escalas basais aplicadas"
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Acompanhamento",
+     "colunas": [
+      "Dia",
+      "Sono (início e fim)",
+      "Cochilos",
+      "Luz (hora)",
+      "HAM-D ou MADRS",
+      "YMRS",
+      "Ideação suicida",
+      "Observações"
+     ],
+     "pesos": [
+      0.5,
+      1.2,
+      0.8,
+      0.8,
+      1,
+      0.7,
+      1,
+      1.8
+     ],
+     "linhas_vazias": 8,
+     "altura": "normal"
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Plano de manutenção (luz, horários, fármaco, retorno)",
+     "linhas": 4
+    }
+   ]
+  }
+ ],
+ "escalas": [
+  {
+   "nome": "HAM-D 17",
+   "escala_id": "hamd17",
+   "uso": "Antes, na manhã após a vigília e nos dias 5 a 7; desconsiderar os itens de sono."
+  },
+  {
+   "nome": "MADRS",
+   "escala_id": "madrs",
+   "uso": "Alternativa."
+  },
+  {
+   "nome": "YMRS",
+   "escala_id": "ymrs",
+   "uso": "Diária durante o protocolo em bipolares."
+  },
+  {
+   "nome": "C-SSRS",
+   "escala_id": "cssrs",
+   "uso": "Ideação suicida antes e depois."
+  }
+ ],
+ "pontos_chave": [
+  "Uma noite de vigília melhora a depressão em horas em cerca de metade dos pacientes; isolada, o efeito se perde com o sono.",
+  "Cronoterapia tripla: vigília, avanço de fase do sono por 3 noites e luz matinal, com lítio em bipolares.",
+  "Resposta de 60% a 70% em 1 semana na depressão bipolar, mantida em cerca de metade em 1 mês.",
+  "Nenhum cochilo durante a vigília; horários por escrito para os dias seguintes.",
+  "Contraindicada em epilepsia, mania, estado misto e depressão psicótica.",
+  "Virada para hipomania ou mania em 4% a 6% dos bipolares; vigiar na manhã seguinte.",
+  "Custo mínimo; exige organização da enfermaria."
+ ],
+ "figuras": [
+  {
+   "id": "sono-dois-processos",
+   "secao": "mecanismo",
+   "legenda": "**Modelo de dois processos e privação de sono.** A noite em claro eleva a pressão de sono (processo S) acima do habitual e o humor melhora; o sono de recuperação a dissipa. Curvas esquemáticas, sem escala.",
+   "fonte": "modelo de Borbély (1982)"
+  },
+  {
+   "id": "crono-tripla",
+   "secao": "tecnica",
+   "legenda": "**Cronoterapia tripla: vigília, avanço de fase e luz.** Depois da noite em claro, o sono começa às 18 h e recua 2 horas por noite até o horário habitual, com luz ao acordar. Esquema ilustrativo, sem escala.",
+   "fonte": "protocolo de Wu et al. (2009)"
+  }
+ ],
+ "referencias": [
+  {
+   "id": "gottlieb2019",
+   "ref": "Gottlieb JF, Benedetti F, Geoffroy PA, et al. The chronotherapeutic treatment of bipolar disorders: a systematic review and practice recommendations from the ISBD Task Force on Chronotherapy and Chronobiology. Bipolar Disord 2019;21(8):741-773.",
+   "tipo": "diretriz",
+   "ano": 2019
+  },
+  {
+   "id": "boland2017",
+   "ref": "Boland EM, Rao H, Dinges DF, et al. Meta-analysis of the antidepressant effects of acute sleep deprivation. J Clin Psychiatry 2017;78(8):e1020-e1034.",
+   "tipo": "metanalise",
+   "ano": 2017
+  },
+  {
+   "id": "benedetti2014",
+   "ref": "Benedetti F, Riccaboni R, Locatelli C, Poletti S, Dallaspezia S, Colombo C. Rapid treatment response of suicidal symptoms to lithium, sleep deprivation, and light therapy (chronotherapeutics) in drug-resistant bipolar depression. J Clin Psychiatry 2014;75(2):133-140.",
+   "tipo": "artigo",
+   "ano": 2014
+  },
+  {
+   "id": "wu2009",
+   "ref": "Wu JC, Kelsoe JR, Schachat C, et al. Rapid and sustained antidepressant response with sleep deprivation and chronotherapy in bipolar disorder. Biol Psychiatry 2009;66(3):298-301.",
+   "tipo": "ensaio",
+   "ano": 2009
+  },
+  {
+   "id": "martiny2012",
+   "ref": "Martiny K, Refsgaard E, Lund V, et al. A 9-week randomized trial comparing a chronotherapeutic intervention (wake and light therapy) to exercise in major depressive disorder patients treated with duloxetine. J Clin Psychiatry 2012;73(9):1234-1242.",
+   "tipo": "ensaio",
+   "ano": 2012
+  },
+  {
+   "id": "ioannou2021",
+   "ref": "Ioannou M, Wartenberg C, Greenbrook JTV, et al. Sleep deprivation as treatment for depression: systematic review and meta-analysis. Acta Psychiatr Scand 2021;143(1):22-35.",
+   "tipo": "metanalise",
+   "ano": 2021
+  },
+  {
+   "id": "humpston2020",
+   "ref": "Humpston C, Benedetti F, Serfaty M, et al. Chronotherapy for the rapid treatment of depression: a meta-analysis. J Affect Disord 2020;261:91-102.",
+   "tipo": "metanalise",
+   "ano": 2020
+  },
+  {
+   "id": "sahlem2014",
+   "ref": "Sahlem GL, Kalivas B, Fox JB, et al. Adjunctive triple chronotherapy (combined total sleep deprivation, sleep phase advance, and bright light therapy) rapidly improves mood and suicidality in suicidal depressed inpatients: an open label pilot study. J Psychiatr Res 2014;59:101-107.",
+   "tipo": "ensaio",
+   "ano": 2014
+  },
+  {
+   "id": "wirzjustice2013",
+   "ref": "Wirz-Justice A, Benedetti F, Terman M. Chronotherapeutics for affective disorders: a clinician's manual for light and wake therapy. 2ª ed. Basel: Karger; 2013.",
+   "tipo": "manual",
+   "ano": 2013
+  },
+  {
+   "id": "borbely1982",
+   "ref": "Borbély AA. A two process model of sleep regulation. Hum Neurobiol 1982;1(3):195-204.",
+   "tipo": "artigo",
+   "ano": 1982
+  }
+ ]
+}

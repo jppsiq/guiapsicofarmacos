@@ -1,0 +1,93 @@
+/* =====================================================================
+   MOVIMENTO 2: transição entre páginas, seções que deslizam, abas, avisos,
+   menus e pequenos retornos de ação. Só transform e opacidade, curvas suaves.
+   ===================================================================== */
+.progresso{position:fixed;left:0;right:0;top:0;height:3px;z-index:70;pointer-events:none;transform-origin:0 50%;transform:scaleX(0);
+  background:linear-gradient(90deg,var(--brilho),var(--accent));opacity:.9}
+:root[data-area="inicio"] .progresso,body.print-card .progresso{display:none}
+@media print{.progresso{display:none}}
+@media (prefers-reduced-motion:no-preference){
+  /* troca de página: troca cruzada só de opacidade (o topo, igual nas duas vistas, fica parado;
+     o movimento vem da entrada em cascata do conteúdo novo) */
+  ::view-transition-old(root){animation:vt-sai .2s cubic-bezier(.4,0,1,1) both}
+  ::view-transition-new(root){animation:vt-entra .34s var(--ease) both}
+  @keyframes vt-sai{to{opacity:0}}
+  @keyframes vt-entra{from{opacity:0}}
+  html.vt main.entra{animation:none}
+
+  /* barra de leitura no topo */
+  @supports (animation-timeline:scroll()){
+    .progresso{animation:progresso linear both;animation-timeline:scroll(root)}
+    @keyframes progresso{to{transform:scaleX(1)}}
+  }
+
+  /* seções que abrem e fecham deslizando (navegadores que já animam altura automática) */
+  @supports selector(::details-content){
+    :root{interpolate-size:allow-keywords}
+    details::details-content{block-size:0;overflow-y:clip;transition:block-size .34s var(--ease-padrao),content-visibility .34s allow-discrete}
+    details[open]::details-content{block-size:auto}
+  }
+  details>summary svg,details>summary .chev,.fsec>summary::after{transition:transform .35s var(--ease)}
+
+  /* abas: o traço da aba escolhida cresce do centro; o painel novo sobe de leve */
+  .tabs button,.cg-tabs [data-cg],.tf-tabs [role=tab],.ps-sub a{position:relative}
+  .tabs button[aria-selected="true"]::before,.tf-tabs [aria-selected="true"]::before{content:"";position:absolute;left:12%;right:12%;bottom:-1px;height:2px;border-radius:2px;background:var(--accent);animation:traco .4s var(--ease) both}
+  @keyframes traco{from{transform:scaleX(0);opacity:0}to{transform:none;opacity:1}}
+  .cg-pan.on,.tf-pan.on{animation:painel .45s var(--ease) backwards}
+  @keyframes painel{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .cg-tabs [data-cg].on,.cg-tabs [data-cg][aria-selected="true"]{animation:aba .35s var(--ease-mola)}
+  @keyframes aba{40%{transform:scale(1.04)}}
+
+  /* cabeçalho da ficha e das páginas: entrada em cascata */
+  .fhead>*,.page-h>*,.res-head>*,.ps-mt-h>*{animation:sobe .6s var(--ease) backwards}
+  .fhead>*:nth-child(2),.page-h>*:nth-child(2),.res-head>*:nth-child(2),.ps-mt-h>*:nth-child(2){animation-delay:.06s}
+  .fhead>*:nth-child(3),.page-h>*:nth-child(3),.res-head>*:nth-child(3),.ps-mt-h>*:nth-child(3){animation-delay:.12s}
+  .fhead>*:nth-child(n+4),.page-h>*:nth-child(n+4),.res-head>*:nth-child(n+4),.ps-mt-h>*:nth-child(n+4){animation-delay:.18s}
+  @keyframes sobe{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+  /* avisos: entram de baixo e saem sozinhos */
+  .toast{animation:toast 1.8s var(--ease) both}
+  @keyframes toast{0%{opacity:0;transform:translate(-50%,14px) scale(.96)}12%{opacity:1;transform:translate(-50%,0) scale(1)}85%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,8px) scale(.98)}}
+  .aviso{animation:aviso .6s var(--ease-mola) .4s both}
+  @keyframes aviso{from{opacity:0;transform:translateY(18px) scale(.97)}}
+
+  /* folha do celular: fundo escurece e a folha sobe com mola */
+  .sheet-bg:not([hidden]){animation:fundo .28s ease both}
+  .sheet-bg:not([hidden]) .sheet{animation:folha .5s var(--ease-mola) both}
+  .sheet-bg:not([hidden]) .sheet-i{animation:item .4s var(--ease) both}
+  .sheet-bg:not([hidden]) .sheet-i:nth-child(3){animation-delay:.03s}.sheet-bg:not([hidden]) .sheet-i:nth-child(4){animation-delay:.06s}.sheet-bg:not([hidden]) .sheet-i:nth-child(5){animation-delay:.09s}.sheet-bg:not([hidden]) .sheet-i:nth-child(n+6){animation-delay:.12s}
+  @keyframes fundo{from{background-color:rgba(10,16,14,0)}}
+  @keyframes folha{from{transform:translateY(100%)}}
+  html.sheet-sai .sheet-bg{animation:fundo-sai .22s ease both;pointer-events:none} html.sheet-sai .sheet{animation:folha-sai .24s cubic-bezier(.4,0,1,1) both}
+  @keyframes fundo-sai{to{background-color:rgba(10,16,14,0)}} @keyframes folha-sai{to{transform:translateY(100%)}}
+
+  /* lista de fármacos e resultados: linhas com retorno ao passar o mouse */
+  .drow{transition:background-color .2s,transform .25s var(--ease)}
+  .drow:hover{transform:translateX(3px)}
+  .bgr a,.bgr .bg-i{transition:background-color .2s,transform .25s var(--ease)}
+  .bgr a:hover{transform:translateX(2px)}
+
+  /* números que mudam (comparar, interações): pulo curto */
+  .pula{display:inline-block;animation:pula .5s var(--ease-mola)}
+  @keyframes pula{35%{transform:scale(1.45)}}
+  /* favoritar */
+  #b-fav.on svg{animation:estrela .55s var(--ease-mola)}
+  @keyframes estrela{0%{transform:scale(.6) rotate(-30deg)}60%{transform:scale(1.25) rotate(8deg)}100%{transform:none}}
+
+  /* campos de busca: foco com brilho */
+  .top .search input,.ref-q input{transition:box-shadow .25s var(--ease),background-color .25s}
+  /* figuras e cartões: elevação mais macia */
+  .il-fig,.fg-fig,.iv-fig{transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+  /* botão voltar ao topo */
+  .totop{animation:sobe .4s var(--ease) both}
+}
+
+/* impressão e PDF: tudo aberto na hora, sem animação de altura */
+@media print{ details::details-content{transition:none !important;block-size:auto !important;content-visibility:visible !important} *{animation:none !important;transition:none !important} }
+html.imprimindo details::details-content{transition:none !important;block-size:auto !important}
+html.imprimindo *{animation:none !important;transition:none !important}
+
+/* vidro sobre cabeçalhos escuros: sem desfoque de fundo (o fundo ali é liso), para que a entrada
+   em cascata não termine com o vidro "acendendo" de repente */
+.fhead *,.page-h *,.res-head *,.ps-mt-h *,.hero2 *{-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+

@@ -1,0 +1,2344 @@
+{
+ "tipos": {
+  "diretriz": "Diretriz",
+  "livro": "Livro",
+  "manual": "Manual",
+  "ensaio": "Ensaio clínico",
+  "metanalise": "Metanálise",
+  "revisao": "Revisão",
+  "artigo": "Artigo",
+  "bula": "Bula",
+  "normativa": "Norma ou alerta",
+  "outro": "Outro"
+ },
+ "refs": [
+  {
+   "id": "stahl-pg6",
+   "tipo": "livro",
+   "ref": "Stahl SM. Stahl's Essential Psychopharmacology: Prescriber's Guide. 6.ª ed. Cambridge: Cambridge University Press; 2017.",
+   "apelidos": [
+    "Stahl SM. Prescriber’s Guide: Stahl’s Essential Psychopharmacology, 6.ª ed. Cambridge University Press, 2017",
+    "Stahl's Prescriber's Guide",
+    "Stahl's Prescriber's Guide, 6.ª ed."
+   ],
+   "ano": 2017
+  },
+  {
+   "id": "maudsley15",
+   "tipo": "livro",
+   "ref": "Taylor DM, Barnes TRE, Young AH. The Maudsley Prescribing Guidelines in Psychiatry. 15.ª ed. Chichester: Wiley-Blackwell.",
+   "apelidos": [
+    "Maudsley 15.ª ed.",
+    "Maudsley Prescribing Guidelines 15ª ed.",
+    "Maudsley Prescribing Guidelines 15ª ed. (LAI)",
+    "Maudsley Prescribing Guidelines 15ª ed. (QT)",
+    "Maudsley Prescribing Guidelines 15ª ed. (acatisia)",
+    "Maudsley Prescribing Guidelines 15ª ed. (catatonia)",
+    "Maudsley Prescribing Guidelines 15ª ed. (hiperprolactinemia)"
+   ]
+  },
+  {
+   "id": "kaplan",
+   "tipo": "livro",
+   "ref": "Sadock BJ, Sadock VA, Ruiz P, editores. Kaplan & Sadock's Comprehensive Textbook of Psychiatry. Philadelphia: Wolters Kluwer.",
+   "apelidos": [
+    "Kaplan & Sadock's Comprehensive Textbook of Psychiatry"
+   ]
+  },
+  {
+   "id": "cordioli",
+   "tipo": "livro",
+   "ref": "Cordioli AV, organizador. Psicofármacos: consulta rápida. Porto Alegre: Artmed.",
+   "apelidos": [
+    "Cordioli AV. Psicofármacos: consulta rápida"
+   ]
+  },
+  {
+   "id": "ashton",
+   "tipo": "manual",
+   "ref": "Ashton CH. Benzodiazepines: how they work and how to withdraw (The Ashton Manual). Newcastle: University of Newcastle; 2002.",
+   "apelidos": [
+    "Ashton Manual"
+   ],
+   "ano": 2002
+  },
+  {
+   "id": "hiemke2018",
+   "tipo": "diretriz",
+   "ref": "Hiemke C, Bergemann N, Clement HW, et al. Consensus guidelines for therapeutic drug monitoring in neuropsychopharmacology: update 2017. Pharmacopsychiatry 2018;51(1-02):9-62.",
+   "apelidos": [
+    "Hiemke C et al. AGNP 2017",
+    "Hiemke C et al. Consenso AGNP 2017"
+   ],
+   "ano": 2018,
+   "pubmed": "Consensus guidelines for therapeutic drug monitoring in neuropsychopharmacology update 2017"
+  },
+  {
+   "id": "apa-aud2018",
+   "tipo": "diretriz",
+   "ref": "American Psychiatric Association. Practice guideline for the pharmacological treatment of patients with alcohol use disorder. Washington, DC: APA; 2018.",
+   "apelidos": [
+    "APA Practice Guideline for AUD 2018"
+   ],
+   "ano": 2018,
+   "pubmed": "practice guideline pharmacological treatment alcohol use disorder American Psychiatric Association"
+  },
+  {
+   "id": "apa-esq2020",
+   "tipo": "diretriz",
+   "ref": "American Psychiatric Association. Practice guideline for the treatment of patients with schizophrenia. 3.ª ed. Washington, DC: APA; 2020.",
+   "apelidos": [
+    "APA Practice Guideline for Schizophrenia 2020"
+   ],
+   "ano": 2020,
+   "pubmed": "American Psychiatric Association practice guideline treatment of patients with schizophrenia 2020"
+  },
+  {
+   "id": "apa-toc",
+   "tipo": "diretriz",
+   "ref": "American Psychiatric Association. Practice guideline for the treatment of patients with obsessive-compulsive disorder. Washington, DC: APA; 2007.",
+   "apelidos": [
+    "APA Practice Guideline for OCD"
+   ],
+   "ano": 2007
+  },
+  {
+   "id": "canmat2023",
+   "tipo": "diretriz",
+   "ref": "Lam RW, Kennedy SH, Adams C, et al. Canadian Network for Mood and Anxiety Treatments (CANMAT) 2023 update on clinical guidelines for management of major depressive disorder in adults. Can J Psychiatry 2024;69(9):641-687.",
+   "apelidos": [
+    "CANMAT 2023"
+   ],
+   "ano": 2024,
+   "pubmed": "CANMAT 2023 update clinical guidelines major depressive disorder adults"
+  },
+  {
+   "id": "yatham2018",
+   "tipo": "diretriz",
+   "ref": "Yatham LN, Kennedy SH, Parikh SV, et al. CANMAT and ISBD 2018 guidelines for the management of patients with bipolar disorder. Bipolar Disord 2018;20(2):97-170.",
+   "apelidos": [
+    "CANMAT/ISBD 2018"
+   ],
+   "ano": 2018,
+   "pubmed": "CANMAT ISBD 2018 guidelines management of patients with bipolar disorder"
+  },
+  {
+   "id": "caddra2020",
+   "tipo": "diretriz",
+   "ref": "Canadian ADHD Resource Alliance (CADDRA). Canadian ADHD Practice Guidelines. 4.1 ed. Toronto: CADDRA; 2020.",
+   "apelidos": [
+    "CADDRA 2020"
+   ],
+   "ano": 2020
+  },
+  {
+   "id": "beers2023",
+   "tipo": "diretriz",
+   "ref": "American Geriatrics Society Beers Criteria Update Expert Panel. American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc 2023;71(7):2052-2081.",
+   "apelidos": [
+    "Critérios de Beers 2023",
+    "Critérios de Beers AGS 2023"
+   ],
+   "ano": 2023,
+   "pubmed": "American Geriatrics Society 2023 updated AGS Beers Criteria"
+  },
+  {
+   "id": "nice-ng87",
+   "tipo": "diretriz",
+   "ref": "National Institute for Health and Care Excellence. Attention deficit hyperactivity disorder: diagnosis and management (NG87). Londres: NICE; 2018.",
+   "apelidos": [
+    "NICE NG87"
+   ],
+   "ano": 2018
+  },
+  {
+   "id": "nice-ng97",
+   "tipo": "diretriz",
+   "ref": "National Institute for Health and Care Excellence. Dementia: assessment, management and support for people living with dementia and their carers (NG97). Londres: NICE; 2018.",
+   "apelidos": [
+    "NICE NG97"
+   ],
+   "ano": 2018
+  },
+  {
+   "id": "nice-cg100",
+   "tipo": "diretriz",
+   "ref": "National Institute for Health and Care Excellence. Alcohol-use disorders: diagnosis and management of physical complications (CG100). Londres: NICE; 2010.",
+   "apelidos": [
+    "Royal College of Physicians / NICE CG100"
+   ],
+   "ano": 2010
+  },
+  {
+   "id": "riemann2023",
+   "tipo": "diretriz",
+   "ref": "Riemann D, Espie CA, Altena E, et al. The European Insomnia Guideline: an update on the diagnosis and treatment of insomnia 2023. J Sleep Res 2023;32(6):e14035.",
+   "apelidos": [
+    "Riemann D et al. European Insomnia Guideline 2023",
+    "diretriz europeia de insônia (Riemann et al., 2023)"
+   ],
+   "ano": 2023,
+   "pubmed": "European Insomnia Guideline update diagnosis treatment insomnia 2023"
+  },
+  {
+   "id": "melmed2011",
+   "tipo": "diretriz",
+   "ref": "Melmed S, Casanueva FF, Hoffman AR, et al. Diagnosis and treatment of hyperprolactinemia: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2011;96(2):273-288.",
+   "apelidos": [
+    "Diretriz da Endocrine Society (Melmed et al., 2011)",
+    "Diretriz da Endocrine Society para hiperprolactinemia (Melmed et al., 2011)"
+   ],
+   "ano": 2011,
+   "pubmed": "Diagnosis and treatment of hyperprolactinemia Endocrine Society clinical practice guideline"
+  },
+  {
+   "id": "baldacara2019",
+   "tipo": "diretriz",
+   "ref": "Baldaçara L, et al. Diretrizes brasileiras para o manejo da agitação psicomotora (Associação Brasileira de Psiquiatria). Braz J Psychiatry 2019;41.",
+   "apelidos": [
+    "Baldaçara L et al. Diretrizes ABP para agitação 2019",
+    "Baldaçara L et al. Diretrizes brasileiras para manejo da agitação psicomotora (ABP) 2019"
+   ],
+   "ano": 2019,
+   "pubmed": "Brazilian guidelines for the management of psychomotor agitation"
+  },
+  {
+   "id": "cummings2023",
+   "tipo": "diretriz",
+   "ref": "Cummings J, Apostolova L, Rabinovici GD, et al. Lecanemab: appropriate use recommendations. J Prev Alzheimers Dis 2023;10(3):362-377.",
+   "apelidos": [
+    "Cummings et al. 2023",
+    "Cummings et al., recomendações de uso apropriado, J Prev Alzheimers Dis 2023"
+   ],
+   "ano": 2023,
+   "pubmed": "Lecanemab appropriate use recommendations"
+  },
+  {
+   "id": "pcdt-alzheimer",
+   "tipo": "diretriz",
+   "ref": "Brasil. Ministério da Saúde. Protocolo Clínico e Diretrizes Terapêuticas da Doença de Alzheimer. Brasília: Ministério da Saúde.",
+   "apelidos": [
+    "PCDT Doença de Alzheimer (MS)"
+   ]
+  },
+  {
+   "id": "pcdt-esquizofrenia",
+   "tipo": "diretriz",
+   "ref": "Brasil. Ministério da Saúde. Protocolo Clínico e Diretrizes Terapêuticas da Esquizofrenia. Brasília: Ministério da Saúde.",
+   "apelidos": [
+    "PCDT Esquizofrenia (MS)"
+   ]
+  },
+  {
+   "id": "pcdt-tabagismo",
+   "tipo": "diretriz",
+   "ref": "Brasil. Ministério da Saúde. Protocolo Clínico e Diretrizes Terapêuticas do Tabagismo. Brasília: Ministério da Saúde.",
+   "apelidos": [
+    "PCDT Tabagismo (MS)",
+    "PCDT Tabagismo, Ministério da Saúde"
+   ]
+  },
+  {
+   "id": "who-opioides2009",
+   "tipo": "diretriz",
+   "ref": "World Health Organization. Guidelines for the psychosocially assisted pharmacological treatment of opioid dependence. Genebra: WHO; 2009.",
+   "apelidos": [
+    "WHO Guidelines 2009",
+    "WHO Guidelines for opioid dependence 2009"
+   ],
+   "ano": 2009
+  },
+  {
+   "id": "who-overdose2014",
+   "tipo": "diretriz",
+   "ref": "World Health Organization. Community management of opioid overdose. Genebra: WHO; 2014.",
+   "apelidos": [
+    "WHO Community management of opioid overdose 2014"
+   ],
+   "ano": 2014
+  },
+  {
+   "id": "boyer2005",
+   "tipo": "revisao",
+   "ref": "Boyer EW, Shannon M. The serotonin syndrome. N Engl J Med 2005;352(11):1112-1120.",
+   "apelidos": [
+    "Boyer EW, Shannon M. NEJM 2005",
+    "Boyer e Shannon, N Engl J Med 2005"
+   ],
+   "ano": 2005,
+   "pubmed": "Boyer Shannon serotonin syndrome N Engl J Med 2005"
+  },
+  {
+   "id": "strawn2007",
+   "tipo": "revisao",
+   "ref": "Strawn JR, Keck PE Jr, Caroff SN. Neuroleptic malignant syndrome. Am J Psychiatry 2007;164(6):870-876.",
+   "apelidos": [
+    "Strawn JR et al. Am J Psychiatry 2007",
+    "Strawn JR et al. Am J Psychiatry 2007 (SNM)",
+    "Strawn et al., Am J Psychiatry 2007"
+   ],
+   "ano": 2007,
+   "pubmed": "Strawn Keck Caroff neuroleptic malignant syndrome 2007"
+  },
+  {
+   "id": "cortese2018",
+   "tipo": "metanalise",
+   "ref": "Cortese S, Adamo N, Del Giovane C, et al. Comparative efficacy and tolerability of medications for attention-deficit hyperactivity disorder in children, adolescents, and adults: a systematic review and network meta-analysis. Lancet Psychiatry 2018;5(9):727-738.",
+   "apelidos": [
+    "Cortese S et al. Lancet Psychiatry 2018"
+   ],
+   "ano": 2018,
+   "pubmed": "Cortese comparative efficacy tolerability medications attention-deficit hyperactivity disorder network meta-analysis 2018"
+  },
+  {
+   "id": "cipriani2018",
+   "tipo": "metanalise",
+   "ref": "Cipriani A, Furukawa TA, Salanti G, et al. Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis. Lancet 2018;391(10128):1357-1366.",
+   "apelidos": [
+    "Cipriani A et al. Lancet 2018"
+   ],
+   "ano": 2018,
+   "pubmed": "Cipriani comparative efficacy acceptability 21 antidepressant drugs 2018"
+  },
+  {
+   "id": "huhn2019",
+   "tipo": "metanalise",
+   "ref": "Huhn M, Nikolakopoulou A, Schneider-Thoma J, et al. Comparative efficacy and tolerability of 32 oral antipsychotics for the acute treatment of adults with multi-episode schizophrenia: a systematic review and network meta-analysis. Lancet 2019;394(10202):939-951.",
+   "apelidos": [
+    "Huhn M et al. Lancet 2019"
+   ],
+   "ano": 2019,
+   "pubmed": "Huhn comparative efficacy tolerability 32 oral antipsychotics 2019"
+  },
+  {
+   "id": "eagles2016",
+   "tipo": "ensaio",
+   "ref": "Anthenelli RM, Benowitz NL, West R, et al. Neuropsychiatric safety and efficacy of varenicline, bupropion, and nicotine patch in smokers with and without psychiatric disorders (EAGLES): a double-blind, randomised, placebo-controlled clinical trial. Lancet 2016;387(10037):2507-2520.",
+   "apelidos": [
+    "Anthenelli RM et al. EAGLES. Lancet 2016"
+   ],
+   "ano": 2016,
+   "pubmed": "Anthenelli EAGLES varenicline bupropion nicotine patch Lancet 2016"
+  },
+  {
+   "id": "trec2003",
+   "tipo": "ensaio",
+   "ref": "TREC Collaborative Group. Rapid tranquillisation for agitated patients in emergency psychiatric rooms: a randomised trial of midazolam versus haloperidol plus promethazine. BMJ 2003;327(7417):708-713.",
+   "apelidos": [
+    "TREC Collaborative Group, BMJ 2003",
+    "TREC Collaborative Group. BMJ 2003"
+   ],
+   "ano": 2003,
+   "pubmed": "TREC rapid tranquillisation midazolam haloperidol promethazine BMJ 2003"
+  },
+  {
+   "id": "raskind2018",
+   "tipo": "ensaio",
+   "ref": "Raskind MA, Peskind ER, Chow B, et al. Trial of prazosin for post-traumatic stress disorder in military veterans. N Engl J Med 2018;378(6):507-517.",
+   "apelidos": [
+    "Raskind MA et al. NEJM 2018",
+    "Raskind et al., N Engl J Med 2018"
+   ],
+   "ano": 2018,
+   "pubmed": "Raskind trial of prazosin post-traumatic stress disorder military veterans 2018"
+  },
+  {
+   "id": "clarity2023",
+   "tipo": "ensaio",
+   "ref": "van Dyck CH, Swanson CJ, Aisen P, et al. Lecanemab in early Alzheimer's disease. N Engl J Med 2023;388(1):9-21.",
+   "apelidos": [
+    "van Dyck CH et al. CLARITY AD. NEJM 2023",
+    "van Dyck et al., N Engl J Med 2023",
+    "van Dyck et al., N Engl J Med 2023 (CLARITY AD)"
+   ],
+   "ano": 2023,
+   "pubmed": "van Dyck lecanemab early Alzheimer disease N Engl J Med 2023"
+  },
+  {
+   "id": "trailblazer2023",
+   "tipo": "ensaio",
+   "ref": "Sims JR, Zimmer JA, Evans CD, et al. Donanemab in early symptomatic Alzheimer disease: the TRAILBLAZER-ALZ 2 randomized clinical trial. JAMA 2023;330(6):512-527.",
+   "apelidos": [
+    "Sims JR et al. TRAILBLAZER-ALZ 2. JAMA 2023"
+   ],
+   "ano": 2023,
+   "pubmed": "Sims donanemab early symptomatic Alzheimer TRAILBLAZER-ALZ 2"
+  },
+  {
+   "id": "sadhart2002",
+   "tipo": "ensaio",
+   "ref": "Glassman AH, O'Connor CM, Califf RM, et al. Sertraline treatment of major depression in patients with acute MI or unstable angina. JAMA 2002;288(6):701-709.",
+   "apelidos": [
+    "Glassman AH et al. SADHART. JAMA 2002"
+   ],
+   "ano": 2002,
+   "pubmed": "Glassman sertraline treatment major depression acute MI unstable angina SADHART"
+  },
+  {
+   "id": "mother2010",
+   "tipo": "ensaio",
+   "ref": "Jones HE, Kaltenbach K, Heil SH, et al. Neonatal abstinence syndrome after methadone or buprenorphine exposure. N Engl J Med 2010;363(24):2320-2331.",
+   "apelidos": [
+    "Jones HE et al. MOTHER. NEJM 2010"
+   ],
+   "ano": 2010,
+   "pubmed": "Jones neonatal abstinence syndrome methadone buprenorphine exposure MOTHER 2010"
+  },
+  {
+   "id": "stard-trivedi2006",
+   "tipo": "ensaio",
+   "ref": "Trivedi MH, Rush AJ, Wisniewski SR, et al. Evaluation of outcomes with citalopram for depression using measurement-based care in STAR*D: implications for clinical practice. Am J Psychiatry 2006;163(1):28-40.",
+   "apelidos": [
+    "Trivedi MH et al. STAR*D 2006"
+   ],
+   "ano": 2006,
+   "pubmed": "Trivedi citalopram measurement-based care STAR*D 2006"
+  },
+  {
+   "id": "stard-nierenberg2006",
+   "tipo": "ensaio",
+   "ref": "Nierenberg AA, Fava M, Trivedi MH, et al. A comparison of lithium and T3 augmentation following two failed medication treatments for depression: a STAR*D report. Am J Psychiatry 2006;163(9):1519-1530.",
+   "apelidos": [
+    "Nierenberg AA et al. STAR*D 2006",
+    "Nierenberg et al., Am J Psychiatry 2006 (STAR*D)"
+   ],
+   "ano": 2006,
+   "pubmed": "Nierenberg lithium T3 augmentation STAR*D report 2006"
+  },
+  {
+   "id": "grant2009",
+   "tipo": "ensaio",
+   "ref": "Grant JE, Odlaug BL, Kim SW. N-acetylcysteine, a glutamate modulator, in the treatment of trichotillomania: a double-blind, placebo-controlled study. Arch Gen Psychiatry 2009;66(7):756-763.",
+   "apelidos": [
+    "Grant JE et al. Arch Gen Psychiatry 2009",
+    "Grant et al., Arch Gen Psychiatry 2009"
+   ],
+   "ano": 2009,
+   "pubmed": "Grant N-acetylcysteine trichotillomania Arch Gen Psychiatry 2009"
+  },
+  {
+   "id": "herring2020",
+   "tipo": "ensaio",
+   "ref": "Herring WJ, Ceesay P, Snyder E, et al. Polysomnographic assessment of suvorexant in patients with probable Alzheimer's disease dementia and insomnia: a randomized trial. Alzheimers Dement 2020;16(3):541-551.",
+   "apelidos": [
+    "Herring WJ et al. Alzheimers Dement 2020",
+    "Herring et al., Alzheimers Dement 2020"
+   ],
+   "ano": 2020,
+   "pubmed": "Herring suvorexant probable Alzheimer disease dementia insomnia 2020"
+  },
+  {
+   "id": "mignot2022",
+   "tipo": "ensaio",
+   "ref": "Mignot E, Mayleben D, Fietze I, et al. Safety and efficacy of daridorexant in patients with insomnia disorder: results from two multicentre, randomised, double-blind, placebo-controlled, phase 3 trials. Lancet Neurol 2022;21(2):125-139.",
+   "apelidos": [
+    "Mignot E et al. Lancet Neurol 2022",
+    "Mignot et al., Lancet Neurol 2022"
+   ],
+   "ano": 2022,
+   "pubmed": "Mignot daridorexant insomnia disorder phase 3 Lancet Neurol 2022"
+  },
+  {
+   "id": "piportil-retirada",
+   "tipo": "normativa",
+   "ref": "Comunicado de retirada do mercado brasileiro do Piportil (pipotiazina), Sanofi.",
+   "apelidos": [
+    "CFM: Sanofi informa retirada do mercado do Piportil",
+    "Comunicado de retirada do Piportil"
+   ]
+  },
+  {
+   "id": "addolorato-g-et-al-lancet-2007",
+   "tipo": "artigo",
+   "ref": "Addolorato G et al. Lancet 2007.",
+   "apelidos": [
+    "Addolorato G et al. Lancet 2007"
+   ],
+   "ano": 2007,
+   "pubmed": "Addolorato G Lancet 2007"
+  },
+  {
+   "id": "agabio-et-al-cochrane-2023",
+   "tipo": "revisao",
+   "ref": "Agabio et al., Cochrane 2023.",
+   "apelidos": [
+    "Agabio et al., Cochrane 2023"
+   ],
+   "ano": 2023,
+   "pubmed": "Agabio Cochrane 2023"
+  },
+  {
+   "id": "anvisa-abril-de-2025",
+   "tipo": "normativa",
+   "ref": "Anvisa (abril de 2025).",
+   "apelidos": [
+    "Anvisa (abril de 2025)"
+   ],
+   "ano": 2025
+  },
+  {
+   "id": "anvisa-janeiro-de-2026",
+   "tipo": "normativa",
+   "ref": "Anvisa (janeiro de 2026).",
+   "apelidos": [
+    "Anvisa (janeiro de 2026)"
+   ],
+   "ano": 2026
+  },
+  {
+   "id": "anvisa-retencao-de-receita-de-agonistas-de-glp-1",
+   "tipo": "normativa",
+   "ref": "Anvisa, retenção de receita de agonistas de GLP-1 (2025).",
+   "apelidos": [
+    "Anvisa, retenção de receita de agonistas de GLP-1 (2025)"
+   ],
+   "ano": 2025
+  },
+  {
+   "id": "anvisa-dayvigo-novo-registro-2025",
+   "tipo": "normativa",
+   "ref": "Anvisa: Dayvigo, novo registro (2025).",
+   "apelidos": [
+    "Anvisa: Dayvigo, novo registro (2025)"
+   ],
+   "ano": 2025
+  },
+  {
+   "id": "aronne-lj-et-al-nejm-2025-surmount-5",
+   "tipo": "ensaio",
+   "ref": "Aronne LJ et al. NEJM 2025 (SURMOUNT-5).",
+   "apelidos": [
+    "Aronne LJ et al. NEJM 2025 (SURMOUNT-5)"
+   ],
+   "ano": 2025,
+   "pubmed": "Aronne LJ NEJM 2025 SURMOUNT-5"
+  },
+  {
+   "id": "barnes-tre-et-al-amicus-2018",
+   "tipo": "ensaio",
+   "ref": "Barnes TRE et al. AMICUS 2018.",
+   "apelidos": [
+    "Barnes TRE et al. AMICUS 2018"
+   ],
+   "ano": 2018,
+   "pubmed": "Barnes TRE AMICUS 2018"
+  },
+  {
+   "id": "birks-js-cochrane-2018",
+   "tipo": "revisao",
+   "ref": "Birks JS. Cochrane 2018.",
+   "apelidos": [
+    "Birks JS. Cochrane 2018"
+   ],
+   "ano": 2018,
+   "pubmed": "Birks JS Cochrane 2018"
+  },
+  {
+   "id": "browning-m-et-al-pax-d-lancet-psychiatry-2025",
+   "tipo": "ensaio",
+   "ref": "Browning M et al. PAX-D. Lancet Psychiatry 2025.",
+   "apelidos": [
+    "Browning M et al. PAX-D. Lancet Psychiatry 2025"
+   ],
+   "ano": 2025,
+   "pubmed": "Browning M PAX-D Lancet Psychiatry 2025"
+  },
+  {
+   "id": "bula-abilify",
+   "tipo": "bula",
+   "ref": "Bula de Abilify. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Abilify (Anvisa)"
+   ],
+   "anvisa": "Abilify"
+  },
+  {
+   "id": "bula-abilify-maintena",
+   "tipo": "bula",
+   "ref": "Bula de Abilify Maintena. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Abilify Maintena (Anvisa/EMA)"
+   ],
+   "anvisa": "Abilify Maintena"
+  },
+  {
+   "id": "bula-akineton",
+   "tipo": "bula",
+   "ref": "Bula de Akineton. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Akineton (Anvisa)"
+   ],
+   "anvisa": "Akineton"
+  },
+  {
+   "id": "bula-amplictil",
+   "tipo": "bula",
+   "ref": "Bula de Amplictil. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Amplictil (Anvisa)"
+   ],
+   "anvisa": "Amplictil"
+  },
+  {
+   "id": "bula-amytril",
+   "tipo": "bula",
+   "ref": "Bula de Amytril. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Amytril (Anvisa)"
+   ],
+   "anvisa": "Amytril"
+  },
+  {
+   "id": "bula-anafranil",
+   "tipo": "bula",
+   "ref": "Bula de Anafranil. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Anafranil (Anvisa)"
+   ],
+   "anvisa": "Anafranil"
+  },
+  {
+   "id": "bula-antietanol",
+   "tipo": "bula",
+   "ref": "Bula de Antietanol. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Antietanol (Anvisa)"
+   ],
+   "anvisa": "Antietanol"
+  },
+  {
+   "id": "bula-artane",
+   "tipo": "bula",
+   "ref": "Bula de Artane. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Artane (Anvisa)"
+   ],
+   "anvisa": "Artane"
+  },
+  {
+   "id": "bula-atensina",
+   "tipo": "bula",
+   "ref": "Bula de Atensina. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Atensina (Anvisa)"
+   ],
+   "anvisa": "Atensina"
+  },
+  {
+   "id": "bula-atentah",
+   "tipo": "bula",
+   "ref": "Bula de Atentah. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Atentah (Apsen/Anvisa)"
+   ],
+   "anvisa": "Atentah"
+  },
+  {
+   "id": "bula-aurorix",
+   "tipo": "bula",
+   "ref": "Bula de Aurorix. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Aurorix (Anvisa)"
+   ],
+   "anvisa": "Aurorix"
+  },
+  {
+   "id": "bula-aymee",
+   "tipo": "bula",
+   "ref": "Bula de Aymee. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Aymee (Libbs/Anvisa)"
+   ],
+   "anvisa": "Aymee"
+  },
+  {
+   "id": "bula-baclon",
+   "tipo": "bula",
+   "ref": "Bula de Baclon. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Baclon (Anvisa)"
+   ],
+   "anvisa": "Baclon"
+  },
+  {
+   "id": "bula-belsomra-eua",
+   "tipo": "bula",
+   "ref": "Bula de Belsomra. Bula norte-americana.",
+   "apelidos": [
+    "Bula Belsomra (EUA)"
+   ]
+  },
+  {
+   "id": "bula-brintellix",
+   "tipo": "bula",
+   "ref": "Bula de Brintellix. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Brintellix (Anvisa)"
+   ],
+   "anvisa": "Brintellix"
+  },
+  {
+   "id": "bula-buspar",
+   "tipo": "bula",
+   "ref": "Bula de Buspar. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Buspar (Anvisa)"
+   ],
+   "anvisa": "Buspar"
+  },
+  {
+   "id": "bula-campral",
+   "tipo": "bula",
+   "ref": "Bula de Campral. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Campral"
+   ],
+   "anvisa": "Campral"
+  },
+  {
+   "id": "bula-carbolitium",
+   "tipo": "bula",
+   "ref": "Bula de Carbolitium. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Carbolitium (Anvisa)"
+   ],
+   "anvisa": "Carbolitium"
+  },
+  {
+   "id": "bula-champix",
+   "tipo": "bula",
+   "ref": "Bula de Champix. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Champix",
+    "Bula Champix (Anvisa)"
+   ],
+   "anvisa": "Champix"
+  },
+  {
+   "id": "bula-cipramil",
+   "tipo": "bula",
+   "ref": "Bula de Cipramil. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Cipramil (Anvisa)"
+   ],
+   "anvisa": "Cipramil"
+  },
+  {
+   "id": "bula-clopixol",
+   "tipo": "bula",
+   "ref": "Bula de Clopixol. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Clopixol (Anvisa)"
+   ],
+   "anvisa": "Clopixol"
+  },
+  {
+   "id": "bula-clopixol-acuphase",
+   "tipo": "bula",
+   "ref": "Bula de Clopixol Acuphase. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Clopixol Acuphase (Anvisa)"
+   ],
+   "anvisa": "Clopixol Acuphase"
+  },
+  {
+   "id": "bula-clopixol-depot",
+   "tipo": "bula",
+   "ref": "Bula de Clopixol Depot. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Clopixol Depot (Anvisa)"
+   ],
+   "anvisa": "Clopixol Depot"
+  },
+  {
+   "id": "bula-cymbalta",
+   "tipo": "bula",
+   "ref": "Bula de Cymbalta. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Cymbalta (Anvisa)"
+   ],
+   "anvisa": "Cymbalta"
+  },
+  {
+   "id": "bula-dantrolen",
+   "tipo": "bula",
+   "ref": "Bula de Dantrolen. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Dantrolen",
+    "Bula Dantrolen (Anvisa)"
+   ],
+   "anvisa": "Dantrolen"
+  },
+  {
+   "id": "bula-depakote-depakene",
+   "tipo": "bula",
+   "ref": "Bula de Depakote/Depakene. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Depakote/Depakene (Anvisa)"
+   ],
+   "anvisa": "Depakote"
+  },
+  {
+   "id": "bula-donaren",
+   "tipo": "bula",
+   "ref": "Bula de Donaren. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Donaren (Anvisa)"
+   ],
+   "anvisa": "Donaren"
+  },
+  {
+   "id": "bula-dormonid",
+   "tipo": "bula",
+   "ref": "Bula de Dormonid. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Dormonid (Anvisa)"
+   ],
+   "anvisa": "Dormonid"
+  },
+  {
+   "id": "bula-dostinex",
+   "tipo": "bula",
+   "ref": "Bula de Dostinex. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Dostinex (Anvisa)"
+   ],
+   "anvisa": "Dostinex"
+  },
+  {
+   "id": "bula-ebix",
+   "tipo": "bula",
+   "ref": "Bula de Ebix. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Ebix (Anvisa)"
+   ],
+   "anvisa": "Ebix"
+  },
+  {
+   "id": "bula-ebix-solucao-oral",
+   "tipo": "bula",
+   "ref": "Bula de Ebix solução oral. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Ebix solução oral (Anvisa)"
+   ],
+   "anvisa": "Ebix solução oral"
+  },
+  {
+   "id": "bula-efexor-xr",
+   "tipo": "bula",
+   "ref": "Bula de Efexor XR. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Efexor XR (Anvisa)"
+   ],
+   "anvisa": "Efexor XR"
+  },
+  {
+   "id": "bula-equilid",
+   "tipo": "bula",
+   "ref": "Bula de Equilid. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Equilid (Anvisa)"
+   ],
+   "anvisa": "Equilid"
+  },
+  {
+   "id": "bula-eranz",
+   "tipo": "bula",
+   "ref": "Bula de Eranz. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Eranz (Anvisa)"
+   ],
+   "anvisa": "Eranz"
+  },
+  {
+   "id": "bula-exelon-e-exelon-patch",
+   "tipo": "bula",
+   "ref": "Bula de Exelon e Exelon Patch. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Exelon e Exelon Patch (Anvisa)"
+   ],
+   "anvisa": "Exelon"
+  },
+  {
+   "id": "bula-fenergan",
+   "tipo": "bula",
+   "ref": "Bula de Fenergan. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Fenergan (Anvisa)"
+   ],
+   "anvisa": "Fenergan"
+  },
+  {
+   "id": "bula-flufenan",
+   "tipo": "bula",
+   "ref": "Bula de Flufenan. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Flufenan (Anvisa)"
+   ],
+   "anvisa": "Flufenan"
+  },
+  {
+   "id": "bula-flufenan-depot",
+   "tipo": "bula",
+   "ref": "Bula de Flufenan Depot. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Flufenan Depot (Cristália/Anvisa)",
+    "bula Flufenan Depot (Anvisa)"
+   ],
+   "anvisa": "Flufenan Depot"
+  },
+  {
+   "id": "bula-fluimucil-efervescente",
+   "tipo": "bula",
+   "ref": "Bula de Fluimucil efervescente. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Fluimucil efervescente (Anvisa)"
+   ],
+   "anvisa": "Fluimucil efervescente"
+  },
+  {
+   "id": "bula-frisium",
+   "tipo": "bula",
+   "ref": "Bula de Frisium. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Frisium (Anvisa)"
+   ],
+   "anvisa": "Frisium"
+  },
+  {
+   "id": "bula-frontal",
+   "tipo": "bula",
+   "ref": "Bula de Frontal. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Frontal (Anvisa)"
+   ],
+   "anvisa": "Frontal"
+  },
+  {
+   "id": "bula-geodon",
+   "tipo": "bula",
+   "ref": "Bula de Geodon. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Geodon (Anvisa)"
+   ],
+   "anvisa": "Geodon"
+  },
+  {
+   "id": "bula-haldol",
+   "tipo": "bula",
+   "ref": "Bula de Haldol. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Haldol (Anvisa)"
+   ],
+   "anvisa": "Haldol"
+  },
+  {
+   "id": "bula-haldol-decanoato",
+   "tipo": "bula",
+   "ref": "Bula de Haldol Decanoato. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Haldol Decanoato (Anvisa)"
+   ],
+   "anvisa": "Haldol Decanoato"
+  },
+  {
+   "id": "bula-hixizine",
+   "tipo": "bula",
+   "ref": "Bula de Hixizine. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Hixizine (Anvisa)"
+   ],
+   "anvisa": "Hixizine"
+  },
+  {
+   "id": "bula-imovane",
+   "tipo": "bula",
+   "ref": "Bula de Imovane. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Imovane (Anvisa)"
+   ],
+   "anvisa": "Imovane"
+  },
+  {
+   "id": "bula-intuniv-eua",
+   "tipo": "bula",
+   "ref": "Bula de Intuniv. Bula norte-americana.",
+   "apelidos": [
+    "Bula Intuniv (EUA)"
+   ]
+  },
+  {
+   "id": "bula-invega",
+   "tipo": "bula",
+   "ref": "Bula de Invega. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Invega (Anvisa)"
+   ],
+   "anvisa": "Invega"
+  },
+  {
+   "id": "bula-invega-sustenna-e-invega-trinza",
+   "tipo": "bula",
+   "ref": "Bula de Invega Sustenna e Invega Trinza. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Invega Sustenna e Invega Trinza (Anvisa)"
+   ],
+   "anvisa": "Invega Sustenna"
+  },
+  {
+   "id": "bula-kisunla",
+   "tipo": "bula",
+   "ref": "Bula de Kisunla. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Kisunla"
+   ],
+   "anvisa": "Kisunla"
+  },
+  {
+   "id": "bula-lamictal",
+   "tipo": "bula",
+   "ref": "Bula de Lamictal. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Lamictal (Anvisa)"
+   ],
+   "anvisa": "Lamictal"
+  },
+  {
+   "id": "bula-lanexat",
+   "tipo": "bula",
+   "ref": "Bula de Lanexat. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Lanexat (Anvisa)"
+   ],
+   "anvisa": "Lanexat"
+  },
+  {
+   "id": "bula-latuda",
+   "tipo": "bula",
+   "ref": "Bula de Latuda. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Latuda (Anvisa)"
+   ],
+   "anvisa": "Latuda"
+  },
+  {
+   "id": "bula-leponex",
+   "tipo": "bula",
+   "ref": "Bula de Leponex. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Leponex (Anvisa)"
+   ],
+   "anvisa": "Leponex"
+  },
+  {
+   "id": "bula-lexapro",
+   "tipo": "bula",
+   "ref": "Bula de Lexapro. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Lexapro (Anvisa)"
+   ],
+   "anvisa": "Lexapro"
+  },
+  {
+   "id": "bula-lexotan",
+   "tipo": "bula",
+   "ref": "Bula de Lexotan. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Lexotan (Anvisa)"
+   ],
+   "anvisa": "Lexotan"
+  },
+  {
+   "id": "bula-lioresal",
+   "tipo": "bula",
+   "ref": "Bula de Lioresal. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Lioresal (Anvisa)"
+   ],
+   "anvisa": "Lioresal"
+  },
+  {
+   "id": "bula-lorax",
+   "tipo": "bula",
+   "ref": "Bula de Lorax. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Lorax (Anvisa)"
+   ],
+   "anvisa": "Lorax"
+  },
+  {
+   "id": "bula-luvox",
+   "tipo": "bula",
+   "ref": "Bula de Luvox. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Luvox (Anvisa)"
+   ],
+   "anvisa": "Luvox"
+  },
+  {
+   "id": "bula-lyrica",
+   "tipo": "bula",
+   "ref": "Bula de Lyrica. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Lyrica (Anvisa)"
+   ],
+   "anvisa": "Lyrica"
+  },
+  {
+   "id": "bula-mantidan",
+   "tipo": "bula",
+   "ref": "Bula de Mantidan. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Mantidan (Anvisa)"
+   ],
+   "anvisa": "Mantidan"
+  },
+  {
+   "id": "bula-melleril",
+   "tipo": "bula",
+   "ref": "Bula de Melleril. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Melleril (Anvisa)"
+   ],
+   "anvisa": "Melleril"
+  },
+  {
+   "id": "bula-minipress",
+   "tipo": "bula",
+   "ref": "Bula de Minipress. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Minipress (Anvisa)"
+   ],
+   "anvisa": "Minipress"
+  },
+  {
+   "id": "bula-minipress-sr",
+   "tipo": "bula",
+   "ref": "Bula de Minipress SR. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Minipress SR"
+   ],
+   "anvisa": "Minipress SR"
+  },
+  {
+   "id": "bula-mounjaro",
+   "tipo": "bula",
+   "ref": "Bula de Mounjaro. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Mounjaro (Anvisa)"
+   ],
+   "anvisa": "Mounjaro"
+  },
+  {
+   "id": "bula-mytedon",
+   "tipo": "bula",
+   "ref": "Bula de Mytedon. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Mytedon (Anvisa)"
+   ],
+   "anvisa": "Mytedon"
+  },
+  {
+   "id": "bula-narcan",
+   "tipo": "bula",
+   "ref": "Bula de Narcan. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Narcan (Anvisa)"
+   ],
+   "anvisa": "Narcan"
+  },
+  {
+   "id": "bula-neozine",
+   "tipo": "bula",
+   "ref": "Bula de Neozine. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Neozine (Anvisa)"
+   ],
+   "anvisa": "Neozine"
+  },
+  {
+   "id": "bula-neuleptil",
+   "tipo": "bula",
+   "ref": "Bula de Neuleptil. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Neuleptil (Anvisa)"
+   ],
+   "anvisa": "Neuleptil"
+  },
+  {
+   "id": "bula-neurontin",
+   "tipo": "bula",
+   "ref": "Bula de Neurontin. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Neurontin (Anvisa)"
+   ],
+   "anvisa": "Neurontin"
+  },
+  {
+   "id": "bula-olcadil",
+   "tipo": "bula",
+   "ref": "Bula de Olcadil. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Olcadil (Anvisa)"
+   ],
+   "anvisa": "Olcadil"
+  },
+  {
+   "id": "bula-pamelor",
+   "tipo": "bula",
+   "ref": "Bula de Pamelor. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Pamelor (Anvisa)"
+   ],
+   "anvisa": "Pamelor"
+  },
+  {
+   "id": "bula-parlodel",
+   "tipo": "bula",
+   "ref": "Bula de Parlodel. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Parlodel (Anvisa)"
+   ],
+   "anvisa": "Parlodel"
+  },
+  {
+   "id": "bula-parnate",
+   "tipo": "bula",
+   "ref": "Bula de Parnate. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Parnate (Anvisa)"
+   ],
+   "anvisa": "Parnate"
+  },
+  {
+   "id": "bula-paxil",
+   "tipo": "bula",
+   "ref": "Bula de Paxil. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Paxil (Anvisa)"
+   ],
+   "anvisa": "Paxil"
+  },
+  {
+   "id": "bula-piportil-l4",
+   "tipo": "bula",
+   "ref": "Bula de Piportil L4. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Piportil L4"
+   ],
+   "anvisa": "Piportil L4"
+  },
+  {
+   "id": "bula-pristiq",
+   "tipo": "bula",
+   "ref": "Bula de Pristiq. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Pristiq (Anvisa)"
+   ],
+   "anvisa": "Pristiq"
+  },
+  {
+   "id": "bula-prolift",
+   "tipo": "bula",
+   "ref": "Bula de Prolift. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Prolift (Anvisa)"
+   ],
+   "anvisa": "Prolift"
+  },
+  {
+   "id": "bula-prozac-fluoxetina",
+   "tipo": "bula",
+   "ref": "Bula de Prozac/fluoxetina. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Prozac/fluoxetina (Anvisa)"
+   ],
+   "anvisa": "Prozac"
+  },
+  {
+   "id": "bula-prysma",
+   "tipo": "bula",
+   "ref": "Bula de Prysma. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Prysma (Anvisa)"
+   ],
+   "anvisa": "Prysma"
+  },
+  {
+   "id": "bula-psicosedin",
+   "tipo": "bula",
+   "ref": "Bula de Psicosedin. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Psicosedin (Anvisa)"
+   ],
+   "anvisa": "Psicosedin"
+  },
+  {
+   "id": "bula-quviviq-uniao-europeia",
+   "tipo": "bula",
+   "ref": "Bula de Quviviq. Resumo das características do produto (União Europeia).",
+   "apelidos": [
+    "Bula Quviviq (União Europeia)",
+    "bula Quviviq (União Europeia)"
+   ]
+  },
+  {
+   "id": "bula-remeron",
+   "tipo": "bula",
+   "ref": "Bula de Remeron. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Remeron (Anvisa)"
+   ],
+   "anvisa": "Remeron"
+  },
+  {
+   "id": "bula-reminyl-er",
+   "tipo": "bula",
+   "ref": "Bula de Reminyl ER. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Reminyl ER (Anvisa)"
+   ],
+   "anvisa": "Reminyl ER"
+  },
+  {
+   "id": "bula-restiva",
+   "tipo": "bula",
+   "ref": "Bula de Restiva. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Restiva (Anvisa)"
+   ],
+   "anvisa": "Restiva"
+  },
+  {
+   "id": "bula-revia",
+   "tipo": "bula",
+   "ref": "Bula de Revia. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Revia (Anvisa)"
+   ],
+   "anvisa": "Revia"
+  },
+  {
+   "id": "bula-rexulti",
+   "tipo": "bula",
+   "ref": "Bula de Rexulti. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Rexulti (Anvisa)"
+   ],
+   "anvisa": "Rexulti"
+  },
+  {
+   "id": "bula-risperdal",
+   "tipo": "bula",
+   "ref": "Bula de Risperdal. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Risperdal (Anvisa)"
+   ],
+   "anvisa": "Risperdal"
+  },
+  {
+   "id": "bula-risperdal-consta",
+   "tipo": "bula",
+   "ref": "Bula de Risperdal Consta. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Risperdal Consta (Anvisa)"
+   ],
+   "anvisa": "Risperdal Consta"
+  },
+  {
+   "id": "bula-ritalina-ritalina-la-e-concerta",
+   "tipo": "bula",
+   "ref": "Bula de Ritalina, Ritalina LA e Concerta. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Ritalina, Ritalina LA e Concerta (Anvisa)"
+   ],
+   "anvisa": "Ritalina"
+  },
+  {
+   "id": "bula-rivotril",
+   "tipo": "bula",
+   "ref": "Bula de Rivotril. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Rivotril (Anvisa)"
+   ],
+   "anvisa": "Rivotril"
+  },
+  {
+   "id": "bula-rohypnol",
+   "tipo": "bula",
+   "ref": "Bula de Rohypnol. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Rohypnol (Anvisa)"
+   ],
+   "anvisa": "Rohypnol"
+  },
+  {
+   "id": "bula-rozerem",
+   "tipo": "bula",
+   "ref": "Bula de Rozerem. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Rozerem (Anvisa)"
+   ],
+   "anvisa": "Rozerem"
+  },
+  {
+   "id": "bula-saphris",
+   "tipo": "bula",
+   "ref": "Bula de Saphris. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Saphris (Anvisa)"
+   ],
+   "anvisa": "Saphris"
+  },
+  {
+   "id": "bula-semap",
+   "tipo": "bula",
+   "ref": "Bula de Semap. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Semap (Anvisa)"
+   ],
+   "anvisa": "Semap"
+  },
+  {
+   "id": "bula-seroquel-e-seroquel-xro",
+   "tipo": "bula",
+   "ref": "Bula de Seroquel e Seroquel XRO. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Seroquel e Seroquel XRO (Anvisa)"
+   ],
+   "anvisa": "Seroquel"
+  },
+  {
+   "id": "bula-sifrol",
+   "tipo": "bula",
+   "ref": "Bula de Sifrol. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Sifrol (Anvisa)"
+   ],
+   "anvisa": "Sifrol"
+  },
+  {
+   "id": "bula-socian",
+   "tipo": "bula",
+   "ref": "Bula de Socian. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Socian (Anvisa)"
+   ],
+   "anvisa": "Socian"
+  },
+  {
+   "id": "bula-sonebon",
+   "tipo": "bula",
+   "ref": "Bula de Sonebon. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Sonebon (Anvisa)"
+   ],
+   "anvisa": "Sonebon"
+  },
+  {
+   "id": "bula-spravato",
+   "tipo": "bula",
+   "ref": "Bula de Spravato. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Spravato (Anvisa)"
+   ],
+   "anvisa": "Spravato"
+  },
+  {
+   "id": "bula-stablon",
+   "tipo": "bula",
+   "ref": "Bula de Stablon. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Stablon (Anvisa)"
+   ],
+   "anvisa": "Stablon"
+  },
+  {
+   "id": "bula-stavigile",
+   "tipo": "bula",
+   "ref": "Bula de Stavigile. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Stavigile (Anvisa)"
+   ],
+   "anvisa": "Stavigile"
+  },
+  {
+   "id": "bula-stilnox",
+   "tipo": "bula",
+   "ref": "Bula de Stilnox. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Stilnox (Anvisa)"
+   ],
+   "anvisa": "Stilnox"
+  },
+  {
+   "id": "bula-tegretol",
+   "tipo": "bula",
+   "ref": "Bula de Tegretol. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Tegretol (Anvisa)"
+   ],
+   "anvisa": "Tegretol"
+  },
+  {
+   "id": "bula-tofranil",
+   "tipo": "bula",
+   "ref": "Bula de Tofranil. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Tofranil (Anvisa)"
+   ],
+   "anvisa": "Tofranil"
+  },
+  {
+   "id": "bula-topamax",
+   "tipo": "bula",
+   "ref": "Bula de Topamax. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Topamax (Anvisa)"
+   ],
+   "anvisa": "Topamax"
+  },
+  {
+   "id": "bula-trileptal",
+   "tipo": "bula",
+   "ref": "Bula de Trileptal. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Trileptal (Anvisa)"
+   ],
+   "anvisa": "Trileptal"
+  },
+  {
+   "id": "bula-valdoxan",
+   "tipo": "bula",
+   "ref": "Bula de Valdoxan. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Valdoxan (Anvisa)"
+   ],
+   "anvisa": "Valdoxan"
+  },
+  {
+   "id": "bula-valium",
+   "tipo": "bula",
+   "ref": "Bula de Valium. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Valium (Anvisa)"
+   ],
+   "anvisa": "Valium"
+  },
+  {
+   "id": "bula-venvanse",
+   "tipo": "bula",
+   "ref": "Bula de Venvanse. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Venvanse (Anvisa)"
+   ],
+   "anvisa": "Venvanse"
+  },
+  {
+   "id": "bula-wellbutrin-xl-e-zyban",
+   "tipo": "bula",
+   "ref": "Bula de Wellbutrin XL e Zyban. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Wellbutrin XL e Zyban (Anvisa)"
+   ],
+   "anvisa": "Wellbutrin XL"
+  },
+  {
+   "id": "bula-zoloft",
+   "tipo": "bula",
+   "ref": "Bula de Zoloft. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Zoloft (Anvisa)"
+   ],
+   "anvisa": "Zoloft"
+  },
+  {
+   "id": "bula-zypadhera-uniao-europeia",
+   "tipo": "bula",
+   "ref": "Bula de Zypadhera. Resumo das características do produto (União Europeia).",
+   "apelidos": [
+    "Bula Zypadhera (União Europeia)"
+   ]
+  },
+  {
+   "id": "bula-zyprexa",
+   "tipo": "bula",
+   "ref": "Bula de Zyprexa. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula Zyprexa (Anvisa)"
+   ],
+   "anvisa": "Zyprexa"
+  },
+  {
+   "id": "bula-norte-americana-do-leqembi",
+   "tipo": "bula",
+   "ref": "Bula de norte-americana do Leqembi. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula norte-americana do Leqembi"
+   ],
+   "anvisa": "norte-americana do Leqembi"
+  },
+  {
+   "id": "bula-propranolol",
+   "tipo": "bula",
+   "ref": "Bula de propranolol. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bula propranolol"
+   ],
+   "anvisa": "propranolol"
+  },
+  {
+   "id": "bula-ozempic-wegovy-e-rybelsus",
+   "tipo": "bula",
+   "ref": "Bula de Ozempic, Wegovy e Rybelsus. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bulas Ozempic, Wegovy e Rybelsus (Anvisa)"
+   ],
+   "anvisa": "Ozempic"
+  },
+  {
+   "id": "bula-victoza-e-saxenda",
+   "tipo": "bula",
+   "ref": "Bula de Victoza e Saxenda. Bulário eletrônico da Anvisa.",
+   "apelidos": [
+    "Bulas Victoza e Saxenda (Anvisa)"
+   ],
+   "anvisa": "Victoza"
+  },
+  {
+   "id": "cpic-guideline-for-tcas-2016",
+   "tipo": "diretriz",
+   "ref": "CPIC Guideline for TCAs 2016.",
+   "apelidos": [
+    "CPIC Guideline for TCAs 2016"
+   ],
+   "ano": 2016
+  },
+  {
+   "id": "cpic-hla-e-carbamazepina-2017",
+   "tipo": "diretriz",
+   "ref": "CPIC HLA e carbamazepina 2017.",
+   "apelidos": [
+    "CPIC HLA e carbamazepina 2017"
+   ],
+   "ano": 2017
+  },
+  {
+   "id": "cochrane-rosner-et-al-2010",
+   "tipo": "revisao",
+   "ref": "Cochrane (Rösner et al., 2010).",
+   "apelidos": [
+    "Cochrane (Rösner et al., 2010)"
+   ],
+   "ano": 2010,
+   "pubmed": "Rösner Cochrane 2010"
+  },
+  {
+   "id": "cochrane-antidepressants-for-smoking-cessation-2",
+   "tipo": "revisao",
+   "ref": "Cochrane: antidepressants for smoking cessation 2020.",
+   "apelidos": [
+    "Cochrane: antidepressants for smoking cessation 2020"
+   ],
+   "ano": 2020,
+   "pubmed": "Cochrane antidepressants for smoking cessation 2020"
+  },
+  {
+   "id": "cochrane-nicotine-replacement-therapy-2018",
+   "tipo": "revisao",
+   "ref": "Cochrane: nicotine replacement therapy 2018.",
+   "apelidos": [
+    "Cochrane: nicotine replacement therapy 2018"
+   ],
+   "ano": 2018,
+   "pubmed": "Cochrane nicotine replacement therapy 2018"
+  },
+  {
+   "id": "daly-ej-et-al-sustain-1-jama-psychiatry-2019",
+   "tipo": "ensaio",
+   "ref": "Daly EJ et al. SUSTAIN-1. JAMA Psychiatry 2019.",
+   "apelidos": [
+    "Daly EJ et al. SUSTAIN-1. JAMA Psychiatry 2019"
+   ],
+   "ano": 2019,
+   "pubmed": "Daly EJ SUSTAIN-1 JAMA Psychiatry 2019"
+  },
+  {
+   "id": "detke-et-al-bmc-psychiatry-2010",
+   "tipo": "artigo",
+   "ref": "Detke et al., BMC Psychiatry 2010.",
+   "apelidos": [
+    "Detke et al., BMC Psychiatry 2010"
+   ],
+   "ano": 2010,
+   "pubmed": "Detke BMC Psychiatry 2010"
+  },
+  {
+   "id": "diretriz-da-sociedade-brasileira-de-diabetes-202",
+   "tipo": "diretriz",
+   "ref": "Diretriz da Sociedade Brasileira de Diabetes 2023.",
+   "apelidos": [
+    "Diretriz da Sociedade Brasileira de Diabetes 2023"
+   ],
+   "ano": 2023
+  },
+  {
+   "id": "diretrizes-abead",
+   "tipo": "diretriz",
+   "ref": "Diretrizes ABEAD.",
+   "apelidos": [
+    "Diretrizes ABEAD"
+   ]
+  },
+  {
+   "id": "diretrizes-sbpt",
+   "tipo": "diretriz",
+   "ref": "Diretrizes SBPT.",
+   "apelidos": [
+    "Diretrizes SBPT"
+   ]
+  },
+  {
+   "id": "diretrizes-de-abstinencia-alcoolica-abp-abead",
+   "tipo": "diretriz",
+   "ref": "Diretrizes de abstinência alcoólica ABP/ABEAD.",
+   "apelidos": [
+    "Diretrizes de abstinência alcoólica ABP/ABEAD"
+   ]
+  },
+  {
+   "id": "ema-prac-2015-hidroxizina-e-qt",
+   "tipo": "normativa",
+   "ref": "EMA PRAC 2015 (hidroxizina e QT).",
+   "apelidos": [
+    "EMA PRAC 2015 (hidroxizina e QT)"
+   ],
+   "ano": 2015
+  },
+  {
+   "id": "ema-prac-2023-topiramato-na-gestacao",
+   "tipo": "normativa",
+   "ref": "EMA PRAC 2023 (topiramato na gestação).",
+   "apelidos": [
+    "EMA PRAC 2023 (topiramato na gestação)"
+   ],
+   "ano": 2023
+  },
+  {
+   "id": "ema-prac-abril-de-2024-ideacao-suicida",
+   "tipo": "normativa",
+   "ref": "EMA PRAC, abril de 2024 (ideação suicida).",
+   "apelidos": [
+    "EMA PRAC, abril de 2024 (ideação suicida)"
+   ],
+   "ano": 2024
+  },
+  {
+   "id": "ema-prac-junho-de-2025-naion",
+   "tipo": "normativa",
+   "ref": "EMA PRAC, junho de 2025 (NAION).",
+   "apelidos": [
+    "EMA PRAC, junho de 2025 (NAION)"
+   ],
+   "ano": 2025
+  },
+  {
+   "id": "bula-ema-smpc-circadin-e-slenyto",
+   "tipo": "bula",
+   "ref": "EMA SmPC Circadin e Slenyto.",
+   "apelidos": [
+    "EMA SmPC Circadin e Slenyto"
+   ]
+  },
+  {
+   "id": "bula-ema-smpc-intuniv",
+   "tipo": "bula",
+   "ref": "EMA SmPC Intuniv.",
+   "apelidos": [
+    "EMA SmPC Intuniv"
+   ]
+  },
+  {
+   "id": "bula-ema-smpc-quviviq",
+   "tipo": "bula",
+   "ref": "EMA SmPC Quviviq.",
+   "apelidos": [
+    "EMA SmPC Quviviq"
+   ]
+  },
+  {
+   "id": "bula-ema-smpc-reagila",
+   "tipo": "bula",
+   "ref": "EMA SmPC Reagila.",
+   "apelidos": [
+    "EMA SmPC Reagila"
+   ]
+  },
+  {
+   "id": "bula-ema-smpc-valdoxan",
+   "tipo": "bula",
+   "ref": "EMA SmPC Valdoxan.",
+   "apelidos": [
+    "EMA SmPC Valdoxan"
+   ]
+  },
+  {
+   "id": "bula-ema-smpc-zypadhera",
+   "tipo": "bula",
+   "ref": "EMA SmPC Zypadhera.",
+   "apelidos": [
+    "EMA SmPC Zypadhera"
+   ]
+  },
+  {
+   "id": "ema-prac-2018-programa-de-prevencao-de-gravidez",
+   "tipo": "normativa",
+   "ref": "EMA/PRAC 2018 (programa de prevenção de gravidez).",
+   "apelidos": [
+    "EMA/PRAC 2018 (programa de prevenção de gravidez)"
+   ],
+   "ano": 2018
+  },
+  {
+   "id": "extrip-workgroup-2015",
+   "tipo": "diretriz",
+   "ref": "EXTRIP Workgroup 2015.",
+   "apelidos": [
+    "EXTRIP Workgroup 2015"
+   ],
+   "ano": 2015
+  },
+  {
+   "id": "eyding-d-et-al-bmj-2010",
+   "tipo": "artigo",
+   "ref": "Eyding D et al. BMJ 2010.",
+   "apelidos": [
+    "Eyding D et al. BMJ 2010"
+   ],
+   "ano": 2010,
+   "pubmed": "Eyding D BMJ 2010"
+  },
+  {
+   "id": "fda-drug-safety-communication-2011-2012",
+   "tipo": "normativa",
+   "ref": "FDA Drug Safety Communication 2011/2012.",
+   "apelidos": [
+    "FDA Drug Safety Communication 2011/2012"
+   ],
+   "ano": 2012
+  },
+  {
+   "id": "fda-drug-safety-communication-2013-e-2019",
+   "tipo": "normativa",
+   "ref": "FDA Drug Safety Communication 2013 e 2019.",
+   "apelidos": [
+    "FDA Drug Safety Communication 2013 e 2019"
+   ],
+   "ano": 2019
+  },
+  {
+   "id": "fda-drug-safety-communication-2019",
+   "tipo": "normativa",
+   "ref": "FDA Drug Safety Communication 2019.",
+   "apelidos": [
+    "FDA Drug Safety Communication 2019"
+   ],
+   "ano": 2019
+  },
+  {
+   "id": "fda-drug-safety-communication-2021",
+   "tipo": "normativa",
+   "ref": "FDA Drug Safety Communication 2021.",
+   "apelidos": [
+    "FDA Drug Safety Communication 2021"
+   ],
+   "ano": 2021
+  },
+  {
+   "id": "bula-fda-label-abilify",
+   "tipo": "bula",
+   "ref": "FDA label Abilify.",
+   "apelidos": [
+    "FDA label Abilify"
+   ]
+  },
+  {
+   "id": "bula-fda-label-abilify-asimtufii",
+   "tipo": "bula",
+   "ref": "FDA label Abilify Asimtufii.",
+   "apelidos": [
+    "FDA label Abilify Asimtufii"
+   ]
+  },
+  {
+   "id": "bula-fda-label-belsomra",
+   "tipo": "bula",
+   "ref": "FDA label Belsomra.",
+   "apelidos": [
+    "FDA label Belsomra"
+   ]
+  },
+  {
+   "id": "bula-fda-label-dayvigo",
+   "tipo": "bula",
+   "ref": "FDA label Dayvigo.",
+   "apelidos": [
+    "FDA label Dayvigo"
+   ]
+  },
+  {
+   "id": "bula-fda-label-intuniv",
+   "tipo": "bula",
+   "ref": "FDA label Intuniv.",
+   "apelidos": [
+    "FDA label Intuniv"
+   ]
+  },
+  {
+   "id": "bula-fda-label-leqembi",
+   "tipo": "bula",
+   "ref": "FDA label Leqembi.",
+   "apelidos": [
+    "FDA label Leqembi"
+   ]
+  },
+  {
+   "id": "bula-fda-label-lunesta",
+   "tipo": "bula",
+   "ref": "FDA label Lunesta.",
+   "apelidos": [
+    "FDA label Lunesta"
+   ]
+  },
+  {
+   "id": "bula-fda-label-rexulti",
+   "tipo": "bula",
+   "ref": "FDA label Rexulti.",
+   "apelidos": [
+    "FDA label Rexulti"
+   ]
+  },
+  {
+   "id": "bula-fda-label-rozerem",
+   "tipo": "bula",
+   "ref": "FDA label Rozerem.",
+   "apelidos": [
+    "FDA label Rozerem"
+   ]
+  },
+  {
+   "id": "bula-fda-label-saphris",
+   "tipo": "bula",
+   "ref": "FDA label Saphris.",
+   "apelidos": [
+    "FDA label Saphris"
+   ]
+  },
+  {
+   "id": "bula-fda-label-vraylar",
+   "tipo": "bula",
+   "ref": "FDA label Vraylar.",
+   "apelidos": [
+    "FDA label Vraylar"
+   ]
+  },
+  {
+   "id": "bula-fda-label-xenazine",
+   "tipo": "bula",
+   "ref": "FDA label Xenazine.",
+   "apelidos": [
+    "FDA label Xenazine"
+   ]
+  },
+  {
+   "id": "bula-fda-label-zyprexa-relprevv",
+   "tipo": "bula",
+   "ref": "FDA label Zyprexa Relprevv.",
+   "apelidos": [
+    "FDA label Zyprexa Relprevv"
+   ]
+  },
+  {
+   "id": "gassaway-mm-et-al-transl-psychiatry-2014-agonism",
+   "tipo": "artigo",
+   "ref": "Gassaway MM et al. Transl Psychiatry 2014 (agonismo μ).",
+   "apelidos": [
+    "Gassaway MM et al. Transl Psychiatry 2014 (agonismo μ)"
+   ],
+   "ano": 2014,
+   "pubmed": "Gassaway Transl Psychiatry 2014"
+  },
+  {
+   "id": "geffrey-et-al-epilepsia-2015",
+   "tipo": "artigo",
+   "ref": "Geffrey et al., Epilepsia 2015.",
+   "apelidos": [
+    "Geffrey et al., Epilepsia 2015"
+   ],
+   "ano": 2015,
+   "pubmed": "Geffrey Epilepsia 2015"
+  },
+  {
+   "id": "gray-km-et-al-am-j-psychiatry-2012",
+   "tipo": "artigo",
+   "ref": "Gray KM et al. Am J Psychiatry 2012.",
+   "apelidos": [
+    "Gray KM et al. Am J Psychiatry 2012"
+   ],
+   "ano": 2012,
+   "pubmed": "Gray KM Am J Psychiatry 2012"
+  },
+  {
+   "id": "guaiana-g-et-al-cochrane-2010",
+   "tipo": "revisao",
+   "ref": "Guaiana G et al. Cochrane 2010.",
+   "apelidos": [
+    "Guaiana G et al. Cochrane 2010"
+   ],
+   "ano": 2010,
+   "pubmed": "Guaiana G Cochrane 2010"
+  },
+  {
+   "id": "hendershot-cs-et-al-jama-psychiatry-2025-transto",
+   "tipo": "artigo",
+   "ref": "Hendershot CS et al. JAMA Psychiatry 2025 (transtorno por uso de álcool).",
+   "apelidos": [
+    "Hendershot CS et al. JAMA Psychiatry 2025 (transtorno por uso de álcool)"
+   ],
+   "ano": 2025,
+   "pubmed": "Hendershot CS JAMA Psychiatry 2025"
+  },
+  {
+   "id": "howard-r-et-al-domino-ad-2012",
+   "tipo": "ensaio",
+   "ref": "Howard R et al. DOMINO-AD 2012.",
+   "apelidos": [
+    "Howard R et al. DOMINO-AD 2012"
+   ],
+   "ano": 2012,
+   "pubmed": "Howard R DOMINO-AD 2012"
+  },
+  {
+   "id": "huf-g-et-al-cochrane-2016",
+   "tipo": "revisao",
+   "ref": "Huf G et al. Cochrane 2016.",
+   "apelidos": [
+    "Huf G et al. Cochrane 2016"
+   ],
+   "ano": 2016,
+   "pubmed": "Huf G Cochrane 2016"
+  },
+  {
+   "id": "ictq-2026-ems-idorsia",
+   "tipo": "normativa",
+   "ref": "ICTQ 2026 (EMS/Idorsia).",
+   "apelidos": [
+    "ICTQ 2026 (EMS/Idorsia)"
+   ],
+   "ano": 2026
+  },
+  {
+   "id": "jastreboff-am-et-al-nejm-2022-surmount-1",
+   "tipo": "ensaio",
+   "ref": "Jastreboff AM et al. NEJM 2022 (SURMOUNT-1).",
+   "apelidos": [
+    "Jastreboff AM et al. NEJM 2022 (SURMOUNT-1)"
+   ],
+   "ano": 2022,
+   "pubmed": "Jastreboff AM NEJM 2022 SURMOUNT-1"
+  },
+  {
+   "id": "johnson-ba-et-al-jama-2007",
+   "tipo": "artigo",
+   "ref": "Johnson BA et al. JAMA 2007.",
+   "apelidos": [
+    "Johnson BA et al. JAMA 2007"
+   ],
+   "ano": 2007,
+   "pubmed": "Johnson BA JAMA 2007"
+  },
+  {
+   "id": "jonas-de-et-al-jama-2014",
+   "tipo": "artigo",
+   "ref": "Jonas DE et al. JAMA 2014.",
+   "apelidos": [
+    "Jonas DE et al. JAMA 2014"
+   ],
+   "ano": 2014,
+   "pubmed": "Jonas DE JAMA 2014"
+  },
+  {
+   "id": "larsen-jr-et-al-jama-psychiatry-2017",
+   "tipo": "artigo",
+   "ref": "Larsen JR et al. JAMA Psychiatry 2017.",
+   "apelidos": [
+    "Larsen JR et al. JAMA Psychiatry 2017"
+   ],
+   "ano": 2017,
+   "pubmed": "Larsen JR JAMA Psychiatry 2017"
+  },
+  {
+   "id": "lincoff-am-et-al-nejm-2023-select",
+   "tipo": "ensaio",
+   "ref": "Lincoff AM et al. NEJM 2023 (SELECT).",
+   "apelidos": [
+    "Lincoff AM et al. NEJM 2023 (SELECT)"
+   ],
+   "ano": 2023,
+   "pubmed": "Lincoff AM NEJM 2023 SELECT"
+  },
+  {
+   "id": "loebel-a-et-al-prevail-2014",
+   "tipo": "ensaio",
+   "ref": "Loebel A et al. PREVAIL 2014.",
+   "apelidos": [
+    "Loebel A et al. PREVAIL 2014"
+   ],
+   "ano": 2014,
+   "pubmed": "Loebel A PREVAIL 2014"
+  },
+  {
+   "id": "malhi-gs-et-al-isbd-igsli-2017",
+   "tipo": "ensaio",
+   "ref": "Malhi GS et al. ISBD/IGSLi 2017.",
+   "apelidos": [
+    "Malhi GS et al. ISBD/IGSLi 2017"
+   ],
+   "ano": 2017,
+   "pubmed": "Malhi GS ISBD/IGSLi 2017"
+  },
+  {
+   "id": "malhotra-a-et-al-nejm-2024-surmount-osa",
+   "tipo": "ensaio",
+   "ref": "Malhotra A et al. NEJM 2024 (SURMOUNT-OSA).",
+   "apelidos": [
+    "Malhotra A et al. NEJM 2024 (SURMOUNT-OSA)"
+   ],
+   "ano": 2024,
+   "pubmed": "Malhotra A NEJM 2024 SURMOUNT-OSA"
+  },
+  {
+   "id": "marso-sp-et-al-nejm-2016-leader",
+   "tipo": "ensaio",
+   "ref": "Marso SP et al. NEJM 2016 (LEADER).",
+   "apelidos": [
+    "Marso SP et al. NEJM 2016 (LEADER)"
+   ],
+   "ano": 2016,
+   "pubmed": "Marso SP NEJM 2016 LEADER"
+  },
+  {
+   "id": "marso-sp-et-al-nejm-2016-sustain-6",
+   "tipo": "ensaio",
+   "ref": "Marso SP et al. NEJM 2016 (SUSTAIN-6).",
+   "apelidos": [
+    "Marso SP et al. NEJM 2016 (SUSTAIN-6)"
+   ],
+   "ano": 2016,
+   "pubmed": "Marso SP NEJM 2016 SUSTAIN-6"
+  },
+  {
+   "id": "mason-bj-et-al-jama-intern-med-2014",
+   "tipo": "artigo",
+   "ref": "Mason BJ et al. JAMA Intern Med 2014.",
+   "apelidos": [
+    "Mason BJ et al. JAMA Intern Med 2014"
+   ],
+   "ano": 2014,
+   "pubmed": "Mason BJ JAMA Intern Med 2014"
+  },
+  {
+   "id": "mcshane-r-et-al-cochrane-2019",
+   "tipo": "revisao",
+   "ref": "McShane R et al. Cochrane 2019.",
+   "apelidos": [
+    "McShane R et al. Cochrane 2019"
+   ],
+   "ano": 2019,
+   "pubmed": "McShane R Cochrane 2019"
+  },
+  {
+   "id": "montgomery-sa-et-al-revive-2014",
+   "tipo": "ensaio",
+   "ref": "Montgomery SA et al. REVIVE 2014.",
+   "apelidos": [
+    "Montgomery SA et al. REVIVE 2014"
+   ],
+   "ano": 2014,
+   "pubmed": "Montgomery SA REVIVE 2014"
+  },
+  {
+   "id": "nemeth-g-et-al-lancet-2017",
+   "tipo": "artigo",
+   "ref": "Németh G et al. Lancet 2017.",
+   "apelidos": [
+    "Németh G et al. Lancet 2017"
+   ],
+   "ano": 2017,
+   "pubmed": "Németh G Lancet 2017"
+  },
+  {
+   "id": "packer-m-et-al-nejm-2025-summit",
+   "tipo": "ensaio",
+   "ref": "Packer M et al. NEJM 2025 (SUMMIT).",
+   "apelidos": [
+    "Packer M et al. NEJM 2025 (SUMMIT)"
+   ],
+   "ano": 2025,
+   "pubmed": "Packer M NEJM 2025 SUMMIT"
+  },
+  {
+   "id": "penninga-ei-et-al-basic-clin-pharmacol-toxicol-2",
+   "tipo": "artigo",
+   "ref": "Penninga EI et al. Basic Clin Pharmacol Toxicol 2016.",
+   "apelidos": [
+    "Penninga EI et al. Basic Clin Pharmacol Toxicol 2016"
+   ],
+   "ano": 2016,
+   "pubmed": "Penninga EI Basic Clin Pharmacol Toxicol 2016"
+  },
+  {
+   "id": "pi-sunyer-x-et-al-nejm-2015-scale",
+   "tipo": "ensaio",
+   "ref": "Pi-Sunyer X et al. NEJM 2015 (SCALE).",
+   "apelidos": [
+    "Pi-Sunyer X et al. NEJM 2015 (SCALE)"
+   ],
+   "ano": 2015,
+   "pubmed": "Pi-Sunyer X NEJM 2015 SCALE"
+  },
+  {
+   "id": "popova-v-et-al-transform-2-am-j-psychiatry-2019",
+   "tipo": "ensaio",
+   "ref": "Popova V et al. TRANSFORM-2. Am J Psychiatry 2019.",
+   "apelidos": [
+    "Popova V et al. TRANSFORM-2. Am J Psychiatry 2019"
+   ],
+   "ano": 2019,
+   "pubmed": "Popova V TRANSFORM-2 Am J Psychiatry 2019"
+  },
+  {
+   "id": "porsteinsson-ap-et-al-citad-jama-2014",
+   "tipo": "artigo",
+   "ref": "Porsteinsson AP et al. CitAD. JAMA 2014.",
+   "apelidos": [
+    "Porsteinsson AP et al. CitAD. JAMA 2014"
+   ],
+   "ano": 2014,
+   "pubmed": "Porsteinsson AP CitAD JAMA 2014"
+  },
+  {
+   "id": "rdc-anvisa-2021-suplementos-alimentares",
+   "tipo": "normativa",
+   "ref": "RDC Anvisa 2021 (suplementos alimentares).",
+   "apelidos": [
+    "RDC Anvisa 2021 (suplementos alimentares)"
+   ],
+   "ano": 2021
+  },
+  {
+   "id": "rdc-anvisa-855-2024",
+   "tipo": "normativa",
+   "ref": "RDC Anvisa 855/2024.",
+   "apelidos": [
+    "RDC Anvisa 855/2024"
+   ],
+   "ano": 2024
+  },
+  {
+   "id": "ronaldson-kj-et-al-protocolo-de-miocardite-2011",
+   "tipo": "artigo",
+   "ref": "Ronaldson KJ et al. protocolo de miocardite 2011.",
+   "apelidos": [
+    "Ronaldson KJ et al. protocolo de miocardite 2011"
+   ],
+   "ano": 2011,
+   "pubmed": "Ronaldson clozapine myocarditis 2011"
+  },
+  {
+   "id": "rosenberg-r-et-al-sunrise-1-jama-netw-open-2019",
+   "tipo": "ensaio",
+   "ref": "Rosenberg R et al. SUNRISE-1. JAMA Netw Open 2019.",
+   "apelidos": [
+    "Rosenberg R et al. SUNRISE-1. JAMA Netw Open 2019"
+   ],
+   "ano": 2019,
+   "pubmed": "Rosenberg R SUNRISE-1 JAMA Netw Open 2019"
+  },
+  {
+   "id": "sbpt-falta-de-vareniclina-no-brasil",
+   "tipo": "normativa",
+   "ref": "SBPT: falta de vareniclina no Brasil.",
+   "apelidos": [
+    "SBPT: falta de vareniclina no Brasil"
+   ]
+  },
+  {
+   "id": "sienaert-p-et-al-front-psychiatry-2014",
+   "tipo": "artigo",
+   "ref": "Sienaert P et al. Front Psychiatry 2014.",
+   "apelidos": [
+    "Sienaert P et al. Front Psychiatry 2014"
+   ],
+   "ano": 2014,
+   "pubmed": "Sienaert P Front Psychiatry 2014"
+  },
+  {
+   "id": "siskind-d-et-al-diabetes-obes-metab-2019-metanal",
+   "tipo": "metanalise",
+   "ref": "Siskind D et al. Diabetes Obes Metab 2019 (metanálise de agonistas de GLP-1 em usuários de antipsicóticos).",
+   "apelidos": [
+    "Siskind D et al. Diabetes Obes Metab 2019 (metanálise de agonistas de GLP-1 em usuários de antipsicóticos)"
+   ],
+   "ano": 2019,
+   "pubmed": "Siskind D Diabetes Obes Metab 2019"
+  },
+  {
+   "id": "thomson-ad-et-al-alcohol-alcohol-2002",
+   "tipo": "artigo",
+   "ref": "Thomson AD et al. Alcohol Alcohol 2002.",
+   "apelidos": [
+    "Thomson AD et al. Alcohol Alcohol 2002"
+   ],
+   "ano": 2002,
+   "pubmed": "Thomson AD Alcohol Alcohol 2002"
+  },
+  {
+   "id": "wfsbp-anxiety-guidelines-2023",
+   "tipo": "diretriz",
+   "ref": "WFSBP Anxiety Guidelines 2023.",
+   "apelidos": [
+    "WFSBP Anxiety Guidelines 2023"
+   ],
+   "ano": 2023
+  },
+  {
+   "id": "wilding-jph-et-al-nejm-2021-step-1",
+   "tipo": "ensaio",
+   "ref": "Wilding JPH et al. NEJM 2021 (STEP 1).",
+   "apelidos": [
+    "Wilding JPH et al. NEJM 2021 (STEP 1)"
+   ],
+   "ano": 2021,
+   "pubmed": "Wilding JPH NEJM 2021 STEP 1"
+  },
+  {
+   "id": "de-silva-va-et-al-bmc-psychiatry-2016-metanalise",
+   "tipo": "metanalise",
+   "ref": "de Silva VA et al. BMC Psychiatry 2016 (metanálise).",
+   "apelidos": [
+    "de Silva VA et al. BMC Psychiatry 2016 (metanálise)"
+   ],
+   "ano": 2016,
+   "pubmed": "de Silva BMC Psychiatry 2016 meta-analysis"
+  },
+  {
+   "id": "nota-de-comercializacao-da-ficha",
+   "tipo": "normativa",
+   "ref": "nota de comercialização da ficha.",
+   "apelidos": [
+    "nota de comercialização da ficha"
+   ]
+  }
+ ]
+}

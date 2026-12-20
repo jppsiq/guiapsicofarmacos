@@ -1,0 +1,653 @@
+{
+ "id": "mdma",
+ "nome": "Terapia assistida por MDMA",
+ "nome_curto": "MDMA",
+ "siglas": [
+  "MDMA-AT"
+ ],
+ "sinonimos": [
+  "3,4-metilenodioximetanfetamina",
+  "midomafetamina",
+  "ecstasy",
+  "empatógeno",
+  "entactógeno"
+ ],
+ "grupo": "psicodelicos",
+ "situacao": "X",
+ "situacao_nota": "Investigacional. O MDMA consta da Lista F2 (psicotrópicos de uso proscrito) da RDC Anvisa 999/2025. Não há medicamento registrado nem norma do CFM; uso apenas em pesquisa aprovada pelo sistema CEP/Conep com autorização da Anvisa.",
+ "evidencia_global": "B",
+ "relacionadas": [
+  "psilocibina",
+  "lsd-ayahuasca-ibogaina",
+  "bloqueio-ganglio-estrelado",
+  "cetamina"
+ ],
+ "farmacos_ficha": [],
+ "resumo": {
+  "uma_frase": "Duas ou três sessões de 8 horas com MDMA oral, intercaladas em um curso de psicoterapia para TEPT; dois ensaios de fase 3 mostraram grande redução de sintomas, mas falhas de cegamento e de condução impediram o registro.",
+  "paragrafo": "O MDMA é um liberador de serotonina, noradrenalina e dopamina que reduz o medo e aumenta a confiança por algumas horas, sem a distorção perceptiva intensa dos psicodélicos clássicos. A hipótese terapêutica é que esse estado permite ao paciente com TEPT revisitar a memória traumática sem ser dominado por ela. Dois ensaios de fase 3 mostraram redução da CAPS-5 de 9 a 12 pontos a mais que a psicoterapia com placebo. O pedido de registro nos Estados Unidos foi recusado em 2024, com exigência de novo ensaio, por dúvidas sobre cegamento, registro de eventos adversos e condução dos estudos. No Brasil houve um estudo-piloto; não há acesso assistencial.",
+  "para_quem": "Em pesquisa: TEPT moderado a grave, em geral crônico e com falha de tratamentos anteriores. Estudos iniciais em ansiedade social no autismo, em transtorno por uso de álcool e em terapia de casal.",
+  "como_e_feito": "Três encontros de preparação; 2 a 3 sessões de dosagem com 80 a 120 mg por via oral e reforço de metade da dose após 1,5 a 2 horas, com dois terapeutas; três encontros de integração após cada sessão. Curso total de cerca de 12 a 18 semanas."
+ },
+ "comparador": {
+  "sessoes": "2 a 3 sessões de dosagem e cerca de 12 encontros de psicoterapia",
+  "duracao": "8 horas por sessão de dosagem",
+  "anestesia": "Não; paciente acordado, com dois terapeutas",
+  "inicio_efeito": "Após a primeira sessão; avaliação principal em 18 semanas",
+  "resposta": "Redução clinicamente relevante em 86% contra 69% (psicoterapia com placebo)",
+  "remissao": "Perda do diagnóstico em 67% a 71% contra 32% a 48%",
+  "durabilidade": "Ganhos mantidos por 6 a 12 meses ou mais em seguimentos não cegos",
+  "custo": "Não se aplica (pesquisa)",
+  "acesso": "Indisponível no Brasil fora de pesquisa"
+ },
+ "visao_geral": {
+  "texto": "As psicoterapias focadas no trauma são o tratamento de escolha do TEPT, mas cerca de um terço dos pacientes não as tolera ou não responde: a exposição à memória desperta tanto medo e vergonha que a pessoa evita, dissocia ou abandona. A terapia assistida por MDMA tenta resolver esse problema por via farmacológica. Sob o efeito, o paciente mantém a lucidez e a memória, mas com menos medo, mais autocompaixão e mais confiança nos terapeutas.\n\nO modelo é o de uma psicoterapia potencializada por um fármaco, e não o de um fármaco com apoio psicológico. Isso torna a avaliação difícil: o que funciona é a substância, a psicoterapia intensiva de dezenas de horas ou a combinação. Os ensaios compararam MDMA com placebo sobre a mesma psicoterapia, mas quase todos os participantes souberam o que tinham recebido. As agências reguladoras e avaliadores independentes concluíram que o benefício é plausível e ainda não demonstrado com segurança.",
+  "historia": "Sintetizado em 1912, o MDMA foi usado por psicoterapeutas nos Estados Unidos nos anos 1970 e 1980 antes da proibição em 1985. A retomada da pesquisa foi conduzida por uma organização sem fins lucrativos, com seis ensaios de fase 2 e dois de fase 3 (publicados em 2021 e 2023). Em 2024, o pedido de registro foi recusado, e três artigos do programa foram retratados por violações éticas em um centro. A Austrália permite desde 2023 a prescrição por psiquiatras credenciados para TEPT, e a Nova Zelândia autorizou o mesmo em setembro de 2026. O pedido de registro nos Estados Unidos foi reapresentado em agosto de 2026, sem novo ensaio de fase 3."
+ },
+ "mecanismo": {
+  "texto": "O MDMA entra no terminal pré-sináptico pelo transportador de serotonina (SERT) e inverte seu funcionamento, além de deslocar a serotonina das vesículas. O resultado é uma liberação maciça de serotonina na fenda, com efeito semelhante e menor sobre noradrenalina e dopamina. A serotonina liberada ativa receptores 5-HT1A e 5-HT2A e desencadeia a liberação de ocitocina, prolactina e cortisol.\n\nEm neuroimagem, o MDMA reduz a reatividade da amígdala a estímulos ameaçadores e aumenta a conectividade entre amígdala e hipocampo. Na clínica, isso corresponde a recordar o trauma com detalhes e com emoção, mas sem o terror e sem dissociação. Em camundongos, o MDMA reabre um período crítico de aprendizado de recompensa social dependente de ocitocina, o que sustenta a hipótese de uma janela de plasticidade para a extinção do medo e para a reconsolidação da memória.",
+  "pontos": [
+   "Liberador de serotonina por inversão do SERT; efeito menor em noradrenalina e dopamina",
+   "Liberação de ocitocina: confiança e proximidade",
+   "Menor reatividade da amígdala a ameaça",
+   "Facilita extinção do medo e reconsolidação em modelos animais",
+   "Metabolismo por CYP2D6, que o próprio MDMA inibe: cinética não linear",
+   "Meia-vida de 8 a 9 horas"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "TEPT",
+   "populacao": "Adultos com TEPT moderado a grave",
+   "papel": "U",
+   "evidencia": "B",
+   "status": "investigacional",
+   "texto": "Em dois ensaios de fase 3 (n = 90 e n = 104), três sessões com MDMA reduziram a CAPS-5 em 24,4 e 23,7 pontos, contra 13,9 e 14,8 com placebo e a mesma psicoterapia. A perda do diagnóstico ocorreu em 67% e 71%, contra 32% e 48%. O segundo ensaio incluiu amostra mais diversa e casos moderados.",
+   "fontes": [
+    "mitchell2021",
+    "mitchell2023"
+   ]
+  },
+  {
+   "condicao": "TEPT",
+   "populacao": "Subtipo dissociativo, trauma na infância, comorbidade com álcool",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Análises de subgrupo sugerem efeito semelhante ou maior no subtipo dissociativo e em quem tem história de trauma precoce, grupos que respondem pior às terapias convencionais.",
+   "fontes": [
+    "mitchell2021"
+   ]
+  },
+  {
+   "condicao": "Fobia social",
+   "populacao": "Adultos autistas com ansiedade social",
+   "papel": "U",
+   "evidencia": "D",
+   "status": "investigacional",
+   "texto": "Ensaio-piloto com 12 participantes mostrou redução ampla da ansiedade social, mantida em 6 meses.",
+   "fontes": [
+    "danforth2018"
+   ]
+  },
+  {
+   "condicao": "Alcoolismo",
+   "populacao": "Adultos após desintoxicação",
+   "papel": "U",
+   "evidencia": "D",
+   "status": "investigacional",
+   "texto": "Estudo aberto de segurança com 14 pessoas mostrou boa tolerabilidade e redução do consumo em 9 meses.",
+   "fontes": [
+    "sessa2021"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "MDMA na Lista F2 da RDC 999/2025. Sem medicamento registrado. Pesquisa exige autorização especial para importação e guarda.",
+  "cfm": "Sem resolução ou parecer. Procedimento experimental: só em protocolo de pesquisa, sem cobrança (Resolução CFM 2.428/2025 e Código de Ética Médica).",
+  "servico_equipe": "Nos ensaios: médico responsável, dois terapeutas com formação no manual do tratamento, sala reservada, monitorização de pressão, frequência e temperatura, e pernoite no local ou com acompanhante em parte dos protocolos.",
+  "sus": "Não disponível.",
+  "privado": "Não disponível. O estudo-piloto brasileiro, com três participantes, foi conduzido em São Paulo dentro do programa internacional de fase 2.",
+  "consentimento": "Termo de pesquisa, com atenção à sugestionabilidade e à vulnerabilidade durante as sessões, às regras de toque e à gravação em vídeo, que nos ensaios serviu para supervisão e revelou as violações de conduta.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia_texto": "O conjunto de ensaios mostra um tamanho de efeito grande entre grupos (d de 0,7 a 0,9) sobre um comparador ativo e intensivo. As críticas que impediram o registro são metodológicas. O cegamento falhou: cerca de 90% dos participantes do grupo ativo e 75% do grupo placebo identificaram a alocação. Uma parcela dos participantes (cerca de 40% na fase 3) já tinha usado MDMA, o que sugere expectativa favorável. Efeitos como euforia, que interessam à avaliação de potencial de abuso, não foram registrados de forma sistemática. Houve relato de pressão sobre participantes para não reportar desfechos negativos e um caso documentado de abuso por terapeutas. A durabilidade foi medida em seguimento com perdas e sem cegamento.\n\nUma revisão independente de custo-efetividade concluiu que a evidência era insuficiente para estimar o benefício líquido. Diretrizes de TEPT mantêm as psicoterapias focadas no trauma e os ISRS como primeira linha e tratam o MDMA como intervenção em investigação.",
+ "evidencia": [
+  {
+   "desfecho": "CAPS-5 em 18 semanas, TEPT grave",
+   "comparador": "MDMA contra placebo, ambos com psicoterapia (n = 90)",
+   "resultado": "Redução de 24,4 contra 13,9 pontos; d = 0,91",
+   "nnt": "Perda do diagnóstico: cerca de 3",
+   "durabilidade": "·",
+   "fontes": [
+    "mitchell2021"
+   ]
+  },
+  {
+   "desfecho": "CAPS-5 em 18 semanas, TEPT moderado a grave",
+   "comparador": "MDMA contra placebo, ambos com psicoterapia (n = 104)",
+   "resultado": "Redução de 23,7 contra 14,8 pontos; d = 0,7",
+   "nnt": "Perda do diagnóstico: cerca de 4",
+   "durabilidade": "·",
+   "fontes": [
+    "mitchell2023"
+   ]
+  },
+  {
+   "desfecho": "Durabilidade",
+   "comparador": "Seguimento de 12 meses dos ensaios de fase 2",
+   "resultado": "Perda do diagnóstico em 67% em 12 meses, contra 56% ao fim do tratamento (artigo retratado em 2024 por violações éticas em um centro)",
+   "nnt": "·",
+   "durabilidade": "12 meses, sem grupo de comparação",
+   "fontes": [
+    "jerome2020"
+   ]
+  },
+  {
+   "desfecho": "Síntese e certeza da evidência",
+   "comparador": "Revisão independente",
+   "resultado": "Evidência classificada como insuficiente por risco de viés de cegamento e de relato",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "icer2024"
+   ]
+  },
+  {
+   "desfecho": "Viabilidade no Brasil",
+   "comparador": "Estudo aberto (n = 3)",
+   "resultado": "Redução da CAPS-4 em todos os participantes, sem eventos graves",
+   "nnt": "·",
+   "durabilidade": "2 meses",
+   "fontes": [
+    "jardim2021"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "O MDMA é um simpaticomimético: os critérios cardiovasculares são mais estritos que os da psilocibina.",
+  "absolutas": [
+   {
+    "item": "Hipertensão não controlada, coronariopatia, arritmia, insuficiência cardíaca, AVC ou aneurisma",
+    "conduta": "Não incluir. A dose eleva a pressão sistólica em 20 a 40 mmHg e a frequência em 20 a 30 bpm."
+   },
+   {
+    "item": "Uso de IMAO nas últimas 2 semanas",
+    "conduta": "Não associar: síndrome serotoninérgica e crise hipertensiva potencialmente fatais."
+   },
+   {
+    "item": "Psicose ou transtorno bipolar tipo I",
+    "conduta": "Não incluir."
+   },
+   {
+    "item": "Gestação e lactação",
+    "conduta": "Não incluir."
+   },
+   {
+    "item": "Insuficiência hepática relevante",
+    "conduta": "Não incluir."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "QTc prolongado ou uso de fármacos que o prolongam",
+    "conduta": "ECG na triagem; exclusão conforme protocolo."
+   },
+   {
+    "item": "Hiponatremia prévia ou risco (mulheres, uso de ISRS, polidipsia)",
+    "conduta": "Orientar ingestão hídrica moderada na sessão."
+   },
+   {
+    "item": "Transtorno por uso de substâncias ativo",
+    "conduta": "Excluído na maioria dos ensaios."
+   },
+   {
+    "item": "Risco de suicídio alto",
+    "conduta": "A elaboração do trauma pode aumentar a ideação de forma transitória; exige plano de segurança."
+   },
+   {
+    "item": "Glaucoma de ângulo fechado, hipertireoidismo, epilepsia",
+    "conduta": "Exclusão ou avaliação individual."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "texto": "A triagem é médica e psiquiátrica; a preparação segue manual de psicoterapia.",
+  "anamnese": [
+   "História do trauma em nível suficiente para o plano, sem exigir narrativa detalhada antes da hora",
+   "Dissociação, autolesão e tentativas prévias",
+   "História cardiovascular e familiar de morte súbita",
+   "Uso de substâncias, inclusive ecstasy",
+   "Fármacos serotoninérgicos e inibidores de CYP2D6"
+  ],
+  "exames": [
+   "ECG",
+   "Pressão arterial e frequência cardíaca",
+   "Hemograma, eletrólitos, função hepática, renal e tireoidiana",
+   "Teste de gravidez",
+   "Triagem toxicológica"
+  ],
+  "avaliacao": [
+   "Três encontros de preparação de 90 minutos",
+   "Plano de segurança para o período entre sessões",
+   "Combinação sobre toque, pernoite e acompanhante"
+  ],
+  "escalas_basais": [
+   "CAPS-5 ou PCL-5",
+   "PHQ-9",
+   "C-SSRS"
+  ],
+  "ajuste_farmacos": "Os ensaios exigiram retirada de todos os psicofármacos com pelo menos cinco meias-vidas de antecedência. ISRS e IRSN ocupam o SERT e reduzem muito o efeito do MDMA; quem os usou recentemente responde menos.",
+  "ref_compartilhado": [
+   "avaliacao-clinica-geral"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Sala reservada com cama ou sofá, viseira e música opcionais, monitor de pressão e termômetro, bebida com eletrólitos, medicação de resgate.",
+  "passos": [
+   {
+    "titulo": "Dose inicial",
+    "texto": "Pela manhã, 80 mg na primeira sessão e 120 mg nas seguintes, por via oral. O efeito começa em 30 a 60 minutos com calor, leveza, relaxamento da musculatura do tronco e, ao mesmo tempo, tensão na mandíbula."
+   },
+   {
+    "titulo": "Dose de reforço",
+    "texto": "Entre 1,5 e 2 horas, oferece-se metade da dose inicial (40 ou 60 mg) para prolongar o platô, se o paciente e a equipe concordarem."
+   },
+   {
+    "titulo": "Trabalho terapêutico",
+    "texto": "O paciente alterna períodos de introspecção, com viseira e música, e períodos de conversa. A postura dos terapeutas é não diretiva: seguem o que surge, sem conduzir à memória traumática. Em geral o próprio paciente chega a ela e consegue narrá-la com emoção e sem pânico. São frequentes o choro, a raiva, a sensação de luto e, depois, de alívio e de compaixão por si.",
+    "figura": "psi-sessao"
+   },
+   {
+    "titulo": "Fim da sessão",
+    "texto": "O efeito declina a partir de 4 a 5 horas. O paciente permanece até 8 horas, é reavaliado e sai com acompanhante ou pernoita. Contato telefônico diário por uma semana em parte dos protocolos."
+   },
+   {
+    "titulo": "Integração",
+    "texto": "Três encontros de 90 minutos após cada sessão de dosagem, o primeiro no dia seguinte. É nesse período que surgem cansaço, humor baixo e ansiedade, e que o material da sessão é elaborado."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Dose",
+    "valor": "80 a 120 mg, com reforço de 40 a 60 mg após 1,5 a 2 h",
+    "nota": "Total de 120 a 180 mg por sessão"
+   },
+   {
+    "nome": "Sessões de dosagem",
+    "valor": "3, com intervalo de 3 a 5 semanas",
+    "nota": "Fase 2: 2 a 3"
+   },
+   {
+    "nome": "Início, pico e duração",
+    "valor": "30 a 60 min; 2 a 3 h; 6 a 8 h com reforço",
+    "nota": "·"
+   },
+   {
+    "nome": "Psicoterapia",
+    "valor": "3 encontros de preparação e 9 de integração",
+    "nota": "Cerca de 40 horas de contato com dois terapeutas"
+   }
+  ],
+  "individualizacao": "Metabolizadores lentos de CYP2D6 e usuários de inibidores (paroxetina, fluoxetina, bupropiona) têm exposição maior. A dose de reforço é opcional. Não há ajuste formal por peso."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Preparação",
+    "sessoes": "3 encontros de 90 minutos",
+    "frequencia": "Semanal",
+    "objetivo": "Aliança, plano de segurança e explicação do processo."
+   },
+   {
+    "nome": "Ciclos de dosagem e integração",
+    "sessoes": "3 ciclos: 1 sessão de 8 horas e 3 encontros de integração",
+    "frequencia": "Um ciclo a cada 3 a 5 semanas",
+    "objetivo": "Processamento da memória traumática."
+   },
+   {
+    "nome": "Avaliação final",
+    "sessoes": "CAPS-5 por avaliador independente",
+    "frequencia": "Cerca de 18 semanas do início",
+    "objetivo": "Desfecho principal."
+   }
+  ],
+  "criterios_resposta": "Redução de 10 pontos ou mais na CAPS-5 (resposta clinicamente relevante); perda do diagnóstico; remissão com CAPS-5 até 11.",
+  "quando_trocar": "Fora de pesquisa, a conduta no TEPT resistente é rever a psicoterapia focada no trauma (exposição prolongada, processamento cognitivo, EMDR), otimizar ISRS ou venlafaxina, e tratar pesadelos e comorbidades."
+ },
+ "anestesia_monitorizacao": {
+  "texto": "Sem sedação. O risco agudo é cardiovascular e térmico.",
+  "farmacos": [
+   {
+    "nome": "Ansiedade intensa",
+    "dose": "Benzodiazepínico oral em dose baixa",
+    "nota": "Raramente necessário"
+   },
+   {
+    "nome": "Hipertensão acentuada e sintomática",
+    "dose": "Anti-hipertensivo conforme protocolo",
+    "nota": "Evitar betabloqueador isolado"
+   }
+  ],
+  "monitorar": [
+   "Pressão, frequência cardíaca e temperatura antes da dose, antes do reforço e ao fim; mais vezes se alteradas",
+   "Ingestão de líquidos: oferecer com moderação, sem estimular excesso",
+   "Estado mental e ideação suicida ao fim da sessão"
+  ],
+  "criterios_alta": [
+   "Efeitos subjetivos resolvidos ou mínimos",
+   "Pressão, frequência e temperatura próximas do basal",
+   "Sem ideação suicida ativa",
+   "Acompanhante ou pernoite",
+   "Não dirigir até o dia seguinte"
+  ]
+ },
+ "efeitos_adversos_texto": "Os efeitos do dia da dose são previsíveis e simpaticomiméticos. Os dos dias seguintes são afetivos. Nos ensaios, eventos graves foram raros, mas o registro de alguns tipos de evento foi incompleto.",
+ "efeitos_adversos": [
+  {
+   "nome": "Tensão muscular e bruxismo",
+   "frequencia": "60% e 15% a 30%",
+   "descricao": "Contração da mandíbula, ranger de dentes, rigidez de pescoço e ombros, pernas inquietas. O paciente pode morder a mucosa da boca sem perceber.",
+   "mecanismo": "Efeito serotoninérgico e noradrenérgico sobre o tônus motor.",
+   "manejo": "Aviso prévio; magnésio é usado sem evidência; resolve em 24 horas."
+  },
+  {
+   "nome": "Diminuição do apetite, náusea",
+   "frequencia": "30% a 50%",
+   "descricao": "Falta de fome durante todo o dia, enjoo na subida do efeito.",
+   "mecanismo": "Serotoninérgico.",
+   "manejo": "Lanches leves disponíveis."
+  },
+  {
+   "nome": "Sudorese, sensação de frio ou calor, aumento de temperatura",
+   "frequencia": "20% a 30%",
+   "descricao": "Ondas de calor com suor ou calafrios; a temperatura sobe em média 0,5 °C. Hipertermia grave é complicação de uso recreativo em ambiente quente e com esforço, e não foi observada nos ensaios.",
+   "mecanismo": "Termogênese e vasoconstrição cutânea.",
+   "manejo": "Ambiente fresco, cobertor disponível, medir temperatura."
+  },
+  {
+   "nome": "Hipertensão e taquicardia",
+   "frequencia": "Quase todos",
+   "gravidade": "moderada",
+   "descricao": "Elevação da sistólica de 20 a 40 mmHg e da frequência de 20 a 30 bpm, com pico em 2 horas; palpitação percebida por parte dos pacientes.",
+   "mecanismo": "Liberação de noradrenalina.",
+   "prevencao": "Triagem cardiovascular.",
+   "manejo": "Observação; intervenção apenas se sintomática ou acima do limite do protocolo."
+  },
+  {
+   "nome": "Queda de humor nos dias seguintes",
+   "frequencia": "Variável",
+   "descricao": "Dois a quatro dias após a sessão, o paciente descreve cansaço, tristeza sem motivo claro, irritabilidade, dificuldade de concentração e sono ruim. No uso recreativo esse quadro é conhecido e mais intenso.",
+   "mecanismo": "Depleção transitória de serotonina e impacto do material elaborado.",
+   "manejo": "Aviso prévio, integração, contato telefônico."
+  },
+  {
+   "nome": "Ansiedade, insônia e ideação suicida entre sessões",
+   "frequencia": "Ideação: frequência semelhante nos grupos, com casos de piora",
+   "gravidade": "grave",
+   "descricao": "A abertura da memória traumática pode aumentar por dias as lembranças intrusivas, a angústia e a ideação suicida, sobretudo em quem já a tinha.",
+   "mecanismo": "Processamento incompleto do trauma.",
+   "prevencao": "Plano de segurança, contatos entre sessões.",
+   "manejo": "Avaliação imediata; adiar a sessão seguinte se necessário."
+  },
+  {
+   "nome": "Hiponatremia",
+   "frequencia": "Rara em contexto clínico",
+   "gravidade": "grave",
+   "descricao": "Cefaleia, náusea, confusão e, nos casos graves, crise convulsiva, horas após a dose em quem bebeu muita água.",
+   "mecanismo": "Secreção de vasopressina somada a ingestão hídrica excessiva.",
+   "prevencao": "Líquidos com moderação, de preferência com eletrólitos.",
+   "manejo": "Dosagem de sódio e conduta de emergência."
+  },
+  {
+   "nome": "Potencial de uso indevido",
+   "frequencia": "Baixo em contexto clínico; não bem medido",
+   "descricao": "A euforia e a sensação de bem-estar podem levar à busca da substância fora do tratamento. No uso recreativo frequente e em doses altas há indícios de prejuízo de memória e de alterações serotoninérgicas duradouras.",
+   "mecanismo": "Efeito dopaminérgico e serotoninérgico reforçador.",
+   "manejo": "Triagem de uso de substâncias; substância guardada e administrada no serviço."
+  },
+  {
+   "nome": "Violação de limites pelos terapeutas",
+   "frequencia": "Caso documentado em ensaio",
+   "gravidade": "grave",
+   "descricao": "O estado de confiança e de afeto ampliados reduz a capacidade de reconhecer e recusar condutas inadequadas.",
+   "mecanismo": "Vulnerabilidade induzida pela substância em relação assimétrica.",
+   "prevencao": "Dois terapeutas, vídeo, supervisão externa, regras de toque escritas.",
+   "manejo": "Canal de denúncia independente da equipe."
+  }
+ ],
+ "interacoes_texto": "As interações do MDMA são mais perigosas que as da psilocibina, por envolverem liberação de monoaminas e metabolismo por CYP2D6.",
+ "interacoes": [
+  {
+   "alvo": [
+    "sub:IMAO"
+   ],
+   "rotulo": "IMAO (inclusive moclobemida e selegilina)",
+   "acao": "evitar",
+   "gravidade": "grave",
+   "texto": "Síndrome serotoninérgica e crise hipertensiva, com mortes descritas.",
+   "conduta": "Contraindicação absoluta; intervalo mínimo de 2 semanas."
+  },
+  {
+   "alvo": [
+    "sub:ISRS",
+    "sub:IRSN"
+   ],
+   "rotulo": "ISRS e IRSN",
+   "acao": "suspender",
+   "gravidade": "moderada",
+   "texto": "Bloqueiam o SERT, por onde o MDMA entra no neurônio, e reduzem em grande parte o efeito subjetivo e, provavelmente, o terapêutico. Paroxetina e fluoxetina também inibem CYP2D6 e elevam o nível plasmático.",
+   "conduta": "Retirada gradual antes do tratamento, dentro do protocolo, com vigilância de recaída."
+  },
+  {
+   "alvo": [
+    "bupropiona"
+   ],
+   "rotulo": "Bupropiona",
+   "acao": "evitar",
+   "gravidade": "moderada",
+   "texto": "Inibe CYP2D6 e aumenta a exposição ao MDMA; soma efeito noradrenérgico e reduz o limiar convulsivo.",
+   "conduta": "Retirar antes, conforme protocolo."
+  },
+  {
+   "alvo": [
+    "sub:Estimulante"
+   ],
+   "rotulo": "Estimulantes",
+   "acao": "suspender",
+   "gravidade": "moderada",
+   "texto": "Soma de efeito pressórico e cronotrópico.",
+   "conduta": "Não usar nos dias de sessão; a maioria dos protocolos exige retirada."
+  },
+  {
+   "alvo": [
+    "x-ritonavir"
+   ],
+   "rotulo": "Ritonavir e cobicistate",
+   "acao": "evitar",
+   "gravidade": "grave",
+   "texto": "Inibição potente de CYP2D6 e CYP3A4; mortes descritas em uso recreativo.",
+   "conduta": "Não associar."
+  },
+  {
+   "alvo": [
+    "classe:antipsicoticos"
+   ],
+   "rotulo": "Antipsicóticos",
+   "acao": "evitar",
+   "gravidade": "leve",
+   "texto": "Atenuam parte dos efeitos; são excluídos dos protocolos.",
+   "conduta": "Critério de exclusão."
+  },
+  {
+   "alvo": [
+    "x-tramadol",
+    "litio"
+   ],
+   "rotulo": "Tramadol e lítio",
+   "acao": "evitar",
+   "gravidade": "moderada",
+   "texto": "Tramadol soma risco serotoninérgico e convulsivo; o lítio aumenta o risco serotoninérgico e é sensível a variações de sódio e de volume.",
+   "conduta": "Não associar."
+  }
+ ],
+ "manutencao": {
+  "texto": "O tratamento é um curso fechado, sem doses de manutenção. Seguimentos de 1 a 3,5 anos dos ensaios de fase 2 mostram manutenção ou ampliação dos ganhos na maioria, com a ressalva de perdas de seguimento, ausência de comparação e uso de outros tratamentos no período.",
+  "esquemas": [
+   "Sem manutenção com a substância",
+   "Psicoterapia de seguimento conforme necessidade"
+  ],
+  "farmacoterapia": "A retomada de ISRS após o curso não foi estudada de forma sistemática."
+ },
+ "populacoes": [
+  {
+   "grupo": "Idosos e cardiopatas",
+   "nivel": "evitar",
+   "texto": "A carga hemodinâmica limita o uso; excluídos dos ensaios."
+  },
+  {
+   "grupo": "Gestantes e lactantes",
+   "nivel": "contraindicado",
+   "texto": "Sem dados de segurança; excluídas."
+  },
+  {
+   "grupo": "Adolescentes",
+   "nivel": "contraindicado",
+   "texto": "Sem estudos."
+  },
+  {
+   "grupo": "TEPT com subtipo dissociativo",
+   "nivel": "aceitavel",
+   "texto": "Subgrupo com resposta igual ou melhor nos ensaios, em pesquisa."
+  },
+  {
+   "grupo": "Militares e profissionais de segurança",
+   "nivel": "aceitavel",
+   "texto": "Parte relevante das amostras de fase 2; resposta semelhante à de civis."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que o tratamento estudado é uma psicoterapia longa, com poucas sessões sob efeito de MDMA puro em dose conhecida.",
+   "Dizer com clareza que os resultados foram bons, mas que os estudos tiveram problemas e o registro não foi concedido em 2024; o pedido foi reapresentado em 2026 e aguarda decisão.",
+   "Diferenciar do ecstasy de rua, que com frequência contém outras substâncias e é usado em condições que aumentam o risco.",
+   "Informar que no Brasil não há acesso fora de pesquisa.",
+   "Oferecer o que existe: psicoterapia focada no trauma, ISRS, venlafaxina, prazosina para pesadelos."
+  ],
+  "mitos": [
+   {
+    "mito": "O MDMA apaga o trauma",
+    "fato": "A memória permanece. O que muda, quando o tratamento funciona, é a possibilidade de lembrá-la sem ser tomado pelo medo."
+   },
+   {
+    "mito": "Já foi aprovado e só falta chegar ao Brasil",
+    "fato": "O pedido de registro nos Estados Unidos foi recusado em 2024 e reapresentado em agosto de 2026, ainda sem decisão. Apenas a Austrália (desde 2023) e a Nova Zelândia (desde setembro de 2026) permitem prescrição restrita."
+   },
+   {
+    "mito": "Tomar ecstasy com um amigo de confiança dá no mesmo",
+    "fato": "Sem triagem, dose conhecida e psicoterapia, os riscos são maiores e o efeito terapêutico não é o que foi estudado."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Uso sertralina. Poderia fazer?",
+    "r": "Os estudos exigiram a retirada do antidepressivo, porque ele bloqueia o efeito do MDMA. Essa retirada tem riscos e só faz sentido dentro de um protocolo de pesquisa."
+   },
+   {
+    "p": "É perigoso para o coração?",
+    "r": "A pressão e a frequência sobem por algumas horas. Em pessoas saudáveis e triadas isso foi bem tolerado; em quem tem doença cardíaca, o risco é real."
+   }
+  ]
+ },
+ "materiais": [],
+ "escalas": [
+  {
+   "nome": "C-SSRS",
+   "escala_id": "cssrs",
+   "uso": "Ideação suicida em todas as visitas."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Sintomas depressivos associados."
+  }
+ ],
+ "pontos_chave": [
+  "Psicoterapia para TEPT com 2 a 3 sessões sob MDMA, que reduz o medo e aumenta a confiança sem turvar a consciência.",
+  "Dois ensaios de fase 3 positivos, com perda do diagnóstico em cerca de dois terços dos tratados.",
+  "Registro recusado em 2024 por falha de cegamento, registro incompleto de eventos e problemas de conduta; evidência considerada insuficiente por avaliação independente.",
+  "Simpaticomimético: contraindicado em doença cardiovascular; nunca com IMAO; ISRS bloqueiam o efeito.",
+  "Dias seguintes: queda de humor, ansiedade e possível aumento de ideação suicida.",
+  "No Brasil: Lista F2, sem registro; apenas pesquisa."
+ ],
+ "figuras": [
+  {
+   "id": "mdma-mecanismo",
+   "secao": "mecanismo",
+   "legenda": "**Mecanismo do MDMA.** A substância inverte o transportador de serotonina e provoca liberação maciça do neurotransmissor; os efeitos em cascata criam as condições para o trabalho com a memória traumática. Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "psi-sessao",
+   "secao": "tecnica",
+   "legenda": "**Preparação, dosagem e integração.** O mesmo modelo em três etapas da psilocibina; no MDMA, a sessão dura cerca de 8 horas e o ciclo se repete 2 a 3 vezes. Esquema ilustrativo, sem escala."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "mitchell2021",
+   "ref": "Mitchell JM, Bogenschutz M, Lilienstein A, et al. MDMA-assisted therapy for severe PTSD: a randomized, double-blind, placebo-controlled phase 3 study. Nat Med 2021;27(6):1025-1033.",
+   "tipo": "ensaio",
+   "ano": 2021
+  },
+  {
+   "id": "mitchell2023",
+   "ref": "Mitchell JM, Ot'alora GM, van der Kolk B, et al. MDMA-assisted therapy for moderate to severe PTSD: a randomized, placebo-controlled phase 3 trial. Nat Med 2023;29(10):2473-2480.",
+   "tipo": "ensaio",
+   "ano": 2023
+  },
+  {
+   "id": "jerome2020",
+   "ref": "Jerome L, Feduccia AA, Wang JB, et al. Long-term follow-up outcomes of MDMA-assisted psychotherapy for treatment of PTSD: a longitudinal pooled analysis of six phase 2 trials. Psychopharmacology 2020;237(8):2485-2497. Artigo retratado em 2024.",
+   "tipo": "artigo",
+   "ano": 2020
+  },
+  {
+   "id": "icer2024",
+   "ref": "Institute for Clinical and Economic Review. Midomafetamine-assisted psychotherapy for post-traumatic stress disorder: effectiveness and value. Final evidence report. 2024.",
+   "tipo": "revisao",
+   "ano": 2024
+  },
+  {
+   "id": "jardim2021",
+   "ref": "Jardim AV, Jardim DV, Chaves BR, et al. 3,4-methylenedioxymethamphetamine (MDMA)-assisted psychotherapy for victims of sexual abuse with severe post-traumatic stress disorder: an open label pilot study in Brazil. Braz J Psychiatry 2021;43(2):181-185.",
+   "tipo": "ensaio",
+   "ano": 2021
+  },
+  {
+   "id": "danforth2018",
+   "ref": "Danforth AL, Grob CS, Struble C, et al. Reduction in social anxiety after MDMA-assisted psychotherapy with autistic adults: a randomized, double-blind, placebo-controlled pilot study. Psychopharmacology 2018;235(11):3137-3148.",
+   "tipo": "ensaio",
+   "ano": 2018
+  },
+  {
+   "id": "sessa2021",
+   "ref": "Sessa B, Higbed L, O'Brien S, et al. First study of safety and tolerability of 3,4-methylenedioxymethamphetamine-assisted psychotherapy in patients with alcohol use disorder. J Psychopharmacol 2021;35(4):375-383.",
+   "tipo": "ensaio",
+   "ano": 2021
+  },
+  {
+   "id": "nardou2019",
+   "ref": "Nardou R, Lewis EM, Rothhaas R, et al. Oxytocin-dependent reopening of a social reward learning critical period with MDMA. Nature 2019;569(7754):116-120.",
+   "tipo": "artigo",
+   "ano": 2019
+  },
+  {
+   "id": "rdc999",
+   "ref": "Agência Nacional de Vigilância Sanitária. RDC 999/2025: atualização das listas de substâncias sujeitas a controle especial da Portaria SVS/MS 344/1998.",
+   "tipo": "normativa",
+   "ano": 2025
+  }
+ ]
+}

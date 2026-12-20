@@ -12,25 +12,72 @@
      "texto": "Agitação é um estado de **inquietação intensa**: a pessoa não consegue ficar parada, fala alto ou rápido, fica irritada, com medo ou desconfiada, e pode perder o controle do que faz.\n\nAgitação **não é um diagnóstico**. É um sinal de que algo está pesando demais naquele momento. Por isso, a equipe sempre procura a causa antes de decidir o tratamento."
     },
     {
-     "tipo": "lista",
+     "tipo": "figura",
+     "figura": "iceberg",
+     "titulo": "O que está por baixo da agitação",
+     "legenda": "A agitação é a ponta visível. Por baixo podem estar doença mental em crise, álcool ou drogas, delirium, dor, fome, sono, medo ou um ambiente barulhento demais."
+    },
+    {
+     "tipo": "icones",
      "titulo": "Causas mais comuns",
      "itens": [
-      "Crise de uma doença mental, como psicose ou mania (fase de euforia do transtorno bipolar).",
-      "Uso de álcool, cocaína, crack ou outras drogas, ou a falta delas (abstinência).",
-      "**Delirium**: confusão causada por infecção, febre, desidratação, remédios ou outras doenças do corpo, muito comum em pessoas idosas.",
-      "Dor, fome, sono, calor ou um ambiente barulhento e cheio de gente.",
-      "Medo, sensação de ameaça ou de não estar sendo ouvido."
+      {
+       "icone": "cerebro",
+       "t": "Crise de doença mental",
+       "d": "Psicose ou mania (fase de euforia do transtorno bipolar)."
+      },
+      {
+       "icone": "alcool",
+       "t": "Álcool e drogas",
+       "d": "Pelo uso ou pela falta delas (abstinência)."
+      },
+      {
+       "icone": "termometro",
+       "t": "Delirium",
+       "d": "Confusão por infecção, febre, desidratação ou remédios, muito comum em idosos."
+      },
+      {
+       "icone": "cama",
+       "t": "Corpo pedindo cuidado",
+       "d": "Dor, fome, sono, calor."
+      },
+      {
+       "icone": "conversa",
+       "t": "Ambiente e medo",
+       "d": "Barulho, muita gente, sensação de ameaça ou de não ser ouvido."
+      }
      ]
     },
     {
-     "tipo": "passos",
+     "tipo": "fluxo",
      "titulo": "Como a equipe de saúde costuma agir",
      "itens": [
-      "Garante a segurança de todos, inclusive da própria pessoa agitada.",
-      "Conversa com calma, escuta e tenta entender o que a pessoa precisa. Isso se chama **desescalada** e muitas vezes basta.",
-      "Examina o corpo: pressão, temperatura, açúcar no sangue, oxigênio, sinais de intoxicação ou de doença.",
-      "Se for preciso, **oferece um remédio por boca** para acalmar. O objetivo é tranquilizar, não deixar a pessoa desacordada.",
-      "Só quando há risco grave e as outras medidas não bastaram usa injeção ou contenção, seguindo protocolo e com acompanhamento de perto."
+      {
+       "t": "Segurança de todos",
+       "d": "Inclusive da própria pessoa agitada.",
+       "icone": "escudo"
+      },
+      {
+       "t": "Conversa calma e escuta",
+       "d": "É a **desescalada**: entender o que a pessoa precisa. Muitas vezes basta.",
+       "icone": "conversa"
+      },
+      {
+       "t": "Exame do corpo",
+       "d": "Pressão, temperatura, açúcar no sangue, oxigênio, sinais de intoxicação ou de doença.",
+       "icone": "medico"
+      },
+      {
+       "t": "A conversa foi suficiente?",
+       "sim": "segue o acompanhamento e o tratamento da causa.",
+       "nao": "a equipe **oferece um remédio por boca** para tranquilizar, não para deixar a pessoa desacordada."
+      },
+      {
+       "t": "Injeção ou contenção só em risco grave",
+       "d": "Quando as outras medidas não bastaram, seguindo protocolo e com acompanhamento de perto.",
+       "icone": "alerta",
+       "alerta": true
+      }
      ]
     },
     {
@@ -66,18 +113,50 @@
      "texto": "Quando alguém que você ama fica muito agitado, é natural sentir medo ou raiva. Lembre que **a agitação costuma vir da doença, do medo ou de uma substância**, e não de falta de amor por você.\n\nAntes de tentar acalmar, cuide da sua segurança e da de quem está por perto, principalmente crianças e pessoas idosas."
     },
     {
-     "tipo": "fazer",
-     "titulo": "Na hora da tensão",
-     "sim": [
-      "Fale **devagar, baixo e com frases curtas**.",
-      "Fique a uma distância de mais ou menos dois braços, de lado, e não bloqueie a porta.",
-      "Deixe um caminho livre para você sair também.",
-      "Chame a pessoa pelo nome e mostre que está ouvindo: \"Estou vendo que você está com muita raiva.\"",
-      "Pergunte o que ela precisa: água, comida, silêncio, ficar sozinha um pouco.",
-      "Ofereça escolhas simples: \"Quer sentar aqui ou na varanda?\"",
-      "Diminua barulho, TV e o número de pessoas no cômodo."
-     ],
-     "nao": [
+     "tipo": "icones",
+     "titulo": "Na hora da tensão: o que ajuda",
+     "itens": [
+      {
+       "icone": "conversa",
+       "t": "Voz baixa e frases curtas",
+       "d": "Fale devagar e chame a pessoa pelo nome."
+      },
+      {
+       "icone": "mao",
+       "t": "Distância de dois braços",
+       "d": "Fique de lado, sem tocar nem encurralar."
+      },
+      {
+       "icone": "casa",
+       "t": "Porta livre",
+       "d": "Não bloqueie a saída e deixe um caminho livre para você também."
+      },
+      {
+       "icone": "coracao",
+       "t": "Mostre que ouve",
+       "d": "\"Estou vendo que você está com muita raiva.\""
+      },
+      {
+       "icone": "agua",
+       "t": "Pergunte o que precisa",
+       "d": "Água, comida, silêncio, ficar sozinha um pouco."
+      },
+      {
+       "icone": "lista",
+       "t": "Ofereça escolhas simples",
+       "d": "\"Quer sentar aqui ou na varanda?\""
+      },
+      {
+       "icone": "tela",
+       "t": "Menos estímulos",
+       "d": "Diminua barulho, TV e o número de pessoas no cômodo."
+      }
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Evite",
+     "itens": [
       "Gritar, ameaçar, discutir quem tem razão ou rir da situação.",
       "Tocar, segurar ou encurralar a pessoa.",
       "Discutir ideias estranhas ou desconfianças; não é hora de convencer.",
@@ -134,8 +213,15 @@
      "texto": "A agitação quase nunca surge do nada. Antes dela aparecem **sinais de aviso**: dormir menos, ficar irritado com pouco, sentir o coração acelerado. Quando você conhece seus sinais, consegue agir mais cedo.\n\nPreencha este plano com calma, de preferência com alguém da equipe ou uma pessoa de confiança."
     },
     {
+     "tipo": "figura",
+     "figura": "termometro",
+     "titulo": "Meu termômetro da tensão",
+     "legenda": "De 0 a 10: no verde estou calmo, no amarelo a tensão está subindo e é hora de agir, no vermelho corro risco de perder o controle."
+    },
+    {
      "tipo": "tabela",
      "titulo": "Meus sinais e o que faço",
+     "texto": "Escreva como você percebe cada fase (no corpo, nos pensamentos, no que faz) e o que vai fazer.",
      "colunas": [
       "Fase",
       "Meus sinais",
@@ -143,17 +229,17 @@
      ],
      "linhas": [
       [
-       "Começando",
+       "Verde: começando (0 a 3)",
        "",
        ""
       ],
       [
-       "Aumentando",
+       "Amarelo: aumentando (4 a 7)",
        "",
        ""
       ],
       [
-       "Quase perdendo o controle",
+       "Vermelho: quase perdendo o controle (8 a 10)",
        "",
        ""
       ]
@@ -199,6 +285,86 @@
     "Muitos dias sem dormir com agitação crescente."
    ],
    "fonte": "NICE NG10 (planos antecipados e prevenção da violência); Projeto BETA"
+  },
+  {
+   "id": "cartao-crise-agitacao",
+   "titulo": "Meu cartão de crise",
+   "subtitulo": "O que eu quero que saibam se eu ficar muito agitado",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Numa crise, a equipe que atende pode não conhecer você. Este cartão conta, com as suas palavras, **o que ajuda, o que piora** e quem chamar. Preencha num dia calmo, se possível com sua equipe, e guarde na carteira ou no celular.\n\nEle não substitui a avaliação no momento, mas ajuda muito a escolher o cuidado mais respeitoso para você."
+    },
+    {
+     "tipo": "figura",
+     "figura": "termometro",
+     "titulo": "Meu termômetro"
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Se eu estiver muito agitado",
+     "icone": "alerta",
+     "texto": "Nome: ____________________________",
+     "itens": [
+      "O que me acalma: ____________________",
+      "O que me deixa pior: __________________",
+      "Remédio que já me ajudou: _____________",
+      "Remédio que me fez mal: _______________",
+      "Tenho alergia a: _____________________",
+      "Chamar: _____________ Tel.: __________",
+      "Serviço que me acompanha: _____________"
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Pedidos que muita gente faz",
+     "texto": "Marque mentalmente os que valem para você e escreva no cartão.",
+     "itens": [
+      {
+       "icone": "conversa",
+       "t": "Falem comigo devagar",
+       "d": "Uma pessoa de cada vez."
+      },
+      {
+       "icone": "pausa",
+       "t": "Me deem um tempo",
+       "d": "Um lugar mais calmo, sem plateia."
+      },
+      {
+       "icone": "familia",
+       "t": "Chamem alguém de confiança",
+       "d": "Nome e telefone no cartão."
+      },
+      {
+       "icone": "remedio",
+       "t": "Me ofereçam remédio por boca primeiro",
+       "d": "Antes de outras medidas, quando for seguro."
+      },
+      {
+       "icone": "agua",
+       "t": "Água e comida",
+       "d": "Fome e sede aumentam a tensão."
+      },
+      {
+       "icone": "medico",
+       "t": "Avisem minha equipe",
+       "d": "Para continuar o cuidado depois."
+      }
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Depois de uma crise: o que aprendi",
+     "texto": "O que ajudou, o que piorou, o que quero combinar com a equipe para a próxima vez.",
+     "linhas_vazias": 5
+    }
+   ],
+   "ajuda": [
+    "Vontade forte de machucar alguém ou a si mesmo.",
+    "Agitação com febre, confusão ou após uso de substâncias."
+   ],
+   "fonte": "NICE NG10 (planos antecipados de cuidado); Projeto BETA"
   }
  ],
  "Delirium": [
@@ -214,23 +380,66 @@
      "texto": "Delirium é uma **confusão mental que começa de repente**, em horas ou dias. A pessoa tem dificuldade de prestar atenção, não sabe bem onde está, troca o dia pela noite e pode ver coisas que não existem.\n\nÉ um sinal de que **o cérebro está sofrendo por causa de um problema no corpo**. É muito comum em pessoas idosas internadas, depois de cirurgias e na UTI. Não é loucura e não é o mesmo que demência, embora quem tem demência tenha mais risco."
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Como ele aparece",
      "itens": [
-      "**Agitado**: inquieta, tenta sair da cama, arranca soro ou sonda, fica desconfiada ou com medo.",
-      "**Quieto** (hipoativo): fica sonolenta, lenta, fala pouco. Parece tristeza ou cansaço e por isso passa despercebido.",
-      "Os sintomas **melhoram e pioram ao longo do dia**, muitas vezes piorando no fim da tarde e à noite."
+      {
+       "icone": "alerta",
+       "t": "Agitado",
+       "d": "Inquieto, tenta sair da cama, arranca soro ou sonda, desconfiado ou com medo."
+      },
+      {
+       "icone": "cama",
+       "t": "Quieto (hipoativo)",
+       "d": "Sonolento, lento, fala pouco. Parece tristeza ou cansaço e por isso passa despercebido."
+      },
+      {
+       "icone": "relogio",
+       "t": "Vai e volta",
+       "d": "Melhora e piora ao longo do dia, muitas vezes pior no fim da tarde e à noite."
+      }
      ]
     },
     {
-     "tipo": "lista",
+     "tipo": "figura",
+     "figura": "iceberg",
+     "titulo": "A confusão é só a ponta do iceberg",
+     "legenda": "O que se vê é a confusão, a agitação ou a sonolência. Por baixo há quase sempre um problema no corpo que precisa ser procurado e tratado."
+    },
+    {
+     "tipo": "icones",
      "titulo": "Causas frequentes",
      "itens": [
-      "Infecções (urina, pulmão), febre, desidratação.",
-      "Alterações do sódio, do açúcar ou do oxigênio no sangue.",
-      "Dor, prisão de ventre, dificuldade para urinar.",
-      "Remédios, principalmente para dormir, para dor forte e alguns para alergia ou bexiga.",
-      "Parada brusca de álcool ou de calmantes."
+      {
+       "icone": "termometro",
+       "t": "Infecções e febre",
+       "d": "Principalmente de urina e de pulmão."
+      },
+      {
+       "icone": "agua",
+       "t": "Desidratação",
+       "d": "Beber pouco, vômitos, diarreia, calor."
+      },
+      {
+       "icone": "cerebro",
+       "t": "Exames alterados",
+       "d": "Sódio, açúcar ou oxigênio fora do normal no sangue."
+      },
+      {
+       "icone": "mao",
+       "t": "Dor e desconforto",
+       "d": "Prisão de ventre, dificuldade para urinar."
+      },
+      {
+       "icone": "remedio",
+       "t": "Remédios",
+       "d": "Para dormir, para dor forte, alguns para alergia ou bexiga."
+      },
+      {
+       "icone": "alcool",
+       "t": "Parada brusca",
+       "d": "De álcool ou de calmantes usados todos os dias."
+      }
      ]
     },
     {
@@ -264,21 +473,55 @@
      "texto": "Estudos mostram que **medidas simples** evitam cerca de um terço dos casos de delirium e ajudam na recuperação de quem já está confuso. Muitas delas a família pode fazer."
     },
     {
+     "tipo": "icones",
+     "titulo": "O que levar ao hospital",
+     "itens": [
+      {
+       "icone": "relogio",
+       "t": "Relógio e calendário",
+       "d": "Grandes e à vista."
+      },
+      {
+       "icone": "luz",
+       "t": "Óculos limpos",
+       "d": "Enxergar bem diminui o medo."
+      },
+      {
+       "icone": "conversa",
+       "t": "Aparelho auditivo",
+       "d": "Com pilhas ou carregador."
+      },
+      {
+       "icone": "sorriso",
+       "t": "Dentadura",
+       "d": "Para comer e falar melhor."
+      },
+      {
+       "icone": "familia",
+       "t": "Fotos e objetos conhecidos",
+       "d": "Manta, travesseiro, um rádio pequeno."
+      },
+      {
+       "icone": "lista",
+       "t": "Lista de remédios",
+       "d": "E contar se bebe álcool todos os dias."
+      }
+     ]
+    },
+    {
      "tipo": "checklist",
      "titulo": "Orientação",
      "itens": [
       "Diga com calma quem você é, onde a pessoa está e por quê: \"Sou a Ana, sua filha. Você está no hospital tratando uma infecção.\"",
-      "Deixe à vista um **relógio e um calendário** grandes; comente o dia e a hora durante as conversas.",
-      "Traga fotos da família e objetos conhecidos, como uma manta ou um travesseiro.",
+      "Comente o dia e a hora durante as conversas, mostrando o relógio e o calendário.",
       "Conte notícias da casa e da família de um jeito leve."
      ]
     },
     {
      "tipo": "checklist",
-     "titulo": "Ver, ouvir e se comunicar",
+     "titulo": "Comunicação",
      "itens": [
-      "Traga os **óculos** e verifique se estão limpos.",
-      "Traga o **aparelho auditivo** com pilhas ou carregador, e a **dentadura**.",
+      "Confira se os óculos e o aparelho auditivo estão sendo usados.",
       "Fale de frente, devagar, uma coisa de cada vez.",
       "Não discuta se ela disser algo que não é real; acolha o medo e mude de assunto com calma."
      ]
@@ -307,8 +550,7 @@
      "titulo": "Presença",
      "itens": [
       "Revezem-se para que haja **um rosto conhecido** o maior tempo possível, principalmente no fim da tarde e à noite.",
-      "Pergunte ao hospital sobre acompanhante e horários flexíveis de visita.",
-      "Leve a lista de todos os remédios que a pessoa usa em casa e conte se ela bebe álcool todos os dias."
+      "Pergunte ao hospital sobre acompanhante e horários flexíveis de visita."
      ]
     },
     {
@@ -333,6 +575,33 @@
      "tipo": "texto",
      "titulo": "A recuperação leva tempo",
      "texto": "Muitas pessoas se lembram do delirium como um **pesadelo confuso**, com medo e imagens estranhas. Outras não lembram de nada. As duas coisas são comuns.\n\nNas semanas seguintes podem continuar cansaço, esquecimento e dificuldade de concentração. Na maioria das vezes isso melhora aos poucos. Em algumas pessoas, principalmente com problemas de memória anteriores, a recuperação é mais lenta e merece avaliação."
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "Como costuma ser a recuperação",
+     "itens": [
+      {
+       "quando": "Primeiros dias",
+       "o_que": "Cansaço, sono desregulado, momentos de confusão que vão ficando mais raros."
+      },
+      {
+       "quando": "Semanas seguintes",
+       "o_que": "Atenção e memória melhoram aos poucos. Rotina e luz do dia ajudam."
+      },
+      {
+       "quando": "Consulta de retorno",
+       "o_que": "Rever remédios e contar como está a memória no dia a dia."
+      },
+      {
+       "quando": "Se não melhorar",
+       "o_que": "Esquecimento que continua por meses merece avaliação da memória."
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "caminho-recuperacao",
+     "legenda": "A melhora não é uma linha reta: dias melhores e piores se alternam, mas a direção geral é de recuperação."
     },
     {
      "tipo": "checklist",
@@ -369,6 +638,128 @@
     "Sonolência forte, febre ou queda."
    ],
    "fonte": "NICE CG103; SCCM PADIS 2018"
+  },
+  {
+   "id": "sinais-de-alerta-delirium",
+   "titulo": "Reconhecer o delirium cedo",
+   "subtitulo": "Para famílias e cuidadores de pessoas idosas, em casa ou no hospital",
+   "publico": "Família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "O sinal mais importante do delirium é a **mudança rápida** em relação ao jeito habitual da pessoa. Quem convive com ela percebe isso antes de qualquer exame. Por isso, sua observação vale muito."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-delirium",
+     "titulo": "Por que é fácil não perceber",
+     "legenda": "A confusão vai e volta. Um momento bom não quer dizer que passou."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Mudanças que chamam atenção",
+     "itens": [
+      {
+       "icone": "cerebro",
+       "t": "Não presta atenção",
+       "d": "Perde o fio da conversa, se distrai com tudo."
+      },
+      {
+       "icone": "relogio",
+       "t": "Se perde no tempo",
+       "d": "Não sabe o dia, a hora ou onde está."
+      },
+      {
+       "icone": "lua",
+       "t": "Troca o dia pela noite",
+       "d": "Dorme de dia e fica agitada à noite."
+      },
+      {
+       "icone": "alerta",
+       "t": "Vê ou ouve coisas",
+       "d": "Bichos, pessoas, vozes que não existem."
+      },
+      {
+       "icone": "cama",
+       "t": "Sonolência nova",
+       "d": "Mais parada e quieta do que o normal."
+      },
+      {
+       "icone": "conversa",
+       "t": "Fala confusa",
+       "d": "Frases sem sentido, fala enrolada."
+      }
+     ]
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "O que fazer ao perceber a mudança",
+     "itens": [
+      {
+       "t": "A mudança começou de repente, em horas ou poucos dias?",
+       "sim": "pense em delirium e siga os próximos passos.",
+       "nao": "converse com a equipe na próxima consulta sobre a mudança lenta."
+      },
+      {
+       "t": "Há sinais de gravidade?",
+       "d": "Não acorda direito, falta de ar, febre alta, convulsão, fraqueza de um lado do corpo, queda com pancada na cabeça.",
+       "sim": "ligue **SAMU 192** ou vá à emergência.",
+       "nao": "procure atendimento **no mesmo dia** (UBS, UPA ou a equipe que acompanha)."
+      },
+      {
+       "t": "Leve informações",
+       "d": "Lista de remédios, remédios novos ou trocados, se bebe álcool, quando começou a mudança.",
+       "icone": "lista"
+      },
+      {
+       "t": "No hospital, conte como a pessoa é normalmente",
+       "d": "Use a tabela abaixo.",
+       "icone": "familia"
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Como meu familiar é no dia a dia",
+     "texto": "Preencha antes e entregue à equipe: ajuda a perceber o que mudou.",
+     "colunas": [
+      "Aspecto",
+      "Como é normalmente"
+     ],
+     "linhas": [
+      [
+       "Memória e orientação",
+       ""
+      ],
+      [
+       "Conversa e compreensão",
+       ""
+      ],
+      [
+       "Andar e se cuidar sozinho",
+       ""
+      ],
+      [
+       "Sono",
+       ""
+      ],
+      [
+       "Visão, audição, dentadura",
+       ""
+      ],
+      [
+       "Álcool e remédios para dormir",
+       ""
+      ]
+     ],
+     "linhas_vazias": 0
+    }
+   ],
+   "ajuda": [
+    "Confusão de início rápido em pessoa idosa: atendimento no mesmo dia.",
+    "Sonolência forte, falta de ar, febre alta, convulsão ou fraqueza de um lado do corpo: SAMU 192."
+   ],
+   "fonte": "NICE CG103; Confusion Assessment Method (Inouye 1990); programa HELP"
   }
  ],
  "Catatonia": [
@@ -384,6 +775,47 @@
      "texto": "Catatonia é uma alteração na **forma de se mexer, falar e reagir**. A pessoa pode ficar parada por horas, sem falar, manter posições estranhas, recusar comida e bebida ou fazer o contrário do que pedem. Às vezes acontece o oposto: agitação sem motivo e movimentos repetidos.\n\nEla **não é falta de vontade nem teimosia**. A pessoa muitas vezes está consciente e com muito medo, mas não consegue responder."
     },
     {
+     "tipo": "figura",
+     "figura": "pe-catatonia",
+     "titulo": "Como a catatonia aparece"
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Sinais que podem aparecer",
+     "itens": [
+      {
+       "icone": "pausa",
+       "t": "Fica parada",
+       "d": "Por horas, olhar fixo, pouca reação."
+      },
+      {
+       "icone": "proibido",
+       "t": "Não fala",
+       "d": "Ou fala muito pouco, em voz baixa."
+      },
+      {
+       "icone": "mao",
+       "t": "Posições estranhas",
+       "d": "Mantém uma postura por muito tempo."
+      },
+      {
+       "icone": "prato",
+       "t": "Recusa comida e água",
+       "d": "Risco de desidratação."
+      },
+      {
+       "icone": "exercicio",
+       "t": "Às vezes, o oposto",
+       "d": "Agitação sem motivo ou movimentos repetidos."
+      },
+      {
+       "icone": "conversa",
+       "t": "Repete ou resiste",
+       "d": "Repete palavras ou gestos, ou faz o contrário do que pedem."
+      }
+     ]
+    },
+    {
      "tipo": "lista",
      "titulo": "Quando aparece",
      "itens": [
@@ -394,14 +826,34 @@
      ]
     },
     {
-     "tipo": "passos",
+     "tipo": "fluxo",
      "titulo": "Como se trata",
      "itens": [
-      "A equipe examina o corpo e pede exames para procurar **causas médicas**.",
-      "Costuma fazer um **teste com lorazepam**, um calmante da família dos benzodiazepínicos. Muitas pessoas melhoram em uma ou duas horas.",
-      "Se houver resposta, o remédio continua em doses regulares por dias ou semanas, **sem parar de repente**.",
-      "Se não houver melhora em poucos dias, ou se o quadro for grave, a equipe pode indicar **eletroconvulsoterapia (ECT)**, feita com anestesia e muito eficaz na catatonia: mais de 80% das pessoas melhoram.",
-      "A doença de base (depressão, bipolar, psicose ou doença do corpo) também é tratada."
+      {
+       "t": "Exame e investigação",
+       "d": "A equipe procura **causas médicas** com exame do corpo e exames.",
+       "icone": "medico"
+      },
+      {
+       "t": "Teste com lorazepam",
+       "d": "Um calmante da família dos benzodiazepínicos. Muitas pessoas melhoram em uma ou duas horas.",
+       "icone": "remedio"
+      },
+      {
+       "t": "Houve melhora?",
+       "sim": "o remédio continua em doses regulares por dias ou semanas, **sem parar de repente**.",
+       "nao": "a equipe ajusta a dose ou indica **ECT**, principalmente se o quadro for grave."
+      },
+      {
+       "t": "Eletroconvulsoterapia (ECT)",
+       "d": "Feita com anestesia. Mais de 80% das pessoas com catatonia melhoram.",
+       "icone": "hospital"
+      },
+      {
+       "t": "Tratar a doença de base",
+       "d": "Depressão, bipolar, psicose ou doença do corpo.",
+       "icone": "check"
+      }
      ]
     },
     {
@@ -446,15 +898,44 @@
      "texto": "Quando a pessoa fica muito parada ou recusa comida e água, o corpo corre riscos: **desidratação, trombose (coágulo nas veias das pernas), feridas na pele e pneumonia**. Por isso, junto com o tratamento, alguns cuidados são essenciais. Siga sempre as orientações da equipe."
     },
     {
-     "tipo": "checklist",
+     "tipo": "figura",
+     "figura": "pe-cuidados-catatonia",
+     "titulo": "O que observar todo dia"
+    },
+    {
+     "tipo": "icones",
      "titulo": "No dia a dia",
      "itens": [
-      "Anote quanto a pessoa **bebe e come** e quantas vezes urina.",
-      "Ofereça líquidos e alimentos com paciência, sem forçar. Se ela não engolir bem, avise a equipe.",
-      "Ajude a **mudar de posição** a cada duas horas, se estiver deitada.",
-      "Observe a pele de costas, quadril e calcanhares.",
-      "Fale com ela normalmente, explique o que vai fazer. Ela pode estar ouvindo tudo.",
-      "Tome o remédio nos horários certos e **não pare de repente**."
+      {
+       "icone": "agua",
+       "t": "Líquidos",
+       "d": "Ofereça com paciência, sem forçar. Anote quanto bebe."
+      },
+      {
+       "icone": "prato",
+       "t": "Comida",
+       "d": "Se não engolir bem, avise a equipe."
+      },
+      {
+       "icone": "cama",
+       "t": "Mudar de posição",
+       "d": "A cada duas horas, se estiver deitada."
+      },
+      {
+       "icone": "mao",
+       "t": "Olhar a pele",
+       "d": "Costas, quadril e calcanhares."
+      },
+      {
+       "icone": "conversa",
+       "t": "Falar normalmente",
+       "d": "Explique o que vai fazer. Ela pode estar ouvindo tudo."
+      },
+      {
+       "icone": "remedio",
+       "t": "Remédio no horário",
+       "d": "**Não pare de repente.**"
+      }
      ]
     },
     {
@@ -465,6 +946,7 @@
       "Data",
       "Líquidos (copos)",
       "Refeições",
+      "Urinou (vezes)",
       "Fala e movimento",
       "Febre?"
      ],
@@ -494,6 +976,82 @@
     "Recusa total de líquidos."
    ],
    "fonte": "Consenso da British Association for Psychopharmacology sobre catatonia (2023)"
+  },
+  {
+   "id": "ect-o-que-esperar",
+   "titulo": "Eletroconvulsoterapia (ECT): o que esperar",
+   "subtitulo": "Um tratamento seguro e muito eficaz, bem diferente do que mostram os filmes",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "Na ECT, com a pessoa **dormindo sob anestesia** e com os músculos relaxados por remédio, um aparelho passa um estímulo elétrico breve pelo cérebro. Isso provoca uma crise convulsiva controlada, que dura menos de um minuto e quase não se vê no corpo.\n\nNa catatonia, a ECT é um dos tratamentos mais eficazes, principalmente quando o lorazepam não resolveu ou quando o quadro é grave (sem comer, sem beber, com febre)."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-ect",
+     "titulo": "Uma sessão, passo a passo"
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "Como é uma sessão",
+     "itens": [
+      {
+       "quando": "Antes",
+       "o_que": "Jejum, avaliação clínica e exames. A equipe revisa os remédios."
+      },
+      {
+       "quando": "Na sala",
+       "o_que": "Monitor de coração, oxigênio e pressão. Anestesia pela veia."
+      },
+      {
+       "quando": "Poucos minutos",
+       "o_que": "Estímulo breve e convulsão controlada, com a pessoa dormindo."
+      },
+      {
+       "quando": "Depois",
+       "o_que": "Acorda em minutos. Pode ter dor de cabeça, dor no corpo ou confusão por algumas horas."
+      }
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Perguntas frequentes",
+     "itens": [
+      {
+       "icone": "calendario",
+       "t": "Quantas sessões?",
+       "d": "Em geral 2 a 3 por semana, num total que a equipe decide pela resposta."
+      },
+      {
+       "icone": "cerebro",
+       "t": "E a memória?",
+       "d": "Pode haver esquecimento de fatos próximos ao tratamento, que costuma melhorar nas semanas seguintes."
+      },
+      {
+       "icone": "escudo",
+       "t": "É seguro?",
+       "d": "Sim, com anestesia e monitorização. Os riscos são parecidos com os de uma anestesia curta."
+      },
+      {
+       "icone": "check",
+       "t": "Quem decide?",
+       "d": "A pessoa ou, se ela não puder, o responsável, depois de explicação e consentimento."
+      }
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Minhas perguntas para a equipe",
+     "linhas_vazias": 4
+    }
+   ],
+   "ajuda": [
+    "Confusão que piora em vez de melhorar nas horas após a sessão.",
+    "Febre, rigidez ou recusa de líquidos durante o tratamento."
+   ],
+   "fonte": "Consenso da British Association for Psychopharmacology sobre catatonia (2023); Resolução CFM 2.057/2013"
   }
  ],
  "Síndrome serotoninérgica": [
@@ -507,6 +1065,12 @@
      "tipo": "texto",
      "titulo": "O que é",
      "texto": "Serotonina é uma substância que leva mensagens entre as células do cérebro e do corpo. Muitos antidepressivos e outros remédios aumentam a serotonina, e isso ajuda no tratamento.\n\nQuando a serotonina sobe **demais**, geralmente porque dois ou mais remédios foram **combinados** ou a dose aumentou, pode surgir a **síndrome serotoninérgica**. Ela costuma começar **em poucas horas**, quase sempre no primeiro dia após a mudança."
+    },
+    {
+     "tipo": "figura",
+     "figura": "sinapse",
+     "titulo": "Como os remédios mexem na serotonina",
+     "legenda": "A serotonina leva recados entre os neurônios. Os remédios aumentam a quantidade dela nesse espaço. Somar vários remédios pode passar do ponto."
     },
     {
      "tipo": "semaforo",
@@ -526,16 +1090,62 @@
      ]
     },
     {
-     "tipo": "lista",
+     "tipo": "linha_tempo",
+     "titulo": "Quando costuma acontecer",
+     "itens": [
+      {
+       "quando": "Mudança",
+       "o_que": "Começou, aumentou ou juntou um remédio que mexe com a serotonina."
+      },
+      {
+       "quando": "Poucas horas",
+       "o_que": "Os sinais começam, geralmente no mesmo dia."
+      },
+      {
+       "quando": "Até 24 horas",
+       "o_que": "A maioria dos casos já apareceu."
+      },
+      {
+       "quando": "1 a 2 dias",
+       "o_que": "Parando o remédio causador e com cuidado médico, a maioria melhora."
+      }
+     ]
+    },
+    {
+     "tipo": "icones",
      "titulo": "Combinações que exigem cuidado",
      "texto": "Estes remédios e substâncias só devem ser juntados com orientação de quem prescreve:",
      "itens": [
-      "Antidepressivos entre si, principalmente os **IMAO** (como tranilcipromina) com qualquer outro.",
-      "Remédios para dor como **tramadol**, meperidina, metadona e fentanil.",
-      "Xaropes com **dextrometorfano**, remédios para enxaqueca (triptanos) e para enjoo (ondansetrona), em algumas situações.",
-      "Lítio, linezolida (antibiótico) e azul de metileno.",
-      "Erva-de-são-joão, triptofano e outros suplementos.",
-      "Drogas como ecstasy (MDMA), cocaína e anfetaminas."
+      {
+       "icone": "cerebro",
+       "t": "Antidepressivos entre si",
+       "d": "Principalmente os **IMAO** (como tranilcipromina) com qualquer outro."
+      },
+      {
+       "icone": "remedio",
+       "t": "Remédios para dor",
+       "d": "**Tramadol**, meperidina, metadona, fentanil."
+      },
+      {
+       "icone": "remedio",
+       "t": "Tosse, enxaqueca, enjoo",
+       "d": "Xaropes com dextrometorfano, triptanos, ondansetrona, em algumas situações."
+      },
+      {
+       "icone": "hospital",
+       "t": "Outros remédios",
+       "d": "Lítio, linezolida (antibiótico), azul de metileno."
+      },
+      {
+       "icone": "comida",
+       "t": "Suplementos",
+       "d": "Erva-de-são-joão, triptofano e outros."
+      },
+      {
+       "icone": "proibido",
+       "t": "Drogas",
+       "d": "Ecstasy (MDMA), cocaína, anfetaminas."
+      }
      ]
     },
     {
@@ -576,6 +1186,38 @@
      "texto": "Muitas reações perigosas acontecem porque **um médico não sabia o que o outro receitou**. Guarde esta ficha junto com seus remédios e use-a sempre que alguém for prescrever algo novo, inclusive em pronto-socorro, cirurgia ou dentista."
     },
     {
+     "tipo": "figura",
+     "figura": "pe-serotonina",
+     "titulo": "Por que somar remédios é perigoso"
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Alguém vai me receitar algo novo",
+     "itens": [
+      {
+       "t": "Conto que uso antidepressivo",
+       "d": "Digo o nome e mostro a lista completa, com chás e suplementos.",
+       "icone": "conversa"
+      },
+      {
+       "t": "Pergunto sobre interação",
+       "d": "\"Esse remédio aumenta a serotonina ou interage com os meus?\"",
+       "icone": "medico"
+      },
+      {
+       "t": "Há risco de interação?",
+       "sim": "peço uma alternativa ou orientação clara de como e quando tomar.",
+       "nao": "sigo a receita e confiro com o farmacêutico na compra."
+      },
+      {
+       "t": "Nas primeiras horas, fico atento",
+       "d": "Tremores, suor, diarreia, coração acelerado ou febre: não tomo a próxima dose e procuro atendimento.",
+       "icone": "alerta",
+       "alerta": true
+      }
+     ]
+    },
+    {
      "tipo": "checklist",
      "titulo": "Antes de começar",
      "itens": [
@@ -606,6 +1248,77 @@
     }
    ],
    "fonte": "Boyer e Shannon, NEJM 2005; bulas aprovadas pela ANVISA"
+  },
+  {
+   "id": "cartao-sindrome-serotoninergica",
+   "titulo": "Cartão: tive síndrome serotoninérgica",
+   "subtitulo": "Para mostrar em consultas, farmácias, dentista e pronto-socorro",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Quem já teve síndrome serotoninérgica pode voltar a usar remédios que agem na serotonina, mas **com mais cuidado nas combinações**. Este cartão ajuda qualquer profissional a saber disso na hora. Peça à sua equipe para ajudar a preencher."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-serotonina",
+     "titulo": "O que aconteceu"
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Já tive síndrome serotoninérgica",
+     "icone": "alerta",
+     "texto": "Nome: ____________________________",
+     "itens": [
+      "Quando: __________ Onde fui tratado: __________",
+      "Remédios envolvidos: _____________________",
+      "Remédios que uso hoje: ___________________",
+      "**Antes de receitar**, verifique interações com a serotonina (tramadol, triptanos, linezolida, outros antidepressivos).",
+      "Médico que me acompanha: ______ Tel.: ______"
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Meus cuidados daqui para frente",
+     "itens": [
+      {
+       "icone": "lista",
+       "t": "Lista sempre atualizada",
+       "d": "Remédios, chás e suplementos."
+      },
+      {
+       "icone": "conversa",
+       "t": "Aviso em todo atendimento",
+       "d": "Mostro este cartão."
+      },
+      {
+       "icone": "remedio",
+       "t": "Nada sem receita",
+       "d": "Nem xarope, nem remédio para dor."
+      },
+      {
+       "icone": "proibido",
+       "t": "Sem drogas",
+       "d": "Ecstasy e cocaína aumentam muito o risco."
+      },
+      {
+       "icone": "calendario",
+       "t": "Troca com intervalo",
+       "d": "Ao trocar de antidepressivo, sigo o tempo indicado pela equipe."
+      },
+      {
+       "icone": "alerta",
+       "t": "Conheço os sinais",
+       "d": "Tremor, suor, diarreia, febre, abalos nas pernas."
+      }
+     ]
+    }
+   ],
+   "ajuda": [
+    "Febre com tremores, rigidez ou confusão.",
+    "Abalos musculares que não param."
+   ],
+   "fonte": "Boyer e Shannon, NEJM 2005; critérios de Hunter (Dunkley e colaboradores, 2003)"
   }
  ],
  "SNM": [
@@ -619,6 +1332,38 @@
      "tipo": "texto",
      "titulo": "O que é",
      "texto": "A **síndrome neuroléptica maligna (SNM)** é uma reação rara a remédios que bloqueiam a dopamina, principalmente os **antipsicóticos** (como haloperidol, risperidona, olanzapina e outros) e alguns remédios para enjoo, como a metoclopramida.\n\nEla é mais comum **nas primeiras semanas** de tratamento, quando a dose sobe rápido, com injeções ou quando a pessoa está desidratada ou muito agitada. Também pode acontecer quando alguém com Parkinson para de repente seus remédios.\n\nÉ rara, mas é grave. Reconhecida cedo, **tem tratamento** e a maioria das pessoas se recupera."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-snm",
+     "titulo": "Os quatro sinais principais",
+     "legenda": "Se aparecerem juntos, é emergência: procure o pronto-socorro."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Os quatro sinais principais",
+     "itens": [
+      {
+       "icone": "termometro",
+       "t": "Febre",
+       "d": "Temperatura alta sem outra explicação."
+      },
+      {
+       "icone": "mao",
+       "t": "Corpo duro",
+       "d": "Músculos rígidos, como um cano de chumbo."
+      },
+      {
+       "icone": "cerebro",
+       "t": "Confusão",
+       "d": "Sonolência, não responde direito."
+      },
+      {
+       "icone": "coracao",
+       "t": "Corpo desregulado",
+       "d": "Coração acelerado, pressão instável, muito suor."
+      }
+     ]
     },
     {
      "tipo": "semaforo",
@@ -638,14 +1383,47 @@
      ]
     },
     {
-     "tipo": "passos",
+     "tipo": "fluxo",
+     "titulo": "Usa antipsicótico e está diferente?",
+     "itens": [
+      {
+       "t": "Tem febre junto com rigidez ou confusão?",
+       "sim": "é emergência: ligue **SAMU 192** ou vá ao pronto-socorro.",
+       "nao": "siga para a próxima pergunta."
+      },
+      {
+       "t": "A rigidez está aumentando, ou há dificuldade para engolir ou falar?",
+       "sim": "procure a equipe ou um serviço de saúde **no mesmo dia**.",
+       "nao": "comente na próxima consulta e observe."
+      },
+      {
+       "t": "Leve os remédios",
+       "d": "Diga que usa antipsicótico e quando foi a última mudança de dose.",
+       "icone": "remedio",
+       "alerta": true
+      }
+     ]
+    },
+    {
+     "tipo": "linha_tempo",
      "titulo": "O que acontece no hospital",
      "itens": [
-      "O antipsicótico é **suspenso**.",
-      "A pessoa recebe soro, resfriamento e controle dos sinais vitais.",
-      "Exames de sangue medem a **CPK**, uma enzima que sobe quando os músculos sofrem, e avaliam os rins.",
-      "Podem ser usados remédios específicos e, em casos que não melhoram, ECT.",
-      "A melhora costuma levar de dias a cerca de duas semanas."
+      {
+       "quando": "Primeiras horas",
+       "o_que": "O antipsicótico é **suspenso**. Soro, resfriamento e controle dos sinais vitais."
+      },
+      {
+       "quando": "Primeiros dias",
+       "o_que": "Exames de sangue da **CPK** (enzima dos músculos) e dos rins. Remédios específicos se preciso."
+      },
+      {
+       "quando": "1 a 2 semanas",
+       "o_que": "Melhora na maioria. Com injetável de longa duração pode demorar mais."
+      },
+      {
+       "quando": "Se não melhorar",
+       "o_que": "A ECT pode ser indicada."
+      }
      ]
     },
     {
@@ -680,15 +1458,32 @@
      "texto": "Ter tido SNM **não significa que nunca mais poderá usar antipsicótico**. Muitas pessoas precisam desse tipo de remédio para não voltar a adoecer. A maioria consegue voltar a usá-lo com segurança, desde que alguns cuidados sejam seguidos. Há, porém, risco de a reação voltar, e por isso a decisão é tomada junto com a equipe."
     },
     {
-     "tipo": "lista",
+     "tipo": "linha_tempo",
      "titulo": "Como a equipe costuma fazer",
      "itens": [
-      "Espera **pelo menos duas semanas** após a recuperação.",
-      "Escolhe um remédio com menor risco e começa com **dose baixa**, subindo devagar.",
-      "Evita injeções de longa duração no início.",
-      "Acompanha de perto temperatura, rigidez e, às vezes, exames de sangue.",
-      "Cuida da hidratação e trata a agitação cedo."
+      {
+       "quando": "Recuperação",
+       "o_que": "Esperar a melhora completa dos sintomas e dos exames."
+      },
+      {
+       "quando": "Pelo menos 2 semanas",
+       "o_que": "Intervalo antes de recomeçar qualquer antipsicótico."
+      },
+      {
+       "quando": "Recomeço",
+       "o_que": "Remédio de menor risco, **dose baixa**, subida lenta. Evita injetável de longa duração no início."
+      },
+      {
+       "quando": "Primeiras semanas",
+       "o_que": "Acompanhamento de perto: temperatura, rigidez, hidratação e às vezes exames."
+      }
      ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "balanca",
+     "titulo": "Uma decisão pesada junto com a equipe",
+     "legenda": "De um lado, o risco de a reação voltar. Do outro, o risco de a doença voltar sem o remédio. A equipe ajuda a equilibrar os dois."
     },
     {
      "tipo": "checklist",
@@ -712,6 +1507,73 @@
     "Confusão nova nas semanas após recomeçar o remédio."
    ],
    "fonte": "Consenso de Gurrera e colaboradores (2011); Maudsley Prescribing Guidelines"
+  },
+  {
+   "id": "cartao-snm",
+   "titulo": "Cartão: tive síndrome neuroléptica maligna",
+   "subtitulo": "Para mostrar em qualquer atendimento, cirurgia ou internação",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Quem já teve SNM tem mais risco de ter de novo. Em um pronto-socorro, pode receber remédios que bloqueiam a dopamina, como haloperidol ou metoclopramida, sem que a equipe saiba da sua história. Este cartão evita isso. Preencha com sua equipe e guarde na carteira; deixe uma cópia com a família."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-snm",
+     "titulo": "O que aconteceu"
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Já tive síndrome neuroléptica maligna",
+     "icone": "alerta",
+     "texto": "Nome: ____________________________",
+     "itens": [
+      "Quando: __________ Hospital: ______________",
+      "Remédio que causou: _____________________",
+      "Antipsicótico que uso hoje: _______________",
+      "**Cuidado** com antipsicóticos e remédios para enjoo que bloqueiam a dopamina (como metoclopramida e haloperidol).",
+      "Febre com rigidez: pensar em SNM.",
+      "Contato: ____________ Tel.: ____________"
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Situações em que devo mostrar o cartão",
+     "itens": [
+      {
+       "icone": "hospital",
+       "t": "Pronto-socorro",
+       "d": "Principalmente se estiver agitado ou com enjoo."
+      },
+      {
+       "icone": "medico",
+       "t": "Cirurgias e anestesia",
+       "d": "Avise antes do procedimento."
+      },
+      {
+       "icone": "remedio",
+       "t": "Farmácia",
+       "d": "Ao comprar remédio para enjoo."
+      },
+      {
+       "icone": "calendario",
+       "t": "Troca de remédio",
+       "d": "Sempre que o psiquiatra mudar o antipsicótico."
+      }
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Cuidados que continuam",
+     "texto": "Beba água ao longo do dia, principalmente no calor. Nas semanas após qualquer mudança de remédio, **meça a temperatura** se sentir o corpo quente ou duro."
+    }
+   ],
+   "ajuda": [
+    "Febre com rigidez muscular.",
+    "Confusão ou sonolência forte depois de mudança de remédio."
+   ],
+   "fonte": "Consenso de Gurrera e colaboradores (2011); Maudsley Prescribing Guidelines"
   }
  ],
  "Intoxicação": [
@@ -725,6 +1587,33 @@
      "tipo": "texto",
      "titulo": "Quando o risco é maior",
      "texto": "**Sobredose** (ou overdose) é quando a quantidade de uma substância é demais para o corpo. As mais perigosas são as que **deixam a respiração lenta**: álcool, calmantes (como clonazepam e diazepam), remédios para dormir e opioides (como morfina, codeína, tramadol, metadona e fentanil).\n\nO risco sobe muito quando **essas substâncias são misturadas** e quando a pessoa volta a usar depois de um tempo sem uso, por exemplo, após internação ou prisão, porque o corpo perdeu a tolerância."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Substâncias que deixam a respiração lenta",
+     "texto": "Sozinhas já pedem cuidado. **Juntas, o perigo se multiplica.**",
+     "itens": [
+      {
+       "icone": "alcool",
+       "t": "Álcool",
+       "d": "Em qualquer bebida."
+      },
+      {
+       "icone": "remedio",
+       "t": "Calmantes",
+       "d": "Clonazepam, diazepam e parecidos."
+      },
+      {
+       "icone": "cama",
+       "t": "Remédios para dormir",
+       "d": "Como zolpidem."
+      },
+      {
+       "icone": "alerta",
+       "t": "Opioides",
+       "d": "Morfina, codeína, tramadol, metadona, fentanil."
+      }
+     ]
     },
     {
      "tipo": "fazer",
@@ -755,6 +1644,12 @@
      ]
     },
     {
+     "tipo": "figura",
+     "figura": "posicao-lateral",
+     "titulo": "Posição lateral de segurança",
+     "legenda": "Se a pessoa respira mas não acorda bem, deite-a de lado para não engasgar com vômito."
+    },
+    {
      "tipo": "destaque",
      "titulo": "Sobre a naloxona",
      "texto": "A naloxona é um antídoto para opioides usado em serviços de saúde. Se você ou alguém da sua casa usa opioides, pergunte à equipe se é possível ter acesso a ela e como usar. **Ela não age** contra álcool, calmantes ou cocaína."
@@ -778,17 +1673,60 @@
      "texto": "Remédios estão entre as causas mais frequentes de intoxicação em crianças e em tentativas de suicídio. Ter **menos remédios à mão** e **guardá-los bem** salva vidas. Em momentos de crise, dificultar o acesso dá tempo para a vontade passar e para a ajuda chegar."
     },
     {
-     "tipo": "checklist",
-     "titulo": "Em casa",
+     "tipo": "icones",
+     "titulo": "Guarda segura em casa",
      "itens": [
-      "Guarde os remédios em **caixa com chave ou cadeado**, fora do alcance e da vista das crianças.",
-      "Quando alguém está em crise, **uma pessoa de confiança** guarda os remédios e entrega a dose do dia.",
-      "Peça à equipe receitas com **quantidades menores**, para poucos dias ou semanas.",
-      "Não acumule sobras. Leve remédios vencidos ou que não usa mais a uma farmácia ou UBS que receba descarte.",
-      "Mantenha cada remédio na embalagem original, com a bula.",
-      "Use organizador semanal de comprimidos para evitar tomar em dobro.",
-      "Guarde também produtos de limpeza, venenos e álcool em local fechado.",
-      "Se houver armas em casa, converse com a equipe; o mais seguro é que fiquem fora da casa."
+      {
+       "icone": "chave",
+       "t": "Caixa com chave",
+       "d": "Ou cadeado, fora do alcance e da vista das crianças."
+      },
+      {
+       "icone": "escudo",
+       "t": "Uma pessoa de confiança",
+       "d": "Em crise, ela guarda os remédios e entrega a dose do dia."
+      },
+      {
+       "icone": "calendario",
+       "t": "Receitas menores",
+       "d": "Peça à equipe quantidades para poucos dias ou semanas."
+      },
+      {
+       "icone": "proibido",
+       "t": "Sem sobras",
+       "d": "Leve vencidos e sobras a uma farmácia ou UBS que receba descarte."
+      },
+      {
+       "icone": "remedio",
+       "t": "Embalagem original",
+       "d": "Com o nome e a bula."
+      },
+      {
+       "icone": "casa",
+       "t": "Outros perigos",
+       "d": "Produtos de limpeza, venenos e álcool também fechados."
+      },
+      {
+       "icone": "alerta",
+       "t": "Armas",
+       "d": "Converse com a equipe; o mais seguro é que fiquem fora da casa."
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "organizador",
+     "titulo": "Organizador semanal de comprimidos",
+     "legenda": "Separar as doses da semana evita tomar em dobro ou esquecer. Quem guarda os remédios pode encher o organizador."
+    },
+    {
+     "tipo": "checklist",
+     "titulo": "Já fizemos",
+     "itens": [
+      "Juntamos todos os remédios da casa num só lugar fechado.",
+      "Descartamos os vencidos e os que não usamos mais.",
+      "Combinamos quem guarda e quem entrega as doses.",
+      "Pedimos à equipe receitas com quantidades menores."
      ]
     },
     {
@@ -824,17 +1762,56 @@
    "publico": "Família",
    "blocos": [
     {
-     "tipo": "passos",
+     "tipo": "fluxo",
      "titulo": "Passo a passo",
      "itens": [
-      "Mantenha a calma e afaste a pessoa da substância.",
-      "**Ligue para o SAMU 192**. Diga a idade, o peso aproximado, o que foi tomado, quanto e há quanto tempo.",
-      "Se a pessoa estiver sonolenta mas respirando, deite-a **de lado**.",
-      "**Não provoque vômito** e não ofereça leite, óleo, sal ou outras receitas caseiras.",
-      "Separe **embalagens, cartelas e frascos** para levar ao hospital.",
-      "Não deixe a pessoa sozinha, mesmo que pareça bem. Alguns remédios, como o paracetamol, só mostram o dano horas ou dias depois.",
-      "O Centro de Informação e Assistência Toxicológica (CIATox) do seu estado também orienta profissionais e o público."
+      {
+       "t": "Afaste a pessoa da substância",
+       "d": "Mantenha a calma.",
+       "icone": "mao"
+      },
+      {
+       "t": "A pessoa acorda e respira normalmente?",
+       "sim": "mesmo assim ligue **SAMU 192** e siga os passos abaixo.",
+       "nao": "ligue **SAMU 192** já e siga as instruções do atendente, que pode orientar massagem no peito."
+      },
+      {
+       "t": "Ligue SAMU 192",
+       "d": "Diga a idade, o peso aproximado, o que foi tomado, quanto e há quanto tempo.",
+       "icone": "telefone",
+       "alerta": true
+      },
+      {
+       "t": "Sonolenta mas respirando: de lado",
+       "d": "Posição lateral de segurança.",
+       "icone": "cama"
+      },
+      {
+       "t": "Não provoque vômito",
+       "d": "Não ofereça leite, óleo, sal ou outras receitas caseiras.",
+       "icone": "proibido",
+       "alerta": true
+      },
+      {
+       "t": "Separe embalagens, cartelas e frascos",
+       "d": "Leve ao hospital.",
+       "icone": "remedio"
+      },
+      {
+       "t": "Não deixe a pessoa sozinha",
+       "d": "Mesmo que pareça bem. Alguns remédios, como o paracetamol, só mostram o dano horas ou dias depois.",
+       "icone": "familia"
+      }
      ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "posicao-lateral",
+     "legenda": "De lado, com a cabeça apoiada e a boca voltada para baixo, para o vômito sair e não ir para o pulmão."
+    },
+    {
+     "tipo": "texto",
+     "texto": "O **Centro de Informação e Assistência Toxicológica (CIATox)** do seu estado também orienta profissionais e o público. Pergunte à sua equipe como contatar o do seu estado e anote abaixo."
     },
     {
      "tipo": "tabela",
@@ -850,6 +1827,12 @@
      "linhas_vazias": 4
     },
     {
+     "tipo": "anotar",
+     "titulo": "Telefones úteis",
+     "texto": "CIATox do estado, equipe que acompanha, familiar de confiança.",
+     "linhas_vazias": 3
+    },
+    {
      "tipo": "destaque",
      "titulo": "Depois do atendimento",
      "texto": "Se a intoxicação foi **de propósito**, a pessoa precisa de avaliação da saúde mental **antes** de voltar para casa. Não trate como bobagem ou chantagem: é sinal de sofrimento. Revise a guarda de remédios da casa."
@@ -860,6 +1843,107 @@
     "Qualquer ingestão intencional de remédios ou venenos."
    ],
    "fonte": "Diretrizes de primeiros socorros e atendimento pré-hospitalar; DSM-5-TR"
+  },
+  {
+   "id": "sinais-de-gravidade-intoxicacao",
+   "titulo": "Intoxicação: sinais de gravidade",
+   "subtitulo": "Como saber se é emergência depois de álcool, remédios ou drogas",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Depois de beber muito, usar drogas ou tomar remédios a mais, é comum achar que \"é só deixar dormir\". **Isso pode ser perigoso.** O mais importante é observar se a pessoa **acorda** e como está **respirando**."
+    },
+    {
+     "tipo": "figura",
+     "figura": "posicao-lateral",
+     "titulo": "Enquanto a ajuda chega"
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Quanto a pessoa responde?",
+     "texto": "Do mais grave para o mais tranquilo. Nos três primeiros níveis, ligue SAMU 192.",
+     "itens": [
+      {
+       "nivel": "1",
+       "texto": "**Não acorda** nem com chamado alto e aperto no ombro."
+      },
+      {
+       "nivel": "2",
+       "texto": "Acorda só com dor ou sacudida e volta a dormir logo."
+      },
+      {
+       "nivel": "3",
+       "texto": "Acorda com a voz, mas está muito confusa, enrolada ou agitada."
+      },
+      {
+       "nivel": "4",
+       "texto": "Sonolenta, mas conversa e sabe onde está. **Não deixe sozinha.**"
+      },
+      {
+       "nivel": "5",
+       "texto": "Acordada, conversando normalmente. Continue observando por algumas horas."
+      }
+     ],
+     "sentido": "alto_bom"
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Sinais de emergência",
+     "itens": [
+      {
+       "icone": "respirar",
+       "t": "Respiração lenta ou ruidosa",
+       "d": "Ronco estranho, pausas, menos de 8 respirações por minuto."
+      },
+      {
+       "icone": "alerta",
+       "t": "Lábios roxos ou pele fria",
+       "d": "Falta de oxigênio."
+      },
+      {
+       "icone": "cerebro",
+       "t": "Convulsão",
+       "d": "Ou confusão intensa, agitação extrema."
+      },
+      {
+       "icone": "coracao",
+       "t": "Dor no peito",
+       "d": "Principalmente após cocaína ou estimulantes."
+      },
+      {
+       "icone": "termometro",
+       "t": "Febre alta e muito suor",
+       "d": "Após drogas estimulantes ou mistura de remédios."
+      },
+      {
+       "icone": "remedio",
+       "t": "Muitos comprimidos",
+       "d": "De propósito ou por engano, mesmo sem sintomas."
+      }
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Enquanto a ajuda chega",
+     "sim": [
+      "Ficar junto e vigiar a respiração.",
+      "Deitar de lado se estiver sonolenta.",
+      "Separar embalagens e contar o que foi usado."
+     ],
+     "nao": [
+      "Deixar \"dormir para passar\" sozinha.",
+      "Dar café, banho frio ou provocar vômito.",
+      "Oferecer mais álcool ou remédio para \"acalmar\"."
+     ]
+    }
+   ],
+   "ajuda": [
+    "Não acorda, respira devagar ou está com lábios roxos.",
+    "Convulsão, dor no peito ou febre alta após uso de droga.",
+    "Ingestão intencional de remédios ou venenos."
+   ],
+   "fonte": "OMS, Community management of opioid overdose (2014); diretrizes de primeiros socorros"
   }
  ],
  "TPB (borderline)": [
@@ -875,16 +1959,56 @@
      "texto": "O **transtorno de personalidade borderline (TPB)** é uma condição em que as emoções são **muito intensas, mudam rápido** e demoram a baixar. A pessoa pode sentir raiva, vazio ou medo de ser abandonada com uma força difícil de controlar.\n\nTer TPB **não é ser manipulador, fraco ou mau caráter**. Muitas pessoas com TPB viveram situações difíceis e têm uma sensibilidade emocional maior. O resultado é sofrimento real, que merece cuidado e respeito."
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Sinais comuns",
      "itens": [
-      "Humor que muda muitas vezes no mesmo dia, em reação ao que acontece.",
-      "Relações intensas, que oscilam entre admirar e desvalorizar.",
-      "Medo forte de ser abandonado.",
-      "Sensação de vazio e dúvidas sobre quem se é.",
-      "Impulsividade: gastos, comida, álcool, drogas, sexo sem proteção, direção perigosa.",
-      "Autolesão ou pensamentos de suicídio nos momentos de crise.",
-      "Sob muito estresse, desconfiança ou sensação de estar desligado de si."
+      {
+       "icone": "triste",
+       "t": "Humor que muda rápido",
+       "d": "Muitas vezes no mesmo dia, em reação ao que acontece."
+      },
+      {
+       "icone": "familia",
+       "t": "Relações intensas",
+       "d": "Oscilam entre admirar e desvalorizar."
+      },
+      {
+       "icone": "coracao",
+       "t": "Medo de abandono",
+       "d": "Forte, às vezes diante de pequenos sinais."
+      },
+      {
+       "icone": "cerebro",
+       "t": "Vazio",
+       "d": "E dúvidas sobre quem se é."
+      },
+      {
+       "icone": "dinheiro",
+       "t": "Impulsividade",
+       "d": "Gastos, comida, álcool, drogas, sexo sem proteção, direção perigosa."
+      },
+      {
+       "icone": "alerta",
+       "t": "Autolesão",
+       "d": "Ou pensamentos de suicídio nos momentos de crise."
+      },
+      {
+       "icone": "pausa",
+       "t": "Sob muito estresse",
+       "d": "Desconfiança ou sensação de estar desligado de si."
+      }
+     ]
+    },
+    {
+     "tipo": "ciclo",
+     "titulo": "O ciclo que mantém o sofrimento",
+     "nome": "ciclo da crise",
+     "itens": [
+      "Gatilho (briga, rejeição)",
+      "Emoção muito intensa",
+      "Impulso para aliviar rápido",
+      "Alívio que dura pouco",
+      "Culpa, vergonha, conflito"
      ]
     },
     {
@@ -898,7 +2022,7 @@
      "itens": [
       {
        "mito": "Borderline não tem tratamento.",
-       "fato": "Tem. Cerca de metade das pessoas deixa de preencher o diagnóstico em 10 anos, e a impulsividade costuma melhorar primeiro."
+       "fato": "Tem. A grande maioria das pessoas (mais de 8 em cada 10) deixa de preencher o diagnóstico em 10 anos, e a impulsividade costuma melhorar primeiro. Voltar a estudar, trabalhar e conviver bem costuma levar mais tempo."
       },
       {
        "mito": "A pessoa faz isso para chamar atenção.",
@@ -909,6 +2033,11 @@
        "fato": "A psicoterapia é a base. Remédios ajudam pouco e só em situações específicas."
       }
      ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "caminho-recuperacao",
+     "legenda": "A melhora no TPB vem com altos e baixos, mas a direção geral é para cima. Uma recaída não apaga o que foi aprendido."
     },
     {
      "tipo": "destaque",
@@ -928,13 +2057,16 @@
    "titulo": "Habilidades para emoções intensas",
    "subtitulo": "Técnicas inspiradas na DBT para atravessar o mal-estar e regular as emoções",
    "publico": "Paciente",
-   "figura": "onda-fissura",
-   "figura_legenda": "Como uma onda, a emoção intensa sobe, atinge o pico e desce. As habilidades ajudam a atravessar a onda sem agir por impulso.",
-   "figura_posicao": "fim",
    "blocos": [
     {
      "tipo": "texto",
      "texto": "Estas habilidades vêm da **terapia comportamental dialética (DBT)**. Funcionam melhor quando **treinadas em dias calmos**, para estarem prontas quando a crise vier. Converse com seu terapeuta sobre quais servem mais para você."
+    },
+    {
+     "tipo": "figura",
+     "figura": "janela-tolerancia",
+     "titulo": "A janela de tolerância",
+     "legenda": "Dentro da janela conseguimos sentir e pensar ao mesmo tempo. Acima dela, alerta demais (raiva, pânico, impulso); abaixo, desligado (vazio, anestesiado). As habilidades ajudam a voltar para a janela."
     },
     {
      "tipo": "passos",
@@ -947,15 +2079,66 @@
      ]
     },
     {
-     "tipo": "lista",
+     "tipo": "fluxo",
+     "titulo": "Qual habilidade usar agora?",
+     "itens": [
+      {
+       "t": "Faça o PARE",
+       "d": "Congele antes de agir no impulso.",
+       "icone": "pausa"
+      },
+      {
+       "t": "A emoção está acima de 7 de 10?",
+       "sim": "**baixe o corpo primeiro**: frio no rosto, exercício intenso, respiração lenta.",
+       "nao": "dê nome à emoção e confira se ela combina com os fatos."
+      },
+      {
+       "t": "Posso resolver o problema agora?",
+       "sim": "resolva em passos pequenos, pensando no amanhã.",
+       "nao": "aceite que agora não dá, distraia-se e acalme-se pelos sentidos até a onda passar."
+      },
+      {
+       "t": "Vontade de me machucar ou de morrer?",
+       "d": "Use seu **plano de crise** e peça ajuda. **CVV 188**, **SAMU 192**.",
+       "icone": "alerta",
+       "alerta": true
+      }
+     ]
+    },
+    {
+     "tipo": "icones",
      "titulo": "Tolerância ao mal-estar: baixar a emoção rápido",
      "itens": [
-      "**Frio no rosto**: água gelada ou gelo na testa e bochechas por 30 segundos, prendendo a respiração. Acalma o coração. (Evite se tiver problema cardíaco e pergunte ao médico.)",
-      "**Exercício intenso** por alguns minutos: correr, polichinelos, subir escada.",
-      "**Respiração lenta**: solte o ar mais devagar do que puxa.",
-      "**Relaxar os músculos**: contraia e solte cada parte do corpo.",
-      "**Distrair**: tarefa, música, contar objetos azuis, falar com alguém.",
-      "**Acalmar pelos sentidos**: cheiro bom, banho morno, textura macia, música tranquila."
+      {
+       "icone": "agua",
+       "t": "Frio no rosto",
+       "d": "Água gelada na testa e bochechas por 30 segundos, prendendo a respiração. Evite se tiver problema cardíaco."
+      },
+      {
+       "icone": "exercicio",
+       "t": "Exercício intenso",
+       "d": "Alguns minutos: correr, polichinelos, subir escada."
+      },
+      {
+       "icone": "respirar",
+       "t": "Respiração lenta",
+       "d": "Solte o ar mais devagar do que puxa."
+      },
+      {
+       "icone": "mao",
+       "t": "Relaxar os músculos",
+       "d": "Contraia e solte cada parte do corpo."
+      },
+      {
+       "icone": "musica",
+       "t": "Distrair",
+       "d": "Tarefa, música, contar objetos azuis, falar com alguém."
+      },
+      {
+       "icone": "banho",
+       "t": "Acalmar pelos sentidos",
+       "d": "Cheiro bom, banho morno, textura macia."
+      }
      ]
     },
     {
@@ -971,11 +2154,11 @@
     {
      "tipo": "tabela",
      "titulo": "Treino da semana",
-     "texto": "Anote a situação, a emoção (de 0 a 10) e a habilidade usada.",
+     "texto": "Anote a situação, a emoção antes e depois (de 0 a 10) e a habilidade usada.",
      "colunas": [
       "Dia",
       "Situação",
-      "Emoção (0 a 10)",
+      "Antes (0 a 10)",
       "Habilidade",
       "Depois (0 a 10)"
      ],
@@ -1030,6 +2213,12 @@
      "linhas_vazias": 3
     },
     {
+     "tipo": "figura",
+     "figura": "rede-apoio",
+     "titulo": "Minha rede de apoio",
+     "legenda": "No centro, você. Nos círculos, as pessoas e serviços mais próximos e os mais distantes. Escreva os nomes nas linhas."
+    },
+    {
      "tipo": "anotar",
      "titulo": "4. Pessoas a quem posso pedir ajuda (nome e telefone)",
      "linhas_vazias": 3
@@ -1052,6 +2241,20 @@
      "tipo": "anotar",
      "titulo": "7. Minhas razões para viver",
      "linhas_vazias": 3
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Meu plano de bolso",
+     "icone": "coracao",
+     "texto": "Um resumo para levar sempre com você.",
+     "itens": [
+      "Meus sinais de alerta: ___________________",
+      "O que me acalma: _______________________",
+      "Pessoa 1: ____________ Tel.: ___________",
+      "Pessoa 2: ____________ Tel.: ___________",
+      "Serviço: _____________ Tel.: ___________",
+      "Em risco: **CVV 188**, **SAMU 192**, emergência mais próxima."
+     ]
     }
    ],
    "ajuda": [
@@ -1071,6 +2274,11 @@
      "texto": "Conviver com alguém com TPB pode ser intenso: momentos de muito afeto e momentos de conflito. **Você não causou o transtorno** e não consegue curá-lo sozinho, mas o jeito como a família reage pode ajudar muito."
     },
     {
+     "tipo": "figura",
+     "figura": "termometro",
+     "titulo": "O termômetro das emoções"
+    },
+    {
      "tipo": "lista",
      "titulo": "Validar: mostrar que entende o sentimento",
      "texto": "Validar não é concordar com tudo. É reconhecer que a emoção faz sentido para a pessoa.",
@@ -1078,6 +2286,37 @@
       "\"Estou vendo que você está muito magoado.\"",
       "\"Faz sentido você ficar com medo quando eu demoro a responder.\"",
       "Escute primeiro, dê conselhos depois, se ela quiser."
+     ]
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Quando a crise começa",
+     "itens": [
+      {
+       "t": "Respire e baixe o tom",
+       "d": "Sua calma ajuda a pessoa a se acalmar.",
+       "icone": "respirar"
+      },
+      {
+       "t": "Há fala de suicídio, autolesão ou ingestão de remédios?",
+       "sim": "leve a sério, não deixe a pessoa sozinha, afaste os meios e busque ajuda: **SAMU 192** ou **CVV 188**.",
+       "nao": "siga para validar."
+      },
+      {
+       "t": "Valide o sentimento",
+       "d": "\"Estou vendo que isso doeu muito.\"",
+       "icone": "coracao"
+      },
+      {
+       "t": "Coloque o limite com calma",
+       "d": "\"Quero conversar, mas não com gritos. Volto em 20 minutos.\"",
+       "icone": "pausa"
+      },
+      {
+       "t": "Retome depois",
+       "d": "Quando todos estiverem mais calmos, lembre o plano de crise e as habilidades.",
+       "icone": "conversa"
+      }
      ]
     },
     {
@@ -1098,9 +2337,36 @@
      ]
     },
     {
-     "tipo": "texto",
+     "tipo": "icones",
      "titulo": "Cuide de você",
-     "texto": "Você também precisa de descanso, amigos e, se possível, apoio psicológico. Alguns serviços oferecem grupos para familiares; pergunte à equipe ou ao CAPS.\n\nA melhora costuma vir **aos poucos**. Recaídas não significam fracasso."
+     "texto": "A melhora costuma vir **aos poucos**. Recaídas não significam fracasso.",
+     "itens": [
+      {
+       "icone": "cama",
+       "t": "Descanso",
+       "d": "Você também precisa dormir e parar."
+      },
+      {
+       "icone": "familia",
+       "t": "Amigos e família",
+       "d": "Não se isole; divida as tarefas."
+      },
+      {
+       "icone": "conversa",
+       "t": "Apoio psicológico",
+       "d": "Para você, se possível."
+      },
+      {
+       "icone": "casa",
+       "t": "Grupos de familiares",
+       "d": "Pergunte à equipe ou ao CAPS."
+      },
+      {
+       "icone": "caminhada",
+       "t": "Tempo para você",
+       "d": "Atividades que dão prazer."
+      }
+     ]
     }
    ],
    "ajuda": [
@@ -1108,6 +2374,132 @@
     "Autolesão grave ou ingestão de remédios em excesso: **SAMU 192**."
    ],
    "fonte": "APA 2024; NICE CG78; Gunderson, Family Connections e manejo psiquiátrico geral"
+  },
+  {
+   "id": "diario-emocoes-tpb",
+   "titulo": "Meu diário de emoções",
+   "subtitulo": "Registrar a semana para enxergar padrões e treinar habilidades",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Nas terapias para o TPB, é comum preencher um **cartão diário**. Leva poucos minutos por dia e mostra, a você e ao terapeuta, o que dispara as crises e o que está funcionando. Preencha à noite, sempre no mesmo horário."
+    },
+    {
+     "tipo": "figura",
+     "figura": "termometro",
+     "titulo": "Dando nota à emoção"
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Como dar a nota da emoção",
+     "itens": [
+      {
+       "nivel": "9 a 10",
+       "texto": "Explodindo. Difícil pensar. Hora do plano de crise."
+      },
+      {
+       "nivel": "7 a 8",
+       "texto": "Muito forte. Vontade de agir no impulso. Baixe o corpo primeiro."
+      },
+      {
+       "nivel": "4 a 6",
+       "texto": "Forte, mas consigo pensar. Hora das habilidades."
+      },
+      {
+       "nivel": "1 a 3",
+       "texto": "Presente, dá para lidar."
+      },
+      {
+       "nivel": "0",
+       "texto": "Calmo."
+      }
+     ],
+     "sentido": "alto_ruim"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Minha semana",
+     "texto": "Emoção e vontades de 0 a 10. Na última coluna, sim ou não.",
+     "colunas": [
+      "Dia",
+      "Emoção mais forte",
+      "Nota (0 a 10)",
+      "Vontade de me ferir",
+      "Habilidade usada",
+      "Ajudou?"
+     ],
+     "linhas": [
+      [
+       "Seg",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Ter",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Qua",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Qui",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sex",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sáb",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Dom",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "linhas_vazias": 0
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "O que percebi nesta semana",
+     "texto": "Gatilhos que se repetiram, habilidades que funcionaram, o que levar para a terapia.",
+     "linhas_vazias": 4
+    }
+   ],
+   "ajuda": [
+    "Vontade de se machucar em 8 ou mais, ou pensamentos de suicídio com plano: use o plano de crise, **CVV 188**, **SAMU 192**."
+   ],
+   "fonte": "Linehan, DBT Skills Training Manual (2015), cartão diário"
   }
  ],
  "Impulsividade e agressividade": [
@@ -1123,13 +2515,35 @@
      "texto": "A raiva é uma emoção normal. O problema aparece quando ela vira **explosões** que machucam: gritos, objetos quebrados, agressões, arrependimento depois.\n\nAgressividade **não é um diagnóstico**. Ela pode aparecer em várias situações: TDAH, transtorno bipolar, depressão, psicose, autismo, deficiência intelectual, lesões no cérebro, demência, uso de álcool e drogas, ou dificuldades de lidar com emoções. Descobrir a causa ajuda a escolher o tratamento."
     },
     {
-     "tipo": "lista",
+     "tipo": "figura",
+     "figura": "iceberg",
+     "titulo": "O iceberg da raiva",
+     "legenda": "A explosão é o que todos veem. Por baixo costumam estar medo, vergonha, mágoa, cansaço, dor, álcool ou uma doença que precisa de tratamento."
+    },
+    {
+     "tipo": "icones",
      "titulo": "O que costuma piorar",
      "itens": [
-      "**Álcool e drogas**, o maior acelerador de brigas.",
-      "Pouco sono, fome, dor e cansaço.",
-      "Estresse acumulado, sensação de injustiça ou de não ser ouvido.",
-      "Em crianças e pessoas com dificuldade de comunicação: não conseguir dizer o que querem ou o que dói."
+      {
+       "icone": "alcool",
+       "t": "Álcool e drogas",
+       "d": "O maior acelerador de brigas."
+      },
+      {
+       "icone": "cama",
+       "t": "Corpo esgotado",
+       "d": "Pouco sono, fome, dor e cansaço."
+      },
+      {
+       "icone": "balanca",
+       "t": "Estresse acumulado",
+       "d": "Sensação de injustiça ou de não ser ouvido."
+      },
+      {
+       "icone": "conversa",
+       "t": "Dificuldade de dizer",
+       "d": "Em crianças e pessoas com dificuldade de comunicação: não conseguir dizer o que querem ou o que dói."
+      }
      ]
     },
     {
@@ -1146,10 +2560,10 @@
       "O que aconteceu antes",
       "Raiva (0 a 10)",
       "O que eu fiz",
-      "O que aconteceu depois"
+      "Consequência"
      ],
      "linhas": [],
-     "linhas_vazias": 6
+     "linhas_vazias": 7
     }
    ],
    "ajuda": [
@@ -1177,17 +2591,45 @@
      "linhas_vazias": 3
     },
     {
-     "tipo": "passos",
+     "tipo": "fluxo",
      "titulo": "Como fazer a pausa",
      "itens": [
-      "**Combine antes**, num momento calmo, com as pessoas da casa: \"Quando eu disser 'preciso de uma pausa', vou sair um pouco e depois volto.\"",
-      "Ao perceber os sinais, diga a frase combinada com voz calma.",
-      "Saia do lugar por **20 a 60 minutos**. Não dirija com raiva.",
-      "Use o tempo para baixar a raiva: caminhar, respirar devagar, tomar água, ouvir música.",
-      "Evite remoer frases do tipo \"Ele vai ver só\". Troque por \"Vou voltar e resolver com calma\".",
-      "**Não use álcool ou drogas** durante a pausa.",
-      "Volte no horário combinado. Se ainda estiver com muita raiva, avise e combine outro horário.",
-      "Retome a conversa falando de você: \"Eu fiquei com raiva quando...\" em vez de \"Você sempre...\"."
+      {
+       "t": "Combine antes, num momento calmo",
+       "d": "\"Quando eu disser 'preciso de uma pausa', vou sair um pouco e depois volto.\"",
+       "icone": "conversa"
+      },
+      {
+       "t": "Percebi meus sinais de raiva subindo?",
+       "sim": "diga a frase combinada com voz calma e saia.",
+       "nao": "siga a conversa, atento ao corpo."
+      },
+      {
+       "t": "Saia por 20 a 60 minutos",
+       "d": "Caminhe, respire devagar, tome água, ouça música. **Não dirija com raiva.**",
+       "icone": "caminhada"
+      },
+      {
+       "t": "Sem álcool ou drogas",
+       "d": "Eles aceleram a próxima explosão.",
+       "icone": "proibido",
+       "alerta": true
+      },
+      {
+       "t": "Troque os pensamentos que esquentam",
+       "d": "Em vez de \"Ele vai ver só\", pense \"Vou voltar e resolver com calma\".",
+       "icone": "cerebro"
+      },
+      {
+       "t": "Ainda com muita raiva na hora de voltar?",
+       "sim": "avise e combine outro horário.",
+       "nao": "volte no horário combinado."
+      },
+      {
+       "t": "Retome falando de você",
+       "d": "\"Eu fiquei com raiva quando...\" em vez de \"Você sempre...\".",
+       "icone": "coracao"
+      }
      ]
     },
     {
@@ -1217,6 +2659,229 @@
     "Pensamentos de suicídio depois de uma explosão: **CVV 188**."
    ],
    "fonte": "Terapia cognitivo-comportamental para raiva (Deffenbacher; SAMHSA Anger Management Manual); NICE CG158"
+  },
+  {
+   "id": "termometro-da-raiva",
+   "titulo": "Meu termômetro da raiva",
+   "subtitulo": "Perceber em que nível estou e o que fazer em cada um",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "A raiva não vai de zero a dez de uma vez. Ela sobe por degraus, e **cada degrau tem sinais** no corpo, nos pensamentos e no que fazemos. Quanto antes você percebe, mais fácil é baixar. Preencha seu termômetro num dia calmo e treine olhar para ele durante o dia."
+    },
+    {
+     "tipo": "figura",
+     "figura": "termometro",
+     "legenda": "Verde: calmo. Amarelo: a raiva está subindo, hora de agir. Vermelho: perto de perder o controle, hora de sair."
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Os degraus da raiva",
+     "itens": [
+      {
+       "nivel": "9 a 10",
+       "texto": "**Explosão.** Grito, quebro, posso machucar. Saia já do lugar."
+      },
+      {
+       "nivel": "7 a 8",
+       "texto": "**Muita raiva.** Coração disparado, punho fechado, só penso em revidar. Hora da pausa."
+      },
+      {
+       "nivel": "4 a 6",
+       "texto": "**Irritado.** Voz mais alta, calor no rosto, pensamentos de injustiça. Respire e fale de você."
+      },
+      {
+       "nivel": "1 a 3",
+       "texto": "**Incomodado.** Dá para conversar e resolver."
+      },
+      {
+       "nivel": "0",
+       "texto": "**Calmo.**"
+      }
+     ],
+     "sentido": "alto_ruim"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu termômetro",
+     "texto": "Escreva seus sinais e o que vai fazer em cada nível.",
+     "colunas": [
+      "Nível",
+      "Meus sinais",
+      "O que eu faço"
+     ],
+     "linhas": [
+      [
+       "0 a 3: calmo ou incomodado",
+       "",
+       ""
+      ],
+      [
+       "4 a 6: irritado",
+       "",
+       ""
+      ],
+      [
+       "7 a 8: muita raiva",
+       "",
+       ""
+      ],
+      [
+       "9 a 10: explosão",
+       "",
+       ""
+      ]
+     ],
+     "linhas_vazias": 0
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Para baixar alguns degraus",
+     "itens": [
+      {
+       "icone": "respirar",
+       "t": "Respirar devagar",
+       "d": "Solte o ar por mais tempo do que puxa."
+      },
+      {
+       "icone": "caminhada",
+       "t": "Sair e caminhar",
+       "d": "Movimento gasta a energia da raiva."
+      },
+      {
+       "icone": "agua",
+       "t": "Água fria",
+       "d": "Beber ou lavar o rosto."
+      },
+      {
+       "icone": "pausa",
+       "t": "Contar até 10",
+       "d": "Antes de responder."
+      },
+      {
+       "icone": "musica",
+       "t": "Música",
+       "d": "Uma que acalme."
+      },
+      {
+       "icone": "celular",
+       "t": "Longe do celular",
+       "d": "Nada de resolver por mensagem com raiva."
+      }
+     ]
+    }
+   ],
+   "ajuda": [
+    "Vontade de machucar alguém que não passa com a pausa.",
+    "Pensamentos de suicídio depois de uma explosão: **CVV 188**."
+   ],
+   "fonte": "Terapia cognitivo-comportamental para raiva (SAMHSA Anger Management Manual)"
+  },
+  {
+   "id": "familia-agressividade",
+   "titulo": "Para a família: segurança diante de explosões",
+   "subtitulo": "Proteger as pessoas da casa e ajudar no tratamento",
+   "publico": "Família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Conviver com alguém que tem explosões de raiva cansa e assusta. **Nenhuma doença justifica violência**, e você tem direito de se proteger. Ao mesmo tempo, entender os sinais e combinar um plano ajuda a diminuir as crises."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-escalada",
+     "titulo": "A curva de uma explosão"
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Casa mais segura",
+     "itens": [
+      {
+       "icone": "alerta",
+       "t": "Armas fora de casa",
+       "d": "É a medida que mais salva vidas."
+      },
+      {
+       "icone": "chave",
+       "t": "Facas e objetos perigosos guardados",
+       "d": "Principalmente em fases difíceis."
+      },
+      {
+       "icone": "remedio",
+       "t": "Remédios guardados",
+       "d": "Com uma pessoa de confiança."
+      },
+      {
+       "icone": "alcool",
+       "t": "Menos álcool em casa",
+       "d": "O álcool acende as brigas."
+      },
+      {
+       "icone": "casa",
+       "t": "Um lugar para ir",
+       "d": "Saiba para onde você e as crianças podem ir se precisar."
+      },
+      {
+       "icone": "telefone",
+       "t": "Celular carregado",
+       "d": "E números importantes salvos."
+      }
+     ]
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Na hora da explosão",
+     "itens": [
+      {
+       "t": "Não discuta no auge",
+       "d": "Fale pouco, com voz calma. Não é hora de resolver quem tem razão.",
+       "icone": "conversa"
+      },
+      {
+       "t": "Respeite a pausa",
+       "d": "Se a pessoa pedir para sair, deixe. Se não pedir, você pode sair.",
+       "icone": "pausa"
+      },
+      {
+       "t": "Há agressão, ameaça séria ou arma?",
+       "sim": "afaste-se com as crianças e ligue **Polícia Militar 190** ou **SAMU 192**.",
+       "nao": "espere a raiva baixar antes de conversar."
+      },
+      {
+       "t": "Depois, conversem sem culpar",
+       "d": "O que aconteceu antes? O que ajudou? Levem ao tratamento.",
+       "icone": "familia"
+      }
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "No dia a dia",
+     "sim": [
+      "Elogiar quando a pessoa faz a pausa ou controla a raiva.",
+      "Ajudar a manter sono, rotina e remédios.",
+      "Participar das consultas, se a pessoa aceitar."
+     ],
+     "nao": [
+      "Aceitar violência como normal.",
+      "Provocar ou revidar.",
+      "Guardar tudo só para você: procure apoio."
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Nosso plano de segurança",
+     "texto": "Para onde vamos, quem chamamos, onde ficam os telefones.",
+     "linhas_vazias": 4
+    }
+   ],
+   "ajuda": [
+    "Agressão, ameaça séria ou arma: **Polícia Militar 190**.",
+    "Explosão com confusão, febre ou após pancada na cabeça: **SAMU 192**.",
+    "Violência contra a mulher: **Central de Atendimento à Mulher 180**."
+   ],
+   "fonte": "NICE NG10; SAMHSA Anger Management Manual; OMS, prevenção da violência"
   }
  ]
 }

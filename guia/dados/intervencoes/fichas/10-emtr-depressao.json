@@ -1,0 +1,574 @@
+{
+ "id": "emtr-depressao",
+ "nome": "EMT repetitiva na depressão (alta e baixa frequência)",
+ "nome_curto": "EMTr na depressão",
+ "siglas": [
+  "EMTr",
+  "rTMS"
+ ],
+ "sinonimos": [
+  "estimulação magnética transcraniana repetitiva",
+  "EMT de alta frequência",
+  "EMT de baixa frequência",
+  "10 Hz",
+  "1 Hz",
+  "EMT bilateral"
+ ],
+ "grupo": "magnetica",
+ "situacao": "E",
+ "situacao_nota": "Indicação prevista na Resolução CFM 1.986/2012 (depressões uni e bipolar). Disponível em clínicas privadas na maior parte das capitais; fora do rol da ANS e do SUS.",
+ "evidencia_global": "A",
+ "relacionadas": [
+  "emt-fundamentos",
+  "theta-burst",
+  "emt-acelerada",
+  "ect",
+  "tdcs"
+ ],
+ "resumo": {
+  "uma_frase": "Estimulação repetitiva do córtex pré-frontal dorsolateral, excitatória à esquerda (10 Hz) ou inibitória à direita (1 Hz), em sessões diárias por 4 a 6 semanas.",
+  "paragrafo": "É o protocolo de neuromodulação não invasiva com a base de evidência mais longa na depressão. Em pacientes que não responderam a um a três antidepressivos, cerca de 30% respondem e 15% a 20% remitem nos ensaios controlados, contra 10% e 5% com a estimulação simulada; na prática clínica, com fármacos mantidos e cursos mais longos, a resposta chega a 50% a 60% e a remissão a 30%. A eficácia cai com o grau de resistência e é menor que a da ECT em quadros graves ou psicóticos, mas o tratamento não exige anestesia, não afeta a cognição e é compatível com a rotina de trabalho.",
+  "para_quem": "Depressão maior unipolar ou bipolar, moderada a grave, sem sintomas psicóticos, com falha ou intolerância a pelo menos um antidepressivo adequado.",
+  "como_e_feito": "Uma sessão por dia útil, de 19 a 37 minutos (10 Hz à esquerda) ou de 10 a 20 minutos (1 Hz à direita), por 20 a 30 sessões, com possibilidade de estender a 36."
+ },
+ "comparador": {
+  "sessoes": "20 a 30 (até 36), 5 por semana",
+  "duracao": "10 Hz: 19 a 37 min. 1 Hz: 10 a 20 min",
+  "anestesia": "Nenhuma",
+  "inicio_efeito": "2 a 4 semanas",
+  "resposta": "Ensaios: cerca de 30% (simulada 10%). Prática clínica: 50% a 60%",
+  "remissao": "Ensaios: 15% a 20% (simulada 5%). Prática clínica: cerca de 30%",
+  "durabilidade": "Entre os respondedores, resposta mantida em cerca de 65% aos 3 meses, 50% aos 6 e 45% aos 12",
+  "custo": "Curso completo de custo alto no setor privado",
+  "acesso": "Clínicas privadas; raros serviços públicos; fora do rol da ANS"
+ },
+ "visao_geral": {
+  "texto": "Três protocolos convencionais têm evidência para a depressão. A **alta frequência à esquerda** (10 Hz, ou 20 Hz em protocolos antigos) aumenta a atividade do pré-frontal dorsolateral esquerdo, hipoativo na depressão. A **baixa frequência à direita** (1 Hz) reduz a atividade do pré-frontal direito, relativamente hiperativo, e produz efeito clínico semelhante com menos pulsos, menor risco de crise e melhor tolerância. A **estimulação bilateral sequencial** aplica os dois na mesma sessão. As comparações diretas e as metanálises em rede não mostram diferença consistente de eficácia entre os três; a escolha é feita por tolerância, risco, tempo e resposta a tentativas anteriores. O theta burst, que encurta a sessão para 3 minutos, tem ficha própria.",
+  "historia": "Os primeiros ensaios de estimulação pré-frontal na depressão são de 1995 e 1996. O ensaio multicêntrico de O'Reardon (2007), com 301 pacientes sem medicação, definiu o protocolo padrão de 10 Hz, 120% do limiar motor e 3.000 pulsos por sessão, e o ensaio OPT-TMS (2010), financiado por agência pública, confirmou a superioridade sobre a estimulação simulada. O ensaio THREE-D (2018) usou a sessão padrão de 37,5 minutos como comparador do theta burst; a sessão de 10 Hz de 19 minutos, com intervalo de 11 segundos entre trens, veio de dados de registro clínico publicados em 2021 (Carpenter et al.)."
+ },
+ "mecanismo": {
+  "texto": "A depressão envolve um desequilíbrio entre uma rede de controle cognitivo, centrada no pré-frontal dorsolateral, com atividade reduzida, e uma rede afetiva e de autorreferência, centrada no cíngulo anterior subgenual e no pré-frontal medial, com atividade aumentada. Há também assimetria frontal, com hipoatividade relativa à esquerda. A estimulação de alta frequência à esquerda aumenta a excitabilidade e o metabolismo locais e, ao longo das semanas, reduz a atividade do cíngulo subgenual e normaliza a conectividade entre as redes. A estimulação de 1 Hz à direita chega a resultado semelhante por via inversa, reduzindo a inibição que o hemisfério direito exerce sobre o esquerdo pelo corpo caloso. Mecanismos comuns aos protocolos de EMT estão na ficha de fundamentos.",
+  "pontos": [
+   "10 Hz à esquerda: excitatório sobre uma região hipoativa",
+   "1 Hz à direita: inibitório sobre uma região relativamente hiperativa",
+   "Efeito à distância sobre o cíngulo subgenual e estruturas límbicas"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Adultos; falha de 1 a 3 antidepressivos",
+   "papel": "1",
+   "evidencia": "A",
+   "status": "aprovada",
+   "texto": "Primeira linha no CANMAT 2023 para pacientes que não responderam a pelo menos um antidepressivo, tanto para alta frequência à esquerda quanto para baixa frequência à direita. Nível A (eficácia definida) para alta frequência à esquerda e nível B para baixa frequência à direita e para bilateral no consenso europeu. A chance de resposta diminui com o número de falhas prévias e é baixa após falha de ECT.",
+   "fontes": [
+    "canmat2023",
+    "lefaucheur2020",
+    "berlim2014",
+    "george2010"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Intolerância ou recusa a antidepressivos; gestação e lactação",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "aprovada",
+   "texto": "Alternativa quando os fármacos não são tolerados ou não são desejados. Nos ensaios sem medicação concomitante, o efeito foi superior ao da estimulação simulada.",
+   "fontes": [
+    "oreardon2007"
+   ]
+  },
+  {
+   "condicao": "Depressão bipolar",
+   "populacao": "Adultos em uso de estabilizador",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "aprovada",
+   "texto": "Metanálise de ensaios mostra resposta de 44% contra 25% com estimulação simulada, sem aumento de virada. Terceira linha no CANMAT e ISBD 2018.",
+   "fontes": [
+    "mcgirr2016",
+    "yatham2018"
+   ]
+  },
+  {
+   "condicao": "Depressão psicótica",
+   "populacao": "Qualquer",
+   "papel": "X",
+   "evidencia": "B",
+   "status": "aprovada",
+   "texto": "A ECT é claramente superior quando há sintomas psicóticos; a EMT não deve atrasar a indicação.",
+   "fontes": [
+    "canmat2023"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Adolescentes com depressão resistente",
+   "papel": "U",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "O maior ensaio controlado (103 adolescentes, 10 Hz à esquerda) não separou a estimulação ativa da simulada, com resposta alta nos dois grupos. Uso individualizado.",
+   "fontes": [
+    "croarkin2021"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Equipamentos com registro (ver a ficha de fundamentos).",
+  "cfm": "Indicação expressamente reconhecida pela Resolução CFM 1.986/2012: depressões uni e bipolar. Aplicação por médico.",
+  "servico_equipe": "Consultório ou ambulatório, conforme a ficha de fundamentos.",
+  "sus": "Sem financiamento; oferta em hospitais universitários.",
+  "privado": "Fora do rol da ANS.",
+  "consentimento": "Termo de consentimento conforme a ficha de fundamentos.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia_texto": "A diferença entre os números dos ensaios e os da prática clínica tem explicação: nos ensaios, os pacientes estavam sem antidepressivo, o curso era fixo e curto e o comparador era a estimulação simulada, que tem efeito próprio; na prática, somam-se os fármacos, cursos mais longos e fatores não específicos.",
+ "evidencia": [
+  {
+   "desfecho": "Resposta e remissão, alta frequência à esquerda",
+   "comparador": "Estimulação simulada (metanálise de 29 ensaios)",
+   "resultado": "Resposta de 29% contra 10%; remissão de 19% contra 5%",
+   "nnt": "6 para resposta; 8 para remissão",
+   "durabilidade": "·",
+   "fontes": [
+    "berlim2014"
+   ]
+  },
+  {
+   "desfecho": "Remissão em 3 semanas, sem medicação",
+   "comparador": "Estimulação simulada (OPT-TMS)",
+   "resultado": "14% contra 5%; na fase aberta seguinte, remissão de 30%",
+   "nnt": "12",
+   "durabilidade": "·",
+   "fontes": [
+    "george2010"
+   ]
+  },
+  {
+   "desfecho": "MADRS em 4 a 6 semanas, sem medicação",
+   "comparador": "Estimulação simulada (ensaio de registro)",
+   "resultado": "Resposta de 24% contra 12% em 6 semanas",
+   "nnt": "9",
+   "durabilidade": "·",
+   "fontes": [
+    "oreardon2007"
+   ]
+  },
+  {
+   "desfecho": "Baixa frequência à direita",
+   "comparador": "Estimulação simulada (metanálise)",
+   "resultado": "Resposta de 38% contra 15%; remissão de 35% contra 10%",
+   "nnt": "5",
+   "durabilidade": "·",
+   "fontes": [
+    "berlim2013"
+   ]
+  },
+  {
+   "desfecho": "Comparação entre protocolos",
+   "comparador": "Metanálise em rede de 81 ensaios",
+   "resultado": "Bilateral, alta frequência à esquerda, baixa frequência à direita e theta burst superiores à simulada, sem diferença clara entre si",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "brunoni2017"
+   ]
+  },
+  {
+   "desfecho": "Prática clínica (naturalístico, 307 pacientes)",
+   "comparador": "Sem controle",
+   "resultado": "Resposta de 58% e remissão de 37% pela avaliação do clínico",
+   "nnt": "·",
+   "durabilidade": "Em 12 meses, 62% dos respondedores mantinham a resposta, com reintrodução em um terço",
+   "fontes": [
+    "carpenter2012",
+    "dunner2014"
+   ]
+  },
+  {
+   "desfecho": "Durabilidade",
+   "comparador": "Metanálise de 19 estudos",
+   "resultado": "Resposta sustentada em 67% aos 3 meses, 53% aos 6 e 46% aos 12 meses",
+   "nnt": "·",
+   "durabilidade": "Melhor com manutenção",
+   "fontes": [
+    "senova2019"
+   ]
+  },
+  {
+   "desfecho": "EMT contra ECT",
+   "comparador": "Metanálises",
+   "resultado": "ECT superior em remissão (cerca de 52% contra 34%), sobretudo em depressão psicótica; EMT sem efeito cognitivo",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "ren2014"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "As contraindicações e precauções são as da EMT em geral (ver a ficha de fundamentos e o bloco de triagem). O que é específico da indicação:",
+  "absolutas": [
+   {
+    "item": "Metal ferromagnético ou dispositivo eletrônico na cabeça",
+    "conduta": "Não realizar."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Sintomas psicóticos, catatonia, risco iminente de suicídio, recusa alimentar",
+    "conduta": "A EMT é lenta e menos eficaz nesses quadros: indicar ECT."
+   },
+   {
+    "item": "Epilepsia, lesão cerebral ou fármacos que reduzem o limiar",
+    "conduta": "Preferir 1 Hz à direita."
+   },
+   {
+    "item": "Ansiedade intensa, insônia ou agitação com 10 Hz",
+    "conduta": "Trocar para 1 Hz à direita ou bilateral."
+   },
+   {
+    "item": "Falha prévia de ECT bem conduzida",
+    "conduta": "A chance de resposta é baixa; discutir expectativas."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "anamnese": [
+   "Confirmar episódio depressivo sem sintomas psicóticos e estadiar a resistência",
+   "Resposta a cursos anteriores de EMT: quem respondeu antes tende a responder de novo",
+   "Benzodiazepínicos em uso e possibilidade de redução prévia"
+  ],
+  "exames": [
+   "Nenhum de rotina"
+  ],
+  "avaliacao": [
+   "Triagem de segurança",
+   "Escolha do protocolo e do método de localização",
+   "Plano de reavaliação na 3ª e na 4ª semana"
+  ],
+  "escalas_basais": [
+   "MADRS, HAM-D ou PHQ-9",
+   "CGI",
+   "YMRS em pacientes bipolares"
+  ],
+  "ajuste_farmacos": "Manter o antidepressivo em dose estável. Reduzir benzodiazepínicos antes de iniciar, se possível. Ver a tabela de interações na ficha de fundamentos.",
+  "ref_compartilhado": [
+   "seguranca-emt",
+   "estadiamento-resistencia"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Estimulador e bobina em formato de 8 com refrigeração (ver a ficha de fundamentos).",
+  "passos": [
+   {
+    "titulo": "Limiar motor e alvo",
+    "texto": "Medir o limiar motor de repouso e localizar F3 (para 10 Hz à esquerda) ou F4 (para 1 Hz à direita) pelo método de Beam ou por neuronavegação. Para F4, medir o limiar no hemisfério direito, com o polegar esquerdo, ou usar o limiar do lado esquerdo como aproximação."
+   },
+   {
+    "titulo": "Alta frequência à esquerda",
+    "texto": "10 Hz, 120% do limiar motor, trens de 4 segundos (40 pulsos), 75 trens, 3.000 pulsos. Com intervalo entre trens de 26 segundos, a sessão dura 37,5 minutos; com intervalo de 11 segundos, 18,75 minutos, sem perda de eficácia nem de segurança."
+   },
+   {
+    "titulo": "Baixa frequência à direita",
+    "texto": "1 Hz, 110% a 120% do limiar motor, em trem contínuo ou em blocos, 600 a 1.200 pulsos (10 a 20 minutos). O estalo é lento e regular, e o desconforto é menor."
+   },
+   {
+    "titulo": "Bilateral sequencial",
+    "texto": "Na mesma sessão, 1 Hz à direita (600 a 1.200 pulsos) seguido de 10 Hz à esquerda (1.500 a 3.000 pulsos), com reposicionamento da bobina entre as duas etapas."
+   },
+   {
+    "titulo": "Durante a sessão",
+    "texto": "Subir a intensidade de forma gradual nas primeiras sessões. O paciente deve permanecer acordado; evidências preliminares sugerem melhor resultado quando ele está engajado em atividade mental neutra ou positiva, e pior quando rumina ou dorme."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Alta frequência à esquerda",
+    "valor": "10 Hz; 120% do limiar motor; 4 s ligado, 11 a 26 s de pausa; 3.000 pulsos",
+    "nota": "Alvo F3. Sessão de 19 a 37 min"
+   },
+   {
+    "nome": "Baixa frequência à direita",
+    "valor": "1 Hz; 110% a 120% do limiar motor; 600 a 1.200 pulsos",
+    "nota": "Alvo F4. Sessão de 10 a 20 min"
+   },
+   {
+    "nome": "Bilateral",
+    "valor": "1 Hz à direita, depois 10 Hz à esquerda",
+    "nota": "Sessão de 30 a 45 min"
+   },
+   {
+    "nome": "Número de sessões",
+    "valor": "20 a 30; até 36 com redução gradual",
+    "nota": "5 por semana"
+   },
+   {
+    "nome": "Total de pulsos no curso",
+    "valor": "60.000 a 90.000 (10 Hz)",
+    "nota": "·"
+   }
+  ],
+  "individualizacao": "Começar por 10 Hz à esquerda ou por iTBS quando não há fatores de risco e o tempo de sessão não é problema; começar por 1 Hz à direita quando há epilepsia, lesão cerebral, clozapina ou outros fármacos que reduzem o limiar, ansiedade intensa, insônia, idade avançada com baixa tolerância ou crise prévia com EMT. Em quem não melhora com um lado após 15 a 20 sessões, trocar para o outro ou para bilateral recupera resposta em parte dos casos. Em idosos, garantir intensidade de 120% e curso mais longo."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Curso agudo",
+    "sessoes": "20 a 30",
+    "frequencia": "5 por semana, 4 a 6 semanas",
+    "objetivo": "Resposta e remissão. Reavaliar com escala nas sessões 10, 15 e 20."
+   },
+   {
+    "nome": "Extensão",
+    "sessoes": "Até 36",
+    "frequencia": "5 por semana",
+    "objetivo": "Para resposta parcial em evolução na sessão 20 a 30: parte dos pacientes responde tardiamente."
+   },
+   {
+    "nome": "Redução gradual",
+    "sessoes": "6",
+    "frequencia": "3, 2 e 1 por semana",
+    "objetivo": "Transição para a manutenção farmacológica ou para sessões de manutenção."
+   }
+  ],
+  "criterios_resposta": "Resposta: redução de 50% ou mais na escala. Remissão: MADRS até 10, HAM-D 17 até 7 ou PHQ-9 abaixo de 5. Melhora de pelo menos 20% a 25% na sessão 10 a 15 prediz resposta final.",
+  "quando_trocar": "Menos de 20% de melhora após 15 a 20 sessões: conferir alvo, dose e interferentes e trocar o protocolo (lado, frequência ou theta burst). Sem resposta após 30 a 36 sessões com tentativa de troca: encerrar e passar a ECT, cetamina, escetamina ou nova estratégia farmacológica."
+ },
+ "efeitos_adversos_texto": "Os efeitos adversos são os da EMT em geral, descritos em detalhe na ficha de fundamentos. Em resumo:",
+ "efeitos_adversos": [
+  {
+   "nome": "Desconforto local e cefaleia",
+   "frequencia": "20% a 40% nas primeiras sessões",
+   "descricao": "Batidas e contração dos músculos frontal e temporal a cada trem, mais intensas com 10 Hz a 120% do limiar; cefaleia de padrão tensional nas horas seguintes. Diminuem ao longo da primeira e da segunda semana.",
+   "manejo": "Subida gradual da intensidade, ajuste do ângulo da bobina, analgésico simples."
+  },
+  {
+   "nome": "Insônia, ansiedade e ativação",
+   "frequencia": "5% a 10% com 10 Hz à esquerda",
+   "descricao": "Dificuldade de iniciar o sono e inquietação na primeira ou na segunda semana.",
+   "manejo": "Sessões pela manhã; trocar para 1 Hz à direita se persistir."
+  },
+  {
+   "nome": "Crise convulsiva, síncope e virada maníaca",
+   "frequencia": "Raras",
+   "gravidade": "grave",
+   "descricao": "Ver a descrição e o manejo na ficha de fundamentos. O risco de crise é menor com 1 Hz.",
+   "manejo": "Interromper a sessão e seguir o protocolo do serviço."
+  }
+ ],
+ "manutencao": {
+  "texto": "Sem estratégia de manutenção, cerca de metade dos respondedores recai em 6 a 12 meses. Os dados favorecem três condutas, não excludentes.",
+  "esquemas": [
+   "**Farmacoterapia e psicoterapia:** manter o antidepressivo; é a base para todos.",
+   "**Manutenção programada:** 1 sessão por semana no primeiro mês, quinzenal por 2 meses e mensal depois, ou blocos mensais de sessões agrupadas (por exemplo, 5 sessões em 2 a 3 dias a cada mês). Ensaios pequenos mostram menor recaída.",
+   "**Reintrodução na recaída:** observar e, ao primeiro sinal de piora sustentada, aplicar 5 a 10 sessões ou um novo curso. Recupera a resposta em 70% a 85% dos que responderam antes."
+  ],
+  "farmacoterapia": "Antidepressivo em dose plena, com potencialização se a remissão for incompleta. Em pacientes bipolares, estabilizador."
+ },
+ "populacoes": [
+  {
+   "grupo": "Idosos",
+   "nivel": "aceitavel",
+   "texto": "Eficaz, com intensidade de 120% e cursos de 30 sessões ou mais. Sem efeito cognitivo; boa opção quando a ECT não é aceita."
+  },
+  {
+   "grupo": "Gestação e lactação",
+   "nivel": "aceitavel",
+   "texto": "Alternativa aos fármacos; preferir 1 Hz à direita, com sessões curtas e posição semissentada."
+  },
+  {
+   "grupo": "Adolescentes",
+   "nivel": "cautela",
+   "texto": "Evidência controlada negativa no maior ensaio; segurança semelhante à de adultos."
+  },
+  {
+   "grupo": "Transtorno bipolar",
+   "nivel": "aceitavel",
+   "texto": "Com estabilizador; monitorar virada."
+  },
+  {
+   "grupo": "Epilepsia e lesão cerebral",
+   "nivel": "cautela",
+   "texto": "Usar 1 Hz à direita."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Usar o roteiro da ficha de fundamentos.",
+   "Acrescentar a expectativa específica: de cada 10 pessoas com depressão que não melhorou com remédios, 5 a 6 melhoram de forma importante na prática clínica e 3 ficam sem sintomas; quanto mais tratamentos já falharam, menor a chance.",
+   "Explicar as opções de protocolo e que a troca de lado ou de frequência é possível se o primeiro não funcionar."
+  ],
+  "mitos": [
+   {
+    "mito": "A EMT é tão forte quanto a ECT",
+    "fato": "A ECT é mais eficaz em quadros graves e psicóticos. A EMT tem como vantagens não precisar de anestesia e não afetar a memória."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Qual a diferença entre estimular o lado esquerdo e o direito?",
+    "r": "À esquerda, usa-se estimulação rápida para ativar uma área pouco ativa; à direita, estimulação lenta para acalmar uma área mais ativa. Os resultados são parecidos."
+   }
+  ]
+ },
+ "escalas": [
+  {
+   "nome": "MADRS",
+   "escala_id": "madrs",
+   "uso": "Linha de base e sessões 10, 20 e final."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Semanal, autoaplicada."
+  },
+  {
+   "nome": "HAM-D 17",
+   "escala_id": "hamd17",
+   "uso": "Alternativa; escala dos ensaios."
+  },
+  {
+   "nome": "CGI",
+   "escala_id": "cgi",
+   "uso": "Decisão de continuar ou trocar o protocolo."
+  }
+ ],
+ "escalas_compartilhado": [
+  "escalas-acompanhamento"
+ ],
+ "ferramentas": [
+  {
+   "id": "calendario-emt",
+   "secao": "protocolo"
+  }
+ ],
+ "pontos_chave": [
+  "Três protocolos equivalentes em eficácia: 10 Hz à esquerda, 1 Hz à direita e bilateral.",
+  "10 Hz à esquerda: 120% do limiar motor, 4 s ligado, 11 a 26 s de pausa, 3.000 pulsos, 19 a 37 min.",
+  "1 Hz à direita: 600 a 1.200 pulsos, 10 a 20 min; preferir quando há risco de crise, ansiedade ou má tolerância.",
+  "Primeira linha no CANMAT 2023 após falha de 1 antidepressivo; NNT de 6 para resposta e 8 para remissão contra estimulação simulada.",
+  "Não indicar em depressão psicótica, catatonia ou urgência: ECT.",
+  "Reavaliar na sessão 15 a 20; sem melhora de 20%, trocar o protocolo.",
+  "Metade dos respondedores mantém a resposta em 12 meses; a reintrodução na recaída costuma funcionar."
+ ],
+ "figuras": [
+  {
+   "id": "emt-protocolos-tempo",
+   "secao": "protocolo",
+   "legenda": "**Linha do tempo de um protocolo clássico e de um protocolo acelerado.** Esquema ilustrativo, sem escala.",
+   "fonte": "O'Reardon et al. (2007), Blumberger et al. (2018) e Cole et al. (2022)"
+  },
+  {
+   "id": "emt-alvo-bobina",
+   "secao": "visao",
+   "legenda": "**Alvo e bobina.** O pré-frontal dorsolateral esquerdo e a bobina em 8, tangente ao crânio. Esquema anatômico simplificado."
+  },
+  {
+   "id": "emt-localizacao",
+   "secao": "tecnica",
+   "legenda": "**Como localizar o alvo.** Da regra dos 5 cm ao método de Beam (F3) e à neuronavegação; os métodos mais precisos acertam o alvo com mais regularidade."
+  },
+  {
+   "id": "emt-lateralidade",
+   "secao": "protocolo",
+   "legenda": "**Os três esquemas de lado e frequência.** Alta frequência ou iTBS no pré-frontal dorsolateral esquerdo (F3), excitatória; baixa frequência ou cTBS no direito (F4), inibitória; ou as duas na mesma sessão, começando pela direita. Esquema sem escala."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "canmat2023",
+   "ref": "Lam RW, Kennedy SH, Adams C, et al. CANMAT 2023 update on clinical guidelines for management of major depressive disorder in adults. Can J Psychiatry 2024;69(9):641-687.",
+   "tipo": "diretriz",
+   "ano": 2024
+  },
+  {
+   "id": "lefaucheur2020",
+   "ref": "Lefaucheur JP, Aleman A, Baeken C, et al. Evidence-based guidelines on the therapeutic use of repetitive transcranial magnetic stimulation (rTMS): an update (2014-2018). Clin Neurophysiol 2020;131(2):474-528.",
+   "tipo": "diretriz",
+   "ano": 2020
+  },
+  {
+   "id": "yatham2018",
+   "ref": "Yatham LN, Kennedy SH, Parikh SV, et al. CANMAT and ISBD 2018 guidelines for the management of patients with bipolar disorder. Bipolar Disord 2018;20(2):97-170.",
+   "tipo": "diretriz",
+   "ano": 2018
+  },
+  {
+   "id": "oreardon2007",
+   "ref": "O'Reardon JP, Solvason HB, Janicak PG, et al. Efficacy and safety of transcranial magnetic stimulation in the acute treatment of major depression: a multisite randomized controlled trial. Biol Psychiatry 2007;62(11):1208-1216.",
+   "tipo": "ensaio",
+   "ano": 2007
+  },
+  {
+   "id": "george2010",
+   "ref": "George MS, Lisanby SH, Avery D, et al. Daily left prefrontal transcranial magnetic stimulation therapy for major depressive disorder: a sham-controlled randomized trial (OPT-TMS). Arch Gen Psychiatry 2010;67(5):507-516.",
+   "tipo": "ensaio",
+   "ano": 2010
+  },
+  {
+   "id": "berlim2014",
+   "ref": "Berlim MT, van den Eynde F, Tovar-Perdomo S, Daskalakis ZJ. Response, remission and drop-out rates following high-frequency repetitive transcranial magnetic stimulation (rTMS) for treating major depression: a systematic review and meta-analysis of randomized, double-blind and sham-controlled trials. Psychol Med 2014;44(2):225-239.",
+   "tipo": "metanalise",
+   "ano": 2014
+  },
+  {
+   "id": "berlim2013",
+   "ref": "Berlim MT, Van den Eynde F, Daskalakis ZJ. Clinically meaningful efficacy and acceptability of low-frequency repetitive transcranial magnetic stimulation (rTMS) for treating primary major depression: a meta-analysis of randomized, double-blind and sham-controlled trials. Neuropsychopharmacology 2013;38(4):543-551.",
+   "tipo": "metanalise",
+   "ano": 2013
+  },
+  {
+   "id": "brunoni2017",
+   "ref": "Brunoni AR, Chaimani A, Moffa AH, et al. Repetitive transcranial magnetic stimulation for the acute treatment of major depressive episodes: a systematic review with network meta-analysis. JAMA Psychiatry 2017;74(2):143-152.",
+   "tipo": "metanalise",
+   "ano": 2017
+  },
+  {
+   "id": "carpenter2012",
+   "ref": "Carpenter LL, Janicak PG, Aaronson ST, et al. Transcranial magnetic stimulation (TMS) for major depression: a multisite, naturalistic, observational study of acute treatment outcomes in clinical practice. Depress Anxiety 2012;29(7):587-596.",
+   "tipo": "artigo",
+   "ano": 2012
+  },
+  {
+   "id": "dunner2014",
+   "ref": "Dunner DL, Aaronson ST, Sackeim HA, et al. A multisite, naturalistic, observational study of transcranial magnetic stimulation for patients with pharmacoresistant major depressive disorder: durability of benefit over a 1-year follow-up period. J Clin Psychiatry 2014;75(12):1394-1401.",
+   "tipo": "artigo",
+   "ano": 2014
+  },
+  {
+   "id": "senova2019",
+   "ref": "Senova S, Cotovio G, Pascual-Leone A, Oliveira-Maia AJ. Durability of antidepressant response to repetitive transcranial magnetic stimulation: systematic review and meta-analysis. Brain Stimul 2019;12(1):119-128.",
+   "tipo": "metanalise",
+   "ano": 2019
+  },
+  {
+   "id": "ren2014",
+   "ref": "Ren J, Li H, Palaniyappan L, et al. Repetitive transcranial magnetic stimulation versus electroconvulsive therapy for major depression: a systematic review and meta-analysis. Prog Neuropsychopharmacol Biol Psychiatry 2014;51:181-189.",
+   "tipo": "metanalise",
+   "ano": 2014
+  },
+  {
+   "id": "mcgirr2016",
+   "ref": "McGirr A, Karmani S, Arsappa R, et al. Clinical efficacy and safety of repetitive transcranial magnetic stimulation in acute bipolar depression. World Psychiatry 2016;15(1):85-86.",
+   "tipo": "metanalise",
+   "ano": 2016
+  },
+  {
+   "id": "croarkin2021",
+   "ref": "Croarkin PE, Elmaadawi AZ, Aaronson ST, et al. Left prefrontal transcranial magnetic stimulation for treatment-resistant depression in adolescents: a double-blind, randomized, sham-controlled trial. Neuropsychopharmacology 2021;46(2):462-469.",
+   "tipo": "ensaio",
+   "ano": 2021
+  },
+  {
+   "id": "blumberger2018",
+   "ref": "Blumberger DM, Vila-Rodriguez F, Thorpe KE, et al. Effectiveness of theta burst versus high-frequency repetitive transcranial magnetic stimulation in patients with depression (THREE-D): a randomised non-inferiority trial. Lancet 2018;391(10131):1683-1692.",
+   "tipo": "ensaio",
+   "ano": 2018
+  }
+ ]
+}

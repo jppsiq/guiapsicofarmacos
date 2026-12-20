@@ -1,0 +1,2218 @@
+{
+ "id": "ativacao-comportamental",
+ "nome": "Ativação comportamental (BA)",
+ "siglas": [
+  "BA",
+  "AC",
+  "BATD"
+ ],
+ "sinonimos": [
+  "Behavioral activation",
+  "ativação comportamental para depressão",
+  "agendamento de atividades",
+  "Brief Behavioral Activation Treatment for Depression",
+  "terapia de ativação comportamental"
+ ],
+ "familia": "cognitivo-comportamental",
+ "resumo": {
+  "o_que_e": "Tratamento psicológico estruturado para a depressão, baseado na ideia de que o humor deprimido se mantém por um ciclo de perda de atividades, retraimento e evitação, que reduz as experiências de prazer, de realização e de reforço positivo e piora o humor. Em vez de começar pelo exame dos pensamentos, a ativação comportamental muda o comportamento: identifica o que é importante para o paciente (valores), monta com ele atividades graduadas e específicas, agenda, acompanha o efeito no humor e resolve as barreiras. Tem eficácia semelhante à da TCC completa e, em depressão grave, comparável a um antidepressivo, com treino mais curto para o terapeuta.",
+  "para_quem": "Adultos e idosos com depressão leve, moderada ou grave, sobretudo com retraimento, anedonia, apatia, inatividade e esquiva. Adolescentes, em versões adaptadas. Pode ser aplicada por profissionais não especialistas, inclusive na atenção primária, com supervisão. Cuidado em depressão bipolar e em risco agudo de suicídio, que exigem manejo específico.",
+  "como_se_aplica": "De 8 a 20 sessões semanais de 45 a 60 minutos (versão breve de 8 a 10 sessões; padrão de 16 a 20). Sessão 1: explicação do ciclo da depressão e formulação. Sessões seguintes: registro de atividades e humor, valores, escolha e agendamento graduado de atividades, análise do que leva à esquiva (TRAP e TRAC), solução de barreiras e prevenção de recaída. Cada sessão começa pela revisão da semana e termina com a tarefa agendada.",
+  "o_que_entregar": "Explicação do ciclo da depressão, registro de atividades e humor, inventário de valores e atividades, escada de atividades, agenda da semana, análise TRAP e TRAC, revisão semanal, rotina de base para dias muito difíceis, guia sobre ruminação e plano de prevenção de recaída."
+ },
+ "comparador": {
+  "foco": "Comportamental: retomar atividades ligadas a valores, reduzir esquiva e ruminação e restaurar o reforço positivo",
+  "n_sessoes": "8 a 20 (breve 8 a 10; padrão 16 a 20)",
+  "duracao_sessao": "45 a 60 minutos (30 a 40 em formatos breves)",
+  "frequencia": "Semanal; duas por semana no início, se o quadro for grave",
+  "formatos": [
+   "individual",
+   "grupo",
+   "digital"
+  ],
+  "tarefa_de_casa": true,
+  "treino_exigido": "Treino mais curto do que o de TCC; manual estruturado e supervisão. Em estudos, foi aplicada por trabalhadores de saúde mental sem formação em psicoterapia, com supervisão",
+  "sus": "parcial",
+  "melhor_para": [
+   "Depressão com inatividade, anedonia, retraimento e esquiva, que é o quadro em que mais se vê efeito",
+   "Serviços com poucos psicoterapeutas, como atenção primária, porque o treino é curto e a técnica é clara",
+   "Pacientes que não se beneficiam de análise de pensamentos ou que têm baixa escolaridade",
+   "Depressão em idosos e em pessoas com doença clínica, por se apoiar em passos pequenos e concretos"
+  ],
+  "limites": [
+   "Risco agudo de suicídio, psicose e mania exigem manejo próprio antes ou junto da ativação",
+   "Depende da adesão às tarefas; sem registro e agenda, perde força",
+   "Nas depressões muito graves com inércia intensa, os primeiros passos precisam ser mínimos e muito apoiados",
+   "Não trata, por si só, pensamentos de desvalia muito rígidos nem trauma; nesses casos combine com outras abordagens"
+  ]
+ },
+ "visao_geral": {
+  "origem": "Os fundamentos vêm da análise funcional da depressão de Ferster (1973) e do modelo de Lewinsohn (1974), segundo o qual a depressão surge e se mantém quando diminui o reforço positivo do ambiente. Beck incorporou o agendamento de atividades à terapia cognitiva dos anos 1970. Em 1996, Jacobson e colaboradores mostraram que o componente comportamental isolado era tão eficaz quanto a terapia cognitiva completa, e Martell, Addis e Jacobson desenvolveram o tratamento de ativação comportamental (2001). Lejuez e colaboradores criaram a versão breve, de 10 sessões e foco em valores (2001, revisada em 2011). O estudo de Dimidjian (2006) mostrou, em depressão mais grave, resultado comparável ao da paroxetina e superior ao da terapia cognitiva. O estudo COBRA (Richards 2016) mostrou que a ativação conduzida por profissionais de saúde mental sem formação em psicoterapia foi tão eficaz quanto a TCC e mais barata. Na Índia, o Healthy Activity Program, baseado nesse modelo, mostrou benefício em atenção primária (Patel 2017).",
+  "modelo": "No modelo da ativação comportamental, a depressão não nasce só de pensamentos negativos: ela se mantém por um ciclo de ambiente e comportamento. Um evento difícil (perda, doença, conflito, estresse) reduz o reforço positivo. A pessoa responde com cansaço, tristeza e retraimento: cancela compromissos, dorme mais, deixa de fazer o que gostava, evita tarefas e pessoas. Cada esquiva alivia por pouco tempo (reforço negativo), mas diminui as chances de vivenciar prazer, de sentir competência e de receber apoio. Isso piora o humor e a energia, e a pessoa se retrai ainda mais. A ruminação funciona como uma forma de esquiva: ocupa a mente com “por quês” e evita a ação. O tratamento trabalha de fora para dentro: o paciente age segundo o plano e os valores, e não segundo o humor, e observa que o humor acompanha a ação, e não o contrário. Como todo o trabalho gira em torno de atividades concretas, escolhidas com o paciente e graduadas, não é preciso esperar a motivação para começar.",
+  "conceitos": [
+   {
+    "termo": "Ciclo da depressão",
+    "texto": "Evento estressor leva a humor baixo e cansaço; a pessoa se retrai e evita; perde reforço positivo; o humor piora. A intervenção interrompe o ciclo pelo comportamento."
+   },
+   {
+    "termo": "Reforço positivo",
+    "texto": "Consequência agradável ou significativa que aumenta a chance de repetir um comportamento: prazer, elogio, senso de realização, contato. Na depressão, ele diminui porque a pessoa faz menos e o ambiente responde menos."
+   },
+   {
+    "termo": "Esquiva e evitação",
+    "texto": "Comportamentos que reduzem o desconforto imediato (adiar, dormir, evitar contato, ficar no celular, ruminar), mas mantêm o problema a longo prazo."
+   },
+   {
+    "termo": "De fora para dentro",
+    "texto": "Agir segundo o plano e os valores, e não segundo o humor do momento. A motivação costuma seguir a ação, e não precedê-la."
+   },
+   {
+    "termo": "Valores",
+    "texto": "Direções de vida que importam ao paciente (ser um bom pai ou mãe, aprender, cuidar da saúde, estar com amigos). As atividades escolhidas devem refletir os valores, e não apenas o que dá prazer."
+   },
+   {
+    "termo": "TRAP e TRAC",
+    "texto": "TRAP: gatilho (trigger), resposta (response) e padrão de evitação (avoidance pattern). TRAC: o mesmo gatilho e a mesma resposta, mas com um enfrentamento alternativo (alternative coping)."
+   },
+   {
+    "termo": "Atividades de prazer, de domínio e de valor",
+    "texto": "Prazer: o que dá alegria. Domínio: o que dá senso de realização (tarefas, obrigações). Valor: o que importa para a pessoa. O plano combina as três."
+   },
+   {
+    "termo": "Graduação",
+    "texto": "Dividir as atividades em passos pequenos, do mais fácil ao mais difícil, para que o paciente tenha sucesso desde o início e aumente a confiança."
+   },
+   {
+    "termo": "Ruminação como evitação",
+    "texto": "Repetir mentalmente “por que estou assim?” ocupa a mente e adia a ação. A intervenção troca o “por quê” pelo “como” e pelo foco na tarefa."
+   },
+   {
+    "termo": "Contrato e apoio social",
+    "texto": "Acordo com uma pessoa de confiança para apoiar a atividade, lembrar do plano e reforçar o esforço. Aumenta a adesão."
+   }
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão",
+   "populacao": "Adultos",
+   "formatos": [
+    "individual",
+    "grupo",
+    "digital"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "Meta-análises mostram efeito grande em relação a controles e resultado semelhante ao da TCC (Cuijpers 2007; Ekers 2014). No estudo de Dimidjian (2006), na depressão mais grave, a ativação foi comparável à paroxetina e superior à terapia cognitiva. No COBRA (Richards 2016), foi tão eficaz quanto a TCC com menor custo. Protege contra recaída em grau semelhante à manutenção do antidepressivo, com tendência, sem significância estatística, a menos recaída do que a suspensão do fármaco (Dobson 2008). Recomendada entre as psicoterapias de primeira linha (NICE 2022; CANMAT 2016).",
+   "fontes": [
+    "cuijpers2007",
+    "ekers2014",
+    "dimidjian2006",
+    "richards2016",
+    "dobson2008",
+    "nice2022",
+    "parikh2016"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Atenção primária e profissionais não especialistas",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "1",
+   "evidencia_texto": "Em atenção primária na Índia, o Healthy Activity Program, baseado em ativação comportamental e aplicado por agentes comunitários treinados, reduziu a gravidade da depressão e aumentou a remissão em adultos com depressão moderada a grave (Patel 2017). O COBRA (Richards 2016) mostrou resultado equivalente ao da TCC com terapeutas de menor formação, com supervisão. A adaptação a serviços brasileiros ainda é pouco estudada.",
+   "fontes": [
+    "patel2017",
+    "richards2016"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Idosos",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "1",
+   "evidencia_texto": "Revisões e meta-análises de psicoterapias para depressão em idosos incluem a ativação comportamental entre as abordagens eficazes, com efeito moderado e resultados semelhantes aos da TCC e da terapia de resolução de problemas (Cuijpers 2014). Os passos pequenos e concretos adaptam-se bem a limitações físicas e cognitivas leves.",
+   "fontes": [
+    "cuijpers2014"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Adolescentes",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "2",
+   "evidencia_texto": "Revisão sistemática com meta-análise mostrou efeito moderado da ativação comportamental em jovens com depressão, com poucos estudos e amostras pequenas (Tindall 2017). Pode ser alternativa à TCC, com participação dos pais na agenda e nos reforços. Evidência menor do que em adultos.",
+   "fontes": [
+    "tindall2017"
+   ]
+  },
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Adultos",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "C",
+   "papel": "P",
+   "evidencia_texto": "Os estudos que sustentam a ativação foram feitos sobretudo em depressão não resistente. Em quem responde parcialmente ao antidepressivo e tem inatividade e esquiva persistentes, a ativação é uma associação lógica e de baixo risco, mas sem ensaios específicos de boa qualidade nessa população. Priorize as estratégias com evidência para resistência (otimização, potencialização, outra psicoterapia estruturada).",
+   "fontes": [
+    "dimidjian2006",
+    "martell2010"
+   ]
+  },
+  {
+   "condicao": "Depressão bipolar",
+   "populacao": "Adultos",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "D",
+   "papel": "S",
+   "evidencia_texto": "Não há ensaios robustos de ativação comportamental na depressão bipolar. Pode ser usada como complemento da psicoeducação e do tratamento farmacológico, com planos mais rígidos de rotina e sono e atenção aos sinais de hipomania, para evitar superativação. A primeira linha segue sendo o tratamento do transtorno bipolar com estabilizador e psicoeducação.",
+   "fontes": [
+    "martell2010"
+   ]
+  }
+ ],
+ "contraindicacoes": [
+  "Não há contraindicação à ativação em si, mas ela não deve ser o único tratamento em depressão grave com psicose, mania ou hipomania, ideação suicida ativa ou catatonia. Estes quadros exigem avaliação psiquiátrica e tratamento específico antes ou junto.",
+  "Na depressão bipolar, evite metas de atividade muito intensas, pois podem precipitar hipomania. Mantenha rotina de sono estável e monitore a escala de mania.",
+  "Em pacientes com depressão causada por condição clínica não tratada (hipotireoidismo, anemia, apneia do sono, uso de substâncias, efeito de medicamentos), trate a causa em paralelo.",
+  "Em demência moderada a grave, a ativação precisa ser adaptada, com envolvimento do cuidador, e a evidência é menor."
+ ],
+ "encaminhar": [
+  "Ideação suicida com plano ou intenção, tentativa recente ou comportamento de risco: avaliação psiquiátrica imediata, plano de segurança e tratamento do risco.",
+  "Depressão grave com psicose, catatonia, recusa alimentar ou prejuízo funcional extremo: considerar internação, tratamento farmacológico intensivo ou ECT.",
+  "Ausência de melhora após 6 a 8 semanas de ativação bem conduzida: reavaliar o diagnóstico, as comorbidades (ansiedade, TEPT, TOC, abuso de substâncias, bipolaridade) e a combinação com fármaco ou outra psicoterapia.",
+  "Trauma, luto complicado, transtorno de personalidade ou conflitos relacionais predominantes: indicar terapia específica (por exemplo, TIP, DBT, terapia do trauma).",
+  "Depressão em idosos com declínio cognitivo: avaliação neuropsicológica e do cuidador."
+ ],
+ "formato": {
+  "sessoes": "8 a 20 sessões semanais. A versão breve usa de 8 a 10; o protocolo padrão usa de 16 a 20. Reforços mensais depois do término.",
+  "duracao": "45 a 60 minutos. Sessões de 30 a 40 minutos funcionam em formatos breves e em atenção primária.",
+  "frequencia": "Semanal. Em depressão grave, duas por semana nas primeiras 2 a 4 semanas, ou contatos telefônicos curtos entre as sessões.",
+  "modalidades": [
+   "Individual presencial ou por telessaúde",
+   "Grupo de 6 a 10 pessoas, com tarefas semanais e apoio mútuo",
+   "Formato breve em consulta médica (revisão de atividades em 5 a 10 minutos)",
+   "Programas digitais guiados por terapeuta",
+   "Uso por profissionais não especialistas, com supervisão, na atenção primária"
+  ],
+  "fases": [
+   {
+    "nome": "Início: explicação e registro",
+    "sessoes": "Sessões 1 e 2",
+    "objetivo": "Explicar o ciclo da depressão e a lógica do tratamento, começar o registro de atividades e humor e escolher as primeiras ações mínimas."
+   },
+   {
+    "nome": "Valores e escolha de atividades",
+    "sessoes": "Sessões 3 e 4",
+    "objetivo": "Levantar os valores e as áreas da vida, listar atividades, ordená-las por dificuldade e montar a primeira escada."
+   },
+   {
+    "nome": "Ativação graduada",
+    "sessoes": "Sessões 5 a 12",
+    "objetivo": "Agendar atividades da escada, revisar o registro a cada semana, aplicar TRAP e TRAC, resolver barreiras e trabalhar esquiva e ruminação."
+   },
+   {
+    "nome": "Consolidação e aumento da complexidade",
+    "sessoes": "Sessões 13 a 16 (ou até 20)",
+    "objetivo": "Aumentar a frequência e a dificuldade das atividades, tratar áreas específicas (trabalho, relações) e reduzir o apoio do terapeuta."
+   },
+   {
+    "nome": "Prevenção de recaída",
+    "sessoes": "Últimas 2 a 3 sessões",
+    "objetivo": "Identificar sinais de alerta, rever o que funcionou, escrever o plano de manutenção e marcar reforços."
+   }
+  ]
+ },
+ "roteiro": [
+  {
+   "etapa": "Sessões 1 e 2: explicação e registro",
+   "objetivo": "Criar aliança, explicar o ciclo da depressão e iniciar o registro de atividades e humor.",
+   "conteudo": [
+    "Avaliação clínica: gravidade (PHQ-9 ou MADRS), risco de suicídio, comorbidades, substâncias, sono, apetite e uso de fármacos",
+    "Explicar o modelo: depressão, retraimento, perda de reforço e piora do humor; “de fora para dentro”",
+    "Desenhar o ciclo com um exemplo concreto do paciente",
+    "Explicar o registro de atividades e humor e preencher parte do dia anterior junto com o paciente",
+    "Combinar uma ou duas ações mínimas, de baixa dificuldade, para a semana"
+   ],
+   "tarefa": "Preencher o registro de atividades e humor todos os dias e realizar uma ou duas ações mínimas combinadas.",
+   "materiais": [
+    "entendendo-ba",
+    "registro-atividades",
+    "rotina-basica"
+   ],
+   "tecnicas": [
+    "psicoeducacao-ba",
+    "monitoramento-atividades",
+    "rotina-base"
+   ]
+  },
+  {
+   "etapa": "Sessões 3 e 4: valores e escolha de atividades",
+   "objetivo": "Identificar o que importa ao paciente e transformar isso em atividades concretas.",
+   "conteudo": [
+    "Rever o registro: padrões de atividade, humor, momentos melhores e piores",
+    "Levantar valores e atividades em cada área da vida",
+    "Listar atividades de prazer, de domínio e de valor, e dar notas de dificuldade",
+    "Montar a escada de atividades, do mais fácil ao mais difícil",
+    "Escolher 3 a 5 atividades da base da escada para a semana e agendá-las com dia, hora e local"
+   ],
+   "tarefa": "Realizar as atividades agendadas e anotar o humor antes e depois.",
+   "materiais": [
+    "valores-atividades",
+    "escada-atividades",
+    "agenda-semanal"
+   ],
+   "tecnicas": [
+    "valores-atividades-tec",
+    "agendamento-hierarquia"
+   ]
+  },
+  {
+   "etapa": "Sessões 5 a 12: ativação graduada",
+   "objetivo": "Aumentar a frequência e a variedade de atividades e reduzir a esquiva.",
+   "conteudo": [
+    "Começar toda sessão pela revisão da semana: o que foi feito, o efeito no humor, o que atrapalhou",
+    "Aplicar TRAP e TRAC aos padrões de esquiva identificados",
+    "Resolver barreiras: tempo, energia, dinheiro, pessoas, pensamentos, ambiente",
+    "Combinar contratos e apoio social e usar reforços para o esforço",
+    "Introduzir novas atividades da escada e aumentar a complexidade aos poucos",
+    "Tratar ruminação e esquiva sutil (celular, sono excessivo, adiamento)"
+   ],
+   "tarefa": "Seguir a agenda, preencher a revisão semanal e aplicar o TRAC em uma situação de esquiva.",
+   "materiais": [
+    "agenda-semanal",
+    "revisao-semana",
+    "trap-trac",
+    "ruminacao-ba"
+   ],
+   "tecnicas": [
+    "agendamento-hierarquia",
+    "trap-trac-tec",
+    "barreiras-contratos",
+    "ruminacao-evitacao"
+   ]
+  },
+  {
+   "etapa": "Sessões 13 a 20: consolidação e prevenção de recaída",
+   "objetivo": "Manter os ganhos, ampliar a autonomia do paciente e preparar a continuidade.",
+   "conteudo": [
+    "Rever o ponto de partida e o progresso (escalas, registro e rotina)",
+    "Aumentar a autonomia: o paciente conduz o agendamento e a revisão",
+    "Identificar sinais de alerta e situações de risco para recaída",
+    "Escrever o plano de manutenção, com as atividades que mais ajudam",
+    "Marcar sessões de reforço mensais ou trimestrais e rever a necessidade de fármaco"
+   ],
+   "tarefa": "Seguir o plano de manutenção e rever a agenda uma vez por semana, com ajuda de uma pessoa de confiança.",
+   "materiais": [
+    "plano-recaida-ba",
+    "revisao-semana"
+   ],
+   "tecnicas": [
+    "prevencao-recaida-ba"
+   ]
+  }
+ ],
+ "tecnicas": [
+  {
+   "id": "psicoeducacao-ba",
+   "nome": "Explicação do modelo: o ciclo da depressão e a lógica “de fora para dentro”",
+   "tambem_chamada": [
+    "Psicoeducação sobre a depressão",
+    "Formulação do ciclo de retraimento",
+    "Racional do tratamento"
+   ],
+   "o_que_e": "Explicação clara, feita com um exemplo real do paciente, de como a depressão se mantém: um evento difícil reduz o reforço positivo; a pessoa se cansa e se retrai; cada esquiva alivia por pouco tempo e tira oportunidades de prazer, de realização e de apoio; o humor piora e o ciclo continua. A explicação mostra que a saída pelo comportamento é possível mesmo sem motivação, porque a ação precede a melhora do humor. Também prepara o paciente para o registro, para o agendamento e para o papel do fármaco.",
+   "quando_usar": "Na primeira e na segunda sessão. Revise sempre que o paciente disser “não adianta”, “não tenho vontade” ou “preciso me sentir melhor para começar”.",
+   "passos": [
+    "Pergunte como começou o quadro e o que mudou na rotina nas últimas semanas ou meses: sono, trabalho ou estudo, relações, lazer, cuidado com a saúde. Anote as mudanças em ordem cronológica.",
+    "Desenhe com o paciente o ciclo a partir do exemplo dele: evento estressor, humor baixo e cansaço, retraimento e evitação (parar de sair, deixar de responder mensagens, dormir mais, cancelar compromissos), perda de prazer, de realização e de contato, piora do humor e do cansaço, mais retraimento.",
+    "Mostre o papel da esquiva: cada vez que a pessoa evita algo difícil ou deixa de fazer algo que gosta, sente um alívio rápido, e o cérebro aprende que evitar compensa. A longo prazo, o mundo oferece menos coisas boas, e o humor cai.",
+    "Explique a lógica “de fora para dentro”: esperar a vontade voltar para agir não funciona na depressão, porque a vontade é consequência da ação. O tratamento propõe agir segundo o plano e os valores, e não segundo o humor do momento, em passos pequenos.",
+    "Dê exemplos de baixa ameaça: sair para tomar um café com um amigo mesmo sem vontade costuma melhorar um pouco o humor, e é isso que vamos medir juntos na semana.",
+    "Explique o formato: sessões semanais, registro diário de atividades e humor, escolha de atividades ligadas ao que importa, agenda e revisão. Esclareça que a tarefa de casa é parte central do tratamento.",
+    "Explique o papel do fármaco, se houver: o antidepressivo trata o componente biológico e ajuda a ter energia para começar; a ativação ajuda a retomar a vida e protege contra recaída. Um tratamento não substitui o outro.",
+    "Peça que o paciente explique o ciclo com as próprias palavras e diga em que ponto dele se encontra. Corrija com gentileza e confirme se faz sentido.",
+    "Termine com uma ação mínima para a semana, de poucos minutos, escolhida pelo paciente (por exemplo, tomar o café da manhã sentado, ou caminhar até a esquina)."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Pelo que você contou, depois da perda do emprego você passou a ficar mais em casa, deixou de ver os amigos e de caminhar. O que mudou no seu humor nesse tempo?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Fiquei pior, sem vontade de nada. Quando eu melhorar, volto a fazer essas coisas."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Entendo. O problema é que a depressão faz o contrário: quanto menos você faz, menos coisas boas acontecem, e menos vontade você sente. Se esperarmos a vontade chegar para agir, podemos esperar muito. A ideia aqui é fazer pequenos passos primeiro, e a vontade tende a vir depois."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Mas eu não tenho energia nem para tomar banho."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Então o passo será bem pequeno. Qual ação de cinco minutos você acha que consegue fazer amanhã? Vamos medir como você se sente antes e depois."
+    }
+   ],
+   "cuidados": [
+    "Evite sugerir que a depressão é “preguiça” ou falta de vontade; explique que o cansaço é real e que o plano respeita o nível de energia.",
+    "Não prometa que a ativação resolverá tudo. A mensagem é: um passo de cada vez e medir o que acontece.",
+    "Em risco de suicídio, avalie e trate o risco antes de seguir; use a explicação como parte do plano, e não como substituto.",
+    "Adapte exemplos à cultura, à renda e ao contexto do paciente."
+   ],
+   "versao_curta": "Em 3 minutos: “quando estamos deprimidos, fazemos menos, e quanto menos fazemos, menos coisas boas acontecem e pior fica o humor. Vamos quebrar esse ciclo com pequenos passos que combinam com o que importa para você, mesmo sem vontade, e ver o efeito no humor”.",
+   "materiais": [
+    "entendendo-ba"
+   ]
+  },
+  {
+   "id": "monitoramento-atividades",
+   "nome": "Registro de atividades e humor",
+   "tambem_chamada": [
+    "Diário de atividades",
+    "Automonitoramento",
+    "Registro de prazer e domínio"
+   ],
+   "o_que_e": "O paciente anota, hora a hora ou por períodos do dia, o que fez e como se sentiu (humor de 0 a 10), e, opcionalmente, o quanto sentiu de prazer (P) e de realização ou domínio (D). Fornece a linha de base, mostra a relação entre o que a pessoa faz e o humor, identifica horários e situações de maior esquiva e orienta a escolha das atividades. O ato de registrar também ajuda o paciente a perceber que o humor varia ao longo do dia.",
+   "quando_usar": "Desde a primeira sessão e por toda a fase inicial. Depois, em versão simplificada (humor médio do dia e atividades planejadas e realizadas).",
+   "passos": [
+    "Explique o objetivo: ver em detalhe como são os dias e como o humor muda, sem tentar mudar nada ainda. O registro não é uma prova.",
+    "Apresente a folha: horário, o que fez (o suficiente para lembrar), humor de 0 (o pior) a 10 (o melhor), prazer de 0 a 10 e realização de 0 a 10. Se for trabalhoso, comece apenas com o humor e a atividade.",
+    "Peça que preencha ao longo do dia, em três ou quatro momentos (manhã, tarde, noite), e não só à noite, para evitar viés de memória. Use alarmes no celular.",
+    "Preencha na sessão o dia anterior, para treinar. Mostre o que anotar, por exemplo: “dormi até 10h”, “fiquei no celular”, “almocei com a minha mãe”.",
+    "Na sessão seguinte, comece revendo a folha. Procure: horários de menor humor, atividades associadas ao melhor humor, períodos longos sem atividade, esquiva (dormir demais, celular, adiamento) e relações com pessoas.",
+    "Peça que o paciente descubra os padrões: “quando você fez o que, o seu humor foi melhor?”. Evite interpretar por ele. Use as respostas para escolher atividades.",
+    "Elogie o registro, mesmo incompleto. Se houve lacunas, explore o que impediu (cansaço, esquecimento, desânimo) e ajuste a folha, em vez de criticar.",
+    "Mantenha o registro durante o tratamento em forma mais simples, para acompanhar a mudança do humor e da atividade e para ajustar a agenda."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Nesta semana vamos só observar. Anote o que você fez em cada período do dia e dê uma nota ao humor, de 0 a 10. Não precisa mudar nada ainda."
+    },
+    {
+     "quem": "paciente",
+     "texto": "E se eu passar o dia todo na cama?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Anote assim mesmo. Isso também é informação importante. Vamos ver o que acontece com o seu humor nesses dias e em outros."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Olhando o seu registro, o humor foi 6 no dia em que você caminhou com a vizinha e 2 nos dias em que ficou em casa. O que você percebe nisso?"
+    }
+   ],
+   "cuidados": [
+    "Evite registros longos demais em quadros graves. Se o paciente não consegue, use três períodos ao dia e só uma nota.",
+    "Não use o registro para cobrar; use para aprender. Pacientes com autocrítica podem ler as lacunas como fracasso.",
+    "Preste atenção ao sono e ao uso de substâncias nos registros; podem exigir outra intervenção.",
+    "Em pacientes com baixa escolaridade ou analfabetos, use desenhos, cores ou registro oral com ajuda de familiar."
+   ],
+   "versao_curta": "Em consulta breve: peça ao paciente que anote, em três períodos do dia, o que fez e o humor de 0 a 10, e leia a folha na próxima consulta procurando o que melhora e o que piora o humor.",
+   "materiais": [
+    "registro-atividades"
+   ]
+  },
+  {
+   "id": "valores-atividades-tec",
+   "nome": "Valores, áreas da vida e escolha de atividades",
+   "tambem_chamada": [
+    "Inventário de áreas da vida, valores e atividades",
+    "Escolha de atividades por valor",
+    "LAVA"
+   ],
+   "o_que_e": "Levantamento, junto com o paciente, das áreas da vida em que a depressão trouxe perdas (relações, trabalho ou estudo, lazer, saúde, espiritualidade, responsabilidades diárias), dos valores que importam em cada uma e de atividades concretas que expressam esses valores. Valores são direções, e não metas. Escolher atividades pelo valor, e não apenas pelo prazer, dá sentido ao esforço e aumenta a adesão, sobretudo quando o prazer está reduzido (anedonia).",
+   "quando_usar": "Nas sessões 2 a 4, depois de rever o registro. Revise a cada 4 a 6 semanas ou quando a motivação cair.",
+   "passos": [
+    "Explique a diferença entre valor (direção: “ser um pai presente”) e meta (ponto de chegada: “jogar bola com meu filho no sábado”). A atividade é o passo concreto.",
+    "Apresente as áreas da vida: relações (família, amigos, parceiro), trabalho ou estudo, lazer, saúde e cuidado com o corpo, espiritualidade ou comunidade, responsabilidades do dia a dia.",
+    "Para cada área, pergunte: o que é importante para você nessa área? O que a depressão tirou? O que você gostaria de fazer, se tivesse energia? Anote com as palavras do paciente.",
+    "Peça notas de 0 a 10 para a importância do valor e para o quanto ele está sendo vivido hoje. A distância entre as duas indica onde há mais perda e mais oportunidade.",
+    "Liste, para cada valor, de duas a quatro atividades concretas, de tamanhos diferentes (de cinco minutos a duas horas). Inclua atividades de prazer, de realização e de cuidado com o outro.",
+    "Escolha uma ou duas áreas para começar, em geral as de maior perda e de menor dificuldade, e transfira as atividades para a escada.",
+    "Leve em conta o contexto: dinheiro, saúde, transporte, cuidado de filhos. Atividades gratuitas, perto de casa e em casa são válidas.",
+    "Revise com o paciente se as atividades escolhidas são dele ou foram impostas pelo que “deveria” fazer (cobrança de familiares ou da cultura). Priorize o que tem sentido para ele."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Pensando nas suas relações, o que é importante para você? Como você gostaria de estar com sua filha?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Quero ser uma mãe presente. Mas hoje mal consigo conversar com ela."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "De 0 a 10, o quanto isso importa? E o quanto você consegue viver isso hoje?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Importa 10, e hoje estou em 3."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Então há bastante espaço para mudança. Que atividade pequena aproximaria você dessa mãe presente? Quinze minutos de conversa antes de dormir? Ajudar nas lições?"
+    }
+   ],
+   "cuidados": [
+    "Não dê valores ao paciente. Pergunte e deixe que ele diga, mesmo que sejam diferentes dos seus.",
+    "Evite confundir valor com obrigação ou culpa. A pergunta é “o que importa para você”, e não “o que você deveria fazer”.",
+    "Em anedonia intensa, não use apenas atividades de prazer; combine com atividades de valor e de domínio.",
+    "Evite tarefas que exijam recursos que o paciente não tem; adapte à realidade."
+   ],
+   "versao_curta": "Em consulta breve: pergunte “o que era importante para você antes de adoecer e que você deixou de fazer?”, anote duas atividades e combine fazer uma delas, em versão curta, até o retorno.",
+   "materiais": [
+    "valores-atividades"
+   ]
+  },
+  {
+   "id": "agendamento-hierarquia",
+   "nome": "Escada de atividades e agendamento graduado",
+   "tambem_chamada": [
+    "Hierarquia de atividades",
+    "Agendamento de atividades",
+    "Plano semanal",
+    "Passos pequenos"
+   ],
+   "o_que_e": "Organização das atividades escolhidas em uma escada, da mais fácil à mais difícil, e agendamento específico de algumas delas a cada semana, com dia, hora, local, duração, apoio e plano para as barreiras. Começar pelos degraus mais baixos garante sucesso inicial e constrói confiança. O agendamento tira a decisão do momento (quando o humor atrapalha) e a coloca no plano combinado.",
+   "quando_usar": "Do fim da primeira fase em diante, em todas as sessões. Ajuste a escada e a agenda a cada semana.",
+   "passos": [
+    "Reúna as atividades das fases anteriores (valores, registro, ideias do paciente) e escreva cada uma em um cartão ou linha.",
+    "Dê a cada atividade uma nota de dificuldade de 0 a 10 (quanto esforço exige hoje, e não quanto é importante). Ordene da menor para a maior nota e monte a escada, com dez degraus quando possível.",
+    "Confira se a escada tem variedade: atividades de prazer, de realização, de valor, sociais e de autocuidado; curtas e longas; dentro e fora de casa.",
+    "Escolha para a primeira semana atividades dos degraus mais baixos (dificuldade de 2 a 4), em número pequeno (de 3 a 5). É melhor fazer pouco e cumprir do que planejar muito.",
+    "Torne cada atividade específica: o quê, quando, onde, quanto tempo, com quem e o que é preciso. “Caminhar” vira “terça, 7h, em torno da quadra, 15 minutos, com a vizinha”.",
+    "Antecipe barreiras com “se... então...”: “se eu estiver sem energia, caminho só 5 minutos”; “se chover, faço alongamento em casa”.",
+    "Peça que o paciente anote na agenda ou no celular e confirme o compromisso com uma pessoa de apoio, se possível.",
+    "Na sessão seguinte, revise: o que foi feito, como foi o humor antes e depois, o que impediu. Ajuste o próximo plano: se foi bem, suba um degrau; se foi mal, reduza ou divida a atividade.",
+    "Aumente a dificuldade e a frequência aos poucos, e acrescente áreas diferentes. Mantenha ao menos uma atividade agradável por dia."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos escolher três atividades para esta semana, do degrau mais baixo da escada. Qual você acha que consegue fazer com mais facilidade?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Ligar para minha irmã. Mas não sei se vou ter vontade."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "A ideia é fazer mesmo sem vontade, e ver como você se sente depois. Em que dia e horário você faria? E se não conseguir, o que será o plano B?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Domingo à tarde. Se eu não ligar, mando uma mensagem."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Perfeito. Você anota o humor antes e depois, e na próxima sessão vemos o que aconteceu."
+    }
+   ],
+   "cuidados": [
+    "Evite sobrecarga de atividades. O fracasso inicial reforça a desesperança. Meta de sucesso: cumprir 70 a 80% do plano.",
+    "Se o paciente cumpriu o plano e o humor não mudou, reconheça o esforço e continue: a melhora do humor costuma demorar. Observe a realização e o valor.",
+    "Evite atividades de risco para pacientes com impulsividade, uso de substâncias ou hipomania.",
+    "Respeite limites físicos e orientações clínicas (cardiopatia, dor, mobilidade). Adapte a escada ao corpo."
+   ],
+   "versao_curta": "Em consulta breve: combine uma atividade pequena, com dia, hora e local, e um plano B se faltar energia; revise o que aconteceu na consulta seguinte.",
+   "materiais": [
+    "escada-atividades",
+    "agenda-semanal"
+   ]
+  },
+  {
+   "id": "trap-trac-tec",
+   "nome": "Análise funcional da esquiva: TRAP e TRAC",
+   "tambem_chamada": [
+    "TRAP e TRAC",
+    "Gatilho, resposta e padrão de evitação",
+    "Enfrentamento alternativo"
+   ],
+   "o_que_e": "Ferramenta de análise funcional para entender e mudar um padrão de esquiva. TRAP descreve a sequência atual: gatilho (T, trigger), resposta emocional e comportamental (R, response) e padrão de evitação (AP, avoidance pattern), isto é, o que a pessoa faz para escapar do desconforto. TRAC mantém gatilho e resposta, mas substitui a evitação por um enfrentamento alternativo (AC, alternative coping) que aproxima o paciente do que importa. Mostra que o mesmo gatilho pode ter outro desfecho.",
+   "quando_usar": "A partir da terceira ou quarta sessão, quando o registro revela padrões de esquiva que se repetem (adiar, dormir, isolar-se, ruminar, usar o celular), e sempre que uma tarefa for cancelada.",
+   "passos": [
+    "Escolha uma situação concreta e recente, em que a esquiva aconteceu (por exemplo, não responder a mensagens de amigos, adiar uma consulta).",
+    "Descreva o gatilho (T): o que aconteceu antes (um convite, uma tarefa, uma lembrança, um horário). Seja específico.",
+    "Descreva a resposta (R): como o paciente se sentiu (emoção), o que pensou e o que sentiu no corpo (cansaço, aperto).",
+    "Descreva o padrão de evitação (AP): o que fez para escapar do desconforto (dormiu, rolou o celular, cancelou, adiou). Pergunte como se sentiu logo depois (alívio) e algumas horas depois (culpa, mais cansaço).",
+    "Avalie a função: “o que esse comportamento ajuda a evitar?” e “o que custa?”. Registre curto e longo prazo.",
+    "Escreva o TRAC: mesmo T e R. Pergunte: “o que poderia fazer em vez de evitar, e que o aproxime do que é importante?” Escolha uma ação pequena e viável, e escreva-a como alternativa (AC).",
+    "Ensaie a alternativa na sessão (dizer a frase, abrir o aplicativo, preparar a roupa) e antecipe o que pode atrapalhar.",
+    "Na semana seguinte, revise: o que aconteceu, se o TRAC foi usado, como foi o humor e o que mudou. Repita para outros padrões."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Na quinta-feira, quando chegou a mensagem do seu amigo chamando para jantar, o que você pensou e sentiu?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Pensei que eu estaria sem assunto e que ia estragar o jantar. Fiquei ansioso e cansado."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "E o que você fez?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Disse que estava ocupado e fiquei vendo televisão."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso trouxe alívio? E depois? ... Então o alívio durou pouco, e o preço foi ficar mais isolado. No TRAC, a situação é a mesma, mas o que você poderia fazer de outro jeito?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu poderia aceitar o convite e combinar que vou por uma hora."
+    }
+   ],
+   "cuidados": [
+    "Não trate o TRAP como culpa. É uma forma de entender o comportamento e de achar saídas.",
+    "A alternativa deve ser pequena e viável. Peça uma ação que o paciente consiga fazer, e não a solução ideal.",
+    "Evite analisar muitas situações de uma vez; um TRAP por semana basta.",
+    "Em esquiva por trauma, ansiedade intensa ou medo de situações específicas, combine com exposição gradual (ver módulo de TCC para ansiedade)."
+   ],
+   "versao_curta": "Em consulta breve: pergunte “o que aconteceu antes, como você se sentiu, o que você fez para escapar e o que aconteceu depois?”, e peça uma alternativa pequena para a próxima vez.",
+   "materiais": [
+    "trap-trac"
+   ]
+  },
+  {
+   "id": "barreiras-contratos",
+   "nome": "Barreiras, resolução de problemas e contratos com apoio social",
+   "tambem_chamada": [
+    "Solução de barreiras",
+    "Contrato de atividades",
+    "Apoio e reforço",
+    "Gestão de contingências"
+   ],
+   "o_que_e": "Conjunto de estratégias para ajudar o paciente a cumprir o plano quando surgem obstáculos: identificar a barreira (prática, emocional, de pensamento, de ambiente), resolver o problema, dividir a atividade, combinar um apoio e reforçar o esforço. O contrato é um acordo com uma pessoa de confiança, que ajuda a lembrar, a acompanhar e a elogiar a ação. Reforços por cumprir (e não por sentir-se bem) mantêm o comportamento até que o reforço natural comece a funcionar.",
+   "quando_usar": "Em toda sessão de revisão em que houve atividade não cumprida, e antes de iniciar atividades mais difíceis.",
+   "passos": [
+    "Pergunte o que impediu a atividade, sem julgamento: tempo, energia, dor, dinheiro, transporte, pessoas, medo, pensamento (“não vou conseguir”), humor do dia.",
+    "Classifique a barreira: prática (falta de recurso), de energia, emocional (esquiva), de pensamento (desesperança) ou de ambiente (pessoas que atrapalham).",
+    "Para barreiras práticas, use a resolução de problemas: definir o problema, listar opções, escolher uma, planejar e testar (ver módulo de solução de problemas).",
+    "Para barreiras de energia, reduza a atividade a uma versão de 5 minutos (“versão mínima”) e mantenha a regularidade, e não a duração.",
+    "Para barreiras emocionais e de pensamento, aplique TRAC e pergunte “o que acontece se eu fizer mesmo assim?”. Peça um teste curto e anote a previsão e o resultado.",
+    "Para barreiras de ambiente, negocie com familiares e amigos (apoio, silêncio, horário), e inclua-os no contrato quando o paciente concordar.",
+    "Combine um contrato com pessoa de apoio: o que o paciente fará, o que o apoiador fará (lembrar, acompanhar, perguntar depois), e que o apoiador não cobrará nem criticará.",
+    "Defina reforços pelo cumprimento: algo pequeno e agradável logo depois da atividade (uma música, um café, ligar para alguém, um vídeo curto). Reforce o esforço, e não o humor.",
+    "Revise o contrato e as barreiras na sessão seguinte e ajuste."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "A caminhada de terça não aconteceu. O que atrapalhou?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Acordei sem energia e pensei: para que, se não vai adiantar?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Esse pensamento é comum. Se a caminhada tiver só cinco minutos, até a esquina e de volta, você acha que consegue mesmo em um dia como esse?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Cinco minutos, acho que sim."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Combinado. E sua irmã pode mandar uma mensagem às 7h lembrando. Depois, você se dá um café sentado na varanda. Está bom?"
+    }
+   ],
+   "cuidados": [
+    "Não use punição nem culpa pelo fracasso. Trate como dado do plano a ser ajustado.",
+    "Peça consentimento do paciente antes de envolver terceiros e combine o que será dito.",
+    "Evite que o apoiador vire fiscal. Em famílias críticas ou hostis, prefira outra pessoa de apoio.",
+    "Escolha reforços que o paciente aprecie e possa pagar. Evite álcool e comida em excesso como recompensa."
+   ],
+   "versao_curta": "Em consulta breve: pergunte “o que atrapalhou?”, reduza a atividade a uma versão de cinco minutos e peça a alguém de confiança que lembre e pergunte como foi.",
+   "materiais": [
+    "revisao-semana",
+    "agenda-semanal"
+   ]
+  },
+  {
+   "id": "ruminacao-evitacao",
+   "nome": "Ruminação e esquiva: do “por quê” ao “como”",
+   "tambem_chamada": [
+    "Manejo da ruminação",
+    "Ativação focada na ruminação",
+    "Atenção à tarefa"
+   ],
+   "o_que_e": "Intervenção para a ruminação, vista como forma de esquiva: o paciente repete mentalmente questões como “por que estou assim?” ou “o que há de errado comigo?”, sem chegar a uma solução, e deixa de agir. A técnica ensina a reconhecer a ruminação, a avaliar se ela ajuda, a trocar as perguntas abstratas por perguntas concretas (“como posso lidar agora?”) e a concentrar a atenção na tarefa ou na experiência presente. Baseia-se em modelos funcionais da ruminação (Watkins 2011).",
+   "quando_usar": "Quando o paciente relata pensamentos repetitivos que ocupam horas, aumentam a tristeza e atrapalham a ação, em geral nas sessões 5 a 12.",
+   "passos": [
+    "Pergunte como é a ruminação: quando começa, sobre o que fala, quanto tempo dura, o que o paciente faz enquanto rumina (fica parado, deitado, no celular) e o que sente depois.",
+    "Avalie o efeito: “quando você pensa assim, ajuda a resolver o problema ou a se sentir melhor?”. Peça uma nota de 0 a 10 do quanto se sente pior depois de ruminar.",
+    "Explique a função: ruminar dá a sensação de estar “trabalhando no problema”, mas adia a ação e mantém o humor baixo. É uma esquiva com cara de reflexão.",
+    "Ensine a reconhecer os sinais precoces: o momento do dia, o lugar, a postura, o pensamento inicial (“por que eu...?”). Dê um nome à ruminação (“remoendo”).",
+    "Troque as perguntas: do “por que isso acontece comigo?” para “o que posso fazer agora, de concreto e pequeno?”. Combine perguntas de “como”, “o que” e “quando”.",
+    "Combine ações de substituição incompatíveis com a ruminação e que absorvam a atenção: caminhar, cozinhar, tarefas manuais, conversar, ouvir música com atenção, jogos. Use a atenção às sensações e aos detalhes da atividade (tarefa em primeiro plano).",
+    "Defina, se necessário, um “horário de preocupar” de 15 a 20 minutos, para anotar e examinar as questões e decidir o próximo passo, e adie para esse horário a ruminação do resto do dia.",
+    "Registre os episódios (início, gatilho, tempo, o que fez em vez de ruminar, efeito). Revise a cada semana e comemore as vezes em que a atenção foi redirecionada."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você me disse que passa horas pensando por que está assim. Quando você faz isso, como você se sente depois?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Pior. Mas parece que se eu parar de pensar vou perder alguma coisa importante."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Compreendo. Vamos testar: nas próximas ocasiões em que começar a remoer, pergunte “o que posso fazer agora de concreto?” e faça uma atividade de 10 minutos que prenda a sua atenção. Depois, veja se o humor muda."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Posso lavar a louça com música."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Boa ideia. Preste atenção na água, nos movimentos, na música. Quando a mente voltar ao pensamento, traga a atenção gentilmente de volta."
+    }
+   ],
+   "cuidados": [
+    "Não diga ao paciente para “parar de pensar”. Explique o custo da ruminação e ofereça alternativas.",
+    "Diferencie ruminação de resolução de problemas real e de processamento de luto ou trauma. Se o pensamento leva a uma ação, não é ruminação.",
+    "Em pensamentos de morte, desesperança grave ou ideação suicida, avalie o risco e trate a ideação; não trate como ruminação comum.",
+    "Em ruminação intensa associada a trauma ou TOC, use a abordagem específica."
+   ],
+   "versao_curta": "Em consulta breve: pergunte “remoer ajuda?”; se não, combine uma pergunta de “como” e uma atividade de 10 minutos que prenda a atenção, para fazer sempre que começar.",
+   "materiais": [
+    "ruminacao-ba"
+   ]
+  },
+  {
+   "id": "rotina-base",
+   "nome": "Rotina de base para os dias muito difíceis",
+   "tambem_chamada": [
+    "Ativação mínima",
+    "Atividades essenciais",
+    "Degrau zero"
+   ],
+   "o_que_e": "Conjunto muito reduzido de ações diárias, de poucos minutos cada, voltado a pacientes com depressão grave, inércia intensa ou internação. Inclui ritmos básicos (acordar, dormir, comer, higiene, luz do dia, movimento leve, contato com uma pessoa e uma tarefa pequena) e serve como ponto de partida da escada. O objetivo é restabelecer a estrutura do dia e a sensação de êxito, sem pedir metas além do que o paciente consegue.",
+   "quando_usar": "No início do tratamento em depressão grave, em dias de recaída ou piora, e sempre que o paciente não conseguir cumprir a agenda de rotina.",
+   "passos": [
+    "Pergunte, junto com o paciente, quais são as ações mínimas que estruturam o dia dele (levantar da cama, tomar banho, tomar café, tomar os medicamentos, sair ao sol, mandar uma mensagem).",
+    "Escolha de cinco a oito itens, cada um com versão curta (“tomar banho” pode ser “lavar o rosto e escovar os dentes”). Ordene na sequência do dia.",
+    "Transforme em uma lista de checagem diária, com horário aproximado, para marcar quando cumprido. Fixe em lugar visível (geladeira, espelho, celular).",
+    "Combine metas realistas: por exemplo, cumprir três itens por dia na primeira semana, quatro na segunda. A regularidade importa mais do que a quantidade.",
+    "Inclua itens de regulação do sono e da vigília: horário fixo de levantar, evitar cochilos longos, luz natural pela manhã. Se houver insônia importante, combine com TCC-I.",
+    "Inclua um contato social mínimo por dia (mensagem, ligação, cumprimentar alguém) e uma atividade de realização de cinco minutos (arrumar uma gaveta, regar uma planta).",
+    "Revise a lista toda semana. Quando o paciente cumprir a maior parte dos itens por duas semanas, inclua atividades da escada.",
+    "Em internação, adapte para a rotina da unidade (refeições, grupos, caminhadas) e use a lista como parte do plano de alta."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você me disse que passa a maior parte do dia na cama. Vamos escolher poucas coisas que seriam um bom começo. Qual é a primeira coisa que você consegue fazer ao acordar?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Tomar um copo de água, talvez."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ótimo. Vamos escrever: levantar, beber água, lavar o rosto e abrir a janela. Se você fizer isso nesta semana, já é um grande passo."
+    }
+   ],
+   "cuidados": [
+    "Não cobre mais do que o paciente consegue. A meta é cumprir, e não impressionar.",
+    "Em depressão com ideação suicida, a rotina é parte do plano de segurança, mas não substitui a avaliação e o tratamento do risco.",
+    "Em pessoas com hipersonia ou piora noturna, adapte horários.",
+    "Em depressão psicótica ou catatonia, use a rotina só depois do tratamento específico."
+   ],
+   "versao_curta": "Em consulta breve: escolha com o paciente três ações mínimas diárias (acordar em horário fixo, uma refeição sentado, um contato com alguém) e peça que as marque em um papel.",
+   "materiais": [
+    "rotina-basica"
+   ]
+  },
+  {
+   "id": "prevencao-recaida-ba",
+   "nome": "Término do tratamento e prevenção de recaída",
+   "tambem_chamada": [
+    "Plano de manutenção",
+    "Sessões de reforço",
+    "Manter o que funcionou"
+   ],
+   "o_que_e": "Últimas sessões do tratamento voltadas a manter os ganhos: revisão do que mudou e do que funcionou, identificação de sinais precoces de recaída (menos atividade, mais esquiva, ruminação, sono alterado, retraimento), listagem das atividades que mais ajudam, plano de ação ao primeiro sinal e marcação de sessões de reforço. A recaída é comum, e o paciente é ensinado a reagir com a mesma lógica do tratamento: voltar aos passos pequenos e à agenda.",
+   "quando_usar": "Nas duas ou três últimas sessões, e quando o paciente reduzir o apoio do terapeuta. Também em consultas de manutenção, em que se revisa o plano.",
+   "passos": [
+    "Compare o início e o fim do tratamento: escalas de humor, número de atividades por semana, relações, rotina. Peça que o paciente reconheça o que mudou e o que ajudou.",
+    "Liste as cinco a sete atividades que mais melhoram o humor ou o sentido de vida, para manter na rotina mesmo quando o paciente estiver bem.",
+    "Identifique sinais de alerta pessoais: sono, apetite, retraimento, adiamento de tarefas, ruminação, irritabilidade, desesperança. Peça exemplos de como foi no início do último episódio.",
+    "Liste situações de risco: perdas, doença, conflito, estresse no trabalho, fim de ano, aniversários de perdas, retirada do antidepressivo.",
+    "Escreva o plano: ao primeiro sinal, retomar o registro, usar a rotina de base e a agenda, aplicar TRAC, procurar alguém de confiança e marcar uma consulta.",
+    "Escolha uma pessoa de apoio e combine o que ela fará ao notar os sinais de alerta (perguntar, lembrar o plano, ajudar a marcar a consulta).",
+    "Combine sessões de reforço (por exemplo, a cada 4 a 8 semanas por 6 meses) e a revisão do fármaco: manter, reduzir ou suspender, com a equipe médica.",
+    "Termine reforçando que a recaída não é fracasso: é um sinal para retomar o plano, e que o paciente já sabe o que fazer."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quando você olha para o início do tratamento e para hoje, o que mudou? E o que ajudou mais?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Voltei a caminhar e a ver minhas amigas. E parei de ficar só remoendo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ótimo. Se a depressão voltar a dar sinais, quais seriam os primeiros? E o que você faria nesse momento?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu começaria a faltar às caminhadas e a dormir mais. Aí eu voltaria ao registro e ligaria para minha amiga."
+    }
+   ],
+   "cuidados": [
+    "Não deixe que o fim do tratamento seja interpretado como cura definitiva; prepare para a possibilidade de recaída.",
+    "Em quem tem episódios recorrentes, discuta manutenção do fármaco e das sessões de reforço.",
+    "Mantenha acesso fácil à equipe nos primeiros meses depois do término.",
+    "Em depressão bipolar, inclua os sinais de hipomania e a rotina de sono no plano."
+   ],
+   "versao_curta": "Em consulta breve: pergunte quais seriam os primeiros sinais de piora e combine o que o paciente faz ao notar o primeiro (retomar o registro, manter três atividades e marcar consulta).",
+   "materiais": [
+    "plano-recaida-ba"
+   ]
+  }
+ ],
+ "frases_chave": [
+  {
+   "momento": "Avaliação e explicação do modelo",
+   "frases": [
+    "Como está um dia comum seu, do acordar ao deitar? O que mudou nas últimas semanas?",
+    "O que você deixou de fazer por causa do humor ou da falta de energia? O que você sente falta de fazer?",
+    "Quando começou a ficar mais em casa? O que aconteceu na época?",
+    "Quando você fica na cama ou no celular, como se sente logo depois? E horas depois?",
+    "A depressão tira a energia e, quando a gente faz menos, perde coisas boas e se sente pior. Vamos quebrar esse ciclo com passos pequenos."
+   ]
+  },
+  {
+   "momento": "Registro e valores",
+   "frases": [
+    "Em que horário o seu humor está pior? E quando está um pouco melhor? O que você estava fazendo?",
+    "O que é importante para você nas suas relações, no trabalho, no lazer, na saúde?",
+    "O que você faria se tivesse mais energia? Qual seria uma versão de cinco minutos disso?",
+    "De 0 a 10, quanto isso importa para você? E o quanto você está vivendo isso hoje?"
+   ]
+  },
+  {
+   "momento": "Agendamento e revisão",
+   "frases": [
+    "Qual atividade pequena você consegue fazer nesta semana, e em que dia e hora?",
+    "Se estiver sem energia, qual é a versão de cinco minutos do plano?",
+    "Como estava o humor antes e depois da atividade? O que você percebe?",
+    "Você cumpriu uma parte do plano. O que ajudou? O que podemos ajustar?"
+   ]
+  },
+  {
+   "momento": "Esquiva, TRAP e TRAC",
+   "frases": [
+    "O que aconteceu antes de você cancelar? O que sentiu e pensou?",
+    "O que você fez para se sentir melhor naquele momento? E o que aconteceu depois?",
+    "Esse comportamento ajudou ou custou? Em curto prazo e em longo prazo?",
+    "Se o gatilho voltar, o que você poderia fazer que o aproxime do que é importante?"
+   ]
+  },
+  {
+   "momento": "Ruminação",
+   "frases": [
+    "Quando você começa a remoer, o que você faz? Quanto tempo dura? Ajuda?",
+    "Em vez de perguntar “por que estou assim”, o que você pode fazer agora, de concreto?",
+    "O que prenderia a sua atenção por dez minutos agora?"
+   ]
+  },
+  {
+   "momento": "Desesperança e risco",
+   "frases": [
+    "Você chegou a pensar que a vida não vale a pena ou em se machucar?",
+    "Qual é a única coisa pequena que você faria hoje que cuidaria de você?",
+    "Sentir que não vai adiantar também faz parte da depressão. Vamos testar com um passo pequeno e ver o que acontece."
+   ]
+  },
+  {
+   "momento": "Prevenção de recaída",
+   "frases": [
+    "Quais foram as primeiras coisas que mudaram antes do último episódio?",
+    "O que você fará se perceber esses sinais de novo? Quem pode ajudar?",
+    "Uma piora não é fracasso. É o momento de retomar os passos pequenos."
+   ]
+  }
+ ],
+ "na_consulta": {
+  "principio": "A ativação é a psicoterapia mais fácil de incorporar à consulta psiquiátrica. Em 15 a 30 minutos, o psiquiatra pode medir a depressão, revisar uma ou duas atividades da semana, perguntar o efeito no humor, combinar uma nova atividade específica (dia, hora, local) com plano para barreiras e checar o apoio de alguém de confiança. Esses poucos minutos por consulta, junto com o fármaco, reforçam o tratamento e podem preparar o encaminhamento para terapia estruturada. Em depressão moderada a grave, sem melhora em 6 a 8 semanas ou com risco, encaminhe para psicoterapia.",
+  "roteiro": [
+   {
+    "tempo": "3 min",
+    "acao": "Aplicar PHQ-9 ou MADRS e avaliar risco (C-SSRS, se houver ideação). Revisar sono, apetite e uso de substâncias.",
+    "fala": "Como foi o seu humor nesta semana, de 0 a 10? Você teve pensamentos de se machucar ou de que a vida não vale a pena?"
+   },
+   {
+    "tempo": "5 min",
+    "acao": "Rever as atividades combinadas: o que foi feito, como foi o humor antes e depois e o que atrapalhou.",
+    "fala": "O que você conseguiu fazer do que combinamos? Como se sentiu depois? O que atrapalhou o que não deu para fazer?"
+   },
+   {
+    "tempo": "5 min",
+    "acao": "Combinar uma a três atividades específicas, de baixa dificuldade, com dia, hora, local e plano B.",
+    "fala": "Qual atividade você consegue fazer nesta semana? Quando e onde? Se estiver sem energia, qual é a versão de cinco minutos?"
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Identificar uma esquiva ou barreira e propor uma alternativa curta (TRAC) ou apoio de alguém.",
+    "fala": "Quando você pensa em fazer isso, o que costuma atrapalhar? Quem poderia ajudar você a lembrar?"
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Revisar o fármaco, efeitos adversos que atrapalham a ativação (sedação, embotamento, insônia) e adesão.",
+    "fala": "Algum efeito do remédio dificulta fazer as atividades? Como está o sono?"
+   },
+   {
+    "tempo": "2 min",
+    "acao": "Pedir resumo do paciente, anotar o plano por escrito e marcar o retorno.",
+    "fala": "Qual é o plano da semana? Você pode anotar? Voltamos a nos ver em duas semanas."
+   }
+  ],
+  "limites": [
+   "Em ideação suicida com plano ou intenção, a prioridade é o plano de segurança e a avaliação do nível de cuidado, e não a agenda de atividades.",
+   "Evite listas longas de atividades. Em consulta curta, vale mais uma atividade cumprida do que cinco planejadas.",
+   "Não substitui a psicoterapia estruturada em depressão moderada a grave ou persistente. Encaminhe quando não houver melhora em 6 a 8 semanas.",
+   "Em depressão bipolar, ajuste metas e monitore sintomas de mania."
+  ]
+ },
+ "medidas": [
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Linha de base e a cada 2 a 4 semanas. Escores de 5, 10, 15 e 20 indicam depressão leve, moderada, moderadamente grave e grave. Queda de 50% ou mais indica resposta, e escore abaixo de 5, remissão. A pergunta 9 exige avaliação de risco.",
+   "referencia": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med 2001;16(9):606-613."
+  },
+  {
+   "nome": "Escala de Depressão de Montgomery e Asberg (MADRS)",
+   "escala_id": "madrs",
+   "uso": "Avaliação clínica de gravidade (10 itens), sensível à mudança. Útil em depressão moderada a grave e em estudos de resposta ao tratamento.",
+   "referencia": "Montgomery SA, Asberg M. A new depression scale designed to be sensitive to change. Br J Psychiatry 1979;134:382-389."
+  },
+  {
+   "nome": "Escala de Depressão de Hamilton (HAM-D 17)",
+   "escala_id": "hamd17",
+   "uso": "Avaliação clínica de gravidade, usada em ensaios clínicos. Acompanha sintomas somáticos e neurovegetativos.",
+   "referencia": "Hamilton M. A rating scale for depression. J Neurol Neurosurg Psychiatry 1960;23:56-62."
+  },
+  {
+   "nome": "Escala de Depressão Geriátrica (GDS-15)",
+   "escala_id": "gds15",
+   "uso": "Rastreio e acompanhamento da depressão em idosos, com pouca influência de sintomas somáticos. Escore de 5 ou mais sugere depressão.",
+   "referencia": "Sheikh JI, Yesavage JA. Geriatric Depression Scale (GDS): recent evidence and development of a shorter version. Clin Gerontol 1986;5(1-2):165-173."
+  },
+  {
+   "nome": "Escala de ideação suicida de Columbia (C-SSRS)",
+   "escala_id": "cssrs",
+   "uso": "Avaliação estruturada de ideação e comportamento suicida. Use quando houver ideação, antes de mudar o nível de cuidado.",
+   "referencia": "Posner K, Brown GK, Stanley B, et al. The Columbia-Suicide Severity Rating Scale: initial validity and internal consistency findings from three multisite studies with adolescents and adults. Am J Psychiatry 2011;168(12):1266-1277."
+  },
+  {
+   "nome": "Behavioral Activation for Depression Scale (BADS)",
+   "escala_id": null,
+   "uso": "Autorrelato de 25 itens com quatro subescalas (ativação, esquiva e ruminação, comprometimento no trabalho ou escola, prejuízo social). Mede a mudança de comportamento, que é o alvo do tratamento. Há versão curta de 9 itens (BADS-SF).",
+   "referencia": "Kanter JW, Mulick PS, Busch AM, Berlin KS, Martell CR. The Behavioral Activation for Depression Scale (BADS): psychometric properties and factor structure. J Psychopathol Behav Assess 2007;29(3):191-202.",
+   "onde_obter": "Disponível na literatura científica; confirme a versão em português e os termos de uso."
+  },
+  {
+   "nome": "Registro de atividades e humor",
+   "escala_id": null,
+   "uso": "Número de atividades por semana, média do humor de 0 a 10 e atividades planejadas e realizadas. Medida prática de progresso na consulta, sem necessidade de instrumento externo.",
+   "referencia": "Martell CR, Dimidjian S, Herman-Dunn R. Behavioral activation for depression: a clinician's guide. New York: Guilford Press; 2010."
+  }
+ ],
+ "dificuldades": {
+  "resistencias": [
+   {
+    "situacao": "“Não tenho energia nem vontade”",
+    "manejo": "Valide o cansaço e explique “de fora para dentro”: a vontade costuma vir depois do início. Reduza a atividade a cinco minutos, combine apoio e meça o humor antes e depois para mostrar o efeito."
+   },
+   {
+    "situacao": "“As coisas que eu gostava já não dão prazer”",
+    "manejo": "Explique a anedonia como sintoma. Combine atividades de prazer, de realização e de valor, e peça ao paciente que anote o que sentiu mesmo que seja pouco. O prazer costuma voltar depois da ação."
+   },
+   {
+    "situacao": "Paciente cumpre a tarefa e o humor não melhora",
+    "manejo": "Reconheça o esforço, revise a escolha das atividades (valor, domínio, contato) e a duração, e lembre que o humor muda lentamente. Verifique o sono, o fármaco, o consumo de álcool e a presença de ruminação."
+   },
+   {
+    "situacao": "Autocrítica intensa e culpa por não render",
+    "manejo": "Use o registro para mostrar o esforço. Mude a medida do sucesso para “cumpri” e não para “fiz bem”. Se a autocrítica domina, associe com técnicas cognitivas ou de compaixão."
+   },
+   {
+    "situacao": "Planos grandes demais e frustração",
+    "manejo": "Divida a tarefa em passos menores. Meta de cumprir 70 a 80% do plano. Aumente a dificuldade apenas depois de duas semanas de sucesso."
+   },
+   {
+    "situacao": "Esquiva sutil (celular, sono excessivo, adiamento)",
+    "manejo": "Use o TRAP para mostrar a função da esquiva. Combine limites simples de tela e horário, e atividades alternativas que substituam o tempo gasto."
+   },
+   {
+    "situacao": "Falta de recursos financeiros e de tempo (cuidar de filhos, trabalho)",
+    "manejo": "Escolha atividades gratuitas, curtas e em casa. Planeje com a rotina do paciente e envolva a rede (vizinhos, grupos da comunidade, UBS, CRAS)."
+   },
+   {
+    "situacao": "Dor, doença física ou limitação de mobilidade",
+    "manejo": "Adapte as atividades ao que o corpo permite, com orientação clínica, e priorize atividades sociais, de lazer e de valor que não dependam de esforço físico."
+   },
+   {
+    "situacao": "Ideação suicida ou desesperança intensa",
+    "manejo": "Avalie o risco, faça o plano de segurança, envolva a rede e o serviço de saúde. A ativação continua com passos mínimos e é parte do plano de proteção, e não substitui o tratamento do risco."
+   },
+   {
+    "situacao": "Humor elevado ou sinais de hipomania durante a ativação",
+    "manejo": "Suspenda a escalada das atividades, avalie sono e energia, revise o diagnóstico e o tratamento (estabilizador) e use a rotina estável de sono."
+   }
+  ],
+  "erros": [
+   "Prescrever atividades genéricas (“faça exercício”, “saia mais”) sem plano específico, com dia, hora e local.",
+   "Planejar atividades demais e muito difíceis no começo, o que leva a fracasso e mais desesperança.",
+   "Usar o registro como forma de cobrar o paciente, em vez de aprender com ele.",
+   "Escolher só atividades prazerosas e esquecer valores e obrigações que dão sentido e domínio.",
+   "Esperar que o humor melhore para agir (inverter a ordem entre ação e humor).",
+   "Deixar de revisar a tarefa de casa, o que faz o paciente deixar de fazê-la.",
+   "Confundir ativação com “pensar positivo” ou com incentivo vazio.",
+   "Ignorar a ruminação e a esquiva sutil como obstáculos centrais.",
+   "Tratar depressão grave ou com risco apenas com ativação, sem avaliação psiquiátrica e plano de segurança.",
+   "Não adaptar o plano à cultura, à renda e à realidade do paciente."
+  ]
+ },
+ "farmaco": {
+  "interacao": "A ativação comportamental e os antidepressivos têm eficácia semelhante em depressão moderada a grave, e a escolha depende da preferência, do acesso e do perfil do paciente. A combinação é lógica nos quadros graves, porque o fármaco ajuda a ter energia para começar, e a ativação aborda o retraimento e a esquiva. Depois da remissão, a ativação protege contra recaída em grau comparável ao de continuar o antidepressivo e, em tendência não significativa, melhor do que o de suspendê-lo (Dobson 2008), o que pode torná-la útil para apoiar a retirada. Os psicofármacos podem atrapalhar a ativação por sedação, embotamento afetivo e insônia, e isso deve ser revisado em toda consulta. Na depressão bipolar, mantenha o tratamento do transtorno de base e monitore sinais de hipomania.",
+  "combinacoes": [
+   {
+    "condicao": "Depressão",
+    "tipo": "sinergia",
+    "titulo": "Ativação e antidepressivo na depressão moderada a grave",
+    "texto": "No estudo de Dimidjian (2006), na depressão mais grave a ativação comportamental teve resultado comparável ao da paroxetina, e ambas foram superiores à terapia cognitiva. A combinação é uma escolha lógica quando há inatividade importante, mas a evidência de ganho adicional em relação a cada tratamento isolado é limitada. Inicie o ISRS em dose baixa, combine passos mínimos e revise a energia, o sono e a adesão a cada consulta.",
+    "farmacos": [
+     "sertralina",
+     "escitalopram",
+     "fluoxetina",
+     "venlafaxina"
+    ]
+   },
+   {
+    "condicao": "Depressão",
+    "tipo": "retirada",
+    "titulo": "Ativação ao suspender o antidepressivo",
+    "texto": "Entre pacientes que responderam ao tratamento agudo, a ativação comportamental teve proteção contra recaída semelhante à de continuar o antidepressivo e, sem significância estatística, menos recaída do que a suspensão do fármaco (Dobson 2008). Se o paciente quer suspender o antidepressivo, mantenha ou inicie a ativação antes da redução, escreva o plano de prevenção de recaída e reduza em passos graduais.",
+    "farmacos": [
+     "paroxetina",
+     "sertralina",
+     "fluoxetina",
+     "escitalopram"
+    ]
+   },
+   {
+    "condicao": "Depressão",
+    "tipo": "cuidado",
+    "titulo": "Sedação, embotamento e insônia que atrapalham a ativação",
+    "texto": "Sedação diurna (mirtazapina, trazodona, quetiapina, benzodiazepínicos), embotamento afetivo (ISRS em doses altas) e insônia (fluoxetina, venlafaxina, bupropiona) reduzem a energia e a disposição para agendar atividades. Revise a dose, o horário e a escolha do fármaco, e peça ao paciente que registre os efeitos. O uso regular de benzodiazepínicos na depressão não é recomendado e pode reduzir a energia e o engajamento nas atividades; evite quando possível.",
+    "farmacos": [
+     "mirtazapina",
+     "trazodona",
+     "quetiapina",
+     "clonazepam",
+     "bupropiona"
+    ]
+   },
+   {
+    "condicao": "Depressão bipolar",
+    "tipo": "cuidado",
+    "titulo": "Ativação na depressão bipolar",
+    "texto": "Não há ensaios robustos de ativação em depressão bipolar. Se usada, associe ao tratamento de manutenção (lítio, lamotrigina ou valproato), mantenha rotina de sono e atividades estável, evite metas de escalada rápida e monitore sintomas de mania com a YMRS. Antidepressivos em monoterapia não são recomendados.",
+    "farmacos": [
+     "litio",
+     "lamotrigina",
+     "valproato"
+    ]
+   }
+  ]
+ },
+ "formacao": {
+  "caminho": "A formação em ativação comportamental é mais curta do que a de TCC. Os manuais de referência são o de Martell, Dimidjian e Herman-Dunn (Behavioral activation for depression: a clinician's guide, 2010) e o de Lejuez e colaboradores (Brief Behavioral Activation Treatment for Depression, revisado em 2011). A formação inclui cursos de capacitação em TCC e terapias comportamentais, programas de treinamento para profissionais de atenção primária e supervisão de casos. Em estudos, trabalhadores de saúde mental sem formação em psicoterapia aplicaram o protocolo com supervisão, o que a torna adequada para ampliar o acesso.",
+  "supervisao": "Supervisão com revisão de registros, escadas e agendas é o fator que mais pesa na qualidade. Escolha treinamento com prática de casos e feedback sobre como conduzir a revisão semanal e a escolha de atividades.",
+  "regulamentacao": "No Brasil a psicoterapia não tem lei específica de regulamentação. Psicólogos e psiquiatras são os profissionais reconhecidos pelos respectivos conselhos (CFP e CFM). A discussão sobre regulamentação segue no Congresso. Confira o registro profissional e a formação específica do terapeuta.",
+  "onde_encontrar": "Serviços de TCC e terapias comportamentais de hospitais universitários, serviços-escola de psicologia, clínicas particulares e grupos de atenção primária. Ao encaminhar, pergunte se o terapeuta usa registro de atividades, escada e agenda, e se faz revisão da tarefa em toda sessão, e não apenas conversa de apoio.",
+  "sus": "A ativação comportamental se encaixa bem na atenção primária, em grupos de UBS e eMulti (antigo NASF), CAPS e ambulatórios de saúde mental, porque tem protocolo claro e treino curto. A oferta estruturada ainda é parcial e muda muito entre municípios. Quando não houver vaga, o psiquiatra pode usar o núcleo da técnica na consulta e indicar grupos de atividades e de convivência."
+ },
+ "materiais": [
+  {
+   "id": "entendendo-ba",
+   "titulo": "Entendendo a depressão e o círculo do retraimento",
+   "subtitulo": "Por que fazer pequenos passos ajuda, mesmo sem vontade",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas duas primeiras sessões, depois de desenhar o ciclo com um exemplo do paciente.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma e marque o que combina com a sua história.",
+    "Depois, preencha o quadro final com o seu exemplo.",
+    "Esta folha explica a depressão em geral. O seu terapeuta vai ajustar ao seu caso."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que acontece na depressão",
+     "texto": "Quando passamos por momentos muito difíceis, é comum sentir cansaço, tristeza e falta de vontade. Para se proteger, a gente passa a fazer menos: cancela compromissos, fica mais em casa, deixa de fazer o que gostava. O problema é que **quanto menos a gente faz, menos coisas boas acontecem**, e o humor piora. Aí a gente faz menos ainda.\n\nEsse não é um defeito de caráter nem preguiça. É um **círculo**, e dá para quebrá-lo em qualquer ponto."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "O círculo da depressão",
+     "itens": [
+      "**Um momento difícil:** perda, doença, conflito, estresse ou cansaço de muito tempo.",
+      "**Humor baixo e cansaço:** tudo parece pesado e sem sentido.",
+      "**Faço menos e me afasto:** cancelo, adio, durmo mais, fico no celular ou na cama, evito as pessoas.",
+      "**Menos coisas boas:** menos prazer, menos sensação de realizar algo e menos contato com quem gosto.",
+      "**O humor piora:** e a vontade de fazer qualquer coisa cai ainda mais."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Como sair: de fora para dentro",
+     "texto": "Esperar a vontade voltar para só então agir não funciona na depressão, porque a vontade costuma vir **depois** da ação. O tratamento propõe pequenos passos, combinados com você, que tenham a ver com o que é importante para a sua vida, mesmo sem vontade. Depois de cada passo, você anota como se sentiu, e vamos ajustando juntos.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "O círculo no meu caso",
+     "itens": [
+      {
+       "rotulo": "O que me deixou pior nos últimos tempos",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que deixei de fazer",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que acontece com o meu humor quando eu faço menos",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Um passo pequeno que posso dar esta semana",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "registro-atividades",
+   "titulo": "Registro de atividades e humor",
+   "subtitulo": "Anotar o que eu fiz e como me senti, ao longo do dia",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na primeira sessão. Imprima uma folha para cada dia da semana de registro.",
+   "campos_cabecalho": [
+    "Nome",
+    "Dia e data"
+   ],
+   "instrucoes": [
+    "Anote 3 ou 4 vezes ao dia (de manhã, à tarde, à noite), e não só no fim do dia. Escreva o que fez em cada horário, mesmo que seja “dormi” ou “fiquei no celular”.",
+    "Humor: 0 é o pior que já senti e 10 é o melhor. Prazer: o quanto gostei do que fiz. Realização: o quanto senti que fiz algo importante ou necessário.",
+    "Não existe resposta errada. Esta folha serve para ver o que melhora e o que piora o seu humor."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Hora",
+      "O que eu fiz",
+      "Humor (0 a 10)",
+      "Prazer (0 a 10)",
+      "Realização (0 a 10)"
+     ],
+     "pesos": [
+      0.7,
+      3.4,
+      1,
+      1,
+      1.1
+     ],
+     "linhas": [
+      [
+       "6h",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "7h",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "8h",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "9h",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "10h",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "11h",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "12h",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "13h",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "14h",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "15h",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "16h",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "17h",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "18h",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "19h",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "20h",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "21h",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "22h",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "valores-atividades",
+   "titulo": "O que é importante para mim",
+   "subtitulo": "Áreas da vida, valores e atividades",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Adaptado do conceito do inventário de áreas da vida, valores e atividades (Lejuez et al., Behav Modif 2011;35(2):111-161), em formulário original do Guia.",
+   "quando_entregar": "Nas sessões 3 e 4, preenchida com o paciente.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Em cada área, escreva o que é importante para você, e não o que os outros esperam.",
+    "Escreva atividades concretas que combinam com isso, de 5 minutos a 2 horas.",
+    "Dê notas de 0 a 10: o quanto isso importa e o quanto você vive isso hoje."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Área da vida",
+      "O que é importante para mim nessa área",
+      "Atividades que combinam com isso",
+      "Importa (0 a 10)",
+      "Vivo hoje (0 a 10)"
+     ],
+     "pesos": [
+      1.3,
+      2,
+      2.2,
+      0.9,
+      0.9
+     ],
+     "linhas": [
+      [
+       "Família e relações próximas",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Amizades e comunidade",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Trabalho, estudo ou outras responsabilidades",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Lazer e diversão",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Saúde e cuidado com o corpo",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Fé, espiritualidade ou propósito",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "alta"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para começar",
+     "itens": [
+      {
+       "rotulo": "As áreas em que quero começar (maior distância entre o que importa e o que vivo)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Atividades que vou levar para a minha escada",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "escada-atividades",
+   "titulo": "Minha escada de atividades",
+   "subtitulo": "Do passo mais fácil ao mais difícil",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas sessões 3 e 4, para preencher com o terapeuta, e revisar nas sessões seguintes.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva atividades de tamanhos diferentes, ligadas ao que é importante para você.",
+    "Dê a cada uma uma nota de dificuldade de 0 (muito fácil) a 10 (muito difícil), para hoje.",
+    "Comece sempre pelos degraus de baixo. Quando o degrau estiver fácil, suba um."
+   ],
+   "blocos": [
+    {
+     "tipo": "etapas",
+     "titulo": "Minhas atividades",
+     "n": 8,
+     "medida": "Dificuldade (0 a 10)",
+     "rotulo": "Atividade, da mais difícil (em cima) à mais fácil (embaixo)",
+     "itens": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para esta semana",
+     "itens": [
+      {
+       "rotulo": "As atividades que vou fazer (dos degraus mais baixos)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que pode atrapalhar e o plano B",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agenda-semanal",
+   "titulo": "Minha agenda da semana",
+   "subtitulo": "Atividades combinadas, com dia, hora e local",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Em toda sessão de revisão, com as atividades combinadas para a semana seguinte.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Escreva em cada dia uma ou duas atividades, com hora e local. Quanto mais específico, melhor.",
+    "Depois de fazer, marque “sim” ou “em parte” e anote o humor antes e depois (0 a 10).",
+    "Se faltar energia, faça a versão de 5 minutos. Fazer pouco é melhor do que não fazer."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Dia",
+      "Atividade",
+      "Hora e local",
+      "Com quem",
+      "Fiz?",
+      "Humor antes e depois"
+     ],
+     "pesos": [
+      1,
+      2.4,
+      1.4,
+      1.1,
+      0.8,
+      1.2
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "baixa"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Meu plano B",
+     "itens": [
+      {
+       "rotulo": "Se estiver sem energia, vou fazer a versão de 5 minutos:",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Quem vai me lembrar ou me apoiar",
+       "meia": true
+      },
+      {
+       "rotulo": "Como vou me recompensar",
+       "meia": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trap-trac",
+   "titulo": "TRAP e TRAC: entendendo o que me faz evitar",
+   "subtitulo": "O que aconteceu, o que eu fiz e o que posso fazer de outro jeito",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado no modelo TRAP e TRAC de Martell, Dimidjian e Herman-Dunn (Behavioral activation for depression, 2010), em formulário original do Guia.",
+   "quando_entregar": "A partir da sessão 4, para analisar com o terapeuta uma situação em que houve esquiva.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha uma situação em que você acabou fazendo o contrário do que gostaria, por exemplo, cancelou, adiou ou se isolou.",
+    "Preencha da esquerda para a direita. Na última coluna, pense em uma saída pequena e possível.",
+    "Não é para se culpar. É para entender o que o comportamento faz por você e o que ele custa."
+   ],
+   "blocos": [
+    {
+     "tipo": "quadro",
+     "titulo": "As letras",
+     "itens": [
+      "**T (gatilho):** o que aconteceu antes: um convite, uma tarefa, uma lembrança.",
+      "**R (resposta):** o que senti e pensei.",
+      "**AP (padrão de evitação):** o que fiz para escapar do desconforto.",
+      "**AC (enfrentamento alternativo):** o que posso fazer em vez disso, que me aproxime do que importa."
+     ],
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Minha análise",
+     "colunas": [
+      "T: o que aconteceu antes",
+      "R: o que senti e pensei",
+      "AP: o que fiz para evitar",
+      "O que aconteceu depois (logo e mais tarde)",
+      "AC: o que posso fazer em vez disso"
+     ],
+     "pesos": [
+      1.4,
+      1.5,
+      1.4,
+      1.5,
+      1.6
+     ],
+     "linhas": [
+      [
+       "Exemplo: um amigo me chamou para jantar",
+       "Cansado; pensei que ia estragar o jantar",
+       "Disse que estava ocupado e fiquei em casa",
+       "Alívio logo; depois, solidão e culpa",
+       "Aceitar e combinar de ficar por uma hora"
+      ]
+     ],
+     "linhas_vazias": 3,
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Meu teste da semana",
+     "itens": [
+      {
+       "rotulo": "O que vou fazer na próxima vez que acontecer",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que eu acho que vai acontecer, e o que aconteceu de verdade",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "revisao-semana",
+   "titulo": "Revisão da semana",
+   "subtitulo": "O que fiz, o que ajudou e o que vou fazer na próxima",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Em toda sessão, preenchida antes da consulta ou no início dela.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Preencha antes da sessão, olhando o registro e a agenda.",
+    "Seja honesto com você: o objetivo é aprender o que ajuda, e não ter nota.",
+    "Traga esta folha para a consulta."
+   ],
+   "blocos": [
+    {
+     "tipo": "escala",
+     "titulo": "Como foi esta semana?",
+     "texto": "Circule um número em cada linha.",
+     "de": 0,
+     "ate": 10,
+     "rotulo_de": "pior",
+     "rotulo_ate": "melhor",
+     "itens": [
+      "Meu humor",
+      "Minha energia",
+      "Atividades que cumpri (0 nenhuma, 10 todas)"
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "O que aconteceu",
+     "itens": [
+      {
+       "rotulo": "O que fiz de bom por mim ou por quem eu amo",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que ajudou o meu humor",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que atrapalhou ou o que evitei",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Próxima semana",
+     "itens": [
+      {
+       "rotulo": "As 3 atividades que vou fazer",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Se faltar energia, vou fazer a versão de 5 minutos de",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Quem pode me apoiar",
+       "meia": true
+      },
+      {
+       "rotulo": "Como vou me recompensar",
+       "meia": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ruminacao-ba",
+   "titulo": "Quando a mente fica remoendo",
+   "subtitulo": "Do “por quê” ao “como”, e à ação",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas sessões 5 a 12, quando o paciente relata pensamentos repetitivos.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia e marque as atividades que prendem a sua atenção.",
+    "Durante a semana, anote cada vez que perceber que está remoendo.",
+    "Traga a folha para a sessão."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Remoer não resolve",
+     "texto": "Remoer é repetir na cabeça perguntas como “por que eu sou assim?” ou “o que há de errado comigo?”, sem chegar a uma resposta. Parece que estamos resolvendo o problema, mas na prática **adia a ação e piora o humor**. É uma forma de se afastar do que precisa ser feito, com cara de reflexão."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "O que fazer quando perceber que está remoendo",
+     "itens": [
+      "**Perceba e dê nome:** “estou remoendo”.",
+      "**Pergunte:** isso está me ajudando agora? Estou me sentindo melhor ou pior?",
+      "**Troque o “por quê” pelo “como”:** “o que posso fazer agora, de concreto e pequeno?”.",
+      "**Faça uma atividade que prenda a atenção** por 10 minutos, prestando atenção nos detalhes (o que vê, ouve e sente).",
+      "**Volte ao assunto** só se houver uma ação a tomar. Se não houver, deixe para outro momento."
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Atividades que prendem a minha atenção (marque as suas)",
+     "estilo": "caixa",
+     "itens": [
+      "Caminhar prestando atenção ao que vejo e escuto.",
+      "Cozinhar ou lavar a louça com música.",
+      "Conversar com alguém ou ligar para um amigo.",
+      "Desenhar, colorir, tricotar ou fazer um trabalho manual.",
+      "Fazer uma tarefa que exige atenção (arrumar uma gaveta, montar algo).",
+      "Jogar, ler ou assistir a algo de que eu goste."
+     ]
+    },
+    {
+     "tipo": "quebra"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu registro",
+     "colunas": [
+      "Quando e onde",
+      "O que eu repetia na cabeça",
+      "O quanto me senti pior (0 a 10)",
+      "O que fiz em vez de remoer",
+      "Como me senti depois (0 a 10)"
+     ],
+     "pesos": [
+      1.1,
+      2,
+      1.1,
+      2,
+      1.1
+     ],
+     "linhas": [
+      [
+       "Exemplo: terça, 22h, na cama",
+       "Por que eu sempre estrago tudo?",
+       "7",
+       "Levantei, lavei a louça com música",
+       "4"
+      ]
+     ],
+     "linhas_vazias": 8,
+     "altura": "normal"
+    }
+   ]
+  },
+  {
+   "id": "rotina-basica",
+   "titulo": "Minha rotina de base",
+   "subtitulo": "O mínimo do dia, para os dias mais difíceis",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "No início do tratamento em depressão grave, e nos dias de piora.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Marque com X o que você fez cada dia. O objetivo é cumprir o que for possível, e não tudo.",
+    "Cada item tem uma versão mínima. Por exemplo, “tomar banho” pode ser “lavar o rosto e escovar os dentes”.",
+    "Meta desta semana: marcar pelo menos o número combinado de itens por dia."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "titulo": "Minha semana",
+     "colunas": [
+      "O que eu faço",
+      "Seg",
+      "Ter",
+      "Qua",
+      "Qui",
+      "Sex",
+      "Sáb",
+      "Dom"
+     ],
+     "pesos": [
+      4,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8
+     ],
+     "linhas": [
+      [
+       "Levantar da cama no horário combinado",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Tomar banho ou lavar o rosto e escovar os dentes",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Fazer uma refeição sentado, sem celular",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Tomar os remédios no horário",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sair para a luz do dia por 10 minutos",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Falar com alguém (mensagem, ligação ou pessoalmente)",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Uma tarefa pequena (arrumar uma gaveta, regar uma planta)",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Ir para a cama no horário combinado",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Meu combinado",
+     "itens": [
+      {
+       "rotulo": "Horário de levantar",
+       "meia": true
+      },
+      {
+       "rotulo": "Horário de dormir",
+       "meia": true
+      },
+      {
+       "rotulo": "Número de itens por dia que vou tentar marcar",
+       "meia": true
+      },
+      {
+       "rotulo": "Quem pode me ajudar",
+       "meia": true
+      },
+      {
+       "rotulo": "Outros itens que quero acrescentar",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plano-recaida-ba",
+   "titulo": "Meu plano para manter a melhora",
+   "subtitulo": "O que fazer ao primeiro sinal de que o humor pode piorar",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas duas ou três últimas sessões. Guardar em local visível e revisar uma vez por mês.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o seu terapeuta, com as suas próprias palavras.",
+    "Releia uma vez por mês e sempre que passar por um período difícil.",
+    "Mostre a uma pessoa de confiança, para que ela possa ajudar."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Piorar um pouco não é fracassar",
+     "texto": "Depois de uma melhora, é comum ter dias ruins ou até uma volta dos sintomas. Isso não quer dizer que o tratamento falhou. Quanto **mais cedo** você perceber os primeiros sinais e retomar os passos pequenos, mais fácil é voltar ao caminho."
+    },
+    {
+     "tipo": "colunas",
+     "titulo": "Sinais e o que me ajuda",
+     "colunas": [
+      {
+       "titulo": "Meus primeiros sinais de que o humor está piorando",
+       "dica": "Ex.: dormir mais ou menos, faltar às caminhadas, deixar de responder mensagens, remoer"
+      },
+      {
+       "titulo": "As atividades que mais me ajudam",
+       "dica": "Ex.: caminhar, ver minhas amigas, cozinhar, ir à igreja, cuidar das plantas"
+      }
+     ],
+     "linhas_vazias": 6
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Ao primeiro sinal, eu faço (marque)",
+     "estilo": "caixa",
+     "itens": [
+      "Volto a anotar as atividades e o humor.",
+      "Volto à minha rotina de base.",
+      "Marco 3 atividades da minha escada para a semana.",
+      "Falo com a minha pessoa de confiança.",
+      "Marco uma consulta com a minha equipe de saúde."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Meus contatos",
+     "itens": [
+      {
+       "rotulo": "Pessoa de confiança",
+       "meia": true
+      },
+      {
+       "rotulo": "Telefone",
+       "meia": true
+      },
+      {
+       "rotulo": "Serviço de saúde que me acompanha",
+       "meia": true
+      },
+      {
+       "rotulo": "Telefone",
+       "meia": true
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Se você pensar em se machucar",
+     "texto": "Procure ajuda imediatamente: fale com uma pessoa de confiança, vá a um pronto atendimento ou ligue para o **CVV (188)**, 24 horas por dia, gratuito. Em emergência, ligue para o **SAMU (192)**.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "phq9-indicacao",
+   "titulo": "PHQ-9",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Patient Health Questionnaire-9 (PHQ-9)",
+   "referencia": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med 2001;16(9):606-613.",
+   "onde_obter": "Instrumento de uso livre. Disponível com aplicação e cálculo de escore na aba Escalas deste guia (Psicometria Clínica).",
+   "motivo": "Ferramenta já disponível no guia, usada para acompanhar a gravidade da depressão ao longo do tratamento.",
+   "escala_id": "phq9"
+  },
+  {
+   "id": "bads-indicacao",
+   "titulo": "Behavioral Activation for Depression Scale (BADS)",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Behavioral Activation for Depression Scale (BADS)",
+   "referencia": "Kanter JW, Mulick PS, Busch AM, Berlin KS, Martell CR. The Behavioral Activation for Depression Scale (BADS): psychometric properties and factor structure. J Psychopathol Behav Assess 2007;29(3):191-202.",
+   "onde_obter": "Disponível na literatura científica; confirme a versão em português e os termos de uso antes de aplicar.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Mede ativação, esquiva e ruminação, prejuízo no trabalho ou na escola e prejuízo social, e acompanha a mudança de comportamento que é o alvo do tratamento."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "nice2022",
+   "ref": "National Institute for Health and Care Excellence. Depression in adults: treatment and management (NICE guideline NG222). London: NICE; 2022.",
+   "tipo": "diretriz",
+   "ano": 2022
+  },
+  {
+   "id": "parikh2016",
+   "ref": "Parikh SV, Quilty LC, Ravitz P, et al. Canadian Network for Mood and Anxiety Treatments (CANMAT) 2016 clinical guidelines for the management of adults with major depressive disorder: section 2. Psychological treatments. Can J Psychiatry 2016;61(9):524-539.",
+   "tipo": "diretriz",
+   "ano": 2016
+  },
+  {
+   "id": "cuijpers2007",
+   "ref": "Cuijpers P, van Straten A, Warmerdam L. Behavioral activation treatments of depression: a meta-analysis. Clin Psychol Rev 2007;27(3):318-326.",
+   "tipo": "metanalise",
+   "ano": 2007
+  },
+  {
+   "id": "ekers2014",
+   "ref": "Ekers D, Webster L, Van Straten A, Cuijpers P, Richards D, Gilbody S. Behavioural activation for depression; an update of meta-analysis of effectiveness and sub group analysis. PLoS One 2014;9(6):e100100.",
+   "tipo": "metanalise",
+   "ano": 2014
+  },
+  {
+   "id": "dimidjian2006",
+   "ref": "Dimidjian S, Hollon SD, Dobson KS, et al. Randomized trial of behavioral activation, cognitive therapy, and antidepressant medication in the acute treatment of adults with major depression. J Consult Clin Psychol 2006;74(4):658-670.",
+   "tipo": "ensaio",
+   "ano": 2006
+  },
+  {
+   "id": "dobson2008",
+   "ref": "Dobson KS, Hollon SD, Dimidjian S, et al. Randomized trial of behavioral activation, cognitive therapy, and antidepressant medication in the prevention of relapse and recurrence in major depression. J Consult Clin Psychol 2008;76(3):468-477.",
+   "tipo": "ensaio",
+   "ano": 2008
+  },
+  {
+   "id": "richards2016",
+   "ref": "Richards DA, Ekers D, McMillan D, et al. Cost and outcome of behavioural activation versus cognitive behaviour therapy for depression (COBRA): a randomised, controlled, non-inferiority trial. Lancet 2016;388(10047):871-880.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "patel2017",
+   "ref": "Patel V, Weobong B, Weiss HA, et al. The Healthy Activity Program (HAP), a lay counsellor-delivered brief psychological treatment for severe depression, in primary care in India: a randomised controlled trial. Lancet 2017;389(10065):176-185.",
+   "tipo": "ensaio",
+   "ano": 2017
+  },
+  {
+   "id": "cuijpers2014",
+   "ref": "Cuijpers P, Karyotaki E, Pot AM, Park M, Reynolds CF 3rd. Managing depression in older age: psychological interventions. Maturitas 2014;79(2):160-169.",
+   "tipo": "revisao",
+   "ano": 2014
+  },
+  {
+   "id": "tindall2017",
+   "ref": "Tindall L, Mikocka-Walus A, McMillan D, Wright B, Hewitt C, Gascoyne S. Is behavioural activation effective in the treatment of depression in young people? A systematic review and meta-analysis. Psychol Psychother 2017;90(4):770-796.",
+   "tipo": "metanalise",
+   "ano": 2017
+  },
+  {
+   "id": "martell2010",
+   "ref": "Martell CR, Dimidjian S, Herman-Dunn R. Behavioral activation for depression: a clinician's guide. New York: Guilford Press; 2010.",
+   "tipo": "manual",
+   "ano": 2010
+  },
+  {
+   "id": "lejuez2011",
+   "ref": "Lejuez CW, Hopko DR, Acierno R, Daughters SB, Pagoto SL. Ten year revision of the brief behavioral activation treatment for depression: revised treatment manual. Behav Modif 2011;35(2):111-161.",
+   "tipo": "manual",
+   "ano": 2011
+  },
+  {
+   "id": "lejuez2001",
+   "ref": "Lejuez CW, Hopko DR, Hopko SD. A brief behavioral activation treatment for depression: treatment manual. Behav Modif 2001;25(2):255-286.",
+   "tipo": "manual",
+   "ano": 2001
+  },
+  {
+   "id": "jacobson1996",
+   "ref": "Jacobson NS, Dobson KS, Truax PA, et al. A component analysis of cognitive-behavioral treatment for depression. J Consult Clin Psychol 1996;64(2):295-304.",
+   "tipo": "ensaio",
+   "ano": 1996
+  },
+  {
+   "id": "jacobson2001",
+   "ref": "Jacobson NS, Martell CR, Dimidjian S. Behavioral activation treatment for depression: returning to contextual roots. Clin Psychol Sci Pract 2001;8(3):255-270.",
+   "tipo": "artigo",
+   "ano": 2001
+  },
+  {
+   "id": "ferster1973",
+   "ref": "Ferster CB. A functional analysis of depression. Am Psychol 1973;28(10):857-870.",
+   "tipo": "artigo",
+   "ano": 1973
+  },
+  {
+   "id": "lewinsohn1974",
+   "ref": "Lewinsohn PM. A behavioral approach to depression. In: Friedman RJ, Katz MM, editors. The psychology of depression: contemporary theory and research. Washington, DC: Winston-Wiley; 1974. p. 157-178.",
+   "tipo": "livro",
+   "ano": 1974
+  },
+  {
+   "id": "watkins2011",
+   "ref": "Watkins ER, Mullan E, Wingrove J, et al. Rumination-focused cognitive-behavioural therapy for residual depression: phase II randomised controlled trial. Br J Psychiatry 2011;199(4):317-322.",
+   "tipo": "ensaio",
+   "ano": 2011
+  },
+  {
+   "id": "kanter2007",
+   "ref": "Kanter JW, Mulick PS, Busch AM, Berlin KS, Martell CR. The Behavioral Activation for Depression Scale (BADS): psychometric properties and factor structure. J Psychopathol Behav Assess 2007;29(3):191-202.",
+   "tipo": "artigo",
+   "ano": 2007
+  },
+  {
+   "id": "stanley2012",
+   "ref": "Stanley B, Brown GK. Safety planning intervention: a brief intervention to mitigate suicide risk. Cogn Behav Pract 2012;19(2):256-264.",
+   "tipo": "artigo",
+   "ano": 2012
+  }
+ ]
+}

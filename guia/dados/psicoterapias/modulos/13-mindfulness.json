@@ -1,0 +1,2659 @@
+{
+ "id": "mindfulness",
+ "nome": "Terapias baseadas em atenção plena (MBCT e MBSR)",
+ "siglas": [
+  "MBCT",
+  "MBSR",
+  "MBRP",
+  "MBI"
+ ],
+ "sinonimos": [
+  "Terapia cognitiva baseada em mindfulness",
+  "Redução de estresse baseada em mindfulness",
+  "Mindfulness",
+  "Atenção plena",
+  "Meditação mindfulness",
+  "Programa de oito semanas",
+  "Mindfulness para prevenção de recaída"
+ ],
+ "familia": "terceira-onda",
+ "resumo": {
+  "o_que_e": "Programas estruturados, em geral de oito semanas e em grupo, que ensinam a atenção plena (mindfulness): prestar atenção, de propósito, ao momento presente, sem julgar. Os dois modelos principais são a redução de estresse baseada em mindfulness (MBSR), criada por Jon Kabat-Zinn para pessoas com dor, doenças crônicas e estresse, e a terapia cognitiva baseada em mindfulness (MBCT), criada por Segal, Williams e Teasdale para prevenir a recaída na depressão recorrente. Combinam práticas formais de meditação (varredura corporal, meditação sentada, movimento consciente, espaço de respiração de 3 minutos), práticas informais do cotidiano, indagação em grupo e, na MBCT, exercícios da terapia cognitiva sobre pensamentos, humor e recaída. Não é relaxamento: o objetivo é mudar a relação com pensamentos, emoções e sensações, observando-os com curiosidade e gentileza em vez de reagir de modo automático.",
+  "para_quem": "Adultos com depressão recorrente em remissão (MBCT), transtornos de ansiedade, estresse crônico e esgotamento, insônia, dor crônica, uso de substâncias (MBRP) e outras condições com ruminação, preocupação e reatividade. Exige capacidade de frequentar o grupo, praticar em casa por 30 a 45 minutos por dia durante oito semanas e tolerar o contato com sensações e pensamentos. Exige cuidado em psicose, mania, trauma grave, dissociação e ideação suicida ativa, em que o programa precisa de adaptações ou deve ser adiado.",
+  "como_se_aplica": "Em grupos de 8 a 15 pessoas, com 8 sessões semanais de 2 a 2,5 horas, um dia de prática mais longo na MBSR (entre as semanas 6 e 7), tarefas diárias de 30 a 45 minutos com áudios guiados e uma entrevista individual antes do curso para avaliar a adequação e explicar o compromisso. Cada sessão tem práticas, indagação (a conversa guiada sobre o que o participante notou) e tarefa de casa. As quatro práticas formais são a varredura corporal, a meditação sentada, o movimento consciente e o espaço de respiração de 3 minutos. O instrutor deve ter prática pessoal e treino específico. Também há versões breves, apoio à retirada de antidepressivos (MBCT-TS) e adaptações para psicose, trauma e uso de substâncias.",
+  "o_que_entregar": "Folhas para imprimir: Entendendo o mindfulness, Minha prática da semana, Exercício da uva-passa, Varredura corporal, Meditação sentada, Espaço de respiração de 3 minutos, Eventos agradáveis, Eventos desagradáveis, Pensamentos não são fatos, Meus sinais de recaída, O que me nutre e o que me esgota e Práticas informais no dia a dia."
+ },
+ "comparador": {
+  "foco": "Mudar a relação com pensamentos, emoções e sensações pela atenção ao presente, sem julgar",
+  "n_sessoes": "8 sessões semanais de grupo, mais prática diária; um dia de retiro na MBSR",
+  "duracao_sessao": "2 a 2,5 horas em grupo; entrevista individual prévia de 30 a 60 minutos",
+  "frequencia": "Semanal por 8 semanas, com prática diária de 30 a 45 minutos",
+  "formatos": [
+   "grupo",
+   "individual",
+   "digital"
+  ],
+  "tarefa_de_casa": true,
+  "treino_exigido": "Alto para ensinar um programa completo: prática pessoal de meditação por tempo prolongado, curso de formação de instrutores e supervisão. Práticas breves na consulta exigem treino curto",
+  "sus": "parcial",
+  "melhor_para": [
+   "Prevenção de recaída na depressão recorrente em remissão (MBCT)",
+   "Ansiedade, estresse crônico e esgotamento",
+   "Dor crônica e doenças crônicas com sofrimento psicológico",
+   "Insônia, como alternativa ou complemento à TCC-I",
+   "Pessoas que já usaram antidepressivo por muito tempo e querem apoio para a retirada"
+  ],
+  "limites": [
+   "Exige prática diária por oito semanas e adesão ao grupo",
+   "Efeitos adversos existem (ansiedade, dissociação, reexperiência de trauma, sintomas psicóticos ou maníacos em casos raros) e exigem triagem e instrutor treinado",
+   "A evidência em depressão aguda e em transtornos de ansiedade é de qualidade moderada, com muitos estudos pequenos e controles inativos",
+   "Em depressão aguda grave, psicose, mania e risco de suicídio, não é a primeira escolha",
+   "A qualidade do instrutor e a fidelidade ao programa variam muito e interferem no resultado"
+  ]
+ },
+ "visao_geral": {
+  "origem": "Jon Kabat-Zinn criou a MBSR no fim dos anos 1970, na Universidade de Massachusetts, a partir de práticas de meditação budista adaptadas a um contexto clínico e secular, para pacientes com dor crônica e doenças que não melhoravam com o tratamento habitual. John Teasdale, Mark Williams e Zindel Segal combinaram a MBSR com a terapia cognitiva de Beck para criar a MBCT, voltada à prevenção da recaída na depressão recorrente, e publicaram o manual em 2002 (segunda edição em 2013). O modelo se apoia na observação de que pessoas que já tiveram depressão têm, mesmo em remissão, padrões de pensamento ruminativo reativados por pequenas quedas do humor, que levam à recaída. A atenção plena treina a pessoa a notar esses padrões cedo e a responder de outro modo (Segal 2013; Teasdale 2000). Hoje há versões para ansiedade, uso de substâncias (MBRP), psicose, bipolar e outras populações, e programas adaptados à atenção primária no Brasil.",
+  "modelo": "A atenção plena ensina a perceber, com intenção e sem julgar, o que acontece agora, por dentro e por fora. Em vez de ficar no modo de fazer (analisar, resolver, ruminar, tentar mudar o que sente), a pessoa aprende a alternar para o modo de ser, em que pensamentos e emoções são acontecimentos que vêm e vão, sem precisar de ação imediata. Dois mecanismos são centrais: a descentração (ver pensamentos como eventos mentais e não como fatos) e a redução da reatividade a sensações, pensamentos e emoções desagradáveis, que passam a ser recebidos com curiosidade e permissão, e não com luta ou fuga. Em depressão, isso interrompe a ruminação e a espiral de humor baixo que leva à recaída. O programa ensina atenção ao corpo, à respiração, ao movimento e aos pensamentos, mostra a diferença entre dor primária e sofrimento secundário, ensina a responder, e não reagir, aos sinais precoces de recaída e culmina em um plano de ação. A atitude do instrutor (curiosidade, gentileza, paciência, não esforço) é parte do método.",
+  "conceitos": [
+   {
+    "termo": "Atenção plena (mindfulness)",
+    "texto": "Atenção intencional ao momento presente, sem julgamento, com curiosidade e aceitação do que está presente. Pode ser treinada em práticas formais (meditação) e informais (atividades do cotidiano)."
+   },
+   {
+    "termo": "Piloto automático",
+    "texto": "Modo em que a pessoa age, pensa e reage sem perceber, guiada por hábitos e por reações antigas. É o contrário da atenção plena e a porta de entrada da ruminação e da recaída."
+   },
+   {
+    "termo": "Modo de fazer e modo de ser",
+    "texto": "O modo de fazer é orientado a metas, analisa e tenta reduzir a distância entre o que é e o que deveria ser. O modo de ser aceita o momento como ele é e observa. A prática ensina a alternar entre os dois com escolha."
+   },
+   {
+    "termo": "Descentração",
+    "texto": "Capacidade de ver pensamentos e emoções como eventos mentais passageiros, e não como fatos ou como a própria pessoa. É o principal mecanismo de mudança da MBCT."
+   },
+   {
+    "termo": "Reatividade e resposta",
+    "texto": "Reagir é agir de modo automático diante de algo desagradável. Responder é perceber o que acontece e escolher o que fazer. A atenção plena abre um intervalo entre o estímulo e a ação."
+   },
+   {
+    "termo": "Aversão e apego",
+    "texto": "Tendências de empurrar para longe o que é desagradável e de agarrar-se ao que é agradável. O treino convida a notar essas tendências e a permitir a experiência."
+   },
+   {
+    "termo": "Espaço de respiração de 3 minutos",
+    "texto": "Prática breve, em três passos (perceber o que está presente, reunir a atenção na respiração e expandi-la ao corpo todo), usada em momentos difíceis para sair do piloto automático. Pode ser praticada em qualquer lugar."
+   },
+   {
+    "termo": "Varredura corporal",
+    "texto": "Prática guiada, deitada, em que a atenção percorre o corpo, parte por parte, notando as sensações sem tentar mudá-las. Treina a atenção e a relação com o desconforto."
+   },
+   {
+    "termo": "Indagação",
+    "texto": "Conversa estruturada após cada prática, em que o instrutor pergunta o que o participante notou (sensações, pensamentos, emoções) e ajuda a ligar a experiência direta aos conceitos do programa."
+   },
+   {
+    "termo": "Assinatura de recaída",
+    "texto": "Conjunto individual de sinais precoces (pensamentos, emoções, sensações, comportamentos) que costumam preceder a recaída. O plano de ação define o que fazer quando eles aparecem."
+   },
+   {
+    "termo": "Práticas informais",
+    "texto": "Atividades do cotidiano feitas com atenção plena (comer, lavar a louça, caminhar, escovar os dentes), que levam a prática para a vida e treinam sair do piloto automático."
+   }
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão",
+   "populacao": "Adultos com depressão recorrente (três ou mais episódios) em remissão, para prevenção de recaída (MBCT)",
+   "formatos": [
+    "grupo"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "A MBCT reduz o risco de recaída em pessoas com três ou mais episódios depressivos prévios. Uma meta-análise de dados individuais de nove ensaios mostrou redução de cerca de um terço no risco de recaída em 60 semanas em comparação com o tratamento habitual ou com controles ativos, com efeito mais claro em quem tinha sintomas residuais (Kuyken 2016; Teasdale 2000). Em um grande ensaio, a MBCT com apoio à retirada do antidepressivo foi semelhante à manutenção do antidepressivo na prevenção de recaída (Kuyken 2015). A diretriz do NICE recomenda a MBCT em grupo para a prevenção de recaída em quem já teve episódios recorrentes e está em remissão (NICE 2022).",
+   "fontes": [
+    "teasdale2000",
+    "kuyken2016",
+    "kuyken2015",
+    "nice2022"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Adultos com episódio depressivo atual leve a moderado, em grupo ou digital",
+   "formatos": [
+    "grupo",
+    "digital"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "Em um episódio atual de depressão, uma meta-análise de ensaios mostrou que as intervenções baseadas em mindfulness reduziram os sintomas em comparação com controles não ativos sem diferença clara em relação a outros tratamentos ativos (Strauss 2014). Uma meta-análise geral encontrou efeito moderado sobre ansiedade e depressão (Hofmann 2010). A qualidade dos estudos é moderada, com amostras pequenas e controles inativos, e as diretrizes priorizam TCC, ativação comportamental e terapia interpessoal na fase aguda, e o mindfulness entra como alternativa.",
+   "fontes": [
+    "strauss2014",
+    "hofmann2010",
+    "goyal2014"
+   ]
+  },
+  {
+   "condicao": "Transtornos de ansiedade",
+   "populacao": "Adultos com transtornos de ansiedade, incluindo TAG, fobia social e pânico",
+   "formatos": [
+    "grupo",
+    "digital"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "Uma meta-análise mostrou efeito moderado do mindfulness sobre a ansiedade (Hofmann 2010), e uma revisão de programas de meditação encontrou evidência moderada de melhora da ansiedade (Goyal 2014). Em um ensaio com TAG, a MBSR reduziu a ansiedade em relação a um controle ativo (Hoge 2013). Em um ensaio com 276 adultos com transtornos de ansiedade, a MBSR não foi inferior ao escitalopram, e os participantes da MBSR tiveram menos efeitos adversos (Hoge 2023). A TCC continua sendo a psicoterapia de primeira linha, e o mindfulness é uma alternativa bem sustentada.",
+   "fontes": [
+    "hofmann2010",
+    "goyal2014",
+    "hoge2013",
+    "hoge2023"
+   ]
+  },
+  {
+   "condicao": "Insônia",
+   "populacao": "Adultos com insônia crônica ou distúrbios do sono",
+   "formatos": [
+    "grupo",
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "Em adultos mais velhos com distúrbios do sono, um programa de mindfulness melhorou a qualidade do sono e reduziu os prejuízos diurnos em comparação com educação em higiene do sono (Black 2015). Em um ensaio com insônia crônica, programas de meditação mindfulness (MBSR e uma versão adaptada à insônia) melhoraram a gravidade da insônia em comparação com o automonitoramento (Ong 2014). A TCC-I permanece o tratamento de primeira linha, e o mindfulness é opção alternativa ou complementar.",
+   "fontes": [
+    "black2015",
+    "ong2014"
+   ]
+  },
+  {
+   "condicao": "Dor crônica",
+   "populacao": "Adultos com dor crônica, como lombalgia, fibromialgia e dor de origem mista",
+   "formatos": [
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "Em lombalgia crônica, a MBSR e a TCC melhoraram a dor e a função mais que o cuidado habitual, com resultados semelhantes entre si (Cherkin 2016). Uma meta-análise de intervenções baseadas em aceitação e mindfulness para dor crônica mostrou melhora de dor, depressão, ansiedade e qualidade de vida, com efeitos pequenos e certeza da evidência moderada a baixa (Veehof 2016). A revisão geral de programas de meditação encontrou evidência moderada de redução da dor (Goyal 2014).",
+   "fontes": [
+    "cherkin2016",
+    "veehof2016",
+    "goyal2014"
+   ]
+  },
+  {
+   "condicao": "Estresse crônico e esgotamento",
+   "populacao": "Adultos com estresse crônico, esgotamento ocupacional e sofrimento psicológico",
+   "formatos": [
+    "grupo",
+    "digital"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "Meta-análises de MBSR em pessoas saudáveis e em profissionais mostram redução do estresse, da ansiedade e do sofrimento psicológico (Khoury 2015; Goyal 2014). Os efeitos são moderados, e os resultados dependem da qualidade do programa e do instrutor. Medidas organizacionais são parte da prevenção do esgotamento, e o programa individual não as substitui.",
+   "fontes": [
+    "khoury2015",
+    "goyal2014"
+   ]
+  },
+  {
+   "condicao": "Alcoolismo",
+   "populacao": "Adultos com transtornos por uso de álcool e outras substâncias, em prevenção de recaída (MBRP)",
+   "formatos": [
+    "grupo"
+   ],
+   "evidencia": "C",
+   "papel": "A",
+   "evidencia_texto": "Em um ensaio com 286 adultos que concluíram tratamento por uso de substâncias, a prevenção de recaída baseada em mindfulness (MBRP) reduziu o risco de recaída e os dias de uso em relação ao tratamento habitual, com vantagem em alguns desfechos no acompanhamento de um ano em relação à prevenção de recaída padrão (Bowen 2014). Revisões encontram efeitos favoráveis, com qualidade variável (Li 2017). A entrevista motivacional, a TCC e a prevenção de recaída padrão têm base mais sólida, e a MBRP é opção complementar.",
+   "fontes": [
+    "bowen2014",
+    "li2017"
+   ]
+  },
+  {
+   "condicao": "Manutenção bipolar",
+   "populacao": "Adultos com transtorno bipolar em remissão ou com sintomas residuais, com adaptações",
+   "formatos": [
+    "grupo"
+   ],
+   "evidencia": "C",
+   "papel": "S",
+   "evidencia_texto": "Em um ensaio com bipolar em remissão, a MBCT somada ao tratamento habitual não reduziu a recaída de episódios de humor em comparação com o tratamento habitual (Perich 2013). Um estudo preliminar sugeriu melhora de sintomas residuais de ansiedade e depressão entre os episódios (Williams 2008). A MBCT é adjuvante, e não substitui o estabilizador de humor e a psicoeducação. É preciso vigilância para sintomas maníacos e mistos.",
+   "fontes": [
+    "perich2013",
+    "williams2008"
+   ]
+  },
+  {
+   "condicao": "Esquizofrenia",
+   "populacao": "Adultos com psicose estável, em grupos adaptados",
+   "formatos": [
+    "grupo"
+   ],
+   "evidencia": "C",
+   "papel": "S",
+   "evidencia_texto": "Em um ensaio pragmático, um grupo de mindfulness adaptado para vozes angustiantes mostrou-se viável e seguro, sem piora dos sintomas (Chadwick 2016). Uma meta-análise de intervenções baseadas em mindfulness e aceitação na psicose encontrou benefícios pequenos a moderados, com estudos pequenos (Louise 2018). A literatura é pequena, e as práticas precisam ser curtas, com olhos abertos e foco no corpo e na respiração. Os grupos devem ser conduzidos por instrutores com experiência clínica em psicose. A TCC para psicose tem evidência mais sólida.",
+   "fontes": [
+    "chadwick2016",
+    "louise2018"
+   ]
+  }
+ ],
+ "contraindicacoes": [
+  "Ideação suicida ativa com plano ou intenção, ou tentativa recente: priorize a segurança e o tratamento específico. O mindfulness pode ser incluído quando houver estabilidade.",
+  "Psicose ativa e mania: adie o programa padrão ou use uma versão adaptada, com práticas curtas, olhos abertos, foco no corpo e na respiração e instrutor com experiência clínica.",
+  "Trauma grave, TEPT com reexperiência importante e dissociação: use práticas sensíveis ao trauma (olhos abertos, escolha, âncoras externas, pausas), ou trate o trauma antes. Práticas longas de olhos fechados e foco interno podem piorar sintomas.",
+  "Depressão aguda grave, estupor ou incapacidade de concentração: o programa padrão exige energia e atenção. Trate primeiro com psicoterapia ativa, fármacos ou outras intervenções.",
+  "Intoxicação ou abstinência grave, delirium e déficit cognitivo moderado a grave, e incapacidade de frequentar o grupo ou de praticar em casa."
+ ],
+ "encaminhar": [
+  "Ideação suicida com plano ou intenção, tentativa recente ou comportamento de risco: avaliação psiquiátrica imediata e plano de segurança.",
+  "Sintomas psicóticos ou maníacos ativos: manejo psiquiátrico primeiro, com mindfulness adaptado depois, se indicado.",
+  "TEPT e trauma com sintomas intensos: terapias focadas no trauma (exposição prolongada, CPT, EMDR) e, se necessário, programa sensível ao trauma.",
+  "Depressão aguda moderada a grave: tratamento ativo (TCC, ativação comportamental, terapia interpessoal, antidepressivo) antes do mindfulness.",
+  "Dependência de álcool e outras substâncias: tratamento de dependência integrado (CAPS AD, entrevista motivacional, prevenção de recaída).",
+  "Efeitos adversos importantes durante o programa (ansiedade, dissociação, reexperiência): interrompa as práticas de risco, converse com o instrutor e encaminhe para avaliação."
+ ],
+ "formato": {
+  "sessoes": "Oito sessões semanais em grupo, de 2 a 2,5 horas, mais um dia de prática silenciosa de cerca de 7 horas na MBSR (entre as semanas 6 e 7) e uma entrevista individual antes do curso. A prática diária em casa dura 30 a 45 minutos, com áudios guiados.",
+  "duracao": "2 a 2,5 horas por sessão em grupo; 30 a 60 minutos na entrevista individual.",
+  "frequencia": "Semanal por 8 semanas, com prática diária e sessões de reforço opcionais, mensais ou trimestrais, depois do programa.",
+  "modalidades": [
+   "MBCT: 8 sessões para prevenção de recaída na depressão recorrente",
+   "MBSR: 8 semanas mais um dia de retiro, para estresse, dor e doenças crônicas",
+   "MBRP: 8 sessões para prevenção de recaída em uso de substâncias",
+   "MBCT-TS: MBCT com apoio à retirada gradual de antidepressivo",
+   "Versões adaptadas para psicose, bipolar, trauma e atenção primária (programas de promoção da saúde baseados em mindfulness)",
+   "Programas digitais e aplicativos, com ou sem apoio de instrutor",
+   "Práticas breves de 3 a 5 minutos incorporadas à consulta"
+  ],
+  "fases": [
+   {
+    "nome": "Orientação e triagem",
+    "sessoes": "1 entrevista antes do curso",
+    "objetivo": "Avaliar adequação e riscos, explicar o programa e o compromisso e responder dúvidas."
+   },
+   {
+    "nome": "Sessões 1 a 4: atenção ao corpo e à respiração",
+    "sessoes": "4 sessões",
+    "objetivo": "Sair do piloto automático, treinar a atenção ao corpo, à respiração e ao movimento e reconhecer a aversão."
+   },
+   {
+    "nome": "Sessões 5 a 8: pensamentos, dificuldade e plano",
+    "sessoes": "4 sessões",
+    "objetivo": "Permitir o que é difícil, ver pensamentos como eventos mentais, reconhecer sinais de recaída e fazer um plano de ação."
+   },
+   {
+    "nome": "Continuidade",
+    "sessoes": "Depois do programa",
+    "objetivo": "Manter a prática com reforços e grupos de apoio, e atualizar o plano de ação."
+   }
+  ]
+ },
+ "roteiro": [
+  {
+   "etapa": "Orientação e triagem (antes da sessão 1)",
+   "objetivo": "Avaliar adequação, riscos e motivação e preparar o participante.",
+   "conteudo": [
+    "Entrevista individual para avaliar o diagnóstico, o histórico de depressão, trauma, psicose, mania, risco de suicídio e uso de substâncias",
+    "Explicar o programa, as práticas, o tempo exigido e o compromisso com a prática diária",
+    "Conversar sobre expectativas e sobre o possível desconforto das práticas, e combinar o que fazer se ele aparecer",
+    "Aplicar medidas de linha de base (PHQ-9, GAD-7, FFMQ) e combinar a logística do grupo"
+   ],
+   "tarefa": "Ler Entendendo o mindfulness e decidir com calma se quer participar.",
+   "materiais": [
+    "entendendo-mindfulness"
+   ],
+   "tecnicas": [
+    "triagem-mindfulness"
+   ]
+  },
+  {
+   "etapa": "Sessão 1: piloto automático",
+   "objetivo": "Perceber o modo automático e treinar a atenção ao corpo.",
+   "conteudo": [
+    "Exercício da uva-passa (comer com atenção plena)",
+    "Varredura corporal guiada de 20 a 40 minutos",
+    "Indagação sobre o que cada participante notou",
+    "Introduzir a prática diária: varredura corporal e uma atividade do cotidiano com atenção plena"
+   ],
+   "tarefa": "Fazer a varredura corporal seis dias por semana e uma atividade rotineira com atenção plena.",
+   "materiais": [
+    "uva-passa",
+    "varredura-corporal",
+    "pratica-semanal"
+   ],
+   "tecnicas": [
+    "uva-passa",
+    "varredura-corporal",
+    "indagacao"
+   ]
+  },
+  {
+   "etapa": "Sessões 2 e 3: vivendo na cabeça e reunindo a mente dispersa",
+   "objetivo": "Perceber pensamentos e emoções como eventos, e ancorar a atenção na respiração e no movimento.",
+   "conteudo": [
+    "Revisar a varredura corporal e as dificuldades da prática (sono, inquietação, julgamento)",
+    "Explorar a diferença entre pensamentos, emoções e sensações com o calendário de eventos agradáveis",
+    "Introduzir a meditação sentada com a respiração",
+    "Praticar o movimento consciente e o espaço de respiração de 3 minutos"
+   ],
+   "tarefa": "Praticar a meditação sentada e o espaço de respiração três vezes ao dia, e preencher o calendário de eventos agradáveis.",
+   "materiais": [
+    "meditacao-sentada",
+    "espaco-respiracao",
+    "eventos-agradaveis",
+    "pratica-semanal"
+   ],
+   "tecnicas": [
+    "meditacao-sentada",
+    "movimento-consciente",
+    "espaco-respiracao",
+    "calendario-eventos"
+   ]
+  },
+  {
+   "etapa": "Sessões 4 e 5: reconhecendo a aversão e permitindo o que é difícil",
+   "objetivo": "Notar a aversão e o apego e treinar a permissão para o que é desagradável.",
+   "conteudo": [
+    "Meditação sentada ampliada: sons, pensamentos e emoções",
+    "Calendário de eventos desagradáveis e identificação da reatividade",
+    "Prática de trazer uma dificuldade para a meditação e permitir que ela esteja presente",
+    "Usar o espaço de respiração como resposta à dificuldade"
+   ],
+   "tarefa": "Praticar o espaço de respiração diante de eventos desagradáveis e preencher o calendário correspondente.",
+   "materiais": [
+    "eventos-desagradaveis",
+    "espaco-respiracao"
+   ],
+   "tecnicas": [
+    "calendario-eventos",
+    "acolher-dificuldade"
+   ]
+  },
+  {
+   "etapa": "Sessão 6: pensamentos não são fatos",
+   "objetivo": "Descentração: ver os pensamentos como eventos mentais.",
+   "conteudo": [
+    "Meditação focada em pensamentos, como nuvens, folhas ou notícias",
+    "Exercícios de humor e pensamento (a mesma situação, interpretações diferentes)",
+    "Discussão sobre a ruminação e como o espaço de respiração a interrompe",
+    "Registro de pensamentos e emoções sem tentar mudá-los"
+   ],
+   "tarefa": "Preencher a folha Pensamentos não são fatos duas vezes e praticar a meditação de pensamentos.",
+   "materiais": [
+    "pensamentos-fatos"
+   ],
+   "tecnicas": [
+    "pensamentos-nao-fatos",
+    "indagacao"
+   ]
+  },
+  {
+   "etapa": "Sessão 7: como cuidar de mim",
+   "objetivo": "Reconhecer a assinatura de recaída e os hábitos que nutrem e que esgotam.",
+   "conteudo": [
+    "Revisar o que nutre e o que esgota na rotina e planejar mudanças pequenas",
+    "Identificar os sinais precoces de recaída (pensamentos, emoções, sensações e comportamentos)",
+    "Preparar o plano de ação com o espaço de respiração e atividades que ajudam"
+   ],
+   "tarefa": "Preencher Meus sinais de recaída e O que me nutre e o que me esgota.",
+   "materiais": [
+    "assinatura-recaida",
+    "nutre-esgota"
+   ],
+   "tecnicas": [
+    "assinatura-recaida-plano"
+   ]
+  },
+  {
+   "etapa": "Sessão 8 e continuidade",
+   "objetivo": "Consolidar o aprendizado e planejar a prática depois do programa.",
+   "conteudo": [
+    "Revisar a trajetória e o que cada participante levará",
+    "Decidir a prática diária de manutenção e as práticas informais",
+    "Atualizar o plano de ação e definir o apoio disponível (grupo, retiros, sessões de reforço)",
+    "Aplicar as medidas finais e fazer o encerramento"
+   ],
+   "tarefa": "Escolher uma prática diária de manutenção e manter o diário da prática.",
+   "materiais": [
+    "pratica-informal",
+    "pratica-semanal",
+    "assinatura-recaida"
+   ],
+   "tecnicas": [
+    "mindfulness-consulta",
+    "assinatura-recaida-plano"
+   ]
+  }
+ ],
+ "tecnicas": [
+  {
+   "id": "triagem-mindfulness",
+   "nome": "Entrevista de orientação e triagem",
+   "tambem_chamada": [
+    "Entrevista pré-curso",
+    "Avaliação de adequação",
+    "Orientação individual"
+   ],
+   "o_que_e": "Entrevista individual, antes do início do grupo, para avaliar se o programa é adequado e seguro para a pessoa, explicar o que será pedido (tempo, prática diária, contato com sensações e pensamentos desagradáveis) e combinar o que fazer se surgir desconforto. Reduz abandono, identifica riscos (suicídio, psicose, mania, trauma, dissociação) e alinha as expectativas: o programa não é relaxamento nem tratamento rápido, e exige prática diária por oito semanas.",
+   "quando_usar": "Antes do primeiro encontro do grupo, em uma conversa de 30 a 60 minutos, e de novo se o participante apresentar dificuldades importantes durante o programa.",
+   "passos": [
+    "Pergunte o que a pessoa já sabe sobre mindfulness e o que espera do programa. Corrija ideias como “é para relaxar”, “é esvaziar a mente” ou “é um tratamento rápido”. Diga que é um treino de atenção, que pode trazer desconforto e que exige prática diária.",
+    "Faça a avaliação clínica: diagnóstico principal, número de episódios depressivos, episódio atual (se há sintomas moderados a graves), uso de medicamentos, uso de álcool e outras substâncias, antecedentes de mania, psicose, trauma, dissociação, autolesão e tentativas de suicídio. Aplique PHQ-9, GAD-7 e, se possível, o C-SSRS.",
+    "Cheque a adequação: está em remissão (MBCT) ou com sintomas leves a moderados? Consegue sentar ou deitar por 20 a 40 minutos? Tem horário e espaço para praticar 30 a 45 minutos por dia? Consegue frequentar as oito sessões? Há risco imediato de suicídio, mania, psicose ativa ou intoxicação? Se houver, adie ou adapte.",
+    "Explique o programa em linguagem simples: oito encontros semanais em grupo, de 2 a 2,5 horas, práticas guiadas (varredura corporal, meditação sentada, movimento, espaço de respiração), tarefas diárias com áudio, conversas em grupo sobre o que cada um notou e, no fim, um plano para prevenir a recaída.",
+    "Fale com franqueza sobre o desconforto possível: ao voltar a atenção para o corpo e para os pensamentos, algumas pessoas sentem ansiedade, tristeza, sonolência, irritação, lembranças difíceis ou sensação de estranhamento. Diga que isso faz parte do aprendizado, que a pessoa pode abrir os olhos, mudar de posição, ancorar-se nos pés ou parar a prática, e que deve avisar o instrutor.",
+    "Pergunte o que pode atrapalhar a prática (trabalho, filhos, sono, humor) e ajude a planejar um horário fixo. Combine o compromisso com a presença nas sessões e com a prática diária, e avise que as primeiras semanas costumam ser difíceis.",
+    "Entregue a folha Entendendo o mindfulness, combine a data de início e o contato do instrutor e pergunte se a pessoa quer participar. Respeite a decisão. Se houver dúvida, ofereça tempo para pensar ou uma alternativa (TCC, ativação comportamental, terapia interpessoal).",
+    "Registre a linha de base (PHQ-9, GAD-7, medidas do plano de ação) e comunique ao psiquiatra ou ao médico assistente a participação no programa. Combine que medicamentos não serão alterados sem conversa prévia."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Antes de começar, quero saber o que você espera do programa. O que você ouviu falar de mindfulness?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Que serve para relaxar e acalmar a mente. Eu preciso disso porque fico muito agitada."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Esse treino não é para relaxar, embora às vezes a pessoa relaxe. É para aprender a notar o que acontece, inclusive o que incomoda, sem brigar. Pode ser desconfortável em alguns momentos. Você se sente à vontade para continuar mesmo assim?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Acho que sim. O que eu faço se ficar muito ruim?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Você pode abrir os olhos, mudar de posição, sentir os pés no chão ou parar a prática. Depois, avise o grupo ou a mim. Você tem controle sobre o que faz aqui."
+    }
+   ],
+   "cuidados": [
+    "Não inclua pessoa com ideação suicida com plano ou intenção, mania, psicose ativa ou intoxicação sem avaliação clínica e adaptação.",
+    "Na depressão atual moderada a grave, priorize tratamento ativo antes do programa.",
+    "Pessoas com trauma grave podem precisar de versão sensível ao trauma e instrutor com experiência.",
+    "A triagem não é uma prova: o objetivo é decidir juntos, com franqueza sobre exigências e riscos.",
+    "Registre quem foi orientado para outro tratamento e o motivo."
+   ],
+   "versao_curta": "Em 3 minutos: “O mindfulness é um treino de atenção, não de relaxamento. Pede 30 a 45 minutos de prática por dia durante oito semanas e pode trazer desconforto. Você tem horário para isso? Teve pensamentos de se machucar, mania, psicose ou trauma importante?”.",
+   "materiais": [
+    "entendendo-mindfulness"
+   ]
+  },
+  {
+   "id": "uva-passa",
+   "nome": "Exercício da uva-passa (comer com atenção plena)",
+   "tambem_chamada": [
+    "Prática da passa",
+    "Comer com atenção",
+    "Primeira prática de mindfulness",
+    "Exercício de abertura"
+   ],
+   "o_que_e": "Prática curta, feita na primeira sessão, em que cada participante recebe uma uva-passa (ou outro alimento pequeno) e a explora com todos os sentidos, devagar, antes de comê-la. Mostra de modo concreto a diferença entre o piloto automático e a atenção plena, sem exigir meditação formal, e introduz a atitude de curiosidade, a atenção à experiência direta e a indagação.",
+   "quando_usar": "Na primeira sessão do programa (10 a 15 minutos), e depois como modelo de prática informal em outras refeições. Em pessoas com alergia ou restrição alimentar, use outro objeto.",
+   "passos": [
+    "Distribua uma ou duas passas por participante, sem dizer o que será feito. Combine que não devem comer antes da instrução. Pergunte, se houver alergia ou restrição, por outro alimento ou objeto pequeno (uma casca de laranja, um pedaço de maçã).",
+    "Convide a pessoa a imaginar que acabou de chegar de outro planeta e nunca viu esse objeto. Peça que o segure na palma da mão ou entre o polegar e o indicador, e olhe com atenção por um minuto: cores, brilho, sombras, dobras, formato.",
+    "Peça que sinta a textura com os dedos, que o vire, que sinta o peso e a consistência. Pergunte, em voz baixa, o que a pessoa nota. Deixe pausas.",
+    "Peça que aproxime a passa do nariz, sinta o cheiro e note se a boca reage (salivação, desejo de comer). Convide a notar pensamentos sobre a passa (“gosto/não gosto”) sem julgar.",
+    "Peça que leve a passa à boca devagar, sem mastigar, e note a sensação da língua, do paladar e da textura. Depois, que dê uma ou duas mordidas conscientes, notando o sabor e a textura.",
+    "Peça que mastigue devagar, sinta o sabor mudar, repare quando surge a vontade de engolir e engula com atenção, acompanhando a sensação até onde for possível. Convide a notar o que resta na boca.",
+    "Faça a indagação: “O que você percebeu? Como foi diferente de comer uma passa no dia a dia? Que pensamentos apareceram?”. Anote as respostas que mostram o piloto automático e o impacto da atenção.",
+    "Relacione com a vida: quantas refeições, caminhadas ou conversas acontecem no piloto automático? O que se perde? Proponha, como tarefa, uma atividade rotineira feita com atenção plena (escovar os dentes, tomar banho, beber um café)."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Imagine que você nunca viu isso antes. Olhe com atenção, como se fosse a primeira vez. Que cores, que formas você nota?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Tem muitas dobras. Parecem pequenos vales escuros. Nunca tinha percebido."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Agora, leve devagar à boca, sem mastigar. O que você percebe antes de morder?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "A boca encheu de saliva. Eu quase quis engolir logo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Você notou o desejo de engolir e ficou com ele. Isso é atenção plena: notar o que acontece, sem mudar nada."
+    }
+   ],
+   "cuidados": [
+    "Verifique alergias, diabetes, restrições alimentares e transtorno alimentar. Em anorexia ou bulimia, use objeto não alimentar ou omita a prática.",
+    "Não force o grupo a compartilhar. Valorize todos os relatos, inclusive “não senti nada” e “achei chato”.",
+    "Evite interpretar: o foco é a experiência direta, e não explicações psicológicas.",
+    "Se a pessoa reagir com ansiedade ou asco, valide e permita pular a etapa da mordida.",
+    "O objetivo não é comer devagar sempre, e sim notar a diferença entre a atenção e o automático."
+   ],
+   "versao_curta": "Em 3 minutos: pegue uma passa (ou uma bala ou fruta pequena) e peça ao paciente que olhe, cheire, sinta a textura e mastigue devagar, notando o sabor. Pergunte: “O que você percebeu que costuma passar despercebido?”.",
+   "materiais": [
+    "uva-passa"
+   ]
+  },
+  {
+   "id": "varredura-corporal",
+   "nome": "Varredura corporal (body scan)",
+   "tambem_chamada": [
+    "Body scan",
+    "Exploração do corpo",
+    "Prática guiada deitada"
+   ],
+   "o_que_e": "Prática guiada, geralmente deitada, de 20 a 40 minutos, em que a atenção percorre o corpo parte por parte, dos pés à cabeça, notando as sensações presentes (pressão, calor, formigamento, tensão, ausência de sensação) sem tentar mudá-las. Treina a sustentação e a mudança intencional da atenção, a curiosidade pelas sensações físicas e a relação com o desconforto. É a prática central das semanas 1 e 2.",
+   "quando_usar": "Na sessão 1 (20 a 40 minutos), como tarefa diária por duas semanas e, depois, em dias de maior tensão ou para dormir melhor. Adapte em dor intensa, trauma e sintomas dissociativos.",
+   "passos": [
+    "Prepare o local: sala silenciosa, tapete ou cama, cobertor, travesseiro sob a cabeça e os joelhos, se necessário. Convide a pessoa a deitar de costas, com os braços ao lado do corpo, e a fechar os olhos ou manter um olhar suave. Diga que pode mudar de posição quando quiser.",
+    "Comece pelo contato do corpo com a superfície: peso, pontos de apoio, respiração. Peça que perceba a respiração no abdômen, sem tentar mudá-la, por alguns minutos.",
+    "Dirija a atenção ao pé esquerdo, aos dedos, à planta, ao calcanhar, ao dorso, e depois à perna, joelho, coxa, e assim sucessivamente. Peça que note o que sente: calor, frio, pressão, formigamento, dor, nada. Diga que a ausência de sensação também é uma informação.",
+    "Repita pelo pé e pela perna direita, pela pelve, abdômen, tórax, costas, mãos e braços (da ponta dos dedos aos ombros), pescoço, face e cabeça. Em cada área, convide a respirar com a região e, quando a atenção se dispersar, a notar para onde foi e a trazê-la de volta com gentileza.",
+    "Diante de áreas de tensão ou dor, convide a explorar a sensação como curiosidade: “Onde começa e termina? Muda? Como seria respirar com ela?”. Não peça para relaxar ou eliminar a sensação.",
+    "Ao final, convide a perceber o corpo inteiro, a respiração e o contato com a superfície. Se houver sonolência, diga que é comum e que, nas próximas práticas, pode manter os olhos entreabertos ou praticar sentada.",
+    "Faça a indagação: “O que você notou no corpo? O que fez a mente? Como foi quando a atenção saiu do corpo? Havia desconforto, e como você respondeu?”. Valorize a descrição das sensações e ligue-as ao piloto automático.",
+    "Combine a tarefa: praticar a varredura com o áudio guiado seis dias por semana, em um horário fixo, e anotar em uma folha o que notou, sem esperar que seja relaxante."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Leve a atenção ao pé esquerdo. Note qualquer sensação, calor, formigamento, pressão, ou nada. Não é preciso mudar nada."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Dormi no meio da prática. Fiquei com vergonha."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É muito comum dormir. Você notou quando começou a ficar sonolenta? Na próxima vez, experimente manter os olhos entreabertos ou praticar sentada. Não é um erro."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Meu ombro doeu muito e eu fiquei com raiva."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Obrigado por contar. Você pode explorar a dor como curiosidade, notando onde ela é mais forte e se muda. Se ficar demais, pode mudar de posição."
+    }
+   ],
+   "cuidados": [
+    "Em dor crônica intensa, trauma, dissociação ou psicose, ofereça práticas curtas, de olhos abertos, com foco em regiões neutras (mãos, pés) e permissão para interromper.",
+    "Não diga que a prática deve relaxar. Relaxar pode ocorrer, mas é efeito colateral. Cobrar relaxamento gera frustração e julgamento.",
+    "Sonolência e dispersão são parte da prática. Evite corrigir, e valorize o ato de perceber e retomar.",
+    "Pessoas com insônia grave podem associar o ato de deitar com ansiedade. Combine praticar em outro horário ou sentada.",
+    "Se houver reexperiência de trauma, ofereça âncoras externas (olhar o ambiente, sentir os pés no chão, nomear objetos) e interrompa a prática."
+   ],
+   "versao_curta": "Em 3 minutos: peça que o paciente sinta os pés no chão, depois as pernas, o abdômen, as mãos e os ombros, notando cada região por 20 segundos, sem mudar nada.",
+   "materiais": [
+    "varredura-corporal",
+    "pratica-semanal"
+   ]
+  },
+  {
+   "id": "meditacao-sentada",
+   "nome": "Meditação sentada (respiração, corpo, sons e pensamentos)",
+   "tambem_chamada": [
+    "Meditação da respiração",
+    "Sentar com atenção plena",
+    "Prática formal sentada",
+    "Atenção aberta"
+   ],
+   "o_que_e": "Prática formal em que a pessoa senta com a coluna ereta e relaxada, os pés apoiados e os olhos fechados ou entreabertos, e treina a atenção em uma sequência: a respiração e o corpo, depois os sons, depois os pensamentos como eventos mentais e, por fim, uma atenção aberta a tudo o que surge. A tarefa não é esvaziar a mente, e sim notar quando ela se distrai, sem julgar, e retornar. Cada retorno é o exercício.",
+   "quando_usar": "A partir da sessão 2 ou 3, como prática diária de 10 a 40 minutos, aumentando aos poucos. Use versões curtas, de 5 a 10 minutos, em pessoas ansiosas ou com pouca experiência.",
+   "passos": [
+    "Oriente a postura: sentar em cadeira ou almofada, coluna ereta sem rigidez, pés apoiados, mãos nas coxas, ombros soltos e queixo ligeiramente recolhido. Diga que a postura serve à atenção, e que é possível ajustar quando incomodar.",
+    "Peça que note as sensações do corpo sentado (contato, peso, pontos de apoio) por um ou dois minutos, como ponto de partida.",
+    "Convide a direcionar a atenção à respiração no ponto em que ela é mais clara (nariz, tórax, abdômen) e a acompanhar cada inspiração e expiração, sem tentar mudá-la. Quando a mente se dispersar, peça que note para onde foi, reconheça com gentileza e traga a atenção de volta.",
+    "Depois de 5 a 10 minutos, convide a ampliar a atenção ao corpo inteiro sentado, notando a respiração como um movimento do corpo todo.",
+    "Introduza os sons: peça que, sem procurar nada, deixe os sons chegarem, notando altura, volume e duração, e perceba o impulso de nomear ou julgar (“é barulho irritante”). Convide a ouvi-los como sensações.",
+    "Introduza os pensamentos: convide a notar os pensamentos que surgem como eventos que vêm e vão (como nuvens, folhas em um rio ou notícias em uma tela), sem seguir a história e sem tentar eliminá-los. Se a pessoa se perder em um pensamento, peça que o rotule (“planejando”, “julgando”) e retorne à respiração.",
+    "Convide, nos últimos minutos, a uma atenção aberta: sem escolher um foco, perceber o que surge em primeiro plano (sensação, som, pensamento, emoção), permitindo que cada experiência venha e passe.",
+    "Faça a indagação: “O que você notou? O que fez a mente? Como foi voltar à respiração? Que atitude você teve com as distrações?”. Reforce que a distração é a regra, e que a prática é notar e retornar.",
+    "Combine a tarefa: praticar a meditação sentada em um horário fixo, no mínimo 10 minutos, alternando com a varredura corporal, e anotar dificuldades e descobertas."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quando você perceber que a mente foi embora, sem se criticar, note para onde ela foi e traga a atenção de volta para a respiração."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu não consigo. A minha mente não para um segundo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "A mente pensa, assim como o coração bate. A prática não é impedir os pensamentos, é notar que eles aparecem e voltar. Quantas vezes você voltou hoje?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Umas vinte vezes, acho."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Então foram vinte repetições do exercício. Cada retorno treina a atenção, como um movimento de academia."
+    }
+   ],
+   "cuidados": [
+    "Não prometa calma. A prática pode revelar inquietação, tristeza ou tédio, e o objetivo é permitir a experiência.",
+    "Evite a meta de “fazer certo”. A autocrítica durante a prática reforça a ruminação, e o instrutor deve mostrar a atitude de gentileza.",
+    "Em trauma, ansiedade intensa ou dissociação, mantenha os olhos abertos e a atenção em âncoras externas (apoio dos pés, objeto à frente). A respiração pode ser um gatilho em algumas pessoas, e o foco pode ser outro (pés, sons, mãos).",
+    "Em depressão atual e risco de suicídio, práticas longas, em silêncio, podem aumentar a ruminação. Use práticas curtas e guiadas.",
+    "Avalie dor no corpo, problemas de coluna e limitações físicas, e permita cadeira, apoio e mudança de postura."
+   ],
+   "versao_curta": "Em 3 minutos: peça que o paciente sente com os pés no chão, sinta a respiração por 10 respirações e, a cada distração, note “pensando” e volte à respiração.",
+   "materiais": [
+    "meditacao-sentada",
+    "pratica-semanal"
+   ]
+  },
+  {
+   "id": "movimento-consciente",
+   "nome": "Movimento consciente (alongamento e yoga suave)",
+   "tambem_chamada": [
+    "Mindful movement",
+    "Yoga consciente",
+    "Alongamentos conscientes",
+    "Caminhada meditativa"
+   ],
+   "o_que_e": "Prática formal em que movimentos simples de alongamento e posturas suaves (inspirados no hatha yoga) são feitos lentamente, com atenção às sensações do corpo, aos limites e à respiração. Treina a percepção do corpo em movimento, a escuta dos limites (a borda) e a atitude de aceitação do que o corpo permite hoje. Inclui, em muitos programas, a caminhada meditativa, feita com atenção ao ato de andar.",
+   "quando_usar": "Entre as sessões 2 e 6, em 10 a 20 minutos por prática, em alternância com a meditação sentada e a varredura corporal. É útil para quem tem dificuldade de ficar parado, inquietação, tensão muscular ou dor.",
+   "passos": [
+    "Explique que o objetivo não é desempenho, flexibilidade ou exercício, e sim perceber as sensações do corpo ao se mover. Peça que cada pessoa respeite seus limites, e que parem diante de dor aguda.",
+    "Convide a ficar em pé, com os pés na largura do quadril, joelhos soltos, e a notar o peso do corpo, o contato com o chão e a respiração.",
+    "Guie movimentos simples: elevar os braços e alongar o corpo, girar o tronco, alongar o pescoço com cuidado, abaixar o tronco com os joelhos flexionados, abrir o tórax. Peça que a pessoa acompanhe cada movimento e a respiração.",
+    "Ensine a noção de borda: o ponto em que aparece a primeira sensação de alongamento ou desconforto. Convide a permanecer ali com curiosidade, sem passar do limite, e a notar se a sensação muda, se a mente julga (“preciso ir mais fundo”) ou se compara.",
+    "Introduza posturas no chão ou na cadeira conforme as limitações da pessoa, com alternativas para cada movimento. Ofereça opções para quem tem dor, hipertensão, gravidez ou limitações articulares.",
+    "Convide, em outra prática, à caminhada consciente: caminhar devagar por alguns metros, notando levantar, mover e apoiar cada pé, e o contato com o chão, e voltar a atenção aos passos quando a mente divagar.",
+    "Faça a indagação: “O que você notou no corpo? Onde estava a sua borda? Como foi respeitar o limite? Que pensamentos apareceram (comparação, pressa, cobrança)?”. Relacione a borda com a atitude em outras áreas da vida.",
+    "Combine a tarefa: praticar o movimento consciente em dois ou três dias por semana, alternando com as demais práticas, adaptando a seus limites físicos."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Alongue até o ponto em que você começa a sentir o alongamento. Fique nessa borda e note o que acontece. Não é preciso ir além."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu me comparei com o resto do grupo e senti que sou muito dura."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Você notou a comparação. Quando ela aparece, volte ao seu próprio corpo e à sua borda de hoje. Ela muda de um dia para outro."
+    },
+    {
+     "quem": "paciente",
+     "texto": "No joelho eu senti dor e parei."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Parar é ouvir o corpo. Esse cuidado também é a prática. Podemos adaptar o movimento para o seu joelho."
+    }
+   ],
+   "cuidados": [
+    "Avalie limitações físicas (hérnia, hipertensão não controlada, cirurgias recentes, gravidez, osteoporose) e oriente a falar com o médico, se houver dúvida.",
+    "Não use linguagem de desempenho. Evite demonstrar posturas avançadas e deixe claro que ninguém precisa copiar o instrutor.",
+    "Em transtornos alimentares ou dismorfia corporal, observe o foco no corpo e adapte o enquadre.",
+    "Ofereça alternativas na cadeira para quem não consegue se levantar ou deitar.",
+    "Pare imediatamente se houver dor aguda, tontura ou falta de ar."
+   ],
+   "versao_curta": "Em 3 minutos: peça que o paciente se levante, estique os braços para cima, gire o tronco devagar para cada lado e note a respiração e a sensação de alongamento.",
+   "materiais": [
+    "pratica-semanal"
+   ]
+  },
+  {
+   "id": "espaco-respiracao",
+   "nome": "Espaço de respiração de 3 minutos",
+   "tambem_chamada": [
+    "Breathing space",
+    "Mini-meditação de 3 minutos",
+    "Prática breve de ancoragem",
+    "Espaço de respiração de enfrentamento"
+   ],
+   "o_que_e": "Prática breve, em três passos, que funciona como uma ponte entre as práticas formais e a vida diária: (1) perceber o que está presente (pensamentos, emoções, sensações), (2) reunir a atenção na respiração e (3) expandir a atenção ao corpo inteiro e ao que vem. Pode ser feita em qualquer lugar, de olhos abertos ou fechados, e é a principal prática de resposta a sinais de recaída e a momentos difíceis.",
+   "quando_usar": "A partir da sessão 3, três vezes ao dia em horários fixos (versão regular) e sempre que surgir um momento difícil, um pensamento ruminativo ou um sinal precoce de recaída (versão de enfrentamento).",
+   "passos": [
+    "Peça que a pessoa pare e assuma uma postura de alerta e dignidade, sentada ou em pé, com os olhos fechados ou um olhar suave, e diga: “Pare por um instante e note que a sua atenção está aqui”.",
+    "Passo 1, perceber (cerca de 1 minuto): convide a perguntar “O que está acontecendo agora comigo?”. Peça que note pensamentos (como eventos mentais, podendo nomeá-los), emoções (incluindo as desagradáveis) e sensações do corpo, sem mudar nada. Dê nomes gentis: “raiva”, “preocupação”, “tensão no peito”.",
+    "Passo 2, reunir (cerca de 1 minuto): convide a levar a atenção à respiração, no ponto mais claro, acompanhando cada inspiração e cada expiração. A respiração serve como âncora no presente.",
+    "Passo 3, expandir (cerca de 1 minuto): convide a ampliar a atenção para o corpo inteiro, a postura e o rosto, como se a respiração envolvesse o corpo. Se houver uma área de desconforto, convide a trazer a respiração até ela, com gentileza, sem tentar mudá-la.",
+    "Encerre com a transição: “À medida que abrir os olhos, leve essa atenção para a próxima atividade”. Convide a escolher conscientemente o que fazer em seguida, em vez de reagir ao piloto automático.",
+    "Ensine a versão de enfrentamento: diante de um momento difícil, fazer o espaço de respiração, permitir que a dificuldade esteja presente, e perguntar “O que eu preciso agora? O que seria uma ação de cuidado?”. Depois, agir com cuidado (ligar para alguém, caminhar, fazer algo agradável).",
+    "Faça a indagação: “Em que situação você usou? O que você notou? O que mudou depois? Se não deu certo, o que dificultou?”. Reforce que o objetivo não é sentir-se melhor, e sim sair do piloto automático e escolher.",
+    "Combine a tarefa: praticar o espaço de respiração três vezes ao dia, em horários fixos (por exemplo, ao acordar, ao almoçar e antes de dormir), e usá-lo diante de eventos difíceis."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Pare por um instante. O que está acontecendo agora, nos seus pensamentos, nas emoções e no corpo? Apenas note e dê um nome."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Estou preocupado com a reunião de amanhã. Sinto um aperto no peito."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Deixe a preocupação e o aperto estarem ali. Agora, leve a atenção para a respiração, só para a próxima inspiração e expiração. Depois, expanda a atenção para o corpo inteiro."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Senti o peito um pouco mais solto. A preocupação continua, mas parece menor."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Você não precisava eliminá-la. Você escolheu como se relacionar com ela. O que você poderia fazer de cuidado agora?"
+    }
+   ],
+   "cuidados": [
+    "A respiração pode provocar ansiedade em alguns pacientes (pânico, trauma). Ofereça outra âncora (sentir os pés, tocar um objeto).",
+    "Não use o espaço de respiração para fugir ou eliminar a emoção. O foco é a permissão e a escolha.",
+    "Em crises de pânico intensas, a prática de 3 minutos pode ser longa demais. Use âncoras mais curtas (sentir os pés e nomear cinco objetos).",
+    "Reforce o uso mesmo com humor bom, para treinar a habilidade antes de precisar dela.",
+    "Pessoas com dispneia, asma ou doença pulmonar devem respirar normalmente e não alterar o ritmo."
+   ],
+   "versao_curta": "Em 3 minutos: “O que está presente agora? (30 segundos). Respire e acompanhe 10 respirações. Perceba o corpo todo. Qual é o próximo passo de cuidado?”.",
+   "materiais": [
+    "espaco-respiracao"
+   ]
+  },
+  {
+   "id": "calendario-eventos",
+   "nome": "Calendário de eventos agradáveis e desagradáveis",
+   "tambem_chamada": [
+    "Registro de eventos agradáveis",
+    "Registro de eventos desagradáveis",
+    "Diário de eventos e reações"
+   ],
+   "o_que_e": "Registro diário, feito em duas semanas diferentes do programa, em que a pessoa anota um evento agradável (semana 2) ou desagradável (semana 3) no momento em que ocorre e descreve o que sentiu no corpo, que pensamentos e emoções surgiram e como é pensar nisso agora. Ensina a separar a experiência em sensações, pensamentos e emoções, a perceber a aversão e o apego e a notar que o evento e a reação a ele são coisas diferentes.",
+   "quando_usar": "Entre as sessões 2 e 4. O calendário de eventos agradáveis é feito na semana 2, e o de desagradáveis, na semana 3. Use em situações de ruminação ou vieses de atenção para eventos negativos.",
+   "passos": [
+    "Explique o objetivo: perceber o que acontece em um evento agradável ou desagradável, no momento em que ocorre, para separar o evento da reação. Diga que o objetivo não é mudar nada, e sim notar.",
+    "Entregue a folha e mostre as colunas: qual foi o evento, se foi percebido no momento, o que se sentiu no corpo, que emoções e pensamentos surgiram e o que vem à cabeça ao escrever agora.",
+    "Peça que, durante a semana, registre um evento agradável por dia (semana 2), notando sensações, pensamentos e emoções, sem esperar que seja “grande”. Eventos pequenos (um café, um sorriso, o sol) servem.",
+    "Na semana 3, peça que registre um evento desagradável por dia, no momento em que acontece, com as mesmas colunas. Ressalte que o objetivo é perceber a reação (aversão, empurrar para longe, ruminar), e não resolver o problema.",
+    "Na sessão, faça a indagação em dupla ou no grupo: “O que você notou nas sensações do corpo? Que pensamentos apareceram? Como foi observar isso no momento? O que mudou ao registrar?”. Mostre a diferença entre sensação, pensamento e emoção.",
+    "Relacione com os temas do programa: nos eventos agradáveis, discuta como o apego (agarrar) ou a culpa interrompem a experiência. Nos desagradáveis, discuta a aversão, o julgamento e a ruminação, e a possibilidade de permitir a experiência.",
+    "Convide a perceber padrões: eventos que mais desencadeiam a reação, sinais físicos recorrentes, pensamentos automáticos repetidos. Esses padrões alimentam a assinatura de recaída.",
+    "Se a pessoa não encontrar eventos agradáveis, valide e peça que registre os menores momentos de neutralidade ou alívio, ou que note a ausência de eventos como informação."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Que evento agradável você notou esta semana? Que sensação teve no corpo naquele momento?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Tomei café com a minha filha de manhã. Senti um calor no peito e um sorriso."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "E que pensamentos vieram?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Pensei que logo ela vai crescer e eu estou perdendo tempo. Aí o calor sumiu."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Você notou como o pensamento mudou a experiência. Vamos ver, ao longo das semanas, como os pensamentos influenciam o humor."
+    }
+   ],
+   "cuidados": [
+    "Na depressão, o paciente pode negar eventos agradáveis. Valide, peça eventos muito pequenos e evite pressionar.",
+    "No calendário de desagradáveis, escolha eventos de intensidade leve a moderada. Em trauma, não peça que revisite eventos intensos.",
+    "A tarefa é descrever, e não avaliar. Evite transformar o registro em lista de pensamentos distorcidos a corrigir.",
+    "Observe se o registro vira ruminação. Se acontecer, limite o tempo de escrita e reforce o espaço de respiração.",
+    "Ajuste para quem tem dificuldade de leitura e escrita (relato oral, gravação, desenho)."
+   ],
+   "versao_curta": "Em 3 minutos: “Qual foi um momento agradável (ou desagradável) da semana? O que você sentiu no corpo? Que pensamento veio? O que você fez?”.",
+   "materiais": [
+    "eventos-agradaveis",
+    "eventos-desagradaveis"
+   ]
+  },
+  {
+   "id": "pensamentos-nao-fatos",
+   "nome": "Pensamentos não são fatos (descentração)",
+   "tambem_chamada": [
+    "Descentração",
+    "Pensamentos como eventos mentais",
+    "Meditação dos pensamentos",
+    "Exercício do humor e do pensamento"
+   ],
+   "o_que_e": "Conjunto de práticas da sessão 6 que ensina a ver os pensamentos como eventos mentais passageiros, e não como fatos ou como a própria pessoa. Inclui a meditação dos pensamentos (observá-los surgir e passar), exercícios de interpretação (a mesma situação, vários pensamentos possíveis) e a ligação com o humor. Em vez de discutir ou corrigir o conteúdo do pensamento (como na TCC), ensina a mudar a relação com ele. É o principal mecanismo da MBCT.",
+   "quando_usar": "Na sessão 6 e depois como parte do plano de prevenção de recaída, sempre que houver ruminação, autocrítica e pensamentos automáticos associados a queda de humor.",
+   "passos": [
+    "Introduza a ideia com um exercício de interpretação: leia uma situação ambígua (por exemplo, ver um conhecido na rua que não responde ao cumprimento) e peça que cada pessoa diga o que pensaria e como se sentiria. Mostre que a mesma situação gera interpretações e emoções diferentes.",
+    "Peça que, na meditação sentada, a pessoa observe os pensamentos como se fossem nuvens, folhas em um rio, notícias em uma tela ou conversas em um programa de rádio, sem se envolver nem tentar eliminar. Convide a notar o começo, o meio e o fim de cada um.",
+    "Ensine a rotular: ao notar um pensamento, dizer internamente “estou tendo o pensamento de que...”. Mostre que o rótulo cria distância entre a pessoa e a ideia.",
+    "Conecte o pensamento ao humor: peça que a pessoa recorde um momento de humor baixo e note que pensamentos o acompanharam, e como o pensamento e o humor se alimentam. Mostre a espiral da ruminação (pensamento negativo, humor baixo, mais pensamentos negativos).",
+    "Explique que o objetivo não é discutir se o pensamento é verdadeiro, e sim notar que é um pensamento, e escolher como responder. Mencione que alguns são úteis, outros não, e que a pessoa pode decidir quais seguir.",
+    "Mostre o papel do espaço de respiração: diante de pensamentos ruminativos, fazer o espaço de respiração, rotular os pensamentos e voltar ao presente. Treine em sessão com um pensamento real do participante.",
+    "Faça a indagação: “O que você notou nos pensamentos? Algum foi difícil de largar? Como é pensar neles como eventos? O que mudou na emoção?”. Valorize relatos de distância, mesmo pequenos.",
+    "Combine a tarefa: preencher a folha Pensamentos não são fatos em duas situações da semana (situação, pensamento, emoção, o que fiz) e praticar a meditação dos pensamentos."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quando vier o pensamento “eu sou um fracasso”, tente dizer para si: “estou tendo o pensamento de que sou um fracasso”. O que muda?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Parece que ele fica um pouco mais longe. Mas continua doendo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Você não precisa eliminar o pensamento nem a dor. Só notar que é um pensamento, uma frase na mente. Agora, o que o seu corpo precisa?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "De um respiro. Vou fazer o espaço de respiração."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ótimo. Você não discutiu com o pensamento, e respondeu ao que sentiu."
+    }
+   ],
+   "cuidados": [
+    "Não use o exercício para invalidar sentimentos (“é só um pensamento”). Valide a dor e depois proponha a distância.",
+    "Em pensamentos suicidas, não minimize. Use o exercício apenas em paralelo ao plano de segurança e avalie o risco.",
+    "Evite transformar a prática em tentativa de eliminar pensamentos negativos. Isso piora a supressão e a ruminação.",
+    "Em delírios e vozes, o instrutor deve ter experiência clínica. A descentração pode ajudar, mas deve ser adaptada.",
+    "Cuide para que a sessão não vire discussão sobre o conteúdo dos pensamentos, que leva ao modo de fazer."
+   ],
+   "versao_curta": "Em 3 minutos: “Qual pensamento está mais forte agora? Diga: estou tendo o pensamento de que... O que você sente no corpo quando diz assim? O que você escolhe fazer?”.",
+   "materiais": [
+    "pensamentos-fatos"
+   ]
+  },
+  {
+   "id": "acolher-dificuldade",
+   "nome": "Acolher a dificuldade (permitir e deixar estar)",
+   "tambem_chamada": [
+    "Trabalhar com a dificuldade",
+    "Permitir e deixar estar",
+    "Reconhecer a aversão",
+    "Meditação da dificuldade"
+   ],
+   "o_que_e": "Prática das sessões 4 e 5 em que a pessoa traz de propósito uma dificuldade leve a moderada (uma preocupação, uma emoção desagradável, um desconforto físico) para a meditação, localiza onde sente a emoção no corpo, respira com ela e a deixa estar, com curiosidade, em vez de afastá-la. Mostra a diferença entre a dor primária (o que acontece) e o sofrimento secundário (a luta, o julgamento e a ruminação sobre o que acontece). Ensina a responder, e não reagir, ao desagradável.",
+   "quando_usar": "Nas sessões 4 e 5, depois que o participante já domina a meditação sentada. Use dificuldades leves a moderadas e interrompa se a intensidade for alta ou houver dissociação.",
+   "passos": [
+    "Explique a diferença entre dor e sofrimento: a dor ou o desconforto são parte da vida, e o sofrimento aumenta quando lutamos contra eles. Dê um exemplo (dor de cabeça, mais a raiva de ter dor de cabeça, mais o medo de que não passe).",
+    "Prepare a prática com a respiração e o corpo por alguns minutos, até o participante estar ancorado.",
+    "Convide a recordar uma dificuldade leve a moderada (uma discussão, uma preocupação, uma tarefa pendente), sem escolher o pior problema da vida. Peça que note como a dificuldade aparece no corpo: onde, que sensação, que intensidade, se muda.",
+    "Convide a levar a respiração até essa região e a dizer internamente: “Está tudo bem. Seja o que for, já está aqui. Posso senti-lo”. Peça que a pessoa a deixe estar, como quem abre espaço para um visitante, sem aprovar nem tentar mudar.",
+    "Se a sensação ficar forte, convide a respirar com ela por um tempo, a ancorar-se nos pés ou a voltar à respiração, ou a se afastar da dificuldade e retornar ao corpo inteiro. A pessoa controla o quanto se aproxima.",
+    "Convide a notar a tendência de empurrar, fugir ou agarrar, e a nomeá-la com curiosidade (“aversão”, “resistência”). Pergunte o que acontece quando a pessoa se permite sentir.",
+    "Faça a indagação: “O que você notou quando deixou a dificuldade estar? Que mudou na intensidade? E nas emoções e pensamentos? Como foi diferente de afastar?”. Valorize relatos de que não houve mudança, e relatos de aumento de desconforto.",
+    "Conecte com a vida: como é reagir à dificuldade na rotina e como o espaço de respiração permite uma resposta diferente. Combine a prática do espaço de respiração de enfrentamento diante de situações desagradáveis."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Traga uma dificuldade pequena a moderada. Onde você a sente no corpo? Respire com essa região, e diga para si: está tudo bem, já está aqui."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Sinto um nó no estômago. Quando eu respiro com ele, aumenta no começo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É comum aumentar. Você pode ficar com ele por mais um momento, ou voltar aos pés, se preferir. O que acontece se você apenas o deixa estar?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Ele diminui um pouco, mas não vai embora."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Não é preciso ir embora. A diferença é que, em vez de brigar, você abriu espaço. Isso é uma resposta, e não uma reação."
+    }
+   ],
+   "cuidados": [
+    "Não induza a pessoa a se aproximar de memórias traumáticas ou de dores muito intensas. Use dificuldades leves a moderadas e ofereça âncoras e permissão para parar.",
+    "A frase “está tudo bem” não significa que a situação é boa. Explique que é a permissão para sentir.",
+    "Em trauma, dissociação e psicose, a prática de olhos fechados e foco interno pode piorar. Adapte (olhos abertos, foco externo, pausas).",
+    "Evite usar com ideação suicida ativa, com depressão aguda grave ou em crise emocional intensa.",
+    "A prática não é substituto de intervenções para dor ou transtornos que exigem tratamento específico."
+   ],
+   "versao_curta": "Em 3 minutos: “Onde você sente essa emoção no corpo? Respire com ela por um minuto, diga: já está aqui, posso senti-la. Note se algo muda. Se ficar demais, sinta os pés no chão”.",
+   "materiais": []
+  },
+  {
+   "id": "assinatura-recaida-plano",
+   "nome": "Assinatura de recaída e plano de ação",
+   "tambem_chamada": [
+    "Sinais precoces de recaída",
+    "Plano de prevenção de recaída",
+    "Plano de ação em MBCT",
+    "Cuidando de mim"
+   ],
+   "o_que_e": "Conjunto de atividades das sessões 7 e 8 em que cada participante identifica os seus sinais precoces de recaída (pensamentos, emoções, sensações do corpo, comportamentos e mudanças de rotina que costumam anteceder um episódio depressivo), lista o que nutre e o que esgota e monta um plano de ação com práticas (espaço de respiração), atividades de cuidado, pessoas de apoio e critérios para procurar ajuda profissional. É a síntese do programa e o principal instrumento de prevenção de recaída.",
+   "quando_usar": "Nas sessões 7 e 8, e revisado depois do programa, a cada seis meses ou diante de mudanças importantes (perda, doença, mudança de trabalho).",
+   "passos": [
+    "Explique o objetivo: reconhecer cedo os sinais de que o humor começa a cair, para responder antes que se instale um episódio. Mostre que os sinais mudam de pessoa para pessoa e que a lista é individual.",
+    "Peça que a pessoa lembre o último episódio de depressão ou os períodos de piora: o que mudou no sono, no apetite, na energia, nas relações, no trabalho, nos pensamentos (“sou um peso”, “não adianta”) e nas emoções? O que as pessoas próximas notaram?",
+    "Registre os sinais em uma lista pessoal, dividida em pensamentos, emoções, sensações do corpo e comportamentos. Peça que escolha os três ou quatro sinais mais precoces, ou seja, aqueles que aparecem antes de os demais.",
+    "Discuta o que nutre (atividades que dão prazer, sentido, conexão ou domínio) e o que esgota (tarefas, pessoas, hábitos). Peça que planeje pequenas mudanças: mais atividades nutritivas, menos esgotantes, ou fazer as tarefas inevitáveis com atenção plena.",
+    "Monte com a pessoa o plano de ação em etapas: ao notar um sinal precoce, (1) fazer o espaço de respiração, (2) lembrar que pensamentos não são fatos, (3) escolher uma ação de cuidado (caminhar, ligar para alguém, atividade agradável), (4) retomar a prática diária, e (5) se os sinais persistirem por duas semanas ou piorarem, procurar o profissional de saúde.",
+    "Identifique pessoas de apoio e combine como contar a elas os sinais. Escreva o nome e o contato do serviço de saúde, do psiquiatra e do plano de crise, incluindo CVV (188) e CAPS para situações de risco.",
+    "Reveja o plano em grupo: cada participante lê parte do seu plano, recebe sugestões e verifica se é realista. Peça que guarde o plano em local visível (geladeira, celular) e o releia periodicamente.",
+    "Combine a manutenção: a prática diária escolhida, as sessões de reforço, a revisão do plano a cada seis meses e a retomada do contato em caso de piora."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Pensando no último episódio, o que começou a mudar primeiro? Antes mesmo de você perceber que estava mal?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu parava de atender o telefone e começava a dormir mais. Depois vinham os pensamentos de que eu era um peso."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Então parar de atender o telefone e dormir mais são seus sinais precoces. Se isso acontecer de novo, o que você pode fazer no mesmo dia?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Fazer o espaço de respiração, ligar para a minha irmã e voltar a caminhar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "E se, mesmo assim, os sinais continuarem por duas semanas?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Aí eu ligo para o consultório e marco uma consulta."
+    }
+   ],
+   "cuidados": [
+    "Não minimize riscos: se houver pensamentos suicidas, o plano deve incluir passos de segurança e contatos de emergência (CVV 188, CAPS, UPA).",
+    "O plano é individual. Não copie listas prontas, e permita que a pessoa escolha o que funciona.",
+    "O plano de ação não substitui o tratamento farmacológico nem as consultas. Inclua o uso regular da medicação e quando falar com o médico.",
+    "Reforce que a recaída não é fracasso e que sinais fazem parte da doença.",
+    "Reveja o plano com regularidade, pois os sinais e as estratégias mudam."
+   ],
+   "versao_curta": "Em 3 minutos: “Quais foram os primeiros sinais da última piora? O que você pode fazer no mesmo dia em que notar um deles? Quem você avisaria? Quando você marcaria uma consulta?”.",
+   "materiais": [
+    "assinatura-recaida",
+    "nutre-esgota"
+   ]
+  },
+  {
+   "id": "mindfulness-consulta",
+   "nome": "Práticas breves de atenção plena na consulta e no cotidiano",
+   "tambem_chamada": [
+    "Mindfulness informal",
+    "Práticas informais",
+    "Mindfulness na consulta",
+    "Atenção plena no dia a dia"
+   ],
+   "o_que_e": "Uso de práticas curtas de atenção plena na consulta médica de 15 a 30 minutos e no cotidiano do paciente: ancoragem de 1 a 3 minutos, espaço de respiração, atenção a atividades rotineiras (comer, caminhar, escovar os dentes, lavar a louça) e pausas deliberadas ao longo do dia. Não substitui o programa de oito semanas, mas permite ao psiquiatra introduzir o conceito, treinar uma habilidade e aumentar a adesão a um encaminhamento.",
+   "quando_usar": "Em consultas de pacientes com ruminação, ansiedade, insônia, estresse crônico ou depressão em remissão, e como ponte para o grupo. Use por 3 a 5 minutos, no fim ou no começo da consulta.",
+   "passos": [
+    "Peça permissão: “Posso propor um exercício breve de atenção, de 3 minutos, que algumas pessoas acham útil?”. Explique que não é relaxamento nem religião, e que o paciente pode parar quando quiser.",
+    "Convide o paciente a apoiar os pés no chão, sentar com a coluna ereta e fechar os olhos ou olhar para um ponto neutro. Se houver trauma, mantenha os olhos abertos.",
+    "Conduza o espaço de respiração de 3 minutos: o que está presente (pensamentos, emoções, sensações), a respiração por cerca de 1 minuto e a expansão ao corpo todo. Use a voz calma e pausas.",
+    "Pergunte o que o paciente notou, sem interpretar, e relacione ao dia a dia: “Em que momentos da semana você poderia fazer isso? O que mudou ao notar o que sentia?”.",
+    "Proponha uma prática informal: escolher uma atividade rotineira (escovar os dentes, tomar café, caminhar até o ponto de ônibus) para fazer com atenção, notando sensações, sons, cheiros, e quando a mente divagar, voltar com gentileza.",
+    "Entregue a folha de práticas informais e combine registrar, durante a semana, quando conseguiu praticar e o que notou. Reforce que praticar poucos minutos todos os dias vale mais que sessões longas e raras.",
+    "Indique recursos de apoio confiáveis: programas de grupo, aplicativos com instrutores qualificados, livros e áudios de MBCT e MBSR. Dê preferência ao grupo, que tem a melhor evidência, e informe sobre o ensino em serviços públicos, se existir.",
+    "Reveja na consulta seguinte: o paciente conseguiu praticar? O que funcionou, o que atrapalhou? Ajuste a prática e avalie se o paciente é candidato ao programa completo."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos fazer uma pausa de três minutos. Sinta os pés no chão e note o que está presente: pensamentos, emoções, sensações do corpo. Não precisa mudar nada."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Os pensamentos estavam acelerados e eu senti o peito apertado."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Agora, leve a atenção à respiração por alguns ciclos. Depois, amplie para o corpo inteiro. O que mudou?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Ficou um pouco mais calmo, mas principalmente eu percebi o quanto estava acelerado."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Perceber já é o primeiro passo. Você poderia fazer isso em um ou dois momentos do dia, por exemplo ao acordar e antes de almoçar?"
+    }
+   ],
+   "cuidados": [
+    "Pergunte sobre trauma, dissociação e pânico antes de pedir olhos fechados e foco na respiração.",
+    "Não use a prática para encerrar a conversa nem para calar a queixa. Valide primeiro o sofrimento.",
+    "O efeito esperado é a consciência do que se passa, e não o relaxamento. Evite prometer calma.",
+    "Aplicativos variam em qualidade. Prefira os que seguem MBSR ou MBCT, e oriente a procurar o grupo quando possível.",
+    "Em psicose, mania e risco agudo, evite práticas de olhos fechados e foco interno."
+   ],
+   "versao_curta": "Em 1 minuto: “Pare, sinta os pés no chão, respire três vezes devagar e note o que está presente. Depois, escolha o que fazer em seguida”.",
+   "materiais": [
+    "pratica-informal",
+    "espaco-respiracao"
+   ]
+  },
+  {
+   "id": "indagacao",
+   "nome": "Indagação (conversa guiada após a prática)",
+   "tambem_chamada": [
+    "Inquiry",
+    "Conversa pós-prática",
+    "Exploração da experiência"
+   ],
+   "o_que_e": "Conversa estruturada, feita após cada prática, em que o instrutor pergunta o que o participante percebeu (sensações, pensamentos, emoções, reações) e ajuda a ligar a experiência direta aos temas do programa. Tem três movimentos: descrever a experiência concreta, explorar as reações e a atitude (julgamento, esforço, aversão) e conectar com a vida diária. É a principal ferramenta de aprendizagem da MBCT e da MBSR e exige instrutor treinado.",
+   "quando_usar": "Após cada prática formal e informal, em grupo ou individual, com 10 a 20 minutos de duração. Também pode ser usada em versão curta em consultas.",
+   "passos": [
+    "Comece com uma pergunta aberta e simples: “O que você percebeu?”. Evite perguntas que induzem a resposta (“Você se sentiu relaxado?”) ou que avaliam (“Deu certo?”).",
+    "Peça detalhes da experiência direta: “Onde, no corpo, você sentiu isso? Como era a sensação? Mudou? Que pensamento apareceu? O que a mente fez?”. Distinga o que é sensação, pensamento e emoção, e peça para descrever em vez de explicar.",
+    "Receba todas as respostas com curiosidade e gentileza, inclusive “não senti nada”, “dormi” e “foi horrível”. Evite corrigir, aprovar ou interpretar, e use as respostas para ilustrar o tema da sessão.",
+    "Explore a atitude: “Como você se relacionou com o que apareceu? Houve julgamento, esforço, vontade de que fosse diferente?”. Relacione com aversão, apego, piloto automático e ruminação.",
+    "Conecte com a vida: “Isso aparece em outros momentos do seu dia? O que mudaria se você respondesse assim?”. Evite dar conselhos, e deixe o participante encontrar suas conclusões.",
+    "Se o participante relatar uma dificuldade (dor, ansiedade, sono), normalize, explore como lidou e peça que veja o desafio como parte da prática. Se houver sinais de risco, converse a sós ao final.",
+    "Dê espaço a todos: peça contribuições de diferentes pessoas, dê tempo ao silêncio, e evite que um participante domine. Resuma com um tema, sem lições de moral.",
+    "Encerre com a tarefa e uma frase que reforce a atitude de curiosidade e gentileza consigo mesmo."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "O que você percebeu durante a prática?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Fiquei o tempo todo pensando na lista de coisas que preciso fazer. Fracassei."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Você notou que a mente estava planejando. O que você fez quando percebeu?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Voltei para a respiração, mas depois fui de novo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Então você notou e voltou várias vezes. Como foi, esse notar e voltar? O que você sentiu em relação a si mesmo?"
+    }
+   ],
+   "cuidados": [
+    "A indagação exige treino e supervisão. Aprender a indagar é diferente de dar aula ou fazer psicoterapia, e as respostas do instrutor modelam a atitude do grupo.",
+    "Evite explicar, aconselhar ou apressar o participante. Quanto mais o instrutor fala, menos o participante descobre.",
+    "Reconheça sinais de dificuldade (dissociação, choro intenso, pensamentos suicidas) e converse individualmente.",
+    "Não use a indagação para forçar emoção ou confissão. O participante decide o que compartilhar.",
+    "Respeite o tempo: reserve espaço suficiente para a indagação, sem comprimi-la para cumprir o roteiro."
+   ],
+   "versao_curta": "Em 2 minutos: “O que você percebeu? Onde no corpo? Que pensamento veio? O que você fez com ele? Como isso aparece na sua semana?”.",
+   "materiais": []
+  }
+ ],
+ "frases_chave": [
+  {
+   "momento": "Apresentando o mindfulness",
+   "frases": [
+    "Mindfulness é prestar atenção, de propósito, ao que está acontecendo agora, sem julgar. É um treino de atenção, e não de relaxamento.",
+    "Muitas vezes vivemos no piloto automático, e só percebemos o que sentimos quando já estamos mal. O treino ensina a notar mais cedo.",
+    "O objetivo não é esvaziar a mente. A mente pensa o tempo todo. A prática é notar quando ela se distrai e voltar, quantas vezes forem necessárias.",
+    "O programa pede tempo e prática diária. Os resultados vêm da repetição, e não de uma sessão.",
+    "Você pode parar, abrir os olhos ou mudar de posição a qualquer momento. Você decide o quanto se aproxima de cada experiência."
+   ]
+  },
+  {
+   "momento": "Expectativas e compromisso",
+   "frases": [
+    "O que você espera do programa? E o que pode atrapalhar a prática em casa?",
+    "Em qual horário fixo você consegue praticar? O que ajudaria você a manter?",
+    "Nas primeiras semanas é comum sentir sono, inquietação, tédio ou desconforto. Isso faz parte do aprendizado.",
+    "Se você faltar a um encontro, avise. Podemos combinar como compensar.",
+    "Não é preciso fazer perfeito. É preciso voltar a praticar."
+   ]
+  },
+  {
+   "momento": "Durante as práticas",
+   "frases": [
+    "Note o que você sente agora, sem tentar mudar.",
+    "Quando a mente se distrair, perceba para onde foi e, com gentileza, traga a atenção de volta.",
+    "Não existe prática certa ou errada. Há apenas o que acontece, e o que você percebe.",
+    "Se ficar difícil, você pode abrir os olhos, sentir os pés no chão ou olhar ao redor.",
+    "Observe com curiosidade, como se fosse a primeira vez."
+   ]
+  },
+  {
+   "momento": "Quando a mente divaga",
+   "frases": [
+    "Perceber que a mente divagou é o momento da atenção. Obrigado por notar.",
+    "Quantas vezes você voltou? Cada retorno é uma repetição do exercício.",
+    "Você pode dar um nome para o que a mente faz: “planejando”, “julgando”, “lembrando”.",
+    "Se vier a crítica (“eu não consigo”), note-a como um pensamento e volte.",
+    "A mente pensa como o coração bate. O que treinamos é a nossa relação com os pensamentos."
+   ]
+  },
+  {
+   "momento": "Pensamentos difíceis e ruminação",
+   "frases": [
+    "Você pode dizer para si: “estou tendo o pensamento de que...”. O que muda quando você diz assim?",
+    "Pensamentos são eventos mentais, não fatos. Alguns são úteis, outros não. Você escolhe quais seguir.",
+    "Quando perceber a espiral (pensamento, humor baixo, mais pensamentos), faça o espaço de respiração.",
+    "Que pensamentos costumam aparecer quando o seu humor cai? Vamos anotar.",
+    "Você não precisa discutir com o pensamento. Pode notá-lo, respirar e escolher a próxima ação."
+   ]
+  },
+  {
+   "momento": "Dificuldade e desconforto",
+   "frases": [
+    "Onde você sente isso no corpo? Respire com essa região e note se algo muda.",
+    "Seja o que for, já está aqui. Podemos senti-lo, aos poucos, sem lutar.",
+    "O que acontece se, em vez de empurrar a sensação, você abre um pouco de espaço para ela?",
+    "Você controla o quanto se aproxima. Pode voltar aos pés ou à respiração quando precisar.",
+    "O que você precisa agora? O que seria um cuidado, mesmo pequeno?"
+   ]
+  },
+  {
+   "momento": "Sinais de recaída e plano",
+   "frases": [
+    "Quais foram os primeiros sinais da última piora? O que mudou no sono, no apetite, nos pensamentos, nos contatos?",
+    "Se esses sinais voltarem, o que você faria no mesmo dia?",
+    "Quem poderia perceber esses sinais antes de você? Como você pediria ajuda?",
+    "Voltar a sentir tristeza não significa recaída. Significa que é hora de usar o que você aprendeu.",
+    "Se os sinais durarem mais de duas semanas ou piorarem, vamos marcar uma consulta."
+   ]
+  },
+  {
+   "momento": "Manutenção da prática",
+   "frases": [
+    "Qual prática funcionou melhor para você? Como você pode encaixá-la na rotina?",
+    "Uma prática curta todos os dias vale mais que uma longa de vez em quando.",
+    "Se você parou, recomece sem culpa. A cada dia a prática começa de novo.",
+    "Que prática informal você gostaria de manter (comer, caminhar, tomar banho com atenção)?",
+    "Releia o seu plano de ação a cada seis meses e quando a vida mudar."
+   ]
+  }
+ ],
+ "na_consulta": {
+  "principio": "Na consulta de 15 a 30 minutos, o psiquiatra pode introduzir o mindfulness como uma habilidade breve e como ponte para o programa de grupo, e não como tratamento completo. Use 3 a 5 minutos para uma prática curta (ancoragem ou espaço de respiração), pergunte o que o paciente notou, relacione com a vida diária e proponha uma prática informal, com folha para anotar. O manejo de sintomas, da medicação e do risco continua sendo o foco, e o encaminhamento para MBCT, MBSR ou outro grupo estruturado é feito quando houver indicação. A evidência é mais forte para o programa de oito semanas do que para práticas isoladas.",
+  "roteiro": [
+   {
+    "tempo": "3 min",
+    "acao": "Avaliar humor, sono, ansiedade e risco de suicídio, e revisar o uso da medicação.",
+    "fala": "Como foi a sua semana? Como estão o sono e o humor? Teve pensamentos de se machucar? Está tomando os remédios como combinado?"
+   },
+   {
+    "tempo": "2 min",
+    "acao": "Identificar um padrão de ruminação, preocupação ou piloto automático.",
+    "fala": "Você percebe se fica preso em pensamentos que se repetem, principalmente à noite ou quando está sozinho?"
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Propor e conduzir o espaço de respiração de 3 minutos, com permissão.",
+    "fala": "Posso propor uma pausa de 3 minutos? Sinta os pés no chão. O que está presente agora? Agora a respiração. Agora o corpo todo."
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Pedir o relato do que foi notado, sem interpretar, e ligar à vida diária.",
+    "fala": "O que você percebeu? Em que momentos da semana você poderia fazer essa pausa?"
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Propor uma prática informal e entregar a folha de registro.",
+    "fala": "Escolha uma atividade do dia, como escovar os dentes ou tomar café, e faça com atenção. Anote na folha o que notou."
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Avaliar a indicação do programa de grupo e combinar o encaminhamento ou a próxima consulta.",
+    "fala": "Existe um programa de oito semanas, em grupo, que ensina isso de forma mais completa. Você teria interesse? Quais seriam as dificuldades?"
+   }
+  ],
+  "limites": [
+   "Práticas breves na consulta não substituem o programa de oito semanas, que tem a evidência mais sólida.",
+   "Não use práticas de olhos fechados e foco interno em quem tem trauma, dissociação, psicose ou pânico, sem adaptação (olhos abertos, âncoras externas).",
+   "Em depressão aguda moderada a grave, risco de suicídio ou mania, priorize o tratamento ativo e a segurança, e deixe o mindfulness para depois.",
+   "Não prometa relaxamento. Se o paciente piorar durante a prática, valide e interrompa.",
+   "Cuide dos aplicativos: prefira os que oferecem programas estruturados e instruções claras, e reavalie na consulta se o paciente usa de modo útil."
+  ]
+ },
+ "medidas": [
+  {
+   "nome": "FFMQ (Questionário das cinco facetas de mindfulness)",
+   "escala_id": null,
+   "uso": "Autorrelato de 39 itens que mede cinco facetas da atenção plena (observar, descrever, agir com consciência, não julgar a experiência interna e não reagir à experiência interna). Útil para acompanhar o desenvolvimento das habilidades no início e no fim do programa.",
+   "referencia": "Baer RA, Smith GT, Hopkins J, Krietemeyer J, Toney L. Using self-report assessment methods to explore facets of mindfulness. Assessment 2006;13(1):27-45.",
+   "onde_obter": "Instrumento publicado, com versão em português adaptada para o Brasil. Confirme a versão validada e as condições de uso."
+  },
+  {
+   "nome": "MAAS (Escala de atenção e consciência plena)",
+   "escala_id": null,
+   "uso": "Autorrelato de 15 itens sobre a frequência de lapsos de atenção no cotidiano (piloto automático). Mede a faceta de atenção consciente e é breve.",
+   "referencia": "Brown KW, Ryan RM. The benefits of being present: mindfulness and its role in psychological well-being. J Pers Soc Psychol 2003;84(4):822-848.",
+   "onde_obter": "Instrumento publicado, com versão em português para uso no Brasil. Confirme a validação e a permissão de uso."
+  },
+  {
+   "nome": "PSS-10 (Escala de estresse percebido)",
+   "escala_id": null,
+   "uso": "Autorrelato de 10 itens que mede o grau em que a pessoa percebe as situações da vida como estressantes, imprevisíveis e incontroláveis no último mês. Útil no MBSR e no estresse crônico.",
+   "referencia": "Cohen S, Kamarck T, Mermelstein R. A global measure of perceived stress. J Health Soc Behav 1983;24(4):385-396.",
+   "onde_obter": "Instrumento publicado, com versão em português validada no Brasil. Confirme a versão e as condições de uso."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Acompanha os sintomas depressivos no início, no meio e no fim do programa e a cada 3 a 6 meses depois. Na MBCT, serve para checar a remissão e para detectar sinais de recaída.",
+   "referencia": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med 2001;16(9):606-613."
+  },
+  {
+   "nome": "GAD-7",
+   "escala_id": "gad7",
+   "uso": "Acompanha a ansiedade generalizada e o efeito do programa em quem tem ansiedade como queixa principal.",
+   "referencia": "Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. Arch Intern Med 2006;166(10):1092-1097."
+  },
+  {
+   "nome": "ISI (Índice de gravidade de insônia)",
+   "escala_id": "isi",
+   "uso": "Mede a gravidade da insônia e permite acompanhar o efeito do mindfulness sobre o sono.",
+   "referencia": "Bastien CH, Vallières A, Morin CM. Validation of the Insomnia Severity Index as an outcome measure for insomnia research. Sleep Med 2001;2(4):297-307."
+  },
+  {
+   "nome": "WHODAS 2.0",
+   "escala_id": "whodas",
+   "uso": "Mede a funcionalidade em seis domínios e o impacto do programa na vida diária, sobretudo em doenças crônicas e dor.",
+   "referencia": "Organização Mundial da Saúde. Measuring health and disability: manual for WHO Disability Assessment Schedule (WHODAS 2.0). Genebra: OMS; 2010."
+  }
+ ],
+ "dificuldades": {
+  "resistencias": [
+   {
+    "situacao": "O participante não consegue praticar todos os dias",
+    "manejo": "Normalize, pergunte o que atrapalhou e ajude a escolher um horário fixo e curto (10 minutos), vinculado a uma rotina (depois do café, antes de dormir). Reforce que o desafio é parte do aprendizado e que se pode recomeçar a qualquer hora. Evite a linguagem de culpa."
+   },
+   {
+    "situacao": "Dorme durante a varredura corporal ou a meditação",
+    "manejo": "Explique que é muito comum e que não é um erro. Sugira praticar em outro horário, sentado, com olhos entreabertos, ou com a atenção em áreas ativas (mãos, pés). Verifique o sono e a medicação sedativa."
+   },
+   {
+    "situacao": "“A minha mente não para”, “eu não consigo meditar”",
+    "manejo": "Mostre que a mente pensar é normal e que o exercício é notar e voltar. Pergunte quantas vezes a pessoa voltou e reconheça cada retorno como prática. Evite a meta de silêncio mental."
+   },
+   {
+    "situacao": "Aumento de ansiedade, inquietação ou irritação durante as práticas",
+    "manejo": "Valide, ofereça práticas mais curtas, olhos abertos, foco nos pés ou em sons e o movimento consciente. Explique que a atenção ao corpo e aos pensamentos pode revelar o que estava escondido, e que o ritmo é do participante. Avalie risco e, se persistir, converse a sós."
+   },
+   {
+    "situacao": "Lembranças traumáticas, dissociação ou sensação de estranhamento durante a prática",
+    "manejo": "Interrompa a prática, ofereça âncoras externas (olhar ao redor, nomear objetos, sentir os pés), reduza o foco interno e o tempo de olhos fechados, e converse após o encontro. Considere encaminhar para terapia focada no trauma antes de continuar o programa."
+   },
+   {
+    "situacao": "Dor ou desconforto físico intenso",
+    "manejo": "Permita mudar de posição, usar cadeira, almofadas ou deitar. Ensine a diferenciar a sensação da dor da reação à dor (tensão, medo, julgamento) sem pedir que a pessoa suporte dor aguda. Em dor nova ou intensa, oriente avaliação médica."
+   },
+   {
+    "situacao": "Ceticismo, tédio ou ideia de que “não está fazendo nada”",
+    "manejo": "Acolha o ceticismo e peça que a pessoa observe os efeitos como em um experimento. Mostre que o programa tem etapas e que o tédio é um objeto de observação. Pergunte o que aconteceu no corpo e na mente quando surgiu o tédio."
+   },
+   {
+    "situacao": "Usa a prática para fugir ou suprimir emoções",
+    "manejo": "Explore a intenção (“para que você pratica?”). Mostre a diferença entre permitir e evitar, e retome as práticas de acolher a dificuldade e o espaço de respiração, com a pergunta “o que eu preciso agora?”."
+   },
+   {
+    "situacao": "Falta aos encontros ou abandona o grupo",
+    "manejo": "Entre em contato logo, sem cobrança, para entender os motivos e oferecer reposição ou apoio individual. Verifique piora do humor ou risco. Lembre que perder uma sessão pode ser compensado com os áudios e a conversa com o instrutor."
+   }
+  ],
+  "erros": [
+   "Vender o mindfulness como relaxamento ou como cura rápida, o que gera frustração e abandono.",
+   "Incluir no programa padrão pessoas em depressão aguda grave, mania, psicose ativa, ideação suicida com plano ou intoxicação, sem avaliação e adaptação.",
+   "Praticar por longos períodos de olhos fechados em pessoas com trauma, dissociação ou psicose, sem alternativas e sem preparo do instrutor.",
+   "Ensinar sem ter prática pessoal e treinamento específico, o que reduz a qualidade da indagação e a segurança do grupo.",
+   "Transformar a prática em tarefa de desempenho (“fazer certo”, “meditar bem”) e criticar o participante que se distrai.",
+   "Usar o programa como justificativa para suspender o antidepressivo sem plano e sem acompanhamento, ou para recusar tratamentos com evidência.",
+   "Interpretar e aconselhar no lugar de indagar, ou deixar um participante dominar o grupo.",
+   "Ignorar os efeitos adversos (ansiedade, dissociação, reexperiência, sintomas psicóticos ou maníacos) e não perguntar sobre eles ao longo do programa."
+  ]
+ },
+ "farmaco": {
+  "interacao": "O mindfulness (MBCT e MBSR) é um tratamento psicológico complementar, e não substitui o tratamento farmacológico nas condições em que ele está indicado. Os pontos principais são: (1) na depressão recorrente em remissão, a MBCT pode ser uma alternativa à manutenção do antidepressivo, com apoio à retirada gradual, para quem prefere reduzir o fármaco (Segal 2010; Kuyken 2015); (2) na depressão aguda moderada a grave, trate com antidepressivo e psicoterapia ativa, e reserve o mindfulness para a fase de remissão; (3) nos transtornos de ansiedade, a MBSR mostrou não inferioridade ao escitalopram, com menos efeitos adversos, e pode ser oferecida a quem prefere não usar fármaco (Hoge 2023); (4) no transtorno bipolar, na psicose e no uso de substâncias, o mindfulness é adjuvante, e os fármacos de manutenção são mantidos. A decisão de retirar um fármaco deve ser do médico, com plano, monitoramento e um plano de ação para os sinais precoces. Sedativos podem reduzir a clareza da atenção e a sonolência atrapalha as práticas.",
+  "combinacoes": [
+   {
+    "condicao": "Depressão",
+    "tipo": "sequencial",
+    "titulo": "Antidepressivo na fase aguda e MBCT na remissão",
+    "texto": "Trate o episódio atual com antidepressivo, psicoterapia ou ambos. Quando o paciente estiver em remissão e tiver três ou mais episódios, ofereça MBCT em grupo para a prevenção de recaída, em associação à manutenção do antidepressivo ou como estratégia de retirada, conforme a preferência. Em um ensaio com pacientes em remissão, a MBCT com retirada do antidepressivo teve taxa de recaída semelhante à da manutenção do antidepressivo e menor que a da retirada com placebo apenas no subgrupo com remissão instável (28%, 27% e 71%). Nos pacientes com remissão estável, os três grupos não diferiram (Segal 2010).",
+    "farmacos": [
+     "fluoxetina",
+     "sertralina",
+     "escitalopram"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "Depressão",
+    "tipo": "retirada",
+    "titulo": "MBCT com apoio à retirada gradual do antidepressivo (MBCT-TS)",
+    "texto": "Em um ensaio com 424 adultos com depressão recorrente em uso de antidepressivo de manutenção, a MBCT com apoio à retirada gradual foi semelhante à manutenção do antidepressivo na prevenção de recaída ao longo de dois anos (Kuyken 2015). A retirada deve ser gradual e supervisionada, com plano de ação para sinais precoces, e mantida apenas se o paciente estiver estável. Não retire o fármaco em pessoas com muitos episódios graves, risco de suicídio ou sintomas residuais importantes sem plano.",
+    "farmacos": [],
+    "classes": [
+     "antidepressivos"
+    ]
+   },
+   {
+    "condicao": "Depressão",
+    "tipo": "cuidado",
+    "titulo": "Depressão atual moderada a grave: não adiar o tratamento ativo",
+    "texto": "No episódio atual moderado a grave, o programa padrão exige energia e concentração que o paciente pode não ter, e as diretrizes priorizam antidepressivo, TCC, ativação comportamental e terapia interpessoal. O mindfulness entra como alternativa em quadros leves e como prevenção de recaída na remissão. Não retarde o tratamento ativo para esperar vaga em grupo.",
+    "farmacos": [],
+    "classes": [
+     "antidepressivos"
+    ]
+   },
+   {
+    "condicao": "Transtornos de ansiedade",
+    "tipo": "sinergia",
+    "titulo": "MBSR como alternativa ou complemento ao ISRS",
+    "texto": "Em um ensaio com adultos com transtornos de ansiedade, a MBSR não foi inferior ao escitalopram, com menos efeitos adversos (Hoge 2023). A MBSR é boa opção para quem prefere evitar o fármaco ou não tolera os efeitos adversos. A associação à medicação é plausível e segura, embora não haja ensaio específico, e a TCC continua como a psicoterapia de primeira linha.",
+    "farmacos": [
+     "escitalopram",
+     "sertralina"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "Transtornos de ansiedade",
+    "tipo": "cuidado",
+    "titulo": "Benzodiazepínicos e sedativos durante o programa",
+    "texto": "O uso regular de benzodiazepínicos pode reduzir a clareza da atenção, a tolerância ao desconforto e a aprendizagem das práticas, e a sonolência atrapalha a meditação. Não suspenda o fármaco de forma abrupta nem durante o programa sem plano. Se houver indicação de retirada, faça-a de modo gradual, e o mindfulness pode ajudar a tolerar o desconforto e os sintomas de retirada.",
+    "farmacos": [
+     "clonazepam",
+     "lorazepam",
+     "diazepam",
+     "alprazolam"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "Insônia",
+    "tipo": "retirada",
+    "titulo": "Mindfulness no manejo da insônia e na retirada de hipnóticos",
+    "texto": "Em adultos com insônia, a meditação mindfulness melhorou o sono (Black 2015; Ong 2014). Pode ser usada em associação à TCC-I, que tem a evidência mais sólida, ou como alternativa. Na retirada de hipnóticos, o mindfulness pode ajudar a lidar com a ansiedade e o desconforto, mas a evidência específica é limitada, e a retirada deve ser gradual e planejada.",
+    "farmacos": [
+     "zolpidem",
+     "zopiclona",
+     "clonazepam"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "Alcoolismo",
+    "tipo": "sinergia",
+    "titulo": "MBRP e tratamento farmacológico da dependência de álcool",
+    "texto": "A prevenção de recaída baseada em mindfulness (MBRP) ajuda a reconhecer a fissura e os gatilhos e a responder sem reagir. Combine-a com o tratamento farmacológico (naltrexona, acamprosato), com a entrevista motivacional e com o acompanhamento no CAPS AD ou no ambulatório, e não a use como substituto do fármaco ou do manejo da abstinência.",
+    "farmacos": [
+     "naltrexona",
+     "acamprosato"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "Manutenção bipolar",
+    "tipo": "cuidado",
+    "titulo": "Bipolar: manter o estabilizador e vigiar sintomas maníacos e mistos",
+    "texto": "No transtorno bipolar, a MBCT é adjuvante e não substitui o estabilizador de humor nem a psicoeducação. Mantenha o lítio, o valproato ou a lamotrigina e vigie sintomas maníacos, mistos, insônia e dissociação durante as práticas. Prefira instrutores com experiência em bipolar e adie o programa se houver mania ou depressão grave.",
+    "farmacos": [
+     "litio",
+     "valproato",
+     "lamotrigina"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "Esquizofrenia",
+    "tipo": "cuidado",
+    "titulo": "Psicose: antipsicótico mantido e práticas adaptadas",
+    "texto": "Em psicose estável, o grupo de mindfulness adaptado (práticas curtas, olhos abertos, foco em corpo e respiração) pode reduzir o sofrimento relacionado às vozes, sem piorar os sintomas (Chadwick 2016). Mantenha o antipsicótico e acompanhe o paciente de perto, e não proponha práticas longas de olhos fechados.",
+    "farmacos": [
+     "risperidona",
+     "olanzapina",
+     "aripiprazol",
+     "clozapina"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "Dor crônica",
+    "tipo": "sinergia",
+    "titulo": "MBSR somada ao manejo farmacológico da dor",
+    "texto": "Na lombalgia crônica, a MBSR melhorou dor e função em relação ao cuidado habitual (Cherkin 2016). Associe-a ao manejo farmacológico baseado em evidências (duloxetina, pregabalina e amitriptilina em dor neuropática e fibromialgia, quando indicados) e a medidas não farmacológicas. Em quem usa opioides, programas baseados em mindfulness podem reduzir o uso indevido (Garland 2022), mas devem estar integrados ao plano de cuidado.",
+    "farmacos": [
+     "duloxetina",
+     "pregabalina",
+     "amitriptilina"
+    ],
+    "classes": []
+   }
+  ]
+ },
+ "formacao": {
+  "caminho": "A formação de instrutores de MBCT e MBSR combina prática pessoal de meditação por tempo prolongado, participação como aluno em um programa de oito semanas, cursos de formação de instrutores em centros universitários nacionais e internacionais, retiros de silêncio, supervisão de grupos e avaliação de competência, por exemplo pelos critérios MBI:TAC (Crane 2013). Os manuais de referência são Segal, Williams e Teasdale (MBCT) e Kabat-Zinn (MBSR). Sem formação específica, o profissional pode usar práticas breves de ancoragem na consulta, mas não deve se anunciar como instrutor de programas de oito semanas.",
+  "supervisao": "A supervisão trabalha a condução das práticas, a indagação, a atitude do instrutor, o manejo de dificuldades (trauma, risco, sintomas psicóticos ou maníacos) e a prática pessoal. Observação e gravação das sessões, supervisão por pares e retiros periódicos fazem parte da manutenção da qualidade.",
+  "regulamentacao": "O mindfulness não é uma profissão regulamentada no Brasil, e programas de instrutores são oferecidos por universidades, institutos e associações. A meditação integra a Política Nacional de Práticas Integrativas e Complementares no SUS desde 2017. Psicólogos e médicos respondem aos seus conselhos (CFP e CFM) pelo exercício profissional, e o instrutor sem formação clínica deve trabalhar em articulação com profissionais de saúde. Pergunte ao instrutor sobre a formação, a prática pessoal, a supervisão e como lida com riscos.",
+  "onde_encontrar": "Programas de MBSR e MBCT em universidades, hospitais universitários, institutos de psicologia e psiquiatria, serviços-escola e clínicas privadas. Há centros de referência, como o Centro Mente Aberta da Unifesp, que oferece cursos e pesquisa em programas baseados em mindfulness, incluindo o programa de promoção da saúde baseado em mindfulness para a atenção primária. Ao encaminhar, pergunte se o programa tem oito semanas completas, entrevista individual prévia, formação do instrutor e o que acontece em caso de desconforto ou piora.",
+  "sus": "A meditação faz parte da PNPIC desde 2017, e há grupos de meditação e mindfulness na atenção primária, em alguns CAPS e em hospitais universitários, com grande variação entre municípios. Programas adaptados à atenção primária, conduzidos por profissionais treinados, foram estudados no Brasil e na Espanha (Demarzo 2015). Procure na sua rede o NASF-AB/eMulti, os centros de saúde com práticas integrativas e os serviços universitários. Se não houver vaga, use as práticas breves na consulta e oriente programas digitais com instrutores qualificados."
+ },
+ "materiais": [
+  {
+   "id": "entendendo-mindfulness",
+   "titulo": "Entendendo o mindfulness",
+   "subtitulo": "O que é, o que pede e o que esperar do programa",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nos programas MBCT (Segal ZV, Williams JMG, Teasdale JD. Mindfulness-based cognitive therapy for depression. 2ª ed. Nova York: Guilford Press; 2013) e MBSR (Kabat-Zinn J. Full catastrophe living. Nova York: Delacorte; 1990). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na entrevista de orientação, para ler em casa e decidir se quer participar.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma e anote as dúvidas. Traga a folha preenchida para a primeira sessão."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "**Mindfulness, ou atenção plena,** é prestar atenção, de propósito, ao que está acontecendo agora, **sem julgar**. É um treino, como o de um músculo: quanto mais a gente pratica, mais fácil fica perceber os pensamentos, as emoções e as sensações do corpo, em vez de reagir no piloto automático.\n\nNão é relaxamento, nem esvaziar a mente, nem pensar positivo. A mente continua pensando. O que muda é a **relação** que temos com o que passa por ela."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que o programa pede",
+     "estilo": "marcador",
+     "itens": [
+      "**Oito encontros** semanais, em grupo, de duas a duas horas e meia.",
+      "**Prática em casa** todos os dias, de 30 a 45 minutos, com áudios guiados.",
+      "**Conversar** sobre o que você notou, sem obrigação de falar o que não quiser.",
+      "**Paciência e gentileza** consigo mesmo. Não existe prática certa ou errada."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "O que você pode sentir",
+     "texto": "No começo é comum sentir **sono, inquietação, tédio, tristeza ou ansiedade**. Isso faz parte. Você pode abrir os olhos, mudar de posição ou parar a prática quando quiser. Avise o instrutor se algo ficar difícil demais.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para eu pensar",
+     "itens": [
+      {
+       "rotulo": "O que eu espero do programa",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Qual horário fixo do dia eu consigo reservar para praticar",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Perguntas que quero fazer ao instrutor",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pratica-semanal",
+   "titulo": "Minha prática da semana",
+   "subtitulo": "Um registro simples do que fiz e do que notei",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nos programas MBCT (Segal ZV, Williams JMG, Teasdale JD. Mindfulness-based cognitive therapy for depression. 2ª ed. Nova York: Guilford Press; 2013) e MBSR (Kabat-Zinn J. Full catastrophe living. Nova York: Delacorte; 1990). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "A cada sessão, para preencher durante a semana e levar ao encontro seguinte.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Escreva todos os dias, mesmo quando não conseguir praticar. O objetivo é notar, e não avaliar. Anote o que percebeu no corpo, nos pensamentos e nas emoções."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Dia",
+      "Prática (varredura, sentada, movimento, espaço de respiração)",
+      "Minutos",
+      "O que eu notei"
+     ],
+     "pesos": [
+      0.9,
+      2.2,
+      0.8,
+      3.4
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "No fim da semana",
+     "itens": [
+      {
+       "rotulo": "O que dificultou a prática",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que ajudou ou me surpreendeu",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Quanto consegui praticar esta semana",
+     "de": 0,
+     "ate": 10,
+     "rotulo_de": "nada",
+     "rotulo_ate": "todos os dias",
+     "itens": [
+      "Esta semana"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uva-passa",
+   "titulo": "Exercício da uva-passa",
+   "subtitulo": "Comer com atenção, devagar, como se fosse a primeira vez",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nos programas MBCT (Segal ZV, Williams JMG, Teasdale JD. Mindfulness-based cognitive therapy for depression. 2ª ed. Nova York: Guilford Press; 2013) e MBSR (Kabat-Zinn J. Full catastrophe living. Nova York: Delacorte; 1990). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na sessão 1, para anotar o que o participante notou e repetir em casa com outro alimento.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Pegue uma uva-passa (ou outro alimento pequeno). Faça cada passo devagar. Depois anote o que você percebeu em cada sentido."
+   ],
+   "blocos": [
+    {
+     "tipo": "passos",
+     "titulo": "Como fazer",
+     "itens": [
+      "**Olhar:** observe a passa por um minuto. Cores, brilho, dobras, sombras.",
+      "**Tocar:** sinta a textura, o peso e a consistência entre os dedos.",
+      "**Cheirar:** aproxime do nariz e note o que acontece na boca.",
+      "**Colocar na boca:** sem mastigar, sinta a língua e a saliva.",
+      "**Mastigar:** devagar, notando o sabor e a textura mudando.",
+      "**Engolir:** acompanhe a sensação até onde for possível."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "O que eu notei",
+     "colunas": [
+      "Sentido",
+      "O que percebi"
+     ],
+     "pesos": [
+      1.2,
+      5
+     ],
+     "linhas": [
+      [
+       "Visão",
+       ""
+      ],
+      [
+       "Tato",
+       ""
+      ],
+      [
+       "Olfato",
+       ""
+      ],
+      [
+       "Paladar",
+       ""
+      ],
+      [
+       "Pensamentos",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para pensar",
+     "itens": [
+      {
+       "rotulo": "Como foi diferente de comer no piloto automático",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Uma atividade da semana que farei com atenção",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "varredura-corporal",
+   "titulo": "Varredura corporal",
+   "subtitulo": "Percorrer o corpo com atenção, sem tentar mudar nada",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nos programas MBCT (Segal ZV, Williams JMG, Teasdale JD. Mindfulness-based cognitive therapy for depression. 2ª ed. Nova York: Guilford Press; 2013) e MBSR (Kabat-Zinn J. Full catastrophe living. Nova York: Delacorte; 1990). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Nas sessões 1 e 2, para praticar em casa com o áudio guiado, seis dias por semana.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Deite-se em local tranquilo e use o áudio guiado. Depois da prática, anote o que notou. Não é preciso relaxar nem fazer perfeito."
+   ],
+   "blocos": [
+    {
+     "tipo": "passos",
+     "titulo": "Como praticar",
+     "itens": [
+      "**Deitar** de costas, com os braços ao lado do corpo. Fechar os olhos ou manter um olhar suave.",
+      "**Sentir** o contato do corpo com a superfície e a respiração por alguns minutos.",
+      "**Percorrer** o corpo, dos pés à cabeça, parte por parte, notando o que está presente: calor, frio, pressão, formigamento, dor ou nada.",
+      "**Respirar** com cada parte e depois soltá-la da atenção.",
+      "**Voltar**, com gentileza, sempre que a mente se distrair. Voltar é a prática."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "É comum",
+     "texto": "Dormir, sentir inquietação, coceira ou desconforto, e ficar pensando em outras coisas. **Não é erro.** Se dormir, tente praticar em outro horário ou sentado.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu registro",
+     "colunas": [
+      "Dia",
+      "Minutos",
+      "O que notei no corpo",
+      "O que a mente fez"
+     ],
+     "pesos": [
+      0.9,
+      0.8,
+      3,
+      3
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "meditacao-sentada",
+   "titulo": "Meditação sentada",
+   "subtitulo": "Respiração, corpo, sons e pensamentos",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nos programas MBCT (Segal ZV, Williams JMG, Teasdale JD. Mindfulness-based cognitive therapy for depression. 2ª ed. Nova York: Guilford Press; 2013) e MBSR (Kabat-Zinn J. Full catastrophe living. Nova York: Delacorte; 1990). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "A partir da sessão 2, para praticar em casa de 10 a 40 minutos por dia.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha um horário fixo. Use o áudio guiado. Depois, anote o que notou. Não é preciso silenciar a mente."
+   ],
+   "blocos": [
+    {
+     "tipo": "passos",
+     "titulo": "Como praticar",
+     "itens": [
+      "**Sentar** com a coluna ereta e solta, os pés no chão e as mãos nas coxas.",
+      "**Sentir a respiração** no lugar em que ela é mais clara (nariz, peito ou barriga), sem mudá-la.",
+      "**Notar o corpo** inteiro sentado e depois **os sons**, como sensações que chegam e passam.",
+      "**Notar os pensamentos** como eventos que vêm e vão, como nuvens no céu. Não é preciso segui-los nem eliminá-los.",
+      "**Voltar** à respiração, sem se criticar, quantas vezes forem necessárias."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Quando a mente se distrair",
+     "texto": "Isso vai acontecer. O momento em que você **percebe** que a mente foi embora é o momento da atenção. Dê um nome (“planejando”, “lembrando”, “julgando”) e volte. **Cada retorno é um exercício.**",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu registro",
+     "colunas": [
+      "Dia",
+      "Minutos",
+      "O que notei (corpo, pensamentos, emoções)",
+      "Como lidei com as distrações"
+     ],
+     "pesos": [
+      0.9,
+      0.8,
+      3,
+      3
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "espaco-respiracao",
+   "titulo": "Espaço de respiração de 3 minutos",
+   "subtitulo": "Uma pausa curta para sair do piloto automático",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nos programas MBCT (Segal ZV, Williams JMG, Teasdale JD. Mindfulness-based cognitive therapy for depression. 2ª ed. Nova York: Guilford Press; 2013) e MBSR (Kabat-Zinn J. Full catastrophe living. Nova York: Delacorte; 1990). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "A partir da sessão 3, para praticar três vezes ao dia e em momentos difíceis.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Pratique em horários fixos (por exemplo, ao acordar, ao almoçar e antes de dormir) e sempre que sentir que o humor está caindo. Pode ser feito sentado ou em pé."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "titulo": "Os três passos",
+     "colunas": [
+      "Passo",
+      "O que fazer"
+     ],
+     "pesos": [
+      1.2,
+      5
+     ],
+     "linhas": [
+      [
+       "1. Perceber (1 minuto)",
+       "Pergunte: o que está acontecendo agora? Note os pensamentos, as emoções e as sensações do corpo. Dê nomes: preocupação, tensão, tristeza."
+      ],
+      [
+       "2. Reunir (1 minuto)",
+       "Leve a atenção para a respiração, a cada entrada e saída do ar. A respiração é a âncora no presente."
+      ],
+      [
+       "3. Expandir (1 minuto)",
+       "Amplie a atenção para o corpo todo, a postura e o rosto. Se houver desconforto, respire com ele, sem tentar mudá-lo."
+      ]
+     ],
+     "altura": "alta"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Depois da pausa",
+     "texto": "Pergunte: **o que eu preciso agora? O que seria um cuidado?** Escolha de propósito o que fazer em seguida. O objetivo não é sentir-se melhor, e sim **escolher** em vez de reagir.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu registro",
+     "colunas": [
+      "Quando e onde",
+      "O que eu notei",
+      "O que fiz depois"
+     ],
+     "pesos": [
+      1.8,
+      3,
+      3
+     ],
+     "linhas": [],
+     "linhas_vazias": 5,
+     "altura": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "eventos-agradaveis",
+   "titulo": "Calendário de eventos agradáveis",
+   "subtitulo": "Notar o que acontece no corpo, nos pensamentos e nas emoções",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nos programas MBCT (Segal ZV, Williams JMG, Teasdale JD. Mindfulness-based cognitive therapy for depression. 2ª ed. Nova York: Guilford Press; 2013) e MBSR (Kabat-Zinn J. Full catastrophe living. Nova York: Delacorte; 1990). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na sessão 2, para preencher um evento por dia na semana seguinte.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Anote um evento agradável por dia, no momento em que acontece (pode ser pequeno). Preencha as colunas com o que você percebeu. Não é preciso mudar nada."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Dia",
+      "Qual foi o evento",
+      "Percebi na hora? (sim ou não)",
+      "O que senti no corpo",
+      "Emoções e pensamentos",
+      "Ao escrever agora, o que vem à cabeça"
+     ],
+     "pesos": [
+      0.8,
+      1.8,
+      1,
+      1.6,
+      1.8,
+      1.8
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "alta"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Lembrete",
+     "texto": "Eventos pequenos servem: um café, o sol, um sorriso. Se não houver nenhum, anote o menor momento de alívio ou de calma.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "eventos-desagradaveis",
+   "titulo": "Calendário de eventos desagradáveis",
+   "subtitulo": "Notar a reação antes de agir",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nos programas MBCT (Segal ZV, Williams JMG, Teasdale JD. Mindfulness-based cognitive therapy for depression. 2ª ed. Nova York: Guilford Press; 2013) e MBSR (Kabat-Zinn J. Full catastrophe living. Nova York: Delacorte; 1990). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na sessão 3, para preencher um evento por dia na semana seguinte.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Anote um evento desagradável por dia, no momento em que acontece. Escolha situações leves a moderadas. O objetivo é notar a sua reação, e não resolver o problema."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Dia",
+      "Qual foi o evento",
+      "Percebi na hora? (sim ou não)",
+      "O que senti no corpo",
+      "Emoções e pensamentos",
+      "O que eu fiz (reagi ou respondi)"
+     ],
+     "pesos": [
+      0.8,
+      1.8,
+      1,
+      1.6,
+      1.8,
+      1.8
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "alta"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Reagir ou responder",
+     "texto": "**Reagir** é agir no piloto automático. **Responder** é notar o que está acontecendo, respirar e escolher o que fazer. O espaço de respiração ajuda.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "pensamentos-fatos",
+   "titulo": "Pensamentos não são fatos",
+   "subtitulo": "Notar o pensamento sem acreditar em tudo o que ele diz",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nos programas MBCT (Segal ZV, Williams JMG, Teasdale JD. Mindfulness-based cognitive therapy for depression. 2ª ed. Nova York: Guilford Press; 2013) e MBSR (Kabat-Zinn J. Full catastrophe living. Nova York: Delacorte; 1990). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na sessão 6, para preencher em duas situações da semana.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Quando o humor cair, escreva a situação, o pensamento e o que sentiu. Depois, diga para si: “estou tendo o pensamento de que...”. Note o que muda."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Situação",
+      "Pensamento",
+      "Emoção e nota (0 a 10)",
+      "Sensação no corpo",
+      "Como foi dizer “estou tendo o pensamento de que...”"
+     ],
+     "pesos": [
+      1.8,
+      2,
+      1.4,
+      1.6,
+      2.2
+     ],
+     "linhas": [
+      [
+       "Exemplo: o colega não me respondeu",
+       "Ele não gosta de mim",
+       "Tristeza 6",
+       "Peso no peito",
+       "Pareceu mais distante. Fiz o espaço de respiração."
+      ]
+     ],
+     "linhas_vazias": 3,
+     "altura": "normal"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Ideias para lembrar",
+     "estilo": "marcador",
+     "itens": [
+      "Pensamentos são **eventos da mente**, e não fatos nem ordens.",
+      "Eles vêm e vão, como nuvens. Você pode notar sem seguir.",
+      "Alguns são úteis e outros não. Você **escolhe** quais seguir.",
+      "Quando o pensamento vira espiral (pensar, ficar mal, pensar mais), faça o **espaço de respiração**."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para pensar",
+     "itens": [
+      {
+       "rotulo": "Os pensamentos que mais aparecem quando o meu humor cai",
+       "linhas": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "assinatura-recaida",
+   "titulo": "Meus sinais de recaída e meu plano",
+   "subtitulo": "Reconhecer cedo e agir no mesmo dia",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nos programas MBCT (Segal ZV, Williams JMG, Teasdale JD. Mindfulness-based cognitive therapy for depression. 2ª ed. Nova York: Guilford Press; 2013) e MBSR (Kabat-Zinn J. Full catastrophe living. Nova York: Delacorte; 1990). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Nas sessões 7 e 8. Guarde em lugar visível e releia a cada seis meses.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Pense no último período de piora. Escreva os primeiros sinais, em cada quadro. Depois, monte o seu plano e peça a ajuda de alguém de confiança."
+   ],
+   "blocos": [
+    {
+     "tipo": "matriz",
+     "titulo": "Os meus primeiros sinais",
+     "quadrantes": [
+      {
+       "titulo": "Pensamentos",
+       "dica": "Ex.: “sou um peso”, “não adianta”."
+      },
+      {
+       "titulo": "Emoções",
+       "dica": "Ex.: irritação, tristeza, medo."
+      },
+      {
+       "titulo": "Sensações do corpo",
+       "dica": "Ex.: cansaço, tensão, dor, sono."
+      },
+      {
+       "titulo": "Comportamentos",
+       "dica": "Ex.: deixar de sair, de atender, de comer bem."
+      }
+     ],
+     "altura": "baixa"
+    },
+    {
+     "tipo": "passos",
+     "titulo": "O meu plano de ação",
+     "itens": [
+      "**Parar e fazer** o espaço de respiração. Lembrar que pensamentos não são fatos.",
+      "**Escolher** uma ação de cuidado: caminhar, ligar para alguém, uma atividade que me nutre.",
+      "**Retomar** a prática diária.",
+      "**Procurar ajuda** se os sinais passarem de duas semanas ou piorarem."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Apoios",
+     "itens": [
+      {
+       "rotulo": "Pessoas que posso avisar, meu serviço de saúde e meu médico (nome e telefone)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Em crise ou com pensamentos de me machucar: CVV 188 (24 horas), CAPS ou UPA",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nutre-esgota",
+   "titulo": "O que me nutre e o que me esgota",
+   "subtitulo": "Escolhas pequenas para cuidar de mim",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nos programas MBCT (Segal ZV, Williams JMG, Teasdale JD. Mindfulness-based cognitive therapy for depression. 2ª ed. Nova York: Guilford Press; 2013) e MBSR (Kabat-Zinn J. Full catastrophe living. Nova York: Delacorte; 1990). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Na sessão 7, para preencher em casa e conversar no grupo.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Pense nas atividades da sua semana. Escreva o que **nutre** (dá energia, prazer, sentido ou calma) e o que **esgota**. Depois, planeje mudanças pequenas."
+   ],
+   "blocos": [
+    {
+     "tipo": "colunas",
+     "titulo": "As minhas atividades",
+     "colunas": [
+      {
+       "titulo": "O que me nutre",
+       "dica": "Atividades, pessoas, lugares, hábitos que me fazem bem"
+      },
+      {
+       "titulo": "O que me esgota",
+       "dica": "Tarefas, situações, pessoas, hábitos que me cansam"
+      }
+     ],
+     "linhas_vazias": 7
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Mudanças pequenas",
+     "itens": [
+      {
+       "rotulo": "O que posso acrescentar esta semana para me nutrir",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que posso reduzir ou fazer de outro jeito, com atenção",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quem pode me ajudar",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pratica-informal",
+   "titulo": "Práticas no dia a dia",
+   "subtitulo": "Fazer o que já faço, com atenção plena",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nos programas MBCT (Segal ZV, Williams JMG, Teasdale JD. Mindfulness-based cognitive therapy for depression. 2ª ed. Nova York: Guilford Press; 2013) e MBSR (Kabat-Zinn J. Full catastrophe living. Nova York: Delacorte; 1990). Texto e formato originais do Guia, sem reprodução de folhas dos manuais.",
+   "quando_entregar": "Desde a sessão 1, para escolher uma atividade por semana.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Escolha uma atividade rotineira e faça com toda a atenção: veja, ouça, cheire, sinta. Quando a mente for embora, note e volte, sem se criticar."
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "Ideias",
+     "estilo": "caixa",
+     "itens": [
+      "Escovar os dentes.",
+      "Tomar banho, sentindo a água e o cheiro.",
+      "Tomar um café ou chá, devagar.",
+      "Caminhar até o trabalho ou o ponto de ônibus, sentindo os passos.",
+      "Lavar a louça, sentindo as mãos e a água.",
+      "Fazer uma refeição sem celular nem televisão.",
+      "Ouvir alguém sem interromper e sem planejar a resposta.",
+      "Esperar na fila ou no sinal, respirando."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu registro",
+     "colunas": [
+      "Dia",
+      "Atividade com atenção",
+      "O que eu notei"
+     ],
+     "pesos": [
+      0.9,
+      2.2,
+      4
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    }
+   ]
+  },
+  {
+   "id": "ffmq-indicacao",
+   "titulo": "FFMQ",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Five Facet Mindfulness Questionnaire (FFMQ)",
+   "referencia": "Baer RA, Smith GT, Hopkins J, Krietemeyer J, Toney L. Using self-report assessment methods to explore facets of mindfulness. Assessment 2006;13(1):27-45.",
+   "onde_obter": "Instrumento publicado, com versão em português adaptada para o Brasil. Confirme a versão validada e as condições de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Mede cinco facetas da atenção plena e acompanha o desenvolvimento das habilidades ao longo do programa."
+  },
+  {
+   "id": "maas-indicacao",
+   "titulo": "MAAS",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Mindful Attention Awareness Scale (MAAS)",
+   "referencia": "Brown KW, Ryan RM. The benefits of being present: mindfulness and its role in psychological well-being. J Pers Soc Psychol 2003;84(4):822-848.",
+   "onde_obter": "Instrumento publicado, com versão em português para uso no Brasil. Confirme a validação e a permissão de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Mede a frequência de lapsos de atenção no cotidiano (piloto automático)."
+  },
+  {
+   "id": "pss-indicacao",
+   "titulo": "PSS-10",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Escala de estresse percebido (PSS-10)",
+   "referencia": "Cohen S, Kamarck T, Mermelstein R. A global measure of perceived stress. J Health Soc Behav 1983;24(4):385-396.",
+   "onde_obter": "Instrumento publicado, com versão em português validada no Brasil. Confirme a versão e as condições de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Mede o estresse percebido no último mês e é útil na MBSR e no estresse crônico."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "segal2013",
+   "ref": "Segal ZV, Williams JMG, Teasdale JD. Mindfulness-based cognitive therapy for depression. 2ª ed. Nova York: Guilford Press; 2013.",
+   "tipo": "manual",
+   "ano": 2013
+  },
+  {
+   "id": "kabatzinn1990",
+   "ref": "Kabat-Zinn J. Full catastrophe living: using the wisdom of your body and mind to face stress, pain, and illness. Nova York: Delacorte; 1990.",
+   "tipo": "livro",
+   "ano": 1990
+  },
+  {
+   "id": "teasdale2000",
+   "ref": "Teasdale JD, Segal ZV, Williams JMG, Ridgeway VA, Soulsby JM, Lau MA. Prevention of relapse/recurrence in major depression by mindfulness-based cognitive therapy. J Consult Clin Psychol 2000;68(4):615-623.",
+   "tipo": "ensaio",
+   "ano": 2000
+  },
+  {
+   "id": "segal2010",
+   "ref": "Segal ZV, Bieling P, Young T, et al. Antidepressant monotherapy vs sequential pharmacotherapy and mindfulness-based cognitive therapy, or placebo, for relapse prophylaxis in recurrent depression. Arch Gen Psychiatry 2010;67(12):1256-1264.",
+   "tipo": "ensaio",
+   "ano": 2010
+  },
+  {
+   "id": "kuyken2015",
+   "ref": "Kuyken W, Hayes R, Barrett B, et al. Effectiveness and cost-effectiveness of mindfulness-based cognitive therapy compared with maintenance antidepressant treatment in the prevention of depressive relapse or recurrence (PREVENT): a randomised controlled trial. Lancet 2015;386(9988):63-73.",
+   "tipo": "ensaio",
+   "ano": 2015
+  },
+  {
+   "id": "kuyken2016",
+   "ref": "Kuyken W, Warren FC, Taylor RS, et al. Efficacy of mindfulness-based cognitive therapy in prevention of depressive relapse: an individual patient data meta-analysis from randomized trials. JAMA Psychiatry 2016;73(6):565-574.",
+   "tipo": "metanalise",
+   "ano": 2016
+  },
+  {
+   "id": "nice2022",
+   "ref": "National Institute for Health and Care Excellence. Depression in adults: treatment and management. NICE guideline NG222. Londres: NICE; 2022.",
+   "tipo": "diretriz",
+   "ano": 2022
+  },
+  {
+   "id": "strauss2014",
+   "ref": "Strauss C, Cavanagh K, Oliver A, Pettman D. Mindfulness-based interventions for people diagnosed with a current episode of an anxiety or depressive disorder: a meta-analysis of randomised controlled trials. PLoS One 2014;9(4):e96110.",
+   "tipo": "metanalise",
+   "ano": 2014
+  },
+  {
+   "id": "hofmann2010",
+   "ref": "Hofmann SG, Sawyer AT, Witt AA, Oh D. The effect of mindfulness-based therapy on anxiety and depression: a meta-analytic review. J Consult Clin Psychol 2010;78(2):169-183.",
+   "tipo": "metanalise",
+   "ano": 2010
+  },
+  {
+   "id": "goyal2014",
+   "ref": "Goyal M, Singh S, Sibinga EM, et al. Meditation programs for psychological stress and well-being: a systematic review and meta-analysis. JAMA Intern Med 2014;174(3):357-368.",
+   "tipo": "metanalise",
+   "ano": 2014
+  },
+  {
+   "id": "hoge2013",
+   "ref": "Hoge EA, Bui E, Marques L, et al. Randomized controlled trial of mindfulness meditation for generalized anxiety disorder: effects on anxiety and stress reactivity. J Clin Psychiatry 2013;74(8):786-792.",
+   "tipo": "ensaio",
+   "ano": 2013
+  },
+  {
+   "id": "hoge2023",
+   "ref": "Hoge EA, Bui E, Mete M, Dutton MA, Baker AW, Simon NM. Mindfulness-based stress reduction vs escitalopram for the treatment of adults with anxiety disorders: a randomized clinical trial. JAMA Psychiatry 2023;80(1):13-21.",
+   "tipo": "ensaio",
+   "ano": 2023
+  },
+  {
+   "id": "black2015",
+   "ref": "Black DS, O'Reilly GA, Olmstead R, Breen EC, Irwin MR. Mindfulness meditation and improvement in sleep quality and daytime impairment among older adults with sleep disturbances: a randomized clinical trial. JAMA Intern Med 2015;175(4):494-501.",
+   "tipo": "ensaio",
+   "ano": 2015
+  },
+  {
+   "id": "ong2014",
+   "ref": "Ong JC, Manber R, Segal Z, Xia Y, Shapiro S, Wyatt JK. A randomized controlled trial of mindfulness meditation for chronic insomnia. Sleep 2014;37(9):1553-1563.",
+   "tipo": "ensaio",
+   "ano": 2014
+  },
+  {
+   "id": "cherkin2016",
+   "ref": "Cherkin DC, Sherman KJ, Balderson BH, et al. Effect of mindfulness-based stress reduction vs cognitive behavioral therapy or usual care on back pain and functional limitations in adults with chronic low back pain: a randomized clinical trial. JAMA 2016;315(12):1240-1249.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "veehof2016",
+   "ref": "Veehof MM, Trompetter HR, Bohlmeijer ET, Schreurs KM. Acceptance- and mindfulness-based interventions for the treatment of chronic pain: a meta-analytic review. Cogn Behav Ther 2016;45(1):5-31.",
+   "tipo": "metanalise",
+   "ano": 2016
+  },
+  {
+   "id": "garland2022",
+   "ref": "Garland EL, Hanley AW, Nakamura Y, et al. Mindfulness-oriented recovery enhancement vs supportive group therapy for co-occurring opioid misuse and chronic pain in primary care: a randomized clinical trial. JAMA Intern Med 2022;182(4):407-417.",
+   "tipo": "ensaio",
+   "ano": 2022
+  },
+  {
+   "id": "khoury2015",
+   "ref": "Khoury B, Sharma M, Rush SE, Fournier C. Mindfulness-based stress reduction for healthy individuals: a meta-analysis. J Psychosom Res 2015;78(6):519-528.",
+   "tipo": "metanalise",
+   "ano": 2015
+  },
+  {
+   "id": "bowen2014",
+   "ref": "Bowen S, Witkiewitz K, Clifasefi SL, et al. Relative efficacy of mindfulness-based relapse prevention, standard relapse prevention, and treatment as usual for substance use disorders: a randomized clinical trial. JAMA Psychiatry 2014;71(5):547-556.",
+   "tipo": "ensaio",
+   "ano": 2014
+  },
+  {
+   "id": "li2017",
+   "ref": "Li W, Howard MO, Garland EL, McGovern P, Lazar M. Mindfulness treatment for substance misuse: a systematic review and meta-analysis. J Subst Abuse Treat 2017;75:62-96.",
+   "tipo": "metanalise",
+   "ano": 2017
+  },
+  {
+   "id": "perich2013",
+   "ref": "Perich T, Manicavasagar V, Mitchell PB, Ball JR, Hadzi-Pavlovic D. A randomized controlled trial of mindfulness-based cognitive therapy for bipolar disorder. Acta Psychiatr Scand 2013;127(5):333-343.",
+   "tipo": "ensaio",
+   "ano": 2013
+  },
+  {
+   "id": "williams2008",
+   "ref": "Williams JMG, Alatiq Y, Crane C, et al. Mindfulness-based cognitive therapy (MBCT) in bipolar disorder: preliminary evaluation of immediate effects on between-episode functioning. J Affect Disord 2008;107(1-3):275-279.",
+   "tipo": "ensaio",
+   "ano": 2008
+  },
+  {
+   "id": "chadwick2016",
+   "ref": "Chadwick P, Strauss C, Jones AM, et al. Group mindfulness-based intervention for distressing voices: a pragmatic randomised controlled trial. Schizophr Res 2016;175(1-3):168-173.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "louise2018",
+   "ref": "Louise S, Fitzpatrick M, Strauss C, Rossell SL, Thomas N. Mindfulness- and acceptance-based interventions for psychosis: our current understanding and a meta-analysis. Schizophr Res 2018;192:57-63.",
+   "tipo": "metanalise",
+   "ano": 2018
+  },
+  {
+   "id": "crane2013",
+   "ref": "Crane RS, Eames C, Kuyken W, et al. Development and validation of the Mindfulness-Based Interventions: Teaching Assessment Criteria (MBI:TAC). Assessment 2013;20(6):681-688.",
+   "tipo": "artigo",
+   "ano": 2013
+  },
+  {
+   "id": "crane2017",
+   "ref": "Crane RS, Brewer J, Feldman C, et al. What defines mindfulness-based programs? The warp and the weft. Psychol Med 2017;47(6):990-999.",
+   "tipo": "artigo",
+   "ano": 2017
+  },
+  {
+   "id": "demarzo2015",
+   "ref": "Demarzo MMP, Montero-Marin J, Cuijpers P, et al. The efficacy of mindfulness-based interventions in primary care: a meta-analytic review. Ann Fam Med 2015;13(6):573-582.",
+   "tipo": "metanalise",
+   "ano": 2015
+  },
+  {
+   "id": "treleaven2018",
+   "ref": "Treleaven DA. Trauma-sensitive mindfulness: practices for safe and transformative healing. Nova York: W. W. Norton; 2018.",
+   "tipo": "livro",
+   "ano": 2018
+  },
+  {
+   "id": "britton2021",
+   "ref": "Britton WB, Lindahl JR, Cooper DJ, Canby NK, Palitsky R. Defining and measuring meditation-related adverse effects in mindfulness-based programs. Clin Psychol Sci 2021;9(6):1185-1204.",
+   "tipo": "artigo",
+   "ano": 2021
+  },
+  {
+   "id": "pnpic2017",
+   "ref": "Brasil. Ministério da Saúde. Portaria GM/MS nº 849, de 27 de março de 2017. Inclui a Arteterapia, Ayurveda, Biodança, Dança Circular, Meditação, Musicoterapia, Naturopatia, Osteopatia, Quiropraxia, Reflexoterapia, Reiki, Shantala, Terapia Comunitária Integrativa e Yoga à Política Nacional de Práticas Integrativas e Complementares. Diário Oficial da União; 2017.",
+   "tipo": "normativa",
+   "ano": 2017
+  },
+  {
+   "id": "baer2006",
+   "ref": "Baer RA, Smith GT, Hopkins J, Krietemeyer J, Toney L. Using self-report assessment methods to explore facets of mindfulness. Assessment 2006;13(1):27-45.",
+   "tipo": "artigo",
+   "ano": 2006
+  },
+  {
+   "id": "brown2003",
+   "ref": "Brown KW, Ryan RM. The benefits of being present: mindfulness and its role in psychological well-being. J Pers Soc Psychol 2003;84(4):822-848.",
+   "tipo": "artigo",
+   "ano": 2003
+  },
+  {
+   "id": "cohen1983",
+   "ref": "Cohen S, Kamarck T, Mermelstein R. A global measure of perceived stress. J Health Soc Behav 1983;24(4):385-396.",
+   "tipo": "artigo",
+   "ano": 1983
+  }
+ ]
+}

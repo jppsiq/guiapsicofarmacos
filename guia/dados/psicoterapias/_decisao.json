@@ -1,0 +1,1770 @@
+{
+ "introducao": "Qual abordagem indicar? Escolha pelo diagnóstico, com os perfis mais comuns e o papel do psicofármaco, ou pelo perfil do paciente. Os níveis de evidência vêm dos módulos de cada abordagem.",
+ "diagnosticos": [
+  {
+   "condicao": "Depressão",
+   "resumo": "Na depressão leve a moderada, a psicoterapia estruturada tem eficácia comparável à do antidepressivo, e a escolha depende da preferência do paciente, da gravidade, da disponibilidade e do histórico. Nas formas moderadas a graves, a combinação de psicoterapia e fármaco costuma ser preferida.",
+   "alerta": "Antes de escolher, avalie risco de suicídio, episódios prévios de mania ou hipomania (para não tratar bipolar como unipolar) e sintomas psicóticos. Nesses casos o tratamento tem outra estrutura.",
+   "perfis": [
+    {
+     "perfil": "Adulto, episódio leve a moderado",
+     "primeira_linha": [
+      {
+       "id": "tcc",
+       "porque": "Eficácia equivalente à do antidepressivo no tratamento agudo e menor recaída depois do término."
+      },
+      {
+       "id": "ativacao-comportamental",
+       "porque": "Eficácia comparável à da TCC, com treinamento mais simples e aplicável por não especialistas."
+      },
+      {
+       "id": "tip",
+       "porque": "Boa escolha quando há conflito, luto, transição de papel ou isolamento."
+      },
+      {
+       "id": "solucao-problemas",
+       "porque": "Breve e estruturada, útil quando há problemas práticos pesando no humor."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "act",
+       "porque": "Útil quando predominam ruminação e esquiva."
+      },
+      {
+       "id": "mindfulness",
+       "porque": "Em grupo ou digital, para quem prefere esse formato."
+      },
+      {
+       "id": "psicodinamica-breve",
+       "porque": "Para quem busca compreender padrões e conflitos."
+      },
+      {
+       "id": "apoio",
+       "porque": "Quando as demais abordagens não estão disponíveis ou como base do acompanhamento."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "O antidepressivo é uma alternativa equivalente na maioria dos casos e pode ser associado se a resposta for parcial. Quando o paciente prefere a psicoterapia, é razoável começar por ela e reavaliar em 4 a 8 semanas."
+    },
+    {
+     "perfil": "Adulto, episódio moderado a grave",
+     "primeira_linha": [
+      {
+       "id": "tcc",
+       "porque": "A combinação com antidepressivo supera cada tratamento isolado."
+      },
+      {
+       "id": "tip",
+       "porque": "Com adaptações e associada ao fármaco, que tem vantagem nos casos mais graves."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "ativacao-comportamental",
+       "porque": "Útil quando a energia e a concentração limitam tarefas cognitivas, junto ao fármaco."
+      }
+     ],
+     "evitar": [
+      {
+       "id": "mindfulness",
+       "porque": "A MBCT previne recaída em remissão. Não é tratamento do episódio agudo grave."
+      },
+      {
+       "id": "psicodinamica-breve",
+       "porque": "Não indicada como tratamento isolado na depressão grave."
+      }
+     ],
+     "farmaco": "O antidepressivo é a base, e a psicoterapia é associada desde o início ou quando a gravidade permitir. Avalie risco de suicídio, sintomas psicóticos e hipomania prévia."
+    },
+    {
+     "perfil": "Recorrente (três ou mais episódios), em remissão",
+     "primeira_linha": [
+      {
+       "id": "mindfulness",
+       "porque": "A MBCT em grupo reduz o risco de recaída, com efeito mais claro em quem tem sintomas residuais."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "tcc",
+       "porque": "Reduz a recaída em comparação com o antidepressivo suspenso."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Manter o antidepressivo é a estratégia padrão. A MBCT, com apoio à retirada, foi semelhante à manutenção do fármaco em um ensaio, e é opção para quem quer reduzir ou suspender o remédio."
+    },
+    {
+     "perfil": "Idoso",
+     "primeira_linha": [
+      {
+       "id": "solucao-problemas",
+       "porque": "Estruturada, breve e com bons resultados em idosos, inclusive com disfunção executiva."
+      },
+      {
+       "id": "ativacao-comportamental",
+       "porque": "Concreta e adaptável a limitações físicas e sociais."
+      },
+      {
+       "id": "tcc",
+       "porque": "Eficaz em idosos, com adaptações de ritmo e de memória."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "tip",
+       "porque": "Útil em luto, perdas de papel e isolamento."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Associe o fármaco nos casos moderados a graves, com atenção a hiponatremia, quedas e interações."
+    },
+    {
+     "perfil": "Adolescente",
+     "primeira_linha": [
+      {
+       "id": "tcc",
+       "porque": "Primeira escolha com evidência em adolescentes, com envolvimento dos responsáveis."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "tip",
+       "porque": "TIP-A, em 12 sessões, com participação da família."
+      },
+      {
+       "id": "ativacao-comportamental",
+       "porque": "Alternativa quando há pouca energia ou desengajamento."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Em quadros moderados a graves, a fluoxetina é o antidepressivo com mais evidência na faixa etária, com monitorização de ideação suicida. Psicoterapia e fármaco juntos nos casos graves."
+    },
+    {
+     "perfil": "Atenção primária, sem especialista disponível",
+     "primeira_linha": [
+      {
+       "id": "ativacao-comportamental",
+       "porque": "Pode ser aplicada por profissionais não especialistas, com treinamento breve."
+      },
+      {
+       "id": "solucao-problemas",
+       "porque": "Aplicada por profissionais e agentes comunitários de saúde em estudos de atenção primária."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "apoio",
+       "porque": "Amplamente disponível no SUS, para sustentar o acompanhamento."
+      },
+      {
+       "id": "entrevista-motivacional",
+       "porque": "Para a adesão ao tratamento e à mudança de hábitos."
+      }
+     ],
+     "evitar": []
+    },
+    {
+     "perfil": "Com insônia associada",
+     "primeira_linha": [
+      {
+       "id": "tcc-i",
+       "porque": "Associada ao tratamento da depressão, melhora o sono e pode melhorar também os sintomas depressivos."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "ativacao-comportamental",
+       "porque": "Reorganiza a rotina e o ritmo do dia, que costumam estar alterados."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Evite hipnóticos prolongados. Escolha antidepressivos com perfil sedativo (por exemplo, mirtazapina ou trazodona em dose baixa) quando a insônia for muito importante."
+    }
+   ]
+  },
+  {
+   "condicao": "Depressão pós-parto",
+   "resumo": "Na depressão em gestantes e puérperas, a psicoterapia estruturada é primeira linha nas formas leves a moderadas e permite evitar ou adiar o fármaco, o que pesa na gestação e na lactação.",
+   "perfis": [
+    {
+     "perfil": "Gestante ou puérpera, leve a moderada",
+     "primeira_linha": [
+      {
+       "id": "tip",
+       "porque": "Estudos específicos em gestantes e puérperas, com eficácia comparável à de outras intervenções."
+      },
+      {
+       "id": "tcc",
+       "porque": "Eficaz na depressão perinatal, com adaptações para a rotina com o bebê."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "Se for necessário fármaco, pondere benefício e risco para a gestação e a lactação. A sertralina costuma ser a escolha mais usada em lactação."
+    },
+    {
+     "perfil": "Grave, com psicose, ideação suicida ou risco para o bebê",
+     "primeira_linha": [
+      {
+       "id": "tcc",
+       "porque": "Como parte de um plano combinado, e não como tratamento isolado."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [
+      {
+       "id": "mindfulness",
+       "porque": "Não indicada como tratamento isolado em quadro grave."
+      }
+     ],
+     "farmaco": "Nas formas graves, o tratamento farmacológico, a avaliação de risco e, se preciso, a internação têm prioridade. Psicose puerperal é emergência psiquiátrica."
+    }
+   ]
+  },
+  {
+   "condicao": "Depressão resistente",
+   "resumo": "Antes de considerar a depressão resistente, confirme o diagnóstico, a adesão, a dose e o tempo de uso, o uso de substâncias, a comorbidade clínica e a possibilidade de bipolaridade.",
+   "perfis": [
+    {
+     "perfil": "Resposta parcial ou ausente a antidepressivos adequados",
+     "primeira_linha": [
+      {
+       "id": "tcc",
+       "porque": "Em resposta parcial ou ausente, a TCC associada ao fármaco melhorou os resultados em ensaios."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "ativacao-comportamental",
+       "porque": "Evidência inicial como adjuvante."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Associar psicoterapia é uma estratégia com evidência junto às demais (potencialização, troca de classe, esketamina, outras medidas biológicas)."
+    }
+   ]
+  },
+  {
+   "condicao": "Depressão bipolar",
+   "resumo": "Na depressão bipolar, a psicoterapia é adjuvante e não substitui o estabilizador de humor ou o antipsicótico, que são a base. A psicoeducação estruturada é a intervenção psicossocial com evidência mais consistente no transtorno bipolar, mas este guia não traz um módulo próprio para ela.",
+   "perfis": [
+    {
+     "perfil": "Depressão bipolar aguda",
+     "primeira_linha": [
+      {
+       "id": "tip",
+       "porque": "Terapia interpessoal e de ritmo social como adjuvante, com estabilização de rotinas e do sono. No CANMAT 2018 é terceira linha na depressão bipolar, atrás da TCC e da terapia focada na família (segunda linha)."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "ativacao-comportamental",
+       "porque": "Evidência limitada, como apoio."
+      }
+     ],
+     "evitar": [
+      {
+       "id": "mindfulness",
+       "porque": "Não indicada como tratamento do episódio agudo."
+      }
+     ],
+     "farmaco": "Evite antidepressivo em monoterapia. Use o estabilizador de humor ou o antipsicótico com perfil antidepressivo, conforme as fichas."
+    }
+   ]
+  },
+  {
+   "condicao": "Manutenção bipolar",
+   "resumo": "Na fase de manutenção, o foco é prevenir recaídas, regularizar o ritmo e tratar sintomas residuais. A psicoeducação estruturada é a base psicossocial, e não tem módulo neste guia.",
+   "perfis": [
+    {
+     "perfil": "Eutímico, com sintomas residuais, insônia ou queixas cognitivas",
+     "primeira_linha": [
+      {
+       "id": "tip",
+       "porque": "Terapia interpessoal e de ritmo social, para estabilizar a rotina e as relações. No CANMAT 2018 é terceira linha na manutenção, atrás da psicoeducação (primeira) e da TCC e da terapia focada na família (segunda)."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "tcc-i",
+       "porque": "Quando há insônia, que é gatilho de episódios."
+      },
+      {
+       "id": "remediacao-cognitiva",
+       "porque": "Para queixas cognitivas com prejuízo funcional."
+      },
+      {
+       "id": "mindfulness",
+       "porque": "Em grupo, para sintomas residuais de humor e ansiedade."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Manter o estabilizador de humor com adesão. Use a EM quando houver ambivalência sobre o tratamento."
+    }
+   ]
+  },
+  {
+   "condicao": "TAG",
+   "resumo": "Na ansiedade generalizada, a TCC e os antidepressivos têm eficácia semelhante, e a escolha depende da preferência, da gravidade e da disponibilidade.",
+   "perfis": [
+    {
+     "perfil": "Adulto",
+     "primeira_linha": [
+      {
+       "id": "tcc-ansiedade",
+       "porque": "Intervenção com melhor evidência: reestruturação da preocupação, relaxamento e exposição."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "act",
+       "porque": "Alternativa quando predominam preocupação, esquiva e inflexibilidade."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "ISRS e IRSN (escitalopram, sertralina, venlafaxina, duloxetina) são opções de primeira linha, e a combinação é razoável nos casos mais graves. Evite o uso prolongado de benzodiazepínicos."
+    },
+    {
+     "perfil": "Idoso",
+     "primeira_linha": [
+      {
+       "id": "tcc-ansiedade",
+       "porque": "Eficaz em idosos, com adaptações."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "Evite benzodiazepínicos pelo risco de quedas e de prejuízo cognitivo."
+    }
+   ]
+  },
+  {
+   "condicao": "Transtorno de pânico",
+   "resumo": "A TCC para pânico, com psicoeducação, reestruturação do medo de sensações corporais e exposição interoceptiva e in vivo, é a abordagem com maior evidência.",
+   "perfis": [
+    {
+     "perfil": "Adulto, com ou sem agorafobia",
+     "primeira_linha": [
+      {
+       "id": "tcc-ansiedade",
+       "porque": "Primeira escolha, com resultados duradouros após o término."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "psicodinamica-breve",
+       "porque": "Psicoterapia psicodinâmica focada no pânico, para quem prefere essa linha."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "ISRS e IRSN são a primeira linha farmacológica, e a combinação é opção nos casos graves ou com agorafobia importante. Evite benzodiazepínicos como tratamento principal."
+    }
+   ]
+  },
+  {
+   "condicao": "Fobia social",
+   "resumo": "A TCC com exposição e reestruturação cognitiva é a intervenção psicossocial de primeira escolha, em formato individual ou em grupo.",
+   "perfis": [
+    {
+     "perfil": "Adulto",
+     "primeira_linha": [
+      {
+       "id": "tcc-ansiedade",
+       "porque": "Primeira escolha, com exposição gradual e experimentos comportamentais."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "psicodinamica-breve",
+       "porque": "Alternativa, para quem prefere abordar padrões relacionais."
+      },
+      {
+       "id": "tip",
+       "porque": "Evidência inicial, quando há déficits e conflitos interpessoais."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "ISRS e IRSN são a primeira linha farmacológica. Em fobia limitada ao desempenho, o propranolol sob demanda é opção."
+    }
+   ]
+  },
+  {
+   "condicao": "Ansiedade de desempenho",
+   "resumo": "Na ansiedade de desempenho (falar em público, provas, apresentações), técnicas cognitivo-comportamentais breves e a exposição gradual são a base.",
+   "perfis": [
+    {
+     "perfil": "Adulto com ansiedade em situações específicas de desempenho",
+     "primeira_linha": [
+      {
+       "id": "tcc-ansiedade",
+       "porque": "Treino de exposição, reestruturação do medo da avaliação e controle da respiração."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "Em situações pontuais e previsíveis, o propranolol sob demanda é uma opção, sem substituir o treino psicológico."
+    }
+   ]
+  },
+  {
+   "condicao": "Transtornos de ansiedade",
+   "resumo": "Para ansiedades de manifestação mista ou ainda não especificadas, a TCC é a abordagem de maior evidência, e outras abordagens são alternativas conforme o perfil.",
+   "perfis": [
+    {
+     "perfil": "Adulto",
+     "primeira_linha": [
+      {
+       "id": "tcc",
+       "porque": "Eficaz no conjunto dos transtornos de ansiedade."
+      },
+      {
+       "id": "tcc-ansiedade",
+       "porque": "Protocolos específicos por transtorno."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "mindfulness",
+       "porque": "Em grupo ou digital, para ansiedade e preocupação."
+      },
+      {
+       "id": "act",
+       "porque": "Quando há esquiva e inflexibilidade."
+      },
+      {
+       "id": "emdr",
+       "porque": "Quando há memórias traumáticas ligadas à ansiedade (evidência limitada)."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "ISRS e IRSN são a primeira linha farmacológica, e a psicoterapia pode ser escolhida isoladamente nos casos leves a moderados."
+    },
+    {
+     "perfil": "Criança e adolescente",
+     "primeira_linha": [
+      {
+       "id": "tcc-ansiedade",
+       "porque": "TCC com evidência sólida em crianças e adolescentes, com envolvimento dos responsáveis."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "Em casos moderados a graves, a sertralina e outros ISRS, com combinação com TCC, são opção, com monitorização."
+    },
+    {
+     "perfil": "Ansiedade de doença (preocupação excessiva com a saúde)",
+     "primeira_linha": [
+      {
+       "id": "tcc-toc",
+       "porque": "Exposição e prevenção de resposta adaptadas à ansiedade de doença."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "tcc",
+       "porque": "Reestruturação das crenças sobre sintomas corporais."
+      }
+     ],
+     "evitar": []
+    },
+    {
+     "perfil": "Atenção primária, transtornos mentais comuns",
+     "primeira_linha": [],
+     "alternativas": [
+      {
+       "id": "solucao-problemas",
+       "porque": "Estruturada e aplicável por equipes de atenção primária."
+      },
+      {
+       "id": "apoio",
+       "porque": "Amplamente disponível no SUS."
+      }
+     ],
+     "evitar": []
+    }
+   ]
+  },
+  {
+   "condicao": "TOC",
+   "resumo": "A TCC com exposição e prevenção de resposta (EPR) é a abordagem de primeira linha, com ou sem ISRS, e a escolha da combinação depende da gravidade e do acesso.",
+   "perfis": [
+    {
+     "perfil": "Adulto",
+     "primeira_linha": [
+      {
+       "id": "tcc-toc",
+       "porque": "Exposição e prevenção de resposta é o tratamento psicoterápico com maior evidência."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "ISRS em doses altas e por tempo adequado, ou clomipramina, são a opção farmacológica. A combinação é preferida em casos moderados a graves."
+    },
+    {
+     "perfil": "Criança e adolescente",
+     "primeira_linha": [
+      {
+       "id": "tcc-toc",
+       "porque": "Com participação da família, para reduzir a acomodação aos rituais."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "Em quadros moderados a graves, associe ISRS."
+    },
+    {
+     "perfil": "Resposta parcial ao ISRS",
+     "primeira_linha": [
+      {
+       "id": "tcc-toc",
+       "porque": "Acrescentar EPR melhora a resposta em quem responde só em parte ao fármaco."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "Antes de aumentar ou trocar o fármaco, acrescente a EPR, se possível."
+    },
+    {
+     "perfil": "Não tolera ou recusa a exposição",
+     "primeira_linha": [],
+     "alternativas": [
+      {
+       "id": "act",
+       "porque": "Alternativa com evidência inicial, que trabalha a relação com os pensamentos e a esquiva."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Mantenha o fármaco e tente retomar a EPR em ritmo gradual, após o preparo e a EM."
+    }
+   ]
+  },
+  {
+   "condicao": "Espectro obsessivo",
+   "resumo": "Em transtornos relacionados ao TOC (dismórfico corporal, tricotilomania, escoriação), as técnicas de exposição e de reversão de hábito têm evidência.",
+   "perfis": [
+    {
+     "perfil": "Adulto",
+     "primeira_linha": [
+      {
+       "id": "tcc-toc",
+       "porque": "Exposição e prevenção de resposta, e reversão de hábito, conforme o transtorno."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "No transtorno dismórfico corporal, os ISRS têm evidência. Na tricotilomania e na escoriação, a evidência de fármacos é limitada, e a n-acetilcisteína tem estudos favoráveis."
+    }
+   ]
+  },
+  {
+   "condicao": "TEPT",
+   "resumo": "Psicoterapias focadas no trauma são a primeira linha no TEPT, e os fármacos são opção quando elas não estão disponíveis, quando o paciente prefere ou quando há comorbidade importante.",
+   "alerta": "Antes de iniciar a terapia do trauma, avalie segurança atual (violência em curso), risco de suicídio, dissociação, psicose e uso de substâncias.",
+   "perfis": [
+    {
+     "perfil": "Adulto, evento único ou repetido",
+     "primeira_linha": [
+      {
+       "id": "pe-cpt",
+       "porque": "Exposição prolongada ou processamento cognitivo, com eficácia semelhante entre si e ganhos duradouros."
+      },
+      {
+       "id": "emdr",
+       "porque": "Eficaz, sem exigir relato detalhado do evento nem tarefas de casa longas."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "apoio",
+       "porque": "Terapia centrada no presente, com menor eficácia do que as focadas no trauma."
+      },
+      {
+       "id": "tcc-i",
+       "porque": "Para a insônia e os pesadelos, como adjuvante."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Sertralina, paroxetina e venlafaxina são as opções farmacológicas. Evite benzodiazepínicos, que não são recomendados no TEPT."
+    },
+    {
+     "perfil": "Trauma complexo, instabilidade, autolesão",
+     "primeira_linha": [
+      {
+       "id": "pe-cpt",
+       "porque": "Com preparo e ritmo ajustados, depois de estabilizar o paciente."
+      },
+      {
+       "id": "emdr",
+       "porque": "Com fase de preparação e estabilização mais longa."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "dbt",
+       "porque": "Ensaios com TEPT complexo após abuso na infância e com instabilidade."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Trate comorbidades e sintomas-alvo com cautela, evitando polifarmácia e benzodiazepínicos."
+    },
+    {
+     "perfil": "Com insônia e pesadelos",
+     "primeira_linha": [
+      {
+       "id": "pe-cpt",
+       "porque": "Reduz os pesadelos junto com o TEPT."
+      },
+      {
+       "id": "emdr",
+       "porque": "Reduz os pesadelos junto com o TEPT."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "tcc-i",
+       "porque": "Trata a insônia em paralelo à terapia do trauma."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "A prazosina tem resultados mistos nos pesadelos. Evite hipnóticos prolongados."
+    },
+    {
+     "perfil": "Com uso de álcool ou de outras substâncias",
+     "primeira_linha": [
+      {
+       "id": "entrevista-motivacional",
+       "porque": "Prepara o paciente e sustenta o engajamento."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "pe-cpt",
+       "porque": "Em programas integrados, com adaptações e articulação com serviços de dependência."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Naltrexona para a dependência de álcool, associada à terapia do trauma."
+    },
+    {
+     "perfil": "Psicose comórbida",
+     "primeira_linha": [],
+     "alternativas": [
+      {
+       "id": "emdr",
+       "porque": "Em pacientes estáveis, com equipe e treinamento específico."
+      },
+      {
+       "id": "pe-cpt",
+       "porque": "Em pacientes estáveis, com equipe e treinamento específico."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Mantenha o antipsicótico e acompanhe sintomas positivos e risco."
+    }
+   ]
+  },
+  {
+   "condicao": "Insônia",
+   "resumo": "A TCC para insônia (TCC-I) é o tratamento de primeira linha em adultos e idosos, com eficácia duradoura. Hipnóticos são reservados ao curto prazo.",
+   "perfis": [
+    {
+     "perfil": "Adulto ou idoso com insônia crônica",
+     "primeira_linha": [
+      {
+       "id": "tcc-i",
+       "porque": "Restrição do sono, controle de estímulos, reestruturação cognitiva e higiene do sono."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "mindfulness",
+       "porque": "Em grupo, para insônia crônica e ruminação noturna."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Use hipnóticos por curto prazo e com plano de retirada. A melatonina e outros fármacos são opções em subgrupos."
+    },
+    {
+     "perfil": "Com depressão, ansiedade, TEPT ou dor",
+     "primeira_linha": [
+      {
+       "id": "tcc-i",
+       "porque": "Associada ao tratamento da condição de base, melhora o sono e favorece a recuperação."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "Escolha o fármaco de base considerando o efeito sobre o sono."
+    },
+    {
+     "perfil": "Usuário crônico de hipnótico ou benzodiazepínico",
+     "primeira_linha": [
+      {
+       "id": "tcc-i",
+       "porque": "Apoia a redução gradual e a retirada do fármaco."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "entrevista-motivacional",
+       "porque": "Explora o medo e a ambivalência, e sustenta o plano de retirada."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Reduza o fármaco de modo gradual, em pequenas etapas, com pausas quando necessário."
+    }
+   ]
+  },
+  {
+   "condicao": "TPB (borderline)",
+   "resumo": "As psicoterapias especializadas são o tratamento principal do transtorno de personalidade borderline, e o fármaco é adjuvante, dirigido a sintomas-alvo e comorbidades.",
+   "perfis": [
+    {
+     "perfil": "Adulto com autolesão, tentativas de suicídio e desregulação emocional",
+     "primeira_linha": [
+      {
+       "id": "dbt",
+       "porque": "Tratamento com maior evidência, em formato completo, com terapia individual, grupo de habilidades e coaching telefônico."
+      },
+      {
+       "id": "mbt",
+       "porque": "Alternativa especializada, com bons resultados em hospital-dia e ambulatório."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "esquema",
+       "porque": "Em adultos, com evidência favorável e menor volume de estudos."
+      },
+      {
+       "id": "apoio",
+       "porque": "Psicoterapia de apoio estruturada, quando as especializadas não estão disponíveis."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Não há fármaco que trate o núcleo do transtorno. Use fármacos para sintomas-alvo e comorbidades, evitando polifarmácia e benzodiazepínicos."
+    },
+    {
+     "perfil": "Adolescente",
+     "primeira_linha": [
+      {
+       "id": "dbt",
+       "porque": "DBT-A, com participação da família."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "mbt",
+       "porque": "MBT-A, em adolescentes com autolesão e sintomas depressivos."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Priorize a psicoterapia e evite polifarmácia."
+    }
+   ]
+  },
+  {
+   "condicao": "Autolesão",
+   "resumo": "A autolesão sem intenção suicida e as tentativas repetidas respondem a psicoterapias que ensinam regulação emocional e tolerância ao mal-estar, e exigem avaliação de risco a cada contato.",
+   "alerta": "Nunca ensine substitutos que usam dor ou desconforto físico. Avalie risco de suicídio, use plano de segurança e envolva a família.",
+   "perfis": [
+    {
+     "perfil": "Adulto com autolesão repetida",
+     "primeira_linha": [
+      {
+       "id": "dbt",
+       "porque": "Reduz autolesão e tentativas, sobretudo em borderline."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "mbt",
+       "porque": "Alternativa especializada."
+      },
+      {
+       "id": "solucao-problemas",
+       "porque": "Para tentativas repetidas, com treino de resolução de problemas."
+      }
+     ],
+     "evitar": []
+    },
+    {
+     "perfil": "Adolescente com autolesão",
+     "primeira_linha": [
+      {
+       "id": "dbt",
+       "porque": "DBT-A, com a família."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "mbt",
+       "porque": "MBT-A."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Os fármacos têm papel limitado. Trate depressão e ansiedade comórbidas."
+    }
+   ]
+  },
+  {
+   "condicao": "Suicídio",
+   "resumo": "A psicoterapia é um componente do cuidado, ao lado da avaliação de risco, do plano de segurança, da restrição de acesso a meios e do tratamento da condição de base.",
+   "alerta": "A psicoterapia não substitui avaliação de risco, plano de segurança, restrição de acesso a meios letais e tratamento da condição de base. Em risco iminente, priorize proteção e internação.",
+   "perfis": [
+    {
+     "perfil": "Tentativa recente ou ideação persistente",
+     "primeira_linha": [
+      {
+       "id": "dbt",
+       "porque": "Reduz tentativas e hospitalizações por motivos suicidas em borderline e em adolescentes com ideação."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "tcc",
+       "porque": "Protocolo breve com plano de segurança após tentativa recente."
+      },
+      {
+       "id": "mbt",
+       "porque": "Em borderline com tentativas de suicídio."
+      },
+      {
+       "id": "solucao-problemas",
+       "porque": "Em idosos com depressão e disfunção executiva."
+      },
+      {
+       "id": "apoio",
+       "porque": "No manejo da crise e na manutenção do vínculo."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Considere lítio em transtornos do humor e clozapina na esquizofrenia com risco persistente, e limite a quantidade de fármacos dispensados quando houver risco."
+    }
+   ]
+  },
+  {
+   "condicao": "Transtornos de personalidade",
+   "resumo": "As evidências são mais consistentes no borderline (ver TPB). Para os transtornos do grupo C, há ensaios com terapias de esquema e psicodinâmica, de menor porte.",
+   "perfis": [
+    {
+     "perfil": "Grupo C (evitativa, dependente, obsessivo-compulsiva)",
+     "primeira_linha": [
+      {
+       "id": "esquema",
+       "porque": "Ensaios mostram benefício, com trabalho sobre esquemas e modos."
+      },
+      {
+       "id": "psicodinamica-breve",
+       "porque": "Alternativa, com foco em padrões relacionais."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "Trate comorbidades (depressão, ansiedade) conforme as fichas e evite polifarmácia."
+    },
+    {
+     "perfil": "Borderline com personalidade antissocial comórbida",
+     "primeira_linha": [],
+     "alternativas": [
+      {
+       "id": "mbt",
+       "porque": "Estudos com MBT em borderline e personalidade antissocial comórbida."
+      }
+     ],
+     "evitar": []
+    }
+   ]
+  },
+  {
+   "condicao": "Bulimia nervosa",
+   "resumo": "A TCC para transtornos alimentares (CBT-E) é a psicoterapia de primeira linha na bulimia e na compulsão alimentar em adultos.",
+   "perfis": [
+    {
+     "perfil": "Adulto",
+     "primeira_linha": [
+      {
+       "id": "tcc-e",
+       "porque": "Primeira linha, com automonitoramento, alimentação regular e trabalho sobre crenças."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "tip",
+       "porque": "Alternativa com eficácia a longo prazo semelhante."
+      },
+      {
+       "id": "dbt",
+       "porque": "Quando há desregulação emocional importante."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "A fluoxetina em doses mais altas tem evidência e pode ser associada."
+    },
+    {
+     "perfil": "Adolescente",
+     "primeira_linha": [
+      {
+       "id": "tcc-e",
+       "porque": "Com envolvimento da família. O NICE indica primeiro a terapia familiar focada na bulimia (FT-BN), sem módulo neste guia, e a TCC-E individual quando ela não é aceita ou não funciona."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "Psicoterapia primeiro. Fármaco com cautela."
+    }
+   ]
+  },
+  {
+   "condicao": "Compulsão alimentar",
+   "resumo": "A TCC para transtornos alimentares é a abordagem de primeira linha, com resultados duradouros.",
+   "perfis": [
+    {
+     "perfil": "Adulto",
+     "primeira_linha": [
+      {
+       "id": "tcc-e",
+       "porque": "Primeira linha, com regularização da alimentação e trabalho sobre peso, forma e emoções."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "tip",
+       "porque": "Alternativa, com bons resultados."
+      },
+      {
+       "id": "dbt",
+       "porque": "Quando há desregulação emocional importante."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "A lisdexanfetamina tem evidência na compulsão alimentar, e ISRS e topiramato têm evidência menor. Em casos com obesidade, discuta o tratamento do peso."
+    }
+   ]
+  },
+  {
+   "condicao": "Anorexia nervosa",
+   "resumo": "O nível de cuidado depende do estado nutricional e do risco clínico. Em adolescentes, a terapia familiar (FBT) é a primeira linha, e este guia não traz um módulo próprio para ela.",
+   "alerta": "Avalie risco clínico (frequência cardíaca, eletrólitos, IMC) a cada consulta. Em risco clínico grave, a internação tem prioridade.",
+   "perfis": [
+    {
+     "perfil": "Adulto",
+     "primeira_linha": [
+      {
+       "id": "tcc-e",
+       "porque": "Estruturada, com recuperação do peso e trabalho sobre as crenças."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "psicodinamica-breve",
+       "porque": "Terapia psicodinâmica focal, em adultos."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Não há fármaco que trate o núcleo da doença. A olanzapina pode ser considerada em casos selecionados."
+    },
+    {
+     "perfil": "Adolescente",
+     "primeira_linha": [],
+     "alternativas": [
+      {
+       "id": "tcc-e",
+       "porque": "Com participação da família, quando a FBT não está disponível."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Priorize recuperação nutricional e apoio da família."
+    }
+   ]
+  },
+  {
+   "condicao": "Esquizofrenia",
+   "resumo": "O antipsicótico é a base do tratamento. As intervenções psicossociais são adjuvantes e dirigidas a alvos específicos. A psicoeducação familiar reduz recaídas e é recomendada pelas diretrizes, mas este guia não traz módulo próprio para ela.",
+   "perfis": [
+    {
+     "perfil": "Sintomas positivos persistentes apesar do antipsicótico",
+     "primeira_linha": [
+      {
+       "id": "tcc-psicoses",
+       "porque": "Reduz o sofrimento e a convicção de delírios e vozes, como adjuvante."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "act",
+       "porque": "Reduz o sofrimento associado aos sintomas."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Reavalie a adesão e a dose. Considere clozapina na esquizofrenia resistente."
+    },
+    {
+     "perfil": "Déficit cognitivo e metas funcionais (estudo, trabalho)",
+     "primeira_linha": [
+      {
+       "id": "remediacao-cognitiva",
+       "porque": "Melhora a cognição e o funcionamento, com maior efeito quando associada à reabilitação psicossocial."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "tcc-psicoses",
+       "porque": "Para sintomas negativos persistentes, com efeito menor."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Os antipsicóticos têm pouco efeito sobre a cognição. Evite anticolinérgicos desnecessários."
+    },
+    {
+     "perfil": "Primeiro episódio ou fase precoce",
+     "primeira_linha": [
+      {
+       "id": "tcc-psicoses",
+       "porque": "Como adjuvante, na fase precoce."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "apoio",
+       "porque": "Mantém o vínculo e o acompanhamento."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Antipsicótico em dose baixa e monitorização, com plano de longo prazo."
+    },
+    {
+     "perfil": "Recusa o antipsicótico ou tem pouca adesão",
+     "primeira_linha": [
+      {
+       "id": "entrevista-motivacional",
+       "porque": "Explora a visão do paciente sobre o tratamento e favorece decisões compartilhadas."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "tcc-psicoses",
+       "porque": "Alternativa para quem recusa o fármaco, com evidência limitada."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Discuta simplificação do esquema e formulações injetáveis de longa ação."
+    },
+    {
+     "perfil": "Trauma comórbido",
+     "primeira_linha": [],
+     "alternativas": [
+      {
+       "id": "emdr",
+       "porque": "Em pacientes estáveis, com treinamento específico."
+      },
+      {
+       "id": "pe-cpt",
+       "porque": "Em pacientes estáveis, com treinamento específico."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Mantenha o antipsicótico e acompanhe os sintomas durante a terapia do trauma."
+    }
+   ]
+  },
+  {
+   "condicao": "Esquizofrenia resistente",
+   "resumo": "Na esquizofrenia resistente, a clozapina é o tratamento de escolha, e a TCC para psicoses é adjuvante nos sintomas persistentes.",
+   "perfis": [
+    {
+     "perfil": "Sintomas persistentes apesar de antipsicótico em dose e tempo adequados",
+     "primeira_linha": [
+      {
+       "id": "tcc-psicoses",
+       "porque": "Adjuvante, inclusive em pacientes em uso de clozapina."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "Clozapina, com monitorização hematológica. Reavalie a adesão antes de rotular resistência."
+    }
+   ]
+  },
+  {
+   "condicao": "Tiques e Tourette",
+   "resumo": "A intervenção comportamental abrangente para tiques (CBIT) é primeira linha em crianças, adolescentes e adultos com tiques que causam sofrimento ou prejuízo.",
+   "perfis": [
+    {
+     "perfil": "Criança ou adolescente",
+     "primeira_linha": [
+      {
+       "id": "cbit",
+       "porque": "Reversão de hábito, treino de consciência, manejo de contingências e reorganização do ambiente."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "Fármacos (guanfacina, clonidina, aripiprazol, risperidona) são reservados a tiques graves ou à resposta insuficiente."
+    },
+    {
+     "perfil": "Adulto",
+     "primeira_linha": [
+      {
+       "id": "cbit",
+       "porque": "Evidência favorável, com adaptações."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "Fármacos para tiques graves, conforme as fichas."
+    }
+   ]
+  },
+  {
+   "condicao": "Alcoolismo",
+   "resumo": "A entrevista motivacional é a intervenção breve com melhor evidência no uso de risco e na dependência leve a moderada. Na dependência moderada a grave, ela é porta de entrada e apoio. TCC para dependência e prevenção de recaída completam o cuidado, e este guia não traz módulo para elas.",
+   "perfis": [
+    {
+     "perfil": "Uso de risco, uso nocivo ou dependência leve a moderada",
+     "primeira_linha": [
+      {
+       "id": "entrevista-motivacional",
+       "porque": "Intervenção breve, em 1 a 4 sessões, com resultados semelhantes aos de tratamentos mais longos."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "act",
+       "porque": "Evidência inicial em transtornos por uso de substâncias."
+      },
+      {
+       "id": "mindfulness",
+       "porque": "Evidência inicial, como adjuvante na prevenção de recaída."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Naltrexona e acamprosato como opções, e dissulfiram com supervisão em pacientes motivados."
+    },
+    {
+     "perfil": "Dependência moderada a grave, em tratamento especializado",
+     "primeira_linha": [
+      {
+       "id": "entrevista-motivacional",
+       "porque": "Como porta de entrada, apoio à adesão e ao fármaco."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "Avalie risco de abstinência e use desintoxicação supervisionada quando necessário, com fármaco e acompanhamento."
+    },
+    {
+     "perfil": "Com TEPT",
+     "primeira_linha": [
+      {
+       "id": "entrevista-motivacional",
+       "porque": "Prepara e mantém o engajamento."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "pe-cpt",
+       "porque": "Em programas integrados, com adaptações e articulação com serviços de dependência."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Naltrexona para o álcool, associada à terapia do trauma."
+    }
+   ]
+  },
+  {
+   "condicao": "Tabagismo",
+   "resumo": "O apoio comportamental, associado ao fármaco, aumenta a cessação em relação a cada um isolado.",
+   "perfis": [
+    {
+     "perfil": "Fumante que quer parar, ou está ambivalente",
+     "primeira_linha": [
+      {
+       "id": "entrevista-motivacional",
+       "porque": "Aconselhamento motivacional, com benefício modesto e variável."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "act",
+       "porque": "Em intervenção presencial ou por aplicativo."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Reposição de nicotina, vareniclina e bupropiona, combinadas ao apoio comportamental."
+    }
+   ]
+  },
+  {
+   "condicao": "Cannabis",
+   "resumo": "Não há fármaco aprovado para o transtorno por uso de cannabis, e as intervenções psicossociais são o tratamento principal.",
+   "perfis": [
+    {
+     "perfil": "Adolescente ou adulto com uso problemático",
+     "primeira_linha": [
+      {
+       "id": "entrevista-motivacional",
+       "porque": "Intervenção motivacional, combinada a TCC e manejo de contingências, com efeitos de curto a médio prazo."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "Trate comorbidades e sintomas de abstinência (insônia, irritabilidade), evitando benzodiazepínicos prolongados."
+    }
+   ]
+  },
+  {
+   "condicao": "Cocaína e estimulantes",
+   "resumo": "Para cocaína, crack e estimulantes, a EM melhora o engajamento e é usada junto com TCC, manejo de contingências e acompanhamento intensivo, que não têm módulo neste guia.",
+   "perfis": [
+    {
+     "perfil": "Adulto com uso nocivo ou dependência",
+     "primeira_linha": [
+      {
+       "id": "entrevista-motivacional",
+       "porque": "Como porta de entrada e para adesão ao tratamento."
+      }
+     ],
+     "alternativas": [],
+     "evitar": [],
+     "farmaco": "Não há fármaco aprovado para a dependência. Trate comorbidades e riscos."
+    }
+   ]
+  },
+  {
+   "condicao": "Jogo patológico",
+   "resumo": "A TCC específica é a psicoterapia de primeira linha no transtorno do jogo, e este guia não traz módulo próprio para ela.",
+   "perfis": [
+    {
+     "perfil": "Adulto com jogo problemático ou transtorno do jogo",
+     "primeira_linha": [],
+     "alternativas": [
+      {
+       "id": "entrevista-motivacional",
+       "porque": "Intervenção breve e preparo para outros tratamentos."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Trate comorbidades (depressão, ansiedade, uso de substâncias). A naltrexona tem estudos favoráveis em casos selecionados."
+    }
+   ]
+  },
+  {
+   "condicao": "Dor crônica",
+   "resumo": "Na dor crônica, as psicoterapias ajudam no funcionamento e na relação com a dor, mais do que na intensidade.",
+   "perfis": [
+    {
+     "perfil": "Adulto com dor crônica",
+     "primeira_linha": [
+      {
+       "id": "act",
+       "porque": "Melhora a função e o sofrimento, com evidência em dor crônica."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "tcc",
+       "porque": "Como adjuvante."
+      },
+      {
+       "id": "mindfulness",
+       "porque": "Em grupo, para dor e estresse."
+      },
+      {
+       "id": "tcc-i",
+       "porque": "Quando há insônia associada."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Duloxetina e amitriptilina, em dor neuropática e dor nociplástica. Evite benzodiazepínicos e opioides prolongados."
+    }
+   ]
+  },
+  {
+   "condicao": "Fibromialgia",
+   "resumo": "Na fibromialgia, combine exercício, educação sobre a dor e psicoterapia, com fármaco quando necessário.",
+   "perfis": [
+    {
+     "perfil": "Adulto com fibromialgia",
+     "primeira_linha": [],
+     "alternativas": [
+      {
+       "id": "act",
+       "porque": "Evidência favorável, com menos estudos."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Duloxetina, pregabalina e amitriptilina têm evidência, de acordo com o perfil."
+    }
+   ]
+  },
+  {
+   "condicao": "TDAH",
+   "resumo": "No TDAH em adultos, o fármaco é a base, e a TCC é adjuvante para a organização e o planejamento.",
+   "alerta": "Em crianças, o treino parental é a intervenção psicossocial de primeira linha, e este guia não traz módulo próprio para ele.",
+   "perfis": [
+    {
+     "perfil": "Adulto com sintomas persistentes sob fármaco",
+     "primeira_linha": [],
+     "alternativas": [
+      {
+       "id": "tcc",
+       "porque": "TCC voltada à organização, ao planejamento e à procrastinação, como adjuvante."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Metilfenidato, lisdexanfetamina e atomoxetina, conforme as fichas."
+    }
+   ]
+  },
+  {
+   "condicao": "Dependência de benzodiazepínicos",
+   "resumo": "A retirada gradual, com apoio psicológico, aumenta as chances de sucesso.",
+   "perfis": [
+    {
+     "perfil": "Uso prolongado, com ansiedade ou insônia de base",
+     "primeira_linha": [
+      {
+       "id": "tcc-i",
+       "porque": "Apoia a retirada em quem usa para dormir."
+      },
+      {
+       "id": "tcc-ansiedade",
+       "porque": "Apoia a retirada em quem usa por ansiedade."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "entrevista-motivacional",
+       "porque": "Explora o medo e a ambivalência, e sustenta o plano de retirada."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Redução gradual, em pequenas etapas, com pausas quando necessário. Evite a retirada abrupta."
+    }
+   ]
+  },
+  {
+   "condicao": "Estresse crônico e esgotamento",
+   "resumo": "Para estresse crônico e esgotamento ocupacional, intervenções psicológicas breves reduzem os sintomas, e medidas no trabalho são parte do tratamento.",
+   "perfis": [
+    {
+     "perfil": "Trabalhador com estresse ocupacional",
+     "primeira_linha": [
+      {
+       "id": "tcc-ansiedade",
+       "porque": "Reduz o estresse e a ansiedade, com treino de manejo."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "mindfulness",
+       "porque": "Em grupo."
+      },
+      {
+       "id": "act",
+       "porque": "Alternativa, com foco em valores e flexibilidade."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Trate depressão e ansiedade comórbidas. O fármaco não trata o esgotamento em si."
+    }
+   ]
+  },
+  {
+   "condicao": "Transtorno de sintomas somáticos",
+   "resumo": "Em sintomas físicos sem explicação médica completa, a TCC reduz o sofrimento e o uso de serviços, e a aliança com o paciente é decisiva.",
+   "perfis": [
+    {
+     "perfil": "Adulto",
+     "primeira_linha": [
+      {
+       "id": "tcc",
+       "porque": "Reduz a preocupação com os sintomas e melhora o funcionamento."
+      }
+     ],
+     "alternativas": [
+      {
+       "id": "psicodinamica-breve",
+       "porque": "Alternativa, com foco em emoções e relações."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Antidepressivos para depressão e ansiedade comórbidas. Evite benzodiazepínicos e analgésicos prolongados."
+    }
+   ]
+  },
+  {
+   "condicao": "Luto prolongado",
+   "resumo": "O luto prolongado tem terapia específica com melhor evidência, que não tem módulo neste guia. A terapia interpessoal é alternativa, com evidência inicial.",
+   "perfis": [
+    {
+     "perfil": "Adulto",
+     "primeira_linha": [],
+     "alternativas": [
+      {
+       "id": "tip",
+       "porque": "Evidência inicial em luto complicado ou prolongado."
+      }
+     ],
+     "evitar": [],
+     "farmaco": "Trate a depressão e a insônia associadas. Evite benzodiazepínicos."
+    }
+   ]
+  }
+ ],
+ "por_perfil": [
+  {
+   "nome": "Prefere um tratamento breve, estruturado e com tarefas",
+   "texto": "Pacientes que gostam de objetivos claros, de número definido de sessões e de tarefas entre as sessões.",
+   "sugestoes": [
+    {
+     "id": "tcc",
+     "porque": "Estrutura clara, com tarefas e metas."
+    },
+    {
+     "id": "ativacao-comportamental",
+     "porque": "Breve e prática."
+    },
+    {
+     "id": "solucao-problemas",
+     "porque": "Breve e focada em problemas concretos."
+    },
+    {
+     "id": "tip",
+     "porque": "Focada em um problema interpessoal."
+    }
+   ],
+   "cuidados": [
+    "A adesão às tarefas é decisiva. Se ela cair, explore o motivo antes de insistir."
+   ]
+  },
+  {
+   "nome": "Não quer, não tolera ou não pode usar fármaco",
+   "texto": "Preferência do paciente, efeitos adversos, gestação e lactação, ou interações.",
+   "sugestoes": [
+    {
+     "id": "tcc",
+     "porque": "Eficaz em depressão e ansiedade."
+    },
+    {
+     "id": "tip",
+     "porque": "Com boa evidência na depressão perinatal."
+    },
+    {
+     "id": "ativacao-comportamental",
+     "porque": "Quando a energia é baixa."
+    },
+    {
+     "id": "mindfulness",
+     "porque": "Em grupo ou digital."
+    }
+   ],
+   "cuidados": [
+    "Em quadros graves, bipolares ou psicóticos, a recusa de fármaco pede avaliação cuidadosa e acompanhamento próximo."
+   ]
+  },
+  {
+   "nome": "Atenção primária ou serviço sem terapeuta especializado",
+   "texto": "Contextos com pouco tempo, poucos profissionais treinados e filas.",
+   "sugestoes": [
+    {
+     "id": "ativacao-comportamental",
+     "porque": "Pode ser aplicada por não especialistas."
+    },
+    {
+     "id": "solucao-problemas",
+     "porque": "Aplicada por equipes e agentes comunitários."
+    },
+    {
+     "id": "apoio",
+     "porque": "Amplamente disponível no SUS."
+    },
+    {
+     "id": "entrevista-motivacional",
+     "porque": "Cabe em consultas curtas."
+    }
+   ],
+   "cuidados": [
+    "Combine o plano com a equipe, e registre as metas e as tarefas."
+   ]
+  },
+  {
+   "nome": "Ambivalente, pressionado por terceiros ou desmotivado",
+   "texto": "Pacientes que chegam por pressão da família, do trabalho ou da justiça, ou que já tentaram várias vezes.",
+   "sugestoes": [
+    {
+     "id": "entrevista-motivacional",
+     "porque": "Explora a ambivalência e fortalece a motivação, em vez de convencer."
+    }
+   ],
+   "cuidados": [
+    "Evite confronto e rótulos. Em risco grave, priorize a segurança."
+   ]
+  },
+  {
+   "nome": "Trauma e sintomas de TEPT",
+   "texto": "Eventos traumáticos recentes ou antigos, com pesadelos, evitação, hiperalerta e flashbacks.",
+   "sugestoes": [
+    {
+     "id": "pe-cpt",
+     "porque": "Eficaz, estruturada, com tarefas."
+    },
+    {
+     "id": "emdr",
+     "porque": "Eficaz, sem relato detalhado do evento."
+    },
+    {
+     "id": "tcc-i",
+     "porque": "Para insônia e pesadelos."
+    }
+   ],
+   "cuidados": [
+    "Avalie segurança atual, risco de suicídio, dissociação, psicose e uso de substâncias antes de iniciar.",
+    "Evite benzodiazepínicos."
+   ]
+  },
+  {
+   "nome": "Autolesão, impulsividade e desregulação emocional",
+   "texto": "Instabilidade afetiva, autolesão, tentativas de suicídio e relações intensas.",
+   "sugestoes": [
+    {
+     "id": "dbt",
+     "porque": "Maior evidência, com treino de habilidades."
+    },
+    {
+     "id": "mbt",
+     "porque": "Foco em mentalização e relações."
+    },
+    {
+     "id": "esquema",
+     "porque": "Para padrões profundos e duradouros."
+    },
+    {
+     "id": "apoio",
+     "porque": "Quando as demais não estão disponíveis."
+    }
+   ],
+   "cuidados": [
+    "Avalie risco a cada contato, use plano de segurança e evite polifarmácia e benzodiazepínicos.",
+    "Nunca ensine substitutos que usam dor ou desconforto físico."
+   ]
+  },
+  {
+   "nome": "Preocupação, ruminação e esquiva",
+   "texto": "Pacientes que se envolvem muito com os pensamentos e evitam situações.",
+   "sugestoes": [
+    {
+     "id": "act",
+     "porque": "Trabalha a relação com os pensamentos."
+    },
+    {
+     "id": "mindfulness",
+     "porque": "Treina a atenção ao presente."
+    },
+    {
+     "id": "tcc-ansiedade",
+     "porque": "Combina reestruturação e exposição."
+    }
+   ],
+   "cuidados": [
+    "Se a esquiva for o núcleo (fobia, pânico), a exposição é indispensável."
+   ]
+  },
+  {
+   "nome": "Depressão recorrente em remissão",
+   "texto": "Três ou mais episódios, com sintomas residuais e medo de recaída.",
+   "sugestoes": [
+    {
+     "id": "mindfulness",
+     "porque": "A MBCT reduz o risco de recaída."
+    },
+    {
+     "id": "tcc",
+     "porque": "Reduz a recaída em comparação com o antidepressivo suspenso."
+    }
+   ],
+   "cuidados": [
+    "A MBCT em grupo não é para o episódio agudo grave."
+   ]
+  },
+  {
+   "nome": "Conflitos nas relações, luto ou transição de papel",
+   "texto": "Disputas, perdas, mudanças de vida e isolamento associados ao sofrimento.",
+   "sugestoes": [
+    {
+     "id": "tip",
+     "porque": "Foco em um problema interpessoal, em 12 a 16 sessões."
+    },
+    {
+     "id": "psicodinamica-breve",
+     "porque": "Foco em padrões relacionais e conflitos."
+    },
+    {
+     "id": "apoio",
+     "porque": "Sustenta a crise e a adaptação."
+    }
+   ],
+   "cuidados": [
+    "Conflito conjugal e familiar pede terapia de casal ou de família, que não têm módulo neste guia. Encaminhe."
+   ]
+  },
+  {
+   "nome": "Idoso",
+   "texto": "Pacientes idosos, com perdas, limitações físicas e cognitivas e polifarmácia.",
+   "sugestoes": [
+    {
+     "id": "solucao-problemas",
+     "porque": "Estruturada e aplicável."
+    },
+    {
+     "id": "ativacao-comportamental",
+     "porque": "Concreta e adaptável."
+    },
+    {
+     "id": "tcc",
+     "porque": "Com adaptações de ritmo e de memória."
+    },
+    {
+     "id": "tcc-i",
+     "porque": "Insônia, com bons resultados em idosos."
+    }
+   ],
+   "cuidados": [
+    "Evite benzodiazepínicos e hipnóticos prolongados, pelo risco de quedas e de prejuízo cognitivo."
+   ]
+  },
+  {
+   "nome": "Adolescente",
+   "texto": "Adolescentes, com envolvimento dos responsáveis.",
+   "sugestoes": [
+    {
+     "id": "tcc",
+     "porque": "Depressão e ansiedade."
+    },
+    {
+     "id": "tip",
+     "porque": "TIP-A, na depressão."
+    },
+    {
+     "id": "dbt",
+     "porque": "DBT-A, em autolesão."
+    },
+    {
+     "id": "tcc-e",
+     "porque": "Transtornos alimentares, com a família."
+    }
+   ],
+   "cuidados": [
+    "Envolva os responsáveis e avalie o risco de suicídio e de autolesão.",
+    "Em anorexia, a terapia familiar é a primeira linha, e não tem módulo neste guia."
+   ]
+  },
+  {
+   "nome": "Psicose",
+   "texto": "Esquizofrenia e transtornos relacionados, com sintomas persistentes, déficits cognitivos ou pouca adesão.",
+   "sugestoes": [
+    {
+     "id": "tcc-psicoses",
+     "porque": "Sintomas positivos persistentes."
+    },
+    {
+     "id": "remediacao-cognitiva",
+     "porque": "Déficit cognitivo e metas funcionais."
+    },
+    {
+     "id": "act",
+     "porque": "Sofrimento associado aos sintomas."
+    },
+    {
+     "id": "entrevista-motivacional",
+     "porque": "Adesão e decisão compartilhada."
+    },
+    {
+     "id": "apoio",
+     "porque": "Vínculo e acompanhamento."
+    }
+   ],
+   "cuidados": [
+    "O antipsicótico é a base. As abordagens são adjuvantes, e a psicoeducação familiar não tem módulo neste guia."
+   ]
+  },
+  {
+   "nome": "Insônia associada a outro quadro",
+   "texto": "Insônia comórbida a depressão, ansiedade, TEPT, dor ou uso de hipnóticos.",
+   "sugestoes": [
+    {
+     "id": "tcc-i",
+     "porque": "Trata a insônia e apoia a retirada de hipnóticos."
+    }
+   ],
+   "cuidados": [
+    "Evite hipnóticos prolongados e reduza os que já estão em uso de modo gradual."
+   ]
+  },
+  {
+   "nome": "Dor crônica",
+   "texto": "Dor persistente com impacto no funcionamento, no humor e no sono.",
+   "sugestoes": [
+    {
+     "id": "act",
+     "porque": "Melhora a função e o sofrimento."
+    },
+    {
+     "id": "tcc",
+     "porque": "Como adjuvante."
+    },
+    {
+     "id": "mindfulness",
+     "porque": "Em grupo."
+    },
+    {
+     "id": "tcc-i",
+     "porque": "Para a insônia."
+    }
+   ],
+   "cuidados": [
+    "Evite benzodiazepínicos e opioides prolongados."
+   ]
+  },
+  {
+   "nome": "Resposta parcial ao fármaco",
+   "texto": "Melhora parcial ou ausente apesar de dose e tempo adequados.",
+   "sugestoes": [
+    {
+     "id": "tcc",
+     "porque": "Depressão resistente, com TCC associada ao fármaco."
+    },
+    {
+     "id": "tcc-toc",
+     "porque": "TOC, com exposição e prevenção de resposta."
+    },
+    {
+     "id": "tcc-psicoses",
+     "porque": "Psicose, com sintomas persistentes."
+    }
+   ],
+   "cuidados": [
+    "Reavalie o diagnóstico, a adesão e o uso de substâncias antes de rotular resistência."
+   ]
+  },
+  {
+   "nome": "Tiques ou hábitos repetitivos",
+   "texto": "Tiques em crianças, adolescentes e adultos.",
+   "sugestoes": [
+    {
+     "id": "cbit",
+     "porque": "Reversão de hábito e manejo de contingências."
+    },
+    {
+     "id": "tcc-toc",
+     "porque": "Em tricotilomania e escoriação, com exposição e reversão de hábito."
+    }
+   ],
+   "cuidados": [
+    "Em tiques graves ou com sofrimento importante, associe o fármaco."
+   ]
+  }
+ ]
+}

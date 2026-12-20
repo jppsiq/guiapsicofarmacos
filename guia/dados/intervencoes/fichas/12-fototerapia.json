@@ -1,0 +1,827 @@
+{
+ "id": "fototerapia",
+ "nome": "Fototerapia com luz brilhante",
+ "nome_curto": "Fototerapia",
+ "siglas": [
+  "BLT"
+ ],
+ "sinonimos": [
+  "terapia de luz",
+  "bright light therapy",
+  "caixa de luz",
+  "luminoterapia",
+  "simulador de amanhecer"
+ ],
+ "grupo": "cronoterapia",
+ "situacao": "E",
+ "situacao_nota": "Tratamento estabelecido em diretrizes internacionais. Não depende de norma específica do CFM nem de prescrição controlada. As caixas de luz são compradas pelo paciente, em geral importadas ou vendidas como produto de bem-estar; poucas têm regularização como dispositivo médico, o que exige orientar a escolha do aparelho.",
+ "evidencia_global": "A",
+ "relacionadas": [
+  "privacao-sono"
+ ],
+ "farmacos_ficha": [
+  "melatonina",
+  "agomelatina",
+  "litio"
+ ],
+ "resumo": {
+  "uma_frase": "Exposição diária a luz branca de 10.000 lux por 30 minutos ao acordar: primeira linha na depressão sazonal e adjuvante eficaz na depressão não sazonal e na bipolar, com custo baixo e poucos efeitos adversos.",
+  "paragrafo": "A luz é o principal sincronizador do relógio biológico. Aplicada pela manhã, em intensidade muito acima da iluminação doméstica, adianta o ritmo circadiano e tem efeito antidepressivo que aparece em 1 a 2 semanas. A eficácia na depressão sazonal é conhecida desde os anos 1980; ensaios mais recentes mostraram benefício na depressão não sazonal, isolada ou somada a antidepressivo, e na depressão bipolar, em que se prefere o meio-dia para reduzir o risco de virada. O tratamento é feito em casa, com aparelho próprio. O ponto crítico é o horário, que deve ser ajustado ao cronotipo.",
+  "para_quem": "Depressão com padrão sazonal; depressão maior não sazonal, como adjuvante ou alternativa em quem não quer ou não pode usar fármaco (gestação, idosos); depressão bipolar em uso de estabilizador; atraso de fase do sono.",
+  "como_e_feito": "O paciente senta-se diante de uma caixa de luz com filtro ultravioleta, na distância indicada pelo fabricante para 10.000 lux, por 30 minutos logo após acordar, todos os dias, de olhos abertos, lendo ou tomando café, sem olhar fixamente para a lâmpada."
+ },
+ "comparador": {
+  "sessoes": "Diárias, por pelo menos 2 a 6 semanas; na forma sazonal, até a primavera",
+  "duracao": "30 minutos com 10.000 lux",
+  "anestesia": "Não",
+  "inicio_efeito": "3 a 7 dias; resposta plena em 2 a 4 semanas",
+  "resposta": "50% a 60% na depressão sazonal; 50% a 75% com antidepressivo na não sazonal",
+  "remissao": "44% isolada e 59% com fluoxetina em 8 semanas, na depressão não sazonal",
+  "durabilidade": "Dura enquanto o uso é mantido; recaída em dias a semanas após interrupção na forma sazonal",
+  "custo": "Baixo: compra única do aparelho",
+  "acesso": "Domiciliar; aparelho comprado pelo paciente"
+ },
+ "visao_geral": {
+  "texto": "A fototerapia é o tratamento intervencionista mais simples desta seção e um dos mais subutilizados. Não exige serviço, equipe nem sedação. Exige três coisas que costumam falhar: intensidade suficiente, horário correto e regularidade.\n\nA intensidade importa porque o sistema circadiano responde pouco à luz de interiores. Uma sala bem iluminada tem 300 a 500 lux; um dia nublado, 5.000 a 10.000; um dia de sol, mais de 50.000. A caixa de luz reproduz, a curta distância, a intensidade de uma manhã ao ar livre. O horário importa porque a mesma luz adianta o relógio quando dada depois do mínimo da temperatura corporal e o atrasa quando dada antes.\n\nNo Brasil, a depressão sazonal de inverno é rara nas baixas latitudes, onde o fotoperíodo quase não varia, e aparece mais no Sul. Isso não reduz a utilidade da técnica. As indicações mais relevantes no país são a depressão não sazonal, a depressão bipolar e os quadros com atraso de fase, comuns em adolescentes e adultos jovens. A exposição à luz natural da manhã, ao ar livre, tem efeito semelhante e deve ser orientada a todos.",
+  "historia": "A descrição da depressão sazonal e seu tratamento com luz foram publicados em 1984 por Norman Rosenthal e colegas, depois da demonstração de que a luz intensa suprime a melatonina em humanos. Nos anos 2000 foi identificada a melanopsina, fotopigmento das células ganglionares da retina que informam o relógio. Ensaios de 2016 e 2018 estenderam a indicação à depressão não sazonal e à bipolar."
+ },
+ "mecanismo": {
+  "texto": "A luz é captada por células ganglionares da retina que contêm melanopsina, mais sensíveis ao comprimento de onda azul (cerca de 480 nm), e conduzida pelo trato retino-hipotalâmico ao núcleo supraquiasmático, o relógio central. Dali partem projeções que regulam a secreção de melatonina pela pineal, o cortisol, a temperatura e o ciclo de sono e vigília.\n\nA resposta do relógio à luz depende da hora. A referência é o mínimo da temperatura corporal, que ocorre 2 a 3 horas antes do despertar habitual. Luz nas horas seguintes a esse ponto adianta a fase: a melatonina sobe mais cedo na noite seguinte, o sono vem antes e o despertar é mais fácil. Luz nas horas anteriores atrasa a fase. Na depressão sazonal e em muitos deprimidos, o ritmo está atrasado em relação ao sono, e a correção desse desalinhamento se associa à melhora.\n\nHá também vias diretas, não circadianas: as mesmas células projetam para a habênula lateral, a amígdala e núcleos da rafe, com efeito sobre alerta e humor, e a luz aumenta a disponibilidade de serotonina.",
+  "pontos": [
+   "Células ganglionares com melanopsina, sensíveis ao azul, informam o núcleo supraquiasmático",
+   "Luz após o mínimo de temperatura adianta a fase; antes dele, atrasa",
+   "Suprime a melatonina e antecipa sua secreção na noite seguinte",
+   "Efeito direto sobre alerta e vias serotoninérgicas",
+   "A intensidade na altura dos olhos e a duração determinam a dose"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão sazonal",
+   "populacao": "Depressão maior com padrão sazonal (inverno)",
+   "papel": "1",
+   "evidencia": "A",
+   "status": "diretriz",
+   "texto": "Primeira linha em diretrizes. Metanálises mostram tamanho de efeito de 0,84 em relação a controles e chance de resposta cerca de 40% maior que com luz fraca. Em comparação direta com fluoxetina, a eficácia foi equivalente, com início mais rápido e menos efeitos adversos.",
+   "fontes": [
+    "golden2005",
+    "pjrek2020",
+    "lam2006",
+    "canmat2016"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Depressão maior não sazonal, leve a moderada",
+   "papel": "2",
+   "evidencia": "A",
+   "status": "diretriz",
+   "texto": "Em ensaio de 8 semanas (n = 122), a luz isolada e a luz com fluoxetina foram superiores ao placebo; a fluoxetina isolada não foi. A combinação teve remissão de 59%. Metanálises confirmam efeito moderado como monoterapia e como adjuvante. Segunda linha no CANMAT, isolada ou associada.",
+   "fontes": [
+    "lam2016",
+    "tao2020",
+    "canmat2023"
+   ]
+  },
+  {
+   "condicao": "Depressão bipolar",
+   "populacao": "Depressão bipolar tipo I ou II, em uso de estabilizador",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "diretriz",
+   "texto": "Ensaio de 6 semanas (n = 46) com luz de 7.000 lux ao meio-dia mostrou remissão de 68% contra 22%, sem virada maníaca. Metanálises confirmam o benefício com taxa de virada semelhante à do controle. Recomendada pela força-tarefa de cronoterapia da ISBD.",
+   "fontes": [
+    "sit2018",
+    "gottlieb2019"
+   ]
+  },
+  {
+   "condicao": "Depressão pós-parto",
+   "populacao": "Depressão na gestação e no pós-parto",
+   "papel": "2",
+   "evidencia": "B",
+   "status": "diretriz",
+   "texto": "Ensaio com 27 gestantes mostrou resposta de 81% contra 46% em 5 semanas. Opção sem exposição fetal a fármacos.",
+   "fontes": [
+    "wirzjustice2011"
+   ]
+  },
+  {
+   "condicao": "Atraso de fase do sono",
+   "populacao": "Atraso de fase do sono; despertar precoce com avanço de fase",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "diretriz",
+   "texto": "Luz pela manhã (com melatonina em dose baixa no início da noite) adianta o sono no atraso de fase. Luz no fim da tarde atrasa o sono em idosos com avanço de fase.",
+   "fontes": [
+    "wirzjustice2013"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Idosos com depressão maior",
+   "papel": "2",
+   "evidencia": "B",
+   "status": "diretriz",
+   "texto": "Ensaio com 89 idosos mostrou melhora de humor, sono e cortisol com 3 semanas de luz matinal de 7.500 lux.",
+   "fontes": [
+    "lieverse2011"
+   ]
+  },
+  {
+   "condicao": "TDAH",
+   "populacao": "Adultos com TDAH e atraso de fase",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Estudos abertos sugerem melhora de sintomas associada ao avanço de fase.",
+   "fontes": [
+    "wirzjustice2013"
+   ]
+  },
+  {
+   "condicao": "Bulimia nervosa",
+   "populacao": "Bulimia com piora sazonal",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Ensaios pequenos mostram redução de episódios de compulsão.",
+   "fontes": [
+    "wirzjustice2013"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Não há medicamento envolvido. Aparelhos de fototerapia para humor são, em sua maioria, importados ou comercializados como luminárias; a regularização como dispositivo médico é incomum. Os aparelhos de fototerapia registrados para icterícia neonatal e para dermatologia são outra tecnologia e não servem.",
+  "cfm": "Sem resolução específica; é indicação médica de rotina, sem exigência de ambiente ou habilitação.",
+  "servico_equipe": "Nenhum. Uso domiciliar após orientação e, se houver fator de risco ocular, avaliação oftalmológica.",
+  "sus": "Sem fornecimento de aparelho. A orientação de luz natural matinal pode ser feita em qualquer nível de atenção.",
+  "privado": "Custo único do aparelho, a cargo do paciente; sem cobertura.",
+  "consentimento": "Verbal, com orientação escrita. Registrar em prontuário o esquema e o aviso sobre sinais de virada.",
+  "ref_compartilhado": []
+ },
+ "evidencia_texto": "A fototerapia tem mais de 40 anos de ensaios. O principal problema metodológico é o controle: o paciente sabe se está diante de uma luz forte. Os estudos usaram luz fraca, luz vermelha ou geradores de íons desativados como comparadores, com credibilidade variável. Mesmo assim, o efeito é consistente entre grupos e países, e o ensaio em depressão não sazonal de 2016, com controle plausível e comparador ativo, reforçou a confiança. A revisão Cochrane de prevenção da depressão sazonal considera a evidência limitada para iniciar a luz antes dos sintomas.",
+ "evidencia": [
+  {
+   "desfecho": "Sintomas depressivos, depressão sazonal",
+   "comparador": "Metanálise de ensaios com luz brilhante contra controle",
+   "resultado": "Tamanho de efeito de 0,84; na não sazonal, 0,53",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "golden2005"
+   ]
+  },
+  {
+   "desfecho": "Resposta, depressão sazonal",
+   "comparador": "Metanálise de 19 ensaios",
+   "resultado": "Diferença padronizada de 0,37; chance de resposta 1,42 vez maior",
+   "nnt": "Cerca de 5",
+   "durabilidade": "·",
+   "fontes": [
+    "pjrek2020"
+   ]
+  },
+  {
+   "desfecho": "MADRS em 8 semanas, depressão não sazonal",
+   "comparador": "Luz, fluoxetina, combinação ou placebo (n = 122)",
+   "resultado": "Redução de 16,9 (combinação), 13,4 (luz), 8,8 (fluoxetina) e 6,5 (placebo); remissão de 59%, 44%, 19% e 30%",
+   "nnt": "Remissão com a combinação: cerca de 3,5",
+   "durabilidade": "8 semanas",
+   "fontes": [
+    "lam2016"
+   ]
+  },
+  {
+   "desfecho": "Remissão em 6 semanas, depressão bipolar",
+   "comparador": "Luz de 7.000 lux ao meio-dia contra luz vermelha fraca (n = 46)",
+   "resultado": "68% contra 22%; sem hipomania",
+   "nnt": "Cerca de 2",
+   "durabilidade": "6 semanas",
+   "fontes": [
+    "sit2018"
+   ]
+  },
+  {
+   "desfecho": "Depressão sazonal: luz contra fluoxetina",
+   "comparador": "Ensaio de 8 semanas (n = 96)",
+   "resultado": "Resposta de 67% nos dois grupos; melhora mais rápida com luz",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "lam2006"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "Não há contraindicação absoluta. As restrições envolvem os olhos, a fotossensibilidade e o risco de virada.",
+  "absolutas": [],
+  "relativas": [
+   {
+    "item": "Doença da retina (degeneração macular, retinopatia diabética, retinose pigmentar) e glaucoma",
+    "conduta": "Avaliação oftalmológica antes; uso possível com acompanhamento."
+   },
+   {
+    "item": "Fármacos fotossensibilizantes: fenotiazinas (clorpromazina), erva-de-são-joão, amiodarona, cloroquina, tetraciclinas, psoralenos",
+    "conduta": "Avaliar com oftalmologista; preferir aparelho com filtro e menor duração."
+   },
+   {
+    "item": "Transtorno bipolar sem estabilizador",
+    "conduta": "Iniciar apenas com estabilizador em uso, ao meio-dia e com dose crescente."
+   },
+   {
+    "item": "Episódio misto, hipomania, ciclagem rápida",
+    "conduta": "Não iniciar durante o quadro."
+   },
+   {
+    "item": "Enxaqueca desencadeada por luz, lúpus e outras doenças fotossensíveis",
+    "conduta": "Cautela; teste com tempo curto."
+   },
+   {
+    "item": "Ideação suicida relevante",
+    "conduta": "Não é contraindicação; há relatos raros de piora nos primeiros dias, quando a energia volta antes do humor. Acompanhar de perto."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "texto": "A avaliação é breve e define três pontos: indicação, horário e segurança.",
+  "anamnese": [
+   "Padrão sazonal: piora regular em certa época, com hipersonia, aumento do apetite e ganho de peso",
+   "Horário habitual de dormir e de acordar em dias livres e em dias de trabalho",
+   "História de mania, hipomania ou estados mistos",
+   "Doença ocular e última consulta oftalmológica",
+   "Fármacos fotossensibilizantes",
+   "Rotina da manhã: há 30 minutos disponíveis todos os dias"
+  ],
+  "exames": [
+   "Nenhum de rotina",
+   "Exame oftalmológico se houver doença ocular, diabetes, idade avançada ou uso de fotossensibilizante"
+  ],
+  "avaliacao": [
+   "Cronotipo pelo questionário de matutinidade e vespertinidade (MEQ) ou pelo ponto médio do sono em dias livres",
+   "Escolha do aparelho com o paciente"
+  ],
+  "escalas_basais": [
+   "PHQ-9 ou HAM-D (a versão SIGH-SAD inclui sintomas atípicos)",
+   "ISI",
+   "YMRS em bipolares"
+  ],
+  "ajuste_farmacos": "Manter antidepressivos e estabilizadores. Em bipolares, o estabilizador é condição para iniciar.",
+  "ref_compartilhado": []
+ },
+ "tecnica": {
+  "equipamento": "Caixa de luz branca fluorescente ou de LED, com difusor e filtro ultravioleta, que forneça 10.000 lux a uma distância confortável (30 a 60 cm), com área iluminada ampla (tela de pelo menos 30 por 40 cm) e luz vinda de cima, em ângulo. Aparelhos pequenos só atingem 10.000 lux a poucos centímetros e, na prática, entregam dose insuficiente. Luz azul isolada não é necessária e levanta mais dúvidas de segurança ocular.",
+  "passos": [
+   {
+    "titulo": "Posicionamento",
+    "texto": "Aparelho sobre a mesa, um pouco acima da linha dos olhos, inclinado para o rosto, na distância que o fabricante indica para 10.000 lux. O paciente fica de frente, com os olhos abertos, e pode ler, comer ou usar o computador. Não é preciso nem recomendável fitar a lâmpada.",
+    "figura": "foto-caixa-luz"
+   },
+   {
+    "titulo": "Horário",
+    "texto": "Logo ao acordar, de preferência dentro de 10 a 30 minutos, no mesmo horário todos os dias, inclusive nos fins de semana. O horário ideal depende do cronotipo: vespertinos precisam de luz mais tarde no início e adiantam aos poucos; matutinos, mais cedo. Luz à noite deve ser evitada.",
+    "figura": "foto-ritmo-circadiano"
+   },
+   {
+    "titulo": "Dose",
+    "texto": "10.000 lux por 30 minutos é o padrão. Com aparelhos menos intensos, o tempo aumenta: 5.000 lux por 60 minutos, 2.500 lux por 2 horas."
+   },
+   {
+    "titulo": "Ajuste",
+    "texto": "Sem resposta em 1 a 2 semanas, aumentar para 45 a 60 minutos e rever horário e distância. Se houver agitação, insônia ou despertar muito cedo, reduzir o tempo ou atrasar a sessão."
+   },
+   {
+    "titulo": "Bipolares",
+    "texto": "Com estabilizador em uso, começar ao meio-dia com 15 minutos e aumentar 15 minutos por semana até 45 a 60 minutos. Se a resposta for parcial, pode-se antecipar para a manhã com vigilância."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Intensidade",
+    "valor": "10.000 lux na altura dos olhos",
+    "nota": "Luz branca de espectro amplo, com filtro ultravioleta"
+   },
+   {
+    "nome": "Duração",
+    "valor": "30 minutos (até 60)",
+    "nota": "Dose equivalente: 5.000 lux por 60 min; 2.500 lux por 120 min"
+   },
+   {
+    "nome": "Horário",
+    "valor": "Ao acordar; ao meio-dia na depressão bipolar",
+    "nota": "Ajuste pelo cronotipo"
+   },
+   {
+    "nome": "Distância",
+    "valor": "30 a 60 cm, conforme o aparelho",
+    "nota": "A intensidade cai com o quadrado da distância"
+   },
+   {
+    "nome": "Duração do tratamento",
+    "valor": "Sazonal: até a remissão espontânea habitual; não sazonal: pelo menos 8 semanas",
+    "nota": "·"
+   }
+  ],
+  "individualizacao": "O questionário de matutinidade e vespertinidade permite estimar o horário de início da secreção de melatonina e, a partir dele, o melhor momento para a luz, cerca de 8,5 horas depois. Quando o horário calculado é mais cedo que o despertar habitual, começa-se no horário de acordar e adianta-se 15 a 30 minutos a cada poucos dias. O simulador de amanhecer, que aumenta a luz do quarto de forma gradual nos 30 a 90 minutos antes do despertar, é alternativa para quem não consegue manter as sessões."
+ },
+ "protocolo": {
+  "texto": "O esquema muda conforme o diagnóstico; a regularidade diária é comum a todos.",
+  "fases": [
+   {
+    "nome": "Início",
+    "sessoes": "Diárias",
+    "frequencia": "30 minutos ao acordar",
+    "objetivo": "Avaliar tolerância e primeiros sinais de resposta em 1 semana."
+   },
+   {
+    "nome": "Ajuste",
+    "sessoes": "Semanas 2 a 4",
+    "frequencia": "Diária, com ajuste de horário e duração",
+    "objetivo": "Resposta plena."
+   },
+   {
+    "nome": "Continuação",
+    "sessoes": "Diárias",
+    "frequencia": "Até o fim da estação de risco ou por 8 semanas ou mais",
+    "objetivo": "Manter a remissão; depois, reduzir de forma gradual."
+   }
+  ],
+  "criterios_resposta": "Redução de 50% na escala usada; na forma sazonal, incluir os sintomas atípicos (sono, apetite, fadiga). Parte da melhora aparece na primeira semana.",
+  "quando_trocar": "Sem resposta após 4 semanas com intensidade, horário e adesão conferidos: associar ou trocar por antidepressivo ou psicoterapia. Considerar a tripla cronoterapia em internados."
+ },
+ "anestesia_monitorizacao": {
+  "texto": "Não se aplica. O acompanhamento é clínico: retorno em 1 a 2 semanas, com atenção a sono, ativação e sinais de virada.",
+  "farmacos": [],
+  "monitorar": [
+   "Humor, energia e sono na primeira semana",
+   "Sinais de hipomania: menos necessidade de sono, aceleração, irritabilidade",
+   "Queixas oculares e cefaleia",
+   "Adesão ao horário"
+  ],
+  "criterios_alta": []
+ },
+ "efeitos_adversos_texto": "Efeitos leves e transitórios em 10% a 20% dos pacientes, quase sempre nos primeiros dias, que raramente levam à interrupção.",
+ "efeitos_adversos": [
+  {
+   "nome": "Cansaço visual e visão ofuscada",
+   "frequencia": "10% a 20%",
+   "descricao": "Ardor nos olhos, sensação de vista cansada, manchas de pós-imagem ao desviar o olhar, incômodo com o brilho.",
+   "mecanismo": "Intensidade luminosa alta em campo visual próximo.",
+   "prevencao": "Não fitar a lâmpada; aparelho com difusor; luz vinda de cima.",
+   "manejo": "Aumentar um pouco a distância e o tempo; costuma ceder em dias."
+  },
+  {
+   "nome": "Cefaleia",
+   "frequencia": "10% a 15%",
+   "descricao": "Dor leve, frontal, durante ou após a sessão, nos primeiros dias.",
+   "mecanismo": "Ofuscamento e tensão.",
+   "manejo": "Reduzir o tempo e aumentar aos poucos."
+  },
+  {
+   "nome": "Náusea",
+   "frequencia": "5% a 10%",
+   "descricao": "Enjoo leve durante a sessão, na primeira semana.",
+   "mecanismo": "Não esclarecido.",
+   "manejo": "Autolimitada."
+  },
+  {
+   "nome": "Agitação e sensação de estar acelerado",
+   "frequencia": "5% a 10%",
+   "descricao": "Inquietação, nervosismo, sensação de ter tomado café demais, que dura algumas horas após a sessão.",
+   "mecanismo": "Efeito de alerta da luz; dose excessiva.",
+   "manejo": "Reduzir a duração ou aumentar a distância."
+  },
+  {
+   "nome": "Insônia e despertar precoce",
+   "frequencia": "Ocasional",
+   "descricao": "Sono que chega cedo demais e despertar de madrugada (avanço excessivo de fase), ou dificuldade de dormir quando a luz é usada tarde.",
+   "mecanismo": "Deslocamento de fase além do desejado.",
+   "manejo": "Atrasar a sessão ou reduzir o tempo; nunca usar à noite."
+  },
+  {
+   "nome": "Hipomania ou mania",
+   "frequencia": "Rara em unipolares; baixa em bipolares com estabilizador",
+   "gravidade": "moderada",
+   "descricao": "Em poucos dias, o paciente passa a dormir menos sem sentir falta, fala mais, faz planos, fica irritável ou eufórico.",
+   "mecanismo": "Efeito antidepressivo e circadiano em pessoa vulnerável.",
+   "prevencao": "Estabilizador, horário ao meio-dia e aumento gradual em bipolares.",
+   "manejo": "Suspender ou reduzir; a ativação cede em dias. Reavaliar o diagnóstico."
+  },
+  {
+   "nome": "Dano ocular",
+   "frequencia": "Não demonstrado com aparelhos com filtro em olhos saudáveis",
+   "descricao": "Seguimentos de até 6 anos não mostraram lesão de retina. A cautela se aplica a quem já tem doença retiniana ou usa fotossensibilizante.",
+   "mecanismo": "Risco teórico de lesão fotoquímica por luz azul.",
+   "prevencao": "Filtro ultravioleta, luz branca, avaliação oftalmológica nos grupos de risco.",
+   "manejo": "Suspender e encaminhar se houver alteração visual."
+  }
+ ],
+ "interacoes_texto": "A fototerapia soma efeito com antidepressivos. As interações a observar são de fotossensibilidade e de fase circadiana.",
+ "interacoes": [
+  {
+   "alvo": [
+    "classe:antidepressivos"
+   ],
+   "rotulo": "Antidepressivos",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "A associação aumenta e acelera a resposta. Em bipolares, a soma eleva o risco de virada.",
+   "conduta": "Manter; vigiar ativação nas primeiras semanas."
+  },
+  {
+   "alvo": [
+    "clorpromazina",
+    "levomepromazina",
+    "tioridazina"
+   ],
+   "rotulo": "Fenotiazinas",
+   "acao": "monitorar",
+   "gravidade": "moderada",
+   "texto": "Fotossensibilizantes, com depósito ocular em uso prolongado.",
+   "conduta": "Avaliação oftalmológica; preferir outro antipsicótico se a fototerapia for importante."
+  },
+  {
+   "alvo": [
+    "x-erva-sao-joao"
+   ],
+   "rotulo": "Erva-de-são-joão",
+   "acao": "evitar",
+   "gravidade": "moderada",
+   "texto": "A hipericina é fotossensibilizante.",
+   "conduta": "Não associar."
+  },
+  {
+   "alvo": [
+    "litio"
+   ],
+   "rotulo": "Lítio",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Estabiliza o ritmo circadiano e protege da virada; o lítio reduz a sensibilidade da retina à luz, sem impedir o efeito.",
+   "conduta": "Manter; é o estabilizador mais estudado na cronoterapia."
+  },
+  {
+   "alvo": [
+    "melatonina",
+    "agomelatina",
+    "ramelteona"
+   ],
+   "rotulo": "Melatonina e agonistas",
+   "acao": "ajustar",
+   "gravidade": "leve",
+   "texto": "Agem no mesmo sistema, em sentido complementar: melatonina em dose baixa no início da noite e luz pela manhã adiantam a fase.",
+   "conduta": "No atraso de fase, melatonina 0,5 a 3 mg cerca de 4 a 6 horas antes do horário habitual de dormir, e luz ao acordar."
+  },
+  {
+   "alvo": [
+    "sub:Benzodiazepínico",
+    "sub:Droga Z"
+   ],
+   "rotulo": "Hipnóticos",
+   "acao": "reduzir",
+   "gravidade": "leve",
+   "texto": "Sonolência residual pela manhã dificulta a sessão; com o avanço de fase, a necessidade de hipnótico pode cair.",
+   "conduta": "Reavaliar a dose após 2 a 4 semanas."
+  }
+ ],
+ "manutencao": {
+  "texto": "Na depressão sazonal, a interrupção antes do fim da estação de risco leva a recaída em dias a semanas; o tratamento segue até a época em que o paciente costuma melhorar e é retomado no ano seguinte, aos primeiros sintomas ou pouco antes. Na depressão não sazonal, mantém-se por pelo menos 8 semanas e, havendo resposta, pelo tempo de continuação usado para antidepressivos. A redução pode ser feita diminuindo a duração ou passando a dias alternados.",
+  "esquemas": [
+   "Sazonal: uso diário do outono à primavera, todos os anos",
+   "Não sazonal: 8 semanas ou mais; depois, redução gradual com observação",
+   "Bipolar: manter enquanto houver benefício, com estabilizador"
+  ],
+  "farmacoterapia": "Antidepressivos e estabilizadores seguem as regras habituais; a luz pode permitir doses menores ou resposta em quem tinha resposta parcial."
+ },
+ "populacoes": [
+  {
+   "grupo": "Gestantes e lactantes",
+   "nivel": "preferencial",
+   "texto": "Opção sem exposição a fármacos, com ensaio controlado favorável na gestação."
+  },
+  {
+   "grupo": "Idosos",
+   "nivel": "aceitavel",
+   "texto": "Eficaz; o cristalino amarelado reduz a passagem de luz azul, e pode ser necessária maior duração. Avaliação oftalmológica pela maior prevalência de doença da retina."
+  },
+  {
+   "grupo": "Adolescentes",
+   "nivel": "aceitavel",
+   "texto": "Ensaios pequenos favoráveis em depressão; útil no atraso de fase, somada a limites para telas à noite."
+  },
+  {
+   "grupo": "Transtorno bipolar",
+   "nivel": "cautela",
+   "texto": "Com estabilizador, ao meio-dia e com aumento gradual."
+  },
+  {
+   "grupo": "Doença da retina",
+   "nivel": "cautela",
+   "texto": "Somente com liberação e acompanhamento do oftalmologista."
+  },
+  {
+   "grupo": "Demência",
+   "nivel": "aceitavel",
+   "texto": "Luz diurna intensa no ambiente melhora de forma modesta o sono e a agitação em instituições."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que a luz é um tratamento, com dose e horário, e que a luz da casa é fraca demais para esse efeito.",
+   "Combinar o horário exato e encaixá-lo em algo que já existe, como o café da manhã.",
+   "Ajudar a escolher o aparelho: 10.000 lux a pelo menos 30 cm, tela grande, filtro ultravioleta.",
+   "Avisar que a melhora começa em alguns dias e que parar cedo faz os sintomas voltarem.",
+   "Orientar o que fazer se ficar agitado ou dormindo menos: reduzir o tempo e avisar.",
+   "Reforçar o conjunto: luz natural pela manhã, pouca luz e pouca tela à noite, horários regulares."
+  ],
+  "mitos": [
+   {
+    "mito": "Qualquer lâmpada forte ou a luz do celular serve",
+    "fato": "A iluminação doméstica tem 300 a 500 lux. O efeito depende de milhares de lux na altura dos olhos."
+   },
+   {
+    "mito": "É a mesma coisa que bronzeamento ou vitamina D",
+    "fato": "O efeito é pelos olhos, e não pela pele. Os aparelhos filtram o ultravioleta e não produzem vitamina D."
+   },
+   {
+    "mito": "No Brasil tem sol demais para isso servir",
+    "fato": "Quem passa a manhã em ambientes fechados recebe pouca luz mesmo em regiões ensolaradas. E a indicação vai além da depressão de inverno."
+   },
+   {
+    "mito": "Posso fazer à noite, quando tenho tempo",
+    "fato": "À noite a luz atrasa o relógio, piora o sono e pode piorar o humor."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Posso trocar a caixa de luz por uma caminhada de manhã?",
+    "r": "Sim, se for diária, logo após acordar e ao ar livre: 30 a 60 minutos de luz do dia, mesmo nublado, fornecem dose parecida. A caixa serve para quem não consegue garantir isso."
+   },
+   {
+    "p": "Preciso olhar para a luz?",
+    "r": "Não. Basta ficar de frente, com os olhos abertos, fazendo outra coisa."
+   },
+   {
+    "p": "Uso óculos. Atrapalha?",
+    "r": "Óculos comuns não atrapalham. Lentes escuras e as que bloqueiam luz azul reduzem o efeito."
+   },
+   {
+    "p": "Por quanto tempo vou precisar?",
+    "r": "Na forma sazonal, durante a estação em que os sintomas aparecem. Nas outras, por alguns meses, como um antidepressivo."
+   }
+  ]
+ },
+ "materiais": [
+  {
+   "id": "foto-orientacoes-paciente",
+   "titulo": "Fototerapia: como fazer em casa",
+   "subtitulo": "Orientações para o uso da caixa de luz",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na consulta em que a fototerapia é indicada.",
+   "campos_cabecalho": [
+    "Nome",
+    "Horário combinado",
+    "Duração"
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "A luz forte pela manhã acerta o relógio do corpo e melhora o humor, a energia e o sono. Funciona como um remédio: tem dose, horário e precisa ser usada todos os dias."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O aparelho",
+     "itens": [
+      "Luz branca de 10.000 lux, com filtro ultravioleta.",
+      "Tela grande (cerca de 30 por 40 cm). Aparelhos muito pequenos exigem ficar perto demais.",
+      "Confira no manual a que distância ele fornece 10.000 lux. É nessa distância que você deve ficar."
+     ]
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Como fazer",
+     "itens": [
+      "Use logo depois de acordar, no horário combinado, todos os dias, inclusive nos fins de semana.",
+      "Coloque o aparelho sobre a mesa, um pouco acima dos olhos, inclinado para o seu rosto.",
+      "Fique de frente, na distância indicada, por 30 minutos (ou o tempo combinado).",
+      "Mantenha os olhos abertos. Você pode ler, tomar café ou usar o computador. Não precisa olhar para a lâmpada.",
+      "Não use à tarde ou à noite, a não ser que tenha sido orientado."
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que esperar",
+     "itens": [
+      "A melhora costuma começar em 3 a 7 dias e se completa em 2 a 4 semanas.",
+      "Nos primeiros dias podem ocorrer dor de cabeça leve, vista cansada ou enjoo. Costumam passar.",
+      "Se parar, os sintomas podem voltar em poucos dias."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "estilo": "destaque",
+     "titulo": "Reduza o tempo e avise seu médico se",
+     "texto": "Você ficar agitado ou irritado, dormir muito menos sem sentir cansaço, acordar de madrugada sem conseguir voltar a dormir, ou notar qualquer alteração na visão."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Para ajudar o tratamento",
+     "itens": [
+      "Durma e acorde em horários regulares.",
+      "Tome luz natural pela manhã sempre que puder.",
+      "À noite, diminua as luzes da casa e evite telas na última hora antes de dormir.",
+      "Evite cochilos longos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "foto-diario",
+   "titulo": "Diário de fototerapia e sono",
+   "subtitulo": "Registro diário por 4 semanas",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "No início do tratamento; trazer no retorno.",
+   "campos_cabecalho": [
+    "Nome",
+    "Início"
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Preencha todas as manhãs. Humor e energia: de 0 (muito ruim) a 10 (ótimo)."
+    },
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Data",
+      "Dormi às",
+      "Acordei às",
+      "Luz: início",
+      "Minutos",
+      "Humor",
+      "Energia",
+      "Observações"
+     ],
+     "pesos": [
+      0.9,
+      0.9,
+      0.9,
+      0.9,
+      0.8,
+      0.7,
+      0.7,
+      2
+     ],
+     "linhas_vazias": 28,
+     "altura": "baixa"
+    }
+   ]
+  }
+ ],
+ "escalas": [
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Acompanhamento a cada 1 a 2 semanas."
+  },
+  {
+   "nome": "HAM-D 17",
+   "escala_id": "hamd17",
+   "uso": "Avaliação clínica; na forma sazonal, acrescentar itens atípicos."
+  },
+  {
+   "nome": "ISI",
+   "escala_id": "isi",
+   "uso": "Sono no início e no seguimento."
+  },
+  {
+   "nome": "YMRS",
+   "escala_id": "ymrs",
+   "uso": "Vigilância de virada em bipolares."
+  }
+ ],
+ "ferramentas": [
+  {
+   "id": "foto-horario",
+   "secao": "protocolo"
+  }
+ ],
+ "pontos_chave": [
+  "10.000 lux por 30 minutos ao acordar, todos os dias, com caixa de luz branca com filtro ultravioleta.",
+  "Primeira linha na depressão sazonal; segunda linha, isolada ou com antidepressivo, na não sazonal.",
+  "Na depressão bipolar: com estabilizador, ao meio-dia, começando por 15 minutos.",
+  "O horário é ajustado ao cronotipo; luz à noite atrasa o relógio e piora o quadro.",
+  "Efeitos adversos leves (vista cansada, cefaleia, agitação); vigiar hipomania.",
+  "Avaliação oftalmológica em doença da retina e em uso de fotossensibilizantes.",
+  "Opção preferencial na gestação. A luz natural da manhã é alternativa válida."
+ ],
+ "figuras": [
+  {
+   "id": "foto-ritmo-circadiano",
+   "secao": "mecanismo",
+   "legenda": "**Ritmo circadiano e janela da fototerapia.** A luz depois do mínimo da temperatura corporal adianta o relógio; antes dele, atrasa. Curvas esquemáticas, sem escala.",
+   "fonte": "curva de resposta de fase descrita por Khalsa et al. (2003)"
+  },
+  {
+   "id": "foto-caixa-luz",
+   "secao": "tecnica",
+   "legenda": "**Posição diante da caixa de luz.** Luz vinda de cima e de frente, na distância indicada pelo fabricante para 10.000 lux. Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "crono-fluxo",
+   "secao": "protocolo",
+   "legenda": "**Escolha da intervenção cronoterápica no episódio depressivo.** Esquema ilustrativo, sem escala.",
+   "fonte": "CANMAT 2023 e recomendações da ISBD para cronoterapia (Gottlieb et al., 2019)"
+  }
+ ],
+ "referencias": [
+  {
+   "id": "canmat2023",
+   "ref": "Lam RW, Kennedy SH, Adams C, et al. CANMAT 2023 update on clinical guidelines for management of major depressive disorder in adults. Can J Psychiatry 2024;69(9):641-687.",
+   "tipo": "diretriz",
+   "ano": 2024
+  },
+  {
+   "id": "canmat2016",
+   "ref": "Ravindran AV, Balneaves LG, Faulkner G, et al. CANMAT 2016 clinical guidelines for the management of adults with major depressive disorder: section 5, complementary and alternative medicine treatments. Can J Psychiatry 2016;61(9):576-587.",
+   "tipo": "diretriz",
+   "ano": 2016
+  },
+  {
+   "id": "gottlieb2019",
+   "ref": "Gottlieb JF, Benedetti F, Geoffroy PA, et al. The chronotherapeutic treatment of bipolar disorders: a systematic review and practice recommendations from the ISBD Task Force on Chronotherapy and Chronobiology. Bipolar Disord 2019;21(8):741-773.",
+   "tipo": "diretriz",
+   "ano": 2019
+  },
+  {
+   "id": "golden2005",
+   "ref": "Golden RN, Gaynes BN, Ekstrom RD, et al. The efficacy of light therapy in the treatment of mood disorders: a review and meta-analysis of the evidence. Am J Psychiatry 2005;162(4):656-662.",
+   "tipo": "metanalise",
+   "ano": 2005
+  },
+  {
+   "id": "pjrek2020",
+   "ref": "Pjrek E, Friedrich ME, Cambioli L, et al. The efficacy of light therapy in the treatment of seasonal affective disorder: a meta-analysis of randomized controlled trials. Psychother Psychosom 2020;89(1):17-24.",
+   "tipo": "metanalise",
+   "ano": 2020
+  },
+  {
+   "id": "lam2016",
+   "ref": "Lam RW, Levitt AJ, Levitan RD, et al. Efficacy of bright light treatment, fluoxetine, and the combination in patients with nonseasonal major depressive disorder: a randomized clinical trial. JAMA Psychiatry 2016;73(1):56-63.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "lam2006",
+   "ref": "Lam RW, Levitt AJ, Levitan RD, et al. The Can-SAD study: a randomized controlled trial of the effectiveness of light therapy and fluoxetine in patients with winter seasonal affective disorder. Am J Psychiatry 2006;163(5):805-812.",
+   "tipo": "ensaio",
+   "ano": 2006
+  },
+  {
+   "id": "tao2020",
+   "ref": "Tao L, Jiang R, Zhang K, et al. Light therapy in non-seasonal depression: an update meta-analysis. Psychiatry Res 2020;291:113247.",
+   "tipo": "metanalise",
+   "ano": 2020
+  },
+  {
+   "id": "sit2018",
+   "ref": "Sit DK, McGowan J, Wiltrout C, et al. Adjunctive bright light therapy for bipolar depression: a randomized double-blind placebo-controlled trial. Am J Psychiatry 2018;175(2):131-139.",
+   "tipo": "ensaio",
+   "ano": 2018
+  },
+  {
+   "id": "wirzjustice2011",
+   "ref": "Wirz-Justice A, Bader A, Frisch U, et al. A randomized, double-blind, placebo-controlled study of light therapy for antepartum depression. J Clin Psychiatry 2011;72(7):986-993.",
+   "tipo": "ensaio",
+   "ano": 2011
+  },
+  {
+   "id": "lieverse2011",
+   "ref": "Lieverse R, Van Someren EJ, Nielen MM, et al. Bright light treatment in elderly patients with nonseasonal major depressive disorder: a randomized placebo-controlled trial. Arch Gen Psychiatry 2011;68(1):61-70.",
+   "tipo": "ensaio",
+   "ano": 2011
+  },
+  {
+   "id": "wirzjustice2013",
+   "ref": "Wirz-Justice A, Benedetti F, Terman M. Chronotherapeutics for affective disorders: a clinician's manual for light and wake therapy. 2ª ed. Basel: Karger; 2013.",
+   "tipo": "manual",
+   "ano": 2013
+  },
+  {
+   "id": "terman2005",
+   "ref": "Terman M, Terman JS. Light therapy for seasonal and nonseasonal depression: efficacy, protocol, safety, and side effects. CNS Spectr 2005;10(8):647-663.",
+   "tipo": "revisao",
+   "ano": 2005
+  },
+  {
+   "id": "khalsa2003",
+   "ref": "Khalsa SB, Jewett ME, Cajochen C, Czeisler CA. A phase response curve to single bright light pulses in human subjects. J Physiol 2003;549(3):945-952.",
+   "tipo": "artigo",
+   "ano": 2003
+  }
+ ]
+}

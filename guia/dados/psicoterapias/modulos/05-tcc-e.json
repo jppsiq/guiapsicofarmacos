@@ -1,0 +1,2235 @@
+{
+ "id": "tcc-e",
+ "nome": "TCC para transtornos alimentares (CBT-E)",
+ "siglas": [
+  "CBT-E",
+  "TCC-E",
+  "TCC-TA"
+ ],
+ "sinonimos": [
+  "TCC aprimorada para transtornos alimentares",
+  "enhanced cognitive behaviour therapy",
+  "TCC para bulimia nervosa",
+  "TCC para compulsão alimentar",
+  "TCC para anorexia nervosa em adultos",
+  "terapia transdiagnóstica dos transtornos alimentares"
+ ],
+ "familia": "cognitivo-comportamental",
+ "resumo": {
+  "o_que_e": "Tratamento psicológico transdiagnóstico, desenvolvido por Christopher Fairburn, para transtornos alimentares. Parte da ideia de que o centro do problema é a supervalorização do peso, da forma do corpo e do controle da alimentação para avaliar o próprio valor. A terapia atua nos mecanismos que mantêm o transtorno: dieta rígida, episódios de compulsão, comportamentos compensatórios, checagem e evitação do corpo, e dificuldade de tolerar emoções. É o tratamento psicológico de primeira linha em adultos com bulimia nervosa e transtorno de compulsão alimentar.",
+  "para_quem": "Adultos (e adolescentes, adaptada) com bulimia nervosa, transtorno de compulsão alimentar e transtornos alimentares sem outra especificação. Também usada em anorexia nervosa de adultos. Exige que o paciente esteja clinicamente seguro para tratamento ambulatorial.",
+  "como_se_aplica": "20 sessões em 20 semanas (40 sessões em pacientes com baixo peso). Estágio 1: duas sessões por semana, com registro alimentar em tempo real, pesagem semanal e alimentação regular. Estágio 2: revisão. Estágio 3: supervalorização da forma e do peso, imagem corporal, regras alimentares e emoções. Estágio 4: prevenção de recaída. Exige monitoramento clínico e médico.",
+  "o_que_entregar": "Explicação do problema, registro alimentar em tempo real, plano de alimentação regular, gráfico de peso, formulação pessoal, torta de autoavaliação, lista de regras e alimentos evitados, plano para os momentos de risco, registro de checagem corporal, guia para a família e plano de prevenção de recaída."
+ },
+ "comparador": {
+  "foco": "Cognitivo e comportamental transdiagnóstico: supervalorização da forma e do peso, dieta rígida e episódios de compulsão",
+  "n_sessoes": "20 (peso normal ou acima); 40 (baixo peso)",
+  "duracao_sessao": "50 minutos (a primeira, 60 a 90)",
+  "frequencia": "2 por semana nas primeiras 4 semanas; semanais depois; reforços em 20 semanas",
+  "formatos": [
+   "individual",
+   "grupo",
+   "digital"
+  ],
+  "tarefa_de_casa": true,
+  "treino_exigido": "Formação em TCC com treino específico em CBT-E (cursos credenciados) e acompanhamento médico paralelo. Evita-se TCC genérica sem conhecimento do transtorno alimentar",
+  "sus": "raro",
+  "melhor_para": [
+   "Bulimia nervosa e transtorno de compulsão alimentar em adultos, como primeira linha",
+   "Transtornos alimentares atípicos ou mistos, pela abordagem transdiagnóstica",
+   "Anorexia nervosa de adultos em ambulatório, com monitoramento clínico próximo"
+  ],
+  "limites": [
+   "Exige monitoramento médico regular (peso, sinais vitais, eletrólitos); desnutrição grave pede internação",
+   "Resposta mais lenta em baixo peso, perfeccionismo extremo e comorbidades graves",
+   "Poucos terapeutas treinados no SUS e fora dos grandes centros"
+  ]
+ },
+ "visao_geral": {
+  "origem": "A terapia cognitivo-comportamental da bulimia nervosa foi criada por Christopher Fairburn em Oxford, no início dos anos 1980, e se tornou o tratamento psicológico de referência. Em 2003, Fairburn, Cooper e Shafran propuseram a teoria transdiagnóstica, que reúne bulimia, compulsão alimentar e formas atípicas sob mesmo mecanismo, e desenvolveram a CBT-E (enhanced). Estudos em dois centros (2009), em pacientes com anorexia nervosa (2013) e a diretriz do NICE (2017) e da Associação Americana de Psiquiatria (2023) a recomendam. No Brasil, a TCC para bulimia e compulsão se consolidou em programas como o AMBULIM do Instituto de Psiquiatria do HC-FMUSP e em grupos universitários que estudam o transtorno de compulsão alimentar (por exemplo, os da UFRJ e da UNIFESP).",
+  "modelo": "No modelo transdiagnóstico, o núcleo psicopatológico é a supervalorização do peso e da forma do corpo e do seu controle como forma de autoavaliação. Isso leva à restrição alimentar rígida (regras dietéticas, jejuns, evitação de alimentos), que aumenta a vulnerabilidade a episódios de compulsão (a regra é quebrada e a pessoa “perde o controle”). Para compensar, surgem vômitos, uso de laxantes ou diuréticos, exercício excessivo e mais restrição. Os episódios aumentam a vergonha, a supervalorização e a restrição, fechando o ciclo. Em baixo peso, a inanição agrava o pensamento rígido e a obsessão com comida, mantendo o transtorno. Mecanismos adicionais: perfeccionismo clínico, baixa autoestima central, dificuldades interpessoais e intolerância a estados emocionais (a compulsão ou a restrição regulam emoções). Checagem corporal, evitação do corpo e sentir-se gordo reforçam a supervalorização.",
+  "conceitos": [
+   {
+    "termo": "Supervalorização da forma e do peso",
+    "texto": "Julgar o próprio valor quase só pelo peso, pela forma do corpo e pelo controle da alimentação. É o núcleo do transtorno e o principal alvo do estágio 3."
+   },
+   {
+    "termo": "Dieta rígida e regras dietéticas",
+    "texto": "Regras absolutas (“não posso comer pão”, “só 1000 calorias”). A quebra de uma regra dispara a compulsão. Mais importante do que o que se come é a rigidez da regra."
+   },
+   {
+    "termo": "Alimentação regular",
+    "texto": "Três refeições e dois a três lanches planejados, com intervalo de no máximo 3 a 4 horas, sem jejuns. Principal intervenção do estágio 1. A queda dos episódios nas primeiras semanas é o melhor indicador de bom resultado final."
+   },
+   {
+    "termo": "Episódio de compulsão",
+    "texto": "Ingestão de quantidade grande de alimento, em período limitado, com sensação de perda de controle. Pode ser objetiva (grande quantidade) ou subjetiva (quantidade pequena, mas percebida como descontrole)."
+   },
+   {
+    "termo": "Comportamentos compensatórios",
+    "texto": "Vômitos autoinduzidos, laxantes, diuréticos, jejuns, exercício excessivo e restrição pós-episódio, usados para evitar ganho de peso. O vômito elimina só parte das calorias ingeridas no episódio, e laxantes e diuréticos quase não reduzem a absorção calórica."
+   },
+   {
+    "termo": "Checagem e evitação corporal",
+    "texto": "Pesar-se com frequência, medir partes do corpo, olhar-se no espelho, comparar-se com outros, ou, ao contrário, evitar espelhos e fotos. Ambos reforçam a supervalorização."
+   },
+   {
+    "termo": "Pesagem semanal colaborativa",
+    "texto": "O paciente é pesado uma vez por semana na sessão, e o resultado é registrado em gráfico e discutido. Substitui as pesagens frequentes e a evitação."
+   },
+   {
+    "termo": "Intolerância a estados emocionais",
+    "texto": "Dificuldade em tolerar emoções intensas, que leva a usar a comida (compulsão, restrição, vômito) para regulá-las. Alvo do estágio 3."
+   },
+   {
+    "termo": "Estágios da CBT-E",
+    "texto": "Estágio 1: engajamento, formulação, registro, pesagem e alimentação regular. Estágio 2: revisão. Estágio 3: forma e peso, alimentos evitados, emoções. Estágio 4: prevenção de recaída."
+   }
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Bulimia nervosa",
+   "populacao": "Adultos",
+   "formatos": [
+    "individual",
+    "grupo",
+    "digital"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "Revisão Cochrane e ensaios mostram que a TCC é o tratamento psicológico com maior evidência, com cerca de 40 a 50% de abstinência de compulsão e purgação ao fim do tratamento e ganho mantido (Hay 2009; Fairburn 2009). Superior à terapia interpessoal ao fim do tratamento (Agras 2000), embora com efeito semelhante no seguimento prolongado. A APA (2023) recomenda a TCC como primeira linha; o NICE (2017) indica começar por autoajuda guiada baseada em TCC e passar à CBT-ED individual (até 20 sessões) se não houver resposta em 4 semanas. Fluoxetina em dose alta é complemento.",
+   "fontes": [
+    "hay2009",
+    "fairburn2009",
+    "agras2000",
+    "nice2017",
+    "apa2023"
+   ]
+  },
+  {
+   "condicao": "Compulsão alimentar",
+   "populacao": "Adultos",
+   "formatos": [
+    "individual",
+    "grupo",
+    "digital"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "Meta-análises mostram que TCC reduz os episódios e a psicopatologia alimentar, com remissão de cerca de 50% ao fim do tratamento. Terapia interpessoal tem eficácia semelhante, e TCC é melhor que perda de peso comportamental para a compulsão (Wilson 2010; Grilo 2011; Hilbert 2019). A perda de peso é pequena, e a abordagem deve evitar dieta restritiva. Recomendada por NICE e APA.",
+   "fontes": [
+    "wilson2010",
+    "grilo2011",
+    "hilbert2019",
+    "brownley2016",
+    "nice2017",
+    "apa2023"
+   ]
+  },
+  {
+   "condicao": "Anorexia nervosa",
+   "populacao": "Adultos",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "1",
+   "evidencia_texto": "A CBT-E mostrou ganho de peso e melhora da psicopatologia em adultos com baixo peso, com cerca de 2/3 dos que completaram o tratamento chegando a IMC acima de 18,5 (Fairburn 2013; Byrne 2011). Evidência de menor qualidade que em bulimia. NICE (2017) coloca a CBT-ED entre as opções de primeira linha em adultos, ao lado de outras. Exige monitoramento médico.",
+   "fontes": [
+    "fairburn2013",
+    "byrne2011",
+    "nice2017"
+   ]
+  },
+  {
+   "condicao": "Anorexia nervosa",
+   "populacao": "Adolescentes",
+   "formatos": [
+    "individual",
+    "familia"
+   ],
+   "evidencia": "B",
+   "papel": "2",
+   "evidencia_texto": "A terapia familiar (FBT) é a primeira escolha. A CBT-E para adolescentes é alternativa para os que não podem ou não querem FBT, com resultados semelhantes em estudo de coorte (Dalle Grave 2013). Ver módulo de FBT.",
+   "fontes": [
+    "dallegrave2013"
+   ]
+  },
+  {
+   "condicao": "Bulimia nervosa",
+   "populacao": "Adolescentes",
+   "formatos": [
+    "individual",
+    "familia"
+   ],
+   "evidencia": "B",
+   "papel": "2",
+   "evidencia_texto": "CBT-E adaptada para adolescentes tem resultados promissores, mas a evidência é menor do que em adultos. A terapia familiar é alternativa. NICE recomenda TCC adaptada ou FBT.",
+   "fontes": [
+    "nice2017",
+    "dallegrave2013"
+   ]
+  }
+ ],
+ "contraindicacoes": [
+  "Não há contraindicação à CBT-E em si, mas o tratamento ambulatorial só é seguro com estabilidade clínica: sem desnutrição grave, sem distúrbios eletrolíticos, bradicardia importante, hipotensão, síncope ou comorbidades clínicas graves.",
+  "Risco de suicídio, autolesão grave ou depressão grave: trate o risco primeiro, em paralelo ou com tratamento intensivo.",
+  "Uso grave de substâncias ou psicose: tratar antes ou em conjunto.",
+  "Em baixo peso, a CBT-E deve incluir ganho de peso como meta clara, com parceria médica; evite a abordagem se o paciente recusa qualquer ganho e não aceita acompanhamento."
+ ],
+ "encaminhar": [
+  "Critérios de internação ou hospital-dia (adultos): IMC abaixo de 15 ou perda de peso muito rápida, bradicardia importante (frequência abaixo de 40 a 50 bpm), hipotensão ou síncope, hipocalemia ou outros distúrbios eletrolíticos, prolongamento de QT, desidratação, falha em tratamento ambulatorial, risco de suicídio, gestação com baixo peso.",
+  "Anorexia nervosa grave ou refratária: serviços especializados em transtornos alimentares (programa multiprofissional com psiquiatra, nutricionista, psicólogo e clínico).",
+  "Comorbidades graves (depressão grave, dependência de álcool e outras drogas, transtorno de personalidade borderline, TEPT): tratar com abordagens específicas e coordenar.",
+  "Adolescentes com anorexia nervosa: terapia familiar (FBT) com equipe especializada.",
+  "Complicações clínicas do vômito e do uso de laxantes (hipocalemia, refluxo, esofagite, arritmias, erosão dentária): avaliação clínica e odontológica."
+ ],
+ "formato": {
+  "sessoes": "20 sessões em 20 semanas para peso normal ou acima; 40 sessões em 40 semanas em baixo peso. Reforços de 20 semanas depois.",
+  "duracao": "50 minutos (a primeira, de 60 a 90 minutos)",
+  "frequencia": "Duas sessões por semana nas primeiras 4 semanas; depois semanais; as sessões de revisão e de manutenção em períodos maiores",
+  "modalidades": [
+   "Individual presencial ou por telessaúde",
+   "Grupo (cerca de 16 sessões semanais de 90 minutos) para compulsão alimentar, em formato adaptado",
+   "Autoajuda guiada (6 a 8 sessões breves) para compulsão alimentar e bulimia em formas leves",
+   "Programas digitais guiados por terapeuta",
+   "Família ou apoio de pessoa de confiança, quando o paciente consente"
+  ],
+  "fases": [
+   {
+    "nome": "Estágio 1: engajamento e mudança inicial",
+    "sessoes": "Sessões 1 a 8",
+    "objetivo": "Formulação, psicoeducação, registro em tempo real, pesagem semanal, alimentação regular e redução dos episódios e das compensações."
+   },
+   {
+    "nome": "Estágio 2: revisão",
+    "sessoes": "Sessões 9 e 10",
+    "objetivo": "Revisar o progresso, identificar obstáculos e planejar o estágio 3."
+   },
+   {
+    "nome": "Estágio 3: mecanismos de manutenção",
+    "sessoes": "Sessões 11 a 17",
+    "objetivo": "Supervalorização da forma e do peso, checagem e evitação corporal, regras dietéticas, alimentos evitados, eventos e emoções."
+   },
+   {
+    "nome": "Estágio 4: prevenção de recaída",
+    "sessoes": "Sessões 18 a 20",
+    "objetivo": "Plano de manutenção, antecipação de recaídas e reforços após 20 semanas."
+   }
+  ]
+ },
+ "roteiro": [
+  {
+   "etapa": "Sessões 1 a 8: estágio 1",
+   "objetivo": "Criar aliança, formular o caso e interromper o ciclo de restrição e compulsão.",
+   "conteudo": [
+    "Avaliação clínica e psiquiátrica (peso, IMC, sinais vitais, eletrólitos, risco, comorbidades), EDE-Q e outras medidas",
+    "Explicar o transtorno com a formulação personalizada e o racional da terapia",
+    "Introduzir o registro alimentar em tempo real e revisar na sessão",
+    "Pesagem semanal na sessão, com gráfico",
+    "Implantar a alimentação regular: 3 refeições e 2 a 3 lanches, sem pular, intervalos de 3 a 4 horas",
+    "Substituir compensações por alternativas e planejar os momentos de risco",
+    "Educar sobre os efeitos de vômito, laxantes e dietas"
+   ],
+   "tarefa": "Preencher o registro em tempo real, comer de forma regular, pesar-se só na sessão e usar o plano para momentos de risco.",
+   "materiais": [
+    "entendendo-te",
+    "registro-alimentar",
+    "alimentacao-regular",
+    "grafico-peso",
+    "plano-momentos-risco"
+   ],
+   "tecnicas": [
+    "formulacao-te",
+    "automonitoramento-te",
+    "pesagem-semanal",
+    "alimentacao-regular",
+    "episodios-compensacoes"
+   ]
+  },
+  {
+   "etapa": "Sessões 9 e 10: estágio 2",
+   "objetivo": "Rever o progresso e planejar o resto do tratamento.",
+   "conteudo": [
+    "Rever a mudança nos episódios, na alimentação regular, no peso e nas emoções",
+    "Rever as medidas (EDE-Q) e decidir se o tratamento continua no mesmo ritmo",
+    "Identificar o que ainda mantém o transtorno e quais módulos do estágio 3 usar",
+    "Rever o envolvimento da família e das pessoas de apoio"
+   ],
+   "tarefa": "Manter o registro e os horários regulares; listar situações em que ainda restringe ou perde o controle.",
+   "materiais": [
+    "registro-alimentar",
+    "guia-familia-te"
+   ],
+   "tecnicas": [
+    "formulacao-te",
+    "envolvimento-familia-te"
+   ]
+  },
+  {
+   "etapa": "Sessões 11 a 17: estágio 3",
+   "objetivo": "Tratar a supervalorização da forma e do peso e o que mantém o transtorno.",
+   "conteudo": [
+    "Torta de autoavaliação: ampliar as áreas de que depende o valor próprio",
+    "Checagem e evitação corporal: reduzir a checagem, enfrentar o espelho e a evitação",
+    "Alimentos e regras evitados: hierarquia e exposição a alimentos temidos",
+    "Eventos e emoções: reconhecer gatilhos emocionais e resolver problemas sem usar a comida",
+    "Perfeccionismo, baixa autoestima e dificuldades interpessoais, se forem alvo do caso"
+   ],
+   "tarefa": "Fazer as exposições combinadas a alimentos e à imagem do corpo e anotar eventos que desencadeiam os episódios.",
+   "materiais": [
+    "torta-autoavaliacao",
+    "regras-alimentos-evitados",
+    "checagem-corporal",
+    "plano-momentos-risco"
+   ],
+   "tecnicas": [
+    "supervalorizacao-forma-peso",
+    "imagem-corporal",
+    "regras-alimentos-evitados-tec",
+    "emocoes-eventos"
+   ]
+  },
+  {
+   "etapa": "Sessões 18 a 20: estágio 4",
+   "objetivo": "Manter os ganhos e preparar para contratempos.",
+   "conteudo": [
+    "Rever o que mudou e o que ajudou",
+    "Identificar sinais precoces de recaída e situações de risco",
+    "Escrever o plano de manutenção",
+    "Marcar sessão de reforço em 20 semanas"
+   ],
+   "tarefa": "Seguir o plano de manutenção e revisá-lo uma vez por mês.",
+   "materiais": [
+    "plano-recaida-te"
+   ],
+   "tecnicas": [
+    "prevencao-recaida-te"
+   ]
+  }
+ ],
+ "tecnicas": [
+  {
+   "id": "formulacao-te",
+   "nome": "Formulação personalizada e psicoeducação sobre o transtorno alimentar",
+   "tambem_chamada": [
+    "Formulação do caso",
+    "Diagrama do ciclo de manutenção",
+    "Explicando o problema"
+   ],
+   "o_que_e": "Desenho, feito em conjunto com o paciente nas primeiras sessões, do que mantém o transtorno alimentar em seu caso. O diagrama usa as palavras do paciente e coloca no centro a supervalorização da forma, do peso e do controle alimentar, ligada à dieta rígida, aos episódios de compulsão, aos comportamentos compensatórios, à checagem do corpo e às emoções. Dá uma explicação que o paciente reconhece como sua, mostra que a mudança precisa atingir o ciclo inteiro e prepara o terreno para o registro, a pesagem e a alimentação regular. É revisada no estágio 2 e quando surge um mecanismo novo.",
+   "quando_usar": "Entre a primeira e a terceira sessão, depois que o paciente já descreveu o problema e o terapeuta conhece uma semana típica de alimentação. Revise na sessão de revisão (estágio 2) e quando houver recaída ou impasse.",
+   "passos": [
+    "Comece pela história do paciente: quando o problema começou, como foi evoluindo, o que já tentou e o que o preocupa hoje. Peça um exemplo concreto de um dia típico de alimentação, do acordar ao deitar, com horários, regras e episódios.",
+    "Pergunte, com curiosidade, o que o paciente teme se parar de se controlar: engordar, perder o controle, perder o valor próprio. Registre com as palavras dele, por exemplo “se eu ganhar peso, não valho nada”.",
+    "Explique o modelo em linguagem simples: a pessoa passa a julgar seu valor principalmente pelo peso, pela forma e pelo controle da comida. Para controlar isso, faz dieta rígida. A dieta rígida, somada a fome e a emoções difíceis, torna a perda de controle quase inevitável. O episódio de compulsão traz vergonha e medo de engordar. Aí vêm os vômitos, laxantes, jejum ou exercício, que reforçam a dieta e fecham o ciclo.",
+    "Desenhe o diagrama numa folha, na frente do paciente, a partir do exemplo dele. Comece pelas caixas que ele reconhece (o episódio, a vergonha, a promessa de recomeçar a dieta) e vá incluindo as demais. Use setas para mostrar que cada elemento alimenta o seguinte.",
+    "Mostre os mecanismos específicos do caso: checagem frequente do corpo e do peso, evitação do espelho, sensação de “estar gorda”, perfeccionismo, dificuldades com as emoções e com os relacionamentos. Inclua só os que o paciente reconhece ou aqueles que os registros comprovarem depois.",
+    "Peça que o paciente corrija o desenho (“isso é assim mesmo?”, “o que falta?”) e que diga o ciclo com as próprias palavras. Só avance quando ele reconhecer o desenho como seu.",
+    "Dê informação básica e verdadeira: os efeitos físicos da restrição e da purgação, o fato de o vômito não eliminar todas as calorias ingeridas na compulsão, o de laxantes e diuréticos eliminarem sobretudo água, a relação entre dieta e perda de controle e a possibilidade de recuperação com o tratamento.",
+    "Aponte o que a terapia vai atacar primeiro (a dieta e os episódios), pois é onde a mudança é mais rápida, e o que virá depois (a supervalorização). Explique o formato: duas sessões por semana no início, registro em tempo real, pesagem na sessão, tarefas entre as sessões.",
+    "Entregue uma cópia do diagrama e do texto de apoio e combine de revisá-lo na revisão do tratamento, ajustando conforme novas informações."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Pelo que você me contou, parece que o seu valor próprio depende muito de como você vê o seu corpo e de conseguir controlar o que come. Faz sentido para você? Se for assim, ficar um dia sem controle deve pesar muito."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Faz. Quando eu como alguma coisa que não deveria, sinto que estraguei tudo e que posso comer o resto, porque o dia já está perdido."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Esse pensamento de “o dia já está perdido” é um dos elos do ciclo. Quanto mais rígida a regra, mais fácil quebrá-la, e depois da quebra vem o descontrole. Vamos desenhar isso juntos com o seu exemplo da semana passada."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Mas eu tenho medo de que, se eu comer normal, eu engorde sem parar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É um medo muito comum. Em quem tem compulsão, comer de forma regular costuma estabilizar o peso, e não aumentá-lo. Vamos testar isso nas próximas semanas, com a pesagem na sessão para acompanharmos juntos."
+    }
+   ],
+   "cuidados": [
+    "Evite jargões e interpretações que o paciente não reconhece. O diagrama é uma hipótese a ser corrigida, não um diagnóstico imposto.",
+    "Não prometa perda de peso nem discuta dieta. Em baixo peso, deixe claro desde o início que o ganho de peso faz parte do tratamento.",
+    "Se o paciente nega o problema ou tem pouca motivação, use entrevista motivacional e leve o tempo necessário. Em adolescentes, envolva a família.",
+    "Garanta avaliação clínica e médica (peso, sinais vitais, eletrólitos) antes ou junto com a formulação."
+   ],
+   "versao_curta": "Em 5 minutos: “quanto mais você se julga pelo peso e pelo que come, mais rígida fica a dieta. A dieta rígida leva ao descontrole, o descontrole à culpa e ao vômito ou ao jejum, e isso aumenta a dieta. Vamos quebrar esse ciclo pelo meio, começando pela alimentação regular”.",
+   "materiais": [
+    "entendendo-te"
+   ]
+  },
+  {
+   "id": "automonitoramento-te",
+   "nome": "Registro alimentar em tempo real",
+   "tambem_chamada": [
+    "Automonitoramento",
+    "Diário alimentar",
+    "Registro em tempo real"
+   ],
+   "o_que_e": "O paciente anota cada refeição, lanche e bebida, no momento em que ocorrem, com o local, a sensação de perda de controle, vômitos, laxantes, exercício excessivo e o contexto (o que acontecia e o que sentia). Não se contam calorias. É o instrumento central do estágio 1: mostra o padrão alimentar real, os gatilhos dos episódios e a relação com as emoções e os eventos, fornece a linha de base e permite medir a mudança. Revisar o registro com o paciente, em toda sessão, é parte do tratamento.",
+   "quando_usar": "Desde a primeira sessão, em todas as semanas do tratamento. Ao longo do estágio 3, o registro continua e ganha mais ênfase em eventos e emoções.",
+   "passos": [
+    "Explique o racional: “você e eu precisamos ver exatamente o que acontece, quando e por quê; sem isso ficamos adivinhando”. Esclareça que o registro é uma ferramenta de mudança e não de controle ou punição.",
+    "Mostre como preencher: anotar logo depois de comer ou beber (não ao fim do dia, nem de memória), com horário, o que foi consumido (sem quantidades em gramas e sem calorias), o local, se houve sensação de episódio de compulsão e se houve vômito, laxante, diurético ou exercício para compensar.",
+    "Peça que escreva também o contexto: o que estava acontecendo, quem estava presente, o que sentia, o que pensava. Isso será a matéria-prima das etapas seguintes.",
+    "Marque os episódios que o paciente sentir como perda de controle (com um asterisco), independentemente de ser grande ou pequena a quantidade. Anote também as refeições que foram puladas.",
+    "Pratique na sessão: preencha com o paciente o que ele comeu desde o início do dia, para que veja como se faz e tire dúvidas.",
+    "Na sessão seguinte, comece pelo registro. Dedique os primeiros 10 a 15 minutos a lê-lo juntos, destacando padrões: horários de risco, longos intervalos, regras, gatilhos, sentimentos, pontos de sucesso.",
+    "Elogie a adesão, mesmo imperfeita. Quando houver lacunas, explore o que dificultou (vergonha, esquecimento, medo) e resolva o problema, em vez de criticar.",
+    "Use o registro para decidir a próxima intervenção: introdução de refeições e lanches regulares, plano para os momentos de risco, foco em eventos ou em regras.",
+    "Se o paciente achar que o registro aumenta a obsessão, explique que a diferença está em registrar o que come e como se sentia, sem contar calorias, e acompanhe a reação. Quase sempre o desconforto inicial passa."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Preciso que você anote logo depois de comer, mesmo que seja só um biscoito. Se esperar até a noite, vai esquecer o que sentia, e é isso que mais nos ajuda a entender o que acontece."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Tenho vergonha de escrever os dias em que perco o controle."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Entendo. É justamente nesses dias que o registro é mais útil. Não vou julgar. Eles me mostram o que aconteceu antes do episódio e o que podemos mudar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Olhando o seu registro, vejo que os episódios acontecem sempre à noite, depois de um dia com poucas refeições. O que você acha que isso quer dizer?"
+    }
+   ],
+   "cuidados": [
+    "Nunca peça contagem de calorias. Se o paciente já conta, peça que anote só o que comeu, e trabalhe isso depois na regra alimentar.",
+    "Não use o registro como arma. Se o paciente passar a mentir ou omitir, volte ao racional e à relação.",
+    "Em casos de baixo peso ou de risco clínico, o registro continua obrigatório, mas o foco do paciente deve estar na regularidade.",
+    "Em pacientes com perfeccionismo importante, o registro pode virar fonte de autocrítica; peça notas simples e enfatize que não precisa ser perfeito."
+   ],
+   "versao_curta": "Em consulta de 15 minutos: peça que, nos próximos dias, anote o que comeu, o horário e se houve perda de controle, vômito ou laxante, e leia o registro na próxima consulta, procurando os horários de risco.",
+   "materiais": [
+    "registro-alimentar"
+   ]
+  },
+  {
+   "id": "pesagem-semanal",
+   "nome": "Pesagem semanal em sessão e gráfico de peso",
+   "tambem_chamada": [
+    "Pesagem colaborativa",
+    "Pesagem aberta"
+   ],
+   "o_que_e": "O paciente é pesado uma vez por semana, no início da sessão, e os resultados são marcados em um gráfico e discutidos juntos. Combina-se que ele pare de se pesar em casa. Substitui duas condutas igualmente nocivas: as pesagens frequentes, que alimentam a preocupação com as pequenas oscilações, e a evitação da balança, que mantém o medo. O gráfico mostra a tendência real, desfaz interpretações catastróficas de pequenas variações e, em baixo peso, acompanha a recuperação.",
+   "quando_usar": "Em toda sessão a partir da primeira ou da segunda, com a pesagem feita no começo. Em adolescentes e em baixo peso, os valores servem de base para decisões de segurança.",
+   "passos": [
+    "Explique o racional: “o peso do dia é uma informação ruim, porque oscila muito com água, comida e ciclo menstrual. O melhor é ver a tendência de várias semanas”. Combine que o paciente pare de se pesar em casa e informe se houver pesagem fora da sessão.",
+    "Use sempre a mesma balança, com o paciente em roupas leves e sem sapatos, na mesma hora do dia, idealmente depois de esvaziar a bexiga. Anote o peso e calcule o IMC.",
+    "Mostre o número ao paciente (pesagem aberta) e marque o ponto no gráfico, junto com ele. Pergunte como se sente com o resultado e deixe que fale do que pensou antes de subir na balança.",
+    "Interprete com ele a linha do gráfico, e não o ponto isolado. Explique que variações de 1 a 2 kg em poucos dias são normais e que o peso das semanas seguintes importa mais do que o de hoje.",
+    "Se o peso subiu, explore o medo e o impulso de compensar (jejum, vômito, exercício) e use isso como exemplo de situação de risco. Se o peso baixou, verifique se há restrição, e não elogie a perda.",
+    "Em baixo peso, defina com o paciente e a equipe médica uma meta de IMC saudável e uma faixa de ganho semanal (cerca de 0,5 kg por semana em ambulatório), e acompanhe no gráfico.",
+    "Pergunte sobre a pesagem em casa e sobre outras formas de checagem (medir cintura, ficar de pé na frente do espelho, roupa que “aperta”). Esse é o assunto do estágio 3.",
+    "Ao fim do tratamento, combine uma regra para o período de manutenção, por exemplo uma pesagem semanal em casa, anotando e discutindo na revisão, ou continuar sem pesar."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "O peso de hoje está um quilo acima do da semana passada. O que passou pela sua cabeça quando viu esse número?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Que eu estou perdendo o controle, que vou engordar tudo de novo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos olhar o gráfico das últimas seis semanas. A linha está bem estável. Um quilo em uma semana costuma ser água, ciclo menstrual ou mais comida do dia anterior. O que importa é a linha."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu me pesava todos os dias, e agora não posso. Parece que estou perdendo o controle."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Faz sentido sentir desconforto. Cada pesagem diária reforça a ideia de que você precisa checar para se controlar. Vamos testar o contrário nas próximas semanas e ver o que acontece com a ansiedade e com os episódios."
+    }
+   ],
+   "cuidados": [
+    "Faça a pesagem sem comentários sobre aparência ou elogios ao emagrecimento.",
+    "Em baixo peso, adolescentes e gestantes, a pesagem e os sinais vitais fazem parte da segurança clínica; mantenha monitoramento médico regular.",
+    "Em pacientes que recusam saber o peso, discuta o racional e negocie, mas não deixe de pesar, pois o peso informa o risco clínico.",
+    "Em quem faz sobrecarga hídrica antes da pesagem (beber muito para pesar mais), explique que isso distorce o dado e que o objetivo é a verdade.",
+    "Em pessoas com obesidade e compulsão alimentar, a pesagem semanal continua útil para desfazer a evitação, mas evite metas de perda de peso no início."
+   ],
+   "versao_curta": "Em consulta breve: pese o paciente com a mesma balança, mostre o resultado, marque um gráfico simples e peça que pare de se pesar em casa até a próxima consulta.",
+   "materiais": [
+    "grafico-peso"
+   ]
+  },
+  {
+   "id": "alimentacao-regular",
+   "nome": "Alimentação regular",
+   "tambem_chamada": [
+    "Padrão regular de refeições",
+    "Três refeições e lanches planejados"
+   ],
+   "o_que_e": "Estabelecer um padrão de três refeições e dois a três lanches planejados por dia, com intervalo máximo de três a quatro horas entre eles, sem pular nenhum, e sem compensar os episódios com jejum. É a intervenção comportamental mais importante do estágio 1. Quebra o ciclo da restrição seguida de compulsão, reduz a fome intensa e o impulso para comer em excesso e prepara o paciente para as demais mudanças.",
+   "quando_usar": "Desde as primeiras semanas do tratamento, assim que o registro mostra o padrão alimentar. Mantém-se até o fim e é revisado em toda sessão.",
+   "passos": [
+    "Explique o racional com o exemplo do paciente: “quando você passa muitas horas sem comer, o corpo cobra, e o descontrole é quase inevitável. Comer em intervalos curtos tira a força do impulso”.",
+    "Defina o padrão: três refeições (café da manhã, almoço, jantar) e dois ou três lanches (manhã, tarde, noite). Nenhum intervalo maior do que três a quatro horas durante o dia acordado.",
+    "Planeje com o paciente, na sessão, os horários dos próximos dias, levando em conta o trabalho, o estudo, o transporte e a casa. Use o registro: o que ele faz e onde há buracos.",
+    "No começo, a escolha dos alimentos é do paciente. O foco é o horário e a regularidade, e não a qualidade ou a quantidade. Escolha opções que o paciente consiga fazer, mesmo pequenas.",
+    "Peça que ele coma mesmo sem fome e mesmo depois de um episódio. Depois de um episódio, a regra é “próxima refeição no horário previsto”, sem jejum de compensação.",
+    "Combine o que fazer quando o horário falhar (reunião, trânsito): ter lanches na bolsa, alarmes no celular, preparar com antecedência.",
+    "Acompanhe, semana a semana, o registro: refeições feitas no horário, intervalos longos, episódios que ocorreram mesmo assim.",
+    "Em baixo peso, o plano inclui aumentar a quantidade e a densidade dos alimentos, com orientação nutricional e médica, para atingir a meta de peso.",
+    "Se, apesar do padrão regular, os episódios continuam, procure regras alimentares, alimentos evitados, quantidade insuficiente das refeições, ou gatilhos emocionais, e passe para esses pontos."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos combinar um horário para cada refeição e cada lanche da próxima semana, de manhã até a noite. O objetivo não é comer pouco nem muito, e sim com regularidade."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Se eu comer tanto, vou engordar. Não vou conseguir me controlar entre as refeições."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "A experiência de outros pacientes mostra o contrário: quanto mais regular a alimentação, menos descontrole e menos ganho de peso por compulsão. Vamos conferir com o peso das próximas semanas."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ontem você teve um episódio às 21h. O que fez no dia seguinte? Se pulou o café da manhã para compensar, o ciclo recomeça. O combinado é voltar ao horário normal."
+    }
+   ],
+   "cuidados": [
+    "Não prescreva dieta nem calorias. A orientação é de padrão, não de cardápio. Em baixo peso, o plano nutricional é feito com nutricionista.",
+    "Não aceite “lanche” de cinco bolachas como substituto de refeição se for a única coisa do período; procure o equilíbrio entre quantidades.",
+    "Cuidado com a síndrome de realimentação em desnutrição grave: o aumento de ingestão deve ser supervisionado clinicamente.",
+    "Em compulsão alimentar com obesidade, não use o padrão regular como dieta de emagrecimento: o objetivo é parar os episódios; o peso é discutido depois.",
+    "Em diabetes tipo 1 com transtorno alimentar, o plano de refeições é combinado com a equipe de endocrinologia."
+   ],
+   "versao_curta": "Em consulta breve: “três refeições e dois lanches, sem ficar mais de quatro horas sem comer, sem pular nenhuma, mesmo depois de um episódio. Vamos ver na próxima consulta como foi”.",
+   "materiais": [
+    "alimentacao-regular"
+   ]
+  },
+  {
+   "id": "episodios-compensacoes",
+   "nome": "Controle dos episódios de compulsão e dos comportamentos compensatórios",
+   "tambem_chamada": [
+    "Estratégias para momentos de risco",
+    "Alternativas ao vômito e à compulsão",
+    "Plano para impulsos"
+   ],
+   "o_que_e": "Conjunto de estratégias para reduzir e eliminar os episódios de compulsão, o vômito, o uso de laxantes e diuréticos, o jejum compensatório e o exercício excessivo. Inclui: identificar os momentos de maior risco no registro, planejar atividades alternativas incompatíveis com o episódio, aprender a sentir o impulso sem agir, reduzir o acesso a alimentos de risco e lidar com as consequências de um episódio sem compensar. Também envolve psicoeducação sobre a ineficácia dos métodos compensatórios.",
+   "quando_usar": "Do estágio 1 em diante, tão logo o registro mostre os padrões dos episódios. Retome em todas as sessões em que houver episódios.",
+   "passos": [
+    "No registro, localize os momentos de maior risco (horário, local, dia da semana, quem está presente, estados emocionais) e marque-os em um mapa semanal.",
+    "Explique que o impulso de comer em excesso e o de vomitar surgem, crescem e passam, em geral em minutos a meia hora, quando não são seguidos. Cada vez que o paciente age, o impulso se fortalece. Cada vez que espera, enfraquece.",
+    "Monte com o paciente uma lista de atividades alternativas para cada momento de risco: agradáveis, simples e incompatíveis com comer em excesso (sair do local, telefonar a alguém, tomar um banho, caminhada tranquila, jogar, desenhar, cuidar de plantas, arrumar uma gaveta). Cada paciente escolhe as suas.",
+    "Planeje antes de a situação surgir: qual alternativa usar, onde estará a lista, a quem pode ligar. Use ensaio, por exemplo, “o que você fará hoje às 22h?”.",
+    "Reduza o acesso em situações de risco: evitar comprar e guardar os alimentos do episódio em casa nas primeiras semanas, ir ao mercado depois de comer, não ficar sozinho com a comida. Isso é temporário.",
+    "Se o episódio acontecer, ensine a diminuí-lo: parar assim que perceber, escolher o que fica e sair do local, sem a lógica de “já que comi, vou comer tudo”. Depois, nada de compensar: a próxima refeição acontece no horário normal.",
+    "Sobre os vômitos: explique que o vômito não elimina tudo o que foi comido: em média, mais da metade das calorias de um episódio de compulsão continua retida, com grande variação entre as pessoas, e que laxantes e diuréticos eliminam sobretudo água e fezes, com pouca redução das calorias absorvidas (Kaye 1993; Bo-Linn 1983). Quem vomita fica pior no longo prazo, com complicações físicas e mais episódios.",
+    "Para parar com laxantes e diuréticos, combine a suspensão imediata, com acompanhamento médico. Explique que a retenção de líquido e o inchaço, que podem durar dias a semanas, não significam ganho de gordura.",
+    "Revise a cada semana: número de episódios, vômitos e laxantes, onde o plano funcionou e onde falhou, e ajuste. Comemore as semanas com menos episódios, pois ensinam o paciente que consegue."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Pelo seu registro, os episódios acontecem quase todos entre 21h e 23h, quando você chega do trabalho e não comeu nada desde o almoço. O que poderíamos mudar nesse horário?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu chego morrendo de fome e abro a geladeira sem pensar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Então o primeiro passo é um lanche às 17h, no trabalho, e uma refeição planejada ao chegar. E se o impulso vier mesmo assim, o que você poderia fazer em vez de ficar na cozinha?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "O impulso é como uma onda: sobe, chega ao pico e desce. Se você esperar e fizer outra coisa por vinte minutos, ele costuma enfraquecer. Quer testar isso hoje à noite?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu vomitei depois, achei que tinha resolvido."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "O vômito traz um alívio, mas o corpo já absorveu uma boa parte do que você comeu. Ele também reforça o ciclo. Vamos trabalhar para que, na próxima vez, você pare antes de chegar a esse ponto."
+    }
+   ],
+   "cuidados": [
+    "A atividade alternativa deve ser agradável e não ser exercício intenso, nem checagem corporal, nem outra forma de compensação.",
+    "Alerte para os riscos do vômito frequente: hipocalemia (arritmia, fraqueza), refluxo, erosão dental, aumento das glândulas salivares e ruptura esofágica. Pergunte e solicite exames.",
+    "Não use punição nem culpa quando o paciente não consegue. Trate o episódio como um dado a ser entendido.",
+    "Se há autolesão ou uso de álcool e drogas como forma de lidar com impulsos, avalie e trate em paralelo (ver DBT e prevenção de recaída).",
+    "Em diabetes tipo 1, a omissão de insulina é uma forma de compensação de alto risco; encaminhe e acompanhe com a endocrinologia."
+   ],
+   "versao_curta": "Em consulta breve: identifique o horário e a situação de maior risco e combine uma ação alternativa antes e depois do horário (um lanche planejado e uma atividade que não envolva comida), com revisão na próxima consulta.",
+   "materiais": [
+    "plano-momentos-risco"
+   ]
+  },
+  {
+   "id": "supervalorizacao-forma-peso",
+   "nome": "Torta de autoavaliação e expansão das fontes de valor próprio",
+   "tambem_chamada": [
+    "Gráfico de pizza",
+    "Abordagem da supervalorização da forma e do peso",
+    "Reequilíbrio da autoavaliação"
+   ],
+   "o_que_e": "Conjunto de intervenções para reduzir o lugar que a forma do corpo, o peso e o controle da alimentação ocupam na avaliação que o paciente faz de si mesmo. Começa com a torta de autoavaliação (um círculo dividido em fatias proporcionais ao peso de cada área da vida no valor próprio), que mostra de modo visual a concentração do valor em um só campo. Em seguida, expande-se o investimento nos demais campos (relações, trabalho, estudo, lazer, valores) e reduzem-se os comportamentos que mantêm a supervalorização. É o núcleo do estágio 3 e a parte mais difícil do tratamento.",
+   "quando_usar": "No estágio 3, depois de a alimentação regular e os episódios estarem em redução. Pode ser iniciada antes quando a supervalorização é muito evidente, mas só se mantém com a mudança do comportamento alimentar.",
+   "passos": [
+    "Explique a ideia com uma analogia: “quem aplica todo o dinheiro em uma só ação perde tudo se ela cair. Quem mede o próprio valor quase só pelo peso, pelo corpo e pelo controle da comida fica muito vulnerável”.",
+    "Peça que o paciente liste, sem pensar demais, as áreas que influenciam como ele se avalia: relacionamentos, trabalho ou estudo, família, amizades, saúde, religiosidade ou valores, lazer, aparência, peso, forma do corpo, controle da alimentação. Adicione as que ele não mencionou, se houver pistas.",
+    "Peça que desenhe o círculo e divida em fatias conforme o quanto cada área pesa hoje em como ele se avalia. Pergunte “o quanto cada uma pesa no seu humor e na sua autoestima, no último mês”, e não “o quanto deveria pesar”. Deixe a fatia de forma, peso e alimentação para o final, para evitar subestimá-la.",
+    "Observe e compare. Mostre o tamanho das fatias e pergunte o que acontece quando essa fatia sofre um golpe (um quilo a mais, uma refeição fora do plano). Explique que, quando uma fatia é grande demais, qualquer variação abala todo o valor próprio.",
+    "Peça que ele faça um segundo círculo, o desejado, com a distribuição que gostaria de ter. Discuta quais mudanças seriam necessárias.",
+    "Planeje experimentos: aumentar o investimento (tempo, energia, atenção) em duas ou três outras áreas, com tarefas concretas por semana (voltar ao curso, encontrar um amigo, retomar um hobby, cumprir um objetivo profissional). Anote o efeito no humor.",
+    "Trabalhe os pensamentos de valor condicional: “só vou ser querida se for magra”. Teste com evidências, com a opinião de pessoas importantes e com o que o paciente valoriza nas outras pessoas.",
+    "Repita a torta em ciclos (por exemplo, a cada quatro semanas) para acompanhar a mudança, comparando com a primeira. Relacione as mudanças com a redução da checagem e dos episódios.",
+    "Combine o trabalho com a imagem corporal e com a revisão das regras alimentares, que sustentam a mesma supervalorização."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos desenhar um círculo que represente o seu valor. Que áreas da sua vida influenciam como você se sente em relação a si mesma? Depois vamos ver o quanto cada uma pesa."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Peso, comida e corpo ocupam quase tudo. O resto é pequeno."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Olhe como ficou: mais da metade do seu valor depende do que a balança mostra e de quanto você consegue controlar o que come. O que acontece com você nos dias em que isso não vai bem?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu me sinto um lixo, e aí já não adianta mais nada."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Esse é o risco de colocar quase tudo em uma só área. Vamos pensar em como aumentar outras fatias. O que você deixou de fazer por causa do transtorno e que gostaria de retomar?"
+    }
+   ],
+   "cuidados": [
+    "Não discuta se o paciente é “realmente gordo” ou “magro”. O foco é o papel do corpo na avaliação do valor, e não a aparência.",
+    "Evite a mensagem de que o paciente deve se sentir bem com o corpo; o objetivo é reduzir o peso desse tema na autoavaliação.",
+    "A mudança é lenta e depende de ações; só conversar tem pouco efeito. Combine experimentos concretos.",
+    "Em depressão grave, o trabalho de ampliar áreas de valor deve começar de forma graduada, com ativação comportamental, para não aumentar a autocrítica."
+   ],
+   "versao_curta": "Em 10 minutos: peça que desenhe um círculo com as áreas que definem o seu valor, discuta o tamanho da fatia “corpo e comida” e combine uma atividade da semana em outra fatia.",
+   "materiais": [
+    "torta-autoavaliacao"
+   ]
+  },
+  {
+   "id": "imagem-corporal",
+   "nome": "Checagem, evitação do corpo e sensação de “estar gorda”",
+   "tambem_chamada": [
+    "Trabalho com imagem corporal",
+    "Exposição ao espelho",
+    "Checagem corporal"
+   ],
+   "o_que_e": "Intervenções para reduzir os comportamentos que mantêm a preocupação com a forma do corpo: checar (olhar-se no espelho, beliscar, medir partes do corpo, comparar-se, experimentar roupas, pesar-se), evitar (espelhos, fotos, roupas justas, praia, piscina, intimidade) e interpretar a sensação de “estar gorda” como se fosse uma medida do corpo. Reduzir a checagem e quebrar a evitação diminui a atenção seletiva aos defeitos percebidos e ajuda o paciente a ver o corpo de forma mais realista.",
+   "quando_usar": "Do estágio 3 em diante, depois de identificar no registro os comportamentos de checagem e evitação. Pode iniciar antes em casos de checagem muito frequente.",
+   "passos": [
+    "Peça que o paciente liste, em uma semana, todas as formas de checar e de evitar o corpo, com frequência e duração (olhar no espelho, apertar a barriga, medir a coxa, comparar-se com outras pessoas ou com fotos, evitar fotos e espelhos, usar só roupas largas).",
+    "Explique como a checagem mantém o problema: quando alguém examina de perto uma parte do corpo, passa a notar defeitos que ninguém mais vê, como ao olhar uma palavra por muito tempo. Mostre que a checagem aumenta a insatisfação e que a evitação impede ver o corpo como ele é.",
+    "Para a checagem, combine reduzir de modo gradual: começar pelas formas mais frequentes, definir quantas vezes por dia e por quanto tempo (por exemplo, olhar-se de corpo inteiro uma vez ao dia, por um minuto) e substituir pelos hábitos alternativos. Aceite que o desconforto aumenta no início e depois diminui.",
+    "Para a comparação, reduza a exposição a redes sociais e contas que desencadeiam comparações; ao se comparar, o paciente nota que escolhe sempre a pessoa mais magra ou a parte mais favorável.",
+    "Para a evitação, monte uma hierarquia de situações evitadas (da menos à mais difícil) e planeje a exposição: usar uma roupa mais ajustada, ficar de pé em frente ao espelho, tirar uma foto, ir à piscina, ser tocado pelo parceiro.",
+    "Para o espelho, ensine a exposição ao espelho: olhar o corpo inteiro por 5 a 10 minutos, descrever objetivamente as partes (cor, forma, tamanho) com palavras neutras, olhar também as partes de que gosta ou que são neutras, notar os julgamentos e voltar à descrição.",
+    "Trate a sensação de “estar gorda” como um estado de humor: investigue o que aconteceu antes (uma refeição, uma crítica, um evento) e o que a pessoa sentia. Pergunte: “o que mais você está sentindo agora além de se sentir gorda?”. A sensação costuma aumentar com tristeza, tédio, ansiedade e depois de comer.",
+    "Combine o treino com a prática diária, anote no registro de checagem a frequência e a intensidade do desconforto, e revise semanalmente. Retome a hierarquia até que as situações deixem de ser evitadas."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você me disse que se olha no espelho umas dez vezes por dia e belisca a barriga. O que acontece com o seu humor depois?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu me sinto pior, mas não consigo parar. Preciso ver se engordei."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Quando você olha tão de perto, vê coisas que outras pessoas nem notam. É como olhar o seu rosto a dois centímetros do espelho. Vamos tentar limitar a checagem para uma vez por dia, de corpo inteiro, e ver o que acontece."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Hoje eu me sinto gorda."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "“Sentir-se gorda” não é o mesmo que ter engordado. O que aconteceu hoje antes dessa sensação aparecer? O que mais você está sentindo agora?"
+    }
+   ],
+   "cuidados": [
+    "Não use tom de convencimento (“você está magra”). O foco é no comportamento e na atenção, não na aparência.",
+    "Evite a exposição ao espelho em pacientes sem alimentação regular ou com depressão ou ideação suicida grave; priorize esses pontos antes.",
+    "Em dismorfia corporal comórbida, adapte o protocolo ou use o tratamento específico.",
+    "Em baixo peso, o ganho de peso pode aumentar o desconforto com o corpo; avise o paciente e use essa fase como parte do trabalho."
+   ],
+   "versao_curta": "Em consulta breve: identifique o comportamento de checagem mais frequente, combine reduzir pela metade nas próximas semanas e peça que registre o humor antes e depois.",
+   "materiais": [
+    "checagem-corporal"
+   ]
+  },
+  {
+   "id": "regras-alimentos-evitados-tec",
+   "nome": "Regras dietéticas e alimentos evitados",
+   "tambem_chamada": [
+    "Flexibilização das regras alimentares",
+    "Hierarquia de alimentos evitados",
+    "Exposição a alimentos temidos"
+   ],
+   "o_que_e": "Identificar as regras que o paciente segue sobre o que, quando e quanto comer (regras de tempo, de quantidade, de tipo de alimento, de calorias, de rituais) e os alimentos evitados, e quebrá-las de modo planejado, com o objetivo de testar as previsões catastróficas (“se eu comer pão, perco o controle”). Regras rígidas são o principal gatilho do descontrole, porque qualquer pequena infração parece uma falha total. Trata-se de substituir as regras absolutas por preferências flexíveis.",
+   "quando_usar": "No estágio 3, depois de o padrão regular de refeições estar instalado. Pode ser iniciada antes quando há alimentos evitados que dificultam o plano.",
+   "passos": [
+    "Peça que o paciente liste os alimentos que evita ou que come só em ocasiões especiais. Pergunte também sobre as regras: horário, quantidade, calorias, combinações, ritual de preparo, tamanho da porção, comer sozinho.",
+    "Explique que a regra funciona como uma dieta: cada vez que uma regra é quebrada, o paciente se sente fracassado e tende a abandonar todas, e esse é o passo para a compulsão.",
+    "Use o registro para mostrar a relação: os alimentos evitados costumam ser os dos episódios; os episódios surgem logo depois de quebrar uma regra.",
+    "Faça uma hierarquia dos alimentos evitados, de 0 a 100 de dificuldade, do menos ao mais difícil, e escolha com o paciente os dois primeiros itens para a próxima semana.",
+    "Planeje a exposição: comer o alimento em uma refeição ou lanche planejado (e não em um episódio), em porção normal, sem compensar depois. Repita o alimento mais de uma vez na mesma semana para que o paciente aprenda que não perde o controle.",
+    "Antes de comer, peça uma previsão (“vou perder o controle, vou engordar”), e depois compare com o que ocorreu. Registre o desconforto de 0 a 100 antes e depois.",
+    "Avance na hierarquia, a cada semana, com novos alimentos, e depois com regras de tempo e quantidade (comer fora do horário, comer em porção maior, comer com outras pessoas).",
+    "Troque as regras absolutas por preferências: “prefiro comer verduras” em vez de “não posso comer pão”. Quem tem preferências pode flexibilizar sem sentir culpa.",
+    "Revise a cada semana e observe a fala do paciente: “não posso”, “tenho que”, “nunca”. Combata o retorno de regras antigas, que costuma ocorrer sob estresse."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você disse que nunca come pão, doce ou massa. O que acha que aconteceria se comesse uma fatia de pão no café da manhã?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu comeria o pacote inteiro e depois vomitaria."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos testar essa previsão. Escolhemos um alimento da lista, planejamos o horário e a porção, e você come sem compensar. Depois comparamos o que previu com o que aconteceu."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Comi o pão e não perdi o controle, mas fiquei com muita culpa."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "A culpa mostra o quanto essa regra ainda pesa. Vamos repetir o pão mais duas vezes nesta semana e acompanhar se ela diminui."
+    }
+   ],
+   "cuidados": [
+    "A exposição deve ser feita em refeições planejadas; comer o alimento temido em um episódio reforça o medo.",
+    "Respeite as restrições éticas e religiosas (vegetarianismo, alergias, intolerâncias, jejum religioso); diferencie de regras do transtorno.",
+    "Em baixo peso, os alimentos evitados costumam ser de maior densidade calórica; a exposição integra o plano de ganho de peso.",
+    "Alergias e intolerâncias reais não são alvo de exposição.",
+    "Evite substituir a regra por outra mais flexível mas ainda rígida (por exemplo, “só posso um doce por semana”)."
+   ],
+   "versao_curta": "Em consulta breve: escolha um alimento evitado, combine comê-lo em uma refeição planejada duas vezes na semana, sem compensar, e peça que anote o que previu e o que aconteceu.",
+   "materiais": [
+    "regras-alimentos-evitados"
+   ]
+  },
+  {
+   "id": "emocoes-eventos",
+   "nome": "Eventos, emoções e tolerância ao desconforto emocional",
+   "tambem_chamada": [
+    "Intolerância a estados emocionais",
+    "Resolução de problemas e emoções",
+    "Eventos e humor"
+   ],
+   "o_que_e": "Intervenção do estágio 3 para pacientes cujos episódios, restrições ou vômitos são desencadeados por eventos e estados emocionais intensos (brigas, solidão, tédio, frustração, vergonha). Combina duas partes: identificar os eventos e emoções que antecedem os episódios, e aprender maneiras de reagir que não envolvam a comida: resolver o problema, quando há algo a fazer, e tolerar e modular a emoção, quando não há. Dificuldade de tolerar emoções é um dos mecanismos adicionais da CBT-E.",
+   "quando_usar": "No estágio 3, quando o registro mostra que os episódios continuam ligados a eventos e emoções, mesmo com alimentação regular. Retome sempre que surgirem novas situações de risco.",
+   "passos": [
+    "Revise o registro e marque, nos episódios que continuam, o que aconteceu antes (evento) e o que o paciente sentiu (emoção). Procure padrões: conflito com o parceiro, crítica, solidão, fracasso no trabalho.",
+    "Pergunte o que o episódio, o vômito ou a restrição fazem com a emoção: anestesiam, aliviam, distraem, punem? Essa função é o alvo do trabalho.",
+    "Se o evento tem solução, use a resolução de problemas: definir o problema em uma frase, listar as opções sem julgar, escolher uma, planejar quando e como, executar e rever o resultado.",
+    "Se a emoção é o problema, ensine a identificá-la cedo: pistas do corpo (aperto, tensão), pensamentos e impulsos, e nomear o que sente (“estou com raiva e com vergonha”).",
+    "Treine alternativas ao ato de comer: observar a emoção sem agir por alguns minutos, respirar devagar, falar com alguém, escrever, caminhar, tomar banho, fazer algo que dê prazer. Escolha com o paciente as que funcionam para ele e as de acesso fácil.",
+    "Teste em exposições: pedir que o paciente tolere uma emoção moderada por tempo planejado, sem agir, e registre a intensidade antes, durante e depois, para ver que ela sobe e desce.",
+    "Se há autolesão, abuso de álcool ou drogas ou outros comportamentos impulsivos como forma de regular emoções, avalie e encaminhe para tratamento específico (ver DBT). A CBT-E pode ser complementada, mas não substitui.",
+    "Revise as estratégias a cada semana, apoie o que funcionou e ajuste o que não funcionou, e inclua as emoções no plano de prevenção de recaída."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "No seu registro, o episódio de quinta começou depois de uma discussão com o seu chefe. O que você sentiu naquele momento?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Raiva e muita vergonha. Fui para a cozinha e não parei até me sentir anestesiada."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "A comida ajudou a não sentir aquilo por um tempo, mas depois chegaram a culpa e o medo de engordar. O que poderia ajudar com a raiva e a vergonha de outra maneira?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu poderia ligar para minha irmã ou sair para caminhar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ótimo. Vamos escrever esse plano para os momentos em que a emoção chegar, e você o testa esta semana."
+    }
+   ],
+   "cuidados": [
+    "Não trate toda emoção como gatilho. Foque as que realmente precedem os episódios, segundo o registro.",
+    "Distingua tolerar a emoção de ficar sozinho com ela. Em situações de crise, de risco de suicídio ou de autolesão grave, trate o risco primeiro.",
+    "Evite a mensagem de que o paciente deve “aprender a se acalmar”: ele precisa de repertório prático.",
+    "Em histórico de trauma ou transtorno de personalidade borderline, combine com técnicas específicas e supervisão."
+   ],
+   "versao_curta": "Em consulta breve: pergunte o que aconteceu e o que sentiu antes do último episódio, e combine uma alternativa para a próxima vez que sentir isso.",
+   "materiais": [
+    "plano-momentos-risco"
+   ]
+  },
+  {
+   "id": "prevencao-recaida-te",
+   "nome": "Fim do tratamento e prevenção de recaída",
+   "tambem_chamada": [
+    "Estágio 4",
+    "Terminar bem",
+    "Plano de manutenção"
+   ],
+   "o_que_e": "Conjunto de sessões finais da CBT-E para consolidar as mudanças, preparar o paciente para os contratempos e planejar a manutenção. Inclui rever o que mudou e o que ajudou, distinguir deslizes de recaídas, identificar sinais precoces e situações de risco, escrever um plano de ação para a manutenção e para os deslizes, e marcar revisões após o fim do tratamento. Parte do princípio de que o transtorno pode voltar sob estresse, e que o paciente passa a ser o seu próprio terapeuta.",
+   "quando_usar": "Nas três últimas sessões do tratamento (estágio 4), e antes, se o paciente interrompe o tratamento. Pode ser retomada em qualquer recaída.",
+   "passos": [
+    "Revise com o paciente o ponto de partida (registros e formulação iniciais) e o que mudou: episódios, compensações, peso, regras, humor, funcionamento. Peça que identifique quais mudanças pesaram mais.",
+    "Explique que a recuperação não é linear, que deslizes e dias difíceis fazem parte, e que a diferença entre um deslize e uma recaída é o que o paciente faz em seguida.",
+    "Liste os sinais precoces de recaída: pular refeições, voltar a contar calorias, pesar-se com frequência, evitar alimentos, aumentar a checagem do corpo, voltar a se isolar, sentir-se gorda com mais frequência.",
+    "Liste as situações de risco: estresse no trabalho, rompimentos, perdas, viagens, festas, mudança de peso, gestação, uma nova dieta sugerida por outra pessoa.",
+    "Escreva com o paciente o plano de manutenção em três partes: o que continuar fazendo sempre (alimentação regular, sem dieta, sem checagem excessiva); o que fazer ao primeiro sinal (voltar ao registro por duas semanas, alimentação regular, falar com alguém, ligar para o terapeuta); o que fazer após um episódio (retomar a próxima refeição, rever o registro, evitar compensar).",
+    "Defina o acompanhamento: sessões de revisão em datas fixas (por exemplo, em 4 e 20 semanas), contato com o psiquiatra, o clínico e o nutricionista, e quem pode ajudar na rede de apoio.",
+    "Convide o paciente a escrever, com as próprias palavras, o que aprendeu e o que dirá a si mesmo em um momento difícil, como uma carta para si mesmo.",
+    "Marque a última sessão e finalize com a ideia de que a terapia termina, mas o trabalho continua."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quando você olha para trás, o que mudou desde o início do tratamento? E o que ajudou mais?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Comer em horários regulares e parar de me pesar todo dia. E perceber que meu valor não depende só do corpo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Agora vamos pensar em como manter isso. Em que situações os velhos hábitos podem voltar? O que você fará se perceber que está pulando refeições de novo?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Um deslize não é uma recaída. O que importa é como você reage em seguida. Qual será o seu primeiro passo?"
+    }
+   ],
+   "cuidados": [
+    "Não encerre o tratamento com a promessa de cura. Prepare o paciente para os contratempos.",
+    "Em pacientes ainda sintomáticos, discuta continuar o tratamento, mudar de abordagem ou referenciar a um serviço especializado.",
+    "Em adolescentes, envolva a família no plano de manutenção.",
+    "Mantenha monitoramento clínico no período pós-tratamento, sobretudo em baixo peso."
+   ],
+   "versao_curta": "Em consulta breve: pergunte quais são os três primeiros sinais de que o problema está voltando e o que o paciente fará se perceber um deles.",
+   "materiais": [
+    "plano-recaida-te"
+   ]
+  },
+  {
+   "id": "envolvimento-familia-te",
+   "nome": "Envolvimento da família ou de pessoa de apoio",
+   "tambem_chamada": [
+    "Sessões com familiar",
+    "Apoio de uma pessoa de confiança",
+    "Guia para a família"
+   ],
+   "o_que_e": "Em adultos, convidar uma pessoa de confiança (parceiro, familiar, amigo) para uma ou duas sessões, com o consentimento do paciente, para que entenda o transtorno, saiba como ajudar nas refeições e evite comentários e comportamentos que pioram o quadro. Em adolescentes, os pais participam de forma mais ativa do tratamento, com orientação sobre as refeições e o ganho de peso. A família não é culpada pelo transtorno, mas é parte importante da recuperação.",
+   "quando_usar": "No estágio 1 ou 2, quando o paciente é adolescente, mora com familiares, tem baixo peso, ou quando a falta de apoio dificulta a mudança.",
+   "passos": [
+    "Pergunte ao paciente se quer envolver alguém, por quê e como. Respeite o limite do que será compartilhado. Em adolescentes, os responsáveis participam desde o início.",
+    "Na sessão com o familiar, explique o transtorno, sem culpar ninguém: a causa é múltipla, e a mudança precisa de apoio. Mostre a formulação do paciente, com o consentimento dele.",
+    "Peça que o familiar descreva o que observa, o que tenta fazer e o que o preocupa, e valide o esforço.",
+    "Oriente o que ajuda: refeições em horários regulares e em companhia, comentários neutros sobre comida e peso, apoio ao plano combinado, não vigiar nem discutir à mesa, reforçar progressos sem foco em peso ou aparência.",
+    "Oriente o que não ajuda: elogiar a perda de peso, criticar o corpo, comentar o que o paciente come, esconder comida, fiscalizar o banheiro, ameaçar ou pressionar.",
+    "Combine o que o familiar fará em um episódio ou em uma crise (conversar depois, sem críticas), e quando buscar ajuda médica (desmaio, dor no peito, recusa total de alimentos, ideação suicida).",
+    "Em adolescentes, envolva os pais no plano de refeições, na pesagem e na decisão sobre o nível de cuidados; em anorexia nervosa de adolescentes, prefira a terapia familiar (ver módulo de FBT).",
+    "Entregue o guia para a família e marque uma nova sessão, se necessário, para rever os combinados."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "O transtorno alimentar não é culpa de ninguém nem uma questão de vontade. Sua ajuda é importante para as refeições e para não deixar que a doença ocupe todos os assuntos em casa."
+    },
+    {
+     "quem": "familiar",
+     "texto": "Eu tento ajudar, mas qualquer coisa que digo vira briga."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso é comum. Vamos combinar algumas frases que ajudam e evitar conversas sobre peso e comida. Às refeições, o tema pode ser outro. Se houver uma crise, a conversa fica para depois."
+    }
+   ],
+   "cuidados": [
+    "Obtenha o consentimento do paciente adulto antes de qualquer contato.",
+    "Avalie se a família é fonte de críticas, controle ou conflito e adapte o convite. Se há violência ou abuso, protege-se o paciente.",
+    "Evite colocar o familiar no papel de vigia ou policial; isso aumenta o conflito.",
+    "Em adolescente, sempre inclua os responsáveis legais."
+   ],
+   "versao_curta": "Em consulta breve: oriente o familiar a manter as refeições em horários regulares, evitar comentários sobre peso e comida e avisar a equipe em caso de recusa alimentar, desmaio ou piora.",
+   "materiais": [
+    "guia-familia-te"
+   ]
+  }
+ ],
+ "frases_chave": [
+  {
+   "momento": "Avaliação",
+   "frases": [
+    "Como é um dia típico de alimentação, do acordar ao deitar? Quando você come, o que come e onde?",
+    "Há momentos em que você sente que perde o controle ao comer? O que acontece, quanto come e como se sente depois?",
+    "Você faz alguma coisa para evitar ganhar peso depois de comer: vomitar, usar laxante ou diurético, ficar em jejum, exercitar-se muito?",
+    "Quanto o seu peso e a forma do seu corpo influenciam como você se sente em relação a si mesmo? Se pudesse dar uma nota de 0 a 100 a essa influência, qual seria?",
+    "Você se pesa, mede o corpo ou se olha no espelho com frequência? O que acontece com o seu humor depois?",
+    "Já teve desmaios, tonturas, palpitações, câimbras, fraqueza ou alterações da menstruação? Fez exames recentes?"
+   ]
+  },
+  {
+   "momento": "Engajamento e formulação",
+   "frases": [
+    "Você está pensando em mudar? Quanto isso é importante para você hoje, de 0 a 10, e por que não um número menor?",
+    "O que você teme que aconteça se parar de se controlar tanto?",
+    "Pelo que você me contou, parece que quanto mais você tenta controlar a comida, mais difícil fica manter o controle. Isso faz sentido?",
+    "Vamos desenhar juntos o que mantém esse ciclo. Me diga se algo está errado."
+   ]
+  },
+  {
+   "momento": "Registro e alimentação regular",
+   "frases": [
+    "Anote logo depois de comer. Não precisa contar calorias.",
+    "Vamos olhar o registro juntos. Em que horários você passou mais de quatro horas sem comer?",
+    "O combinado é três refeições e dois lanches, sem pular nenhum, mesmo depois de um episódio.",
+    "O que impediu você de comer neste horário? Como podemos resolver isso?"
+   ]
+  },
+  {
+   "momento": "Compulsão e compensações",
+   "frases": [
+    "Qual foi o gatilho do episódio? O que você sentia antes de começar?",
+    "O impulso sobe e desce. O que você pode fazer nos próximos vinte minutos em vez de comer ou vomitar?",
+    "O que você faria de diferente da próxima vez se o episódio começar?",
+    "O que você fez depois do episódio? A próxima refeição foi no horário combinado?",
+    "O vômito resolve o problema do peso ou ajuda a manter o ciclo?"
+   ]
+  },
+  {
+   "momento": "Supervalorização e imagem corporal",
+   "frases": [
+    "Quantas fatias da sua torta de valor próprio estão ligadas a peso, comida e corpo?",
+    "Se o seu peso mudasse em um quilo, o que mudaria no seu dia e na sua autoestima?",
+    "Como você avalia as pessoas que ama? Usa os mesmos critérios com você?",
+    "O que você faz para checar o corpo? Qual é o efeito disso no seu humor depois?",
+    "Quando você se sente gorda, o que mais está sentindo naquele momento?"
+   ]
+  },
+  {
+   "momento": "Família e rede de apoio",
+   "frases": [
+    "Quem sabe do que você está passando? Quem poderia ajudar nas refeições?",
+    "O que ajuda e o que atrapalha quando as pessoas em casa tentam apoiar você?",
+    "Posso convidar alguém para uma sessão, se você concordar?"
+   ]
+  },
+  {
+   "momento": "Prevenção de recaída",
+   "frases": [
+    "Quais seriam os primeiros sinais de que o problema está voltando?",
+    "O que você fará se perceber que está pulando refeições ou se pesando todo dia?",
+    "Um deslize é um fato, não um fracasso. O que você faz em seguida é o que importa."
+   ]
+  }
+ ],
+ "na_consulta": {
+  "principio": "O psiquiatra tem papel central porque combina o acompanhamento clínico, o risco, a medicação e a coordenação do tratamento. Em consultas de 15 a 30 minutos, é possível aplicar o núcleo comportamental da CBT-E: pesar o paciente, medir sinais vitais, rever um registro alimentar de três dias, pedir alimentação regular (três refeições e dois a três lanches), orientar o que fazer nos momentos de risco e acompanhar a evolução. Isso reduz os episódios em casos leves a moderados, mas não substitui a terapia estruturada. Em anorexia nervosa, em bulimia com complicações clínicas, em adolescentes e em casos graves, a consulta serve para avaliar risco, decidir o nível de cuidado e encaminhar.",
+  "roteiro": [
+   {
+    "tempo": "3 min",
+    "acao": "Pesar, calcular o IMC e aferir sinais vitais (pressão deitado e em pé, frequência cardíaca). Perguntar sobre tonturas, síncope e palpitações.",
+    "fala": "Vamos começar pela balança e pela pressão. O peso que veremos hoje é uma informação, e não um julgamento."
+   },
+   {
+    "tempo": "5 min",
+    "acao": "Rever o registro de três dias: horários das refeições, intervalos longos, episódios de compulsão, vômitos, laxantes e jejuns.",
+    "fala": "Olhando os seus registros, em que horário você passa mais tempo sem comer? Em que horário os episódios acontecem?"
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Rever risco: ideação suicida, autolesão, uso de substâncias, gestação, medicamentos.",
+    "fala": "Quando você se sente mal depois dos episódios, já pensou em se machucar ou em desistir de tudo?"
+   },
+   {
+    "tempo": "5 min",
+    "acao": "Combinar o padrão de alimentação regular e um plano para o momento de maior risco.",
+    "fala": "Até a próxima consulta, vamos combinar três refeições e dois lanches, e uma atividade que você fará na hora do risco em vez de comer ou vomitar."
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Revisar o fármaco (ISRS em bulimia, indicação em compulsão alimentar), efeitos adversos e peso. Solicitar eletrólitos, ECG e outros exames se houver vômitos, laxantes ou baixo peso.",
+    "fala": "Vou pedir um exame de sangue para ver o potássio e outros sais, que podem ficar baixos com vômitos e laxantes."
+   },
+   {
+    "tempo": "2 min",
+    "acao": "Encaminhar para psicoterapia (CBT-E) e nutrição, resumir o plano e marcar retorno em uma a duas semanas.",
+    "fala": "Qual é o plano da semana? O que você pode fazer se tiver um episódio?"
+   }
+  ],
+  "limites": [
+   "Em baixo peso com instabilidade clínica (IMC muito baixo, bradicardia, hipotensão, síncope, eletrólitos alterados), a consulta curta não basta: avalie internação ou hospital-dia.",
+   "Evite discutir dieta, calorias e peso ideal. O foco é o padrão e o risco.",
+   "Não use o plano comportamental de consulta curta em lugar de terapia especializada nos casos moderados a graves, em adolescentes ou em comorbidade importante.",
+   "Não deixe de monitorar com exames quem vomita com frequência, usa laxantes ou diuréticos ou está em baixo peso."
+  ]
+ },
+ "medidas": [
+  {
+   "nome": "Peso, IMC e sinais vitais",
+   "escala_id": null,
+   "uso": "Pesagem semanal em todos os pacientes, com IMC e, em baixo peso, pressão deitado e em pé, frequência cardíaca e temperatura. São a medida mais objetiva de risco clínico e de progresso em anorexia nervosa.",
+   "referencia": "National Institute for Health and Care Excellence. Eating disorders: recognition and treatment (NICE guideline NG69). London: NICE; 2017.",
+   "onde_obter": "Parâmetros clínicos de uso corrente. Consulte a diretriz para critérios de risco."
+  },
+  {
+   "nome": "Eating Disorder Examination Questionnaire (EDE-Q)",
+   "escala_id": null,
+   "uso": "Autorrelato de 28 itens sobre os últimos 28 dias, com quatro subescalas (restrição, preocupação alimentar, preocupação com a forma e preocupação com o peso) e frequência de episódios e compensações. Aplicar na avaliação, na sessão 9 ou 10 e no fim do tratamento. É a medida padrão da CBT-E.",
+   "referencia": "Fairburn CG, Beglin SJ. Assessment of eating disorders: interview or self-report questionnaire? Int J Eat Disord 1994;16(4):363-370.",
+   "onde_obter": "Disponível no site do grupo de Oxford responsável pela CBT-E (CREDO), para uso clínico e em pesquisa. Confira a versão em português e os termos de uso."
+  },
+  {
+   "nome": "Eating Attitudes Test (EAT-26)",
+   "escala_id": "eat26",
+   "uso": "Rastreio de 26 itens para atitudes e comportamentos alimentares. Escore de 20 ou mais indica avaliação clínica do transtorno alimentar. Não faz diagnóstico.",
+   "referencia": "Garner DM, Olmsted MP, Bohr Y, Garfinkel PE. The Eating Attitudes Test: psychometric features and clinical correlates. Psychol Med 1982;12(4):871-878."
+  },
+  {
+   "nome": "SCOFF",
+   "escala_id": null,
+   "uso": "Rastreio de cinco perguntas (vômito, perda de controle, perda de peso, sentir-se gordo, a comida dominando a vida). Duas ou mais respostas positivas sugerem transtorno alimentar. Útil em atenção primária e em ambulatório de psiquiatria.",
+   "referencia": "Morgan JF, Reid F, Lacey JH. The SCOFF questionnaire: assessment of a new screening tool for eating disorders. BMJ 1999;319(7223):1467-1468.",
+   "onde_obter": "Instrumento de uso livre, disponível na literatura."
+  },
+  {
+   "nome": "Escala de Compulsão Alimentar Periódica (BES)",
+   "escala_id": null,
+   "uso": "Autorrelato de 16 itens que mede a gravidade da compulsão alimentar em pessoas com obesidade. Pontuação de 17 ou menos indica ausência, de 18 a 26, compulsão moderada e de 27 ou mais, grave. Útil em compulsão alimentar para acompanhar a resposta.",
+   "referencia": "Gormally J, Black S, Daston S, Rardin D. The assessment of binge eating severity among obese persons. Addict Behav 1982;7(1):47-55. Versão brasileira: Freitas S, Lopes CS, Coutinho W, Appolinario JC. Tradução e adaptação para o português da Escala de Compulsão Alimentar Periódica. Rev Bras Psiquiatr 2001;23(4):215-220.",
+   "onde_obter": "Disponível na literatura científica; confirme os termos de uso."
+  },
+  {
+   "nome": "Clinical Impairment Assessment (CIA)",
+   "escala_id": null,
+   "uso": "Autorrelato de 16 itens que mede o prejuízo causado pelo transtorno alimentar nos últimos 28 dias (alimentação, humor, trabalho, relações). Complementa a medida de sintomas.",
+   "referencia": "Bohn K, Doll HA, Cooper Z, O'Connor M, Palmer RL, Fairburn CG. The measurement of impairment due to eating disorder psychopathology. Behav Res Ther 2008;46(10):1105-1110.",
+   "onde_obter": "Disponível no site do grupo de Oxford (CREDO); confirme os termos de uso."
+  },
+  {
+   "nome": "Depressão e risco (PHQ-9 e C-SSRS)",
+   "escala_id": "phq9",
+   "uso": "Depressão e ideação suicida são frequentes em transtornos alimentares. Aplique o PHQ-9 na avaliação e a cada 4 a 8 semanas, e a C-SSRS quando houver ideação.",
+   "referencia": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med 2001;16(9):606-613."
+  },
+  {
+   "nome": "Registro alimentar e contagem de episódios",
+   "escala_id": null,
+   "uso": "Número de episódios de compulsão, vômitos, laxantes, jejuns e refeições feitas no horário por semana. É a medida de progresso mais sensível e deve ser revista em toda sessão.",
+   "referencia": "Fairburn CG. Cognitive behavior therapy and eating disorders. New York: Guilford Press; 2008."
+  }
+ ],
+ "dificuldades": {
+  "resistencias": [
+   {
+    "situacao": "Paciente não quer registrar o que come, por vergonha ou medo de obsessão",
+    "manejo": "Explique o racional (sem registro, trabalhamos às cegas), reduza o formato (só horário e se houve episódio) e reforce que não se contam calorias. Valorize o pouco que foi feito e aumente o detalhe aos poucos."
+   },
+   {
+    "situacao": "Medo intenso de engordar ao comer com regularidade",
+    "manejo": "Explique que comer em intervalos regulares costuma estabilizar o peso e reduzir as compulsões. Use o gráfico de peso como evidência. Em baixo peso, explique que o ganho de peso é parte do tratamento e dá segurança, com meta combinada."
+   },
+   {
+    "situacao": "Paciente pula refeições para compensar um episódio",
+    "manejo": "Mostre no registro que o jejum de compensação provoca o episódio seguinte. Combine uma regra simples: depois de qualquer episódio, a próxima refeição acontece no horário normal."
+   },
+   {
+    "situacao": "Episódios continuam apesar da alimentação regular",
+    "manejo": "Procure regras dietéticas, porções insuficientes, alimentos evitados, gatilhos emocionais e eventos. Revise o registro para checar se as refeições foram mesmo regulares. Considere o papel do álcool e de outras substâncias."
+   },
+   {
+    "situacao": "Pesagem em casa continua frequente",
+    "manejo": "Reveja o racional, pergunte o que a pesagem traz (alívio breve, mais angústia depois) e proponha o plano gradual (de duas vezes por semana a uma por semana e, depois, só na sessão)."
+   },
+   {
+    "situacao": "Perfeccionismo e autocrítica intensos",
+    "manejo": "Use o registro e a torta para mostrar o custo do perfeccionismo, estabeleça metas flexíveis e peça experimentos de fazer algo “bom o bastante”. Se for o mecanismo principal, inclua o módulo de perfeccionismo clínico."
+   },
+   {
+    "situacao": "Baixo peso, pouca motivação e ego-sintonia do transtorno",
+    "manejo": "Use entrevista motivacional, discuta o custo de vida do transtorno (o que perdeu) e a vantagem de mudar. Combine metas de peso e envolva a família. Se não há ganho de peso, reavalie o nível de cuidado."
+   },
+   {
+    "situacao": "Depressão, ansiedade, trauma, autolesão ou abuso de substâncias",
+    "manejo": "Trate a comorbidade em paralelo, com tratamento específico, e adapte o ritmo da CBT-E. Autolesão e desregulação emocional intensas pedem DBT ou abordagem combinada."
+   },
+   {
+    "situacao": "Paciente adolescente que não aceita o tratamento",
+    "manejo": "Envolva os pais no plano de refeições, use sessões familiares e, em anorexia nervosa, indique a terapia familiar (FBT). Negocie metas e deixe claro o limite de segurança."
+   }
+  ],
+  "erros": [
+   "Tratar compulsão alimentar apenas com dieta restritiva ou com foco em perda de peso, o que reforça o ciclo de restrição e compulsão.",
+   "Pedir contagem de calorias ou orientar cardápios rígidos.",
+   "Elogiar a perda de peso ou comentar a aparência do paciente.",
+   "Deixar de monitorar o quadro clínico (peso, sinais vitais, eletrólitos, ECG) e adiar o encaminhamento para internação quando há critérios de gravidade.",
+   "Tratar bulimia ou compulsão apenas com medicação, sem terapia, ou usar bupropiona em quem vomita.",
+   "Prescrever medicamentos que prolongam o QT sem corrigir potássio e magnésio.",
+   "Aceitar o pedido do paciente de se pesar em casa de modo livre sem acordo sobre a frequência.",
+   "Interromper o registro alimentar na metade do tratamento, perdendo a principal ferramenta de revisão.",
+   "Ignorar o papel da família em adolescentes e em baixo peso.",
+   "Encerrar o tratamento sem plano de prevenção de recaída e sem revisões marcadas."
+  ]
+ },
+ "farmaco": {
+  "interacao": "Na bulimia nervosa e na compulsão alimentar, a TCC é a primeira linha, e o fármaco entra como complemento ou alternativa quando não há acesso a terapia. A fluoxetina em dose de 60 mg ao dia reduz os episódios na bulimia, mas o efeito é menor do que o da TCC e o ganho adicional da combinação é modesto (Walsh 1997). Na compulsão alimentar, lisdexanfetamina e topiramato reduzem os episódios, mas tendem a ter efeitos adversos que limitam o uso. Na anorexia nervosa, nenhum fármaco trata o núcleo do transtorno: antidepressivos não ajudam a ganhar peso nem previnem a recaída depois da recuperação do peso, e a olanzapina tem efeito pequeno. Os cuidados clínicos mais importantes são os eletrólitos, o QT, a desidratação e o risco de convulsão com bupropiona.",
+  "combinacoes": [
+   {
+    "condicao": "Bulimia nervosa",
+    "tipo": "sinergia",
+    "titulo": "Fluoxetina e CBT-E na bulimia",
+    "texto": "A fluoxetina na dose de 60 mg ao dia (alcançada em etapas) reduz os episódios de compulsão e os vômitos mais do que 20 mg e do que placebo (Fluoxetine Bulimia Nervosa Collaborative Study Group 1992; Bacaltchuk 2003). Associada à TCC, tem ganho adicional pequeno (Walsh 1997). Reserve para pacientes com depressão ou ansiedade associadas, resposta parcial à TCC ou falta de acesso à terapia, e não use no lugar dela.",
+    "farmacos": [
+     "fluoxetina"
+    ]
+   },
+   {
+    "condicao": "Bulimia nervosa",
+    "tipo": "cuidado",
+    "titulo": "Bupropiona é contraindicada em bulimia e anorexia",
+    "texto": "Em ensaio clínico de bupropiona na bulimia, houve convulsões em uma proporção alta de pacientes (Horne 1988). Evite em pacientes que vomitam, usam laxantes, têm baixo peso ou distúrbios eletrolíticos. A recomendação de bula é de contraindicação em bulimia e anorexia.",
+    "farmacos": [
+     "bupropiona"
+    ]
+   },
+   {
+    "condicao": "Compulsão alimentar",
+    "tipo": "potencializacao",
+    "titulo": "Lisdexanfetamina na compulsão alimentar",
+    "texto": "A lisdexanfetamina reduziu os dias de compulsão e a gravidade em adultos com compulsão alimentar moderada a grave (McElroy 2015). É uma opção para quem não responde à TCC ou não tem acesso a ela. Avalie risco cardiovascular, insônia, ansiedade, uso de substâncias e transtornos do humor, e acompanhe o peso. Não indicada em anorexia nervosa. A bula brasileira traz essa indicação para adultos, com início de 30 mg/dia, aumentos de 20 mg por semana e dose recomendada de 50 a 70 mg/dia.",
+    "farmacos": [
+     "lisdexanfetamina"
+    ]
+   },
+   {
+    "condicao": "Compulsão alimentar",
+    "tipo": "potencializacao",
+    "titulo": "Topiramato na compulsão alimentar",
+    "texto": "O topiramato reduziu os episódios e o peso em pacientes obesos com compulsão alimentar (McElroy 2003). Efeitos adversos cognitivos, parestesias e acidose metabólica limitam o uso, e o risco de teratogenicidade exige contracepção em mulheres. Não use em baixo peso nem em anorexia nervosa.",
+    "farmacos": [
+     "topiramato"
+    ]
+   },
+   {
+    "condicao": "Compulsão alimentar",
+    "tipo": "sinergia",
+    "titulo": "ISRS e TCC na compulsão alimentar",
+    "texto": "Na compulsão alimentar, fluoxetina ou sertralina mostraram pouco ganho adicional à TCC em obesos (Grilo 2005). Reserve o ISRS para depressão ou ansiedade associadas e use a TCC como base do tratamento.",
+    "farmacos": [
+     "fluoxetina",
+     "sertralina"
+    ]
+   },
+   {
+    "condicao": "Anorexia nervosa",
+    "tipo": "potencializacao",
+    "titulo": "Olanzapina e antidepressivos na anorexia nervosa",
+    "texto": "A olanzapina em doses baixas (2,5 a 10 mg) teve efeito pequeno sobre o ganho de peso em adultos ambulatoriais (Attia 2019) e pode ser considerada com cautela, sobretudo na ansiedade e nos pensamentos obsessivos sobre comida. Antidepressivos não aumentam o ganho de peso nem evitam a recaída (Walsh 2006) e devem ser reservados para depressão ou ansiedade persistentes depois da recuperação do peso. A nutrição é o tratamento principal.",
+    "farmacos": [
+     "olanzapina",
+     "fluoxetina"
+    ]
+   },
+   {
+    "condicao": "Anorexia nervosa",
+    "tipo": "cuidado",
+    "titulo": "QT, potássio e magnésio nos transtornos alimentares",
+    "texto": "A hipocalemia e a hipomagnesemia por vômitos, laxantes e diuréticos aumentam o risco de prolongamento do QT e de arritmia. Citalopram, escitalopram, haloperidol, quetiapina e outros psicofármacos que alargam o QT exigem ECG e correção dos eletrólitos antes e durante o uso. Em bradicardia e baixo peso, os riscos são maiores.",
+    "farmacos": [
+     "escitalopram",
+     "citalopram",
+     "haloperidol",
+     "quetiapina"
+    ]
+   },
+   {
+    "condicao": "Bulimia nervosa",
+    "tipo": "cuidado",
+    "titulo": "Lítio, vômitos e diuréticos",
+    "texto": "Vômitos, laxantes, diuréticos e dieta rígida causam desidratação e perda de sódio, o que aumenta a litemia e o risco de intoxicação por lítio. Evite o lítio em quem purga ou, se for indispensável, monitore com mais frequência a litemia, o sódio, o potássio e a função renal.",
+    "farmacos": [
+     "litio"
+    ]
+   }
+  ]
+ },
+ "formacao": {
+  "caminho": "A formação em CBT-E combina o estudo do manual (Fairburn, Cognitive Behavior Therapy and Eating Disorders, 2008), cursos de treinamento reconhecidos, como o programa online do grupo de Oxford, e supervisão de casos reais com terapeuta experiente. Pré-requisito: formação em TCC. No Brasil, há cursos de especialização em transtornos alimentares e programas em hospitais universitários que oferecem treinamento supervisionado em TCC para transtornos alimentares, além de congressos e grupos de estudo da área.",
+  "supervisao": "Supervisão com revisão de registros alimentares, gráficos de peso e formulações é essencial. O terapeuta também precisa de um plano para o acompanhamento médico e nutricional dos casos, e de conhecimento sobre os sinais de risco clínico.",
+  "regulamentacao": "No Brasil a psicoterapia não tem lei específica de regulamentação. Psicólogos e psiquiatras são os profissionais reconhecidos pelos respectivos conselhos (CFP e CFM). Terapeutas de transtornos alimentares devem trabalhar em conjunto com médico e nutricionista. Confira sempre o registro profissional e a formação específica do terapeuta.",
+  "onde_encontrar": "Programas de transtornos alimentares de hospitais universitários (como os de São Paulo e do Rio de Janeiro), ambulatórios de psiquiatria e psicologia de universidades, serviços-escola e clínicas particulares com equipe multiprofissional. Ao encaminhar, pergunte se o terapeuta usa registro alimentar, pesagem em sessão e alimentação regular, se trabalha com médico e nutricionista e se aceita adolescentes e baixo peso.",
+  "sus": "O SUS tem poucos serviços especializados em transtornos alimentares, concentrados em hospitais universitários e capitais, com fila longa. A maior parte dos casos é atendida em CAPS, atenção primária ou ambulatórios gerais de saúde mental, onde o psiquiatra pode aplicar o núcleo da CBT-E (registro, pesagem, alimentação regular) e coordenar com nutrição e clínica geral. Casos graves, baixo peso importante e adolescentes devem ser encaminhados a serviços especializados ou hospital de referência."
+ },
+ "materiais": [
+  {
+   "id": "entendendo-te",
+   "titulo": "Entendendo o transtorno alimentar",
+   "subtitulo": "Por que o problema se mantém e como o tratamento ajuda",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas duas primeiras sessões, depois de desenhar a formulação com o paciente.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma e marque o que fez sentido para você.",
+    "Depois, preencha o quadro final com o seu exemplo. Seu terapeuta vai ajustar esta folha ao seu caso.",
+    "Esta folha explica o problema em geral. Você não precisa se identificar com tudo."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que mantém o problema",
+     "texto": "Comer, o peso e o corpo ocupam um lugar enorme na vida de quem tem um transtorno alimentar. Quando uma pessoa julga o seu valor **quase só pelo peso, pelo corpo e pelo que consegue controlar na alimentação**, todo o resto fica em segundo plano.\n\nPara controlar o peso, a pessoa cria **regras rígidas**: pular refeições, cortar alimentos, contar calorias. O corpo reage com fome intensa e muita vontade de comer. Em algum momento a regra é quebrada, e vem o **descontrole**: comer muito, sentindo que não consegue parar. Depois vêm a culpa e o medo de engordar, e a pessoa tenta compensar (vômito, laxante, jejum, exercício em excesso) e promete ser ainda mais rígida. O ciclo recomeça."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "O ciclo, passo a passo",
+     "itens": [
+      "**Preocupação com o peso e o corpo:** “meu valor depende do que a balança mostra”.",
+      "**Regras e dieta rígida:** pular refeições, evitar alimentos, contar calorias.",
+      "**Fome e emoções difíceis:** o corpo pede comida, e tristeza, raiva ou tédio aumentam a vontade.",
+      "**Perda de controle:** a regra é quebrada, e vem o pensamento “já que comi, vou comer tudo”.",
+      "**Compensação:** vômito, laxante, jejum ou exercício em excesso para “apagar” o que foi comido.",
+      "**Culpa e vergonha:** a preocupação com o peso aumenta, e a dieta fica ainda mais rígida."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Vômitos, laxantes e diuréticos não protegem do peso",
+     "texto": "O vômito não elimina tudo o que foi comido, e laxantes e diuréticos eliminam sobretudo água. Eles ajudam a manter o ciclo e fazem mal: potássio baixo, problemas no coração, desidratação, dores de garganta e danos nos dentes. O seu médico vai acompanhar a sua saúde durante o tratamento.",
+     "estilo": "alerta"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Como o tratamento ajuda",
+     "texto": "Em vez de lutar contra os episódios, vamos quebrar o ciclo pelo meio. Primeiro, anotar o que você come e pesar-se uma vez por semana na sessão. Depois, comer em horários regulares, sem pular refeições. Mais adiante, trabalhar o valor próprio, o modo como você vê o corpo e as regras sobre comida. Muitas pessoas melhoram bastante com esse tratamento.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "O ciclo no meu caso",
+     "itens": [
+      {
+       "rotulo": "O que penso sobre o meu peso e o meu corpo",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Regras que sigo sobre a comida",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que acontece quando perco o controle",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que faço depois para compensar",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Como me sinto depois",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "registro-alimentar",
+   "titulo": "Registro alimentar do dia",
+   "subtitulo": "Anotar na hora, sem contar calorias",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na primeira sessão, e em todas as semanas do tratamento. Imprima uma folha para cada dia.",
+   "campos_cabecalho": [
+    "Nome",
+    "Dia e data"
+   ],
+   "instrucoes": [
+    "Anote logo depois de comer ou beber, e não no fim do dia. Registre tudo, inclusive pequenos lanches.",
+    "Não conte calorias nem pese os alimentos. Escreva o que comeu, com palavras simples.",
+    "Marque * quando sentir que perdeu o controle, mesmo que a quantidade tenha sido pequena. Na coluna de compensação, use V (vômito), L (laxante), D (diurético) ou E (exercício em excesso).",
+    "Na última coluna, escreva o que estava acontecendo e como você se sentia. Traga a folha na próxima sessão."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Hora",
+      "O que comi e bebi",
+      "Onde",
+      "Perdi o controle? (*)",
+      "Compensei? (V, L, D, E)",
+      "O que acontecia e o que senti"
+     ],
+     "pesos": [
+      0.8,
+      2.3,
+      1,
+      0.9,
+      1,
+      2.3
+     ],
+     "linhas": [
+      [
+       "Exemplo: 13h",
+       "Salada, arroz, frango, suco",
+       "Trabalho",
+       "",
+       "",
+       "Tranquila, com colegas"
+      ]
+     ],
+     "linhas_vazias": 9,
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Resumo do dia",
+     "itens": [
+      {
+       "rotulo": "Refeições e lanches planejados que fiz",
+       "meia": true
+      },
+      {
+       "rotulo": "Episódios de perda de controle",
+       "meia": true
+      },
+      {
+       "rotulo": "O que mais me ajudou hoje",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alimentacao-regular",
+   "titulo": "Meu plano de alimentação regular",
+   "subtitulo": "Três refeições e dois ou três lanches, sem pular nenhum",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas sessões 2 a 4, depois de revisar o registro alimentar e escolher os horários com o paciente.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Escreva os horários combinados com seu terapeuta e marque com X quando comer no horário.",
+    "O que você come é uma escolha sua. O foco, por enquanto, é comer com regularidade.",
+    "Isso vale mesmo se não estiver com fome e depois de um episódio de descontrole."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "A regra principal",
+     "texto": "Comer **três refeições** (café da manhã, almoço e jantar) e **dois ou três lanches** planejados, sem ficar mais de **3 a 4 horas** sem comer enquanto estiver acordado. O objetivo, neste momento, não é o que comer, e sim **quando** comer.\n\nQuem fica muitas horas sem comer sente fome intensa, e o descontrole fica quase inevitável. Pular uma refeição para compensar um episódio só prepara o episódio seguinte."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Minha semana. Marque X quando fizer no horário",
+     "colunas": [
+      "Refeição ou lanche",
+      "Horário",
+      "Seg",
+      "Ter",
+      "Qua",
+      "Qui",
+      "Sex",
+      "Sáb",
+      "Dom"
+     ],
+     "pesos": [
+      2.2,
+      1.2,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8
+     ],
+     "linhas": [
+      [
+       "Café da manhã",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Lanche da manhã",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Almoço",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Lanche da tarde",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Jantar",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Lanche da noite",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "baixa"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Dicas para manter o horário",
+     "estilo": "caixa",
+     "itens": [
+      "Marcar alarmes no celular para cada refeição e lanche.",
+      "Levar lanches na bolsa ou na mochila.",
+      "Planejar o dia seguinte à noite, incluindo onde e com quem vai comer.",
+      "Comer sentado, sem fazer outra coisa ao mesmo tempo, quando for possível.",
+      "Pedir ajuda a uma pessoa de confiança nas refeições mais difíceis."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Ao fim da semana",
+     "itens": [
+      {
+       "rotulo": "O que atrapalhou o meu horário e o que vou fazer para resolver",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grafico-peso",
+   "titulo": "Gráfico do meu peso",
+   "subtitulo": "Uma pesagem por semana, na sessão. O que importa é a linha, e não o ponto",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na primeira pesagem. O terapeuta preenche o gráfico com o paciente a cada semana.",
+   "campos_cabecalho": [
+    "Nome",
+    "Início"
+   ],
+   "instrucoes": [
+    "Escreva na coluna da esquerda os valores de peso, de modo que a sua primeira pesagem fique no meio do gráfico.",
+    "A cada semana, marque o ponto da pesagem e ligue com o ponto da semana anterior.",
+    "Combine com o seu terapeuta que você não vai se pesar em casa."
+   ],
+   "blocos": [
+    {
+     "tipo": "grafico",
+     "titulo": "Peso por semana",
+     "colunas": 20,
+     "linhas": 12,
+     "rotulo_y": "Peso (kg). Escreva os valores nos quadrinhos da esquerda",
+     "rotulo_x": "Semana do tratamento",
+     "altura": "normal"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Como ler o gráfico",
+     "texto": "O peso do dia varia 1 a 2 kg com água, comida, intestino e ciclo menstrual, por isso um único ponto diz pouco. Olhe a **tendência de 4 semanas ou mais**. Uma linha estável mostra que o corpo está em equilíbrio. Quando houver meta de ganho de peso, a linha deve subir devagar.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "O que eu percebo",
+     "itens": [
+      {
+       "rotulo": "O que penso e sinto quando vejo o peso da semana",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que o gráfico mostra no conjunto",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plano-momentos-risco",
+   "titulo": "Meu plano para os momentos de risco",
+   "subtitulo": "O que fazer quando vier a vontade de comer sem controle ou de compensar",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas sessões 3 a 6, preenchida com o paciente a partir do registro alimentar.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com ajuda do registro alimentar: quando, onde e com quem os episódios costumam acontecer.",
+    "Escolha atividades que você consiga fazer, mesmo cansado, e deixe esta folha à vista.",
+    "Revise esta folha a cada semana com o seu terapeuta."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "A vontade passa",
+     "texto": "A vontade de comer sem controle ou de vomitar costuma vir como uma **onda**: sobe, chega ao pico e **desce sozinha**, em geral em alguns minutos até cerca de meia hora, se você não agir. Cada vez que você espera e faz outra coisa, a onda perde força. Cada vez que você age, ela volta mais forte."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meus momentos de risco",
+     "colunas": [
+      "Momento ou situação de risco",
+      "O que costuma acontecer",
+      "O que vou fazer em vez disso",
+      "Quem ou o que me ajuda"
+     ],
+     "pesos": [
+      1.6,
+      1.5,
+      2.2,
+      1.4
+     ],
+     "linhas": [
+      [
+       "Exemplo: chego em casa às 21h com muita fome",
+       "Abro a geladeira e como sem parar",
+       "Fazer o lanche das 17h; jantar sentada; tomar banho e ligar para minha irmã",
+       "Minha irmã; esta lista"
+      ]
+     ],
+     "linhas_vazias": 5,
+     "altura": "normal"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Atividades que posso fazer no lugar",
+     "estilo": "caixa",
+     "itens": [
+      "Sair do cômodo onde está a comida.",
+      "Ligar ou mandar mensagem para alguém.",
+      "Tomar um banho.",
+      "Caminhar com calma (sem exagerar no exercício).",
+      "Fazer algo com as mãos: desenhar, tricotar, jogar, arrumar uma gaveta.",
+      "Ouvir música ou assistir a algo de que eu goste.",
+      "Escrever o que estou sentindo."
+     ]
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Se o episódio começar",
+     "itens": [
+      "Pare assim que perceber. Quanto mais cedo, menor o episódio.",
+      "Saia do local onde está a comida.",
+      "Respire devagar por 2 minutos e lembre que a onda passa.",
+      "Não compense: sem jejum, sem vômito, sem laxante, sem exercício extra.",
+      "Faça a próxima refeição no horário planejado.",
+      "Anote no registro o que aconteceu antes. Isso vai ajudar o seu tratamento."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Se eu precisar de ajuda",
+     "itens": [
+      {
+       "rotulo": "Pessoas que posso chamar",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Telefone do meu terapeuta ou do serviço",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "torta-autoavaliacao",
+   "titulo": "Torta da autoavaliação",
+   "subtitulo": "De que áreas da vida o meu valor depende",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na primeira sessão do estágio 3. Refazer a cada 4 semanas para acompanhar a mudança.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha as áreas da lista (ou acrescente outras) que influenciam como você se avalia.",
+    "Pense em como você se sente consigo mesmo no último mês, e não em como acha que deveria ser.",
+    "Desenhe as fatias no primeiro círculo. No segundo, desenhe como gostaria que fosse."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Para que serve",
+     "texto": "Muitas pessoas com transtorno alimentar avaliam o seu valor quase só pelo peso, pelo corpo e pelo controle da alimentação. É como colocar todo o dinheiro em uma única aplicação: se ela cair, a pessoa perde tudo. Este exercício mostra de que áreas o seu valor depende e ajuda a planejar um valor mais equilibrado."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Ideias de áreas (marque as que contam para você)",
+     "estilo": "caixa",
+     "itens": [
+      "Família e relações próximas",
+      "Relacionamento amoroso",
+      "Amizades",
+      "Trabalho ou estudo",
+      "Ser um bom pai, uma boa mãe ou um bom cuidador",
+      "Saúde",
+      "Fé, valores ou espiritualidade",
+      "Lazer e hobbies",
+      "Aprender e crescer",
+      "Ajudar os outros",
+      "Aparência",
+      "Peso e forma do corpo; controle da alimentação"
+     ]
+    },
+    {
+     "tipo": "tortas",
+     "titulo": "Minhas tortas",
+     "texto": "Escreva nas linhas abaixo de cada círculo a área e a porcentagem aproximada.",
+     "itens": [
+      "Como é hoje",
+      "Como eu gostaria que fosse"
+     ],
+     "linhas": 5
+    },
+    {
+     "tipo": "campos",
+     "titulo": "O que eu percebo",
+     "itens": [
+      {
+       "rotulo": "O que as duas tortas mostram",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Área que vou aumentar esta semana",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que vou fazer, e quando",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "regras-alimentos-evitados",
+   "titulo": "Regras e alimentos evitados",
+   "subtitulo": "Testar o que eu acho que vai acontecer",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "No estágio 3, quando o horário das refeições já está regular.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva as regras que você segue sobre quando, quanto e o que pode comer.",
+    "Liste os alimentos que você evita e dê uma nota de medo de 0 a 100 para cada um.",
+    "Com o terapeuta, escolha o alimento de menor nota e coma em uma refeição ou lanche planejado."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que mexer nas regras",
+     "texto": "Regras rígidas deixam o descontrole mais provável: quando uma regra é quebrada, o pensamento é “já estragou tudo” e a pessoa come sem parar. Quando a regra deixa de ser absoluta, pequenas escolhas já não parecem fracassos. Vamos testar, com experimentos, o que acontece de verdade."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Regras que eu sigo",
+     "colunas": [
+      "Regra que eu sigo",
+      "O que eu temo que aconteça se eu quebrar",
+      "O que aconteceu quando quebrei"
+     ],
+     "pesos": [
+      1.6,
+      1.9,
+      1.9
+     ],
+     "linhas": [
+      [
+       "Exemplo: não como pão",
+       "Vou perder o controle e comer o pacote inteiro",
+       "Comi duas fatias e parei"
+      ]
+     ],
+     "linhas_vazias": 4,
+     "altura": "normal"
+    },
+    {
+     "tipo": "etapas",
+     "titulo": "Minha escada de alimentos evitados",
+     "n": 8,
+     "medida": "Medo (0 a 100)",
+     "rotulo": "Alimento, do mais difícil (em cima) ao mais fácil (embaixo)",
+     "itens": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meus experimentos",
+     "colunas": [
+      "Alimento",
+      "Quando comi (refeição planejada)",
+      "O que eu previ",
+      "O que aconteceu",
+      "Medo antes e depois (0 a 100)"
+     ],
+     "pesos": [
+      1.3,
+      1.5,
+      1.6,
+      1.6,
+      1.2
+     ],
+     "linhas": [
+      [
+       "Exemplo: pão",
+       "Café da manhã de terça",
+       "Vou perder o controle",
+       "Comi e não perdi o controle",
+       "70 e 30"
+      ]
+     ],
+     "linhas_vazias": 4,
+     "altura": "normal"
+    }
+   ]
+  },
+  {
+   "id": "checagem-corporal",
+   "titulo": "Checagem e evitação do corpo",
+   "subtitulo": "Entender e reduzir o que mantém a preocupação com o corpo",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "No estágio 3, antes de trabalhar a imagem corporal.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Marque as formas de checar e de evitar o corpo que você usa.",
+    "Durante uma semana, anote cada vez que checar, sem tentar mudar ainda.",
+    "Depois, com o terapeuta, combine reduzir aos poucos e enfrentar o que você evita."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que checar e evitar mantém o problema",
+     "texto": "Quando examinamos uma parte do corpo bem de perto e por muito tempo, passamos a ver defeitos que ninguém mais vê, como ao olhar uma palavra por tanto tempo que ela parece estranha. Cada checagem aumenta a insatisfação. Já a **evitação** (fugir de espelhos, fotos, roupas justas ou da praia) impede que você veja o corpo como ele realmente é. Os dois alimentam a preocupação."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Formas de checar (marque as que faço)",
+     "estilo": "caixa",
+     "itens": [
+      "Olhar-me no espelho, de perto ou em partes do corpo.",
+      "Beliscar ou apertar a barriga, as coxas ou os braços.",
+      "Medir partes do corpo com fita, com as mãos ou com a roupa.",
+      "Experimentar uma roupa para ver se ainda serve.",
+      "Comparar o meu corpo com o de outras pessoas ou com fotos.",
+      "Pesar-me em casa.",
+      "Perguntar a outras pessoas se engordei."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Registro da semana",
+     "colunas": [
+      "Dia e hora",
+      "O que chequei",
+      "Quanto tempo ou quantas vezes",
+      "Como me senti depois (0 a 100)",
+      "O que pensei"
+     ],
+     "pesos": [
+      1,
+      1.7,
+      1.4,
+      1.3,
+      1.9
+     ],
+     "linhas": [
+      [
+       "Exemplo: terça, 19h",
+       "Olhei a barriga no espelho do banheiro",
+       "10 minutos",
+       "Pior: 80",
+       "Estou enorme"
+      ]
+     ],
+     "linhas_vazias": 5,
+     "altura": "normal"
+    },
+    {
+     "tipo": "etapas",
+     "titulo": "Minha escada de evitações",
+     "n": 6,
+     "medida": "Desconforto (0 a 100)",
+     "rotulo": "Situação que evito, da mais difícil (em cima) à mais fácil (embaixo)",
+     "itens": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plano-recaida-te",
+   "titulo": "Meu plano para manter a recuperação",
+   "subtitulo": "O que fazer ao primeiro sinal de que o problema pode voltar",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas sessões 18 a 20 (estágio 4). Guardar em local visível e revisar uma vez por mês.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o seu terapeuta, usando as suas próprias palavras.",
+    "Releia uma vez por mês, e sempre que passar por um período difícil.",
+    "Mostre a uma pessoa de confiança, se quiser que ela possa ajudar."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Deslize não é recaída",
+     "texto": "Um **deslize** é um episódio isolado, como um dia em que a pessoa pula refeições ou perde o controle. É esperado e não apaga o que você conquistou. Uma **recaída** é voltar por muito tempo ao padrão antigo. O que decide uma coisa ou outra é o que você faz **depois** do deslize."
+    },
+    {
+     "tipo": "colunas",
+     "titulo": "Sinais de alerta e situações de risco",
+     "colunas": [
+      {
+       "titulo": "Sinais de que o problema está voltando",
+       "dica": "Ex.: pular refeições, me pesar todo dia, evitar espelhos, me isolar"
+      },
+      {
+       "titulo": "Situações em que sou mais vulnerável",
+       "dica": "Ex.: estresse no trabalho, rompimento, festas, viagens, mudança de peso"
+      }
+     ],
+     "linhas_vazias": 10
+    },
+    {
+     "tipo": "quebra"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Meu plano de ação",
+     "itens": [
+      {
+       "rotulo": "O que continuo fazendo sempre (por exemplo, comer com regularidade, sem dieta)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Ao primeiro sinal de alerta, eu vou",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Depois de um deslize, eu vou",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Pessoas que posso procurar",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Data da minha consulta de revisão",
+       "meia": true
+      },
+      {
+       "rotulo": "Telefone do meu serviço",
+       "meia": true
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Para lembrar",
+     "texto": "Recuperar-se não é nunca mais ter um dia difícil. É saber o que fazer nesse dia.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "guia-familia-te",
+   "titulo": "Guia para familiares e pessoas de apoio",
+   "subtitulo": "Como ajudar quem tem um transtorno alimentar",
+   "modelo": "folha",
+   "publico": "familia",
+   "origem": "original",
+   "quando_entregar": "Em sessão com a família ou com a pessoa de apoio, com o consentimento do paciente.",
+   "campos_cabecalho": [],
+   "instrucoes": [
+    "Leia com calma e converse com a equipe de saúde sobre as dúvidas.",
+    "Cada pessoa é diferente: combine com o paciente o que ajuda no caso dele.",
+    "Cuide também de você. Ajudar é cansativo."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é um transtorno alimentar",
+     "texto": "É um problema de saúde que afeta a relação da pessoa com a comida, o peso e o corpo, e que pode ter consequências físicas e emocionais sérias. **Não é falta de força de vontade, nem vaidade, nem culpa de ninguém.** Tem tratamento, e a participação da família costuma fazer diferença."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "O que ajuda e o que costuma atrapalhar",
+     "colunas": [
+      "O que ajuda",
+      "O que costuma atrapalhar"
+     ],
+     "pesos": [
+      1,
+      1
+     ],
+     "linhas": [
+      [
+       "Manter horários regulares de refeição e comer junto, quando possível.",
+       "Comentar o que a pessoa come, quanto come ou como está o corpo."
+      ],
+      [
+       "Falar de outros assuntos à mesa.",
+       "Elogiar a perda de peso ou criticar o ganho."
+      ],
+      [
+       "Apoiar o plano combinado com a equipe de saúde.",
+       "Vigiar a pessoa o tempo todo, fiscalizar o banheiro ou esconder comida."
+      ],
+      [
+       "Reconhecer o esforço e as pequenas conquistas.",
+       "Brigar, ameaçar ou fazer chantagem."
+      ],
+      [
+       "Procurar ouvir sem julgar, quando a pessoa quiser falar.",
+       "Dar dicas de dieta, exercício ou “força de vontade”."
+      ],
+      [
+       "Cuidar da própria saúde e pedir ajuda para si.",
+       "Assumir toda a responsabilidade sozinho."
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Procure atendimento médico imediato se houver",
+     "itens": [
+      "Desmaio, tontura forte, dor no peito ou batimentos irregulares.",
+      "Recusa total de comida ou de líquidos, ou perda de peso muito rápida.",
+      "Vômitos frequentes com fraqueza, câimbras ou confusão.",
+      "Falar em se machucar ou em acabar com a própria vida."
+     ],
+     "estilo": "alerta"
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Como conversar",
+     "texto": "Escolha um momento calmo, longe das refeições. Fale do que você observa e do seu cuidado: “Eu me preocupo com você e quero ajudar”. Evite falar de peso, corpo ou comida. Em caso de crise, converse depois, sem críticas. Em emergência, ligue para o **SAMU (192)**. Para apoio emocional, o **CVV atende pelo 188**, 24 horas por dia, de graça."
+    }
+   ]
+  },
+  {
+   "id": "edeq-indicacao",
+   "titulo": "EDE-Q (Eating Disorder Examination Questionnaire)",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Eating Disorder Examination Questionnaire (EDE-Q)",
+   "referencia": "Fairburn CG, Beglin SJ. Assessment of eating disorders: interview or self-report questionnaire? Int J Eat Disord 1994;16(4):363-370.",
+   "onde_obter": "Disponível no site do grupo de Oxford responsável pela CBT-E (CREDO), para uso clínico e em pesquisa. Confira a versão em português e os termos de uso antes de aplicar.",
+   "motivo": "Instrumento protegido por direitos de autor, sem reprodução neste guia. É a medida padrão da CBT-E e deve ser aplicado na avaliação, na revisão e no fim do tratamento."
+  },
+  {
+   "id": "bes-indicacao",
+   "titulo": "Escala de Compulsão Alimentar Periódica (BES)",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Binge Eating Scale (BES), versão brasileira",
+   "referencia": "Gormally J, Black S, Daston S, Rardin D. The assessment of binge eating severity among obese persons. Addict Behav 1982;7(1):47-55. Freitas S, Lopes CS, Coutinho W, Appolinario JC. Tradução e adaptação para o português da Escala de Compulsão Alimentar Periódica. Rev Bras Psiquiatr 2001;23(4):215-220.",
+   "onde_obter": "Disponível na literatura científica; confirme os termos de uso e a versão em português.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Útil para medir a gravidade da compulsão alimentar em pacientes com obesidade e acompanhar a resposta ao tratamento."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "nice2017",
+   "ref": "National Institute for Health and Care Excellence. Eating disorders: recognition and treatment (NICE guideline NG69). London: NICE; 2017.",
+   "tipo": "diretriz",
+   "ano": 2017
+  },
+  {
+   "id": "apa2023",
+   "ref": "American Psychiatric Association. The American Psychiatric Association practice guideline for the treatment of patients with eating disorders. 4th ed. Washington, DC: APA; 2023.",
+   "tipo": "diretriz",
+   "ano": 2023
+  },
+  {
+   "id": "hay2009",
+   "ref": "Hay PPJ, Bacaltchuk J, Stefano S, Kashyap P. Psychological treatments for bulimia nervosa and binging. Cochrane Database Syst Rev 2009;(4):CD000562.",
+   "tipo": "metanalise",
+   "ano": 2009
+  },
+  {
+   "id": "linardon2017",
+   "ref": "Linardon J, Wade TD, de la Piedad Garcia X, Brennan L. The efficacy of cognitive-behavioral therapy for eating disorders: a systematic review and meta-analysis. J Consult Clin Psychol 2017;85(11):1080-1094.",
+   "tipo": "metanalise",
+   "ano": 2017
+  },
+  {
+   "id": "fairburn2009",
+   "ref": "Fairburn CG, Cooper Z, Doll HA, et al. Transdiagnostic cognitive-behavioral therapy for patients with eating disorders: a two-site trial with 60-week follow-up. Am J Psychiatry 2009;166(3):311-319.",
+   "tipo": "ensaio",
+   "ano": 2009
+  },
+  {
+   "id": "agras2000",
+   "ref": "Agras WS, Walsh T, Fairburn CG, Wilson GT, Kraemer HC. A multicenter comparison of cognitive-behavioral therapy and interpersonal psychotherapy for bulimia nervosa. Arch Gen Psychiatry 2000;57(5):459-466.",
+   "tipo": "ensaio",
+   "ano": 2000
+  },
+  {
+   "id": "fairburn2015",
+   "ref": "Fairburn CG, Bailey-Straebler S, Basden S, et al. A transdiagnostic comparison of enhanced cognitive behaviour therapy (CBT-E) and interpersonal psychotherapy in the treatment of eating disorders. Behav Res Ther 2015;70:64-71.",
+   "tipo": "ensaio",
+   "ano": 2015
+  },
+  {
+   "id": "wilson2010",
+   "ref": "Wilson GT, Wilfley DE, Agras WS, Bryson SW. Psychological treatments of binge eating disorder. Arch Gen Psychiatry 2010;67(1):94-101.",
+   "tipo": "ensaio",
+   "ano": 2010
+  },
+  {
+   "id": "grilo2011",
+   "ref": "Grilo CM, Masheb RM, Wilson GT, Gueorguieva R, White MA. Cognitive-behavioral therapy, behavioral weight loss, and sequential treatment for obese patients with binge-eating disorder: a randomized controlled trial. J Consult Clin Psychol 2011;79(5):675-685.",
+   "tipo": "ensaio",
+   "ano": 2011
+  },
+  {
+   "id": "hilbert2019",
+   "ref": "Hilbert A, Petroff D, Herpertz S, et al. Meta-analysis of the efficacy of psychological and medical treatments for binge-eating disorder. J Consult Clin Psychol 2019;87(1):91-105.",
+   "tipo": "metanalise",
+   "ano": 2019
+  },
+  {
+   "id": "brownley2016",
+   "ref": "Brownley KA, Berkman ND, Peat CM, et al. Binge-eating disorder in adults: a systematic review and meta-analysis. Ann Intern Med 2016;165(6):409-420.",
+   "tipo": "metanalise",
+   "ano": 2016
+  },
+  {
+   "id": "fairburn2013",
+   "ref": "Fairburn CG, Cooper Z, Doll HA, et al. Enhanced cognitive behaviour therapy for adults with anorexia nervosa: a UK-Italy study. Behav Res Ther 2013;51(1):R2-R8.",
+   "tipo": "ensaio",
+   "ano": 2013
+  },
+  {
+   "id": "byrne2011",
+   "ref": "Byrne SM, Fursland A, Allen KL, Watson H. The effectiveness of enhanced cognitive behavioural therapy for eating disorders: an open trial. Behav Res Ther 2011;49(4):219-226.",
+   "tipo": "ensaio",
+   "ano": 2011
+  },
+  {
+   "id": "dallegrave2013",
+   "ref": "Dalle Grave R, Calugi S, Doll HA, Fairburn CG. Enhanced cognitive behaviour therapy for adolescents with anorexia nervosa: an alternative to family therapy? Behav Res Ther 2013;51(1):R9-R12.",
+   "tipo": "ensaio",
+   "ano": 2013
+  },
+  {
+   "id": "atwood2020",
+   "ref": "Atwood ME, Friedman A. A systematic review of enhanced cognitive behavioral therapy (CBT-E) for eating disorders. Int J Eat Disord 2020;53(3):311-330.",
+   "tipo": "revisao",
+   "ano": 2020
+  },
+  {
+   "id": "fairburn2003",
+   "ref": "Fairburn CG, Cooper Z, Shafran R. Cognitive behaviour therapy for eating disorders: a “transdiagnostic” theory and treatment. Behav Res Ther 2003;41(5):509-528.",
+   "tipo": "artigo",
+   "ano": 2003
+  },
+  {
+   "id": "fairburn2008",
+   "ref": "Fairburn CG. Cognitive behavior therapy and eating disorders. New York: Guilford Press; 2008.",
+   "tipo": "manual",
+   "ano": 2008
+  },
+  {
+   "id": "fairburn2013livro",
+   "ref": "Fairburn CG. Overcoming binge eating. 2nd ed. New York: Guilford Press; 2013.",
+   "tipo": "livro",
+   "ano": 2013
+  },
+  {
+   "id": "walsh2004",
+   "ref": "Walsh BT, Fairburn CG, Mickley D, Sysko R, Parides MK. Treatment of bulimia nervosa in a primary care setting. Am J Psychiatry 2004;161(3):556-561.",
+   "tipo": "ensaio",
+   "ano": 2004
+  },
+  {
+   "id": "duchesne2007",
+   "ref": "Duchesne M, Appolinario JC, Rangé BP, Fandiño J, Moya T, Freitas SR. The use of a manual-driven group cognitive behavior therapy in a Brazilian sample of obese individuals with binge-eating disorder. Braz J Psychiatry 2007;29(1):23-25.",
+   "tipo": "artigo",
+   "ano": 2007
+  },
+  {
+   "id": "kaye1993",
+   "ref": "Kaye WH, Weltzin TE, Hsu LK, McConaha CW, Bolton B. Amount of calories retained after binge eating and vomiting. Am J Psychiatry 1993;150(6):969-971.",
+   "tipo": "artigo",
+   "ano": 1993
+  },
+  {
+   "id": "bolinn1983",
+   "ref": "Bo-Linn GW, Santa Ana CA, Morawski SG, Fordtran JS. Purging and calorie absorption in bulimic patients and normal women. Ann Intern Med 1983;99(1):14-17.",
+   "tipo": "artigo",
+   "ano": 1983
+  },
+  {
+   "id": "fluoxbn1992",
+   "ref": "Fluoxetine Bulimia Nervosa Collaborative Study Group. Fluoxetine in the treatment of bulimia nervosa: a multicenter, placebo-controlled, double-blind trial. Arch Gen Psychiatry 1992;49(2):139-147.",
+   "tipo": "ensaio",
+   "ano": 1992
+  },
+  {
+   "id": "bacaltchuk2003",
+   "ref": "Bacaltchuk J, Hay P. Antidepressants versus placebo for people with bulimia nervosa. Cochrane Database Syst Rev 2003;(4):CD003391.",
+   "tipo": "metanalise",
+   "ano": 2003
+  },
+  {
+   "id": "walsh1997",
+   "ref": "Walsh BT, Wilson GT, Loeb KL, et al. Medication and psychotherapy in the treatment of bulimia nervosa. Am J Psychiatry 1997;154(4):523-531.",
+   "tipo": "ensaio",
+   "ano": 1997
+  },
+  {
+   "id": "horne1988",
+   "ref": "Horne RL, Ferguson JM, Pope HG Jr, et al. Treatment of bulimia with bupropion: a multicenter controlled trial. J Clin Psychiatry 1988;49(7):262-266.",
+   "tipo": "ensaio",
+   "ano": 1988
+  },
+  {
+   "id": "mcelroy2015",
+   "ref": "McElroy SL, Hudson J, Ferreira-Cornwell MC, et al. Efficacy and safety of lisdexamfetamine for treatment of adults with moderate to severe binge-eating disorder: a randomized clinical trial. JAMA Psychiatry 2015;72(3):235-246.",
+   "tipo": "ensaio",
+   "ano": 2015
+  },
+  {
+   "id": "mcelroy2003",
+   "ref": "McElroy SL, Arnold LM, Shapira NA, et al. Topiramate in the treatment of binge eating disorder associated with obesity: a randomized, placebo-controlled trial. Am J Psychiatry 2003;160(2):255-261.",
+   "tipo": "ensaio",
+   "ano": 2003
+  },
+  {
+   "id": "grilo2005",
+   "ref": "Grilo CM, Masheb RM, Wilson GT. Efficacy of cognitive behavioral therapy and fluoxetine for the treatment of binge eating disorder: a randomized double-blind placebo-controlled comparison. Biol Psychiatry 2005;57(3):301-309.",
+   "tipo": "ensaio",
+   "ano": 2005
+  },
+  {
+   "id": "attia2019",
+   "ref": "Attia E, Steinglass JE, Walsh BT, et al. Olanzapine versus placebo in adult outpatients with anorexia nervosa: a randomized clinical trial. Am J Psychiatry 2019;176(6):449-456.",
+   "tipo": "ensaio",
+   "ano": 2019
+  },
+  {
+   "id": "walsh2006",
+   "ref": "Walsh BT, Kaplan AS, Attia E, et al. Fluoxetine after weight restoration in anorexia nervosa: a randomized controlled trial. JAMA 2006;295(22):2605-2612.",
+   "tipo": "ensaio",
+   "ano": 2006
+  }
+ ]
+}

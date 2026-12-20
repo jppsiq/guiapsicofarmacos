@@ -1,0 +1,2353 @@
+{
+ "id": "dbt",
+ "nome": "Terapia comportamental dialética (DBT)",
+ "siglas": [
+  "DBT",
+  "TCD",
+  "DBT-A",
+  "DBT-PTSD"
+ ],
+ "sinonimos": [
+  "Terapia comportamental dialética",
+  "Dialectical behavior therapy",
+  "Treino de habilidades em DBT",
+  "DBT para adolescentes",
+  "Terapia dialética comportamental"
+ ],
+ "familia": "terceira-onda",
+ "resumo": {
+  "o_que_e": "Tratamento estruturado criado por Marsha Linehan para pessoas com desregulação emocional intensa, autolesão e comportamento suicida, sobretudo no transtorno de personalidade borderline. Combina mudança (habilidades concretas e análise de comportamentos) com aceitação (validação e atenção plena), e trabalha o equilíbrio entre os dois, que é a ideia de dialética. O pacote padrão tem quatro modos: terapia individual semanal, grupo semanal de treino de habilidades, apoio telefônico em crises e reunião de consultoria da equipe terapêutica. As habilidades estão divididas em quatro módulos: atenção plena, tolerância ao mal-estar, regulação emocional e efetividade interpessoal.",
+  "para_quem": "Adultos e adolescentes com transtorno de personalidade borderline, autolesão e comportamento suicida recorrentes, desregulação emocional importante, impulsividade e relações instáveis. Adaptações existem para TEPT complexo (DBT-PTSD), transtornos alimentares, uso de substâncias e outras condições. Exige compromisso com o tratamento e, no formato completo, uma equipe treinada. Em risco imediato de vida, a prioridade é a segurança, e a DBT entra após a estabilização.",
+  "como_se_aplica": "O programa padrão dura cerca de 1 ano: terapia individual semanal de 50 a 60 minutos, grupo de habilidades semanal de 2 a 2,5 horas (os quatro módulos se repetem em dois ciclos de 24 semanas), contato telefônico entre as sessões para uso de habilidades em crise e reunião semanal de consultoria dos terapeutas. O terapeuta usa um cartão diário para acompanhar impulsos, emoções e habilidades usadas, define uma hierarquia de alvos (risco de vida, comportamentos que interferem na terapia, comportamentos que prejudicam a qualidade de vida, aquisição de habilidades) e analisa em cadeia os episódios de autolesão e de crise.",
+  "o_que_entregar": "Folha de explicação do tratamento, cartão diário, plano de crise, folhas de habilidades de tolerância ao mal-estar, regulação emocional, efetividade interpessoal e atenção plena, folha de análise em cadeia, balança de decisão diante de impulsos e guia para a família."
+ },
+ "comparador": {
+  "foco": "Desregulação emocional, autolesão e suicídio, impulsividade e relações instáveis",
+  "n_sessoes": "Cerca de 1 ano (individual semanal e grupo de habilidades semanal); versões breves de 12 a 20 semanas",
+  "duracao_sessao": "Individual 50 a 60 min; grupo de habilidades 2 a 2,5 h",
+  "frequencia": "Semanal (individual e grupo), com contato telefônico em crises",
+  "formatos": [
+   "individual",
+   "grupo",
+   "familia",
+   "digital"
+  ],
+  "tarefa_de_casa": true,
+  "treino_exigido": "Alto: formação em DBT (cursos e supervisão), equipe com reunião semanal de consultoria; o grupo de habilidades isolado pode ser conduzido por profissionais com treino mais curto",
+  "sus": "raro",
+  "melhor_para": [
+   "Transtorno de personalidade borderline com autolesão ou tentativas de suicídio recorrentes",
+   "Adolescentes com autolesão repetida e desregulação emocional (DBT-A, com a família)",
+   "Desregulação emocional intensa com impulsividade, em outros diagnósticos",
+   "TEPT complexo com autolesão e instabilidade (DBT-PTSD)",
+   "Grupos de habilidades como porta de entrada em serviços com poucos terapeutas"
+  ],
+  "limites": [
+   "Exige tempo, compromisso e equipe estruturada; o programa completo é intensivo",
+   "Quando há desorganização grave, psicose ativa ou risco imediato, o manejo agudo vem primeiro",
+   "Outros tratamentos estruturados (terapia baseada em mentalização, terapia focada na transferência, terapia do esquema, manejo psiquiátrico geral) tiveram resultados semelhantes em comparações diretas",
+   "Oferta escassa no SUS; formação concentrada em poucos centros",
+   "Não há fármaco que substitua a psicoterapia no transtorno borderline"
+  ]
+ },
+ "visao_geral": {
+  "origem": "Marsha Linehan desenvolveu a DBT nos anos 1980 e 1990, na Universidade de Washington, a partir do tratamento de mulheres com comportamento suicida crônico. Percebeu que a terapia cognitivo-comportamental centrada apenas em mudança era sentida como invalidante por essas pacientes, que abandonavam o tratamento, e que a aceitação sozinha não reduzia o risco. A síntese dialética de aceitação e mudança deu origem ao tratamento (Linehan 1991, 1993). Ensaios controlados mostraram redução de tentativas de suicídio, de autolesão e de internações (Linehan 1991; Linehan 2006), com benefícios em adolescentes (Mehlum 2014; McCauley 2018). Um estudo de componentes mostrou que o treino de habilidades é um ingrediente central (Linehan 2015). Revisões Cochrane e meta-análises encontram efeitos pequenos a moderados, com evidência de certeza baixa a moderada (Stoffers 2012; Storebø 2020). Diretrizes como a da NICE para transtorno borderline (2009) e para autolesão (2022) a recomendam em contextos específicos.",
+  "modelo": "O modelo biossocial propõe que o transtorno borderline surge da interação entre uma vulnerabilidade emocional (reatividade alta, intensidade e retorno lento à linha de base) e um ambiente invalidante, que nega, pune ou minimiza as experiências internas da criança. O resultado é uma pessoa que sente emoções intensas, não sabe nomeá-las, regulá-las ou confiar nelas e usa comportamentos extremos (autolesão, impulsividade, abuso de substâncias, ameaças suicidas) como forma de aliviar o sofrimento, o que funciona a curto prazo e causa danos a longo prazo. O tratamento propõe dois movimentos que se equilibram: aceitação (validação, atenção plena, tolerância) e mudança (análise do comportamento, habilidades, resolução de problemas e exposição). O terapeuta usa estratégias dialéticas para manter o equilíbrio e evitar tanto a invalidação quanto a complacência. A meta é uma “vida que vale a pena ser vivida”, definida pelo paciente.",
+  "conceitos": [
+   {
+    "termo": "Dialética",
+    "texto": "Convivência de dois opostos verdadeiros ao mesmo tempo, como “você está fazendo o melhor que pode” e “você precisa fazer melhor”. A síntese cria movimento e evita pensamento em tudo ou nada."
+   },
+   {
+    "termo": "Modelo biossocial",
+    "texto": "Combinação de vulnerabilidade emocional e ambiente invalidante, que explica por que a pessoa sente muito e tem dificuldade de regular."
+   },
+   {
+    "termo": "Validação",
+    "texto": "Comunicar que a experiência da pessoa faz sentido, dado o contexto e a história dela, sem aprovar comportamentos que causam dano. É o principal instrumento de aliança e de regulação."
+   },
+   {
+    "termo": "Mente sábia",
+    "texto": "Estado que integra a mente emocional e a mente racional, em que a pessoa sabe o que fazer em uma situação difícil."
+   },
+   {
+    "termo": "Habilidades",
+    "texto": "Quatro conjuntos: atenção plena, tolerância ao mal-estar (sobreviver a crises sem piorar), regulação emocional e efetividade interpessoal."
+   },
+   {
+    "termo": "Hierarquia de alvos",
+    "texto": "Ordem das prioridades no tratamento: comportamentos de risco de vida, comportamentos que interferem na terapia, comportamentos que prejudicam a qualidade de vida e aquisição de habilidades."
+   },
+   {
+    "termo": "Análise em cadeia",
+    "texto": "Revisão passo a passo de um episódio problemático (vulnerabilidades, evento, pensamentos, emoções, ações, consequências) para achar onde mudar."
+   },
+   {
+    "termo": "Cartão diário",
+    "texto": "Registro diário de impulsos, emoções, uso de habilidades e comportamentos problemáticos. Orienta a pauta da sessão."
+   },
+   {
+    "termo": "Coaching telefônico",
+    "texto": "Contato breve com o terapeuta, entre as sessões, para ajudar a usar habilidades em uma crise. Não é psicoterapia por telefone nem substitui os serviços de emergência."
+   },
+   {
+    "termo": "Vida que vale a pena ser vivida",
+    "texto": "Meta global do tratamento, definida pelo paciente, em termos de relações, trabalho, saúde e valores."
+   }
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "TPB (borderline)",
+   "populacao": "Adultos com transtorno de personalidade borderline, sobretudo com autolesão ou tentativas de suicídio recorrentes",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "A DBT é o tratamento com mais ensaios controlados no transtorno borderline. Em mulheres com comportamento suicida, reduziu tentativas de suicídio, autolesão, uso de emergência e abandono do tratamento em relação ao tratamento habitual e a tratamentos conduzidos por especialistas (Linehan 1991; Linehan 2006). Revisões Cochrane e meta-análises mostram redução de autolesão e da gravidade do quadro, com efeitos pequenos a moderados e certeza da evidência baixa a moderada (Stoffers 2012; Storebø 2020). Estudos comparativos mostram resultados semelhantes com outras psicoterapias estruturadas (McMain 2009). A diretriz da NICE sugere considerar a DBT em mulheres com borderline em que reduzir a autolesão seja prioridade.",
+   "fontes": [
+    "linehan1991",
+    "linehan2006",
+    "stoffers2012",
+    "storebo2020",
+    "mcmain2009",
+    "nice2009"
+   ]
+  },
+  {
+   "condicao": "Autolesão",
+   "populacao": "Adultos com autolesão repetida e desregulação emocional",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "A redução de autolesão é o resultado mais consistente da DBT em adultos com borderline (Linehan 1991; Linehan 2006; Stoffers 2012). O estudo de componentes mostrou que o treino de habilidades, sozinho ou associado à terapia individual, reduz mais a autolesão não suicida do que a terapia individual com grupo de atividades, enquanto as tentativas de suicídio caíram de forma semelhante nas três condições (Linehan 2015).",
+   "fontes": [
+    "linehan1991",
+    "linehan2006",
+    "linehan2015",
+    "stoffers2012"
+   ]
+  },
+  {
+   "condicao": "Autolesão",
+   "populacao": "Adolescentes com autolesão repetida (DBT-A, com a família)",
+   "formatos": [
+    "individual",
+    "familia",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "1",
+   "evidencia_texto": "Em adolescentes com autolesão repetida, a DBT-A foi superior ao tratamento habitual reforçado na redução de autolesão, ideação suicida e sintomas depressivos (Mehlum 2014, 2016), e superior à terapia em grupo e individual de apoio em um ensaio maior (McCauley 2018). A NICE recomenda considerar a DBT-A em adolescentes com desregulação emocional e autolesão frequente (NICE 2022).",
+   "fontes": [
+    "mehlum2014",
+    "mehlum2016",
+    "mccauley2018",
+    "nice2022"
+   ]
+  },
+  {
+   "condicao": "Suicídio",
+   "populacao": "Adultos e adolescentes com tentativas de suicídio e ideação suicida crônica",
+   "formatos": [
+    "individual",
+    "grupo",
+    "familia"
+   ],
+   "evidencia": "B",
+   "papel": "1",
+   "evidencia_texto": "A DBT reduziu tentativas de suicídio e hospitalizações por motivos suicidas em adultos com borderline (Linehan 2006) e reduziu a ideação suicida em adolescentes (Mehlum 2014; McCauley 2018). O ensaio de componentes mostrou redução de tentativas com habilidades isoladas ou com o pacote completo (Linehan 2015). Os estudos são concentrados em borderline e em autolesão, e os resultados em outros quadros são menos claros.",
+   "fontes": [
+    "linehan2006",
+    "linehan2015",
+    "mehlum2014",
+    "mccauley2018"
+   ]
+  },
+  {
+   "condicao": "TEPT",
+   "populacao": "Mulheres com TEPT complexo após abuso na infância, com instabilidade emocional e autolesão (DBT-PTSD)",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "O programa DBT-PTSD, que combina habilidades de DBT com exposição ao trauma, foi superior a lista de espera em um ensaio (Bohus 2013) e teve resultados favoráveis em comparação com a terapia de processamento cognitivo em mulheres com TEPT complexo após abuso na infância (Bohus 2020). É uma alternativa quando há instabilidade que impede tratamentos focados no trauma convencionais.",
+   "fontes": [
+    "bohus2013",
+    "bohus2020"
+   ]
+  },
+  {
+   "condicao": "Compulsão alimentar",
+   "populacao": "Adultos com transtorno de compulsão alimentar e desregulação emocional (DBT adaptada)",
+   "formatos": [
+    "grupo",
+    "individual"
+   ],
+   "evidencia": "C",
+   "papel": "A",
+   "evidencia_texto": "Em um ensaio com adultos com transtorno de compulsão alimentar, a DBT em grupo adaptada levou a mais abstinência de compulsões do que uma terapia de grupo ativa ao final do tratamento (64% contra 36%), diferença que não se manteve no seguimento de 12 meses (Safer 2010). A evidência vem de poucos estudos pequenos, e a TCC para transtornos alimentares segue como a primeira opção.",
+   "fontes": [
+    "safer2010"
+   ]
+  },
+  {
+   "condicao": "Bulimia nervosa",
+   "populacao": "Adultos com bulimia nervosa e desregulação emocional (DBT adaptada)",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "C",
+   "papel": "A",
+   "evidencia_texto": "Um ensaio pequeno mostrou que a DBT individual adaptada reduziu compulsão e purgação em comparação com lista de espera (Safer 2001). Faltam estudos grandes. A TCC para transtornos alimentares (CBT-E) é a primeira opção.",
+   "fontes": [
+    "safer2001"
+   ]
+  }
+ ],
+ "contraindicacoes": [
+  "Risco imediato de suicídio ou de violência sem estabilização: o manejo agudo, com avaliação de risco e plano de segurança, vem antes da DBT.",
+  "Psicose ativa, mania, intoxicação grave ou desorganização que impedem a participação em grupo e o aprendizado de habilidades.",
+  "Paciente sem disposição mínima para participar do tratamento. A DBT inclui um compromisso, mas é possível construí-lo nas primeiras sessões.",
+  "Terapeuta sem treino em DBT ou sem apoio de equipe de consultoria. O trabalho com risco de suicídio crônico e comportamentos difíceis exige supervisão.",
+  "Uso intenso de substâncias sem tratamento paralelo: use adaptações para dependência ou trate a dependência em programa específico."
+ ],
+ "encaminhar": [
+  "Risco de suicídio com plano ou intenção, ou tentativa recente: avaliação psiquiátrica imediata, plano de segurança e, se preciso, internação.",
+  "Dúvida diagnóstica (bipolar, psicose, TEPT, TDAH, transtorno do espectro autista): reavaliação psiquiátrica antes de definir o tratamento.",
+  "Uso de álcool e outras drogas relevante: tratamento de dependência integrado (CAPS AD, entrevista motivacional, prevenção de recaída).",
+  "Trauma não elaborado como foco principal: terapia focada em trauma (exposição prolongada, CPT, DBT-PTSD ou EMDR) após estabilização.",
+  "Adolescentes: DBT-A com a família e articulação com a escola, o CAPSi e o Conselho Tutelar, quando houver risco ou violência."
+ ],
+ "formato": {
+  "sessoes": "Programa padrão de 1 ano: dois ciclos de 24 semanas de treino de habilidades (2 semanas de atenção plena no início de cada módulo, 6 de tolerância ao mal-estar, 7 de regulação emocional e 5 de efetividade interpessoal) com terapia individual semanal. Versões de 12 a 20 semanas são usadas em adolescentes e em serviços com menos recursos.",
+  "duracao": "Terapia individual de 50 a 60 minutos e grupo de habilidades de 2 a 2,5 horas.",
+  "frequencia": "Semanal, com contato telefônico em crises e reunião semanal da equipe de consultoria dos terapeutas.",
+  "modalidades": [
+   "Programa padrão completo: individual, grupo de habilidades, coaching telefônico e consultoria da equipe",
+   "Grupo de habilidades isolado, com terapeuta individual separado (ou apenas o grupo em serviços de saúde)",
+   "DBT-A: adolescentes com os pais no grupo de habilidades e módulo sobre o caminho do meio",
+   "DBT-PTSD: programa com fase de estabilização e fase de exposição ao trauma",
+   "Versões breves e adaptadas para atenção primária, escolas e transtornos alimentares",
+   "Aplicativos e materiais digitais complementares, com supervisão"
+  ],
+  "fases": [
+   {
+    "nome": "Pré-tratamento",
+    "sessoes": "1 a 4 sessões",
+    "objetivo": "Avaliar diagnóstico e risco, explicar o modelo, firmar o compromisso e definir as metas de vida."
+   },
+   {
+    "nome": "Estágio 1: controle comportamental",
+    "sessoes": "Cerca de 1 ano",
+    "objetivo": "Reduzir comportamentos de risco e que interferem no tratamento e ensinar habilidades."
+   },
+   {
+    "nome": "Estágio 2: processamento do trauma",
+    "sessoes": "Variável",
+    "objetivo": "Trabalhar experiências traumáticas e emoções, após a estabilização, com métodos de exposição."
+   },
+   {
+    "nome": "Estágio 3: resolução de problemas da vida",
+    "sessoes": "Variável",
+    "objetivo": "Melhorar autoestima, relações, trabalho e metas de vida."
+   },
+   {
+    "nome": "Estágio 4: sentido e alegria",
+    "sessoes": "Variável",
+    "objetivo": "Aprofundar o sentido de vida e a capacidade de sentir alegria, quando indicado."
+   }
+  ]
+ },
+ "roteiro": [
+  {
+   "etapa": "Pré-tratamento (1 a 4 sessões)",
+   "objetivo": "Avaliar, explicar o modelo, firmar compromisso e definir metas.",
+   "conteudo": [
+    "Avaliar o diagnóstico, comorbidades, risco de suicídio (C-SSRS), autolesão, uso de substâncias e fatores de proteção",
+    "Explicar o modelo biossocial com exemplos do paciente e apresentar os modos do tratamento",
+    "Negociar o compromisso com o tratamento por um tempo definido (por exemplo, 6 meses) e o que fazer em crise",
+    "Definir a vida que vale a pena ser vivida e os alvos do tratamento pela hierarquia",
+    "Apresentar o cartão diário e as regras do grupo de habilidades"
+   ],
+   "tarefa": "Preencher o cartão diário e escrever os objetivos de vida.",
+   "materiais": [
+    "entendendo-dbt",
+    "cartao-diario-dbt",
+    "plano-crise-dbt"
+   ],
+   "tecnicas": [
+    "avaliacao-compromisso-dbt",
+    "validacao-dbt",
+    "cartao-diario"
+   ]
+  },
+  {
+   "etapa": "Estágio 1: atenção plena (2 semanas no início de cada módulo)",
+   "objetivo": "Aprender a observar, descrever e participar do momento presente, sem julgar.",
+   "conteudo": [
+    "Ensinar a mente sábia e as habilidades de “o que fazer” (observar, descrever, participar) e “como fazer” (sem julgar, uma coisa de cada vez, com eficácia)",
+    "Praticar exercícios curtos de atenção plena no grupo e em casa",
+    "Rever o cartão diário e a prática na terapia individual"
+   ],
+   "tarefa": "Praticar um exercício de atenção plena por dia e anotar o que observou.",
+   "materiais": [
+    "atencao-plena-dbt"
+   ],
+   "tecnicas": [
+    "habilidades-mindfulness",
+    "validacao-dbt"
+   ]
+  },
+  {
+   "etapa": "Estágio 1: tolerância ao mal-estar (6 semanas)",
+   "objetivo": "Atravessar crises sem agir de forma impulsiva ou destrutiva.",
+   "conteudo": [
+    "Ensinar habilidades de sobrevivência a crises: exercício intenso breve, respiração lenta, relaxamento muscular, distração, autoconsolo pelos sentidos, melhorar o momento",
+    "Ensinar a balança de prós e contras e a aceitação radical",
+    "Planejar o uso dessas habilidades nas situações de maior risco e preparar o plano de crise"
+   ],
+   "tarefa": "Escolher três habilidades e usá-las em situações reais, anotando o efeito.",
+   "materiais": [
+    "habilidades-tolerar",
+    "decisao-impulso",
+    "plano-crise-dbt"
+   ],
+   "tecnicas": [
+    "habilidades-tolerancia",
+    "coaching-crise-dbt",
+    "analise-cadeia-dbt"
+   ]
+  },
+  {
+   "etapa": "Estágio 1: regulação emocional (7 semanas)",
+   "objetivo": "Compreender e regular emoções intensas.",
+   "conteudo": [
+    "Nomear emoções, entender suas funções e checar os fatos",
+    "Ensinar a ação oposta, a resolução de problemas, o acúmulo de emoções positivas e o cuidado com o corpo (sono, alimentação, exercício, substâncias)",
+    "Reduzir a vulnerabilidade emocional e a preocupação com emoções passadas"
+   ],
+   "tarefa": "Preencher o registro de emoções e treinar uma ação oposta.",
+   "materiais": [
+    "habilidades-emocoes",
+    "cadeia-comportamento"
+   ],
+   "tecnicas": [
+    "habilidades-regulacao",
+    "analise-cadeia-dbt"
+   ]
+  },
+  {
+   "etapa": "Estágio 1: efetividade interpessoal (5 semanas)",
+   "objetivo": "Pedir o que precisa, dizer não e manter relações e autorrespeito.",
+   "conteudo": [
+    "Esclarecer objetivos (o que quero, a relação, o autorrespeito)",
+    "Ensinar a pedir, dizer não e negociar",
+    "Ensaiar situações difíceis e planejar o uso na vida real",
+    "Trabalhar a validação e o equilíbrio entre os próprios desejos e os dos outros"
+   ],
+   "tarefa": "Praticar um pedido ou uma recusa e anotar o resultado.",
+   "materiais": [
+    "habilidades-relacionamentos",
+    "guia-familia-dbt"
+   ],
+   "tecnicas": [
+    "habilidades-interpessoais",
+    "dialetica-dbt"
+   ]
+  },
+  {
+   "etapa": "Estágio 2 e 3: trauma, vida e metas",
+   "objetivo": "Quando o paciente estiver estável, tratar o trauma e as metas de vida.",
+   "conteudo": [
+    "Avaliar a prontidão para o trabalho com trauma (sem autolesão grave e com uso das habilidades)",
+    "Encaminhar ou iniciar exposição ao trauma, conforme o caso",
+    "Trabalhar autoestima, trabalho, relações e valores",
+    "Planejar o término, a manutenção e a retomada das habilidades em recaídas"
+   ],
+   "tarefa": "Escolher uma meta de vida e dar um passo concreto por semana.",
+   "materiais": [
+    "cadeia-comportamento",
+    "plano-crise-dbt"
+   ],
+   "tecnicas": [
+    "dialetica-dbt",
+    "analise-cadeia-dbt"
+   ]
+  }
+ ],
+ "tecnicas": [
+  {
+   "id": "avaliacao-compromisso-dbt",
+   "nome": "Pré-tratamento: avaliação, compromisso e hierarquia de alvos",
+   "tambem_chamada": [
+    "Orientação ao tratamento",
+    "Estratégias de compromisso",
+    "Hierarquia de alvos do estágio 1"
+   ],
+   "o_que_e": "Conjunto de 1 a 4 sessões em que o terapeuta avalia o diagnóstico e o risco, explica o modelo biossocial e a estrutura da DBT, negocia um compromisso claro com o tratamento por um período definido e organiza o trabalho em uma hierarquia de alvos. A hierarquia coloca em primeiro lugar os comportamentos que ameaçam a vida (autolesão, tentativas, ameaças), depois os que interferem na terapia (faltas, atrasos, não fazer as tarefas), depois os que reduzem a qualidade de vida (uso de substâncias, problemas de moradia, trabalho e relações) e, por fim, a aquisição de habilidades. O compromisso é negociado de modo ativo e sem punição.",
+   "quando_usar": "No início do tratamento, antes das habilidades. Retome quando o paciente quiser abandonar, quando surgirem comportamentos que interferem no tratamento ou depois de uma crise grave.",
+   "passos": [
+    "Faça a avaliação completa: sintomas e diagnóstico (borderline, depressão, ansiedade, TEPT, abuso de substâncias, transtornos alimentares), história de autolesão e de tentativas, risco atual (C-SSRS), fatores de proteção, tratamentos anteriores e o que o paciente espera. Peça uma descrição detalhada dos episódios mais recentes de risco.",
+    "Defina com o paciente a “vida que vale a pena ser vivida”: o que ele quer para si em relações, trabalho, estudo, saúde e valores. Escreva as metas e use-as como bússola do tratamento.",
+    "Apresente o modelo biossocial com palavras simples e com exemplos do paciente: “algumas pessoas nascem com emoções mais intensas e, ao crescer, ouvem que o que sentem é exagero ou errado. O resultado é ficar sem ferramentas para lidar com a emoção, e a autolesão e outros comportamentos extremos aliviam o sofrimento, mas causam danos”. Pergunte se faz sentido.",
+    "Explique os modos do tratamento (terapia individual, grupo de habilidades, apoio nos intervalos, equipe de consultoria), a duração (cerca de 1 ano) e as regras principais (comparecer, fazer o possível para reduzir comportamentos de risco, praticar as habilidades, falar de dificuldades na terapia).",
+    "Negocie o compromisso com estratégias de compromisso: peça o compromisso por tempo definido (por exemplo, 6 meses), use a técnica do “pé na porta” (pedir primeiro algo pequeno, depois o maior) ou da “porta na cara” (pedir o maior, depois o menor), e a estratégia do advogado do diabo (expor com franqueza os custos do tratamento e pedir ao paciente que argumente a favor de se comprometer).",
+    "Defina os alvos pela hierarquia: liste os comportamentos de risco, os que interferem no tratamento e os que prejudicam a qualidade de vida. Pergunte o que o paciente quer mudar, e deixe claro que a segurança vem em primeiro lugar.",
+    "Prepare o plano de segurança: sinais de alerta, habilidades de crise, contatos de apoio, restrição de acesso a meios (por exemplo, guardar medicamentos e armas), serviços de emergência (SAMU 192, CVV 188, CAPS e pronto atendimento) e o combinado de como o terapeuta pode ajudar entre as sessões.",
+    "Combine o cartão diário e a pauta das sessões. Estabeleça o formato das tarefas e do grupo de habilidades.",
+    "Revise o compromisso no início de cada ciclo e depois de crises ou faltas, sem punição: pergunte o que mudou e o que precisa ser renegociado."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "O que você gostaria que a sua vida tivesse daqui a um ano, se o tratamento funcionasse?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu queria parar de me cortar, voltar a trabalhar e ter menos brigas com minha mãe."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Esses são ótimos alvos. O tratamento é difícil e dura cerca de um ano, com muita prática. Quais são suas dúvidas sobre se comprometer com ele?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu já abandonei vários tratamentos. Tenho medo de não aguentar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Faz sentido ter medo. Podemos combinar um compromisso de seis meses e revisar depois. Se você pensar em sair, a gente conversa antes, para ver o que dá para ajustar. O que você acha de começar assim?"
+    }
+   ],
+   "cuidados": [
+    "O compromisso não é um contrato de punição. Faltas ou recaídas são material de análise, e não motivo para ameaças.",
+    "Evite tom frio ou burocrático. A validação deve acompanhar toda a negociação.",
+    "Pacientes com risco alto precisam de plano de segurança antes de qualquer outra tarefa.",
+    "Pacientes que usam substâncias precisam de alvo específico e, se necessário, tratamento de dependência.",
+    "Se o paciente não puder ou não quiser se comprometer, ofereça outro formato (por exemplo, só o grupo de habilidades) ou outro tratamento, sem retirar o cuidado."
+   ],
+   "versao_curta": "Em 5 minutos de consulta: “O que você quer para a sua vida? O que está no caminho? O que você faz quando a dor fica insuportável? Vamos combinar um plano de crise e uma ou duas habilidades para esta semana”.",
+   "materiais": [
+    "entendendo-dbt",
+    "plano-crise-dbt"
+   ]
+  },
+  {
+   "id": "validacao-dbt",
+   "nome": "Validação",
+   "tambem_chamada": [
+    "Níveis de validação",
+    "Comunicação validante",
+    "Autovalidação"
+   ],
+   "o_que_e": "Comunicar ao paciente que o que ele sente, pensa e faz faz sentido, dado o contexto, a história e o momento, sem aprovar o que prejudica. A validação é a principal ferramenta de aliança e de regulação da DBT, porque o ambiente invalidante é uma das raízes do quadro. Linehan descreve seis níveis, do mais simples (estar presente) ao mais profundo (tratar a pessoa como igual, com autenticidade), e pede validar apenas o que é válido. Também se ensina ao paciente a validar a si mesmo.",
+   "quando_usar": "Em todas as sessões, sobretudo antes de pedir mudança, quando o paciente está muito ativado, com raiva, desesperança ou vergonha, e quando a aliança está tensa. Ensine aos familiares como validar.",
+   "passos": [
+    "Nível 1, estar presente: escute com atenção plena, com contato visual e sem distração, e mostre interesse. Perguntas e silêncio atentos já validam. Evite telas, anotações em excesso e interrupções.",
+    "Nível 2, refletir com precisão: repita com as suas palavras o que o paciente disse, sem acrescentar ou julgar. “Você está dizendo que se sentiu rejeitada quando ele não ligou.”",
+    "Nível 3, ler a mente: nomeie o que o paciente provavelmente sente e não disse, e confira se acertou. “Imagino que, além da raiva, tenha sido muito doloroso sentir que não importava.”",
+    "Nível 4, validar pela história: mostre que a reação faz sentido pela história do paciente. “Dado o que você viveu em casa, faz sentido que críticas doam tanto.”",
+    "Nível 5, validar no presente: mostre que a reação é compreensível diante de qualquer pessoa na mesma situação. “Qualquer pessoa ficaria magoada ao ser tratada assim.”",
+    "Nível 6, autenticidade: trate o paciente como uma pessoa capaz e igual, e não como alguém frágil. Seja direto, use humor suave e respeito e compartilhe, quando útil, uma reação humana (“fiquei preocupado”).",
+    "Diferencie o que é válido do que não é. Valide a emoção, a história e o desejo de aliviar o sofrimento, e não o comportamento que causa dano. “Faz sentido querer parar a dor, e a autolesão alivia por pouco tempo. Também sabemos que ela traz custos que você não quer.”",
+    "Combine validação e pedido de mudança no mesmo movimento: valide primeiro, peça mudança em seguida, e volte a validar. Observe o efeito: se a ativação diminuir, a validação funcionou.",
+    "Ensine a autovalidação: nomear a emoção (“estou com medo e é compreensível”), reconhecer o motivo (“tem razão de sentir isso”), e falar consigo com a mesma gentileza que falaria com um amigo."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "paciente",
+     "texto": "Eu não aguento mais. Ninguém me entende, e minha mãe disse que eu estava exagerando de novo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Imagino que isso machuca ainda mais, porque você já se sente pouco ouvida. Faz sentido ficar tão magoada quando a pessoa que você mais queria que entendesse diz que você está exagerando."
+    },
+    {
+     "quem": "paciente",
+     "texto": "É isso. Eu me sinto sozinha."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Obrigada por me dizer. Quero ajudar você a atravessar esse momento sem se machucar. O que costuma ajudar quando a dor fica assim?"
+    }
+   ],
+   "cuidados": [
+    "Não valide o que não é válido (por exemplo, a ideia de que ninguém jamais gostou do paciente), e não use a validação como concordância com comportamentos de risco.",
+    "Evite validação mecânica ou exagerada. Ela deve ser sincera e específica.",
+    "Cuidado com a pressa de resolver. Em muitos momentos, a validação é a intervenção principal.",
+    "Evite a invalidação sutil (“você está exagerando”, “calma”, “não é para tanto”, “isso passa”).",
+    "Familiares e equipe também precisam aprender a validar. Ofereça treino e exemplos."
+   ],
+   "versao_curta": "Em 1 minuto: “Faz sentido que você se sinta assim, dado o que aconteceu. Eu estou aqui. O que pode ajudar agora?”. Valide a emoção primeiro e só depois proponha mudança.",
+   "materiais": [
+    "guia-familia-dbt"
+   ]
+  },
+  {
+   "id": "dialetica-dbt",
+   "nome": "Estratégias dialéticas",
+   "tambem_chamada": [
+    "Equilíbrio entre aceitação e mudança",
+    "Mente sábia",
+    "Advogado do diabo, metáforas e paradoxos"
+   ],
+   "o_que_e": "Conjunto de estratégias do terapeuta para manter o equilíbrio entre aceitação e mudança, validação e exigência, flexibilidade e firmeza, e para ajudar o paciente a sair do pensamento em preto e branco. Em vez de escolher um lado, o terapeuta mostra que duas coisas opostas podem ser verdadeiras ao mesmo tempo (“você faz o melhor que pode e precisa fazer melhor”). Isso evita impasses em que o terapeuta “empurra” e o paciente “resiste”, e abre espaço para mudança.",
+   "quando_usar": "Quando a sessão fica em impasse, quando o paciente alterna entre opostos (desesperança e raiva, passividade e explosão), quando a validação e a mudança estão desequilibradas e quando o pensamento rígido bloqueia a mudança.",
+   "passos": [
+    "Reconheça o impasse: perceba quando você está “empurrando” o paciente (cobrando, argumentando) e ele “puxa” de volta (resistindo, desistindo). Em vez de insistir, mude de estratégia.",
+    "Apresente a síntese: “Dois fatos são verdadeiros: você está fazendo o melhor que consegue agora, e precisa de novas formas de lidar com isso”. Mostre que as duas afirmações convivem.",
+    "Ensine a mente sábia: uma mente emocional (guiada por sentimentos), uma mente racional (guiada pelos fatos) e uma mente sábia (que integra as duas e sabe o que fazer). Pergunte: “O que a sua mente sábia diria sobre isso?”.",
+    "Use metáforas e histórias para ilustrar a mudança (por exemplo, uma pessoa que carrega um peso e precisa de mais força e de descanso), e peça ao paciente que crie as suas.",
+    "Use o advogado do diabo: defenda, com leve exagero, a posição extrema do paciente (por exemplo, “talvez você devesse desistir de tudo”) e peça que ele a combata. O paciente costuma argumentar a favor da mudança.",
+    "Use o paradoxo: “a única maneira de mudar é aceitar o que é”, ou “quanto mais você tenta controlar a emoção, mais ela cresce”. Peça ao paciente que investigue isso na prática.",
+    "Estimule a flexibilidade: pergunte “o que mais poderia ser verdade?”, “o que está fora da sua visão?” e “de que modo isso poderia ser entendido de outra maneira?”.",
+    "Use a irreverência e a firmeza de modo equilibrados: seja direto e caloroso, com humor leve em momentos adequados, e firme ao pedir o que for essencial.",
+    "Observe os dilemas dialéticos do paciente (vulnerabilidade emocional versus autoinvalidação, crises constantes versus luto inibido, passividade ativa versus competência aparente) e trabalhe os dois lados."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "paciente",
+     "texto": "Eu faço tudo certo e nada muda. Isso é inútil."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Você está se esforçando muito, e isso é verdade. Também é verdade que o que você tentou até agora ainda não aliviou o sofrimento. Podemos manter o esforço e mudar a estratégia?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Mas e se não adiantar nada?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Boa pergunta. Vou fazer o advogado do diabo: talvez não valha a pena tentar nada novo. O que você diria a esse argumento?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu diria que eu já tentei coisas e, às vezes, funcionaram."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso mesmo. Vamos olhar o que funcionou e fazer mais disso."
+    }
+   ],
+   "cuidados": [
+    "O humor e o advogado do diabo exigem aliança sólida. Não use em momentos de crise ou quando o paciente se sente invalidado.",
+    "Evite que a dialética vire sofisma ou ironia. O tom deve ser sempre respeitoso.",
+    "Não ignore o risco: quando há risco de suicídio ou de violência, a prioridade é o plano de segurança.",
+    "Cuidado com metáforas que o paciente não entenda ou considere infantis. Use as dele.",
+    "Peça supervisão ou consultoria da equipe quando houver impasse prolongado."
+   ],
+   "versao_curta": "Em 2 minutos: “Duas coisas são verdadeiras: você está fazendo o melhor que consegue e precisa de um jeito novo de lidar com isso. O que a sua mente sábia diria?”.",
+   "materiais": []
+  },
+  {
+   "id": "cartao-diario",
+   "nome": "Cartão diário e pauta da sessão",
+   "tambem_chamada": [
+    "Diary card",
+    "Registro diário de emoções e comportamentos",
+    "Pauta pela hierarquia de alvos"
+   ],
+   "o_que_e": "Folha preenchida pelo paciente todos os dias, com os impulsos e comportamentos de risco (autolesão, ideação suicida, uso de substâncias), as emoções, as habilidades usadas e outros alvos pessoais. O terapeuta lê o cartão antes da sessão e organiza a pauta pela hierarquia: primeiro os comportamentos que ameaçam a vida, depois os que interferem na terapia e depois os que prejudicam a qualidade de vida. É uma ferramenta de motivação e de análise, e não de controle.",
+   "quando_usar": "Desde o pré-tratamento, durante todo o tratamento, e em formas simplificadas no consultório (por exemplo, três itens por dia).",
+   "passos": [
+    "Monte, com o paciente, o cartão: escolha os itens de acordo com os alvos (por exemplo, impulso de autolesão de 0 a 5, ideação suicida de 0 a 5, uso de substâncias, emoções principais como tristeza, raiva, vergonha e medo de 0 a 5, uso de habilidades em escala curta, por exemplo de 0 a 3, sono e medicação).",
+    "Explique o objetivo: o cartão mostra padrões, ajuda a lembrar o que aconteceu e dá ao paciente uma forma de acompanhar o progresso. Combine que o cartão será lido, e não julgado.",
+    "Peça o preenchimento diário, de preferência à noite, em dois minutos. Se o paciente esquecer, preencha na sessão com a ajuda do terapeuta, de modo neutro e sem punição.",
+    "No início de cada sessão, leia o cartão em silêncio ou peça um resumo. Escolha a pauta pela hierarquia: 1) risco de vida, 2) comportamentos que interferem na terapia, 3) qualidade de vida e 4) uso de habilidades.",
+    "Para cada comportamento de risco ocorrido, escolha um episódio e faça a análise em cadeia (ver técnica específica). Para episódios sem comportamento de risco, pergunte o que ajudou.",
+    "Reforce os dias em que o paciente usou habilidades, mesmo que o impulso tenha sido forte. Mostre a ligação entre habilidades e emoções.",
+    "Rastreie padrões ao longo de semanas: horários, situações, pessoas, dias da semana, ciclo menstrual, sono. Use-os para planejar a prevenção.",
+    "Adapte o cartão em contextos breves: use uma versão de três itens (impulso, emoção principal, habilidade usada) e revise em poucos minutos na consulta."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Li o seu cartão desta semana. Terça e quarta tiveram impulso 5 de se machucar, e você usou habilidades em ambas, que ótimo. O que ajudou?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu respirei devagar e liguei para a minha amiga."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Excelente. Vamos olhar o que aconteceu na quarta à noite, antes do impulso, para ver como se preparar melhor da próxima vez."
+    }
+   ],
+   "cuidados": [
+    "Não use o cartão como instrumento de controle ou de punição. Ele é uma ferramenta de aprendizagem.",
+    "Cartões muito longos e complicados são abandonados. Mantenha-os simples.",
+    "Paciente que não preenche precisa de ajuda, e não de crítica. Investigue o que atrapalha.",
+    "Guarde o cartão em local seguro e proteja a privacidade, sobretudo em adolescentes.",
+    "Ler o cartão em silêncio no início da sessão poupa tempo e permite decidir a pauta."
+   ],
+   "versao_curta": "Em 2 minutos de consulta: “De 0 a 5, como foi o impulso de se machucar nesta semana? E a emoção mais forte? Que habilidade você usou?”.",
+   "materiais": [
+    "cartao-diario-dbt"
+   ]
+  },
+  {
+   "id": "analise-cadeia-dbt",
+   "nome": "Análise em cadeia e análise de soluções",
+   "tambem_chamada": [
+    "Chain analysis",
+    "Análise do comportamento problema",
+    "Solução de problemas em DBT"
+   ],
+   "o_que_e": "Revisão detalhada, elo por elo, de um episódio de comportamento problemático (autolesão, ideação suicida, uso de substâncias, falta à sessão, explosão de raiva). Identifica vulnerabilidades prévias, o evento que disparou, os pensamentos, as emoções, as sensações do corpo, as ações e as consequências, e depois procura em cada elo onde uma habilidade poderia ter mudado o caminho (análise de soluções). Em seguida, planeja reparações e formas de prevenção. É a principal técnica de mudança da DBT e deve ser feita com validação.",
+   "quando_usar": "Após cada comportamento de risco ou que interfira na terapia, no início da sessão seguinte. Também em padrões repetidos que o cartão diário mostrar.",
+   "passos": [
+    "Defina o comportamento problema com precisão (o que o paciente fez, quando, onde, quanto), em termos observáveis. Evite termos vagos como “tive uma crise”.",
+    "Pergunte pelas vulnerabilidades nas horas ou dias anteriores: pouco sono, fome, doença, uso de substâncias, discussão, estresse, dor. Elas aumentam a chance de reação intensa.",
+    "Identifique o evento desencadeante: o que aconteceu imediatamente antes (uma mensagem, uma crítica, um sentimento, uma lembrança). Peça detalhes: onde, quem, o que foi dito.",
+    "Faça a análise elo a elo: o que o paciente pensou, que emoção sentiu e quanto (0 a 10), o que sentiu no corpo, que impulso surgiu e o que fez em seguida. Repita para cada elo, em ordem, até o comportamento. Pergunte “e depois?”.",
+    "Identifique as consequências: curto prazo (alívio, atenção, culpa) e longo prazo (danos, relacionamentos, vergonha). Valide o fato de o comportamento ter tido uma função (aliviar a dor).",
+    "Faça a análise de soluções: em cada elo, pergunte “o que poderia ter sido diferente?” e “qual habilidade teria ajudado?”. Escolha uma ou duas mudanças realistas, e não todas.",
+    "Planeje a prevenção: como reduzir as vulnerabilidades, que habilidades usar nos primeiros sinais, com quem falar e como pedir ajuda.",
+    "Planeje a reparação: o que o paciente pode fazer para lidar com as consequências (pedir desculpas, avisar quem foi afetado, cuidar de ferimentos), com respeito ao ritmo dele.",
+    "Faça a análise com um tom de curiosidade e validação, e não de interrogatório. Se o paciente ficar ativado, faça pausa, use uma habilidade e retome."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos olhar passo a passo o que aconteceu na quarta à noite. Como foi o seu dia antes disso?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu dormi pouco e não almocei. Aí meu namorado não respondeu minhas mensagens."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Pouco sono e fome deixaram você mais vulnerável. Quando ele não respondeu, o que passou pela sua cabeça?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Que ele me abandonou. Eu senti pânico e raiva."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Faz todo sentido sentir pânico com esse pensamento. E depois? O que você fez?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu me cortei, para aliviar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Obrigada por contar. Aliviou, e depois vieram a culpa e a vergonha. Vamos ver em qual momento uma habilidade poderia ter ajudado?"
+    }
+   ],
+   "cuidados": [
+    "Não use a análise como crítica ou castigo. Sem validação e curiosidade, ela vira invalidação.",
+    "Em pacientes muito ativados ou que dissociam, divida a análise em partes e use habilidades durante a sessão.",
+    "Evite análises longas demais. Escolha um episódio de cada vez.",
+    "Não pule o elo da emoção. Muitos comportamentos surgem de emoções que o paciente não percebe.",
+    "A análise em cadeia também serve para comportamentos de sucesso (o que ajudou?), o que ajuda a reforçar o que funciona."
+   ],
+   "versao_curta": "Em 5 minutos: “Antes do episódio, como estava o seu sono e a sua alimentação? O que aconteceu? O que você pensou e sentiu? O que você fez? Em que momento uma habilidade poderia ter ajudado?”.",
+   "materiais": [
+    "cadeia-comportamento"
+   ]
+  },
+  {
+   "id": "habilidades-mindfulness",
+   "nome": "Habilidades de atenção plena",
+   "tambem_chamada": [
+    "Mindfulness em DBT",
+    "Habilidades essenciais",
+    "Mente sábia e habilidades de o que fazer e como fazer"
+   ],
+   "o_que_e": "Módulo que ensina a observar o que ocorre no momento presente (pensamentos, emoções, sensações e ambiente) sem julgar e a agir com atenção, uma coisa de cada vez. São as habilidades que sustentam todas as demais, porque ajudam o paciente a perceber a emoção antes de agir. As habilidades de “o que fazer” são observar, descrever e participar, e as de “como fazer” são não julgar, fazer uma coisa de cada vez e fazer o que funciona. A prática é breve e repetida, adaptada ao paciente.",
+   "quando_usar": "Nas 2 semanas iniciais de cada módulo do grupo de habilidades (6 semanas por ciclo) e como base em todos os demais. Também em consultas, em versões de 1 a 3 minutos.",
+   "passos": [
+    "Explique a atenção plena como treinar a mente para estar no presente sem se perder em lembranças ou preocupações, e como ferramenta para reduzir o sofrimento, e não como técnica religiosa ou de relaxamento obrigatório. Combine que o paciente pode abrir os olhos e parar a qualquer momento.",
+    "Apresente a mente sábia e proponha um exercício: respirar e perguntar à mente sábia o que fazer em uma situação.",
+    "Ensine “observar”: perceber uma sensação, um som ou uma imagem sem tentar mudá-la. Exemplo: observar a respiração por um minuto, ou o gosto de um pedaço de fruta.",
+    "Ensine “descrever”: colocar palavras no que se observa, só com fatos (“percebo o pensamento de que vou falhar”, “sinto um aperto no peito”), separando fato de interpretação.",
+    "Ensine “participar”: entrar por inteiro na atividade, esquecendo-se de si, como na dança ou em uma conversa que absorve.",
+    "Ensine “não julgar”: perceber os julgamentos (“isso é terrível”) e trocar por descrições (“isso é difícil para mim”). Trabalhe a autocrítica e a vergonha.",
+    "Ensine “uma coisa de cada vez” e “fazer o que funciona”: voltar a atenção ao que se faz quando a mente se distrai, sem se criticar, e escolher o que ajuda a situação, e não o que é “certo” em princípio.",
+    "Pratique na sessão exercícios de 2 a 5 minutos (respiração, escaneamento do corpo, comer atento, observar pensamentos como nuvens, caminhar com atenção). Peça nota de 0 a 10 de calma antes e depois.",
+    "Peça prática diária de 5 a 10 minutos e registro simples. Adapte para pessoas com trauma, dissociação ou muita ansiedade: olhos abertos, foco em estímulos externos, exercícios curtos."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos praticar um minuto. Olhe para o objeto à sua frente e descreva só o que vê: cor, forma, tamanho. Se a mente se distrair, traga de volta com gentileza."
+    },
+    {
+     "quem": "paciente",
+     "texto": "É uma caneta azul. Eu me distraí pensando na briga."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Perfeito, você percebeu que se distraiu e voltou. É isso que treinamos: notar e voltar, sem se criticar. Como você se sente agora?"
+    }
+   ],
+   "cuidados": [
+    "Pessoas com trauma podem se sentir mal com os olhos fechados ou com o foco no corpo. Ofereça opções e respeite o ritmo.",
+    "Evite exigir que o paciente “pare de pensar”. O objetivo é perceber e voltar.",
+    "Explique que a atenção plena não é relaxamento. Se o paciente ficar mais ansioso, ajuste ou encurte.",
+    "Em dissociação, use âncoras externas (pés no chão, objetos da sala).",
+    "Evite exemplos religiosos ou espirituais que o paciente não queira."
+   ],
+   "versao_curta": "Em 1 minuto: “Pare, observe a respiração por três vezes e descreva em silêncio o que está sentindo: ‘estou sentindo ... no corpo, estou pensando ...’. Depois volte ao que estava fazendo”.",
+   "materiais": [
+    "atencao-plena-dbt"
+   ]
+  },
+  {
+   "id": "habilidades-tolerancia",
+   "nome": "Habilidades de tolerância ao mal-estar",
+   "tambem_chamada": [
+    "Habilidades de sobrevivência a crises",
+    "Distress tolerance",
+    "Aceitação radical"
+   ],
+   "o_que_e": "Módulo que ensina a atravessar momentos de dor emocional intensa sem piorar a situação, sem agir por impulso e sem se machucar. As habilidades de crise reduzem a ativação de modo rápido (exercício intenso breve, respiração lenta com expiração longa, relaxamento muscular), desviam a atenção do que dói (distração) e consolam (autocuidado pelos sentidos). Outras habilidades ajudam a decidir com calma (balança de prós e contras) e a aceitar o que não pode ser mudado (aceitação radical). Não resolvem o problema, mas evitam danos enquanto a emoção desce.",
+   "quando_usar": "No módulo de tolerância ao mal-estar (6 semanas), logo depois da atenção plena, e sempre que o paciente tiver crises, impulsos de autolesão, uso de substâncias ou explosões.",
+   "passos": [
+    "Explique o objetivo: sobreviver à crise sem piorá-la. Diga que as emoções intensas sobem, atingem um pico e descem, e que as habilidades ajudam a passar pelo pico.",
+    "Ensine o “parar”: ao notar o impulso, pare, não aja de imediato, dê um passo atrás, observe o que está acontecendo, e prossiga com atenção. Isso dá um intervalo entre o impulso e a ação.",
+    "Ensine a mudar o estado do corpo: respiração lenta, com a expiração mais longa que a inspiração (por exemplo, inspirar contando até 4 e expirar contando até 6 ou mais) por alguns minutos, e relaxamento muscular rápido, tensionando e soltando grupos musculares em sequência.",
+    "Ensine o exercício intenso breve (correr no lugar, polichinelos, subir escadas, dançar com energia, por cerca de 10 a 20 minutos), que gasta a energia da emoção. Antes, pergunte sobre problemas cardíacos e sobre restrição alimentar grave ou baixo peso, que exigem avaliação médica.",
+    "Ensine distração com atividades, contribuição (ajudar alguém), comparações (pensar em quem enfrenta algo pior ou em situações em que se saiu bem), emoções opostas (música ou filme que gere outro humor), empurrar o problema para longe (guardar a situação em uma caixa imaginária) e pensar em outra coisa (contar, jogos de palavras, quebra-cabeças).",
+    "Ensine o autoconsolo pelos cinco sentidos: ver algo bonito, ouvir música calma, sentir um cheiro agradável, saborear algo, tocar algo macio. Combine uma “caixa de crise” com objetos para cada sentido.",
+    "Ensine melhorar o momento: imaginação de um lugar seguro, sentido (oração, valores), relaxamento, uma pequena pausa, encorajamento (“eu consigo passar por isso”).",
+    "Ensine a balança de prós e contras: antes de agir pelo impulso, listar prós e contras de agir e de tolerar, a curto e a longo prazo. Use a folha de decisão.",
+    "Ensine a aceitação radical e a disposição: aceitar que a realidade é o que é, mesmo sem aprová-la, e escolher agir com disposição, e não com teimosia. Use exercícios de meio sorriso e de mãos abertas.",
+    "Peça que o paciente monte um plano de crise com as habilidades que escolheu e treine em momentos de baixa e de média ativação, antes de usá-las em crises."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quando o impulso de se machucar vem, qual é o nível, de 0 a 10?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Uns 9."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos praticar uma habilidade agora: respire devagar, inspirando contando até 4 e expirando contando até 6, por 2 minutos. Depois me diga o nível de novo."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Caiu para uns 6."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso mostra que o seu corpo pode baixar a intensidade rapidamente. Vamos escolher outras duas habilidades para você usar em casa."
+    }
+   ],
+   "cuidados": [
+    "Estas habilidades não resolvem problemas, e sim ajudam a atravessar a crise. Combine com análise de problemas depois.",
+    "Evite que a distração vire evitação crônica. Ela é uma ferramenta de curto prazo.",
+    "Evite sugerir como substituto da autolesão qualquer prática que cause dor ou choque físico. Prefira habilidades que acalmam o corpo e desviam a atenção sem machucar.",
+    "Exercício intenso é contraindicado em pessoas com restrição alimentar grave, sem avaliação médica.",
+    "Não use habilidades de crise para negar emoções. A regulação emocional entra depois."
+   ],
+   "versao_curta": "Em 2 minutos: “Quando o impulso vier: pare, respire devagar com a expiração mais longa, escolha uma distração e ligue para alguém. Espere 20 minutos antes de agir”.",
+   "materiais": [
+    "habilidades-tolerar",
+    "decisao-impulso"
+   ]
+  },
+  {
+   "id": "habilidades-regulacao",
+   "nome": "Habilidades de regulação emocional",
+   "tambem_chamada": [
+    "Emotion regulation",
+    "Ação oposta",
+    "Reduzir a vulnerabilidade emocional"
+   ],
+   "o_que_e": "Módulo que ensina a identificar e nomear emoções, entender o que elas informam e fazer, quando for útil, algo diferente do que a emoção pede. Inclui checar os fatos, agir de modo oposto à emoção quando ela não se ajusta à situação, resolver o problema que causa a emoção e reduzir a vulnerabilidade com cuidados diários (sono, alimentação, exercício, evitar substâncias, tratar doenças). Também aumenta as emoções positivas e a sensação de domínio de tarefas.",
+   "quando_usar": "No módulo de regulação emocional (7 semanas), depois das habilidades de crise, e sempre que a emoção seja desproporcional ao fato, que o paciente seja arrastado por emoções ou que a vulnerabilidade seja alta.",
+   "passos": [
+    "Ensine a nomear emoções: pergunte o que aconteceu, o que o paciente pensou, o que sentiu no corpo, que impulso teve e qual emoção. Use uma lista de emoções (tristeza, raiva, medo, vergonha, culpa, inveja, alegria).",
+    "Explique as funções das emoções: informam o que importa, motivam ação, comunicam aos outros e protegem. Mostre que emoções são úteis, mesmo quando incomodam.",
+    "Ensine a checar os fatos: separar o fato da interpretação, perguntar se a emoção e a intensidade combinam com o fato, e o que mais poderia ser verdade.",
+    "Ensine a ação oposta: quando a emoção não se ajusta aos fatos ou não é útil, fazer o contrário do que ela pede (diante do medo, aproximar-se com cuidado; diante da tristeza, ativar-se; diante da raiva, afastar-se com gentileza; diante da vergonha injustificada, contar). A ação deve ser completa, com postura e fala coerentes.",
+    "Ensine a resolução de problemas quando a emoção é justificada: definir o problema, listar soluções, escolher e agir.",
+    "Ensine o cuidado com o corpo: tratar doenças, manter alimentação equilibrada, evitar álcool e drogas, dormir bem e fazer exercício, para reduzir a vulnerabilidade.",
+    "Ensine a acumular emoções positivas: planejar atividades agradáveis a cada dia, a curto prazo, e trabalhar metas de longo prazo alinhadas aos valores. Ensine também a desenvolver domínio (uma tarefa por dia que gere sensação de capacidade) e a se preparar para situações difíceis.",
+    "Ensine a atenção plena às emoções: observar a emoção como onda, sem alimentá-la nem suprimi-la.",
+    "Revise na sessão como o paciente usou as habilidades, ajuste e pratique em situações reais."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quando a sua amiga cancelou, o que passou pela sua cabeça, o que você sentiu e o que teve vontade de fazer?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Pensei que ela não gosta de mim. Senti raiva e vontade de mandar uma mensagem horrível."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos checar os fatos: o que você sabe de fato? O que mais poderia explicar?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Ela disse que estava doente."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Então a raiva talvez não combine totalmente com os fatos. A ação oposta seria afastar-se com gentileza e mandar uma mensagem de cuidado. Vamos ensaiar?"
+    }
+   ],
+   "cuidados": [
+    "A ação oposta só deve ser usada quando a emoção não se ajusta aos fatos ou não é útil. Em situações de perigo ou de violência, a emoção é válida e informa que algo está errado.",
+    "Evite invalidar. Reconheça que a emoção faz sentido antes de propor mudança.",
+    "Em pessoas com trauma, a ação oposta (aproximação) deve respeitar a segurança.",
+    "Cuidado com a ideia de que o paciente “deve” sentir de outro modo. O objetivo é ter mais escolhas.",
+    "Os cuidados com o corpo são o ponto de partida. Sem sono e alimentação, as demais habilidades funcionam pouco."
+   ],
+   "versao_curta": "Em 3 minutos: “Qual emoção? Qual fato desencadeou? O que você pensou? O que a emoção pede que você faça? Isso ajuda? Se não, qual seria a ação oposta?”.",
+   "materiais": [
+    "habilidades-emocoes"
+   ]
+  },
+  {
+   "id": "habilidades-interpessoais",
+   "nome": "Habilidades de efetividade interpessoal",
+   "tambem_chamada": [
+    "Interpersonal effectiveness",
+    "DEAR MAN, GIVE e FAST",
+    "Treino de assertividade em DBT"
+   ],
+   "o_que_e": "Módulo que ensina a pedir o que se precisa, dizer não, negociar conflitos e manter as relações e o autorrespeito, equilibrando três objetivos: o resultado do pedido, a relação com a outra pessoa e o respeito por si mesmo. As habilidades usam passos e ensaios de situações reais, e o terapeuta ajuda a escolher o que priorizar em cada situação. Também inclui habilidades para criar e manter relações saudáveis e para terminar as que fazem mal.",
+   "quando_usar": "No módulo de efetividade interpessoal (5 semanas) e sempre que o paciente tiver conflitos frequentes, medo de abandono, dificuldade de pedir ou de dizer não, ou relações que oscilam entre idealização e raiva.",
+   "passos": [
+    "Esclareça o objetivo em uma situação: o que eu quero (resultado), como quero que a relação fique (relação) e como quero me sentir comigo mesmo (autorrespeito). Peça que dê notas de 0 a 10 para a importância de cada um.",
+    "Ensine o roteiro para pedir ou dizer não: descrever os fatos sem julgar, expressar o sentimento (“eu me sinto ...”), afirmar o pedido de forma clara, reforçar mostrando o ganho para o outro, manter a atenção no objetivo (“disco riscado”), parecer confiante (postura, voz) e negociar.",
+    "Ensine a cuidar da relação: ser gentil, mostrar interesse, validar o outro, adotar um jeito leve e fácil, usando a escuta e a validação.",
+    "Ensine a cuidar do autorrespeito: ser justo consigo e com o outro, evitar pedir desculpas em excesso, manter os valores e ser verdadeiro, sem mentiras ou exageros.",
+    "Ensaie situações reais em dramatização: o paciente faz o pedido, o terapeuta responde de modo realista (inclusive recusando) e o paciente ajusta. Treine a mudança de objetivo e de intensidade conforme a situação.",
+    "Trabalhe obstáculos: medo de rejeição, sensação de não merecer, culpa, emoções intensas e crenças (“se eu pedir, vão me abandonar”). Use habilidades de regulação e de atenção plena.",
+    "Ensine habilidades para encontrar e manter pessoas (juntar-se a grupos, contato regular), para lidar com o fim de relações e para escolher quando pedir e quando deixar passar.",
+    "Peça tarefas pequenas na vida real (um pedido, uma recusa) e revise o resultado na sessão seguinte."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "O que você quer pedir ao seu colega de apartamento?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Que lave a louça. Ele nunca lava, e eu acabo gritando."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos ensaiar. Primeiro os fatos: ‘nesta semana, a louça ficou suja por três dias’. Depois o sentimento e o pedido: ‘eu fico irritada e gostaria que você lavasse a sua louça depois do jantar’."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Nesta semana, a louça ficou suja três dias. Eu fico irritada e queria que você lavasse a sua depois do jantar."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Muito bem. Agora, se ele disser que não tem tempo, o que você faz?"
+    }
+   ],
+   "cuidados": [
+    "Não ensine a ser “assertiva a qualquer custo”. A prioridade (resultado, relação, autorrespeito) depende da situação.",
+    "Evite ensaios que reproduzam traumas ou que desorganizem o paciente. Comece por situações de baixa intensidade.",
+    "Em relações violentas ou abusivas, a prioridade é a segurança. A habilidade de negociar não substitui a proteção.",
+    "Cuidado com o uso da habilidade como arma contra os outros. O foco é efetividade, e não vencer.",
+    "O medo de abandono e a emoção intensa podem bloquear as habilidades. Ensine primeiro a regular."
+   ],
+   "versao_curta": "Em 3 minutos: “O que você quer? Como quer que a relação fique? Como quer se sentir consigo? Diga os fatos, o que sente, o que pede e o que o outro ganha. Treine em voz alta aqui”.",
+   "materiais": [
+    "habilidades-relacionamentos"
+   ]
+  },
+  {
+   "id": "coaching-crise-dbt",
+   "nome": "Plano de crise, segurança e coaching entre as sessões",
+   "tambem_chamada": [
+    "Coaching telefônico",
+    "Plano de segurança",
+    "Restrição de meios"
+   ],
+   "o_que_e": "Conjunto de procedimentos para manejar crises entre as sessões: plano escrito de crise com sinais de alerta, habilidades, contatos e serviços; restrição de acesso a meios letais; e, no programa padrão, contatos telefônicos breves com o terapeuta, para ajudar o paciente a usar habilidades, e não para fazer psicoterapia. A regra clássica pede ao paciente que ligue antes de se machucar, e não depois, e define um período sem contato após a autolesão, para não reforçar o comportamento. Onde o contato com o terapeuta não for possível, o plano usa serviços de crise, familiares e equipe.",
+   "quando_usar": "Desde o pré-tratamento e em todo o tratamento. Revise após cada crise e em cada mudança de contexto.",
+   "passos": [
+    "Defina com o paciente os sinais de alerta de crise (pensamentos, emoções, situações, sensações no corpo) e os níveis de intensidade em que cada habilidade será usada (por exemplo, nível 5 a 7: respiração e distração; nível 8 a 10: contato com apoio).",
+    "Escolha as habilidades que o paciente usará em cada nível (exercício, respiração lenta, caixa de crise, música, ligar para alguém) e as ensaie na sessão.",
+    "Liste pessoas de apoio (amigos, familiares) e serviços (CAPS, UBS, ambulatório, SAMU 192, CVV 188, pronto atendimento) com telefones e horários. Combine o que cada um pode fazer.",
+    "Faça a restrição de meios: converse sobre medicamentos (guardar poucos comprimidos, entregar a um familiar), armas, objetos cortantes, substâncias. Combine quem guarda, e como obter se for necessário. Em adolescentes, os pais controlam e guardam os medicamentos.",
+    "No programa padrão, explique as regras do contato entre as sessões: ligar antes de agir; falar em poucos minutos, dizer o que está acontecendo, o que já tentou e o que precisa; o terapeuta ajuda a escolher uma habilidade. Em caso de autolesão, define-se um período (por exemplo, 24 horas) sem contato de coaching, para evitar reforço, mas o contato de segurança permanece.",
+    "Durante uma ligação, valide, avalie rapidamente o risco, ajude a escolher uma habilidade e combine o próximo passo (por exemplo, ligar de novo em 30 minutos, falar com um familiar). Em risco de vida, ative o serviço de emergência.",
+    "Depois da crise, revise na sessão a ligação, a análise em cadeia e as mudanças necessárias no plano.",
+    "Se o terapeuta não puder oferecer coaching telefônico, combine alternativas por escrito: horário de acolhimento do serviço, mensagens curtas em horário combinado, acolhimento por CAPS ou UBS e apoio da família.",
+    "Registre o plano, entregue cópias ao paciente e à pessoa de confiança, e revise a cada 4 a 6 semanas."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "paciente",
+     "texto": "Estou com muita vontade de me machucar. Não aguento mais."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Obrigado por ligar antes de agir, isso é importante. Qual é o nível agora, de 0 a 10? E o que você já tentou?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Nove. Tentei respirar, mas não ajudou."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Faz sentido, é muito forte. Vamos tentar respirar devagar, expirando mais longo do que inspira, e depois me diga o nível. Eu espero na linha."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Caiu para sete."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ótimo. Agora vamos fazer o exercício rápido por 10 minutos e você me liga de novo em meia hora. Se piorar, você aciona seu irmão e o SAMU."
+    }
+   ],
+   "cuidados": [
+    "O coaching telefônico não é psicoterapia por telefone. Mantenha as ligações curtas e focadas em habilidades.",
+    "Não use o contato como recompensa por comportamentos de risco. Ofereça atenção e apoio nas tentativas de usar habilidades.",
+    "O terapeuta tem limites pessoais e deve combiná-los de forma clara, com apoio da equipe.",
+    "Em risco iminente, aja: acione o serviço de emergência, a família ou o SAMU, e proteja o paciente.",
+    "Se o paciente ligar após se machucar, cuide da segurança e da saúde, e retome a análise na sessão."
+   ],
+   "versao_curta": "Em 3 minutos de consulta: “Qual é o primeiro sinal de que a crise vem? O que você faz? Quem você chama? Onde estão guardados os remédios? Qual é o número de emergência?”.",
+   "materiais": [
+    "plano-crise-dbt"
+   ]
+  }
+ ],
+ "frases_chave": [
+  {
+   "momento": "Explicação do modelo e do compromisso",
+   "frases": [
+    "Você sente as emoções com muita força e demora para se acalmar. Isso não é frescura nem manipulação. É um jeito de funcionar que dá para aprender a manejar.",
+    "A DBT parte de duas ideias ao mesmo tempo: você está fazendo o melhor que pode, e precisa de coisas novas para a sua vida melhorar.",
+    "O tratamento tem sessão individual, grupo de habilidades e um plano para as crises. Vamos combinar tudo isso desde o começo.",
+    "Eu não vou prometer que o sofrimento acaba logo. Vou prometer que vamos trabalhar juntos para a sua vida ficar mais vivível.",
+    "Se você se machucar, o tratamento não acaba. A gente olha o que aconteceu e aprende com isso."
+   ]
+  },
+  {
+   "momento": "Validação",
+   "frases": [
+    "Faz sentido você se sentir assim, pelo que você viveu.",
+    "Qualquer pessoa no seu lugar teria uma reação parecida.",
+    "Deve ter sido muito difícil. Obrigado por me contar.",
+    "Eu entendo que o impulso é muito forte. E, ao mesmo tempo, acredito que você consegue passar por ele.",
+    "Você está fazendo o melhor que pode agora, e existem jeitos que podem funcionar melhor."
+   ]
+  },
+  {
+   "momento": "Risco e plano de crise",
+   "frases": [
+    "Nesta semana você pensou em se machucar ou em se matar? De 0 a 10, qual foi a intensidade?",
+    "Você tem algum plano? Há algo ao seu alcance para fazer isso?",
+    "O que impediu você de agir? O que ajudou da última vez?",
+    "Vamos escrever o que fazer quando o impulso chegar e quem você vai chamar.",
+    "Quem pode guardar os remédios por enquanto? Podemos combinar isso agora."
+   ]
+  },
+  {
+   "momento": "Análise em cadeia",
+   "frases": [
+    "Vamos voltar ao que aconteceu, passo a passo, como num filme em câmera lenta. Onde você estava e o que aconteceu primeiro?",
+    "Que pensamento passou pela sua cabeça nesse momento? O que o corpo sentiu? E o que você fez em seguida?",
+    "O que deixou você mais vulnerável naquele dia: sono ruim, fome, discussão, bebida, dor?",
+    "O que o comportamento fez por você naquele momento? E quanto custou depois?",
+    "Em que ponto da cadeia você poderia ter feito outra coisa? O que seria?"
+   ]
+  },
+  {
+   "momento": "Habilidades e prática",
+   "frases": [
+    "Que habilidade você usou? Em que nível, de 0 a 10, estava a emoção quando você usou?",
+    "Vamos praticar agora, na sessão, para o seu corpo já conhecer a habilidade quando a crise vier.",
+    "Se não funcionou, não é fracasso. Vamos ver o que ajustar ou qual outra tentar.",
+    "Qual habilidade você vai usar na próxima semana? Em que situação exata?",
+    "Que bom que você tentou, mesmo com a emoção tão forte."
+   ]
+  },
+  {
+   "momento": "Dialética e mudança",
+   "frases": [
+    "Duas coisas podem ser verdadeiras: você está sofrendo muito e pode fazer algo novo.",
+    "O que estamos deixando de fora do que aconteceu? Existe outro lado a considerar?",
+    "Você pode aceitar a situação como ela é e, ao mesmo tempo, trabalhar para mudá-la.",
+    "O que a sua mente sábia diz sobre isso?",
+    "Quando você está disposto, o que muda? E quando você está teimando contra a situação?"
+   ]
+  },
+  {
+   "momento": "Conversa com a família",
+   "frases": [
+    "Vocês também sofrem. Vamos ver o que ajuda e o que cansa vocês.",
+    "Escutar sem consertar e sem criticar já é uma forma de ajuda.",
+    "Vamos combinar o que fazer em uma crise e quem faz o quê.",
+    "Elogiem quando ele usar uma habilidade, mesmo que pequena.",
+    "Cuidem de vocês também: descanso, apoio e grupos de familiares."
+   ]
+  }
+ ],
+ "na_consulta": {
+  "principio": "O programa completo de DBT exige equipe e tempo, mas o psiquiatra pode usar o essencial em consultas de 15 a 30 minutos, com uma postura DBT-informada: validar antes de propor mudança, olhar o cartão diário (três itens bastam), fazer uma análise em cadeia breve do episódio mais grave, escolher uma habilidade para o ponto em que a cadeia pode ser interrompida, rever o plano de crise e a restrição de meios e coordenar o fármaco com o plano de tratamento. Mantenha limites claros e previsíveis, reforce o uso de habilidades em vez de atender só às crises e encaminhe para DBT ou outra psicoterapia estruturada sempre que possível.",
+  "roteiro": [
+   {
+    "tempo": "3 min",
+    "acao": "Revisar o cartão ou perguntar três itens: impulso de se machucar (0 a 5), emoção mais forte e habilidade usada. Avaliar o risco de suicídio.",
+    "fala": "De 0 a 5, como foi o impulso de se machucar nesta semana? Qual foi a emoção mais forte? Que habilidade você usou?"
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Validar e escolher um episódio recente para uma análise em cadeia breve: gatilho, pensamento, emoção, sensação no corpo, ação e consequência.",
+    "fala": "Faz sentido ter sido tão difícil. Vamos olhar esse episódio passo a passo: o que aconteceu primeiro, o que você pensou, o que sentiu no corpo e o que fez?"
+   },
+   {
+    "tempo": "5 min",
+    "acao": "Escolher uma habilidade para um ponto da cadeia e ensaiar na consulta: respirar devagar, parar e observar, ação oposta, pedir ajuda com clareza.",
+    "fala": "Em que ponto você poderia ter feito algo diferente? Vamos praticar esta habilidade agora, por dois minutos."
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Rever o plano de crise, os contatos e a restrição de meios (quantidade de medicamentos guardada, quem guarda, armas, objetos).",
+    "fala": "Vamos rever o plano. Quem você chama primeiro? Onde estão os remédios? Quem pode guardá-los?"
+   },
+   {
+    "tempo": "5 min",
+    "acao": "Rever a medicação: sintoma-alvo, adesão, efeitos adversos, uso de sedativos e quantidade dispensada. Evitar mudanças frequentes de fármaco.",
+    "fala": "O remédio está ajudando no que combinamos, que era o sono e a ansiedade? Algum efeito ruim? Tem tomado como combinado?"
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Combinar a tarefa da semana, o encaminhamento para grupo de habilidades ou terapia e o retorno.",
+    "fala": "Até a próxima consulta: uma habilidade por dia e o cartão preenchido. Vamos marcar o grupo ou a terapia para você aprender mais."
+   }
+  ],
+  "limites": [
+   "A consulta breve não substitui o tratamento completo. Em autolesão ou tentativas recorrentes, encaminhe para DBT ou outra psicoterapia estruturada e mantenha o acompanhamento psiquiátrico.",
+   "Em risco iminente de suicídio, a avaliação de segurança e a proteção vêm antes de qualquer técnica.",
+   "Não aumente o tempo ou o número de consultas como resposta apenas a crises, para não reforçar o comportamento de risco. Aumente o contato quando o paciente usa habilidades e quando há risco real.",
+   "Defina um único prescritor e quantidades pequenas por receita quando houver risco de autointoxicação, e combine isso com o paciente de modo claro.",
+   "Não faça trabalho de trauma em profundidade antes de o paciente estar estável e com as habilidades básicas."
+  ]
+ },
+ "medidas": [
+  {
+   "nome": "C-SSRS (Escala Columbia de gravidade de ideação suicida)",
+   "escala_id": "cssrs",
+   "uso": "Avalia ideação, comportamento suicida e risco. Use na avaliação inicial, em cada consulta com risco e depois de crises. Ajuda a definir o plano de segurança e o nível de cuidado.",
+   "referencia": "Posner K, Brown GK, Stanley B, et al. The Columbia-Suicide Severity Rating Scale: initial validity and internal consistency findings from three multisite studies with adolescents and adults. Am J Psychiatry 2011;168(12):1266-1277."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Acompanha os sintomas depressivos, comuns no transtorno borderline, a cada 4 a 8 semanas. O item 9 não substitui a avaliação de risco.",
+   "referencia": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med 2001;16(9):606-613."
+  },
+  {
+   "nome": "WHODAS 2.0",
+   "escala_id": "whodas",
+   "uso": "Mede a funcionalidade em seis domínios (cognição, mobilidade, autocuidado, relacionamentos, atividades de vida e participação). Ajuda a definir a vida que vale a pena ser vivida e a acompanhar o ganho funcional, que é um alvo da DBT além do controle de sintomas.",
+   "referencia": "Organização Mundial da Saúde. Measuring health and disability: manual for WHO Disability Assessment Schedule (WHODAS 2.0). Genebra: OMS; 2010."
+  },
+  {
+   "nome": "DERS (Escala de dificuldades na regulação emocional)",
+   "escala_id": null,
+   "uso": "Escala de autorrelato que mede dificuldades na regulação emocional (não aceitação das emoções, dificuldade de agir por objetivos, impulsividade, falta de consciência, acesso limitado a estratégias e falta de clareza). Útil na linha de base e ao longo do tratamento como medida do alvo central da DBT.",
+   "referencia": "Gratz KL, Roemer L. Multidimensional assessment of emotion regulation and dysregulation: development, factor structure, and initial validation of the Difficulties in Emotion Regulation Scale. J Psychopathol Behav Assess 2004;26(1):41-54.",
+   "onde_obter": "Instrumento publicado, de uso clínico e de pesquisa. Há versão brasileira (Miguel e colaboradores, 2017). Confirme as condições de uso."
+  },
+  {
+   "nome": "BSL-23 (Lista breve de sintomas borderline)",
+   "escala_id": null,
+   "uso": "Autorrelato de 23 itens sobre a gravidade dos sintomas do transtorno borderline na última semana, com escala de comportamentos de risco complementar. Serve para acompanhar a resposta ao tratamento.",
+   "referencia": "Bohus M, Kleindienst N, Limberger MF, et al. The short version of the Borderline Symptom List (BSL-23): development and initial data on psychometric properties. Psychopathology 2009;42(1):32-39.",
+   "onde_obter": "Instrumento publicado, com versões em vários idiomas. Confirme a versão em português disponível e a permissão de uso."
+  },
+  {
+   "nome": "Cartão diário",
+   "escala_id": null,
+   "uso": "Registro diário de impulsos, emoções, atos de risco e uso de habilidades. É a medida contínua do tratamento e define a pauta das sessões. A folha deste guia pode ser impressa e adaptada.",
+   "referencia": "Linehan MM. Cognitive-behavioral treatment of borderline personality disorder. New York: Guilford Press; 1993.",
+   "onde_obter": "Folha própria deste guia, com opção de usar modelos publicados nos manuais de DBT."
+  }
+ ],
+ "dificuldades": {
+  "resistencias": [
+   {
+    "situacao": "O paciente não preenche o cartão diário",
+    "manejo": "Pergunte o que atrapalha (esquecimento, vergonha, medo de ser julgado, desesperança) e simplifique para três itens. Preencha o cartão junto na sessão, de modo neutro, e reforce quando ele trouxer o registro. Evite criticar ou fazer disso uma condição para ser atendido."
+   },
+   {
+    "situacao": "O paciente diz que as habilidades não funcionam",
+    "manejo": "Valide a frustração e investigue como, quando e em que nível de emoção ele tentou usar. Habilidades de crise funcionam melhor em intensidade média, e todas precisam de prática prévia. Ensaie na sessão e escolha outras opções."
+   },
+   {
+    "situacao": "Vergonha ou silêncio sobre a autolesão ou a ideação",
+    "manejo": "Normalize a vergonha e explique que falar de autolesão é parte do tratamento e que a resposta será curiosidade e cuidado, e não punição. Use perguntas diretas, em tom calmo, e valide antes de analisar."
+   },
+   {
+    "situacao": "Crises frequentes com muitos contatos entre as sessões",
+    "manejo": "Reforce o contato quando ele usa habilidades e pede ajuda antes de agir. Combine por escrito quando, como e por quanto tempo o contato pode ocorrer e quais alternativas existem (familiar, serviço de crise). Revise o plano em equipe."
+   },
+   {
+    "situacao": "Ideação suicida crônica, com risco basal elevado",
+    "manejo": "Distinga o risco crônico do risco agudo, avalie fatores de proteção e acesso a meios e evite internações prolongadas e reflexas, que podem piorar a evolução. Reavalie a cada consulta, documente o raciocínio e trabalhe a vida que vale a pena ser vivida."
+   },
+   {
+    "situacao": "O paciente abandona o grupo ou se sente invalidado nele",
+    "manejo": "Converse a sós, valide o desconforto e identifique o que o incomodou (exposição, conflito com outro participante, ritmo). Ofereça adaptações, ensaie as habilidades na terapia individual e combine o retorno, com respeito aos limites dele."
+   },
+   {
+    "situacao": "Uso repetido do pronto-socorro e de internações",
+    "manejo": "Trabalhe em conjunto com o serviço de urgência e o CAPS, defina um plano de crise compartilhado e use a análise em cadeia depois de cada episódio. Mostre ao paciente o custo e o benefício de cada escolha, sem culpá-lo."
+   },
+   {
+    "situacao": "O terapeuta se sente esgotado, irritado ou desesperançado",
+    "manejo": "Reconheça que o tratamento do transtorno borderline é desgastante e use a equipe de consultoria, a supervisão e o autocuidado. Evite agir sozinho em impasses. Revise os limites e as metas com o paciente."
+   }
+  ],
+  "erros": [
+   "Confundir validar com concordar ou aprovar um comportamento de risco. Valide a emoção e a lógica, e mantenha a meta de mudança.",
+   "Usar a análise em cadeia como interrogatório ou punição. Ela é uma investigação conjunta, com curiosidade e respeito.",
+   "Dar atenção, tempo ou benefícios apenas quando há crise, o que reforça o comportamento de risco.",
+   "Pular a fase de compromisso e de estabilização e iniciar logo o trabalho de trauma, o que costuma desorganizar o paciente.",
+   "Mudar de fármaco com frequência, acumular vários psicofármacos sem alvo claro ou dispensar grandes quantidades de sedativos a quem tem risco de autointoxicação.",
+   "Ensinar muitas habilidades de uma vez. Escolha poucas, pratique e repita.",
+   "Usar jargão em excesso. Explique as habilidades em linguagem do paciente e com exemplos da vida dele.",
+   "Interpretar a desregulação como manipulação. Isso invalida o paciente e rompe a aliança."
+  ]
+ },
+ "farmaco": {
+  "interacao": "Nenhum fármaco tem indicação consolidada para tratar o transtorno borderline em si, e a DBT é um tratamento central, com benefício documentado em autolesão e comportamento suicida. As diretrizes do NICE (2009) desaconselham tratamento farmacológico específico para o transtorno ou para sintomas isolados como autolesão, instabilidade emocional e comportamento de risco, e recomendam tratar as comorbidades (depressão, ansiedade, TEPT, uso de substâncias, TDAH, transtorno bipolar) conforme as diretrizes de cada quadro. Revisões sistemáticas encontram evidência de baixa certeza para alguns antipsicóticos e estabilizadores sobre sintomas específicos (Stoffers-Winterling 2022). Quando o fármaco é usado, defina o sintoma-alvo, a dose mínima, o prazo e o critério de retirada, e evite a polifarmácia. Prefira fármacos com menor letalidade em superdosagem, limite a quantidade dispensada e combine a guarda dos medicamentos com o paciente e a família. A sedação breve e pontual pode fazer parte do plano de crise, mas a regra é não tratar crise com aumento contínuo de sedativos.",
+  "combinacoes": [
+   {
+    "condicao": "TPB (borderline)",
+    "tipo": "cuidado",
+    "titulo": "Nenhum fármaco substitui a psicoterapia no transtorno borderline",
+    "texto": "A DBT e outras psicoterapias estruturadas são o tratamento principal. O NICE (2009) não recomenda tratamento farmacológico para o transtorno em si nem para sintomas isolados como autolesão ou instabilidade emocional, e as revisões sistemáticas mostram evidência de baixa certeza (Stoffers-Winterling 2022). Se for usar um fármaco, defina o sintoma-alvo, a dose mínima, o prazo de avaliação e o critério de retirada, e explique ao paciente que o remédio ajuda no sintoma, mas não ensina as habilidades que a DBT ensina.",
+    "farmacos": [],
+    "classes": [
+     "antipsicoticos",
+     "estabilizadores",
+     "antidepressivos"
+    ]
+   },
+   {
+    "condicao": "TPB (borderline)",
+    "tipo": "sinergia",
+    "titulo": "Tratar a depressão, a ansiedade e o TEPT comórbidos enquanto a DBT trabalha a regulação emocional",
+    "texto": "Quando o paciente tem depressão maior, transtorno de ansiedade, TEPT ou transtorno por uso de substâncias, trate a comorbidade conforme as diretrizes de cada quadro, em paralelo à DBT. A melhora do humor e do sono facilita a prática das habilidades. Prefira antidepressivos mais seguros em superdosagem, como os ISRS, e monitore o risco de suicídio, sobretudo no início do tratamento e em adolescentes e adultos jovens.",
+    "farmacos": [
+     "fluoxetina",
+     "sertralina",
+     "escitalopram"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "TPB (borderline)",
+    "tipo": "cuidado",
+    "titulo": "Benzodiazepínicos: evitar uso regular",
+    "texto": "Os benzodiazepínicos podem causar desinibição, piorar o controle de impulsos, gerar dependência e são usados em autointoxicação. Há relatos de piora do descontrole comportamental em pacientes borderline. Evite o uso regular, prefira alternativas e, se for necessário no curto prazo, use dose baixa, quantidade mínima e prazo definido, com plano de retirada.",
+    "farmacos": [
+     "clonazepam",
+     "alprazolam",
+     "lorazepam",
+     "diazepam"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "TPB (borderline)",
+    "tipo": "cuidado",
+    "titulo": "Letalidade em superdosagem: lítio e tricíclicos",
+    "texto": "O lítio e os antidepressivos tricíclicos têm margem de segurança estreita e são perigosos em superdosagem. Em pacientes com autolesão ou tentativas, avalie a necessidade real, prefira alternativas mais seguras, dispense quantidades pequenas (por exemplo, para uma a duas semanas), combine a guarda dos medicamentos com um familiar e monitore o nível sérico quando o lítio for indicado por outra razão, como transtorno bipolar comórbido.",
+    "farmacos": [
+     "litio",
+     "amitriptilina",
+     "nortriptilina",
+     "imipramina",
+     "clomipramina"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "TPB (borderline)",
+    "tipo": "potencializacao",
+    "titulo": "Antipsicótico ou estabilizador para um sintoma-alvo, por tempo definido",
+    "texto": "Revisões sistemáticas encontram evidência de baixa certeza de efeito de alguns antipsicóticos e estabilizadores sobre sintomas específicos, como raiva, instabilidade afetiva e sintomas psicóticos ou dissociativos transitórios. O maior ensaio com lamotrigina não mostrou benefício sobre o placebo na gravidade do transtorno (Crawford 2018). Se for usar, escolha um fármaco para um alvo claro, em dose baixa, reavalie em 8 a 12 semanas e retire se não houver benefício, sem acumular vários agentes.",
+    "farmacos": [
+     "aripiprazol",
+     "olanzapina",
+     "lamotrigina"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "TPB (borderline)",
+    "tipo": "sequencial",
+    "titulo": "Crise aguda: sedação breve e pontual dentro do plano de crise",
+    "texto": "Se o paciente já usa um sedativo no plano de crise, prefira um anti-histamínico sedativo, por poucos dias, com quantidade limitada e plano de retirada, e não mantenha como tratamento contínuo (NICE 2009). Associe sempre as habilidades de crise e o contato combinado com a equipe, e revise o plano depois do episódio.",
+    "farmacos": [
+     "prometazina",
+     "hidroxizina"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "TPB (borderline)",
+    "tipo": "retirada",
+    "titulo": "Revisar a polifarmácia ao longo da DBT",
+    "texto": "Pacientes com transtorno borderline costumam chegar com vários psicofármacos sem alvo definido. Com a melhora funcional e o ganho de habilidades, revise o esquema a cada 3 a 6 meses e retire gradualmente os fármacos sem benefício claro, um de cada vez, com monitoramento do humor, do sono e dos impulsos.",
+    "farmacos": [],
+    "classes": [
+     "antipsicoticos",
+     "antidepressivos",
+     "ansioliticos"
+    ]
+   },
+   {
+    "condicao": "Autolesão",
+    "tipo": "cuidado",
+    "titulo": "Restrição de meios e quantidade dispensada",
+    "texto": "Na autolesão com risco de autointoxicação, combine com o paciente e a família a guarda dos medicamentos, a dispensação em pequenas quantidades e um único prescritor. Isso faz parte do plano de crise e da DBT, e deve ser conversado como proteção, e não como desconfiança.",
+    "farmacos": [],
+    "classes": [
+     "antidepressivos",
+     "ansioliticos",
+     "estabilizadores"
+    ]
+   }
+  ]
+ },
+ "formacao": {
+  "caminho": "A formação em DBT costuma combinar cursos intensivos de treinamento (em geral em duas etapas, com leitura prévia dos manuais), prática supervisionada e participação em uma equipe de consultoria. Os cursos mais conhecidos vêm de centros americanos, como a Behavioral Tech, geralmente em inglês, e há iniciativas de treinamento em português no Brasil. Existe certificação formal por um conselho internacional de certificação em DBT. O grupo de habilidades isolado pode ser conduzido por profissionais com um treinamento mais curto. É importante ter base em TCC e em manejo de risco de suicídio e de autolesão.",
+  "supervisao": "A reunião semanal de consultoria da equipe é parte do modelo, e não um extra: ela protege o terapeuta de esgotamento e mantém a adesão ao tratamento. Terapeutas que trabalham sozinhos podem formar grupos de pares com outros profissionais treinados em DBT e buscar supervisão externa.",
+  "regulamentacao": "No Brasil a psicoterapia não tem lei específica de regulamentação. Psicólogos e psiquiatras são os profissionais reconhecidos pelos respectivos conselhos (CFP e CFM). Confira o registro profissional e pergunte se o terapeuta tem formação específica em DBT, se oferece grupo de habilidades e se tem equipe de consultoria.",
+  "onde_encontrar": "Ambulatórios de transtornos de personalidade e de saúde mental em hospitais universitários, serviços-escola de psicologia, programas de pesquisa e clínicas de terapia cognitivo-comportamental e de terapias contextuais. Ao encaminhar, pergunte se o serviço oferece o pacote completo (individual, grupo de habilidades e plano de crise) ou apenas parte, como o grupo de habilidades, e como lida com crises fora do horário.",
+  "sus": "A DBT completa é pouco disponível no SUS. Grupos de habilidades adaptados podem ser oferecidos em CAPS, ambulatórios de saúde mental e programas universitários, e o CAPSi pode atender adolescentes com autolesão. Na ausência de vaga, o psiquiatra pode usar elementos DBT-informados na consulta (validação, cartão diário, análise em cadeia breve, plano de crise e restrição de meios) e articular a rede com um plano compartilhado."
+ },
+ "materiais": [
+  {
+   "id": "entendendo-dbt",
+   "titulo": "Entendendo a DBT",
+   "subtitulo": "Como o tratamento funciona e o que combinamos",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na fase de pré-tratamento, depois da explicação do modelo, para ler em casa e trazer dúvidas.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma e anote as dúvidas para perguntar na sessão.",
+    "Preencha o quadro final com o que você quer da sua vida e escreva os seus combinados."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é a DBT",
+     "texto": "A DBT (terapia comportamental dialética) é um tratamento para quem sente as emoções **muito fortes, sobe muito rápido e demora para se acalmar**, e muitas vezes faz coisas para aliviar o sofrimento que depois pioram a vida, como se machucar, brigar, usar álcool ou drogas ou comer sem controle.\n\nO tratamento junta duas coisas ao mesmo tempo: **aceitar você como é e o que você já viveu** e **aprender jeitos novos de lidar com as emoções**. Você não está sendo culpado. Está aprendendo habilidades que ninguém ensinou antes."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "As partes do tratamento",
+     "estilo": "marcador",
+     "itens": [
+      "**Sessão individual** toda semana, para olhar a sua semana, os momentos difíceis e o que aprender com eles.",
+      "**Grupo de habilidades** toda semana, para aprender e praticar quatro conjuntos de habilidades: atenção plena, tolerar o mal-estar, regular as emoções e se relacionar melhor.",
+      "**Plano para as crises**, escrito junto com você, para saber o que fazer e quem chamar quando a dor ficar grande demais.",
+      "**Cartão diário** de dois minutos, para acompanhar os seus dias.",
+      "**Equipe**: o seu terapeuta também tem apoio de uma equipe, para cuidar bem de você."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "O que combinamos",
+     "texto": "O tratamento tem um prazo e metas. Quando você se machuca ou tem uma crise, **o tratamento continua**. Nós olhamos juntos o que aconteceu, sem punição, para aprender e mudar o que for possível.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Uma vida que vale a pena ser vivida",
+     "itens": [
+      {
+       "rotulo": "O que eu quero para a minha vida (relações, trabalho, estudo, saúde, lazer)",
+       "linhas": 3
+      },
+      {
+       "rotulo": "O que atrapalha hoje",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quem pode me apoiar",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Os meus combinados",
+     "estilo": "caixa",
+     "itens": [
+      "Vou preencher o cartão diário todos os dias.",
+      "Vou ao grupo e às sessões, e avisar quando não puder ir.",
+      "Vou praticar uma habilidade por dia.",
+      "Vou usar o plano de crise antes de agir por impulso."
+     ]
+    },
+    {
+     "tipo": "assinaturas",
+     "titulo": "Combinado",
+     "itens": [
+      "Paciente",
+      "Terapeuta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cartao-diario-dbt",
+   "titulo": "Cartão diário",
+   "subtitulo": "Um registro de dois minutos por dia",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado no conceito de cartão diário (diary card) da DBT descrito em Linehan MM. Cognitive-behavioral treatment of borderline personality disorder. New York: Guilford Press; 1993. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Desde o pré-tratamento. Entregue uma folha por semana e revise no início de cada sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Preencha à noite, em dois minutos. Anote um número de 0 a 5: 0 é nenhuma, 5 é muito forte.",
+    "Se esquecer um dia, preencha o que lembrar. O cartão serve para entender, não para julgar. Traga a folha para todas as sessões."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Dia",
+      "Vontade de me machucar",
+      "Vontade de usar ou agir sem pensar",
+      "Tristeza",
+      "Raiva",
+      "Medo",
+      "Vergonha",
+      "Habilidade usada",
+      "Horas de sono",
+      "Tomei os remédios? (S ou N)"
+     ],
+     "pesos": [
+      1.3,
+      1.1,
+      1.2,
+      0.9,
+      0.9,
+      0.9,
+      0.9,
+      1,
+      0.9,
+      1.2
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "baixa"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Como preencher",
+     "texto": "**Impulsos e emoções:** 0 a 5 (0 nenhuma, 5 muito forte). **Habilidade usada:** 0 nem pensei em usar, 1 pensei mas não usei, 2 usei mas não ajudou, 3 usei e ajudou.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para conversar na sessão",
+     "itens": [
+      {
+       "rotulo": "Se me machuquei ou agi por impulso: o dia e o que fiz",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O dia mais difícil e o que aconteceu",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Uma coisa que fiz bem",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plano-crise-dbt",
+   "titulo": "Meu plano de crise",
+   "subtitulo": "O que fazer quando a dor ficar grande demais",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Inspirado nos planos de crise da DBT (Linehan MM. Cognitive-behavioral treatment of borderline personality disorder. New York: Guilford Press; 1993.) e na intervenção de plano de segurança de Stanley e Brown (Cogn Behav Pract 2012;19:256-264). Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "No pré-tratamento, escrito junto com o paciente. Revise depois de cada crise e a cada 4 a 6 semanas. Entregue uma cópia a uma pessoa de confiança.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o seu terapeuta, em um momento calmo, e use os passos na ordem, antes de agir por impulso."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "1. Sinais de que uma crise está chegando",
+     "itens": [
+      {
+       "rotulo": "Sinais que aparecem antes",
+       "linhas": 2,
+       "meia": true
+      },
+      {
+       "rotulo": "O que costuma disparar",
+       "linhas": 2,
+       "meia": true
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "2. O que eu posso fazer sozinho",
+     "itens": [
+      {
+       "rotulo": "Habilidades, lugares e pessoas que me ajudam (respirar, caminhar, música, banho morno)",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "3. Quem posso chamar",
+     "itens": [
+      {
+       "rotulo": "Pessoa 1 (nome e telefone)",
+       "linhas": 1,
+       "meia": true
+      },
+      {
+       "rotulo": "Pessoa 2 (nome e telefone)",
+       "linhas": 1,
+       "meia": true
+      },
+      {
+       "rotulo": "Meu terapeuta ou serviço de saúde (telefone e horário)",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "4. Segurança e razões para seguir",
+     "itens": [
+      {
+       "rotulo": "O que vou guardar ou afastar, e com quem (remédios, objetos, bebidas)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que me faz querer continuar (pessoas, planos, animais, valores)",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Se eu estiver em perigo agora",
+     "texto": "Ligue para o **SAMU (192)** ou vá ao pronto-socorro mais próximo. O **CVV (188)** atende a qualquer hora, de graça. Peça ajuda a quem estiver perto.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "atencao-plena-dbt",
+   "titulo": "Atenção plena: o que fazer e como fazer",
+   "subtitulo": "Estar presente no que está acontecendo agora",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nas habilidades de atenção plena da DBT descritas em Linehan MM. DBT skills training manual. 2nd ed. New York: Guilford Press; 2015. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "No primeiro módulo do grupo de habilidades, para praticar durante uma semana.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha um exercício para praticar todos os dias, por 5 minutos, e anote como foi. O objetivo não é ficar calmo, e sim notar o que acontece, sem se julgar."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "A mente sábia",
+     "texto": "Temos uma **mente emocional** (sente e age pelo impulso), uma **mente racional** (pensa e decide pelos fatos) e uma **mente sábia**, que junta as duas e sabe o que é bom para você. A atenção plena ajuda a chegar a ela."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "As habilidades",
+     "colunas": [
+      "O que fazer",
+      "Como fazer"
+     ],
+     "pesos": [
+      1,
+      1
+     ],
+     "linhas": [
+      [
+       "Observar: notar o que acontece, por fora e por dentro, sem tentar mudar.",
+       "Sem julgar: ver os fatos, sem dizer que algo é bom ou mau, certo ou errado."
+      ],
+      [
+       "Descrever: pôr palavras no que notou, sem interpretar. Exemplo: sinto o peito apertado.",
+       "Uma coisa de cada vez: fazer só aquilo que está fazendo, com toda a atenção."
+      ],
+      [
+       "Participar: entrar por inteiro na atividade, sem ficar se vigiando.",
+       "Com eficácia: fazer o que funciona para o que você quer, e não o que prova que você tem razão."
+      ]
+     ],
+     "altura": "baixa"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Exercícios de 5 minutos",
+     "estilo": "marcador",
+     "itens": [
+      "**Respiração:** sentir o ar entrando e saindo. Quando a mente fugir, voltar com gentileza.",
+      "**Cinco sentidos:** nomear 3 coisas que vê, 2 que ouve e 1 que sente no corpo.",
+      "**Uma tarefa comum:** lavar a louça ou tomar um café com toda a atenção, sem celular.",
+      "**Pensamentos como nuvens:** deixar os pensamentos passarem, sem seguir nenhum."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu registro da semana",
+     "colunas": [
+      "Dia",
+      "Exercício",
+      "Minutos",
+      "O que notei"
+     ],
+     "pesos": [
+      0.9,
+      1.6,
+      0.8,
+      3.4
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "habilidades-tolerar",
+   "titulo": "Atravessar a crise sem piorar",
+   "subtitulo": "Habilidades de tolerância ao mal-estar",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nas habilidades de tolerância ao mal-estar da DBT descritas em Linehan MM. DBT skills training manual. 2nd ed. New York: Guilford Press; 2015. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "No módulo de tolerância ao mal-estar, para escolher e treinar as habilidades de crise antes de precisar delas.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha habilidades e treine com a emoção em nível médio, para usar bem quando estiver forte."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Para que servem",
+     "texto": "Quando a dor sobe muito, aparece o impulso de fazer algo que piora a vida. Estas habilidades **não resolvem o problema, mas ajudam a atravessar o pior momento sem se machucar**. A emoção sobe, chega ao pico e desce."
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Antes de agir, pare",
+     "texto": "**Pare.** **Dê um passo atrás.** **Observe** o que acontece dentro e fora de você. **Prossiga** com atenção, escolhendo o que fazer. Isso cria um intervalo entre o impulso e a ação.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Habilidades de crise",
+     "estilo": "caixa",
+     "itens": [
+      "**Respirar devagar:** inspirar contando até 4 e soltar o ar contando até 6 ou mais, por alguns minutos.",
+      "**Mexer o corpo com força:** correr no lugar, subir escadas, dançar, por 10 a 20 minutos (converse com o seu médico se tem problema de coração ou de alimentação).",
+      "**Soltar os músculos:** apertar e soltar cada parte do corpo, dos pés à cabeça.",
+      "**Distrair-se:** uma tarefa, um jogo, música, uma série, ou ajudar alguém.",
+      "**Pôr de lado:** guardar o problema em uma caixa imaginária e voltar a ele depois.",
+      "**Acalmar-se pelos sentidos:** ver algo bonito, ouvir música calma, sentir um cheiro bom, saborear algo, tocar algo macio."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "A minha caixa de crise",
+     "itens": [
+      {
+       "rotulo": "O que vou pôr nela (objeto, foto, música, cheiro) e as 3 habilidades que mais me ajudam",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Aceitação radical",
+     "texto": "Aceitar não é concordar nem aprovar. É **reconhecer que a realidade é como é neste momento**, para parar de sofrer a mais lutando contra ela. Depois, você escolhe o que fazer.",
+     "estilo": "recorte"
+    }
+   ]
+  },
+  {
+   "id": "decisao-impulso",
+   "titulo": "Antes de agir por impulso",
+   "subtitulo": "A balança dos prós e contras",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na habilidade de prós e contras da DBT descrita em Linehan MM. DBT skills training manual. 2nd ed. New York: Guilford Press; 2015. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "No módulo de tolerância ao mal-estar. Preencher com calma, antes da crise, e reler quando o impulso vier.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva o impulso e preencha os quatro quadrantes, pensando no curto prazo (agora) e no longo prazo (dias e meses depois). Guarde a folha e leia quando o impulso voltar."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O impulso",
+     "itens": [
+      {
+       "rotulo": "O que estou com vontade de fazer",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "matriz",
+     "titulo": "A balança",
+     "quadrantes": [
+      {
+       "titulo": "De bom em agir agora",
+       "dica": "O que eu ganho no curto prazo"
+      },
+      {
+       "titulo": "De ruim em agir agora",
+       "dica": "O que eu perco ou arrisco"
+      },
+      {
+       "titulo": "De bom em esperar e usar uma habilidade",
+       "dica": "O que ganho a longo prazo"
+      },
+      {
+       "titulo": "De ruim em esperar e usar uma habilidade",
+       "dica": "O que custa para mim"
+      }
+     ],
+     "altura": "baixa"
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Antes e depois de esperar 20 minutos",
+     "de": 0,
+     "ate": 10,
+     "rotulo_de": "nenhuma",
+     "rotulo_ate": "muito forte",
+     "itens": [
+      "Vontade de agir antes",
+      "Vontade de agir depois de usar uma habilidade"
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "O que vou fazer nos próximos 20 minutos",
+     "itens": [
+      {
+       "rotulo": "Habilidade, lugar e pessoa",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "habilidades-emocoes",
+   "titulo": "Entendendo e regulando as emoções",
+   "subtitulo": "Para olhar a emoção com calma e escolher o que fazer",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nas habilidades de regulação emocional da DBT descritas em Linehan MM. DBT skills training manual. 2nd ed. New York: Guilford Press; 2015. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "No módulo de regulação emocional, para registrar situações e treinar a ação oposta.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha uma situação em que sentiu uma emoção forte e preencha uma linha por situação.",
+    "Veja se a emoção combina com os fatos. Se não combina, tente a ação oposta."
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "Ideias principais",
+     "estilo": "marcador",
+     "itens": [
+      "**Dar nome** à emoção ajuda a diminuí-la. Pense: tristeza, raiva, medo, vergonha, culpa, alegria?",
+      "**Checar os fatos:** o que aconteceu de fato? O que estou imaginando? A intensidade da emoção combina com os fatos?",
+      "**Ação oposta:** se a emoção não combina com os fatos ou não ajuda, faça o contrário do que ela pede. Se ela manda se esconder, procure alguém. Se manda atacar, afaste-se com gentileza. Se manda desistir, dê um passo pequeno.",
+      "**Cuidar do corpo** diminui a vulnerabilidade: tratar doenças, comer em horários regulares, dormir bem, mexer o corpo, evitar álcool e drogas e tomar os remédios como combinado.",
+      "**Somar coisas boas:** incluir todos os dias uma atividade agradável e uma que dê sensação de conquista."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu registro de emoções",
+     "colunas": [
+      "O que aconteceu",
+      "Emoção e intensidade (0 a 10)",
+      "O que pensei",
+      "Vontade de agir",
+      "Ação oposta ou habilidade",
+      "Como fiquei (0 a 10)"
+     ],
+     "pesos": [
+      2,
+      1.3,
+      1.8,
+      1.4,
+      1.8,
+      1
+     ],
+     "linhas": [
+      [
+       "Exemplo: não responderam minha mensagem",
+       "Medo 8, tristeza 6",
+       "Ninguém gosta de mim",
+       "Brigar ou sumir",
+       "Chamar um amigo e respirar devagar",
+       "4"
+      ]
+     ],
+     "linhas_vazias": 7,
+     "altura": "normal"
+    }
+   ]
+  },
+  {
+   "id": "cadeia-comportamento",
+   "titulo": "Passo a passo do que aconteceu",
+   "subtitulo": "Para entender uma situação difícil e achar onde mudar",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado na análise em cadeia da DBT descrita em Linehan MM. Cognitive-behavioral treatment of borderline personality disorder. New York: Guilford Press; 1993. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "Depois de um episódio de risco ou de uma crise, para preencher com o terapeuta ou em casa.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha um momento difícil e conte como num filme em câmera lenta. Escreva o que pensou, sentiu no corpo e na emoção, e o que fez. Seja curioso, sem se criticar."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O que aconteceu",
+     "itens": [
+      {
+       "rotulo": "O que eu fiz (o comportamento que quero entender)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que me deixou vulnerável naquele dia (sono, fome, doença, estresse, álcool ou drogas)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que disparou",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "A cadeia, passo a passo",
+     "colunas": [
+      "Passo",
+      "Pensamento, sensação no corpo, emoção e ação",
+      "Intensidade (0 a 10)",
+      "Aqui eu poderia usar uma habilidade"
+     ],
+     "pesos": [
+      0.6,
+      3.4,
+      1,
+      1.8
+     ],
+     "linhas": [
+      [
+       "1",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "baixa"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Depois",
+     "itens": [
+      {
+       "rotulo": "O que o comportamento fez por mim na hora, e o que custou depois",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que vou fazer diferente na próxima vez",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "habilidades-relacionamentos",
+   "titulo": "Pedir o que preciso e dizer não",
+   "subtitulo": "Habilidades de relacionamento",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Baseado nas habilidades de efetividade interpessoal da DBT descritas em Linehan MM. DBT skills training manual. 2nd ed. New York: Guilford Press; 2015. Texto e formato originais do Guia, sem reprodução de folhas do manual.",
+   "quando_entregar": "No módulo de efetividade interpessoal, para ensaiar uma conversa difícil.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha uma conversa difícil e escreva o que vai dizer em cada passo. Ensaie em voz alta, com o terapeuta ou diante do espelho."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "titulo": "Dois conjuntos de passos",
+     "colunas": [
+      "Para pedir ou dizer não",
+      "Para cuidar da relação e de você"
+     ],
+     "pesos": [
+      1,
+      1
+     ],
+     "linhas": [
+      [
+       "1. Descreva a situação, só com os fatos.",
+       "Seja gentil: sem ataques, ameaças ou julgamentos."
+      ],
+      [
+       "2. Expresse o que sente, com frases iniciadas por eu.",
+       "Mostre interesse e escute a outra pessoa."
+      ],
+      [
+       "3. Peça ou diga não com clareza, em frases curtas.",
+       "Valide: reconheça o que ela sente e pensa."
+      ],
+      [
+       "4. Reforce: diga o que a pessoa ganha se atender.",
+       "Mantenha um tom leve e respeitoso."
+      ],
+      [
+       "5. Mantenha o foco no que quer.",
+       "Seja justo com você e com a outra pessoa."
+      ],
+      [
+       "6. Mostre segurança no tom de voz e na postura.",
+       "Não peça desculpas demais nem se justifique em excesso."
+      ],
+      [
+       "7. Negocie: ofereça uma troca e aceite um meio-termo.",
+       "Fique fiel aos seus valores e seja sincero."
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Meu ensaio",
+     "itens": [
+      {
+       "rotulo": "A situação e com quem vou falar",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Descrevo (os fatos)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Expresso (o que sinto)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Peço ou digo não (o que quero)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Reforço (o que a pessoa ganha) e o que posso oferecer",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guia-familia-dbt",
+   "titulo": "Para quem convive com alguém em tratamento de DBT",
+   "subtitulo": "Como entender, ajudar e se cuidar",
+   "modelo": "folha",
+   "publico": "familia",
+   "origem": "original",
+   "quando_entregar": "Na fase de pré-tratamento ou em sessão de família, para leitura em casa.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma. Se tiver dúvidas, anote e pergunte ao terapeuta do seu familiar.",
+    "Esta folha não substitui o atendimento. Em risco de vida, ligue para o SAMU (192)."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que ajuda a entender",
+     "texto": "Seu familiar sente as emoções com muita força, e elas demoram a passar. Isso não é manha nem chantagem. Muitas vezes ele se machuca ou age por impulso **para aliviar uma dor que não sabe como suportar**. O tratamento ensina habilidades, e ele precisa de tempo, de prática e do apoio de quem convive com ele."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "O que ajuda e o que costuma piorar",
+     "colunas": [
+      "O que ajuda",
+      "O que costuma piorar"
+     ],
+     "pesos": [
+      1,
+      1
+     ],
+     "linhas": [
+      [
+       "Escutar com calma, sem interromper",
+       "Dizer que é exagero ou drama"
+      ],
+      [
+       "Validar: “faz sentido você sentir isso”",
+       "Dizer “pare com isso” ou ameaçar"
+      ],
+      [
+       "Elogiar quando ele usa uma habilidade",
+       "Dar atenção só nos momentos de crise"
+      ],
+      [
+       "Manter combinados e rotinas claras",
+       "Mudar as regras a cada crise"
+      ],
+      [
+       "Pedir ajuda ao serviço em risco de vida",
+       "Esperar sozinho que passe, em risco de vida"
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Na hora da crise",
+     "itens": [
+      "Mantenha a calma e fale devagar.",
+      "Pergunte se ele está seguro e se pensa em se machucar.",
+      "Convide a usar o plano de crise, sem impor. Pergunte: “o que você pode fazer agora?”",
+      "Se houver risco de vida, ligue para o SAMU (192) ou leve ao pronto-socorro.",
+      "Depois da crise, deixe a conversa sobre o que aconteceu para a sessão ou para um momento calmo."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Cuide de você também",
+     "texto": "Conviver com alguém em sofrimento intenso cansa. Durma, coma, mantenha as suas atividades e peça apoio, em grupo de familiares ou com um profissional. Você também pode ligar para o **CVV (188)**, a qualquer hora, quando precisar conversar.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para combinar com a equipe",
+     "itens": [
+      {
+       "rotulo": "Como posso ajudar na crise, e o que não devo fazer",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quem guarda os medicamentos e outros objetos de risco",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ders-indicacao",
+   "titulo": "DERS",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Difficulties in Emotion Regulation Scale (DERS)",
+   "referencia": "Gratz KL, Roemer L. Multidimensional assessment of emotion regulation and dysregulation: development, factor structure, and initial validation of the Difficulties in Emotion Regulation Scale. J Psychopathol Behav Assess 2004;26(1):41-54.",
+   "onde_obter": "Escala publicada, de uso clínico e de pesquisa. Há versão brasileira (Miguel e colaboradores, 2017). Confirme a versão e as condições de uso.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Mede dificuldades de regulação emocional, que são o alvo central da DBT."
+  },
+  {
+   "id": "bsl23-indicacao",
+   "titulo": "BSL-23",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Borderline Symptom List, versão curta (BSL-23)",
+   "referencia": "Bohus M, Kleindienst N, Limberger MF, et al. The short version of the Borderline Symptom List (BSL-23): development and initial data on psychometric properties. Psychopathology 2009;42(1):32-39.",
+   "onde_obter": "Instrumento publicado, com versões em vários idiomas. Confirme a versão em português disponível e a permissão de uso com os autores.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Acompanha a gravidade dos sintomas do transtorno borderline ao longo do tratamento."
+  },
+  {
+   "id": "cartao-linehan-indicacao",
+   "titulo": "Folhas de habilidades de Linehan",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "DBT skills training handouts and worksheets (Linehan)",
+   "referencia": "Linehan MM. DBT skills training handouts and worksheets. 2nd ed. New York: Guilford Press; 2015.",
+   "onde_obter": "Livro publicado pela Guilford Press. Há edição em português do manual de habilidades para o paciente; confirme título, edição e disponibilidade com a editora. Os materiais podem ser copiados para uso com pacientes nas condições previstas na publicação.",
+   "motivo": "Material com direitos de autor, sem reprodução neste guia. É o conjunto padrão de folhas e exercícios do grupo de habilidades, a consultar na formação em DBT."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "linehan1991",
+   "ref": "Linehan MM, Armstrong HE, Suarez A, Allmon D, Heard HL. Cognitive-behavioral treatment of chronically parasuicidal borderline patients. Arch Gen Psychiatry 1991;48(12):1060-1064.",
+   "tipo": "ensaio",
+   "ano": 1991
+  },
+  {
+   "id": "linehan2006",
+   "ref": "Linehan MM, Comtois KA, Murray AM, et al. Two-year randomized controlled trial and follow-up of dialectical behavior therapy vs therapy by experts for suicidal behaviors and borderline personality disorder. Arch Gen Psychiatry 2006;63(7):757-766.",
+   "tipo": "ensaio",
+   "ano": 2006
+  },
+  {
+   "id": "linehan2015",
+   "ref": "Linehan MM, Korslund KE, Harned MS, et al. Dialectical behavior therapy for high suicide risk in individuals with borderline personality disorder: a randomized clinical trial and component analysis. JAMA Psychiatry 2015;72(5):475-482.",
+   "tipo": "ensaio",
+   "ano": 2015
+  },
+  {
+   "id": "stoffers2012",
+   "ref": "Stoffers JM, Völlm BA, Rücker G, Timmer A, Huband N, Lieb K. Psychological therapies for people with borderline personality disorder. Cochrane Database Syst Rev 2012;(8):CD005652.",
+   "tipo": "revisao",
+   "ano": 2012
+  },
+  {
+   "id": "storebo2020",
+   "ref": "Storebø OJ, Stoffers-Winterling JM, Völlm BA, et al. Psychological therapies for people with borderline personality disorder. Cochrane Database Syst Rev 2020;5:CD012955.",
+   "tipo": "revisao",
+   "ano": 2020
+  },
+  {
+   "id": "mcmain2009",
+   "ref": "McMain SF, Links PS, Gnam WH, et al. A randomized trial of dialectical behavior therapy versus general psychiatric management for borderline personality disorder. Am J Psychiatry 2009;166(12):1365-1374.",
+   "tipo": "ensaio",
+   "ano": 2009
+  },
+  {
+   "id": "nice2009",
+   "ref": "National Institute for Health and Clinical Excellence. Borderline personality disorder: recognition and management. Clinical guideline CG78. Londres: NICE; 2009.",
+   "tipo": "diretriz",
+   "ano": 2009
+  },
+  {
+   "id": "nice2022",
+   "ref": "National Institute for Health and Care Excellence. Self-harm: assessment, management and preventing recurrence. NICE guideline NG225. Londres: NICE; 2022.",
+   "tipo": "diretriz",
+   "ano": 2022
+  },
+  {
+   "id": "mehlum2014",
+   "ref": "Mehlum L, Tørmoen AJ, Ramberg M, et al. Dialectical behavior therapy for adolescents with repeated suicidal and self-harming behavior: a randomized trial. J Am Acad Child Adolesc Psychiatry 2014;53(10):1082-1091.",
+   "tipo": "ensaio",
+   "ano": 2014
+  },
+  {
+   "id": "mehlum2016",
+   "ref": "Mehlum L, Ramberg M, Tørmoen AJ, et al. Dialectical behavior therapy compared with enhanced usual care for adolescents with repeated suicidal and self-harming behavior: outcomes over a one-year follow-up. J Am Acad Child Adolesc Psychiatry 2016;55(4):295-300.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "mccauley2018",
+   "ref": "McCauley E, Berk MS, Asarnow JR, et al. Efficacy of dialectical behavior therapy for adolescents at high risk for suicide: a randomized clinical trial. JAMA Psychiatry 2018;75(8):777-785.",
+   "tipo": "ensaio",
+   "ano": 2018
+  },
+  {
+   "id": "bohus2013",
+   "ref": "Bohus M, Dyer AS, Priebe K, et al. Dialectical behaviour therapy for post-traumatic stress disorder after childhood sexual abuse in patients with and without borderline personality disorder: a randomised controlled trial. Psychother Psychosom 2013;82(4):221-233.",
+   "tipo": "ensaio",
+   "ano": 2013
+  },
+  {
+   "id": "bohus2020",
+   "ref": "Bohus M, Kleindienst N, Hahn C, et al. Dialectical behavior therapy for posttraumatic stress disorder (DBT-PTSD) compared with cognitive processing therapy (CPT) in complex presentations of PTSD in women survivors of childhood abuse: a randomized clinical trial. JAMA Psychiatry 2020;77(12):1235-1245.",
+   "tipo": "ensaio",
+   "ano": 2020
+  },
+  {
+   "id": "safer2010",
+   "ref": "Safer DL, Robinson AH, Jo B. Outcome from a randomized controlled trial of group therapy for binge eating disorder: comparing dialectical behavior therapy adapted for binge eating to an active comparison group therapy. Behav Ther 2010;41(1):106-120.",
+   "tipo": "ensaio",
+   "ano": 2010
+  },
+  {
+   "id": "safer2001",
+   "ref": "Safer DL, Telch CF, Agras WS. Dialectical behavior therapy for bulimia nervosa. Am J Psychiatry 2001;158(4):632-634.",
+   "tipo": "ensaio",
+   "ano": 2001
+  },
+  {
+   "id": "kliem2010",
+   "ref": "Kliem S, Kröger C, Kosfelder J. Dialectical behavior therapy for borderline personality disorder: a meta-analysis using mixed-effects modeling. J Consult Clin Psychol 2010;78(6):936-951.",
+   "tipo": "metanalise",
+   "ano": 2010
+  },
+  {
+   "id": "decou2019",
+   "ref": "DeCou CR, Comtois KA, Landes SJ. Dialectical behavior therapy is effective for the treatment of suicidal behavior: a meta-analysis. Behav Ther 2019;50(1):60-72.",
+   "tipo": "metanalise",
+   "ano": 2019
+  },
+  {
+   "id": "stoffersw2022",
+   "ref": "Stoffers-Winterling JM, Storebø OJ, Pereira Ribeiro J, et al. Pharmacological interventions for people with borderline personality disorder. Cochrane Database Syst Rev 2022;11:CD012956.",
+   "tipo": "revisao",
+   "ano": 2022
+  },
+  {
+   "id": "crawford2018",
+   "ref": "Crawford MJ, Sanatinia R, Barrett B, et al. The clinical effectiveness and cost-effectiveness of lamotrigine in borderline personality disorder: a randomized placebo-controlled trial. Am J Psychiatry 2018;175(8):756-764.",
+   "tipo": "ensaio",
+   "ano": 2018
+  },
+  {
+   "id": "cowdry1988",
+   "ref": "Cowdry RW, Gardner DL. Pharmacotherapy of borderline personality disorder: alprazolam, carbamazepine, trifluoperazine, and tranylcypromine. Arch Gen Psychiatry 1988;45(2):111-119.",
+   "tipo": "ensaio",
+   "ano": 1988
+  },
+  {
+   "id": "apa2001",
+   "ref": "American Psychiatric Association. Practice guideline for the treatment of patients with borderline personality disorder. Am J Psychiatry 2001;158(10 Suppl):1-52.",
+   "tipo": "diretriz",
+   "ano": 2001
+  },
+  {
+   "id": "nhmrc2012",
+   "ref": "National Health and Medical Research Council. Clinical practice guideline for the management of borderline personality disorder. Melbourne: NHMRC; 2012.",
+   "tipo": "diretriz",
+   "ano": 2012
+  },
+  {
+   "id": "linehan1993",
+   "ref": "Linehan MM. Cognitive-behavioral treatment of borderline personality disorder. Nova York: Guilford Press; 1993.",
+   "tipo": "livro",
+   "ano": 1993
+  },
+  {
+   "id": "linehan2015m",
+   "ref": "Linehan MM. DBT skills training manual. 2ª ed. Nova York: Guilford Press; 2015.",
+   "tipo": "manual",
+   "ano": 2015
+  },
+  {
+   "id": "stanley2012",
+   "ref": "Stanley B, Brown GK. Safety planning intervention: a brief intervention to mitigate suicide risk. Cogn Behav Pract 2012;19(2):256-264.",
+   "tipo": "artigo",
+   "ano": 2012
+  }
+ ]
+}

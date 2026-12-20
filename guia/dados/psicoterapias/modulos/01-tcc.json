@@ -1,0 +1,2132 @@
+{
+ "id": "tcc",
+ "nome": "Terapia cognitivo-comportamental (TCC)",
+ "siglas": [
+  "TCC",
+  "CBT",
+  "TC"
+ ],
+ "sinonimos": [
+  "terapia cognitiva",
+  "terapia cognitiva de Beck",
+  "modelo cognitivo",
+  "reestruturação cognitiva",
+  "TCC para depressão",
+  "TCC para ansiedade",
+  "pensamentos automáticos"
+ ],
+ "familia": "cognitivo-comportamental",
+ "resumo": {
+  "o_que_e": "Psicoterapia estruturada, focal e colaborativa, baseada no modelo cognitivo: o modo como a pessoa interpreta uma situação influencia o que sente, o que faz e como o corpo reage. A terapia usa agenda, tarefas de casa e técnicas cognitivas e comportamentais para testar e modificar os pensamentos, as crenças e os comportamentos que mantêm o transtorno. É a psicoterapia com maior volume de evidência em psiquiatria.",
+  "para_quem": "Adultos com depressão (leve a moderada como tratamento isolado; moderada a grave junto com antidepressivo), transtornos de ansiedade, e como base para protocolos específicos (TOC, TEPT, bulimia, insônia, psicoses). Também é usada como adjuvante em depressão resistente, risco de suicídio, TDAH do adulto e dor crônica. Exige capacidade de refletir sobre os próprios pensamentos e de fazer tarefas entre as sessões.",
+  "como_se_aplica": "12 a 20 sessões semanais de 45 a 60 minutos. Cada sessão tem a mesma estrutura: verificar o humor, montar a agenda, revisar a tarefa, trabalhar um ou dois itens, resumir e combinar a nova tarefa. O terapeuta faz uma formulação de caso, ensina o modelo ao paciente, treina a identificação dos pensamentos automáticos, usa registro de pensamentos, questionamento socrático e experimentos comportamentais e, nas fases finais, trabalha crenças mais profundas e a prevenção de recaída.",
+  "o_que_entregar": "Folha do modelo cognitivo, registro de pensamentos de 7 colunas, lista das armadilhas do pensamento, perguntas para testar um pensamento, folha de experimento comportamental, seta descendente, agenda da sessão, plano da tarefa de casa, cartão de enfrentamento e plano de prevenção de recaída."
+ },
+ "comparador": {
+  "foco": "Cognitivo e comportamental: pensamentos automáticos, crenças e comportamentos que mantêm o sofrimento",
+  "n_sessoes": "12 a 20 (depressão: 16 a 20; ansiedade: 12 a 16)",
+  "duracao_sessao": "45 a 60 minutos",
+  "frequencia": "Semanal; em depressão moderada a grave, 2 sessões por semana nas primeiras 3 a 4 semanas pode acelerar a resposta; manutenção quinzenal ou mensal",
+  "formatos": [
+   "individual",
+   "grupo",
+   "digital"
+  ],
+  "tarefa_de_casa": true,
+  "treino_exigido": "Formação em TCC (especialização ou curso de formação com supervisão de casos); a competência é avaliada em sessões gravadas com a Escala de Terapia Cognitiva Revisada (CTS-R)",
+  "sus": "parcial",
+  "melhor_para": [
+   "Depressão leve a moderada, ou moderada a grave combinada com antidepressivo",
+   "Transtornos de ansiedade e como base de protocolos específicos para cada transtorno",
+   "Pacientes que preferem um tratamento sem fármaco ou que querem prevenir recaída depois de suspender o antidepressivo"
+  ],
+  "limites": [
+   "Exige participação ativa e tarefas de casa; funciona mal em depressão muito grave com lentificação intensa, psicose florida, mania, delirium ou intoxicação",
+   "Em depressão grave o ganho é maior quando há fármaco associado",
+   "A oferta no SUS é irregular; na maior parte do país a espera é longa"
+  ]
+ },
+ "visao_geral": {
+  "origem": "A terapia cognitiva foi criada por Aaron T. Beck na Universidade da Pensilvânia, nos anos 1960 e 1970, a partir da observação de pacientes deprimidos que relatavam pensamentos negativos automáticos sobre si, o mundo e o futuro. O manual de 1979 (Beck, Rush, Shaw e Emery) estabeleceu o tratamento da depressão. Ao longo dos anos 1980 e 1990 a abordagem se uniu às técnicas comportamentais (exposição, ativação, treino de habilidades) e se estendeu aos transtornos de ansiedade, TOC, TEPT, transtornos alimentares, insônia, psicoses e transtornos de personalidade. Recomendada como tratamento de primeira linha em diretrizes de depressão e ansiedade do NICE (Reino Unido), da Associação Americana de Psicologia (APA) e do CANMAT (Canadá, 2023). No Brasil, a TCC se consolidou desde os anos 1990 em serviços universitários e hospitalares, e a Federação Brasileira de Terapias Cognitivas reúne as associações regionais.",
+  "modelo": "O modelo cognitivo propõe que as emoções e os comportamentos são influenciados pela interpretação que a pessoa faz dos eventos, e não pelos eventos em si. Em três níveis: pensamentos automáticos (frases ou imagens rápidas, específicas da situação, que surgem sem esforço e são aceitas como verdadeiras), crenças intermediárias (regras, atitudes e suposições como “se eu errar, serei rejeitado” ou “devo agradar a todos”) e crenças centrais (ideias absolutas e duradouras sobre si, os outros e o mundo, em geral de desamparo, desamor ou desvalor). Na depressão, a tríade cognitiva é a visão negativa de si, do mundo e do futuro. Na ansiedade predomina a percepção de ameaça com subestimação da capacidade de lidar. Os comportamentos fecham ciclos de manutenção: o isolamento e a inatividade retiram reforço positivo e aprofundam o humor deprimido; a esquiva e os comportamentos de segurança impedem que a pessoa descubra que o perigo era menor do que previa. A terapia atua nos dois lados do ciclo: testa os pensamentos com evidências e experimentos e muda os comportamentos que os sustentam.",
+  "conceitos": [
+   {
+    "termo": "Pensamento automático",
+    "texto": "Frase ou imagem breve que aparece sem esforço diante de uma situação e é aceita como fato. Exemplo: “vou fracassar na entrevista”. É o alvo principal das primeiras sessões."
+   },
+   {
+    "termo": "Distorção cognitiva",
+    "texto": "Erro sistemático de processamento que torna o pensamento mais rígido ou mais catastrófico: pensamento tudo ou nada, catastrofização, leitura mental, raciocínio emocional, personalização, rotulação, filtro mental. Serve de ponte para a reestruturação, e não como rótulo para o paciente."
+   },
+   {
+    "termo": "Crença intermediária",
+    "texto": "Regra, atitude ou suposição que liga a crença central aos pensamentos automáticos. Costuma ter forma condicional: “se eu não for perfeito, serei rejeitado”."
+   },
+   {
+    "termo": "Crença central",
+    "texto": "Ideia absoluta e global sobre si, os outros ou o mundo (“sou incapaz”, “sou inadequado”, “as pessoas não são confiáveis”). Pode estar dormente e ser ativada por estresse."
+   },
+   {
+    "termo": "Formulação (conceitualização) de caso",
+    "texto": "Mapa individual do paciente: história relevante, crenças centrais, estratégias compensatórias, situações-gatilho, pensamentos, emoções e comportamentos. Orienta a escolha das técnicas e a ordem de trabalho."
+   },
+   {
+    "termo": "Empirismo colaborativo",
+    "texto": "Postura de terapeuta e paciente como investigadores de uma mesma pergunta: este pensamento se confirma nos fatos? Substitui a tentativa de convencer o paciente."
+   },
+   {
+    "termo": "Descoberta guiada",
+    "texto": "Uso de perguntas abertas (questionamento socrático) para que o paciente chegue por si às próprias conclusões, em vez de receber a resposta pronta."
+   },
+   {
+    "termo": "Experimento comportamental",
+    "texto": "Teste planejado de uma previsão do paciente na vida real. É a técnica de maior impacto na mudança de crenças, porque a experiência pesa mais do que a argumentação."
+   },
+   {
+    "termo": "Agenda e tarefa de casa",
+    "texto": "Estrutura que mantém a sessão focada e leva o aprendizado para a vida diária. A adesão à tarefa de casa se associa a melhores resultados em vários estudos."
+   }
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão",
+   "populacao": "Adultos",
+   "formatos": [
+    "individual",
+    "grupo",
+    "digital"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "Meta-análises mostram efeito moderado a grande contra lista de espera e equivalência aos antidepressivos no tratamento agudo (Cuijpers 2013, 2020). Na depressão leve a moderada é opção de primeira linha isolada; na moderada a grave, a combinação com antidepressivo supera cada tratamento isolado (Cuijpers 2020). Após o tratamento agudo, a recaída é menor do que com antidepressivo suspenso (Hollon 2005). Há sinal de queda do tamanho de efeito nos ensaios mais recentes (Johnsen e Friborg 2015), o que reforça a combinação nos casos mais graves. NICE 2022, APA 2019 e CANMAT 2023 recomendam.",
+   "fontes": [
+    "cuijpers2013",
+    "cuijpers2020",
+    "hollon2005",
+    "nice2022",
+    "canmat2023",
+    "johnsen2015"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Idosos",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "1",
+   "evidencia_texto": "A meta-análise por faixa etária mostra efeito comparável ao de adultos mais jovens (Cuijpers 2020). Vale adaptar o ritmo, usar apoios de memória (resumos escritos) e considerar déficits sensoriais e cognitivos. Poupa fármacos com maior risco de queda e efeitos anticolinérgicos.",
+   "fontes": [
+    "cuijpers2020b",
+    "apa2019"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Adolescentes",
+   "formatos": [
+    "individual",
+    "familia"
+   ],
+   "evidencia": "B",
+   "papel": "1",
+   "evidencia_texto": "Em depressão leve a moderada, TCC é recomendada como primeira linha. Em moderada a grave, o estudo TADS mostrou que fluoxetina mais TCC teve a melhor resposta (71% contra 61% da fluoxetina isolada e 43% da TCC isolada, em 12 semanas). Acompanhar de perto o risco de suicídio.",
+   "fontes": [
+    "march2004",
+    "nice2022"
+   ]
+  },
+  {
+   "condicao": "Depressão pós-parto",
+   "populacao": "Gestantes e puérperas",
+   "formatos": [
+    "individual",
+    "grupo",
+    "digital"
+   ],
+   "evidencia": "B",
+   "papel": "1",
+   "evidencia_texto": "Revisão sistemática mostra efeito moderado no tratamento e na prevenção da depressão perinatal. É a opção preferencial em quadros leves a moderados, sobretudo na amamentação ou quando a paciente evita fármacos.",
+   "fontes": [
+    "sockol2015"
+   ]
+  },
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Adultos",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "No STAR*D, a terapia cognitiva como segunda etapa (associada ou em troca do antidepressivo) teve eficácia semelhante à troca ou potencialização com fármaco, com menos abandono por efeitos adversos, porém mais lenta. No ensaio CoBalT, TCC somada ao antidepressivo em atenção primária aumentou a resposta aos 6 meses (46% contra 22%) e os ganhos se mantiveram em seguimento mais longo (Wiles 2016).",
+   "fontes": [
+    "thase2007",
+    "wiles2013",
+    "wiles2016"
+   ]
+  },
+  {
+   "condicao": "Transtornos de ansiedade",
+   "populacao": "Adultos",
+   "formatos": [
+    "individual",
+    "grupo",
+    "digital"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "Meta-análises de ensaios controlados com placebo mostram efeito grande no TAG e pequeno a moderado no pânico e na fobia social, com ganho mantido no seguimento (Carpenter 2018). Resultados semelhantes ao dos fármacos em curto prazo e menor recaída depois de suspender (Cuijpers 2013b). Ver módulo TCC para transtornos de ansiedade, que traz os protocolos específicos.",
+   "fontes": [
+    "carpenter2018",
+    "cuijpers2013b"
+   ]
+  },
+  {
+   "condicao": "Suicídio",
+   "populacao": "Adultos após tentativa recente",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "Protocolo breve (10 sessões) de TCC para prevenção de suicídio, com plano de segurança, reduziu em cerca de 50% a reincidência de tentativa em 18 meses (Brown 2005). A intervenção de plano de segurança com seguimento telefônico, na emergência, reduziu comportamento suicida em 6 meses (Stanley 2018). Não substitui avaliação de risco, hospitalização quando indicada e tratamento da condição de base.",
+   "fontes": [
+    "brown2005",
+    "stanley2018"
+   ]
+  },
+  {
+   "condicao": "TDAH",
+   "populacao": "Adultos com sintomas persistentes sob fármaco",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "Em adultos que já usam estimulante e mantêm sintomas, TCC voltada a organização, planejamento e procrastinação melhorou sintomas e funcionamento em relação a relaxamento com apoio educacional (Safren 2010). Eficaz como adjuvante, e não como substituto do fármaco nos casos moderados a graves.",
+   "fontes": [
+    "safren2010"
+   ]
+  },
+  {
+   "condicao": "Transtorno de sintomas somáticos",
+   "populacao": "Adultos",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "1",
+   "evidencia_texto": "Revisões sistemáticas mostram melhora dos sintomas somáticos, da ansiedade e do funcionamento com TCC adaptada (educação sobre o ciclo sintoma e atenção, reatribuição, redução de checagem e de procura por exames). Efeitos de pequenos a moderados.",
+   "fontes": [
+    "kleinstauber2011",
+    "vandessel2014"
+   ]
+  },
+  {
+   "condicao": "Dor crônica",
+   "populacao": "Adultos",
+   "formatos": [
+    "individual",
+    "grupo",
+    "digital"
+   ],
+   "evidencia": "B",
+   "papel": "S",
+   "evidencia_texto": "A revisão Cochrane mostra pequenos efeitos da TCC sobre sofrimento e incapacidade e efeito pequeno sobre a intensidade da dor, ainda assim relevantes dentro de tratamento multimodal (exercício, fármacos, reabilitação).",
+   "fontes": [
+    "williams2020"
+   ]
+  }
+ ],
+ "contraindicacoes": [
+  "Não há contraindicação absoluta. A TCC fica ineficaz ou perigosa quando o estado mental impede a colaboração: mania ou hipomania em curso, psicose florida, delirium, intoxicação, demência moderada a grave sem adaptação e depressão com lentificação ou catatonia graves. Nesses casos trate primeiro o quadro agudo.",
+  "Risco de suicídio iminente ou autolesão grave não é contraindicação, mas exige antes avaliação de risco, plano de segurança e decisão sobre nível de cuidado (internação, CAPS, urgência). A TCC entra como parte do plano, não como sua única ferramenta.",
+  "Cuidado com a técnica de questionamento intenso de crenças em pacientes com trauma complexo ou depressão com ideação persistente de culpa: ritmo mais lento e foco em validação, regulação emocional e ativação antes de qualquer confronto cognitivo.",
+  "Pacientes que buscam apenas alívio imediato ou que veem a terapia como opcional (sem tarefa de casa) tendem a ter resposta menor; discuta expectativas e o papel ativo do paciente já na primeira sessão."
+ ],
+ "encaminhar": [
+  "Depressão grave com sintomas psicóticos, catatonia, recusa alimentar, ideação suicida com plano ou tentativa recente: avaliação psiquiátrica urgente, possível internação e fármaco; a psicoterapia vem depois ou junto, adaptada.",
+  "Depressão resistente (duas ou mais tentativas adequadas de antidepressivo sem remissão): considerar potencialização, outras estratégias de neuromodulação e TCC específica em serviço de referência.",
+  "Quadros com especificidade de protocolo (TOC com exposição e prevenção de resposta, TEPT com terapia focada no trauma, bulimia, insônia crônica, psicoses): encaminhar para terapeuta treinado no protocolo do transtorno, e não para TCC genérica.",
+  "Transtorno de personalidade borderline ou autolesão recorrente: preferir DBT, MBT ou outros programas específicos (módulos próprios neste guia).",
+  "Uso de substâncias que domina o quadro: tratar a dependência (entrevista motivacional, prevenção de recaída, CAPS AD) antes ou em conjunto."
+ ],
+ "formato": {
+  "sessoes": "12 a 20 sessões. Depressão: 16 a 20 em geral; ansiedade: 12 a 16. Casos leves podem responder em 8 a 12. Em depressão grave, 2 sessões por semana nas primeiras semanas parece melhorar a resposta (Bruijniks 2020).",
+  "duracao": "45 a 60 minutos; 30 a 40 minutos em formatos breves",
+  "frequencia": "Semanal; depois quinzenal e mensal nas sessões de reforço (3, 6 e 12 meses)",
+  "modalidades": [
+   "Individual presencial ou por telessaúde",
+   "Grupo de 6 a 10 pacientes (12 a 16 sessões de 90 a 120 minutos)",
+   "Digital guiado por terapeuta ou com apoio mínimo (eficácia próxima da presencial em quadros leves a moderados)",
+   "Programas breves de TCC na atenção primária (6 a 8 sessões de 30 minutos)"
+  ],
+  "fases": [
+   {
+    "nome": "Avaliação e engajamento",
+    "sessoes": "Sessões 1 e 2",
+    "objetivo": "Diagnosticar, avaliar risco, definir problemas e metas, ensinar o modelo cognitivo e começar a mudar comportamentos (ativação) para dar uma vitória rápida."
+   },
+   {
+    "nome": "Pensamentos automáticos",
+    "sessoes": "Sessões 3 a 8",
+    "objetivo": "Aprender a identificar pensamentos, relacionar com emoções, usar o registro de pensamentos e responder com alternativas mais equilibradas."
+   },
+   {
+    "nome": "Teste de pensamentos e crenças intermediárias",
+    "sessoes": "Sessões 9 a 14",
+    "objetivo": "Experimentos comportamentais, questionamento socrático mais profundo e identificação de regras e suposições que alimentam os pensamentos."
+   },
+   {
+    "nome": "Crenças centrais e consolidação",
+    "sessoes": "Sessões 13 a 18",
+    "objetivo": "Trabalhar crenças centrais e estratégias compensatórias (se indicado), consolidar ganhos e aumentar a autonomia do paciente."
+   },
+   {
+    "nome": "Prevenção de recaída e término",
+    "sessoes": "Últimas 2 a 3 sessões e reforços",
+    "objetivo": "Resumir o aprendizado, antecipar situações de risco, escrever o plano de manutenção e espaçar as sessões."
+   }
+  ]
+ },
+ "roteiro": [
+  {
+   "etapa": "Sessões 1 e 2: avaliação, modelo e metas",
+   "objetivo": "Fechar diagnóstico e risco, criar aliança, ensinar o modelo cognitivo e escolher o primeiro alvo comportamental.",
+   "conteudo": [
+    "Avaliar sintomas, risco de suicídio, uso de substâncias, medicamentos e comorbidades; aplicar PHQ-9 e GAD-7 como linha de base",
+    "Construir a lista de problemas e transformar em metas específicas e mensuráveis",
+    "Explicar o modelo cognitivo com uma situação recente do paciente (situação, pensamento, emoção, comportamento, corpo)",
+    "Explicar o formato da terapia: agenda, tarefas, número provável de sessões, ritmo",
+    "Combinar a primeira tarefa: um comportamento pequeno e viável (ativação) e a leitura da folha do modelo cognitivo",
+    "Pedir feedback ao final: o que ficou claro e o que incomodou"
+   ],
+   "tarefa": "Fazer uma atividade combinada na sessão e anotar humor antes e depois; ler a folha do modelo cognitivo.",
+   "materiais": [
+    "modelo-cognitivo",
+    "agenda-sessao",
+    "plano-tarefa-casa",
+    "phq9-gad7-indicacao"
+   ],
+   "tecnicas": [
+    "estrutura-sessao",
+    "conceituacao-caso",
+    "socializacao-modelo",
+    "tarefa-casa"
+   ]
+  },
+  {
+   "etapa": "Sessões 3 a 8: pensamentos automáticos",
+   "objetivo": "Ensinar o paciente a perceber o pensamento no momento em que ele aparece e a duvidar dele de forma estruturada.",
+   "conteudo": [
+    "Revisar a tarefa e o humor; negociar a agenda",
+    "Detectar mudança de humor na sessão e perguntar: o que passou pela sua cabeça agora?",
+    "Separar pensamento, emoção e fato; dar nota de crença e de emoção",
+    "Introduzir as armadilhas do pensamento e o registro de pensamentos (3 colunas, depois 5 e 7)",
+    "Praticar respostas alternativas com questionamento socrático e perguntas para testar o pensamento",
+    "Manter a ativação em paralelo"
+   ],
+   "tarefa": "Preencher o registro de pensamentos em 2 a 3 situações na semana; manter as atividades combinadas.",
+   "materiais": [
+    "registro-pensamentos",
+    "armadilhas-pensamento",
+    "perguntas-testar-pensamento"
+   ],
+   "tecnicas": [
+    "pensamentos-automaticos",
+    "registro-pensamentos",
+    "questionamento-socratico"
+   ]
+  },
+  {
+   "etapa": "Sessões 9 a 14: experimentos e crenças intermediárias",
+   "objetivo": "Passar do debate verbal para o teste na vida real e identificar as regras que sustentam os pensamentos.",
+   "conteudo": [
+    "Escolher um pensamento recorrente e transformá-lo em previsão testável",
+    "Planejar o experimento (o que, quando, onde, como medir, o que pode dar errado)",
+    "Avaliar o resultado e reformular a crença com base nos dados",
+    "Usar a seta descendente para chegar às regras (se... então...) e às suposições",
+    "Construir uma regra alternativa mais flexível e testá-la"
+   ],
+   "tarefa": "Executar o experimento combinado e preencher a folha de experimento; anotar situações em que a regra aparece.",
+   "materiais": [
+    "experimento-comportamental",
+    "seta-descendente"
+   ],
+   "tecnicas": [
+    "experimento-comportamental",
+    "seta-descendente"
+   ]
+  },
+  {
+   "etapa": "Sessões 13 a 18: crenças centrais e consolidação",
+   "objetivo": "Enfraquecer crenças centrais negativas e fortalecer alternativas, quando pertinente ao caso.",
+   "conteudo": [
+    "Identificar a crença central a partir de temas repetidos nos registros",
+    "Construir uma crença alternativa e um “caderno de evidências” diário",
+    "Retomar a formulação e ver o que mudou",
+    "Aumentar a autonomia: o paciente conduz parte da agenda e escolhe técnicas"
+   ],
+   "tarefa": "Registrar uma evidência por dia a favor da crença alternativa; usar o cartão de enfrentamento quando o pensamento antigo surgir.",
+   "materiais": [
+    "cartao-enfrentamento",
+    "seta-descendente"
+   ],
+   "tecnicas": [
+    "seta-descendente",
+    "questionamento-socratico"
+   ]
+  },
+  {
+   "etapa": "Últimas sessões: prevenção de recaída e término",
+   "objetivo": "Deixar o paciente como o seu próprio terapeuta e preparado para contratempos.",
+   "conteudo": [
+    "Revisar o que ajudou mais e o que será mantido",
+    "Identificar sinais precoces de recaída e situações de risco",
+    "Escrever o plano de prevenção de recaída e o cartão de enfrentamento",
+    "Espaçar as sessões e marcar reforços em 1, 3 e 6 meses",
+    "Combinar com a equipe o plano para antidepressivo (continuar, reduzir ou suspender) quando houver"
+   ],
+   "tarefa": "Ler o plano de manutenção a cada mês e agendar a sessão de reforço.",
+   "materiais": [
+    "plano-prevencao-recaida",
+    "cartao-enfrentamento"
+   ],
+   "tecnicas": [
+    "prevencao-recaida-tcc"
+   ]
+  }
+ ],
+ "tecnicas": [
+  {
+   "id": "estrutura-sessao",
+   "nome": "Estrutura da sessão e agenda colaborativa",
+   "tambem_chamada": [
+    "Agenda da sessão",
+    "Estrutura da sessão de TCC"
+   ],
+   "o_que_e": "Roteiro fixo que organiza cada sessão de TCC e garante que o tempo seja usado nos temas mais importantes. Itens: verificação do humor e dos sintomas, ponte com a sessão anterior, montagem da agenda a duas vozes, revisão da tarefa de casa, trabalho nos itens da agenda, nova tarefa, resumo feito pelo paciente e pedido de feedback. A agenda dá previsibilidade, reduz a ansiedade do paciente e evita que a sessão vire apenas desabafo.",
+   "quando_usar": "Em todas as sessões, desde a primeira. A estrutura pode ser flexibilizada em crise (por exemplo, risco de suicídio), mas deve ser retomada assim que possível.",
+   "passos": [
+    "Minutos 0 a 5: pergunte como foi a semana e aplique uma medida curta de humor (PHQ-9, GAD-7 ou nota de 0 a 10). Anote o número e compare com a semana anterior.",
+    "Faça a ponte com a sessão anterior: “o que ficou da última conversa que você lembrou nesta semana?”. Assim você detecta o que foi útil e o que não foi compreendido.",
+    "Monte a agenda em conjunto: proponha um ou dois itens seus (por exemplo, rever o registro de pensamentos) e peça o que o paciente quer tratar hoje. Escolham juntos os dois itens prioritários e estimem o tempo de cada um.",
+    "Revise a tarefa de casa com interesse: mesmo que não tenha sido feita, explore o que aconteceu (obstáculo, esquecimento, dúvida sobre o sentido da tarefa) e ajuste, sem críticas.",
+    "Trabalhe os itens da agenda com a técnica do dia. A cada 10 a 15 minutos faça um resumo parcial e peça que o paciente diga com as próprias palavras o que entendeu.",
+    "Combine a nova tarefa de casa, específica e viável, ligada ao que foi trabalhado. Pergunte de 0 a 100 o quanto o paciente acha que vai conseguir; se for menos que 70, ajuste a tarefa.",
+    "Nos últimos 5 minutos, peça o resumo final e o feedback: “o que foi mais útil hoje? algo que incomodou ou que ficou confuso?”."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Antes de começar, quero combinar com você o que vamos fazer hoje. Eu gostaria de ver o seu registro de pensamentos e o que aconteceu na reunião. Você quer tratar mais alguma coisa?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu queria falar da briga com minha irmã. Estou muito mal com isso."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Combinado. Temos 50 minutos. Que tal 20 minutos para o registro e a reunião e 20 para a sua irmã, deixando 10 para a tarefa e o resumo?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Para fechar, me diga com as suas palavras: qual foi a ideia principal de hoje? E houve algo que eu disse que não ficou claro?"
+    }
+   ],
+   "cuidados": [
+    "Em crise aguda, abandone a agenda e cuide do risco; retome a estrutura na sessão seguinte.",
+    "Não use a agenda para evitar assuntos emocionais difíceis; deixe espaço para o que o paciente traz com carga afetiva.",
+    "Evite agendas longas: dois itens bem trabalhados rendem mais do que cinco itens superficiais."
+   ],
+   "versao_curta": "Em consulta de 15 a 20 minutos: 2 minutos de humor (PHQ-9 ou nota de 0 a 10), 1 minuto de agenda (“qual é o ponto mais importante hoje?”), 10 minutos em um único item e 2 minutos para a tarefa e o resumo.",
+   "materiais": [
+    "agenda-sessao"
+   ]
+  },
+  {
+   "id": "conceituacao-caso",
+   "nome": "Formulação de caso cognitivo-comportamental",
+   "tambem_chamada": [
+    "Conceitualização cognitiva",
+    "Diagrama de conceitualização de Beck"
+   ],
+   "o_que_e": "Mapa individual que organiza o caso em hipóteses testáveis. O diagrama de Beck liga: dados relevantes da infância e da história; crença central; crenças intermediárias (regras, atitudes, suposições); estratégias compensatórias (o que a pessoa faz para lidar com a crença); e, na linha de baixo, situações específicas com pensamento automático, emoção e comportamento. A formulação evolui: é revista a cada poucas sessões, conforme surgem dados novos, e é compartilhada com o paciente em linguagem simples.",
+   "quando_usar": "Desde a primeira sessão (versão simples, de um parágrafo) e de novo ao final da fase de avaliação (versão detalhada). Revisar quando o tratamento emperra, na troca de fase e antes do término.",
+   "passos": [
+    "Colete dados da história: queixa atual, início, fatores desencadeantes, tratamentos anteriores, história familiar, eventos marcantes, forças e recursos.",
+    "Peça duas ou três situações recentes em que o humor piorou e, para cada uma, registre situação, pensamento automático, emoção (0 a 100), reação do corpo e comportamento.",
+    "Procure temas repetidos nos pensamentos (fracasso, rejeição, perigo, desamparo). Eles apontam para a crença central.",
+    "Formule a crença central em frase do paciente, com a categoria de Beck: desamparo (“sou incapaz”), desamor (“não sou querido”) ou desvalor (“não tenho valor”).",
+    "Descubra as regras e suposições que a sustentam: “se eu errar, vão me rejeitar”; “devo agradar para ser aceito”.",
+    "Identifique as estratégias compensatórias: perfeccionismo, esquiva, agradar os outros, controle, uso de álcool, trabalho em excesso, isolamento.",
+    "Escreva a hipótese em poucas linhas: “quando [situação], ativa-se a crença [x]; então penso [y], sinto [z] e faço [w], o que reforça a crença”.",
+    "Compartilhe com o paciente, em linguagem simples, e peça correções. Anote as palavras exatas dele, pois ele aceita melhor a formulação que reconhece como sua."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Pelo que você me contou, parece que quando alguém critica seu trabalho, aparece o pensamento “sou um fracasso”. Em seguida você se esforça ainda mais, dorme pouco e evita pedir ajuda. Isso faz sentido?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Faz. Eu nunca peço ajuda porque acho que vão ver que eu não sei fazer."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Então desenhamos um ciclo: a crença de que você é incapaz o leva a se esforçar demais e a esconder dúvidas, e como ninguém ajuda, o trabalho cansa e a crença parece confirmada. Podemos testar esse ciclo ao longo das próximas semanas."
+    }
+   ],
+   "cuidados": [
+    "A formulação é hipótese, e não verdade: ajuste com os dados que surgirem.",
+    "Não apresente a crença central cedo demais nem de modo definitivo; o paciente precisa estar pronto.",
+    "Inclua forças e recursos para que a formulação não vire apenas lista de defeitos."
+   ],
+   "versao_curta": "Em 3 minutos: “nesta situação, qual foi o pensamento, o que você sentiu e o que fez? E isso aparece em outras situações parecidas?”. Registre em uma linha e use como guia nas consultas seguintes.",
+   "materiais": [
+    "modelo-cognitivo"
+   ]
+  },
+  {
+   "id": "socializacao-modelo",
+   "nome": "Socialização ao modelo cognitivo",
+   "tambem_chamada": [
+    "Psicoeducação em TCC",
+    "Ensino do modelo cognitivo"
+   ],
+   "o_que_e": "Explicação, com exemplo vivo do próprio paciente, de que a emoção depende da interpretação da situação e de que pensamentos e comportamentos podem ser examinados e mudados. A socialização cria a base para todo o tratamento: sem ela, o paciente vê o registro de pensamentos como tarefa escolar e o terapeuta como alguém que o contradiz.",
+   "quando_usar": "Na primeira ou na segunda sessão, e de novo sempre que o paciente se confundir sobre o sentido das técnicas.",
+   "passos": [
+    "Escolha uma situação recente e concreta em que o humor mudou, de preferência na própria sessão (“percebi que você ficou mais triste agora; o que passou pela sua cabeça?”).",
+    "Desenhe o modelo em uma folha: situação, pensamento, emoção, reação do corpo, comportamento. Preencha com as palavras do paciente.",
+    "Use um segundo exemplo neutro para contrastar: duas pessoas veem a mesma situação (um amigo que passa sem cumprimentar) e têm pensamentos diferentes (“ele me ignorou” e “ele estava distraído”), logo emoções diferentes.",
+    "Diga que o objetivo não é pensar positivo e sim pensar com mais exatidão, e que o tratamento examina os pensamentos como hipóteses.",
+    "Mostre o papel do comportamento: o que a pessoa faz ou evita muda o humor e confirma ou contradiz o pensamento.",
+    "Peça que o paciente aplique o modelo a uma situação da semana e verifique a compreensão (“como você explicaria isso para um amigo?”).",
+    "Entregue a folha do modelo cognitivo e combine a leitura como tarefa."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quando você comentou da reunião, notei que sua voz mudou. O que passou pela sua cabeça agora?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Que eu vou ser demitido."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "E quando você pensa isso, o que sente no corpo e na emoção? E o que faz depois? Vamos anotar. Perceba que o pensamento “vou ser demitido” veio antes da tristeza e da vontade de ficar em casa. Vamos aprender a olhar para esse pensamento com calma, como uma hipótese."
+    }
+   ],
+   "cuidados": [
+    "Evite dar a entender que o problema é “pensar errado”; o paciente pode sentir-se culpado.",
+    "Valide a emoção antes de explorar o pensamento.",
+    "Use exemplos do paciente e não só modelos genéricos."
+   ],
+   "versao_curta": "Em 2 minutos: “pense na última vez que se sentiu mal. O que você pensou? O que sentiu? O que fez? Nosso trabalho é olhar o pensamento e o que você fez depois, para mudar o que sente”.",
+   "materiais": [
+    "modelo-cognitivo"
+   ]
+  },
+  {
+   "id": "tarefa-casa",
+   "nome": "Tarefa de casa colaborativa",
+   "tambem_chamada": [
+    "Atividades entre as sessões",
+    "Prática de habilidades"
+   ],
+   "o_que_e": "Atividade combinada entre paciente e terapeuta para ser feita entre as sessões, ligada ao conteúdo trabalhado e adaptada à capacidade do paciente. É um dos preditores consistentes de resultado em TCC. A tarefa tem de ser específica (o quê, quando, onde, com que frequência), viável, com sentido compreendido e com revisão sistemática na sessão seguinte.",
+   "quando_usar": "Em toda sessão. Escolha a tarefa de acordo com o estágio: ativação e observação (início), registro de pensamentos (meio), experimentos e testes de crenças (meio e fim), plano de manutenção (término).",
+   "passos": [
+    "Retome o que foi trabalhado e pergunte qual seria a melhor maneira de levar isso para a semana (“que tipo de prática ajudaria?”).",
+    "Negocie a tarefa: específica, curta e ligada a um objetivo do paciente. Escreva em papel, com frequência e horário.",
+    "Pergunte: “de 0 a 100, quanto você acha que vai conseguir fazer?”. Se for menos de 70, reduza ou mude a tarefa até chegar a pelo menos 80.",
+    "Antecipe obstáculos (esquecimento, cansaço, falta de tempo, pensamentos como “não vai adiantar”) e combine um plano para cada um; use lembretes e gatilhos (depois do café, ao deitar).",
+    "Dê uma opção mínima (“se o dia estiver muito ruim, faça só isto”), para que o paciente nunca fique com a sensação de ter falhado.",
+    "Na sessão seguinte, revise primeiro, ouça o resultado e extraia aprendizado. Se não foi feita, explore sem culpar: “o que atrapalhou? Como tornar mais fácil?”.",
+    "Reforce o esforço, mesmo parcial, e use o que foi feito como dado para a próxima etapa."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "O que você acha de fazer o registro de pensamentos em duas situações nesta semana, por exemplo, logo depois de sentir a ansiedade subir? De 0 a 100, qual a chance de você fazer?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Uns 50. Eu esqueço."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Então vamos facilitar. Que tal deixar a folha na mesa de cabeceira e pôr um lembrete no celular às 20h? Se a semana for corrida, faça uma versão curta com só três colunas."
+    }
+   ],
+   "cuidados": [
+    "Tarefa não feita é dado clínico (obstáculo, crença, dificuldade) e não falha moral.",
+    "Evite tarefas muito longas ou vagas.",
+    "Não encha a semana de tarefas: uma bem feita vale mais do que três mal feitas."
+   ],
+   "versao_curta": "Em consulta breve, termine com uma tarefa de uma linha: “até o retorno, faça [x] em [dia] e anote como se sentiu de 0 a 10”.",
+   "materiais": [
+    "plano-tarefa-casa"
+   ]
+  },
+  {
+   "id": "pensamentos-automaticos",
+   "nome": "Identificação de pensamentos automáticos e emoções",
+   "tambem_chamada": [
+    "Detecção de pensamentos",
+    "Captura de pensamentos automáticos"
+   ],
+   "o_que_e": "Treino para perceber o pensamento no momento em que ele surge e distingui-lo do fato e da emoção. Pensamentos automáticos são rápidos, curtos, plausíveis e vêm sem esforço; muitas vezes o paciente só percebe a emoção. A técnica ensina a usar a mudança de emoção como sinal de alerta e a pergunta “o que passou pela sua cabeça?” como ponte.",
+   "quando_usar": "Nas primeiras sessões de trabalho cognitivo e sempre que o paciente disser que não sabe o que pensa. É pré-requisito para o registro de pensamentos.",
+   "passos": [
+    "Aproveite uma mudança de afeto na própria sessão: “notei que você ficou mais triste agora; o que passou pela sua cabeça?”.",
+    "Se o paciente responder com emoção (“me senti mal”), repita a pergunta de outra forma: “que frase ou imagem apareceu?” ou “o que isso significava para você?”.",
+    "Registre o pensamento literalmente, na primeira pessoa e em frase afirmativa; transforme perguntas em afirmações (“será que vou passar mal?” vira “vou passar mal”).",
+    "Separe pensamento (“vou fracassar”), emoção (medo, tristeza) e fato (“a reunião é amanhã”). Ensine a regra: pensamento é frase, emoção é uma palavra.",
+    "Peça a nota de crença no pensamento (0 a 100) e a nota da emoção (0 a 100).",
+    "Use recursos para os que têm dificuldade: reconstituir a cena na imaginação, encenar a situação (role-play), perguntar sobre imagens mentais e ouvir o corpo.",
+    "Peça que o paciente pegue um pensamento por dia durante a semana e anote o que mudou no humor naquele momento."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quando você falou do jantar com seus sogros, notei que sua voz baixou. O que passou pela sua cabeça agora?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Nada, só fiquei triste."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Imagine a cena de novo: você sentado à mesa. Há alguma frase, imagem ou lembrança que apareça?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Que eles me acham sem graça e que nunca vão gostar de mim."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Esse é o pensamento automático. Quanto você acredita nele agora, de 0 a 100?"
+    }
+   ],
+   "cuidados": [
+    "Não corrija o pensamento antes de registrá-lo e validar a emoção.",
+    "Pacientes muito concretos ou com alexitimia precisam de mais tempo e de pistas corporais.",
+    "Quando as respostas são “não sei”, volte à cena, ao corpo e aos comportamentos."
+   ],
+   "versao_curta": "Em consulta de 15 minutos: quando notar mudança de humor, pergunte “o que passou pela sua cabeça agora?” e anote a frase com a nota de 0 a 100.",
+   "materiais": [
+    "modelo-cognitivo",
+    "armadilhas-pensamento"
+   ]
+  },
+  {
+   "id": "registro-pensamentos",
+   "nome": "Registro de pensamentos disfuncionais (registro de 7 colunas)",
+   "tambem_chamada": [
+    "RPD",
+    "Registro de pensamentos",
+    "Registro diário de pensamentos disfuncionais"
+   ],
+   "o_que_e": "Folha em que o paciente anota a situação, a emoção, o pensamento automático, as evidências a favor e contra e um pensamento alternativo mais equilibrado, com a nota final de emoção. Treina, na prática, a habilidade de pensar com mais exatidão. Existem versões de 3, 5 e 7 colunas, e a progressão é gradual.",
+   "quando_usar": "Depois que o paciente consegue reconhecer pensamentos automáticos (em geral entre as sessões 3 e 6). Use a versão curta no início e passe para a de 7 colunas quando ele já tiver prática. Evite em pacientes com baixa escolaridade ou alta fadiga, trocando por registro oral ou cartão.",
+   "passos": [
+    "Faça o primeiro registro na sessão, com uma situação real, para que o paciente veja o processo funcionando. Use o 5 colunas (situação, emoção, pensamento, resposta, resultado).",
+    "Coluna 1: situação. Registre onde, quando e com quem, de modo objetivo (“reunião de segunda, às 9h”). Evite interpretações.",
+    "Coluna 2: emoção. Uma palavra e uma nota de 0 a 100 (“ansiedade 80”).",
+    "Coluna 3: pensamento automático, com nota de crença (0 a 100). Se houver vários, escolha o que mais pesa (o “ponto quente”).",
+    "Coluna 4: evidências a favor do pensamento, apenas fatos (“minha chefe me olhou sem sorrir”). Coluna 5: evidências contra (“ela me elogiou na semana passada”). Use as perguntas socráticas como roteiro.",
+    "Coluna 6: pensamento alternativo, que considere todas as evidências, com nota de crença nele (“posso ter errado, e ainda assim ser competente”).",
+    "Coluna 7: reavalie a emoção e a crença no pensamento original (0 a 100). Mesmo uma queda de 10 a 20 pontos indica o efeito.",
+    "Revise o registro na sessão seguinte; reforce o esforço e use dificuldades (evidências a favor vazias, alternativa pouco convincente) como material de trabalho."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos olhar o seu pensamento como um advogado e um promotor. Quais fatos você usaria para provar que ele é verdadeiro? E quais fatos o desmentiriam?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Nunca tinha pensado em procurar o que desmente."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Depois de olhar os dois lados, como você reescreveria esse pensamento de um jeito que considere todos os fatos?"
+    }
+   ],
+   "cuidados": [
+    "A alternativa não deve ser positiva à força; precisa ser crível. Se a nota de crença nela for baixa, faça mais perguntas.",
+    "Não use o registro quando o paciente está em crise intensa: acalme primeiro.",
+    "Se o paciente só preenche o que se sente forçado a escrever, avalie se há crença de que a tarefa é inútil e trate isso antes."
+   ],
+   "versao_curta": "Em 5 minutos: escolha um pensamento, pergunte “o que sustenta e o que contradiz?” e peça uma frase equilibrada. Anote em uma linha e use como tarefa.",
+   "materiais": [
+    "registro-pensamentos",
+    "armadilhas-pensamento",
+    "perguntas-testar-pensamento"
+   ]
+  },
+  {
+   "id": "questionamento-socratico",
+   "nome": "Questionamento socrático e descoberta guiada",
+   "tambem_chamada": [
+    "Descoberta guiada",
+    "Perguntas socráticas"
+   ],
+   "o_que_e": "Sequência de perguntas abertas e curiosas que levam o paciente a examinar o próprio pensamento, a considerar outros pontos de vista e a tirar conclusões por conta própria. Substitui o argumento (“mas isso não é verdade!”), que gera resistência, por uma investigação conjunta. As perguntas têm quatro passos: esclarecer o pensamento, examinar as evidências, explorar alternativas e testar as consequências.",
+   "quando_usar": "Sempre que o paciente apresentar um pensamento que pesa no humor, durante o registro de pensamentos, na avaliação de uma crença ou na revisão de um experimento.",
+   "passos": [
+    "Esclareça: “o que exatamente você pensa que vai acontecer?”, “o que seria o pior?”.",
+    "Procure as evidências: “o que apoia esse pensamento?”, “o que o contradiz?”, “já houve exceção?”.",
+    "Explore alternativas: “que outra explicação existe?”, “o que um amigo diria?”, “qual o desfecho mais provável?”.",
+    "Avalie as consequências: “se for verdade, qual o pior desfecho e como você lidaria?”, “e se não for?”, “o que acontece quando você acredita nesse pensamento?”.",
+    "Verifique o efeito da pergunta: “o que você pensa agora? Quanto acredita no pensamento original?”.",
+    "Faça um resumo com as próprias palavras do paciente, para que a conclusão seja dele.",
+    "Evite o “por que”, que soa acusatório, e prefira “o que” e “como”. Dê tempo para o silêncio."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você disse que vai passar mal na apresentação. O que costuma acontecer quando você apresenta?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu fico vermelho e gaguejo um pouco, mas termino."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "E o que acontece depois? As pessoas reagem como você prevê?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Na verdade, quase ninguém comenta."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "O que isso diz sobre a sua previsão de que vai passar mal e que todos vão perceber?"
+    }
+   ],
+   "cuidados": [
+    "Perguntas retóricas disfarçam argumento; só pergunte se não souber a resposta ou se estiver aberto a ela.",
+    "Em depressão grave, a sequência longa de perguntas cansa e pode soar como cobrança; use poucas perguntas e valide.",
+    "Se o paciente se sente encurralado, interrompa, valide a emoção e volte com curiosidade genuína."
+   ],
+   "versao_curta": "Em consulta breve use três perguntas: “o que o faz pensar assim?”, “há outra forma de ver?”, “o que você diria a um amigo nessa situação?”.",
+   "materiais": [
+    "perguntas-testar-pensamento"
+   ]
+  },
+  {
+   "id": "experimento-comportamental",
+   "nome": "Experimento comportamental",
+   "tambem_chamada": [
+    "Teste de hipótese",
+    "Experimento na vida real"
+   ],
+   "o_que_e": "Teste planejado de uma previsão do paciente, com ação concreta fora ou dentro da sessão, seguido de comparação entre o que se previu e o que aconteceu. Costuma mudar crenças mais do que o debate verbal, porque a experiência é mais convincente do que a argumentação. Há dois tipos: testar um pensamento específico (“se eu pedir ajuda, vão me achar incompetente”) e comparar duas crenças (“sou incapaz” contra “tenho dificuldade em algumas tarefas”).",
+   "quando_usar": "Quando o pensamento ainda é crido com força depois do registro de pensamentos, quando a esquiva mantém o medo e quando a crença pode ser testada de forma segura.",
+   "passos": [
+    "Escolha o pensamento a testar e formule a previsão de modo específico e mensurável: “se eu fizer uma pergunta na reunião, mais da metade das pessoas vai rir ou me achar burro”.",
+    "Pergunte a nota de crença na previsão (0 a 100) e a intensidade da emoção esperada.",
+    "Defina o experimento: o que fazer, quando, onde, com quem, quanto tempo, como medir (contagem de reações, nota de ansiedade).",
+    "Liste comportamentos de segurança (checar o celular, decorar a fala, evitar o olhar) e combine reduzi-los, pois eles impedem a aprendizagem.",
+    "Antecipe obstáculos e ensaie, se preciso, na sessão (role-play) ou em imaginação.",
+    "Execute o experimento e anote o que aconteceu de fato, sem interpretar; peça ao paciente que descreva as reações reais das pessoas.",
+    "Compare a previsão com o resultado, reavalie a nota de crença e extraia a conclusão (“o que isso mostra?”).",
+    "Planeje o próximo passo: repetir em outras situações, aumentar a dificuldade ou testar a crença alternativa."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você prevê que se pedir ajuda ao colega, ele vai achar que você não sabe nada. Quanto você acredita nisso, de 0 a 100?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Uns 80."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos testar? Nesta semana, você faz uma pergunta técnica a ele e observa como ele reage. Depois me conta o que viu, e não o que você imaginou."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Ele explicou na hora, e ainda disse que eu perguntei bem."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "O que isso mostra sobre a previsão de que ele me achará incompetente?"
+    }
+   ],
+   "cuidados": [
+    "O experimento precisa ser seguro: evite testar crenças em situações de risco real (agressão, uso de substâncias).",
+    "Se o resultado confirmar a previsão, explore: o que foi diferente do esperado? O que foi em parte confirmado? O experimento ainda vale como dado.",
+    "Evite experimentos que dependem da reação de outra pessoa de forma que o resultado possa ser contraditório; prefira experimentos com mais de uma situação.",
+    "Não presuma que o paciente fará o experimento sozinho no início: ensaie ou faça junto na sessão."
+   ],
+   "versao_curta": "Em consulta de 20 minutos: “qual é a sua previsão? Como vamos testar ainda esta semana? O que você precisa observar?”. Registre previsão e plano em duas linhas e confira na volta.",
+   "materiais": [
+    "experimento-comportamental"
+   ]
+  },
+  {
+   "id": "seta-descendente",
+   "nome": "Seta descendente e identificação de crenças intermediárias e centrais",
+   "tambem_chamada": [
+    "Técnica da seta descendente",
+    "Exploração do significado"
+   ],
+   "o_que_e": "Série de perguntas do tipo “e se isso fosse verdade, o que significaria para você?” que desce do pensamento automático até a suposição subjacente (crença intermediária) e a crença central. O terapeuta pergunta o significado de cada resposta até aparecer uma frase absoluta sobre si, os outros ou o mundo. Também aparece na forma de busca de temas nos registros de pensamentos ao longo de várias semanas.",
+   "quando_usar": "Em geral na fase intermediária, quando o paciente já domina o registro de pensamentos e os pensamentos automáticos se repetem em temas parecidos. Não use nas primeiras semanas nem em momento de sofrimento intenso.",
+   "passos": [
+    "Escolha um pensamento automático recorrente e de peso (nota de crença alta).",
+    "Pergunte: “se isso fosse verdade, o que significaria para você?” e anote a resposta.",
+    "Repita a pergunta sobre a nova resposta (“e o que isso diria sobre você?”, “e o que aconteceria depois?”) por 3 a 5 níveis, até surgir uma frase absoluta e simples (“sou inadequado”).",
+    "Nomeie a crença central e categorize (desamparo, desamor, desvalor). Pergunte o quanto o paciente acredita nela (0 a 100) e quando a nota sobe ou desce.",
+    "Procure a crença intermediária na forma “se... então...” (“se eu errar, serei rejeitado”) e a regra associada (“devo ser perfeito”).",
+    "Pergunte pelas estratégias compensatórias que decorrem dela (perfeccionismo, agradar, esquiva).",
+    "Valide o aprendizado e proponha a crença alternativa mais flexível (“mesmo errando, tenho valor”); tarefa: anotar evidências a favor dela."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você pensa que vai errar o relatório. Se isso for verdade, o que significa?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Que meu chefe vai achar que não sirvo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "E se ele achar que você não serve, o que isso diz sobre você?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Que sou incompetente, que não valho nada."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Parece haver uma ideia forte aí: “não valho nada se errar”. De 0 a 100, quanto você acredita nela?"
+    }
+   ],
+   "cuidados": [
+    "A seta descendente pode ser dolorosa; avise o paciente, proponha pausar e cuide do afeto ao final.",
+    "Evite fazê-la com depressão grave ou ideação suicida ativa; antes, trate a ativação e a segurança.",
+    "Não imponha a crença central: o paciente deve chegar a uma frase que reconheça como sua."
+   ],
+   "versao_curta": "Em consulta curta, pergunte duas vezes “e se isso fosse verdade, o que significaria?” e anote a frase final. Retome o tema em consultas seguintes.",
+   "materiais": [
+    "seta-descendente"
+   ]
+  },
+  {
+   "id": "prevencao-recaida-tcc",
+   "nome": "Prevenção de recaída e encerramento da TCC",
+   "tambem_chamada": [
+    "Plano de manutenção",
+    "Término da terapia",
+    "Sessões de reforço"
+   ],
+   "o_que_e": "Preparação final em que o paciente resume o que aprendeu, antecipa situações de risco, identifica sinais precoces de recaída e escreve um plano para usá-los. O objetivo é que o paciente se torne o próprio terapeuta. A evidência de menor recaída após TCC se deve em boa parte a essa aprendizagem de habilidades que continuam sendo usadas depois da alta.",
+   "quando_usar": "A partir de 3 a 4 sessões antes do fim e nas sessões de reforço. Também antes de suspender o antidepressivo.",
+   "passos": [
+    "Revise a trajetória: peça que o paciente compare o ponto de partida com o atual (PHQ-9, GAD-7, funcionamento) e identifique o que mais ajudou.",
+    "Liste as técnicas que ele pretende manter (registro de pensamentos, ativação, respiração, experimentos).",
+    "Identifique situações de risco (estresse no trabalho, conflito, perda, sono ruim, parar o tratamento) e sinais precoces (menos atividades, ruminação, irritabilidade, insônia).",
+    "Escreva o plano: o que fazer quando surgir cada sinal, quem procurar, e o limite para voltar ao serviço (por exemplo, duas semanas de humor pior que a linha de base).",
+    "Normalize contratempos: oscilações fazem parte; recaída não é fracasso e sim sinal para usar o plano.",
+    "Espace as sessões (quinzenal, mensal) e marque reforços em 1, 3 e 6 meses.",
+    "Combine com a equipe médica o plano para o antidepressivo, se houver, com redução gradual e reavaliação clínica."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quais sinais costumam aparecer primeiro quando você começa a piorar?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu paro de sair de casa e durmo mal."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Então esses são os seus sinais de alerta. Quando eles aparecerem por mais de três dias, o plano é retomar uma atividade por dia e preencher o registro de pensamentos. Se piorar por duas semanas, voltamos a nos ver."
+    }
+   ],
+   "cuidados": [
+    "Não prometa cura definitiva; ofereça a possibilidade de retomar o tratamento sem culpa.",
+    "Em depressão recorrente ou crônica, a manutenção pode precisar de sessões mensais por mais tempo, associadas ao fármaco ou a terapias de manutenção (MBCT, ver módulo de mindfulness).",
+    "Cheque se há crença de que o término “vai estragar tudo”; trate-a antes de encerrar."
+   ],
+   "versao_curta": "Em consulta de retorno, pergunte: “quais são seus sinais de alerta e o que você faz quando eles aparecem?”. Escreva o plano em 3 linhas e entregue ao paciente.",
+   "materiais": [
+    "plano-prevencao-recaida",
+    "cartao-enfrentamento"
+   ]
+  }
+ ],
+ "frases_chave": [
+  {
+   "momento": "Avaliação e engajamento",
+   "frases": [
+    "Em uma situação recente em que você se sentiu mal, o que aconteceu e o que passou pela sua cabeça?",
+    "Quando isso acontece, o que você faz? E o que acontece depois?",
+    "O que você espera da terapia? Como saberemos que está funcionando?",
+    "O que você já tentou fazer para melhorar e o que ajudou, mesmo um pouco?",
+    "O que é mais importante resolver primeiro: o humor, o sono, o trabalho ou a relação com alguém?"
+   ]
+  },
+  {
+   "momento": "Pensamentos automáticos",
+   "frases": [
+    "O que passou pela sua cabeça agora?",
+    "Quanto você acredita nisso, de 0 a 100? E qual é a intensidade da emoção?",
+    "Isso é um fato ou é a sua interpretação?",
+    "Há alguma imagem, lembrança ou frase ligada a essa emoção?",
+    "Se a sua mente fosse um comentarista, o que ele diria agora?"
+   ]
+  },
+  {
+   "momento": "Questionamento e reestruturação",
+   "frases": [
+    "O que sustenta esse pensamento? O que o contradiz?",
+    "Que outra explicação pode haver para o que aconteceu?",
+    "O que você diria a um amigo que pensasse isso?",
+    "Qual é o pior desfecho? Qual é o melhor? Qual é o mais provável?",
+    "Daqui a um ano, como você olhará para isso?",
+    "O que acontece quando você acredita nesse pensamento? E quando você não acredita?"
+   ]
+  },
+  {
+   "momento": "Experimentos",
+   "frases": [
+    "Como poderíamos testar essa previsão na vida real?",
+    "O que você espera que aconteça? Quanto acredita (0 a 100)?",
+    "O que aconteceu de fato? O que isso mostra sobre o seu pensamento?",
+    "Que comportamentos de segurança você usaria? E se fizesse sem eles?"
+   ]
+  },
+  {
+   "momento": "Crenças e término",
+   "frases": [
+    "Se isso fosse verdade, o que significaria para você?",
+    "Que regra você segue para evitar que isso aconteça? Qual o custo dela?",
+    "Quais sinais mostram que você está piorando? O que você faz primeiro?",
+    "O que você levaria da terapia para o resto da vida?"
+   ]
+  }
+ ],
+ "na_consulta": {
+  "principio": "O psiquiatra que atende em consultas de 15 a 30 minutos pode usar o núcleo da TCC sem conduzir uma terapia completa: perguntar situação, pensamento, emoção e comportamento; ensinar o modelo em 2 minutos; combinar uma tarefa de uma linha (uma atividade ou um registro de pensamentos curto); e revisá-la na consulta seguinte. Isso dá estrutura à consulta e aproveita o efeito aditivo da psicoterapia no tratamento farmacológico. Para tratamento completo, encaminhe para terapeuta treinado.",
+  "roteiro": [
+   {
+    "tempo": "2 min",
+    "acao": "Verificar o humor com PHQ-9 ou GAD-7 e comparar com a consulta anterior.",
+    "fala": "Como foi a sua semana, de 0 a 10? E o que mudou em relação à última vez?"
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Revisar a tarefa combinada e explorar obstáculos sem culpar.",
+    "fala": "Como foi a atividade que combinamos? O que ajudou e o que dificultou?"
+   },
+   {
+    "tempo": "5 min",
+    "acao": "Escolher uma situação recente e identificar pensamento, emoção e comportamento.",
+    "fala": "Quando você se sentiu pior, o que passou pela sua cabeça? O que sentiu e o que fez depois?"
+   },
+   {
+    "tempo": "5 min",
+    "acao": "Questionar o pensamento com duas ou três perguntas socráticas e propor uma frase equilibrada.",
+    "fala": "O que sustenta e o que contradiz esse pensamento? Como você o reescreveria?"
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Combinar uma tarefa de uma linha e pedir resumo do paciente.",
+    "fala": "O que você leva desta conversa? Qual será a sua tarefa até o retorno?"
+   },
+   {
+    "tempo": "2 min",
+    "acao": "Ajustar o fármaco com base nos sintomas e nos efeitos adversos, dentro do mesmo plano.",
+    "fala": "Vamos manter a dose e observar o efeito das atividades nas próximas duas semanas."
+   }
+  ],
+  "limites": [
+   "A consulta breve não substitui a TCC completa: não use experimentos comportamentais, seta descendente ou trabalho com crenças centrais sem treino e tempo adequados.",
+   "Se o paciente tiver risco de suicídio, depressão grave, transtorno bipolar ou psicose, priorize avaliação de risco e fármaco e use a TCC como complemento.",
+   "Registre a formulação em poucas linhas no prontuário para dar continuidade entre as consultas."
+  ]
+ },
+ "medidas": [
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Linha de base e a cada 2 a 4 semanas. Queda de 50% ou mais indica resposta; escore abaixo de 5 indica remissão. Inclui o item 9 (ideação suicida), que exige avaliação clínica.",
+   "referencia": "Kroenke K, Spitzer RL, Williams JBW. J Gen Intern Med 2001;16(9):606-613. Validação brasileira: Santos IS et al. Cad Saude Publica 2013;29(8):1533-1543."
+  },
+  {
+   "nome": "GAD-7",
+   "escala_id": "gad7",
+   "uso": "Linha de base e acompanhamento a cada 2 a 4 semanas em quadros com ansiedade. Escores de 5, 10 e 15 marcam ansiedade leve, moderada e grave.",
+   "referencia": "Spitzer RL, Kroenke K, Williams JBW, Löwe B. Arch Intern Med 2006;166(10):1092-1097."
+  },
+  {
+   "nome": "Inventário de Depressão de Beck II (BDI-II)",
+   "escala_id": null,
+   "uso": "Autorrelato de 21 itens usado em pesquisa e na clínica de TCC; boa sensibilidade à mudança. Instrumento com direitos autorais.",
+   "referencia": "Beck AT, Steer RA, Brown GK. Beck Depression Inventory-II. San Antonio: Psychological Corporation; 1996. Versão brasileira: Gorenstein C, Pang WY, Argimon IL, Werlang BSG. BDI-II: Inventário de Depressão de Beck. São Paulo: Casa do Psicólogo; 2011.",
+   "onde_obter": "Material com direitos autorais, vendido por editoras de testes psicológicos. Pode ser aplicado por psicólogo; para a consulta médica, o PHQ-9 cumpre função semelhante e é gratuito."
+  },
+  {
+   "nome": "Escala de Terapia Cognitiva Revisada (CTS-R)",
+   "escala_id": null,
+   "uso": "Escala de 12 itens para avaliar a competência do terapeuta em sessões gravadas. Útil em supervisão e em formação.",
+   "referencia": "Blackburn IM, James IA, Milne DL, et al. The Revised Cognitive Therapy Scale (CTS-R): psychometric properties. Behav Cogn Psychother 2001;29(4):431-446.",
+   "onde_obter": "Disponível a partir do material de formação em TCC; confirme com o curso ou a associação os termos de uso."
+  },
+  {
+   "nome": "Registro de pensamentos (nota de crença antes e depois)",
+   "escala_id": null,
+   "uso": "A cada registro: nota de crença no pensamento automático (0 a 100) e da emoção antes e depois. Queda de pelo menos 20 pontos na crença indica efeito da reestruturação.",
+   "referencia": "Padesky CA, Greenberger D. Clinician's guide to Mind over mood. 2nd ed. New York: Guilford; 2020.",
+   "onde_obter": "Material de impressão neste módulo (registro de pensamentos de 7 colunas)."
+  }
+ ],
+ "dificuldades": {
+  "resistencias": [
+   {
+    "situacao": "Paciente não faz a tarefa de casa",
+    "manejo": "Explorar sem culpar (obstáculo, esquecimento, falta de sentido, crença de que não vai adiantar), reduzir a tarefa, definir lembrete e dar opção mínima. Tarefa não feita é dado clínico."
+   },
+   {
+    "situacao": "“Eu sei que o pensamento é irracional, mas continuo sentindo”",
+    "manejo": "Distinguir entendimento intelectual de convicção emocional. Fazer experimento comportamental e trabalhar o “ponto quente” (o pensamento que carrega a emoção)."
+   },
+   {
+    "situacao": "Dificuldade de identificar pensamentos",
+    "manejo": "Usar mudança de afeto na sessão, reconstruir a cena em imaginação, usar role-play, perguntar sobre imagens e sensações corporais e dar mais tempo."
+   },
+   {
+    "situacao": "Paciente sente que está sendo corrigido ou desmentido",
+    "manejo": "Validar a emoção, rever o papel de investigador conjunto, pedir feedback e usar perguntas genuinamente abertas."
+   },
+   {
+    "situacao": "Pensamento alternativo “não convence”",
+    "manejo": "Perguntar a nota de crença, procurar evidências mais específicas, reduzir a ambição (“pensamento mais equilibrado”, e não “positivo”) e ir para o experimento."
+   },
+   {
+    "situacao": "Depressão grave com lentificação e pouca concentração",
+    "manejo": "Começar pela ativação, encurtar sessões, usar resumos escritos, repetir conceitos e combinar com fármaco. Adiar o trabalho cognitivo profundo."
+   },
+   {
+    "situacao": "Paciente com pouca escolaridade ou dificuldade de escrita",
+    "manejo": "Usar registros orais, desenhos, cartões com frases e envolvimento de familiar de confiança, sem infantilizar."
+   },
+   {
+    "situacao": "Melhora rápida e abandono precoce",
+    "manejo": "Reforçar a consolidação de habilidades e a prevenção de recaída antes de espaçar; explicar que ganhos rápidos são frágeis sem prática."
+   }
+  ],
+  "erros": [
+   "Debater o conteúdo do pensamento como num tribunal, em vez de conduzir investigação colaborativa.",
+   "Dar o pensamento alternativo pronto em vez de deixar que o paciente o construa.",
+   "Aplicar técnicas em sequência sem formulação de caso, tratando todos os pacientes com o mesmo protocolo.",
+   "Ignorar as emoções e a aliança para cumprir a agenda.",
+   "Passar muito tempo explicando e pouco praticando.",
+   "Esquecer a revisão da tarefa de casa, o que sinaliza que ela não importa.",
+   "Prometer que a terapia elimina a emoção, em vez de ensinar a lidar com ela.",
+   "Insistir em reestruturação cognitiva com quem precisa de ativação ou de estabilização do sono, da ansiedade ou do risco antes."
+  ]
+ },
+ "farmaco": {
+  "interacao": "Na depressão moderada a grave, a combinação de TCC com antidepressivo supera cada tratamento isolado na resposta, na remissão e na prevenção de recaída (Cuijpers 2020). Na leve a moderada, a TCC isolada é tão eficaz quanto o fármaco em curto prazo, com menos efeitos adversos e menor recaída; o fármaco entra se não houver resposta em 4 a 6 semanas ou se o paciente preferir. Após a remissão, a TCC permite suspender o antidepressivo com risco de recaída menor do que o de suspender sem terapia (Hollon 2005; Bockting 2015). Cuidados: benzodiazepínicos em doses altas podem prejudicar memória e aprendizagem em sessão, e a ação sedativa de alguns antidepressivos e antipsicóticos reduz a participação do paciente. Na bipolaridade, TCC só entra com humor estabilizado.",
+  "combinacoes": [
+   {
+    "condicao": "Depressão",
+    "tipo": "sinergia",
+    "titulo": "TCC com antidepressivo em depressão moderada a grave",
+    "texto": "Em depressão moderada a grave, iniciar antidepressivo (ISRS ou IRSN) e TCC juntos aumenta resposta e remissão em relação a qualquer um isolado. O fármaco reduz sintomas e permite que o paciente participe; a TCC ensina habilidades que protegem contra recaída. Reavalie PHQ-9 a cada 2 a 4 semanas.",
+    "farmacos": [
+     "sertralina",
+     "escitalopram",
+     "venlafaxina"
+    ]
+   },
+   {
+    "condicao": "Depressão",
+    "tipo": "sequencial",
+    "titulo": "TCC primeiro em depressão leve a moderada",
+    "texto": "Em depressão leve a moderada, a TCC como primeira escolha, com reavaliação em 4 a 6 semanas, é tão eficaz quanto o antidepressivo e evita efeitos adversos. Acrescente o fármaco se o PHQ-9 não cair pelo menos 25% em 4 a 6 semanas, se houver piora ou se o paciente preferir.",
+    "farmacos": []
+   },
+   {
+    "condicao": "Depressão",
+    "tipo": "retirada",
+    "titulo": "TCC para suspender o antidepressivo",
+    "texto": "Em pacientes remitidos, concluir a TCC antes de reduzir o antidepressivo e planejar a redução gradual com sessões de reforço protege contra recaída melhor do que suspender o fármaco sozinho. Informe o terapeuta da data da redução e monitore sinais precoces com o plano de manutenção.",
+    "farmacos": [
+     "sertralina",
+     "escitalopram",
+     "fluoxetina",
+     "venlafaxina"
+    ]
+   },
+   {
+    "condicao": "Depressão resistente",
+    "tipo": "potencializacao",
+    "titulo": "TCC como adjuvante em depressão resistente",
+    "texto": "Em quem não remitiu com antidepressivo em dose e tempo adequados, acrescentar TCC aumenta a resposta, com benefício mantido no seguimento (CoBalT). A TCC é alternativa ou complemento a trocas e potencializações com fármacos, com menos efeitos adversos.",
+    "classes": [
+     "antidepressivos"
+    ]
+   },
+   {
+    "condicao": "Transtornos de ansiedade",
+    "tipo": "cuidado",
+    "titulo": "Benzodiazepínicos durante a TCC",
+    "texto": "Doses altas de benzodiazepínicos podem prejudicar a memória das sessões e a aprendizagem na exposição, e a evidência é mista sobre redução do ganho. Se já em uso, mantenha dose estável e programe a retirada gradual, de preferência com TCC para o transtorno e, se houver insônia, com TCC-I.",
+    "farmacos": [
+     "clonazepam",
+     "alprazolam",
+     "lorazepam",
+     "diazepam"
+    ]
+   }
+  ]
+ },
+ "formacao": {
+  "caminho": "A formação em TCC no Brasil se faz em cursos de especialização lato sensu em instituições universitárias, cursos de formação de institutos e associações (muitos credenciados na Federação Brasileira de Terapias Cognitivas) e programas de residência e aperfeiçoamento em hospitais universitários. Um percurso típico inclui 360 horas ou mais de aulas teóricas, atendimento supervisionado de casos reais e estudo de caso. Associações internacionais (Academy of Cognitive and Behavioral Therapies, Beck Institute) oferecem certificação, e a competência é avaliada com gravação de sessões e CTS-R.",
+  "supervisao": "Supervisão de casos reais com revisão de gravações é o fator que mais pesa na competência. Procure cursos com supervisão em grupo ou individual, com pelo menos 100 horas de atendimento supervisionado.",
+  "regulamentacao": "No Brasil a psicoterapia não tem lei específica de regulamentação. Psicólogos e psiquiatras são os profissionais reconhecidos pelos respectivos conselhos (CFP e CFM), e a ABP defende que a psicoterapia faz parte da formação do psiquiatra. A discussão sobre regulamentação segue no Congresso. Confira sempre o registro profissional e a formação específica do terapeuta.",
+  "onde_encontrar": "Serviços-escola de psicologia, ambulatórios de hospitais universitários, residências de psiquiatria e psicologia com programa de TCC, clínicas particulares e plataformas de saúde que listam terapeutas por abordagem. A Federação Brasileira de Terapias Cognitivas e as associações regionais mantêm listas de profissionais. Ao encaminhar, peça formação específica em TCC e experiência no transtorno do paciente.",
+  "sus": "TCC é oferecida em parte da rede pública (Atenção Primária com psicólogos das equipes multiprofissionais, CAPS e ambulatórios de saúde mental, serviços universitários), em geral na forma de atendimento breve ou em grupo. A cobertura é desigual e as filas são longas. Quando não houver vaga, grupos de psicoeducação, projetos de extensão universitária e o uso médico das técnicas na consulta são alternativas."
+ },
+ "materiais": [
+  {
+   "id": "modelo-cognitivo",
+   "titulo": "Como os pensamentos influenciam o que eu sinto",
+   "subtitulo": "O modelo da terapia cognitivo-comportamental, com um exemplo seu",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na primeira ou na segunda sessão, depois de explicar o modelo com uma situação real do paciente.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma e anote dúvidas para a próxima sessão.",
+    "Depois, preencha as linhas com duas situações da sua semana.",
+    "Não existe resposta certa ou errada: o objetivo é só observar."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "A ideia central",
+     "texto": "Não são as situações, sozinhas, que fazem a gente se sentir mal. É o **significado** que damos a elas, o que passa pela nossa cabeça naquele momento. Duas pessoas na mesma situação podem sentir coisas muito diferentes, porque pensam coisas diferentes.\n\nExemplo: você manda uma mensagem para um amigo e ele não responde. Se pensar “ele está ocupado”, você fica tranquilo. Se pensar “ele me ignorou, não gosta de mim”, você fica triste e pode se afastar."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "O que acontece, em ordem",
+     "itens": [
+      "**Situação:** o que aconteceu (onde, quando, com quem).",
+      "**Pensamento:** o que passou pela minha cabeça, em uma frase.",
+      "**Emoção:** o que senti (tristeza, medo, raiva, culpa) e a intensidade de 0 a 100.",
+      "**Corpo:** o que o corpo sentiu (aperto no peito, cansaço, tensão).",
+      "**O que fiz:** minha reação (me isolei, adiei, discuti, pedi ajuda)."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Por que isso importa",
+     "texto": "Quando a gente muda o jeito de olhar a situação, ou o que faz depois dela, o que sente também muda. Essa terapia ensina a observar os pensamentos como hipóteses que podem ser testadas, e não como fatos.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "quebra"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meus exemplos da semana (use também o verso, se precisar)",
+     "colunas": [
+      "Situação",
+      "O que pensei",
+      "O que senti (0 a 100)",
+      "O que senti no corpo",
+      "O que fiz"
+     ],
+     "pesos": [
+      1.6,
+      1.8,
+      1.2,
+      1.3,
+      1.4
+     ],
+     "linhas": [
+      [
+       "Exemplo: meu amigo não respondeu à mensagem",
+       "Ele não gosta de mim",
+       "Tristeza 70",
+       "Peso no peito",
+       "Fiquei em casa e não chamei mais ninguém"
+      ]
+     ],
+     "linhas_vazias": 6,
+     "altura": "alta"
+    }
+   ]
+  },
+  {
+   "id": "agenda-sessao",
+   "titulo": "Minha agenda para a sessão",
+   "subtitulo": "Para preencher antes de cada consulta, em 5 minutos",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na primeira sessão; peça uma cópia nova por consulta ou deixe uma folha em branco na sala de espera.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data da consulta"
+   ],
+   "instrucoes": [
+    "Preencha antes da consulta e mostre ao terapeuta no começo da sessão.",
+    "Escolha no máximo dois assuntos para a agenda."
+   ],
+   "blocos": [
+    {
+     "tipo": "escala",
+     "titulo": "Como foi esta semana?",
+     "texto": "Circule um número em cada linha.",
+     "de": 0,
+     "ate": 10,
+     "itens": [
+      "Humor (0 pior, 10 melhor)",
+      "Ansiedade ou preocupação (0 nenhuma, 10 extrema)"
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Esta semana",
+     "itens": [
+      {
+       "rotulo": "O que foi melhor",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que foi mais difícil",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Fiz a tarefa combinada? O que ajudou ou atrapalhou?",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Para tratar hoje (no máximo 2 assuntos)",
+     "itens": [
+      {
+       "rotulo": "Assunto 1",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Assunto 2",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Dúvidas",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plano-tarefa-casa",
+   "titulo": "Minha tarefa até a próxima sessão",
+   "subtitulo": "Combinada com o meu terapeuta",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Ao fim de cada sessão, preenchida em conjunto.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o seu terapeuta, no final da sessão.",
+    "A tarefa deve ser pequena e possível. Se estiver difícil, avise e ajustamos.",
+    "Mesmo se fizer só uma parte, isso já conta."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O que vou fazer",
+     "itens": [
+      {
+       "rotulo": "Tarefa (o quê)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quando (dia e horário)",
+       "meia": true
+      },
+      {
+       "rotulo": "Onde",
+       "meia": true
+      },
+      {
+       "rotulo": "Por que isso me ajuda",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Quanta chance eu acho que tenho de conseguir?",
+     "texto": "Circule um número de 0 a 10. Se for menos de 7, vamos tornar a tarefa mais fácil.",
+     "de": 0,
+     "ate": 10,
+     "rotulo_de": "0 (nenhuma)",
+     "rotulo_ate": "10 (certeza)"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Se der errado",
+     "itens": [
+      {
+       "rotulo": "O que pode atrapalhar e o que farei (plano B)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Versão mínima, se o dia estiver muito difícil",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "quebra"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Registro da semana",
+     "colunas": [
+      "Dia",
+      "Fiz? (sim, em parte, não)",
+      "Como me senti antes e depois (0 a 10)",
+      "O que percebi"
+     ],
+     "pesos": [
+      0.8,
+      1.2,
+      1.6,
+      2.4
+     ],
+     "linhas_vazias": 10,
+     "altura": "normal"
+    }
+   ]
+  },
+  {
+   "id": "registro-pensamentos",
+   "titulo": "Registro de pensamentos",
+   "subtitulo": "Para olhar um pensamento difícil com calma e com os fatos na mão",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Texto original do Guia. Estrutura de 7 colunas inspirada no registro de pensamentos descrito por Padesky e Greenberger (Mind over mood).",
+   "quando_entregar": "Entre as sessões 3 e 6, depois de um registro feito em conjunto na sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Preencha de dia, depois de uma situação difícil, e não quando a emoção estiver no máximo.",
+    "Escreva o pensamento exatamente como ele apareceu e dê uma nota de 0 a 100 para o quanto acredita nele.",
+    "Na coluna 6, procure uma frase que leve em conta todos os fatos. Não precisa ser positiva, precisa ser justa.",
+    "Na última coluna, nota de 0 a 100 de novo."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "1. Situação",
+      "2. Emoção (0 a 100)",
+      "3. Pensamento (0 a 100)",
+      "4. Fatos a favor",
+      "5. Fatos contra",
+      "6. Pensamento mais justo",
+      "7. Como me sinto agora"
+     ],
+     "pesos": [
+      1.4,
+      1,
+      1.5,
+      1.5,
+      1.5,
+      1.6,
+      1.1
+     ],
+     "linhas": [
+      [
+       "Exemplo: apresentação no trabalho",
+       "Ansiedade 80",
+       "Vou travar e todos vão rir de mim (85)",
+       "Já gaguejei uma vez",
+       "Nas últimas apresentações terminei bem e ninguém riu",
+       "Posso ficar tenso, mas consigo falar (60)",
+       "Ansiedade 40; crença 45"
+      ]
+     ],
+     "linhas_vazias": 4,
+     "altura": "alta"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Lembrete",
+     "texto": "O objetivo do registro não é eliminar a emoção e sim ver o pensamento com mais exatidão. Uma queda de 10 a 20 pontos já mostra que o método funciona.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "armadilhas-pensamento",
+   "titulo": "As armadilhas do pensamento",
+   "subtitulo": "Maneiras comuns de a mente exagerar, e como perceber",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Texto original do Guia. Lista baseada nas distorções cognitivas descritas por Beck (1976) e popularizadas por Burns (Feeling good, 1980) e Greenberger e Padesky.",
+   "quando_entregar": "Junto com o primeiro registro de pensamentos.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia a lista e marque com um X as armadilhas que você reconhece em você.",
+    "Na hora de preencher o registro de pensamentos, pergunte: qual armadilha estou usando?",
+    "Todo mundo cai nelas de vez em quando. Notar já é o primeiro passo."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Armadilha",
+      "Como funciona",
+      "Exemplo",
+      "Eu faço isso? (X)"
+     ],
+     "pesos": [
+      1.4,
+      2.3,
+      2.3,
+      0.7
+     ],
+     "linhas": [
+      [
+       "Tudo ou nada",
+       "Ver só os extremos: ou deu certo, ou fracassei.",
+       "“Errei uma questão da prova, então fui péssimo.”",
+       ""
+      ],
+      [
+       "Catastrofizar",
+       "Prever o pior desfecho como se fosse o mais provável.",
+       "“Esse nervosismo é um infarto.”",
+       ""
+      ],
+      [
+       "Leitura mental",
+       "Achar que sei o que os outros pensam de mim.",
+       "“Ela me olhou torto, deve me achar chato.”",
+       ""
+      ],
+      [
+       "Adivinhação do futuro",
+       "Ter certeza de que vai dar errado.",
+       "“Nunca vou conseguir esse emprego.”",
+       ""
+      ],
+      [
+       "Raciocínio emocional",
+       "Tomar o que sinto como prova do que é verdade.",
+       "“Estou com medo, então há perigo.”",
+       ""
+      ],
+      [
+       "Filtro negativo",
+       "Reparar só no que deu errado e ignorar o resto.",
+       "“A reunião foi ruim por causa de um comentário.”",
+       ""
+      ],
+      [
+       "Desqualificar o positivo",
+       "Dizer que o que deu certo “não conta”.",
+       "“Elogiaram, mas foi por educação.”",
+       ""
+      ],
+      [
+       "Deveria",
+       "Exigir de mim regras rígidas e sentir culpa ao quebrá-las.",
+       "“Eu deveria dar conta de tudo.”",
+       ""
+      ],
+      [
+       "Rotular",
+       "Usar um rótulo duro no lugar de descrever o que aconteceu.",
+       "“Sou um fracassado.”",
+       ""
+      ],
+      [
+       "Personalizar",
+       "Assumir toda a culpa por algo que tem muitas causas.",
+       "“Ele está triste, a culpa é minha.”",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Uma pergunta que ajuda em todos os casos",
+     "texto": "Se um amigo querido estivesse nessa situação e pensasse isso, o que eu diria a ele?",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "perguntas-testar-pensamento",
+   "titulo": "Dez perguntas para testar um pensamento",
+   "subtitulo": "Use quando um pensamento difícil aparecer",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Junto com o registro de pensamentos; sugerir que o paciente guarde uma cópia na carteira ou no celular.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva o pensamento no topo e responda às perguntas que fizerem sentido.",
+    "Responda com fatos e não com sentimentos."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O pensamento",
+     "itens": [
+      {
+       "rotulo": "O pensamento que me incomoda",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Quanto acredito nele agora (0 a 100)",
+       "meia": true
+      },
+      {
+       "rotulo": "Quanto me sinto mal (0 a 100)",
+       "meia": true
+      }
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "As perguntas",
+     "estilo": "numero",
+     "itens": [
+      "Quais fatos mostram que o pensamento é verdadeiro?",
+      "Quais fatos mostram que ele não é totalmente verdadeiro?",
+      "Já aconteceu alguma exceção? O que foi diferente?",
+      "Existe outra explicação possível para o que aconteceu?",
+      "Qual é o pior desfecho possível? Qual o melhor? Qual o mais provável?",
+      "Se o pior acontecesse, como eu lidaria? O que ajudaria?",
+      "O que eu diria a um amigo que pensasse isso?",
+      "Estou usando alguma armadilha do pensamento? Qual?",
+      "O que acontece quando eu acredito nesse pensamento? E quando eu não acredito?",
+      "Daqui a um ano, como vou ver isso?"
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Minha conclusão",
+     "itens": [
+      {
+       "rotulo": "Um pensamento mais justo, que considera todos os fatos",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quanto acredito agora (0 a 100)",
+       "meia": true
+      },
+      {
+       "rotulo": "Quanto me sinto mal agora (0 a 100)",
+       "meia": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "experimento-comportamental",
+   "titulo": "Experimento: testando uma previsão",
+   "subtitulo": "Descobrir na prática se o que eu penso se confirma",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Texto original do Guia, baseado na estrutura de experimento comportamental descrita por Bennett-Levy e colaboradores (Oxford guide to behavioural experiments in cognitive therapy, 2004).",
+   "quando_entregar": "Quando o pensamento persiste mesmo depois do registro de pensamentos, para planejar com o paciente na sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha o antes com o seu terapeuta e o depois logo que fizer o experimento.",
+    "Escolha uma situação possível e segura.",
+    "Anote o que realmente aconteceu, sem interpretar."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "Antes do experimento",
+     "itens": [
+      {
+       "rotulo": "O pensamento que vou testar",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Minha previsão: o que acho que vai acontecer",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quanto acredito na previsão (0 a 100)",
+       "meia": true
+      },
+      {
+       "rotulo": "Emoção esperada (0 a 100)",
+       "meia": true
+      },
+      {
+       "rotulo": "O que vou fazer, onde e quando",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que vou observar ou medir",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que pode atrapalhar e o que farei",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "quebra"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Depois do experimento",
+     "itens": [
+      {
+       "rotulo": "O que aconteceu de fato (só os fatos)",
+       "linhas": 3
+      },
+      {
+       "rotulo": "A previsão se confirmou? Em parte? Não?",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que aprendi",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quanto acredito na previsão agora (0 a 100)",
+       "meia": true
+      },
+      {
+       "rotulo": "Emoção que senti (0 a 100)",
+       "meia": true
+      },
+      {
+       "rotulo": "Próximo experimento",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Testando de novo, em outras situações",
+     "colunas": [
+      "Situação",
+      "Previsão (0 a 100)",
+      "O que aconteceu",
+      "Crença depois (0 a 100)"
+     ],
+     "pesos": [
+      2,
+      1.1,
+      2.4,
+      1.1
+     ],
+     "linhas_vazias": 5,
+     "altura": "alta"
+    }
+   ]
+  },
+  {
+   "id": "seta-descendente",
+   "titulo": "Indo mais fundo: o que isso significa para mim?",
+   "subtitulo": "Descobrir a regra por trás do pensamento",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na fase intermediária, para fazer em sessão com o terapeuta. Como tarefa, só se o paciente estiver estável.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Faça esta folha com o seu terapeuta. Pode doer um pouco, e tudo bem parar quando quiser.",
+    "Comece por um pensamento que se repete e vá perguntando: se isso fosse verdade, o que significaria?",
+    "No final, avalie o quanto você acredita na frase de baixo."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "A escada",
+     "itens": [
+      {
+       "rotulo": "1. Pensamento de partida",
+       "linhas": 1
+      },
+      {
+       "rotulo": "2. Se isso fosse verdade, o que significaria?",
+       "linhas": 1
+      },
+      {
+       "rotulo": "3. E se isso fosse verdade, o que significaria sobre mim?",
+       "linhas": 1
+      },
+      {
+       "rotulo": "4. E o que mais isso diria?",
+       "linhas": 1
+      },
+      {
+       "rotulo": "5. Frase final (como eu me vejo, vejo os outros ou o mundo)",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "A regra por trás",
+     "itens": [
+      {
+       "rotulo": "Quanto acredito nessa frase (0 a 100)",
+       "meia": true
+      },
+      {
+       "rotulo": "Quando ela aparece mais",
+       "meia": true
+      },
+      {
+       "rotulo": "Regra que sigo (“se..., então...”)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que faço para evitar que isso se confirme",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "colunas",
+     "titulo": "Examinando a regra",
+     "colunas": [
+      {
+       "titulo": "Vantagens de seguir essa regra"
+      },
+      {
+       "titulo": "Custos de seguir essa regra"
+      }
+     ],
+     "linhas_vazias": 5
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Uma regra mais flexível",
+     "itens": [
+      {
+       "rotulo": "Nova regra, mais justa comigo",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Uma situação desta semana em que posso testá-la",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cartao-enfrentamento",
+   "titulo": "Cartão de enfrentamento",
+   "subtitulo": "Para recortar e guardar na carteira ou foto no celular",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas últimas sessões, preenchido com o paciente a partir do que mais funcionou.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o seu terapeuta, usando palavras suas.",
+    "Recorte ao longo das linhas e guarde onde você vê com frequência.",
+    "Releia sempre que o pensamento antigo voltar."
+   ],
+   "blocos": [
+    {
+     "tipo": "quadro",
+     "estilo": "recorte",
+     "titulo": "Quando eu pensar",
+     "texto": "_______________________________________________\n\n_______________________________________________"
+    },
+    {
+     "tipo": "quadro",
+     "estilo": "recorte",
+     "titulo": "Eu posso lembrar que",
+     "texto": "_______________________________________________\n\n_______________________________________________\n\n_______________________________________________"
+    },
+    {
+     "tipo": "quadro",
+     "estilo": "recorte",
+     "titulo": "E eu posso fazer",
+     "texto": "_______________________________________________\n\n_______________________________________________"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Exemplo",
+     "texto": "Quando eu pensar: “vou falhar e todos vão ver”.\nEu posso lembrar que: já passei por situações assim e saí bem; pensar não é o mesmo que acontecer.\nE eu posso fazer: respirar devagar, olhar para uma pessoa amistosa e começar pela primeira frase.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "plano-prevencao-recaida",
+   "titulo": "Meu plano para manter o que conquistei",
+   "subtitulo": "Sinais de alerta, estratégias e pessoas de apoio",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas últimas 3 a 4 sessões, preenchido em conjunto. Revisar nas sessões de reforço.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o seu terapeuta, em linguagem sua.",
+    "Guarde em lugar de fácil acesso e releia uma vez por mês.",
+    "Oscilar não é recair. Este plano serve para você agir cedo."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O que mais me ajudou",
+     "itens": [
+      {
+       "rotulo": "Técnicas que vou continuar usando",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Coisas que mudei na rotina e quero manter",
+       "linhas": 2
+      },
+      {
+       "rotulo": "O que aprendi sobre mim",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Meus sinais de alerta",
+     "itens": [
+      {
+       "rotulo": "Primeiros sinais de que posso estar piorando (sono, apetite, isolamento, irritação, pensamentos)",
+       "linhas": 3
+      },
+      {
+       "rotulo": "Situações que costumam me pesar (trabalho, conflitos, datas, perdas)",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "passos",
+     "titulo": "O que fazer se os sinais aparecerem",
+     "itens": [
+      "Percebo e anoto o sinal sem me criticar.",
+      "Volto às atividades do dia a dia e ao registro de pensamentos.",
+      "Falo com uma pessoa de confiança.",
+      "Se os sinais durarem mais de duas semanas ou piorarem, marco consulta com meu terapeuta ou médico."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Pessoas e serviços",
+     "itens": [
+      {
+       "rotulo": "Pessoas de confiança que posso procurar",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Meu terapeuta ou serviço (nome e contato)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Sessões de reforço marcadas para",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Em caso de risco",
+     "texto": "Se tiver pensamentos de se machucar ou de acabar com a vida, procure ajuda imediatamente: fale com uma pessoa de confiança, vá a um pronto-socorro, ligue 188 (CVV, atendimento 24 horas) ou 192 (SAMU).",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "phq9-gad7-indicacao",
+   "titulo": "PHQ-9 e GAD-7",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Patient Health Questionnaire-9 (PHQ-9) e Generalized Anxiety Disorder-7 (GAD-7)",
+   "referencia": "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. J Gen Intern Med 2001;16(9):606-613. Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. Arch Intern Med 2006;166(10):1092-1097.",
+   "onde_obter": "Instrumentos de uso livre. Disponíveis com aplicação e cálculo de escore na aba Escalas deste guia (Psicometria Clínica).",
+   "motivo": "ferramenta já disponível no guia",
+   "escala_id": "phq9"
+  },
+  {
+   "id": "bdi2-indicacao",
+   "titulo": "Inventário de Depressão de Beck II (BDI-II)",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Inventário de Depressão de Beck II (BDI-II)",
+   "referencia": "Beck AT, Steer RA, Brown GK. Beck Depression Inventory-II. San Antonio: Psychological Corporation; 1996. Versão brasileira: Gorenstein C, Pang WY, Argimon IL, Werlang BSG. BDI-II: Inventário de Depressão de Beck. São Paulo: Casa do Psicólogo; 2011.",
+   "onde_obter": "Teste psicológico comercializado por editoras (versão brasileira: Casa do Psicólogo/Pearson). Venda restrita a psicólogos. O PHQ-9 é alternativa de uso livre.",
+   "motivo": "direitos autorais"
+  },
+  {
+   "id": "bai-indicacao",
+   "titulo": "Inventário de Ansiedade de Beck (BAI)",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Inventário de Ansiedade de Beck (BAI)",
+   "referencia": "Beck AT, Epstein N, Brown G, Steer RA. An inventory for measuring clinical anxiety: psychometric properties. J Consult Clin Psychol 1988;56(6):893-897. Versão brasileira: Cunha JA. Manual da versão em português das Escalas Beck. São Paulo: Casa do Psicólogo; 2001.",
+   "onde_obter": "Teste psicológico comercializado por editoras, venda restrita a psicólogos. O GAD-7 é alternativa de uso livre, disponível na aba Escalas.",
+   "motivo": "direitos autorais"
+  }
+ ],
+ "referencias": [
+  {
+   "id": "beck1979",
+   "ref": "Beck AT, Rush AJ, Shaw BF, Emery G. Cognitive therapy of depression. New York: Guilford Press; 1979.",
+   "tipo": "livro",
+   "ano": 1979
+  },
+  {
+   "id": "beck1976",
+   "ref": "Beck AT. Cognitive therapy and the emotional disorders. New York: International Universities Press; 1976.",
+   "tipo": "livro",
+   "ano": 1976
+  },
+  {
+   "id": "beckj2021",
+   "ref": "Beck JS. Cognitive behavior therapy: basics and beyond. 3rd ed. New York: Guilford Press; 2021.",
+   "tipo": "livro",
+   "ano": 2021
+  },
+  {
+   "id": "wright2017",
+   "ref": "Wright JH, Brown GK, Thase ME, Basco MR. Learning cognitive-behavior therapy: an illustrated guide. 2nd ed. Washington: American Psychiatric Association Publishing; 2017.",
+   "tipo": "manual",
+   "ano": 2017
+  },
+  {
+   "id": "bennettlevy2004",
+   "ref": "Bennett-Levy J, Butler G, Fennell M, Hackmann A, Mueller M, Westbrook D, editors. Oxford guide to behavioural experiments in cognitive therapy. Oxford: Oxford University Press; 2004.",
+   "tipo": "manual",
+   "ano": 2004
+  },
+  {
+   "id": "greenberger2015",
+   "ref": "Greenberger D, Padesky CA. Mind over mood: change how you feel by changing the way you think. 2nd ed. New York: Guilford Press; 2015.",
+   "tipo": "manual",
+   "ano": 2015
+  },
+  {
+   "id": "knapp2008",
+   "ref": "Knapp P, Beck AT. Fundamentos, modelos conceituais, aplicações e pesquisa da terapia cognitiva. Rev Bras Psiquiatr 2008;30(Supl 2):S54-S64.",
+   "tipo": "revisao",
+   "ano": 2008
+  },
+  {
+   "id": "cordioli2019",
+   "ref": "Cordioli AV, Grevet EH, organizadores. Psicoterapias: abordagens atuais. 4. ed. Porto Alegre: Artmed; 2019.",
+   "tipo": "livro",
+   "ano": 2019
+  },
+  {
+   "id": "nice2022",
+   "ref": "National Institute for Health and Care Excellence. Depression in adults: treatment and management (NICE guideline NG222). London: NICE; 2022.",
+   "tipo": "diretriz",
+   "ano": 2022
+  },
+  {
+   "id": "apa2019",
+   "ref": "American Psychological Association. Clinical practice guideline for the treatment of depression across three age cohorts. Washington: APA; 2019.",
+   "tipo": "diretriz",
+   "ano": 2019
+  },
+  {
+   "id": "canmat2023",
+   "ref": "Lam RW, Kennedy SH, Adams C, et al. Canadian Network for Mood and Anxiety Treatments (CANMAT) 2023 update on clinical guidelines for management of major depressive disorder in adults. Can J Psychiatry 2024;69(9):641-687.",
+   "tipo": "diretriz",
+   "ano": 2024
+  },
+  {
+   "id": "cuijpers2013",
+   "ref": "Cuijpers P, Berking M, Andersson G, Quigley L, Kleiboer A, Dobson KS. A meta-analysis of cognitive-behavioural therapy for adult depression, alone and in comparison with other treatments. Can J Psychiatry 2013;58(7):376-385.",
+   "tipo": "metanalise",
+   "ano": 2013
+  },
+  {
+   "id": "cuijpers2013b",
+   "ref": "Cuijpers P, Sijbrandij M, Koole SL, Andersson G, Beekman AT, Reynolds CF. The efficacy of psychotherapy and pharmacotherapy in treating depressive and anxiety disorders: a meta-analysis of direct comparisons. World Psychiatry 2013;12(2):137-148.",
+   "tipo": "metanalise",
+   "ano": 2013
+  },
+  {
+   "id": "cuijpers2020",
+   "ref": "Cuijpers P, Noma H, Karyotaki E, Vinkers CH, Cipriani A, Furukawa TA. A network meta-analysis of the effects of psychotherapies, pharmacotherapies and their combination in the treatment of adult depression. World Psychiatry 2020;19(1):92-107.",
+   "tipo": "metanalise",
+   "ano": 2020
+  },
+  {
+   "id": "cuijpers2020b",
+   "ref": "Cuijpers P, Karyotaki E, Eckshtain D, et al. Psychotherapy for depression across different age groups: a systematic review and meta-analysis. JAMA Psychiatry 2020;77(7):694-702.",
+   "tipo": "metanalise",
+   "ano": 2020
+  },
+  {
+   "id": "johnsen2015",
+   "ref": "Johnsen TJ, Friborg O. The effects of cognitive behavioral therapy as an anti-depressive treatment is falling: a meta-analysis. Psychol Bull 2015;141(4):747-768.",
+   "tipo": "metanalise",
+   "ano": 2015
+  },
+  {
+   "id": "hofmann2012",
+   "ref": "Hofmann SG, Asnaani A, Vonk IJ, Sawyer AT, Fang A. The efficacy of cognitive behavioral therapy: a review of meta-analyses. Cognit Ther Res 2012;36(5):427-440.",
+   "tipo": "revisao",
+   "ano": 2012
+  },
+  {
+   "id": "hollon2005",
+   "ref": "Hollon SD, DeRubeis RJ, Shelton RC, et al. Prevention of relapse following cognitive therapy vs medications in moderate to severe depression. Arch Gen Psychiatry 2005;62(4):417-422.",
+   "tipo": "ensaio",
+   "ano": 2005
+  },
+  {
+   "id": "bockting2015",
+   "ref": "Bockting CLH, Hollon SD, Jarrett RB, Kuyken W, Dobson K. A lifetime approach to major depressive disorder: the contributions of psychological interventions in preventing relapse and recurrence. Clin Psychol Rev 2015;41:16-26.",
+   "tipo": "revisao",
+   "ano": 2015
+  },
+  {
+   "id": "bruijniks2020",
+   "ref": "Bruijniks SJE, Lemmens LHJM, Hollon SD, et al. The effects of once- versus twice-weekly sessions on psychotherapy outcomes in depressed patients. Br J Psychiatry 2020;216(4):222-230.",
+   "tipo": "ensaio",
+   "ano": 2020
+  },
+  {
+   "id": "march2004",
+   "ref": "March J, Silva S, Petrycki S, et al. Fluoxetine, cognitive-behavioral therapy, and their combination for adolescents with depression: Treatment for Adolescents With Depression Study (TADS) randomized controlled trial. JAMA 2004;292(7):807-820.",
+   "tipo": "ensaio",
+   "ano": 2004
+  },
+  {
+   "id": "sockol2015",
+   "ref": "Sockol LE. A systematic review of the efficacy of cognitive behavioral therapy for treating and preventing perinatal depression. J Affect Disord 2015;177:7-21.",
+   "tipo": "revisao",
+   "ano": 2015
+  },
+  {
+   "id": "thase2007",
+   "ref": "Thase ME, Friedman ES, Biggs MM, et al. Cognitive therapy versus medication in augmentation and switch strategies as second-step treatments: a STAR*D report. Am J Psychiatry 2007;164(5):739-752.",
+   "tipo": "ensaio",
+   "ano": 2007
+  },
+  {
+   "id": "wiles2013",
+   "ref": "Wiles N, Thomas L, Abel A, et al. Cognitive behavioural therapy as an adjunct to pharmacotherapy for primary care based patients with treatment resistant depression: results of the CoBalT randomised controlled trial. Lancet 2013;381(9864):375-384.",
+   "tipo": "ensaio",
+   "ano": 2013
+  },
+  {
+   "id": "wiles2016",
+   "ref": "Wiles NJ, Thomas L, Turner N, et al. Long-term effectiveness and cost-effectiveness of cognitive behavioural therapy as an adjunct to pharmacotherapy for treatment-resistant depression in primary care: follow-up of the CoBalT randomised controlled trial. Lancet Psychiatry 2016;3(2):137-146.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "carpenter2018",
+   "ref": "Carpenter JK, Andrews LA, Witcraft SM, Powers MB, Smits JAJ, Hofmann SG. Cognitive behavioral therapy for anxiety and related disorders: a meta-analysis of randomized placebo-controlled trials. Depress Anxiety 2018;35(6):502-514.",
+   "tipo": "metanalise",
+   "ano": 2018
+  },
+  {
+   "id": "brown2005",
+   "ref": "Brown GK, Ten Have T, Henriques GR, Xie SX, Hollander JE, Beck AT. Cognitive therapy for the prevention of suicide attempts: a randomized controlled trial. JAMA 2005;294(5):563-570.",
+   "tipo": "ensaio",
+   "ano": 2005
+  },
+  {
+   "id": "stanley2018",
+   "ref": "Stanley B, Brown GK, Brenner LA, et al. Comparison of the Safety Planning Intervention with follow-up vs usual care of suicidal patients treated in the emergency department. JAMA Psychiatry 2018;75(9):894-900.",
+   "tipo": "ensaio",
+   "ano": 2018
+  },
+  {
+   "id": "safren2010",
+   "ref": "Safren SA, Sprich SE, Mimiaga MJ, et al. Cognitive behavioral therapy vs relaxation with educational support for medication-treated adults with ADHD and persistent symptoms: a randomized controlled trial. JAMA 2010;304(8):875-880.",
+   "tipo": "ensaio",
+   "ano": 2010
+  },
+  {
+   "id": "kleinstauber2011",
+   "ref": "Kleinstäuber M, Witthöft M, Hiller W. Efficacy of short-term psychotherapy for multiple medically unexplained physical symptoms: a meta-analysis. Clin Psychol Rev 2011;31(1):146-160.",
+   "tipo": "metanalise",
+   "ano": 2011
+  },
+  {
+   "id": "vandessel2014",
+   "ref": "van Dessel N, den Boeft M, van der Wouden JC, et al. Non-pharmacological interventions for somatoform disorders and medically unexplained physical symptoms (MUPS) in adults. Cochrane Database Syst Rev 2014;(11):CD011142.",
+   "tipo": "metanalise",
+   "ano": 2014
+  },
+  {
+   "id": "williams2020",
+   "ref": "Williams ACC, Fisher E, Hearn L, Eccleston C. Psychological therapies for the management of chronic pain (excluding headache) in adults. Cochrane Database Syst Rev 2020;(8):CD007407.",
+   "tipo": "metanalise",
+   "ano": 2020
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+/* =====================================================================
+   REVISÃO 2: tipografia da Osler (Fraunces 600 nos títulos, Inter em todo o resto),
+   fundo escuro tingido pela cor da área (sem mistura turva), logo na cor da área, aviso no celular
+   ===================================================================== */
+h1,h2,h3,.sec,.drow h3,.ccard h3,.ps-card h3,.citem b,.pe-gn,.dc-h h2{font-weight:600}
+.page-h h1,.res-head h1,.fhead h1,.ps-mt-h h1,.hero2 h1{letter-spacing:-.025em;line-height:1.05}
+.eyebrow,.fsec h3,.dc-c dt,.grp-h,.cp-h,.itable th,.eqt th,.filtros legend,.cmp tbody th,.ccard .n{font-family:var(--f-ui);font-weight:600;font-size:.75rem;letter-spacing:.06em}
+.top .brand small{font-family:var(--f-ui);font-size:.6875rem;letter-spacing:.06em;font-weight:500}
+.nav-g{font-family:var(--f-ui);font-weight:600;letter-spacing:.06em}
+.fsec>h2 .num,details.fsec>summary>h2 .num{font-family:var(--f-ui);font-variant-numeric:tabular-nums}
+.eqt td.n,.num,.dc-c dd{font-variant-numeric:tabular-nums}
+
+/* fundo escuro: preto tingido pela própria cor da área, brilho do mesmo matiz */
+:root[data-area]{--noite:color-mix(in srgb,var(--a-l) 22%,#07080A);--noite-ink:#F8F7F5;--noite-ink2:rgba(255,255,255,.82)}
+@media (prefers-color-scheme: dark){:root[data-area]:not([data-theme="light"]){--noite:color-mix(in srgb,var(--a-l) 17%,#050607)}}
+:root[data-theme="dark"][data-area]{--noite:color-mix(in srgb,var(--a-l) 17%,#050607)}
+:root[data-area]{--olho:color-mix(in srgb,var(--a-b) 62%,#fff)}
+.top,.page-h,.res-head,.fhead,.ps-mt-h{
+  background-color:var(--noite);
+  background-image:radial-gradient(120% 140% at 100% 0%,color-mix(in srgb,var(--a-b) 20%,transparent),transparent 55%),radial-gradient(rgba(255,255,255,.06) 1px,transparent 1.2px);
+  background-size:auto,22px 22px}
+.page-h::before,.res-head::before{color:var(--olho);font-family:var(--f-ui);font-size:.75rem;letter-spacing:.08em}
+.page-h p,.page-h .cond-res,.page-h .cond-res p,.fhead .brands,.fhead .muted,.fhead p,.ps-mt-h p,.ps-mt-h .muted,.res-head .muted{color:rgba(255,255,255,.82)}
+.page-h a,.fhead a{color:var(--olho)}
+.page-h .como summary{color:var(--olho)}
+.page-h::after,.res-head::after{background:var(--olho)}
+.nav a[aria-current="page"]::before{background:var(--olho)}
+.hero2 h1 em{color:var(--olho)}
+
+/* logo na cor da área */
+.brand-mark>rect:first-child{fill:var(--a-l);transition:fill .25s}
+:root[data-area="favoritos"] .brand-mark>path{fill:#fff}
+
+/* aviso: no celular flutua acima da barra inferior, sem invadir o topo */
+@media (max-width:700px){
+  .aviso{position:fixed !important;left:10px;right:10px;max-width:none;z-index:45;
+    display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px 10px 14px;border-radius:14px;font-size:.8125rem;line-height:1.35;
+    box-shadow:0 14px 30px -12px rgba(0,0,0,.55)}
+  .aviso-ok{flex:none;min-height:36px}
+}
+.iv-frase{font-family:var(--f-ui);font-size:1.0625rem;font-weight:500;line-height:1.55;color:var(--ink)}
+.fhead h1,.page-h h1,.ps-mt-h h1{overflow-wrap:normal;hyphens:auto;-webkit-hyphens:auto}
+@media (max-width:700px){.fhead h1{font-size:clamp(1.55rem,7vw,2.2rem)}}
+

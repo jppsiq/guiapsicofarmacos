@@ -1,0 +1,1631 @@
+{
+ "id": "tcc-i",
+ "nome": "TCC para insônia (TCC-I)",
+ "siglas": [
+  "TCC-I",
+  "CBT-I"
+ ],
+ "sinonimos": [
+  "terapia cognitivo-comportamental para insônia",
+  "restrição do sono",
+  "controle de estímulos",
+  "diário do sono",
+  "insônia crônica",
+  "tratamento não farmacológico da insônia"
+ ],
+ "familia": "cognitivo-comportamental",
+ "resumo": {
+  "o_que_e": "Programa estruturado e breve (em geral 4 a 8 sessões) que corrige os comportamentos e as crenças que mantêm a insônia crônica: tempo excessivo na cama, horários irregulares, associação da cama com vigília, preocupação com o sono e esforço para dormir.",
+  "para_quem": "Adultos de qualquer idade com transtorno de insônia crônica (3 ou mais noites por semana por pelo menos 3 meses), inclusive com comorbidade psiquiátrica ou clínica estável. É o tratamento de primeira linha, antes ou junto de hipnóticos.",
+  "como_se_aplica": "Diário do sono por 1 a 2 semanas define a janela de sono prescrita. A janela é ajustada toda semana pela eficiência do sono. Controle de estímulos, reestruturação de crenças e relaxamento completam o programa. Há tarefa de casa diária.",
+  "o_que_entregar": "Diário do sono, folha da janela de sono, regras de controle de estímulos, caderno de preocupações, registro de pensamentos sobre o sono, cartão para a madrugada e orientações sobre sonolência e direção."
+ },
+ "comparador": {
+  "foco": "Comportamental (regulação do sono) com componente cognitivo (crenças e preocupação sobre o sono)",
+  "n_sessoes": "4 a 8 (típico: 6); formato breve com 2 a 4 sessões curtas",
+  "duracao_sessao": "30 a 60 minutos (a primeira é mais longa)",
+  "frequencia": "Semanal ou quinzenal",
+  "formatos": [
+   "individual",
+   "grupo",
+   "digital"
+  ],
+  "tarefa_de_casa": true,
+  "treino_exigido": "Curso específico de TCC-I com supervisão de casos; protocolo curto e ensinável a quem já conhece TCC",
+  "sus": "raro",
+  "melhor_para": [
+   "Insônia crônica primária ou comórbida a depressão, ansiedade, TEPT, dor ou menopausa",
+   "Retirada de benzodiazepínicos e hipnóticos Z",
+   "Pacientes que preferem evitar fármacos e idosos, nos quais o risco dos hipnóticos é maior"
+  ],
+  "limites": [
+   "Resposta plena leva 4 a 8 semanas e exige adesão ao diário e ao horário fixo de levantar",
+   "A restrição do sono pede cautela em epilepsia, bipolaridade, parassonias e sonolência de risco",
+   "Não resolve apneia, síndrome das pernas inquietas ou transtorno do ritmo circadiano não investigados"
+  ]
+ },
+ "visao_geral": {
+  "origem": "A TCC-I reúne técnicas comportamentais dos anos 1970 e 1980: o controle de estímulos (Bootzin, 1972) e a restrição do tempo na cama (Spielman, 1987), e acrescentou a abordagem cognitiva da preocupação e das crenças sobre o sono (Morin, 1993; Harvey, 2002). Desde a década de 2010 é recomendada como primeira linha para insônia crônica pelo American College of Physicians (2016), pela American Academy of Sleep Medicine (2021) e pela diretriz europeia (2023, grau de recomendação A). As diretrizes da Associação Brasileira do Sono (2010, atualizadas em 2023) também a colocam como tratamento de escolha da insônia crônica.",
+  "modelo": "O modelo dos três P (Spielman) explica por que a insônia cronifica. Fatores predisponentes (tendência a hiperalerta, sono leve, traço ansioso) criam a vulnerabilidade. Fatores precipitantes (estresse, doença, luto, plantões, fármacos) desencadeiam as primeiras noites ruins. Fatores perpetuantes mantêm o quadro mesmo depois que o gatilho passou: o paciente passa mais tempo na cama para compensar, deita e levanta em horários variáveis, cochila, usa a cama para tentar dormir e para se preocupar, e cria crenças catastróficas sobre as consequências do sono ruim. A TCC-I atua só nos perpetuantes, por duas vias: aumenta a pressão de sono e firma o ritmo (restrição do sono e horário fixo de levantar), recondiciona a cama ao sono (controle de estímulos) e reduz o hiperalerta cognitivo e fisiológico (reestruturação, caderno de preocupações e relaxamento).",
+  "conceitos": [
+   {
+    "termo": "Eficiência do sono",
+    "texto": "Tempo total de sono dividido pelo tempo na cama, vezes 100. É a medida que guia o ajuste semanal da janela. Em bons dormidores passa de 85 a 90%."
+   },
+   {
+    "termo": "Janela de sono",
+    "texto": "Intervalo prescrito entre o horário de deitar e o de levantar. Começa curto, próximo do tempo que o paciente realmente dorme, e é ampliado conforme o sono fica consolidado."
+   },
+   {
+    "termo": "Pressão homeostática",
+    "texto": "Quanto mais tempo acordado, maior a propensão a dormir. Ficar muito tempo na cama dilui essa pressão e fragmenta o sono."
+   },
+   {
+    "termo": "Condicionamento",
+    "texto": "Na insônia crônica a cama passa a evocar vigília, frustração e preocupação. O controle de estímulos recondiciona a cama como sinal de sono."
+   },
+   {
+    "termo": "Hiperalerta",
+    "texto": "Ativação fisiológica, emocional e cognitiva persistente, de dia e de noite. Explica o cansaço sem sonolência e a dificuldade de adormecer mesmo exausto."
+   },
+   {
+    "termo": "Crenças disfuncionais sobre o sono",
+    "texto": "Ideias como “preciso de 8 horas ou não funciono” ou “se eu não dormir hoje, o dia amanhã está perdido”. Elevam a ansiedade de desempenho e o esforço de dormir."
+   },
+   {
+    "termo": "Comportamentos de segurança",
+    "texto": "Estratégias que parecem proteger o sono mas o mantêm ruim: cancelar compromissos, ficar mais tempo na cama, cochilar, tomar café para compensar, monitorar o relógio."
+   },
+   {
+    "termo": "Higiene do sono",
+    "texto": "Hábitos que favorecem o sono (cafeína, álcool, luz, ambiente). Necessária, mas sem eficácia comprovada como tratamento isolado da insônia crônica."
+   }
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Insônia",
+   "populacao": "Adultos",
+   "formatos": [
+    "individual",
+    "grupo",
+    "digital"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "Meta-análises e várias diretrizes (europeia 2023, AASM 2021, ACP 2016) a recomendam como primeira linha. Efeito grande no início do sono, na manutenção e na gravidade, mantido meses após o fim, ao contrário dos hipnóticos."
+  },
+  {
+   "condicao": "Insônia",
+   "populacao": "Idosos",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "Eficaz em idosos. Evita benzodiazepínicos e hipnóticos Z, associados a quedas, delirium e prejuízo cognitivo. Na restrição do sono usar janela mínima de 5,5 a 6 horas e vigiar sonolência e quedas."
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Adultos com insônia comórbida",
+   "formatos": [
+    "individual",
+    "digital"
+   ],
+   "evidencia": "B",
+   "papel": "P",
+   "evidencia_texto": "Melhora a insônia e tende a aumentar a remissão da depressão quando associada ao antidepressivo (Manber, 2008). Efeito sobre os sintomas depressivos é de pequeno a moderado."
+  },
+  {
+   "condicao": "Transtornos de ansiedade",
+   "populacao": "Adultos com insônia comórbida",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "P",
+   "evidencia_texto": "Em insônia comórbida a transtornos psiquiátricos a meta-análise de Wu (2015) mostra efeito moderado a grande sobre o sono e pequeno a moderado sobre o transtorno associado."
+  },
+  {
+   "condicao": "TEPT",
+   "populacao": "Adultos com insônia e pesadelos",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "P",
+   "evidencia_texto": "Reduz a insônia em veteranos e civis com TEPT, em ensaios pequenos a moderados. Costuma ser combinada com tratamento focado no trauma e, quando há pesadelos recorrentes, com ensaio de imagens."
+  },
+  {
+   "condicao": "Dependência de benzodiazepínicos",
+   "populacao": "Usuários crônicos de benzodiazepínicos ou hipnóticos Z",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "P",
+   "evidencia_texto": "A TCC-I associada à redução gradual aumenta a taxa de retirada completa em comparação à redução isolada (Baillargeon, 2003), com benefício mantido no seguimento."
+  },
+  {
+   "condicao": "Dor crônica",
+   "populacao": "Adultos com dor persistente e insônia",
+   "formatos": [
+    "individual",
+    "grupo"
+   ],
+   "evidencia": "B",
+   "papel": "S",
+   "evidencia_texto": "Melhora o sono de modo consistente. O efeito sobre a intensidade da dor é pequeno e inconsistente."
+  },
+  {
+   "condicao": "Manutenção bipolar",
+   "populacao": "Transtorno bipolar eutímico com insônia",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "C",
+   "papel": "A",
+   "evidencia_texto": "Ensaios pequenos mostram melhora do sono e do humor. Usar versão modificada, sem restrição agressiva do sono, pelo risco de virada maníaca (Harvey, 2015)."
+  }
+ ],
+ "contraindicacoes": [
+  "Não há contraindicação absoluta à TCC-I. As precauções se concentram na restrição do sono.",
+  "Restrição do sono: não usar ou usar de forma branda (sem janela abaixo de 6 horas, fixando só o horário de levantar) em epilepsia mal controlada, transtorno bipolar com história de mania desencadeada por privação de sono, parassonias graves (sonambulismo violento, transtorno comportamental do sono REM não tratado) e apneia grave não tratada.",
+  "Ocupações de risco (motoristas profissionais, operadores de máquinas, plantonistas em turno noturno): combinar com o paciente a segurança antes de iniciar, pois a sonolência diurna aumenta nas 2 primeiras semanas.",
+  "Idosos frágeis com risco de quedas: janela mínima maior e acompanhamento mais próximo.",
+  "Risco suicida agudo ou depressão grave descompensada: estabilizar o quadro primeiro; a TCC-I pode seguir em paralelo, sem restrição do sono nas primeiras semanas."
+ ],
+ "encaminhar": [
+  "Suspeita de apneia obstrutiva (ronco alto, pausas respiratórias, hipertensão, obesidade, pescoço largo, STOP-Bang de 3 ou mais) ou outro distúrbio do sono: polissonografia e avaliação em medicina do sono antes ou junto da TCC-I.",
+  "Síndrome das pernas inquietas, movimentos periódicos dos membros, narcolepsia, parassonias complexas ou comportamento violento durante o sono: neurologia ou medicina do sono.",
+  "Atraso ou avanço de fase circadiana marcado: tratamento cronobiológico (luz, melatonina em horário adequado) além da TCC-I.",
+  "Insônia que não melhora após TCC-I bem conduzida e com boa adesão: revisar diagnóstico, comorbidades e fármacos antes de rotular como refratária.",
+  "Quando o serviço não dispõe de terapeuta treinado em TCC-I: encaminhar para psicólogo ou médico com formação em TCC-I ou usar a versão breve descrita na seção de consulta curta."
+ ],
+ "formato": {
+  "sessoes": "4 a 8 sessões (típico: 6). Versão breve (BBTI): 2 sessões presenciais e 2 telefonemas curtos, em 4 semanas. Versão digital guiada: 6 a 9 módulos semanais.",
+  "duracao": "30 a 60 minutos por sessão; a primeira costuma durar 60 a 90 minutos",
+  "frequencia": "Semanal nas primeiras 4 a 6 semanas; depois quinzenal ou mensal para manutenção",
+  "modalidades": [
+   "Individual presencial ou por telessaúde",
+   "Grupo de 6 a 10 pacientes",
+   "Digital guiado por terapeuta",
+   "Digital sem guia (menor efeito e menor adesão)"
+  ],
+  "fases": [
+   {
+    "nome": "Avaliação e psicoeducação",
+    "sessoes": "Sessão 1",
+    "objetivo": "Confirmar o diagnóstico, excluir outras causas, explicar o modelo dos três P e iniciar o diário do sono."
+   },
+   {
+    "nome": "Intervenções comportamentais",
+    "sessoes": "Sessões 2 a 4",
+    "objetivo": "Prescrever a janela de sono e o controle de estímulos e ajustar a janela a cada semana pela eficiência."
+   },
+   {
+    "nome": "Intervenções cognitivas e de desativação",
+    "sessoes": "Sessões 3 a 5",
+    "objetivo": "Reduzir preocupação, crenças catastróficas e hiperalerta, com caderno de preocupações, reestruturação e relaxamento."
+   },
+   {
+    "nome": "Consolidação e prevenção de recaída",
+    "sessoes": "Última sessão e reforços",
+    "objetivo": "Fixar a janela final, preparar o plano para noites ruins e, se houver, concluir a retirada do hipnótico."
+   }
+  ]
+ },
+ "roteiro": [
+  {
+   "etapa": "Sessão 1: avaliação e modelo",
+   "objetivo": "Diagnosticar, excluir causas tratáveis e engajar o paciente.",
+   "conteudo": [
+    "Histórico do sono: início, curso, tempo na cama, cochilos, horários, hábitos e fármacos em uso",
+    "Rastrear apneia, síndrome das pernas inquietas, uso de substâncias, dor, depressão e ansiedade",
+    "Aplicar o ISI para linha de base",
+    "Explicar o modelo dos três P e por que ficar mais tempo na cama piora",
+    "Entregar o diário do sono e ensinar o preenchimento",
+    "Orientar o que é essencial em higiene do sono (cafeína, álcool, luz da manhã)"
+   ],
+   "tarefa": "Preencher o diário do sono todas as manhãs por 1 a 2 semanas, sem mudar a rotina.",
+   "materiais": [
+    "diario-sono",
+    "higiene-sono",
+    "isi-indicacao"
+   ],
+   "tecnicas": [
+    "diario-sono-eficiencia",
+    "psicoeducacao-sono"
+   ]
+  },
+  {
+   "etapa": "Sessão 2: janela de sono e controle de estímulos",
+   "objetivo": "Prescrever a janela inicial e as regras de controle de estímulos.",
+   "conteudo": [
+    "Revisar o diário e calcular tempo médio de sono e eficiência",
+    "Escolher o horário fixo de levantar e calcular o horário de deitar",
+    "Ensinar as regras de controle de estímulos",
+    "Alertar sobre sonolência nos primeiros dias e sobre direção",
+    "Combinar o que fazer se não dormir em cerca de 20 minutos"
+   ],
+   "tarefa": "Seguir a janela e as regras todos os dias e continuar o diário.",
+   "materiais": [
+    "janela-sono",
+    "controle-estimulos",
+    "orientacoes-sonolencia"
+   ],
+   "tecnicas": [
+    "restricao-sono",
+    "controle-estimulos"
+   ]
+  },
+  {
+   "etapa": "Sessão 3: ajuste da janela e preocupação",
+   "objetivo": "Ajustar a janela pela eficiência e iniciar o trabalho sobre a preocupação.",
+   "conteudo": [
+    "Calcular a eficiência da semana e decidir o ajuste de 15 minutos",
+    "Resolver dificuldades de adesão",
+    "Apresentar o caderno de preocupações e a hora das preocupações",
+    "Identificar os pensamentos e as crenças mais frequentes sobre o sono"
+   ],
+   "tarefa": "Caderno de preocupações no fim da tarde, todos os dias. Diário e janela mantidos.",
+   "materiais": [
+    "caderno-preocupacoes",
+    "janela-acompanhamento"
+   ],
+   "tecnicas": [
+    "restricao-sono",
+    "reestruturacao-sono"
+   ]
+  },
+  {
+   "etapa": "Sessão 4: crenças e experimentos",
+   "objetivo": "Reestruturar crenças catastróficas e reduzir o monitoramento do sono.",
+   "conteudo": [
+    "Revisar o ajuste da janela",
+    "Aplicar o registro de pensamentos sobre o sono",
+    "Planejar um experimento comportamental (por exemplo, tirar o relógio do quarto ou testar o desempenho após uma noite curta)",
+    "Reduzir os comportamentos de segurança (cochilos, cancelar compromissos, esforço de dormir)"
+   ],
+   "tarefa": "Registro de pensamentos 3 vezes por semana e o experimento combinado.",
+   "materiais": [
+    "registro-pensamentos-sono"
+   ],
+   "tecnicas": [
+    "reestruturacao-sono"
+   ]
+  },
+  {
+   "etapa": "Sessão 5: desativação e retirada de hipnótico",
+   "objetivo": "Treinar relaxamento de dia e, se houver uso crônico, iniciar a redução do hipnótico.",
+   "conteudo": [
+    "Ensinar relaxamento muscular abreviado e respiração lenta",
+    "Ajustar a janela",
+    "Se houver benzodiazepínico ou hipnótico Z, pactuar o esquema de redução gradual"
+   ],
+   "tarefa": "Relaxamento 1 vez por dia, longe da hora de dormir. Redução do hipnótico conforme combinado.",
+   "materiais": [
+    "relaxamento-10min"
+   ],
+   "tecnicas": [
+    "relaxamento-desativacao",
+    "retirada-hipnotico"
+   ]
+  },
+  {
+   "etapa": "Sessão 6: consolidação e prevenção de recaída",
+   "objetivo": "Fixar a janela final e preparar o paciente para noites ruins futuras.",
+   "conteudo": [
+    "Rever o ISI e o diário e comparar com a linha de base",
+    "Definir a janela de manutenção",
+    "Construir o plano para noites ruins e para períodos de estresse",
+    "Combinar retorno de reforço em 4 a 8 semanas"
+   ],
+   "tarefa": "Manter horário fixo de levantar, usar o plano de recaída e voltar em caso de piora que dure mais de 2 semanas.",
+   "materiais": [
+    "plano-recaida",
+    "cartao-madrugada"
+   ],
+   "tecnicas": [
+    "prevencao-recaida-insonia"
+   ]
+  }
+ ],
+ "tecnicas": [
+  {
+   "id": "diario-sono-eficiencia",
+   "nome": "Diário do sono e cálculo da eficiência",
+   "tambem_chamada": [
+    "Automonitoramento do sono",
+    "Consensus Sleep Diary"
+   ],
+   "o_que_e": "Registro diário, feito pelo paciente logo ao acordar, dos horários de deitar e levantar, do tempo para adormecer, dos despertares e da qualidade do sono. Fornece a linha de base, mostra o padrão real (que quase sempre difere da percepção) e permite calcular a eficiência do sono, que decide cada ajuste do tratamento.",
+   "quando_usar": "Desde a avaliação inicial e durante todo o tratamento, de 1 a 2 semanas antes da primeira prescrição de janela até o fim do programa.",
+   "passos": [
+    "Explique ao paciente que a memória da noite piora de manhã e que o diário mostra o que realmente acontece, sem julgamento.",
+    "Entregue a folha e demonstre o preenchimento com um dia de exemplo. Peça que preencha logo ao acordar, com estimativas, sem olhar o relógio durante a noite.",
+    "Oriente os campos: hora em que foi para a cama, tempo estimado para adormecer, número de despertares e tempo total acordado, hora do último despertar, hora em que saiu da cama e qualidade do sono (1 a 5). Inclua cochilos, café, álcool e fármacos.",
+    "Na consulta, some o tempo dormido de cada noite (tempo na cama menos tempo para adormecer menos tempo acordado de madrugada) e calcule a média da semana.",
+    "Calcule o tempo médio na cama e a eficiência: tempo médio dormindo dividido pelo tempo médio na cama, vezes 100.",
+    "Procure padrões: horários irregulares, cochilos, noites muito longas na cama, noites boas depois de noites curtas.",
+    "Devolva o resultado ao paciente em números simples e use-o para definir ou ajustar a janela de sono."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quero saber como as suas noites realmente são, e não como parecem de manhã. Por isso vou pedir um diário simples, que leva 2 minutos, sempre ao acordar."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Mas eu já sei que durmo mal, não preciso escrever."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Concordo que o sono está ruim. O diário não serve para provar isso, serve para achar o ponto onde podemos mexer. Quase sempre aparece algo que a gente não percebe, como a quantidade de horas na cama ou os dias de melhor sono."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Na média, você passa 8 horas na cama e dorme 5 horas e meia. Sua eficiência é de 69%. Esse número vai nos guiar nas próximas semanas."
+    }
+   ],
+   "cuidados": [
+    "O diário não deve virar fonte de ansiedade: sem relógio na mão durante a noite, estimativas aproximadas bastam.",
+    "Pacientes com sono subestimado (insônia paradoxal) podem relatar muito menos sono que o real; trate os números como ponto de partida, não como verdade absoluta.",
+    "Quando o paciente esquece de preencher, recupere pelo menos 5 noites e retome, em vez de adiar o tratamento."
+   ],
+   "versao_curta": "Em consulta de 15 a 30 minutos peça três informações da última semana típica: hora de deitar, hora de levantar e tempo que acha que dorme. Calcule a eficiência de cabeça e peça o diário até o retorno.",
+   "materiais": [
+    "diario-sono",
+    "janela-acompanhamento"
+   ]
+  },
+  {
+   "id": "psicoeducacao-sono",
+   "nome": "Psicoeducação sobre o sono e o modelo da insônia",
+   "tambem_chamada": [
+    "Educação em sono",
+    "Higiene do sono"
+   ],
+   "o_que_e": "Explicação breve, em linguagem simples, de como o sono é regulado (pressão de sono e relógio biológico), de por que a insônia se mantém (modelo dos três P) e de quais hábitos ajudam. Cria a lógica que justifica a restrição do sono e reduz crenças catastróficas. A higiene do sono sozinha não trata a insônia crônica, mas faz parte do pacote.",
+   "quando_usar": "Na primeira sessão e sempre que surgir resistência à restrição do sono, medo de piorar ou expectativa de que o sono precisa ser perfeito.",
+   "passos": [
+    "Use a metáfora da fome: quem belisca o dia inteiro não sente fome na hora da refeição. Quem fica muitas horas na cama não acumula sono suficiente para dormir profundamente.",
+    "Apresente os dois motores do sono: a pressão de sono (cresce com o tempo acordado) e o relógio biológico (regulado por luz, horários e refeições).",
+    "Desenhe o modelo dos três P com o caso do paciente: o que o predispôs, o que desencadeou e o que mantém. Peça que ele aponte os perpetuantes que reconhece.",
+    "Explique que o tratamento mexe só nos fatores que mantêm, não na causa original.",
+    "Revise cafeína (último café até cerca de 8 horas antes de deitar), álcool (ajuda a adormecer, fragmenta a noite), luz da manhã, atividade física, ambiente escuro e fresco, e refeições pesadas à noite.",
+    "Ajuste expectativas: o sono varia, uma noite ruim ocasional é normal e a maioria das pessoas funciona bem com menos de 8 horas.",
+    "Combine que a melhora vem em semanas e que as primeiras 1 a 2 semanas podem ser desconfortáveis."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Pense no sono como fome. Se você belisca o dia todo, na hora do jantar não tem fome. Se você fica 9 horas na cama e só tem sono para 6, o sono sai ralo e picado."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Então devo ficar menos tempo na cama? Isso não vai me deixar mais cansado?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Nos primeiros dias pode dar mais sono de dia, e vamos nos preparar para isso. Em geral, em 2 a 3 semanas o sono fica mais profundo e contínuo, e então ampliamos o tempo na cama aos poucos."
+    }
+   ],
+   "cuidados": [
+    "Não prometa noites perfeitas.",
+    "Evite listas longas de higiene do sono: 3 a 4 mudanças bem escolhidas funcionam melhor que 15.",
+    "Álcool como indutor de sono merece conversa direta, sem moralismo."
+   ],
+   "versao_curta": "Em 2 minutos: “o sono depende de pressão acumulada e de horários regulares; ficar muito tempo na cama dilui a pressão. Vamos fazer o contrário por um tempo.”",
+   "materiais": [
+    "higiene-sono"
+   ]
+  },
+  {
+   "id": "restricao-sono",
+   "nome": "Restrição do sono (terapia de restrição ou compressão do sono)",
+   "tambem_chamada": [
+    "Restrição do tempo na cama",
+    "Janela de sono"
+   ],
+   "o_que_e": "Reduz o tempo na cama até que ele se aproxime do tempo que o paciente realmente dorme. A leve privação resultante aumenta a pressão de sono, consolida o sono em um bloco e quebra o ciclo de ficar acordado na cama. A janela é depois ampliada em passos pequenos, guiada pela eficiência do sono. É o componente comportamental mais potente da TCC-I.",
+   "quando_usar": "Quando o paciente passa mais tempo na cama do que dorme (eficiência abaixo de 85%) e não há contraindicações. Em bipolares, epilépticos e idosos frágeis usar a forma branda, só com horário fixo de levantar.",
+   "passos": [
+    "Confirme que o diário cobre pelo menos 7 noites e que as contraindicações foram avaliadas.",
+    "Calcule o tempo médio de sono do diário (use o sono, não o tempo na cama).",
+    "Defina a janela: tempo médio de sono mais 30 minutos. Nunca abaixo de 5 horas; em idosos e em quem tem risco de acidente use pelo menos 5,5 a 6 horas.",
+    "Escolha com o paciente um horário fixo de levantar, que ele consiga cumprir todos os dias, inclusive fins de semana. Esse horário é a âncora do tratamento.",
+    "Calcule o horário de deitar: horário de levantar menos a janela. Exemplo: levantar às 6h30 com janela de 6 horas leva a deitar à 0h30.",
+    "Oriente que não vá para a cama antes desse horário, mesmo cansado. Antes da hora, fazer atividades calmas fora da cama, com luz baixa.",
+    "Oriente que evite cochilos. Se for inevitável, um cochilo de até 20 a 30 minutos, antes das 15 horas.",
+    "Revise toda semana pela eficiência média: 90% ou mais, ampliar a janela em 15 minutos (antecipando o horário de deitar e mantendo o de levantar); de 85 a 89%, manter; abaixo de 85%, manter ou reduzir 15 minutos se a janela ainda for maior que o sono real e o paciente tolerar. Alguns protocolos usam 85% como limite para ampliar; mantenha o mesmo critério ao longo do tratamento.",
+    "Continue os ajustes semanais até o paciente dormir o tempo que precisa e se sentir bem de dia, em geral com a janela entre 6,5 e 8 horas.",
+    "Nunca deixe a janela abaixo do mínimo, mesmo se a eficiência continuar baixa; nesses casos reavalie o diagnóstico e as contraindicações."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você fica em média 8 horas na cama e dorme 5 horas e meia. Por um tempo vamos deixar você na cama só 6 horas, para que o sono volte a ser profundo e contínuo."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Mas eu já durmo pouco, ainda vou dormir menos?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Na verdade você vai passar menos tempo tentando dormir e mais tempo realmente dormindo. Nos primeiros dias vai bater sono de dia. Isso é esperado e passa. Vamos combinar o horário de levantar às 6h30, todos os dias. Então o horário de deitar é meia-noite e meia."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Se na próxima semana você dormir bem a maior parte do tempo, aumentamos 15 minutos. O tempo na cama cresce conforme o seu sono mostrar que aguenta."
+    }
+   ],
+   "cuidados": [
+    "Avise sobre sonolência diurna, principalmente nas primeiras 2 semanas, e sobre direção e máquinas.",
+    "Não prescreva janela abaixo de 5 horas.",
+    "Em bipolar com história de mania, evite privação de sono: use horário fixo de levantar e janela folgada.",
+    "Reavalie fármacos sedativos em uso que podem mascarar a sonolência."
+   ],
+   "versao_curta": "Em consulta curta: fixe o horário de levantar e defina o horário de deitar para dar uma janela igual ao sono médio relatado mais 30 minutos. Registre os dois horários na receita ou na folha da janela.",
+   "materiais": [
+    "janela-sono",
+    "janela-acompanhamento",
+    "orientacoes-sonolencia"
+   ]
+  },
+  {
+   "id": "controle-estimulos",
+   "nome": "Controle de estímulos",
+   "tambem_chamada": [
+    "Recondicionamento da cama"
+   ],
+   "o_que_e": "Conjunto de regras que reassociam a cama e o quarto ao sono e à sonolência, em vez de vigília, esforço e preocupação. Baseia-se no condicionamento clássico e operante: se a cama é usada para ficar acordado, ela passa a sinalizar vigília.",
+   "quando_usar": "Em todo paciente com insônia crônica, em especial com latência longa ou despertares prolongados, e em quem usa a cama para trabalhar, assistir televisão, mexer no celular ou se preocupar.",
+   "passos": [
+    "Peça que o paciente vá para a cama só quando estiver com sono (olhos pesando, cabeça caindo), não apenas cansado ou por ser “a hora”.",
+    "Use a cama só para dormir e para atividade sexual. Nada de televisão, celular, leitura, trabalho, refeições ou discussões na cama.",
+    "Se não adormecer em cerca de 15 a 20 minutos (estimado, sem olhar o relógio), peça que se levante, vá para outro cômodo e faça algo calmo com luz baixa (ler no sofá, ouvir música suave, tricô).",
+    "Volte para a cama só quando sentir sono. Repita quantas vezes for necessário, durante a noite inteira.",
+    "Levante-se no mesmo horário todos os dias, independente de ter dormido pouco.",
+    "Evite cochilos durante o dia.",
+    "Combine soluções práticas para cenários difíceis: quarto único (cadeira ao lado da cama para sentar), idosos com risco de queda (iluminação suave, caminho livre), parceiro que dorme (avisar antes), moradia pequena.",
+    "Na revisão semanal, peça exemplos reais de noites em que seguiu ou não seguiu as regras e ajuste."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Seu cérebro aprendeu que a cama é o lugar onde você fica acordado, preocupado e frustrado. Vamos desfazer essa ligação."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Mas se eu levantar de madrugada eu perco de vez o sono."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "A ideia é justamente não ficar rolando na cama. Você levanta, fica uns minutos com luz fraca fazendo algo calmo, e volta quando bater o sono. Nas primeiras noites você vai levantar várias vezes, depois isso diminui bastante."
+    }
+   ],
+   "cuidados": [
+    "Levantar de madrugada é difícil e desagradável: valide a dificuldade e planeje o que fazer fora da cama.",
+    "Não use o relógio para medir os 20 minutos; uma estimativa basta.",
+    "Em idosos e pessoas com dificuldade de mobilidade, adapte para sentar ao lado da cama com luz suave."
+   ],
+   "versao_curta": "Em 1 minuto ensine duas regras: cama só para dormir e, se não adormecer em cerca de 20 minutos, levantar e voltar só com sono.",
+   "materiais": [
+    "controle-estimulos",
+    "cartao-madrugada"
+   ]
+  },
+  {
+   "id": "reestruturacao-sono",
+   "nome": "Reestruturação cognitiva sobre o sono e manejo da preocupação",
+   "tambem_chamada": [
+    "Terapia cognitiva para insônia",
+    "Hora das preocupações",
+    "Caderno de preocupações"
+   ],
+   "o_que_e": "Identifica e testa pensamentos e crenças que aumentam a ativação e o esforço de dormir, como “preciso de 8 horas”, “se eu não dormir amanhã será um desastre” e “não controlo meu sono”. Inclui um espaço de tempo à tarde para lidar com as preocupações (caderno de preocupações), de modo que elas não apareçam na cama.",
+   "quando_usar": "Em quem tem preocupação intensa na hora de dormir, medo das consequências do sono ruim, monitoramento do relógio e comportamentos de segurança, ou quando a janela de sono já está ajustada e ainda há hiperalerta.",
+   "passos": [
+    "Peça um exemplo de uma noite ruim recente e investigue o que o paciente pensava e sentia na cama, e como se comportou no dia seguinte.",
+    "Identifique o pensamento ou a crença mais ativadora (por exemplo, “se eu dormir menos de 6 horas não consigo trabalhar”).",
+    "Avalie a evidência: nas últimas semanas, em quantos dias com sono curto houve de fato prejuízo importante? Houve dias bons após noites ruins?",
+    "Construa uma alternativa equilibrada: “eu funciono pior depois de noites ruins, mas dou conta do essencial, e o sono volta ao normal”.",
+    "Planeje um experimento comportamental: por exemplo, medir o desempenho em uma tarefa depois de uma noite curta, ou tirar o relógio do quarto por uma semana e comparar o sono relatado.",
+    "Introduza o caderno de preocupações: 15 a 20 minutos no fim da tarde, longe da cama, em que o paciente escreve cada preocupação e o próximo passo possível.",
+    "Se uma preocupação aparecer na cama, instruir: “já está anotada para amanhã”; sem tentar resolver na cama.",
+    "Reduza comportamentos de segurança (cancelar compromissos, café em excesso, ficar mais tempo na cama) e reavalie o efeito."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Qual foi o pensamento que mais pesou na cama ontem?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Que se eu não dormir agora vou estragar a reunião de amanhã."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos olhar os dados. Na semana passada você dormiu 4 horas na terça. Como foi a quarta?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu estava cansado, mas fiz tudo, até a reunião."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Então um jeito mais exato de dizer seria: “se eu dormir pouco, fico cansado, mas dou conta do que importa”. Parece mais verdadeiro e causa menos tensão?"
+    }
+   ],
+   "cuidados": [
+    "Não tente convencer o paciente: construa a conclusão com os dados dele.",
+    "O caderno de preocupações funciona longe da cama e no mesmo horário; escrever na cama aumenta a ativação.",
+    "Se a preocupação faz parte de ansiedade generalizada, TEPT ou depressão, trate o transtorno de base em paralelo."
+   ],
+   "versao_curta": "Em consulta curta pergunte: “o que passa pela sua cabeça quando não consegue dormir?” e proponha um bloco de 15 minutos à tarde para anotar preocupações e próximo passo.",
+   "materiais": [
+    "registro-pensamentos-sono",
+    "caderno-preocupacoes"
+   ]
+  },
+  {
+   "id": "relaxamento-desativacao",
+   "nome": "Relaxamento e desativação do alerta",
+   "tambem_chamada": [
+    "Relaxamento muscular progressivo abreviado",
+    "Respiração lenta"
+   ],
+   "o_que_e": "Treino de relaxamento muscular e respiração lenta, praticado de dia e à noite, para reduzir a ativação fisiológica que sustenta a insônia. Funciona como complemento: sozinho tem efeito menor que a restrição do sono e o controle de estímulos.",
+   "quando_usar": "Em pacientes com tensão muscular, taquicardia, sensação de corpo em alerta ou ansiedade ao deitar. Não indicado como única intervenção.",
+   "passos": [
+    "Explique que o objetivo é treinar o corpo para baixar a ativação, e não forçar o sono.",
+    "Ensine primeiro em consulta, sentado ou deitado, com ambiente calmo.",
+    "Relaxamento muscular abreviado: contrair cada grupo por 5 segundos e soltar por 20 a 30 segundos, na ordem mãos e antebraços, braços, rosto e cabeça, ombros e pescoço, tronco e abdome, pernas e pés. Em geral são 10 a 15 minutos.",
+    "Respiração diafragmática lenta: inspirar pelo nariz por 4 segundos, soltar pela boca por 6 segundos, em 6 ciclos por minuto, durante 5 minutos.",
+    "Oriente praticar 1 vez por dia, de preferência à tarde ou no começo da noite, longe da hora de dormir, para aprender sem pressão.",
+    "Só depois de dominado, usar uma versão curta na cama, sem expectativa de adormecer.",
+    "Revise na consulta: dificuldades, ansiedade durante o relaxamento, tempo de prática."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Esse treino é como musculação para o relaxamento. Vamos praticar de dia, sem pensar em dormir. À noite ele vai ficando mais fácil."
+    },
+    {
+     "quem": "paciente",
+     "texto": "E se eu tentar na cama e não funcionar?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Se virar mais uma tarefa de dormir, deixa de ajudar. A prática diária é o que conta. Na cama o objetivo é só descansar o corpo."
+    }
+   ],
+   "cuidados": [
+    "Alguns pacientes ficam mais ansiosos ao focar no corpo (trauma, pânico); ofereça respiração ou atenção a sons em vez da contração muscular.",
+    "Não use o relaxamento para postergar a restrição do sono."
+   ],
+   "versao_curta": "Em 3 minutos ensine a respiração 4 e 6: inspirar contando até 4, soltar contando até 6, por 5 minutos, 1 vez ao dia.",
+   "materiais": [
+    "relaxamento-10min"
+   ]
+  },
+  {
+   "id": "retirada-hipnotico",
+   "nome": "Retirada gradual de hipnóticos apoiada pela TCC-I",
+   "tambem_chamada": [
+    "Desmame de benzodiazepínicos e hipnóticos Z com TCC-I"
+   ],
+   "o_que_e": "Combina a redução lenta da dose do hipnótico com o programa de TCC-I, para que o paciente aprenda a dormir sem o fármaco e o sono não piore de forma temporária durante a retirada. Aumenta a taxa de sucesso comparada à redução isolada.",
+   "quando_usar": "Uso crônico de benzodiazepínicos, zolpidem, zopiclona ou outros sedativos para dormir, com desejo do paciente de reduzir e ausência de contraindicação clínica à retirada.",
+   "passos": [
+    "Alinhe o objetivo: reduzir ou parar, e como o plano funciona (redução da dose em paralelo ao treino de sono).",
+    "Comece a TCC-I (diário, janela, controle de estímulos) e estabilize por 2 a 4 semanas antes de iniciar a redução, ou inicie junto em pacientes muito motivados.",
+    "Planeje a redução: em geral 10 a 25% da dose a cada 1 a 2 semanas, mais lenta em uso prolongado ou doses altas. Considere trocar para benzodiazepínico de meia-vida longa quando houver sintomas de retirada importantes.",
+    "Verifique se o uso é diário ou intermitente, a dose real, o horário e o uso de outros sedativos ou de álcool.",
+    "Mantenha a janela de sono e as regras de controle de estímulos durante toda a redução.",
+    "Acompanhe semanalmente: sono, ansiedade, sintomas de retirada (tremor, irritabilidade, sudorese, taquicardia) e ajuste o ritmo.",
+    "Explique que alguns dias de sono pior são esperados e não indicam fracasso.",
+    "Ao zerar a dose, mantenha o seguimento por 4 a 8 semanas e reforce o plano de recaída."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você usa o clonazepam há 4 anos e quer reduzir. Vamos fazer em duas frentes ao mesmo tempo: você aprende a dormir sem o remédio, e o remédio sai devagar, uma fração de cada vez."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Tenho medo de não dormir mais."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Faz sentido ter medo. Por isso a gente começa a TCC-I antes e reduz só um pedaço por vez. Se uma etapa estiver pesada, a gente segura a dose por mais uma ou duas semanas."
+    }
+   ],
+   "cuidados": [
+    "Não retire de forma abrupta em uso crônico: risco de abstinência, crises e rebote.",
+    "Evite trocar um sedativo por outro sem plano.",
+    "Consulte a ficha do fármaco para esquemas de redução específicos."
+   ],
+   "versao_curta": "Em consulta curta, programe 1 redução de 10 a 25% a cada 1 a 2 semanas e reforce horário fixo de levantar e controle de estímulos.",
+   "materiais": [
+    "plano-recaida"
+   ]
+  },
+  {
+   "id": "prevencao-recaida-insonia",
+   "nome": "Prevenção de recaída",
+   "tambem_chamada": [
+    "Plano para noites ruins"
+   ],
+   "o_que_e": "Prepara o paciente para as noites ruins que inevitavelmente voltam, com um plano simples para não reativar os comportamentos que mantêm a insônia e saber quando pedir ajuda.",
+   "quando_usar": "Nas sessões finais do tratamento e nas consultas de reforço.",
+   "passos": [
+    "Revise o ISI e o diário da linha de base e do fim do tratamento e mostre a evolução ao paciente.",
+    "Peça que o paciente nomeie o que mais ajudou.",
+    "Liste situações de risco para recaída: estresse, doença, viagem, plantões, mudança de horário, luto.",
+    "Defina a regra principal: nas noites ruins, manter o horário de levantar, evitar cochilo e não ampliar a janela de sono por conta própria.",
+    "Defina a conduta se a piora durar mais de 2 semanas: retomar o diário, reduzir a janela por 1 a 2 semanas e voltar à consulta.",
+    "Registre os sinais de alerta e o que fazer em cada um (cartão de bolso).",
+    "Marque reforços em 4 a 8 semanas."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vai haver noites ruins de novo, é normal. O que decide o futuro é o que você faz no dia seguinte: levantar no horário, evitar cochilo, seguir a rotina."
+    },
+    {
+     "quem": "paciente",
+     "texto": "E se durar semanas?"
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Se passar de 2 semanas, você volta a preencher o diário e a seguir a janela de antes. E me procura, para ajustarmos juntos."
+    }
+   ],
+   "cuidados": [
+    "Não dê ideia de cura definitiva: fale em controle e retomada rápida.",
+    "Reforço em 4 a 8 semanas reduz recaída."
+   ],
+   "versao_curta": "Entregue o cartão de bolso e combine: nas noites ruins, manter o horário de levantar e não cochilar.",
+   "materiais": [
+    "plano-recaida",
+    "cartao-madrugada"
+   ]
+  }
+ ],
+ "frases_chave": [
+  {
+   "momento": "Avaliação inicial",
+   "frases": [
+    "Em uma noite típica, a que horas você vai para a cama e a que horas levanta?",
+    "Quanto tempo você acha que demora para adormecer? E quanto tempo fica acordado de madrugada?",
+    "O que você faz na cama além de dormir?",
+    "O que você faz de dia para compensar uma noite ruim?",
+    "O sono atrapalha o seu humor, a sua energia ou o seu trabalho? Em que dias?",
+    "Ronca alto? Alguém já disse que você para de respirar durante o sono?"
+   ]
+  },
+  {
+   "momento": "Explicar o tratamento",
+   "frases": [
+    "Quanto mais tempo você passa na cama tentando dormir, mais o seu cérebro associa a cama com ficar acordado.",
+    "Vamos reduzir o tempo na cama para que o sono fique mais profundo e contínuo. Depois aumentamos aos poucos.",
+    "Nas primeiras 1 a 2 semanas pode haver mais sono de dia. É esperado e passa.",
+    "O objetivo é você dormir bem a maior parte das noites, e saber o que fazer nas noites ruins."
+   ]
+  },
+  {
+   "momento": "Resistência e dúvidas",
+   "frases": [
+    "Se você seguir só uma regra, que seja o mesmo horário de levantar todos os dias.",
+    "O que você teme que aconteça se ficar menos tempo na cama?",
+    "Vamos combinar que você testa por 2 semanas e olhamos os números juntos.",
+    "Se não funcionar para você, a gente muda. Mas precisamos dar tempo para ver."
+   ]
+  },
+  {
+   "momento": "Preocupação e crenças",
+   "frases": [
+    "Qual foi o pensamento que apareceu na cama ontem?",
+    "Quantas vezes um sono curto causou o desastre que você temia?",
+    "Se um amigo estivesse no seu lugar, o que você diria a ele?",
+    "Existe algo que dê para resolver hoje à tarde e deixar de pensar na cama?"
+   ]
+  },
+  {
+   "momento": "Retirada de hipnótico",
+   "frases": [
+    "Você gostaria de reduzir o remédio de forma gradual, junto do treino de sono?",
+    "Vamos reduzir um pedaço de cada vez e parar se estiver pesado.",
+    "Alguns dias de sono pior fazem parte do processo e não significam fracasso."
+   ]
+  }
+ ],
+ "na_consulta": {
+  "principio": "Mesmo sem conduzir um protocolo completo de TCC-I, o psiquiatra pode aplicar o núcleo comportamental, no formato breve (BBTI): horário fixo de levantar, janela de sono calculada e duas regras de controle de estímulos. Em geral são 2 consultas de 20 a 30 minutos, com retorno rápido por telefone ou mensagem. Esse núcleo já traz ganho clínico relevante e pode ser feito junto do ajuste farmacológico.",
+  "roteiro": [
+   {
+    "tempo": "3 min",
+    "acao": "Perguntar horário de deitar, de levantar, tempo estimado para adormecer, despertares e cochilos. Calcular a eficiência.",
+    "fala": "Em uma noite típica da última semana, a que horas deita, a que horas levanta e quanto acha que dorme de verdade?"
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Triagem rápida: apneia, síndrome das pernas inquietas, cafeína, álcool, fármacos que causam insônia, depressão ou ansiedade ativas.",
+    "fala": "Ronca alto? Alguém já viu você parar de respirar? Quantos cafés toma por dia e até que horas?"
+   },
+   {
+    "tempo": "5 min",
+    "acao": "Explicar o modelo em linguagem simples e propor a janela.",
+    "fala": "Hoje você fica 8 horas na cama e dorme 5 e meia. Vamos reduzir o tempo na cama para 6 horas, para que o sono volte a ser consolidado."
+   },
+   {
+    "tempo": "5 min",
+    "acao": "Fixar o horário de levantar, calcular o de deitar e entregar o cartão com as 2 regras de controle de estímulos.",
+    "fala": "Levantar às 6h30 todos os dias e deitar à 0h30. Se não pegar no sono em cerca de 20 minutos, levante, faça algo calmo e volte com sono."
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Avisar sobre sonolência, direção e quando ligar. Combinar retorno em 1 a 2 semanas com o diário.",
+    "fala": "Nos primeiros dias pode dar sono de dia. Não dirija se estiver sonolento. Traga o diário no retorno."
+   },
+   {
+    "tempo": "2 min",
+    "acao": "Decidir sobre o fármaco: evitar iniciar hipnótico novo, ou usar de forma curta e com data para suspensão, se o sofrimento for intenso.",
+    "fala": "Vamos usar o remédio por poucas semanas, e o trabalho com os horários é o que vai manter a melhora."
+   }
+  ],
+  "limites": [
+   "Nos casos que exigem restrição mais fina, reestruturação cognitiva ou retirada de hipnótico de uso longo, encaminhe a terapeuta treinado em TCC-I.",
+   "Evite restrição de sono em pacientes bipolares, epilépticos e nos de alto risco de acidente sem acompanhamento próximo.",
+   "Investigue sempre apneia, SPI e fármacos antes de rotular como insônia primária."
+  ]
+ },
+ "medidas": [
+  {
+   "nome": "Índice de Gravidade da Insônia (ISI)",
+   "escala_id": "isi",
+   "uso": "Linha de base, a cada 2 a 4 semanas e ao final. Queda de 8 pontos ou mais é resposta clínica; pontuação abaixo de 8 indica remissão.",
+   "referencia": "Bastien CH, Vallières A, Morin CM. Sleep Med 2001;2(4):297-307."
+  },
+  {
+   "nome": "Diário do sono (eficiência do sono)",
+   "escala_id": null,
+   "uso": "Todos os dias durante o tratamento. A eficiência média semanal guia o ajuste da janela.",
+   "referencia": "Carney CE et al. Sleep 2012;35(2):287-302 (Consensus Sleep Diary).",
+   "onde_obter": "Material de impressão neste módulo, adaptado do conceito do diário de consenso."
+  },
+  {
+   "nome": "Escala de Sonolência de Epworth (ESE-BR)",
+   "escala_id": null,
+   "uso": "Avaliar sonolência diurna antes da restrição do sono e durante as primeiras semanas.",
+   "referencia": "Bertolazi AN et al. J Bras Pneumol 2009;35(9):877-883.",
+   "onde_obter": "Instrumento com direitos autorais: solicitar autorização de uso ao detentor, conforme informado na publicação de validação."
+  },
+  {
+   "nome": "Índice de Qualidade do Sono de Pittsburgh (PSQI-BR)",
+   "escala_id": null,
+   "uso": "Avaliação ampla da qualidade do sono nos últimos 30 dias, útil em comorbidades.",
+   "referencia": "Bertolazi AN et al. Sleep Med 2011;12(1):70-75.",
+   "onde_obter": "Instrumento com direitos autorais da Universidade de Pittsburgh; solicitar autorização de uso conforme a publicação de validação."
+  },
+  {
+   "nome": "STOP-Bang (triagem de apneia)",
+   "escala_id": null,
+   "uso": "Antes de iniciar a restrição do sono.",
+   "referencia": "Chung F, Abdullah HR, Liao P. Chest 2016;149(3):631-638.",
+   "onde_obter": "Questionário de 8 itens de uso livre para fins clínicos."
+  }
+ ],
+ "dificuldades": {
+  "resistencias": [
+   {
+    "situacao": "Medo de piorar com a restrição do sono",
+    "manejo": "Normalizar o medo, explicar a lógica da pressão de sono, combinar um teste de 2 semanas com revisão dos números e permitir uma janela de partida mais folgada, mas nunca abaixo do mínimo."
+   },
+   {
+    "situacao": "Não consegue levantar no horário combinado",
+    "manejo": "Vincular a uma atividade agradável pela manhã, luz natural, apoio de alguém da casa e despertador longe da cama. Se necessário, escolher outro horário, mas mantê-lo fixo."
+   },
+   {
+    "situacao": "Sonolência diurna intensa",
+    "manejo": "Reavaliar apneia e outros distúrbios, alertar sobre direção, adiar redução da janela, evitar cochilos longos. Em risco de acidente, ampliar a janela temporariamente."
+   },
+   {
+    "situacao": "Cochilos frequentes",
+    "manejo": "Pactuar um cochilo curto (20 a 30 minutos, antes das 15 horas) ou nenhum, e usar atividade breve ao ar livre quando bater sono."
+   },
+   {
+    "situacao": "Não preenche o diário",
+    "manejo": "Simplificar para 3 campos, vincular a um hábito matinal (café), usar lembrete no celular, ou retomar pelo menos 5 noites."
+   },
+   {
+    "situacao": "Paciente só quer um remédio",
+    "manejo": "Validar o sofrimento, explicar que o efeito dos hipnóticos some quando parados e que a TCC-I mantém, oferecer uso curto do fármaco junto, com data para suspensão."
+   },
+   {
+    "situacao": "Melhora e abandono precoce",
+    "manejo": "Explicar que o ganho precisa ser consolidado, marcar reforços e deixar o plano de recaída por escrito."
+   },
+   {
+    "situacao": "Insônia paradoxal (sono relatado muito menor que o real)",
+    "manejo": "Evitar restrição agressiva, trabalhar crenças e ansiedade em torno do sono, considerar polissonografia se disponível."
+   }
+  ],
+  "erros": [
+   "Tratar só com higiene do sono, que sozinha não resolve insônia crônica.",
+   "Prescrever janela abaixo de 5 horas.",
+   "Ampliar a janela antes de a eficiência passar do limite definido.",
+   "Variar o horário de levantar nos fins de semana, o que desfaz o efeito da restrição.",
+   "Ignorar apneia, síndrome das pernas inquietas, fármacos e substâncias antes de diagnosticar insônia primária.",
+   "Iniciar hipnótico novo sem plano de suspensão e sem oferecer TCC-I.",
+   "Usar a cama para assistir televisão, trabalhar ou olhar o celular durante o tratamento.",
+   "Dar alta sem plano de recaída."
+  ]
+ },
+ "farmaco": {
+  "interacao": "A TCC-I e os hipnóticos têm efeito aditivo na fase aguda, mas depois do tratamento a monoterapia com TCC-I é igual ou superior à combinação e é a única que mantém o ganho após a suspensão (Morin, 2009; diretriz europeia, 2023). O fármaco, quando necessário, deve ter prazo curto, dose mínima e plano de suspensão, e não deve esconder a sonolência da restrição do sono. Fármacos que causam insônia (estimulantes, bupropiona, fluoxetina, corticoides) devem ser reavaliados antes de concluir que há insônia primária.",
+  "combinacoes": [
+   {
+    "condicao": "Insônia",
+    "tipo": "sequencial",
+    "titulo": "TCC-I e hipnóticos Z",
+    "texto": "Na fase aguda, a associação de TCC-I com zolpidem ou zopiclona acelera a resposta; após o tratamento, a TCC-I isolada mantém melhor o resultado. Use o fármaco por no máximo 4 semanas e programe a suspensão desde o início.",
+    "farmacos": [
+     "zolpidem",
+     "zopiclona"
+    ]
+   },
+   {
+    "condicao": "Dependência de benzodiazepínicos",
+    "tipo": "retirada",
+    "titulo": "TCC-I na retirada de benzodiazepínicos e hipnóticos Z",
+    "texto": "Associar a TCC-I à redução gradual aumenta a taxa de retirada completa e mantém o benefício no seguimento. Reduza 10 a 25% da dose a cada 1 a 2 semanas e mantenha a janela de sono durante todo o processo.",
+    "farmacos": [
+     "clonazepam",
+     "diazepam",
+     "lorazepam",
+     "bromazepam",
+     "alprazolam",
+     "zolpidem",
+     "zopiclona"
+    ]
+   },
+   {
+    "condicao": "Depressão",
+    "tipo": "sinergia",
+    "titulo": "TCC-I com antidepressivo na depressão com insônia",
+    "texto": "Tratar a insônia junto da depressão melhora o sono e tende a aumentar a remissão. Em insônia importante, mirtazapina ou trazodona em dose baixa podem ser usadas por tempo limitado enquanto a TCC-I faz efeito.",
+    "farmacos": [
+     "mirtazapina",
+     "trazodona",
+     "escitalopram",
+     "sertralina"
+    ]
+   },
+   {
+    "condicao": "Insônia",
+    "tipo": "cuidado",
+    "titulo": "Fármacos que causam ou agravam a insônia",
+    "texto": "Antes de iniciar a TCC-I, revise horário e dose de bupropiona, fluoxetina, estimulantes e modafinila. Ajustes de horário (manhã) resolvem parte dos casos.",
+    "farmacos": [
+     "bupropiona",
+     "fluoxetina",
+     "metilfenidato",
+     "lisdexanfetamina",
+     "modafinila"
+    ]
+   },
+   {
+    "condicao": "Insônia",
+    "tipo": "cuidado",
+    "titulo": "Sedação residual e restrição do sono",
+    "texto": "A sedação residual de hipnóticos e de antipsicóticos sedativos prejudica a avaliação da sonolência e da eficiência do sono. Considere ajustar horário e dose e vigie sonolência de dia durante a restrição.",
+    "farmacos": [
+     "quetiapina",
+     "olanzapina",
+     "clonazepam",
+     "trazodona"
+    ]
+   },
+   {
+    "condicao": "Insônia",
+    "tipo": "sequencial",
+    "titulo": "Antagonistas de orexina como ponte curta",
+    "texto": "Daridorexanto e lemborexanto, quando disponíveis, podem servir de ponte curta enquanto a TCC-I faz efeito. A TCC-I segue como primeira linha.",
+    "farmacos": [
+     "daridorexanto",
+     "lemborexanto"
+    ]
+   }
+  ]
+ },
+ "formacao": {
+  "caminho": "A TCC-I é um dos protocolos mais curtos e ensináveis em TCC. O caminho habitual é a formação geral em TCC (cursos de especialização ou formação em TCC reconhecidos pelas associações da área), seguida de curso específico de TCC-I com supervisão de casos reais e revisão de diários e janelas. Para médicos há também a formação em Medicina do Sono, que inclui o manejo não farmacológico da insônia.",
+  "supervisao": "Supervisão com revisão de diários, cálculo de janelas e discussão de ajustes em casos reais é o componente que mais pesa. Procure cursos que incluam pelo menos alguns casos supervisionados.",
+  "regulamentacao": "No Brasil a psicoterapia não tem lei específica de regulamentação. Psicólogos e psiquiatras são os profissionais reconhecidos pelos respectivos conselhos (CFP e CFM) e a ABP defende que a psicoterapia faz parte da formação do psiquiatra. A discussão sobre regulamentação segue no Congresso. Confira sempre o registro profissional e a formação específica do terapeuta.",
+  "onde_encontrar": "Ambulatórios e clínicas de sono de hospitais universitários, serviços de psicologia de hospitais-escola e serviços-escola de universidades, associações de TCC e a Associação Brasileira do Sono. Ao encaminhar, peça profissional com formação específica em TCC-I (e não apenas em TCC geral) que use diário do sono e ajuste de janela.",
+  "sus": "A oferta estruturada de TCC-I é irregular no SUS e muda bastante de município para município. Quando existe, costuma aparecer em ambulatórios universitários, em grupos de psicoeducação do sono conduzidos por psicólogos da rede e em programas de pesquisa. A versão breve conduzida pelo próprio médico pode ser a alternativa mais viável."
+ },
+ "materiais": [
+  {
+   "id": "diario-sono",
+   "titulo": "Diário do sono",
+   "subtitulo": "Preencha toda manhã, ao acordar, durante 2 semanas",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Material original do Guia, adaptado do conceito do Diário de Sono de Consenso (Carney et al., Sleep, 2012).",
+   "quando_entregar": "Na primeira sessão, antes de qualquer prescrição de janela. Peça duas semanas de registros e traga na segunda consulta.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data de início"
+   ],
+   "instrucoes": [
+    "Preencha logo ao acordar, sem olhar o relógio durante a noite. Respostas aproximadas são suficientes.",
+    "Escreva em cada linha a noite que passou. Na linha da data, use o dia em que você acordou.",
+    "Se não souber um número, escreva o que lembrar. Não se preocupe com a exatidão.",
+    "Traga o diário na próxima consulta."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Data",
+      "Hora que fui para a cama",
+      "Demorei para dormir (minutos)",
+      "Acordei de madrugada (vezes)",
+      "Fiquei acordado no total (minutos)",
+      "Hora que acordei de vez",
+      "Hora que saí da cama",
+      "Qualidade do sono (1 ruim a 5 ótimo)",
+      "Cochilo, café, álcool, remédio"
+     ],
+     "pesos": [
+      1.1,
+      1.2,
+      1.3,
+      1.2,
+      1.3,
+      1.2,
+      1.2,
+      1.3,
+      2
+     ],
+     "linhas": [
+      [
+       "Exemplo: 12/03",
+       "23h30",
+       "40",
+       "2",
+       "30",
+       "6h",
+       "6h30",
+       "2",
+       "1 café à tarde"
+      ]
+     ],
+     "linhas_vazias": 14,
+     "altura": "normal"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Como o terapeuta vai usar",
+     "texto": "Na consulta, o tempo que você realmente dorme é calculado somando as noites e comparando com o tempo que você passa na cama. Isso guia o plano de sono.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "janela-sono",
+   "titulo": "Minha janela de sono",
+   "subtitulo": "O plano de horários combinado com o seu terapeuta",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na sessão em que a janela de sono é prescrita (em geral a segunda).",
+   "instrucoes": [
+    "Preencha com o seu terapeuta e cole em um lugar visível, como a porta do quarto.",
+    "O horário de levantar vale todos os dias, inclusive sábado e domingo.",
+    "A janela será ampliada aos poucos, nunca por conta própria."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "Meu plano",
+     "itens": [
+      {
+       "rotulo": "Horário de levantar (todos os dias)",
+       "meia": true
+      },
+      {
+       "rotulo": "Horário de ir para a cama",
+       "meia": true
+      },
+      {
+       "rotulo": "Tempo na cama (janela)",
+       "meia": true
+      },
+      {
+       "rotulo": "Meu tempo médio de sono hoje",
+       "meia": true
+      }
+     ]
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Como funciona",
+     "itens": [
+      "Eu levanto no horário combinado todos os dias, mesmo se dormir pouco.",
+      "Eu só vou para a cama no horário combinado ou depois dele, e só se sentir sono.",
+      "Antes da hora de deitar, faço atividades calmas fora da cama, com luz baixa.",
+      "Evito cochilar. Se precisar, no máximo 20 minutos, antes das 15 horas.",
+      "Todas as manhãs preencho o diário do sono."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Ajustes de cada semana",
+     "colunas": [
+      "Semana",
+      "Dormi em média (horas)",
+      "Fiquei na cama em média (horas)",
+      "Eficiência (%)",
+      "Novo horário de deitar",
+      "Anotações"
+     ],
+     "pesos": [
+      0.9,
+      1.2,
+      1.2,
+      1,
+      1.3,
+      2
+     ],
+     "linhas_vazias": 6,
+     "altura": "alta"
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Se eu não dormir em cerca de 20 minutos",
+     "texto": "Levanto, vou para outro lugar da casa, faço algo calmo com luz baixa e volto para a cama só quando sentir sono. Repito se for preciso.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "janela-acompanhamento",
+   "titulo": "Folha de ajuste semanal da janela de sono",
+   "subtitulo": "Para uso do terapeuta ou do médico na consulta",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Uso interno do profissional para calcular e registrar a eficiência semanal e as decisões de ajuste.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Início do tratamento"
+   ],
+   "instrucoes": [
+    "Eficiência = tempo médio dormindo dividido pelo tempo médio na cama, vezes 100.",
+    "Critério usado neste serviço: 90% ou mais, ampliar 15 minutos; 85 a 89%, manter; abaixo de 85%, manter ou reduzir 15 minutos, sem passar do mínimo (5 horas; 5,5 a 6 em idosos).",
+    "Registre a janela mínima, o horário fixo de levantar e as contraindicações antes de começar."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "Parâmetros do paciente",
+     "itens": [
+      {
+       "rotulo": "Horário fixo de levantar",
+       "meia": true
+      },
+      {
+       "rotulo": "Janela mínima",
+       "meia": true
+      },
+      {
+       "rotulo": "Contraindicações ou cautelas",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Semana a semana",
+     "colunas": [
+      "Semana",
+      "Tempo médio dormindo (h)",
+      "Tempo médio na cama (h)",
+      "Eficiência (%)",
+      "Decisão (ampliar, manter, reduzir)",
+      "Janela nova (h)",
+      "Deitar às"
+     ],
+     "pesos": [
+      0.8,
+      1.2,
+      1.2,
+      1,
+      1.8,
+      1,
+      1
+     ],
+     "linhas_vazias": 8,
+     "altura": "alta"
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Observações clínicas",
+     "linhas": 5
+    }
+   ]
+  },
+  {
+   "id": "controle-estimulos",
+   "titulo": "Regras para a cama voltar a ser lugar de dormir",
+   "subtitulo": "Controle de estímulos em linguagem simples",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na sessão em que a janela de sono é prescrita.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia as regras e marque as que você vai começar a seguir esta semana.",
+    "Tente seguir todas. Se tiver dificuldade em alguma, conte ao seu terapeuta."
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "As regras",
+     "estilo": "caixa",
+     "itens": [
+      "Só vou para a cama quando estiver com sono de verdade, e não só cansado.",
+      "Uso a cama apenas para dormir e para o sexo. Não vejo televisão, não uso o celular, não trabalho, não como, não discuto e não fico me preocupando na cama.",
+      "Se eu não dormir em cerca de 20 minutos (sem olhar o relógio), levanto da cama, vou para outro lugar e faço algo calmo com luz baixa.",
+      "Volto para a cama só quando sentir sono. Se não dormir de novo, repito.",
+      "Levanto sempre no mesmo horário, todos os dias, mesmo se dormi pouco.",
+      "Não cochilo durante o dia. Se for impossível, durmo no máximo 20 minutos, antes das 15 horas."
+     ]
+    },
+    {
+     "tipo": "colunas",
+     "titulo": "Planejo antes",
+     "colunas": [
+      {
+       "titulo": "Onde vou ficar quando levantar de madrugada",
+       "linhas": 2
+      },
+      {
+       "titulo": "O que vou fazer de calmo (ler, música, alongar)",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Importante",
+     "texto": "Nas primeiras noites você pode precisar levantar várias vezes. Isso é esperado e vai diminuindo. O objetivo é reaprender que a cama é lugar de sono.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "higiene-sono",
+   "titulo": "Hábitos que ajudam o sono",
+   "subtitulo": "O que ajuda, o que atrapalha e o que não adianta",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na primeira sessão. Escolha 3 ou 4 itens com o paciente, sem exigir tudo de uma vez.",
+   "instrucoes": [
+    "Circule os 3 ou 4 hábitos que você quer mudar primeiro.",
+    "Mudanças pequenas e mantidas funcionam melhor que muitas mudanças ao mesmo tempo."
+   ],
+   "blocos": [
+    {
+     "tipo": "colunas",
+     "titulo": "Ajuda e atrapalha",
+     "colunas": [
+      {
+       "titulo": "Ajuda",
+       "itens": [
+        "Luz natural pela manhã",
+        "Atividade física regular, longe da hora de dormir",
+        "Horários regulares para refeições, acordar e deitar",
+        "Quarto escuro, silencioso e fresco",
+        "Jantar leve, 2 a 3 horas antes de deitar"
+       ]
+      },
+      {
+       "titulo": "Atrapalha",
+       "itens": [
+        "Café, chá preto, refrigerante de cola, energético após o início da tarde",
+        "Álcool à noite: ajuda a adormecer, mas fragmenta o sono",
+        "Cigarro e vape perto da hora de dormir",
+        "Telas e redes sociais na cama",
+        "Ficar olhando o relógio durante a noite"
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "O que não adianta",
+     "texto": "Passar mais tempo na cama para compensar, dormir mais aos fins de semana e cochilar longo de dia. Tudo isso desregula o relógio do corpo e piora a insônia.",
+     "estilo": "alerta"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Os hábitos que eu vou mudar primeiro",
+     "itens": [
+      {
+       "rotulo": "1",
+       "linhas": 1
+      },
+      {
+       "rotulo": "2",
+       "linhas": 1
+      },
+      {
+       "rotulo": "3",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "caderno-preocupacoes",
+   "titulo": "Caderno de preocupações",
+   "subtitulo": "Hora marcada, longe da cama, para tirar as preocupações da cabeça",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "adaptacao",
+   "creditos": "Material original do Guia, inspirado no procedimento estruturado de resolução de problemas antes de dormir (Carney e Waters, Behav Sleep Med, 2006).",
+   "quando_entregar": "A partir da sessão 3, quando a preocupação na cama é um fator importante.",
+   "instrucoes": [
+    "Reserve 15 a 20 minutos, no fim da tarde ou começo da noite, longe da cama.",
+    "Escreva cada preocupação e o próximo passo possível. Se não houver passo, escreva “não depende de mim hoje”.",
+    "À noite, se a preocupação voltar, diga a si mesmo: “já está no caderno para amanhã”."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Preocupação",
+      "Próximo passo possível",
+      "Quando vou fazer"
+     ],
+     "pesos": [
+      2.2,
+      2.2,
+      1
+     ],
+     "linhas_vazias": 10,
+     "altura": "alta"
+    }
+   ]
+  },
+  {
+   "id": "registro-pensamentos-sono",
+   "titulo": "Registro de pensamentos sobre o sono",
+   "subtitulo": "Para testar os pensamentos que aumentam a ansiedade na hora de dormir",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na sessão 4, com um exemplo preenchido junto do paciente.",
+   "instrucoes": [
+    "Preencha de dia, depois de uma noite difícil, e não na cama.",
+    "Escreva o pensamento exatamente como ele apareceu.",
+    "Dê uma nota de 0 a 10 para o quanto você acredita nele, antes e depois."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Situação (o que aconteceu)",
+      "Pensamento sobre o sono",
+      "Como me senti (0 a 10)",
+      "O que mostra que é verdade",
+      "O que mostra que talvez não seja",
+      "Pensamento mais equilibrado"
+     ],
+     "pesos": [
+      1.5,
+      1.6,
+      1,
+      1.5,
+      1.5,
+      1.7
+     ],
+     "linhas": [
+      [
+       "Exemplo: acordei às 3h",
+       "Vou estragar a reunião de amanhã",
+       "8",
+       "Estarei cansado",
+       "Já dei conta de reuniões após noites curtas",
+       "Estarei cansado, mas consigo fazer o essencial"
+      ]
+     ],
+     "linhas_vazias": 5,
+     "altura": "alta"
+    }
+   ]
+  },
+  {
+   "id": "relaxamento-10min",
+   "titulo": "Relaxamento em 10 minutos",
+   "subtitulo": "Para praticar uma vez por dia, longe da hora de dormir",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na sessão 5, depois de ensinar em consulta.",
+   "instrucoes": [
+    "Pratique sentado ou deitado, em lugar calmo, todos os dias.",
+    "O objetivo é soltar o corpo. Não é preciso dormir.",
+    "Se sentir desconforto ou mais ansiedade, pare e converse com o seu terapeuta."
+   ],
+   "blocos": [
+    {
+     "tipo": "passos",
+     "titulo": "Passo a passo",
+     "itens": [
+      "Sente-se ou deite-se confortavelmente. Feche os olhos.",
+      "Respire devagar: inspire pelo nariz contando até 4 e solte pela boca contando até 6. Repita 6 vezes.",
+      "Aperte as mãos e os antebraços por 5 segundos. Solte e perceba o relaxamento por 20 segundos.",
+      "Faça o mesmo com os braços, depois rosto e testa, ombros e pescoço, barriga e costas, pernas e pés.",
+      "Volte à respiração lenta por mais 2 minutos.",
+      "Abra os olhos devagar."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Minha prática",
+     "colunas": [
+      "Dia",
+      "Fiz? (sim ou não)",
+      "Como me senti depois (0 a 10)",
+      "Observações"
+     ],
+     "pesos": [
+      1,
+      1,
+      1.4,
+      3
+     ],
+     "linhas_vazias": 7,
+     "altura": "normal"
+    }
+   ]
+  },
+  {
+   "id": "orientacoes-sonolencia",
+   "titulo": "Orientações sobre sonolência e segurança",
+   "subtitulo": "Nas primeiras semanas do plano de sono",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Junto da prescrição da janela de sono.",
+   "instrucoes": [
+    "Leia com atenção e guarde este papel."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que pode acontecer",
+     "texto": "Nas primeiras 1 a 2 semanas do plano de sono é comum sentir mais sono de dia, cansaço e irritação. Isso acontece porque o tempo na cama ficou menor. Costuma melhorar quando o sono fica mais profundo."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Para sua segurança",
+     "estilo": "marcador",
+     "itens": [
+      "Não dirija nem opere máquinas se estiver com muito sono.",
+      "Evite tarefas de risco se estiver sonolento.",
+      "Combine com alguém de confiança para ajudar em caso de muito sono.",
+      "Procure luz natural pela manhã e movimente-se durante o dia.",
+      "Evite cochilos longos."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Fale com o seu médico ou terapeuta se",
+     "texto": "o sono de dia estiver muito forte, houver quase acidente, quedas, tristeza que piora, pensamentos de se machucar ou agitação incomum. Em emergência, procure o pronto-socorro ou ligue 192 (SAMU) ou 188 (CVV).",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "plano-recaida",
+   "titulo": "Plano para as noites ruins",
+   "subtitulo": "O que fazer para não deixar uma noite ruim virar insônia de novo",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na última sessão.",
+   "instrucoes": [
+    "Preencha com o seu terapeuta e guarde em local fácil."
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "Nas noites ruins eu vou",
+     "estilo": "caixa",
+     "itens": [
+      "Levantar no mesmo horário de sempre.",
+      "Evitar cochilos durante o dia.",
+      "Manter as regras da cama (só dormir, e levantar se não dormir em cerca de 20 minutos).",
+      "Não ficar mais tempo na cama para compensar.",
+      "Fazer o caderno de preocupações à tarde, se estiver preocupado."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Meu plano pessoal",
+     "itens": [
+      {
+       "rotulo": "Meu horário fixo de levantar",
+       "meia": true
+      },
+      {
+       "rotulo": "Minha janela de sono atual",
+       "meia": true
+      },
+      {
+       "rotulo": "Situações em que a insônia pode voltar",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quem posso procurar se a piora durar mais de 2 semanas",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cartao-madrugada",
+   "titulo": "Cartão de bolso: acordei de madrugada",
+   "subtitulo": "Recorte e guarde na mesinha de cabeceira",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas sessões de controle de estímulos e de prevenção de recaída.",
+   "instrucoes": [
+    "Recorte na linha pontilhada e guarde perto da cama."
+   ],
+   "blocos": [
+    {
+     "tipo": "quadro",
+     "titulo": "Acordei de madrugada. E agora?",
+     "itens": [
+      "Não olho o relógio.",
+      "Respiro devagar: inspiro contando até 4, solto contando até 6.",
+      "Se em cerca de 20 minutos eu não dormir, levanto e vou para outro lugar.",
+      "Faço algo calmo com luz baixa (ler, ouvir música suave).",
+      "Volto para a cama só quando sentir sono.",
+      "Amanhã levanto no mesmo horário de sempre."
+     ],
+     "estilo": "recorte"
+    }
+   ]
+  },
+  {
+   "id": "isi-indicacao",
+   "titulo": "Índice de Gravidade da Insônia (ISI)",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Insomnia Severity Index (ISI)",
+   "referencia": "Bastien CH, Vallières A, Morin CM. Validation of the Insomnia Severity Index as an outcome measure for insomnia research. Sleep Med 2001;2(4):297-307.",
+   "onde_obter": "Instrumento com direitos autorais de Charles M. Morin, distribuído pela Mapi Research Trust. Disponível com aplicação e cálculo de escore na aba Escalas deste guia (Psicometria Clínica). Para uso clínico, siga as condições de uso do detentor.",
+   "motivo": "direitos autorais",
+   "escala_id": "isi"
+  }
+ ],
+ "referencias": [
+  {
+   "id": "riemann2023",
+   "ref": "Riemann D, Espie CA, Altena E, et al. The European Insomnia Guideline: an update on the diagnosis and treatment of insomnia 2023. J Sleep Res 2023;32(6):e14035.",
+   "tipo": "diretriz",
+   "ano": 2023
+  },
+  {
+   "id": "edinger2021",
+   "ref": "Edinger JD, Arnedt JT, Bertisch SM, et al. Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. J Clin Sleep Med 2021;17(2):255-262.",
+   "tipo": "diretriz",
+   "ano": 2021
+  },
+  {
+   "id": "qaseem2016",
+   "ref": "Qaseem A, Kansagara D, Forciea MA, Cooke M, Denberg TD. Management of chronic insomnia disorder in adults: a clinical practice guideline from the American College of Physicians. Ann Intern Med 2016;165(2):125-133.",
+   "tipo": "diretriz",
+   "ano": 2016
+  },
+  {
+   "id": "pinto2010",
+   "ref": "Pinto LR Jr, Alves RC, Caixeta E, et al. New guidelines for diagnosis and treatment of insomnia. Arq Neuropsiquiatr 2010;68(4):666-675.",
+   "tipo": "diretriz",
+   "ano": 2010
+  },
+  {
+   "id": "trauer2015",
+   "ref": "Trauer JM, Qian MY, Doyle JS, Rajaratnam SMW, Cunnington D. Cognitive behavioral therapy for chronic insomnia: a systematic review and meta-analysis. Ann Intern Med 2015;163(3):191-204.",
+   "tipo": "metanalise",
+   "ano": 2015
+  },
+  {
+   "id": "wu2015",
+   "ref": "Wu JQ, Appleman ER, Salazar RD, Ong JC. Cognitive behavioral therapy for insomnia comorbid with psychiatric and medical conditions: a meta-analysis. JAMA Intern Med 2015;175(9):1461-1472.",
+   "tipo": "metanalise",
+   "ano": 2015
+  },
+  {
+   "id": "morin2009",
+   "ref": "Morin CM, Vallières A, Guay B, et al. Cognitive behavioral therapy, singly and combined with medication, for persistent insomnia: a randomized controlled trial. JAMA 2009;301(19):2005-2015.",
+   "tipo": "ensaio",
+   "ano": 2009
+  },
+  {
+   "id": "manber2008",
+   "ref": "Manber R, Edinger JD, Gress JL, et al. Cognitive behavioral therapy for insomnia enhances depression outcome in patients with comorbid major depressive disorder and insomnia. Sleep 2008;31(4):489-495.",
+   "tipo": "ensaio",
+   "ano": 2008
+  },
+  {
+   "id": "baillargeon2003",
+   "ref": "Baillargeon L, Landreville P, Verreault R, et al. Discontinuation of benzodiazepines among older insomniac adults treated with cognitive-behavioural therapy combined with gradual tapering: a randomized trial. CMAJ 2003;169(10):1015-1020.",
+   "tipo": "ensaio",
+   "ano": 2003
+  },
+  {
+   "id": "harvey2015",
+   "ref": "Harvey AG, Soehner AM, Kaplan KA, et al. Treating insomnia improves mood state, sleep, and functioning in bipolar disorder: a pilot randomized controlled trial. J Consult Clin Psychol 2015;83(3):564-577.",
+   "tipo": "ensaio",
+   "ano": 2015
+  },
+  {
+   "id": "spielman1987",
+   "ref": "Spielman AJ, Saskin P, Thorpy MJ. Treatment of chronic insomnia by restriction of time in bed. Sleep 1987;10(1):45-56.",
+   "tipo": "ensaio",
+   "ano": 1987
+  },
+  {
+   "id": "carney2012",
+   "ref": "Carney CE, Buysse DJ, Ancoli-Israel S, et al. The Consensus Sleep Diary: standardizing prospective sleep self-monitoring. Sleep 2012;35(2):287-302.",
+   "tipo": "artigo",
+   "ano": 2012
+  },
+  {
+   "id": "troxel2012",
+   "ref": "Troxel WM, Germain A, Buysse DJ. Clinical management of insomnia with brief behavioral treatment (BBTI). Behav Sleep Med 2012;10(4):266-279.",
+   "tipo": "artigo",
+   "ano": 2012
+  },
+  {
+   "id": "perlis2005",
+   "ref": "Perlis ML, Jungquist C, Smith MT, Posner D. Cognitive Behavioral Treatment of Insomnia: A Session-by-Session Guide. New York: Springer; 2005.",
+   "tipo": "manual",
+   "ano": 2005
+  },
+  {
+   "id": "edinger2015",
+   "ref": "Edinger JD, Carney CE. Overcoming Insomnia: A Cognitive-Behavioral Therapy Approach, Therapist Guide. 2nd ed. New York: Oxford University Press; 2015.",
+   "tipo": "manual",
+   "ano": 2015
+  },
+  {
+   "id": "morin2003",
+   "ref": "Morin CM, Espie CA. Insomnia: A Clinical Guide to Assessment and Treatment. New York: Kluwer Academic/Plenum; 2003.",
+   "tipo": "manual",
+   "ano": 2003
+  }
+ ]
+}

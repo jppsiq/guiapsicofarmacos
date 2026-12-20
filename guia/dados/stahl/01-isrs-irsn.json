@@ -71,9 +71,7 @@
     ],
     "interacoes": [
       "Inibe CYP2D6 e CYP3A4. Meia-vida de 2 a 3 dias; norfluoxetina (ativa), cerca de 2 semanas.",
-      "IMAO: síndrome serotoninérgica fatal; não usar junto nem até 14 dias após o IMAO; iniciar IMAO só 5 semanas após suspender a fluoxetina.",
       "Pode elevar níveis de tricíclicos; cautela na associação e na troca de tricíclico para fluoxetina.",
-      "Tramadol aumenta o risco de convulsões.",
       "Pode deslocar fármacos muito ligados a proteínas (varfarina). Risco de sangramento com anticoagulantes e AINE; AINE podem reduzir a eficácia dos ISRS.",
       "Com sumatriptana ou outros triptanos, raramente fraqueza, hiper-reflexia e incoordenação.",
       "Via CYP2D6: pode reduzir a analgesia da codeína e elevar betabloqueadores, atomoxetina e tioridazina (arritmias).",
@@ -81,9 +79,6 @@
       "Via CYP3A4: eleva alprazolam, buspirona, triazolam, pimozida (QTc) e sinvastatina, atorvastatina e lovastatina (rabdomiólise); pravastatina e fluvastatina não são afetadas."
     ],
     "nao_usar": [
-      "Uso de IMAO.",
-      "Uso de tioridazina.",
-      "Uso de pimozida.",
       "Uso de tamoxifeno.",
       "Alergia comprovada à fluoxetina."
     ],
@@ -105,8 +100,7 @@
       "Depressão atípica (hipersonia, aumento do apetite).",
       "Fadiga e baixa energia.",
       "Comorbidade entre transtorno alimentar e transtorno do humor.",
-      "Quando se deseja administração semanal.",
-      "Crianças com TOC ou depressão."
+      "Quando se deseja administração semanal."
     ],
     "desvantagens": [
       "Anorexia nervosa.",
@@ -124,8 +118,7 @@
       "ISRS talvez levem menos pacientes à remissão que outras classes, como os IRSN."
     ],
     "troca": [
-      "Ao trocar de tricíclico para fluoxetina, cautela: a fluoxetina eleva os níveis do tricíclico.",
-      "Após suspender a fluoxetina, iniciar outro antidepressivo com cautela por até 5 semanas e IMAO só após 5 semanas."
+      "Ao trocar de tricíclico para fluoxetina, cautela: a fluoxetina eleva os níveis do tricíclico."
     ]
   },
   "sertralina": {
@@ -210,8 +203,6 @@
       "Pode causar falso-positivo para benzodiazepínicos na triagem urinária por imunoensaio, inclusive por alguns dias após a suspensão."
     ],
     "nao_usar": [
-      "Uso de IMAO.",
-      "Uso de pimozida.",
       "Uso de tioridazina.",
       "Solução oral concentrada com dissulfiram (contém álcool).",
       "Alergia comprovada à sertralina."
@@ -237,7 +228,6 @@
     ],
     "desvantagens": [
       "Início em ansiosos com insônia.",
-      "Síndrome do intestino irritável comórbida.",
       "Pode exigir titulação."
     ],
     "perolas": [
@@ -285,13 +275,43 @@
     ],
     "tabela": {
       "titulo": "Doses por indicação: liberação imediata e CR (Stahl 2017)",
-      "colunas": ["Indicação", "Dose inicial", "Incremento semanal", "Máximo usual"],
+      "colunas": [
+        "Indicação",
+        "Dose inicial",
+        "Incremento semanal",
+        "Máximo usual"
+      ],
       "linhas": [
-        ["Depressão", "20 mg (CR 25 mg)", "10 mg (CR 12,5 mg)", "50 mg (CR 62,5 mg)"],
-        ["Pânico", "10 mg (CR 12,5 mg)", "10 mg (CR 12,5 mg)", "60 mg (CR 75 mg)"],
-        ["Ansiedade social e outros transtornos de ansiedade", "20 mg (CR 25 mg)", "10 mg (CR 12,5 mg)", "60 mg (CR 75 mg)"],
-        ["Idosos, insuficiência renal ou hepática", "10 mg (CR 12,5 mg)", "Conforme tolerância", "40 mg (CR 50 mg)"],
-        ["Sintomas vasomotores (formulação de 7,5 mg nos EUA)", "7,5 mg ao deitar", "Não se aplica", "7,5 mg"]
+        [
+          "Depressão",
+          "20 mg (CR 25 mg)",
+          "10 mg (CR 12,5 mg)",
+          "50 mg (CR 62,5 mg)"
+        ],
+        [
+          "Pânico",
+          "10 mg (CR 12,5 mg)",
+          "10 mg (CR 12,5 mg)",
+          "60 mg (CR 75 mg)"
+        ],
+        [
+          "Ansiedade social e outros transtornos de ansiedade",
+          "20 mg (CR 25 mg)",
+          "10 mg (CR 12,5 mg)",
+          "60 mg (CR 75 mg)"
+        ],
+        [
+          "Idosos, insuficiência renal ou hepática",
+          "10 mg (CR 12,5 mg)",
+          "Conforme tolerância",
+          "40 mg (CR 50 mg)"
+        ],
+        [
+          "Sintomas vasomotores (formulação de 7,5 mg nos EUA)",
+          "7,5 mg ao deitar",
+          "Não se aplica",
+          "7,5 mg"
+        ]
       ],
       "nota": "Embora se possa subir semanalmente, em geral espera-se algumas semanas para avaliar o efeito. Dose única diária."
     },
@@ -346,9 +366,6 @@
       "Via CYP2D6: reduz a analgesia da codeína e eleva betabloqueadores, atomoxetina e tioridazina; eleva pimozida (associação contraindicada pelo QT)."
     ],
     "nao_usar": [
-      "Uso de IMAO.",
-      "Uso de tioridazina.",
-      "Uso de pimozida.",
       "Uso de tamoxifeno.",
       "Alergia comprovada à paroxetina."
     ],
@@ -466,7 +483,6 @@
       "Via CYP2D6: pode reduzir a analgesia da codeína e elevar betabloqueadores, atomoxetina e tioridazina."
     ],
     "nao_usar": [
-      "Uso de IMAO.",
       "Uso de tioridazina ou pimozida.",
       "Alergia comprovada a citalopram ou escitalopram."
     ],
@@ -574,8 +590,6 @@
       "Risco de sangramento com anticoagulantes e AINE; AINE podem reduzir a eficácia dos ISRS."
     ],
     "nao_usar": [
-      "Uso de IMAO.",
-      "Uso de pimozida.",
       "Alergia comprovada a escitalopram ou citalopram."
     ],
     "advertencias": [
@@ -684,8 +698,6 @@
       "Com triptanos, raramente fraqueza, hiper-reflexia e incoordenação."
     ],
     "nao_usar": [
-      "Uso de IMAO.",
-      "Uso de tioridazina, pimozida, tizanidina, alosetrona ou ramelteona.",
       "Alergia comprovada à fluvoxamina."
     ],
     "advertencias": [
@@ -754,11 +766,23 @@
     ],
     "tabela": {
       "titulo": "Ação conforme a dose (Stahl 2017)",
-      "colunas": ["Dose diária", "Ação predominante"],
+      "colunas": [
+        "Dose diária",
+        "Ação predominante"
+      ],
       "linhas": [
-        ["75 a 225 mg", "Bloqueio potente da recaptação de serotonina em todas as doses; ação dual em alguns pacientes"],
-        ["225 a 375 mg", "Ação dual (serotonina e noradrenalina) na maioria"],
-        ["Acima de 375 mg", "Também bloqueio da recaptação de dopamina em alguns pacientes"]
+        [
+          "75 a 225 mg",
+          "Bloqueio potente da recaptação de serotonina em todas as doses; ação dual em alguns pacientes"
+        ],
+        [
+          "225 a 375 mg",
+          "Ação dual (serotonina e noradrenalina) na maioria"
+        ],
+        [
+          "Acima de 375 mg",
+          "Também bloqueio da recaptação de dopamina em alguns pacientes"
+        ]
       ],
       "nota": "Por isso, não respondedores em doses baixas devem ser testados em doses maiores."
     },
@@ -802,13 +826,10 @@
       "Meia-vida de 3 a 7 horas (metabólito ativo, 9 a 13 horas); alimentos não alteram a absorção; poucas interações conhecidas.",
       "IMAO: não associar nem usar até 14 dias após o IMAO; iniciar IMAO só após 5 meias-vidas (5 a 7 dias).",
       "Tramadol aumenta o risco de convulsões.",
-      "Risco de sangramento com anticoagulantes e AINE.",
       "Cimetidina pode reduzir a depuração e elevar os níveis de venlafaxina.",
       "Pode, teoricamente, reduzir a analgesia da codeína."
     ],
     "nao_usar": [
-      "Glaucoma de ângulo fechado não controlado.",
-      "Uso de IMAO.",
       "Alergia comprovada à venlafaxina."
     ],
     "advertencias": [
@@ -833,8 +854,7 @@
     ],
     "desvantagens": [
       "Sensibilidade a náuseas.",
-      "Hipertensão limítrofe ou não controlada.",
-      "Cardiopatia."
+      "Hipertensão limítrofe ou não controlada."
     ],
     "perolas": [
       "Pode ser eficaz em quem falha com ISRS e é uma das opções preferidas na depressão resistente, inclusive em associações.",
@@ -916,15 +936,10 @@
       "IMAO: não associar nem usar até 14 dias após o IMAO; iniciar IMAO só após 5 meias-vidas (5 a 7 dias).",
       "Tramadol aumenta o risco de convulsões.",
       "Com triptanos, raramente fraqueza, hiper-reflexia e incoordenação.",
-      "Risco de sangramento com anticoagulantes e AINE.",
       "Inibidores potentes do CYP3A4 podem elevar os níveis, de relevância clínica incerta.",
       "Falso-positivo para fenciclidina e anfetamina na triagem urinária por imunoensaio, inclusive por alguns dias após a suspensão."
     ],
-    "nao_usar": [
-      "Glaucoma de ângulo fechado não controlado.",
-      "Uso de IMAO.",
-      "Alergia comprovada à desvenlafaxina ou à venlafaxina."
-    ],
+    "nao_usar": [],
     "advertencias": [
       "Cautela em epilepsia, cardiopatia e bipolares sem estabilizador do humor.",
       "Alertar sobre efeitos ativadores e monitorar ideação suicida, sobretudo em crianças e adolescentes."
@@ -942,7 +957,6 @@
       "Depressão com lentificação.",
       "Depressão atípica.",
       "Depressão com sintomas somáticos, fadiga e dor.",
-      "Depressão com sintomas vasomotores.",
       "Pacientes que não respondem ou não remitem com ISRS; possíveis taxas de remissão maiores que com ISRS."
     ],
     "desvantagens": [
@@ -1037,13 +1051,10 @@
       "Inibidores do CYP1A2 (fluvoxamina) e do CYP2D6 (paroxetina, fluoxetina, quinidina) elevam a duloxetina e podem exigir redução de dose.",
       "Tabagismo induz o CYP1A2 e reduz os níveis, mas não se recomenda ajustar a dose em fumantes.",
       "Via CYP2D6: pode reduzir a analgesia da codeína e elevar betabloqueadores, atomoxetina e tioridazina (arritmias).",
-      "Via CYP1A2, poderia elevar teofilina e clozapina, embora estudos com teofilina não tenham mostrado efeito relevante.",
-      "Risco de sangramento com anticoagulantes e AINE."
+      "Via CYP1A2, poderia elevar teofilina e clozapina, embora estudos com teofilina não tenham mostrado efeito relevante."
     ],
     "nao_usar": [
-      "Glaucoma de ângulo fechado não controlado.",
       "Uso substancial de álcool.",
-      "Uso de IMAO.",
       "Uso de tioridazina.",
       "Alergia comprovada à duloxetina."
     ],

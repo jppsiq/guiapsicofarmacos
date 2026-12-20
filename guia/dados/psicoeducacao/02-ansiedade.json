@@ -5,8 +5,6 @@
    "titulo": "Ansiedade generalizada: o que é e como se trata",
    "subtitulo": "Quando a preocupação passa a mandar no dia",
    "publico": "Paciente e família",
-   "figura": "ciclo-ansiedade",
-   "figura_legenda": "Preocupação, tensão no corpo e tentativas de controle se alimentam num círculo.",
    "blocos": [
     {
      "tipo": "texto",
@@ -14,19 +12,56 @@
      "texto": "Todo mundo se preocupa. No **transtorno de ansiedade generalizada (TAG)**, a preocupação é excessiva, difícil de controlar e dura a maior parte dos dias, por pelo menos 6 meses. Ela pula de um assunto para outro: saúde, dinheiro, trabalho, família.\n\nO corpo acompanha: tensão nos músculos, cansaço, irritação, dificuldade de concentrar e de dormir. É comum a pessoa também ter depressão. O TAG não é frescura nem fraqueza: é uma condição de saúde comum e tratável."
     },
     {
+     "tipo": "figura",
+     "figura": "corpo-ansiedade",
+     "titulo": "Onde a ansiedade aparece no corpo",
+     "legenda": "Tensão nos músculos, cansaço, coração acelerado, estômago embrulhado e sono ruim também fazem parte do TAG."
+    },
+    {
      "tipo": "texto",
      "titulo": "Como funciona o ciclo",
      "texto": "A preocupação parece útil (\"se eu pensar em tudo, fico preparado\"), mas mantém o corpo em alerta. Para aliviar, a pessoa verifica, pede garantias, evita ou adia decisões. O alívio dura pouco e ensina ao cérebro que era preciso se preocupar. O tratamento ajuda a quebrar esse círculo."
     },
     {
-     "tipo": "lista",
+     "tipo": "figura",
+     "figura": "ciclo-ansiedade",
+     "titulo": "O ciclo da preocupação",
+     "legenda": "Preocupação, tensão no corpo e tentativas de controle se alimentam num círculo."
+    },
+    {
+     "tipo": "icones",
      "titulo": "O que ajuda",
      "itens": [
-      "**Terapia cognitivo-comportamental (TCC)**: tão eficaz quanto remédio e com efeito duradouro. Existe em formato individual, em grupo e digital.",
-      "**Remédios**: antidepressivos (como escitalopram, sertralina, venlafaxina, duloxetina) ou pregabalina. A melhora vem em semanas.",
-      "**Relaxamento, respiração e mindfulness** (atenção plena).",
-      "**Exercício físico regular** e **sono** em horários regulares.",
-      "Reduzir **cafeína** (café, energético, refrigerante de cola) e **álcool**."
+      {
+       "icone": "conversa",
+       "t": "Terapia (TCC)",
+       "d": "Tão eficaz quanto remédio, com efeito duradouro. Individual, em grupo ou digital."
+      },
+      {
+       "icone": "remedio",
+       "t": "Remédio",
+       "d": "Antidepressivo (escitalopram, sertralina, venlafaxina, duloxetina) ou pregabalina. Melhora em semanas."
+      },
+      {
+       "icone": "respirar",
+       "t": "Relaxar o corpo",
+       "d": "Respiração lenta, relaxamento e atenção plena."
+      },
+      {
+       "icone": "exercicio",
+       "t": "Exercício",
+       "d": "Atividade física regular, de preferência quase todos os dias."
+      },
+      {
+       "icone": "cama",
+       "t": "Sono regular",
+       "d": "Deitar e levantar em horários parecidos."
+      },
+      {
+       "icone": "cafe",
+       "t": "Menos cafeína e álcool",
+       "d": "Café, energético, refrigerante de cola e bebida aumentam a ansiedade."
+      }
      ]
     },
     {
@@ -72,6 +107,11 @@
      "texto": "Quem tem TAG sente que a preocupação invade o dia inteiro. O **tempo da preocupação** é uma técnica da TCC: em vez de brigar com cada pensamento, você o **adia** para um horário marcado. Com a prática, você percebe que consegue decidir quando se preocupar e que muitas preocupações perdem a força sozinhas."
     },
     {
+     "tipo": "figura",
+     "figura": "pe-tempo-preocupacao",
+     "titulo": "Um horário só para se preocupar"
+    },
+    {
      "tipo": "passos",
      "titulo": "Passo a passo",
      "itens": [
@@ -85,15 +125,47 @@
      ]
     },
     {
+     "tipo": "fluxo",
+     "titulo": "A árvore da preocupação",
+     "texto": "Use no horário marcado, para cada preocupação da lista.",
+     "itens": [
+      {
+       "t": "Qual é a preocupação?",
+       "d": "Escreva em uma frase curta. Ex.: \"E se eu não conseguir pagar a conta de luz?\"",
+       "icone": "lista"
+      },
+      {
+       "t": "É um problema real, que existe agora?",
+       "sim": "siga para a próxima pergunta.",
+       "nao": "é um \"e se...\" sobre o futuro. Anote, reconheça que é só uma possibilidade e deixe ir."
+      },
+      {
+       "t": "Dá para fazer algo sobre isso?",
+       "sim": "escolha um primeiro passo pequeno e concreto.",
+       "nao": "não depende de você agora. Solte e leve a atenção para outra coisa."
+      },
+      {
+       "t": "Dá para fazer agora?",
+       "sim": "faça.",
+       "nao": "marque dia e hora para fazer."
+      },
+      {
+       "t": "Solte a preocupação e volte ao dia",
+       "d": "Faça algo que ocupe as mãos e a atenção: caminhar, cozinhar, conversar, uma tarefa.",
+       "icone": "caminhada"
+      }
+     ]
+    },
+    {
      "tipo": "tabela",
      "titulo": "Minha lista de preocupações",
      "colunas": [
       "Preocupação",
-      "Dá para fazer algo? (sim ou não)",
+      "Dá para agir? (sim/não)",
       "Primeiro passo e quando"
      ],
      "linhas": [],
-     "linhas_vazias": 8
+     "linhas_vazias": 10
     },
     {
      "tipo": "fazer",
@@ -124,6 +196,32 @@
      "tipo": "texto",
      "titulo": "Por que funciona",
      "texto": "Quando a ansiedade sobe, o corpo entra em modo de alerta: o coração acelera e a respiração fica curta e rápida. Respirar rápido demais pode trazer tontura, formigamento e sensação de falta de ar, o que assusta ainda mais.\n\nSoltar o ar **devagar** ativa o sistema de calma do corpo. A respiração lenta não elimina a ansiedade de uma vez, mas ajuda o corpo a sair do modo de alarme e deixa você pensar com mais clareza."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Quando usar",
+     "itens": [
+      {
+       "icone": "sol",
+       "t": "Treino diário",
+       "d": "2 vezes ao dia, quando estiver calmo."
+      },
+      {
+       "icone": "calendario",
+       "t": "Antes do difícil",
+       "d": "Antes de uma consulta, prova, conversa ou viagem."
+      },
+      {
+       "icone": "alerta",
+       "t": "No meio da ansiedade",
+       "d": "Para atravessar o momento, sem fugir dele."
+      },
+      {
+       "icone": "lua",
+       "t": "Na hora de dormir",
+       "d": "Ajuda o corpo a desligar."
+      }
+     ]
     },
     {
      "tipo": "passos",
@@ -157,6 +255,12 @@
      "texto": "A ansiedade é desconfortável, mas não é perigosa. A respiração é uma ferramenta para atravessar o momento, não uma obrigação de fazer a ansiedade desaparecer."
     },
     {
+     "tipo": "figura",
+     "figura": "termometro",
+     "titulo": "Dando nota à ansiedade",
+     "legenda": "Use o termômetro para anotar de 0 (calmo) a 10 (o máximo que já sentiu), antes e depois do treino."
+    },
+    {
      "tipo": "tabela",
      "titulo": "Meu treino da semana",
      "texto": "Anote se treinou e como estava antes e depois.",
@@ -172,6 +276,168 @@
     }
    ],
    "fonte": "CANMAT 2014; NICE CG113 (relaxamento aplicado)"
+  },
+  {
+   "id": "examinar-a-preocupacao",
+   "titulo": "Examinando os pensamentos ansiosos",
+   "subtitulo": "Tratar a preocupação como uma hipótese, não como um fato",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Pensamento não é fato",
+     "texto": "Na ansiedade, a mente costuma **superestimar o perigo** (\"com certeza vai dar errado\") e **subestimar a sua capacidade** de lidar (\"não vou aguentar\"). Esses pensamentos vêm rápido e parecem verdade.\n\nNa TCC, você aprende a parar, escrever o pensamento e examiná-lo como um detetive: quais são as provas? Existe outro jeito de ver? O objetivo não é pensar positivo, e sim pensar de forma **mais realista**."
+    },
+    {
+     "tipo": "figura",
+     "figura": "triangulo-tcc",
+     "titulo": "Pensamento, emoção, corpo e comportamento",
+     "legenda": "O que pensamos muda o que sentimos no corpo e o que fazemos. Mudar o pensamento é uma das portas de entrada."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Perguntas do detetive",
+     "itens": [
+      {
+       "icone": "balanca",
+       "t": "Quais são as provas?",
+       "d": "O que mostra que é verdade? E o que mostra que não é?"
+      },
+      {
+       "icone": "calendario",
+       "t": "Já aconteceu antes?",
+       "d": "Quantas vezes eu temi isso e o pior não veio?"
+      },
+      {
+       "icone": "escudo",
+       "t": "E se acontecer?",
+       "d": "Como eu lidaria? Quem poderia me ajudar?"
+      },
+      {
+       "icone": "conversa",
+       "t": "O que eu diria a um amigo?",
+       "d": "Com o mesmo problema, que conselho eu daria?"
+      },
+      {
+       "icone": "relogio",
+       "t": "Daqui a 1 ano",
+       "d": "Isso ainda vai importar tanto?"
+      },
+      {
+       "icone": "cerebro",
+       "t": "Outra forma de ver",
+       "d": "Qual pensamento é mais equilibrado?"
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu registro de pensamentos",
+     "texto": "Preencha quando a ansiedade subir. Dê nota de 0 a 100 para o quanto acredita no pensamento.",
+     "colunas": [
+      "Situação",
+      "Pensamento ansioso",
+      "Acredito (0 a 100)",
+      "Pensamento mais realista",
+      "Acredito agora (0 a 100)"
+     ],
+     "linhas": [
+      [
+       "Chefe pediu para conversar amanhã",
+       "Vou ser demitido",
+       "90",
+       "Ele costuma chamar para falar de tarefas; nunca tive advertência",
+       "40"
+      ]
+     ],
+     "linhas_vazias": 7
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Lembre",
+     "texto": "Não é preciso ter certeza de que nada ruim vai acontecer. Dá para viver bem com um pouco de incerteza."
+    }
+   ],
+   "fonte": "CANMAT 2014; NICE CG113 (TCC para TAG); modelo cognitivo de Beck"
+  },
+  {
+   "id": "rotina-autocuidado-tag",
+   "titulo": "Rotina que acalma",
+   "subtitulo": "Cuidar do corpo para a mente descansar",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que a rotina importa",
+     "texto": "No TAG o corpo passa o dia em alerta. Hábitos simples, feitos com regularidade, diminuem a tensão de fundo e ajudam o remédio e a terapia a funcionarem melhor. Não precisa mudar tudo de uma vez: escolha um ou dois hábitos por semana."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Hábitos que ajudam",
+     "itens": [
+      {
+       "icone": "exercicio",
+       "t": "Mexer o corpo",
+       "d": "30 minutos de caminhada ou outra atividade, quase todos os dias."
+      },
+      {
+       "icone": "cafe",
+       "t": "Cafeína até o meio da tarde",
+       "d": "Inclui café, chá preto, mate, energético e refrigerante de cola."
+      },
+      {
+       "icone": "alcool",
+       "t": "Pouco ou nenhum álcool",
+       "d": "Alivia na hora e piora a ansiedade no dia seguinte."
+      },
+      {
+       "icone": "cama",
+       "t": "Sono regular",
+       "d": "Mesmo horário para deitar e levantar, inclusive no fim de semana."
+      },
+      {
+       "icone": "celular",
+       "t": "Menos notícias e redes",
+       "d": "Horário limitado, longe da hora de dormir."
+      },
+      {
+       "icone": "respirar",
+       "t": "Pausas de calma",
+       "d": "Respiração lenta 2 vezes ao dia."
+      },
+      {
+       "icone": "familia",
+       "t": "Contato com pessoas",
+       "d": "Conversar com alguém de confiança."
+      },
+      {
+       "icone": "sorriso",
+       "t": "Algo prazeroso",
+       "d": "Um momento do dia só para algo de que você gosta."
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "rotina-dia",
+     "titulo": "Um dia com ritmo",
+     "legenda": "Horários parecidos de acordar, comer, se mexer e dormir ajudam o corpo a sair do modo alerta."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Minha semana",
+     "texto": "Marque o que conseguiu fazer. Não precisa ser perfeito.",
+     "colunas": [
+      "Dia",
+      "Exercício (minutos)",
+      "Café após as 15h? (sim/não)",
+      "Hora de dormir",
+      "Tensão no fim do dia (0 a 10)"
+     ],
+     "linhas_vazias": 7
+    }
+   ],
+   "fonte": "NICE CG113; CANMAT 2014 (mudanças no estilo de vida)"
   }
  ],
  "Transtorno de pânico": [
@@ -180,8 +446,6 @@
    "titulo": "Pânico: o que é e como se trata",
    "subtitulo": "Entender a crise tira boa parte do seu poder",
    "publico": "Paciente e família",
-   "figura": "ciclo-panico",
-   "figura_legenda": "Uma sensação no corpo é lida como perigo, o medo aumenta as sensações, e o círculo gira.",
    "blocos": [
     {
      "tipo": "texto",
@@ -189,18 +453,46 @@
      "texto": "É uma onda de medo intenso que chega ao pico em poucos minutos: coração disparado, falta de ar, tremor, suor, tontura, formigamento, sensação de irrealidade e medo de morrer, de enlouquecer ou de perder o controle.\n\nNo **transtorno de pânico**, as crises aparecem de forma inesperada e a pessoa passa a viver com medo da próxima. Muitas vezes começa a evitar lugares de onde seria difícil sair ou pedir ajuda (ônibus, filas, shopping, ficar sozinha): isso se chama **agorafobia**."
     },
     {
+     "tipo": "figura",
+     "figura": "onda-panico",
+     "titulo": "A crise é uma onda",
+     "legenda": "A crise sobe rápido, chega ao pico em cerca de 10 minutos e depois desce sozinha, mesmo sem você fazer nada."
+    },
+    {
      "tipo": "texto",
      "titulo": "O ciclo do pânico",
      "texto": "Tudo começa com uma sensação comum, como o coração acelerar depois de subir uma escada. A mente interpreta como perigo (\"estou tendo um infarto\"). O medo libera adrenalina, que aumenta as sensações, e a interpretação parece se confirmar. Em minutos, vira uma crise.\n\nA crise é muito desagradável, mas **não é perigosa**: o corpo não consegue manter esse pico por muito tempo e ela passa sozinha, em geral em 10 a 30 minutos."
     },
     {
-     "tipo": "lista",
+     "tipo": "figura",
+     "figura": "ciclo-panico",
+     "titulo": "O ciclo do pânico",
+     "legenda": "Uma sensação no corpo é lida como perigo, o medo aumenta as sensações, e o círculo gira."
+    },
+    {
+     "tipo": "icones",
      "titulo": "O que ajuda",
      "itens": [
-      "**TCC com exposição**: é o tratamento com efeito mais duradouro. Inclui aprender o ciclo do pânico, provocar de propósito as sensações temidas (exposição interoceptiva) e voltar aos lugares evitados.",
-      "**Antidepressivos** (ISRS como sertralina, escitalopram, ou venlafaxina), começando com dose baixa, porque no pânico o corpo é sensível à ativação do início.",
-      "Às vezes um calmante (benzodiazepínico) por algumas semanas, como ponte, **com plano de retirada** combinado desde o início.",
-      "Reduzir cafeína, energéticos e evitar drogas estimulantes."
+      {
+       "icone": "conversa",
+       "t": "TCC com exposição",
+       "d": "O tratamento de efeito mais duradouro: entender o ciclo, enfrentar as sensações e os lugares evitados."
+      },
+      {
+       "icone": "remedio",
+       "t": "Antidepressivo",
+       "d": "Sertralina, escitalopram ou venlafaxina, começando com dose baixa."
+      },
+      {
+       "icone": "relogio",
+       "t": "Calmante só como ponte",
+       "d": "Às vezes por algumas semanas, com plano de retirada combinado desde o início."
+      },
+      {
+       "icone": "cafe",
+       "t": "Menos estimulantes",
+       "d": "Reduzir cafeína e energéticos; evitar drogas estimulantes."
+      }
      ]
     },
     {
@@ -239,9 +531,6 @@
    "titulo": "Perdendo o medo das sensações",
    "subtitulo": "Exposição interoceptiva, passo a passo",
    "publico": "Paciente",
-   "figura": "ciclo-panico",
-   "figura_posicao": "fim",
-   "figura_legenda": "Cada exercício mostra ao cérebro que a sensação é só uma sensação.",
    "blocos": [
     {
      "tipo": "destaque",
@@ -301,6 +590,12 @@
      ]
     },
     {
+     "tipo": "figura",
+     "figura": "onda-panico",
+     "titulo": "O que você vai observar",
+     "legenda": "Depois do exercício, as sensações sobem e depois descem sozinhas. Cada vez que você assiste a isso sem fugir, o medo diminui."
+    },
+    {
      "tipo": "tabela",
      "titulo": "Meu registro",
      "colunas": [
@@ -311,7 +606,7 @@
       "O que aprendi"
      ],
      "linhas": [],
-     "linhas_vazias": 7
+     "linhas_vazias": 10
     }
    ],
    "fonte": "CANMAT 2014; protocolos de TCC para pânico (Barlow e Craske)"
@@ -381,6 +676,32 @@
      ]
     },
     {
+     "tipo": "fluxo",
+     "titulo": "Na hora da exposição",
+     "itens": [
+      {
+       "t": "Chegue ao degrau combinado",
+       "d": "Sem muletas, se possível: sem remédio extra, sem ligar para alguém a cada minuto.",
+       "icone": "caminhada"
+      },
+      {
+       "t": "Dê uma nota ao medo (0 a 10)",
+       "d": "É normal subir no começo. Isso não quer dizer que deu errado.",
+       "icone": "termometro"
+      },
+      {
+       "t": "Fique e observe",
+       "d": "Respire devagar e preste atenção no lugar, nas pessoas, nos sons.",
+       "icone": "respirar"
+      },
+      {
+       "t": "O medo baixou um pouco ou terminei o que planejei?",
+       "sim": "anote o que aprendeu e repita amanhã.",
+       "nao": "fique mais um pouco. Não saia no pico: espere a onda começar a descer."
+      }
+     ]
+    },
+    {
      "tipo": "tabela",
      "titulo": "Minha escada",
      "colunas": [
@@ -390,7 +711,7 @@
       "Medo no fim (0 a 10)"
      ],
      "linhas": [],
-     "linhas_vazias": 8
+     "linhas_vazias": 10
     },
     {
      "tipo": "fazer",
@@ -408,6 +729,97 @@
     }
    ],
    "fonte": "CANMAT 2014; NICE CG159 e CG113"
+  },
+  {
+   "id": "cartao-crise-panico",
+   "titulo": "Na hora da crise de pânico",
+   "subtitulo": "Um roteiro simples e um cartão para levar no bolso",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O objetivo",
+     "texto": "Na crise, a vontade é fugir, pedir socorro ou lutar contra as sensações. Mas brigar com a crise costuma deixá-la mais forte. O objetivo aqui é **atravessar a onda**, lembrando que ela passa sozinha, sem precisar sair correndo do lugar."
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Passo a passo",
+     "itens": [
+      {
+       "t": "Dê nome ao que está acontecendo",
+       "d": "\"É uma crise de pânico. É desconfortável, mas não é perigosa.\"",
+       "icone": "cerebro"
+      },
+      {
+       "t": "Fique onde está, se for seguro",
+       "d": "Sente-se se quiser. Fugir ensina ao cérebro que o lugar era perigoso.",
+       "icone": "casa"
+      },
+      {
+       "t": "Solte o ar devagar",
+       "d": "Inspire contando até 4, segure 2, solte contando até 6. Sem puxar ar demais.",
+       "icone": "respirar"
+      },
+      {
+       "t": "Deixe as sensações virem",
+       "d": "Observe como uma onda: sobe, chega ao pico e desce.",
+       "icone": "relogio"
+      },
+      {
+       "t": "Os sintomas são diferentes das minhas crises de sempre?",
+       "sim": "dor no peito diferente, desmaio, fraqueza de um lado ou fala enrolada: procure atendimento.",
+       "nao": "continue respirando e espere a onda descer.",
+       "alerta": true
+      },
+      {
+       "t": "Depois, volte ao que estava fazendo",
+       "d": "Mesmo que devagar. Isso ensina ao cérebro que você dá conta.",
+       "icone": "caminhada"
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "respiracao",
+     "titulo": "Respiração 4-2-6",
+     "legenda": "Inspire contando até 4, segure até 2, solte o ar devagar contando até 6."
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Para quem está junto",
+     "sim": [
+      "Fale devagar, com voz calma, frases curtas.",
+      "Lembre: \"É uma crise, ela vai passar. Estou aqui.\"",
+      "Respire devagar junto com a pessoa.",
+      "Depois, incentive a pessoa a continuar o que fazia."
+     ],
+     "nao": [
+      "Entrar em pânico junto.",
+      "Tirar a pessoa às pressas de todo lugar difícil.",
+      "Oferecer calmante ou álcool por conta própria."
+     ]
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Estou tendo uma crise de pânico",
+     "icone": "respirar",
+     "texto": "Isso vai passar. Em geral o pico vem em até 10 minutos e depois desce.",
+     "itens": [
+      "É desconfortável, mas não é perigoso.",
+      "Não preciso fugir. Fico onde estou.",
+      "Inspiro em 4, seguro 2, solto em 6.",
+      "Deixo as sensações virem e irem, como uma onda.",
+      "Quando passar, volto ao que estava fazendo.",
+      "Contato de confiança: ____________________"
+     ]
+    }
+   ],
+   "ajuda": [
+    "Dor no peito diferente das crises habituais, que não passa, ou em quem tem doença do coração.",
+    "Falta de ar com lábios roxos, desmaio, fraqueza de um lado do corpo ou fala enrolada.",
+    "Pensamentos de morte ou de se machucar."
+   ],
+   "fonte": "CANMAT 2014; APA 2009; protocolos de TCC para pânico (Barlow e Craske)"
   }
  ],
  "Fobia social": [
@@ -416,8 +828,6 @@
    "titulo": "Ansiedade social: o que é e como se trata",
    "subtitulo": "Muito mais que timidez",
    "publico": "Paciente e família",
-   "figura": "ciclo-ansiedade",
-   "figura_legenda": "Medo de ser julgado, sinais de ansiedade, evitação: um círculo que se fecha.",
    "blocos": [
     {
      "tipo": "texto",
@@ -430,12 +840,36 @@
      "texto": "Para se proteger, a pessoa **evita** ou usa **comportamentos de segurança**: fica calada, não olha nos olhos, ensaia frases, segura o copo com força, bebe para se soltar. Também presta muita atenção em si mesma (\"estou vermelho, estão vendo\").\n\nEssas estratégias dão alívio, mas impedem a pessoa de descobrir que se sairia bem. E, de fora, podem até parecer frieza."
     },
     {
-     "tipo": "lista",
+     "tipo": "ciclo",
+     "titulo": "O ciclo da ansiedade social",
+     "nome": "Ansiedade social",
+     "itens": [
+      "Situação social",
+      "Medo de ser julgado",
+      "Atenção voltada para si",
+      "Muletas e evitação",
+      "Remoer tudo depois"
+     ]
+    },
+    {
+     "tipo": "icones",
      "titulo": "O que ajuda",
      "itens": [
-      "**TCC individual**: é o tratamento com maior efeito. Trabalha os pensamentos de julgamento, a atenção voltada para si e a exposição às situações.",
-      "**Antidepressivos** (como escitalopram, sertralina, paroxetina ou venlafaxina) ou pregabalina, quando a ansiedade é moderada a grave.",
-      "O remédio para o coração chamado propranolol ajuda só quando o medo é **apenas** de se apresentar em público; não trata a ansiedade social mais ampla."
+      {
+       "icone": "conversa",
+       "t": "TCC individual",
+       "d": "O tratamento com maior efeito: pensamentos de julgamento, atenção para fora e exposição."
+      },
+      {
+       "icone": "remedio",
+       "t": "Remédio",
+       "d": "Antidepressivo (escitalopram, sertralina, paroxetina, venlafaxina) ou pregabalina, se moderada a grave."
+      },
+      {
+       "icone": "coracao",
+       "t": "Propranolol",
+       "d": "Ajuda só quando o medo é apenas de se apresentar. Não trata a ansiedade social mais ampla."
+      }
      ]
     },
     {
@@ -481,6 +915,18 @@
      "texto": "São coisas que você faz para não passar vergonha: falar pouco, ensaiar frases, esconder o rosto, usar roupas que escondem o suor, evitar olhar nos olhos, ficar no celular. Parecem proteger, mas fazem você parecer mais distante e impedem de aprender que daria conta sem elas."
     },
     {
+     "tipo": "ciclo",
+     "titulo": "Por que a muleta mantém o medo",
+     "nome": "A muleta",
+     "itens": [
+      "Uso a muleta",
+      "Nada de ruim acontece",
+      "Acho que foi graças a ela",
+      "Não descubro que daria conta",
+      "O medo continua"
+     ]
+    },
+    {
      "tipo": "checklist",
      "titulo": "Quais eu uso?",
      "itens": [
@@ -495,14 +941,33 @@
      ]
     },
     {
-     "tipo": "passos",
+     "tipo": "fluxo",
      "titulo": "Experimento da semana",
      "itens": [
-      "Escolha uma situação social comum e um comportamento de segurança para deixar de lado.",
-      "Escreva o que você teme que aconteça (por exemplo: \"se eu olhar nos olhos, vão perceber que estou nervoso e vão rir\").",
-      "Durante a conversa, leve a atenção **para fora**: o rosto da pessoa, o que ela diz, o ambiente. Menos para o seu corpo.",
-      "Depois, anote o que realmente aconteceu.",
-      "Compare com o que você previa. O que isso ensina?"
+      {
+       "t": "Escolha a situação e a muleta",
+       "d": "Uma situação social comum e um comportamento de segurança para deixar de lado.",
+       "icone": "lista"
+      },
+      {
+       "t": "Escreva o que você teme",
+       "d": "Ex.: \"se eu olhar nos olhos, vão perceber que estou nervoso e vão rir\".",
+       "icone": "cerebro"
+      },
+      {
+       "t": "Leve a atenção para fora",
+       "d": "O rosto da pessoa, o que ela diz, o ambiente. Menos para o seu corpo.",
+       "icone": "conversa"
+      },
+      {
+       "t": "Anote o que realmente aconteceu",
+       "icone": "check"
+      },
+      {
+       "t": "Compare com a previsão",
+       "d": "O que isso ensina? O próximo experimento pode ser um pouco mais difícil.",
+       "icone": "balanca"
+      }
      ]
     },
     {
@@ -515,7 +980,7 @@
       "O que aconteceu"
      ],
      "linhas": [],
-     "linhas_vazias": 6
+     "linhas_vazias": 7
     },
     {
      "tipo": "destaque",
@@ -590,6 +1055,12 @@
      ]
     },
     {
+     "tipo": "figura",
+     "figura": "termometro",
+     "titulo": "Dando nota ao medo",
+     "legenda": "Comece por um degrau na zona amarela, por volta de 3 ou 4. Os degraus da zona vermelha vêm depois."
+    },
+    {
      "tipo": "tabela",
      "titulo": "Minha escada",
      "colunas": [
@@ -599,7 +1070,7 @@
       "Medo no fim (0 a 10)"
      ],
      "linhas": [],
-     "linhas_vazias": 8
+     "linhas_vazias": 10
     },
     {
      "tipo": "fazer",
@@ -617,6 +1088,86 @@
     }
    ],
    "fonte": "CANMAT 2014; NICE CG159 e CG113"
+  },
+  {
+   "id": "familia-ansiedade-social",
+   "titulo": "Como a família pode ajudar na ansiedade social",
+   "subtitulo": "Apoiar sem proteger demais",
+   "publico": "Família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Entender primeiro",
+     "texto": "A pessoa com ansiedade social **quer** se relacionar, mas o medo de ser julgada é mais forte. Não é frescura, falta de educação nem desinteresse pela família.\n\nPor carinho, é comum a família falar por ela, fazer ligações, ir junto a todo lugar ou aceitar que ela nunca apareça nas visitas. Isso alivia hoje, mas mantém o medo. O melhor apoio é **incentivar pequenos passos** e reconhecer o esforço."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Atitudes que ajudam",
+     "itens": [
+      {
+       "icone": "conversa",
+       "t": "Perguntar, não pressionar",
+       "d": "\"Qual passo pequeno você topa essa semana?\""
+      },
+      {
+       "icone": "sorriso",
+       "t": "Elogiar o esforço",
+       "d": "Mesmo que tenha sido pouco ou com ansiedade."
+      },
+      {
+       "icone": "telefone",
+       "t": "Deixar a pessoa falar",
+       "d": "Não responder, pedir ou ligar por ela."
+      },
+      {
+       "icone": "escola",
+       "t": "Apoiar a terapia",
+       "d": "Ajudar a manter as consultas e as tarefas de exposição."
+      },
+      {
+       "icone": "alcool",
+       "t": "Atenção ao álcool",
+       "d": "Beber para se soltar é um sinal de alerta."
+      },
+      {
+       "icone": "coracao",
+       "t": "Paciência",
+       "d": "O progresso vem em degraus, com dias melhores e piores."
+      }
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Faça e evite",
+     "sim": [
+      "Combinar metas pequenas e claras com a pessoa.",
+      "Contar da sua própria vergonha em alguma situação: mostra que é humano.",
+      "Convidar para atividades em grupo pequeno, sem cobrar desempenho."
+     ],
+     "nao": [
+      "Expor a pessoa (\"fala aí, deixa de ser bicho do mato\").",
+      "Criticar ou comparar com irmãos e colegas.",
+      "Resolver tudo por ela para evitar o desconforto."
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "rede-apoio",
+     "titulo": "A rede de apoio",
+     "legenda": "Escrevam juntos quem está mais perto e com quem a pessoa pode treinar os primeiros passos."
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Nosso próximo passo combinado",
+     "linhas_vazias": 4
+    }
+   ],
+   "ajuda": [
+    "A pessoa fala em morrer, em se machucar ou parece sem esperança.",
+    "Uso de álcool ou drogas para conseguir sair de casa ou encontrar pessoas.",
+    "Isolamento completo: deixa de sair, estudar ou trabalhar."
+   ],
+   "fonte": "NICE CG159; CANMAT 2014"
   }
  ],
  "TEPT": [
@@ -632,14 +1183,36 @@
      "texto": "Depois de passar por algo muito ameaçador (violência, acidente grave, assalto, desastre, perda violenta), é comum ficar abalado por algumas semanas. Em parte das pessoas, os sintomas não passam: isso é o **transtorno de estresse pós-traumático (TEPT)**.\n\nO TEPT não é fraqueza nem falta de fé. É o sistema de alarme do cérebro que ficou ligado depois do perigo."
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Os quatro grupos de sintomas",
      "itens": [
-      "**Reviver**: lembranças que invadem, pesadelos, sensação de estar vivendo tudo de novo (flashbacks).",
-      "**Evitar**: lugares, pessoas, conversas ou pensamentos que lembrem o trauma.",
-      "**Mudanças no humor e nos pensamentos**: culpa, vergonha, sensação de que o mundo é perigoso, afastamento das pessoas, dificuldade de sentir alegria.",
-      "**Alerta constante**: sustos fáceis, irritação, dificuldade de dormir e de concentrar."
+      {
+       "icone": "cerebro",
+       "t": "Reviver",
+       "d": "Lembranças que invadem, pesadelos, flashbacks (sentir como se estivesse acontecendo de novo)."
+      },
+      {
+       "icone": "proibido",
+       "t": "Evitar",
+       "d": "Lugares, pessoas, conversas ou pensamentos que lembrem o trauma."
+      },
+      {
+       "icone": "triste",
+       "t": "Humor e pensamentos",
+       "d": "Culpa, vergonha, mundo perigoso, afastamento, pouca alegria."
+      },
+      {
+       "icone": "alerta",
+       "t": "Alerta constante",
+       "d": "Sustos fáceis, irritação, sono ruim, dificuldade de concentrar."
+      }
      ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "janela-tolerancia",
+     "titulo": "A janela de tolerância",
+     "legenda": "Depois do trauma, a pessoa sai com facilidade da janela: fica em alerta demais (agitação, pânico, raiva) ou desligada (vazio, anestesia). O tratamento alarga a janela."
     },
     {
      "tipo": "lista",
@@ -670,6 +1243,12 @@
      ]
     },
     {
+     "tipo": "figura",
+     "figura": "caminho-recuperacao",
+     "titulo": "A recuperação não é uma linha reta",
+     "legenda": "Dias bons e dias ruins se alternam, mas a tendência é melhorar. Datas e lembretes do trauma podem trazer pioras passageiras."
+    },
+    {
      "tipo": "destaque",
      "titulo": "Segurança em primeiro lugar",
      "texto": "Se a situação de violência ainda está acontecendo (por exemplo, em casa), a prioridade é proteger você. Converse com a equipe de saúde, a UBS ou o CAPS sobre a rede de proteção da sua cidade."
@@ -695,6 +1274,12 @@
      "texto": "Quando uma lembrança do trauma invade, o corpo reage como se o perigo estivesse acontecendo agora. As técnicas de **ancoragem** usam os sentidos para mostrar ao cérebro onde você está de verdade: num lugar seguro, no presente. Elas não substituem a terapia do trauma, mas ajudam a atravessar os momentos difíceis."
     },
     {
+     "tipo": "figura",
+     "figura": "janela-tolerancia",
+     "titulo": "Voltar para a janela",
+     "legenda": "A ancoragem ajuda quando você está acima da janela (em alerta demais) ou abaixo dela (desligado, longe)."
+    },
+    {
      "tipo": "passos",
      "titulo": "Técnica 5-4-3-2-1",
      "itens": [
@@ -707,14 +1292,34 @@
      ]
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Outras formas de ancorar",
      "itens": [
-      "Apertar os pés contra o chão e sentir o peso do corpo na cadeira.",
-      "Segurar algo frio (gelo, uma lata gelada) ou lavar o rosto com água fria.",
-      "Ter no bolso um objeto com textura ou um cheiro agradável.",
-      "Respirar devagar, soltando o ar mais longo do que puxa.",
-      "Descrever em voz alta, com detalhes, o que está fazendo."
+      {
+       "icone": "mao",
+       "t": "Sentir o corpo",
+       "d": "Apertar os pés no chão, sentir o peso na cadeira."
+      },
+      {
+       "icone": "agua",
+       "t": "Algo frio",
+       "d": "Segurar gelo ou uma lata gelada, lavar o rosto."
+      },
+      {
+       "icone": "chave",
+       "t": "Objeto de bolso",
+       "d": "Uma textura ou um cheiro agradável sempre com você."
+      },
+      {
+       "icone": "respirar",
+       "t": "Soltar o ar devagar",
+       "d": "Soltar mais longo do que puxar."
+      },
+      {
+       "icone": "conversa",
+       "t": "Narrar em voz alta",
+       "d": "Descrever com detalhes o que está fazendo agora."
+      }
      ]
     },
     {
@@ -723,15 +1328,29 @@
      "texto": "Se a pessoa estiver num flashback, chame pelo nome com voz calma, diga onde ela está e que está segura. Avise antes de tocar; um toque de surpresa pode assustar. Não force a falar do trauma."
     },
     {
+     "tipo": "cartao",
+     "titulo": "Estou seguro agora",
+     "icone": "escudo",
+     "texto": "Se uma lembrança invadir:",
+     "itens": [
+      "Pés no chão. Sinta o peso do corpo.",
+      "5 coisas que vejo, 4 que toco, 3 sons, 2 cheiros, 1 gosto.",
+      "Solte o ar devagar, mais longo do que puxa.",
+      "Meu nome é ______. Hoje é ______. Estou em ______.",
+      "Isso é uma lembrança. Já passou. Estou seguro agora.",
+      "Pessoa para chamar: ____________________"
+     ]
+    },
+    {
      "tipo": "tabela",
      "titulo": "Meus gatilhos e o que me ajuda",
      "colunas": [
       "Gatilho (o que me lembra)",
-      "Como percebo que estou saindo do presente",
+      "Sinal de que saio do presente",
       "O que me ajuda a voltar"
      ],
      "linhas": [],
-     "linhas_vazias": 5
+     "linhas_vazias": 6
     }
    ],
    "fonte": "ISTSS 2019; NICE NG116 (abordagem de estabilização)"
@@ -746,6 +1365,11 @@
      "tipo": "texto",
      "titulo": "Por que o sono piora",
      "texto": "No TEPT o corpo fica em alerta, como um vigia que não pode dormir. Pesadelos fazem a pessoa ter medo de pegar no sono, e o cansaço deixa os sintomas do dia mais fortes. Melhorar o sono ajuda na recuperação."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pressao-sono",
+     "titulo": "Por que o horário regular ajuda"
     },
     {
      "tipo": "fazer",
@@ -765,6 +1389,32 @@
      ]
     },
     {
+     "tipo": "fluxo",
+     "titulo": "Se acordar de um pesadelo",
+     "itens": [
+      {
+       "t": "Acenda a luz",
+       "d": "Olhe o quarto e diga onde está, que dia é e que está seguro.",
+       "icone": "luz"
+      },
+      {
+       "t": "Ancore no corpo",
+       "d": "Pés no chão, um gole de água fria, respiração lenta.",
+       "icone": "agua"
+      },
+      {
+       "t": "Ainda muito agitado depois de uns 20 minutos?",
+       "sim": "levante, vá para outro cômodo e faça algo calmo com luz fraca; volte quando tiver sono.",
+       "nao": "volte a deitar e deixe o sono vir, sem tentar forçar."
+      },
+      {
+       "t": "De manhã, anote no diário",
+       "d": "Leve o diário para a consulta.",
+       "icone": "lista"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "titulo": "Tratamentos para pesadelos",
      "texto": "Existe uma terapia específica, a **terapia de ensaio de imagens**: com o terapeuta, você reescreve o pesadelo com um final diferente e ensaia a nova versão acordado, alguns minutos por dia. Com o tempo, os pesadelos diminuem.\n\nHá também remédio que pode ajudar nos pesadelos em alguns casos. Converse com a equipe; não use calmantes por conta própria, porque eles não ajudam o TEPT e podem causar dependência."
@@ -777,13 +1427,107 @@
       "Hora que deitei",
       "Hora que acordei",
       "Pesadelos (quantos)",
-      "Como me senti de manhã (0 a 10)"
+      "Disposição de manhã (0 a 10)"
      ],
      "linhas": [],
-     "linhas_vazias": 7
+     "linhas_vazias": 14,
+     "texto": "Preencha de manhã, por duas semanas."
     }
    ],
    "fonte": "VA/DoD 2023; AASM 2018 (pesadelos); NICE NG116"
+  },
+  {
+   "id": "familia-tept",
+   "titulo": "Convivendo com quem tem TEPT",
+   "subtitulo": "Guia para a família e pessoas próximas",
+   "publico": "Família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que está acontecendo",
+     "texto": "Depois de um trauma, o alarme do cérebro pode ficar ligado. A pessoa pode se assustar com facilidade, ficar irritada, evitar lugares, se afastar ou parecer \"desligada\". Isso é parte do TEPT, **não é falta de amor pela família** nem má vontade.\n\nO apoio das pessoas próximas é um dos fatores que mais ajudam na recuperação."
+    },
+    {
+     "tipo": "figura",
+     "figura": "janela-tolerancia",
+     "titulo": "Alerta demais ou desligado",
+     "legenda": "Quando a pessoa sai da janela, fica agitada ou ausente. Nessa hora, calma e segurança ajudam mais que conversa longa."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Como ajudar",
+     "itens": [
+      {
+       "icone": "escudo",
+       "t": "Segurança",
+       "d": "Rotina previsível, ambiente calmo, avisar antes de tocar."
+      },
+      {
+       "icone": "conversa",
+       "t": "Escutar sem forçar",
+       "d": "Deixe a pessoa contar quando e quanto quiser."
+      },
+      {
+       "icone": "medico",
+       "t": "Apoiar o tratamento",
+       "d": "Terapia focada no trauma é o que mais funciona."
+      },
+      {
+       "icone": "calendario",
+       "t": "Datas difíceis",
+       "d": "Aniversários do trauma podem trazer piora: planejem juntos."
+      },
+      {
+       "icone": "alcool",
+       "t": "Atenção ao álcool",
+       "d": "Beber para dormir ou esquecer é sinal de alerta."
+      },
+      {
+       "icone": "coracao",
+       "t": "Cuide de você",
+       "d": "Conviver com o TEPT cansa. Procure apoio também."
+      }
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Faça e evite",
+     "sim": [
+      "Chamar pelo nome e dizer onde a pessoa está, se ela parecer longe.",
+      "Combinar um sinal para quando ela precisar de um tempo sozinha.",
+      "Reconhecer pequenos avanços."
+     ],
+     "nao": [
+      "Dizer \"já passou, esquece isso\".",
+      "Pedir detalhes do trauma por curiosidade.",
+      "Tomar a irritação como algo pessoal (sem aceitar agressão: se houver violência, proteja-se)."
+     ]
+    },
+    {
+     "tipo": "semaforo",
+     "titulo": "Sinais para acompanhar",
+     "verde": [
+      "Dorme razoavelmente, mantém algumas atividades e contatos.",
+      "Consegue voltar ao presente com ancoragem."
+     ],
+     "amarelo": [
+      "Pesadelos quase todas as noites, isolamento crescente.",
+      "Mais álcool ou irritação que o habitual.",
+      "Piora perto de datas lembrete: avisar a equipe."
+     ],
+     "vermelho": [
+      "Fala em morrer ou se machucar.",
+      "Agressividade ou risco de violência.",
+      "Flashbacks longos em que perde a noção de onde está."
+     ]
+    }
+   ],
+   "ajuda": [
+    "Pensamentos de morte ou de se machucar.",
+    "Risco atual de violência ou ameaça à segurança de alguém da casa.",
+    "Uso de álcool ou drogas fora de controle."
+   ],
+   "fonte": "NICE NG116; VA/DoD 2023; ISTSS 2019"
   }
  ],
  "TOC": [
@@ -792,8 +1536,6 @@
    "titulo": "TOC: o que é e como se trata",
    "subtitulo": "Obsessões, compulsões e o círculo que as prende",
    "publico": "Paciente e família",
-   "figura": "ciclo-toc",
-   "figura_legenda": "A obsessão traz angústia, a compulsão alivia por pouco tempo, e o alívio fortalece a próxima obsessão.",
    "blocos": [
     {
      "tipo": "texto",
@@ -806,35 +1548,57 @@
      "texto": "A obsessão traz angústia. A compulsão alivia por alguns minutos. Esse alívio ensina ao cérebro que o ritual era necessário, e na próxima vez a obsessão volta mais forte. O tratamento ensina a quebrar o círculo."
     },
     {
-     "tipo": "lista",
+     "tipo": "figura",
+     "figura": "ciclo-toc",
+     "titulo": "O círculo do TOC",
+     "legenda": "A obsessão traz angústia, a compulsão alivia por pouco tempo, e o alívio fortalece a próxima obsessão."
+    },
+    {
+     "tipo": "icones",
      "titulo": "O que ajuda",
      "itens": [
-      "**Exposição com prevenção de resposta (EPR)**: a forma de TCC mais eficaz no TOC. Você enfrenta aos poucos o que dá medo sem fazer o ritual.",
-      "**Antidepressivos ISRS** (como sertralina, fluoxetina, fluvoxamina, escitalopram): no TOC, costumam ser usados em **doses mais altas** e por **mais tempo** que na depressão.",
-      "Se a melhora for parcial, a equipe pode ajustar a dose, trocar o remédio ou acrescentar outro.",
-      "Envolver a família, para diminuir a participação nos rituais."
+      {
+       "icone": "escudo",
+       "t": "EPR",
+       "d": "Exposição com prevenção de resposta: a forma de TCC mais eficaz no TOC."
+      },
+      {
+       "icone": "remedio",
+       "t": "ISRS",
+       "d": "Sertralina, fluoxetina, fluvoxamina, escitalopram: doses mais altas e por mais tempo que na depressão."
+      },
+      {
+       "icone": "medico",
+       "t": "Próximas etapas",
+       "d": "Se a melhora for parcial: ajustar a dose, trocar ou acrescentar outro remédio."
+      },
+      {
+       "icone": "familia",
+       "t": "Família junto",
+       "d": "Diminuir aos poucos a participação nos rituais."
+      }
      ]
     },
     {
-     "tipo": "tabela",
+     "tipo": "linha_tempo",
      "titulo": "O que esperar do remédio",
-     "colunas": [
-      "Tempo",
-      "O que acontece"
-     ],
-     "linhas": [
-      [
-       "Primeiras semanas",
-       "Efeitos colaterais leves podem aparecer e costumam diminuir."
-      ],
-      [
-       "8 a 12 semanas em dose adequada",
-       "Tempo necessário para saber se o remédio funciona."
-      ],
-      [
-       "Depois da resposta",
-       "Manter por 1 a 2 anos; a retirada é lenta e com a EPR em andamento."
-      ]
+     "itens": [
+      {
+       "quando": "Primeiras semanas",
+       "o_que": "Efeitos colaterais leves podem aparecer e costumam diminuir."
+      },
+      {
+       "quando": "8 a 12 semanas",
+       "o_que": "Tempo, já em dose adequada, para saber se o remédio funciona."
+      },
+      {
+       "quando": "Depois da resposta",
+       "o_que": "Manter por 1 a 2 anos."
+      },
+      {
+       "quando": "Retirada",
+       "o_que": "Lenta, combinada com a equipe, de preferência com a EPR em andamento."
+      }
      ]
     },
     {
@@ -876,6 +1640,32 @@
      ]
     },
     {
+     "tipo": "fluxo",
+     "titulo": "Quando vier a vontade de fazer o ritual",
+     "itens": [
+      {
+       "t": "Perceba e dê nome",
+       "d": "\"Isso é o TOC falando, não um aviso de perigo.\"",
+       "icone": "cerebro"
+      },
+      {
+       "t": "Não faça o ritual",
+       "d": "Nem disfarçado: sem lavar \"só um pouquinho\", sem rezar mentalmente, sem pedir confirmação.",
+       "icone": "proibido"
+      },
+      {
+       "t": "Deixe a angústia subir e descer",
+       "d": "Observe, sem brigar com o pensamento. Ela diminui sozinha.",
+       "icone": "relogio"
+      },
+      {
+       "t": "Acabei fazendo o ritual?",
+       "sim": "sem culpa: refaça a exposição logo depois.",
+       "nao": "anote no registro e comemore o esforço."
+      }
+     ]
+    },
+    {
      "tipo": "tabela",
      "titulo": "Exemplo (medo de contaminação)",
      "colunas": [
@@ -912,7 +1702,7 @@
       "Angústia no fim (0 a 10)"
      ],
      "linhas": [],
-     "linhas_vazias": 7
+     "linhas_vazias": 10
     },
     {
      "tipo": "fazer",
@@ -934,13 +1724,17 @@
    "titulo": "Como a família pode ajudar no TOC",
    "subtitulo": "Apoiar a pessoa sem alimentar os rituais",
    "publico": "Família",
-   "figura": "ciclo-toc",
-   "figura_legenda": "Participar do ritual alivia hoje, mas faz o círculo girar mais forte amanhã.",
    "blocos": [
     {
      "tipo": "texto",
      "titulo": "O que é acomodação",
      "texto": "Por carinho, para evitar brigas ou para acabar logo com o sofrimento, muitas famílias acabam participando dos rituais: respondem a mesma pergunta muitas vezes, lavam as coisas do jeito exigido, verificam a porta junto, mudam a rotina da casa. Isso se chama **acomodação familiar**.\n\nA acomodação alivia na hora, mas mantém o TOC forte. Reduzi-la aos poucos, junto com o tratamento, ajuda muito na melhora."
+    },
+    {
+     "tipo": "figura",
+     "figura": "ciclo-toc",
+     "titulo": "Por que participar do ritual piora",
+     "legenda": "Participar do ritual alivia hoje, mas faz o círculo girar mais forte amanhã."
     },
     {
      "tipo": "fazer",
@@ -973,10 +1767,38 @@
      ]
     },
     {
+     "tipo": "escala",
+     "titulo": "Diminuindo a participação aos poucos",
+     "texto": "Cada degrau é combinado com a pessoa e com o terapeuta. Só avance quando o anterior estiver firme.",
+     "itens": [
+      {
+       "nivel": "1",
+       "texto": "Hoje: participo de quase todos os rituais."
+      },
+      {
+       "nivel": "2",
+       "texto": "Escolhemos juntos **uma** acomodação para reduzir."
+      },
+      {
+       "nivel": "3",
+       "texto": "Respondo à pergunta repetida só uma vez e depois uso a frase combinada."
+      },
+      {
+       "nivel": "4",
+       "texto": "Não respondo nem verifico; acolho com carinho e confiança."
+      },
+      {
+       "nivel": "5",
+       "texto": "A pessoa enfrenta sozinha e eu elogio o esforço."
+      }
+     ],
+     "sentido": "neutro"
+    },
+    {
      "tipo": "anotar",
      "titulo": "Nosso plano combinado",
      "texto": "Qual acomodação vamos reduzir primeiro, como e a partir de quando.",
-     "linhas_vazias": 5
+     "linhas_vazias": 6
     }
    ],
    "ajuda": [
@@ -985,6 +1807,118 @@
     "A pessoa deixa de comer, beber ou dormir por causa dos rituais."
    ],
    "fonte": "CANMAT 2014; NICE CG31 (envolvimento da família); pesquisas sobre acomodação familiar no TOC"
+  },
+  {
+   "id": "remedio-no-toc",
+   "titulo": "O remédio no TOC",
+   "subtitulo": "Por que a dose é maior e o tempo de espera, mais longo",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Como o remédio ajuda",
+     "texto": "Os remédios de primeira escolha no TOC são os antidepressivos do tipo **ISRS** (como sertralina, fluoxetina, fluvoxamina, escitalopram e paroxetina) e a clomipramina. Eles **não viciam** e não mudam a personalidade.\n\nNo TOC, costumam ser usados em **doses mais altas** que na depressão, e a melhora vem **mais devagar**. Por isso é comum achar que \"não está funcionando\" cedo demais."
+    },
+    {
+     "tipo": "figura",
+     "figura": "curva-remedio",
+     "titulo": "Efeitos colaterais primeiro, melhora depois",
+     "legenda": "Os efeitos colaterais costumam aparecer no início e diminuir. A melhora do TOC cresce devagar, ao longo de semanas a meses."
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "O que esperar",
+     "itens": [
+      {
+       "quando": "Primeiras semanas",
+       "o_que": "Dose sobe aos poucos. Enjoo, sono ou inquietação leves podem aparecer."
+      },
+      {
+       "quando": "4 a 6 semanas",
+       "o_que": "Às vezes, primeiros sinais: rituais um pouco mais fáceis de adiar."
+      },
+      {
+       "quando": "8 a 12 semanas",
+       "o_que": "Na dose adequada, dá para avaliar se o remédio funciona."
+      },
+      {
+       "quando": "1 a 2 anos",
+       "o_que": "Tempo de manutenção depois da melhora."
+      },
+      {
+       "quando": "Retirada",
+       "o_que": "Devagar, com a equipe, de preferência com a EPR em andamento."
+      }
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Como tomar",
+     "itens": [
+      {
+       "icone": "relogio",
+       "t": "Todo dia, no mesmo horário",
+       "d": "Mesmo nos dias bons."
+      },
+      {
+       "icone": "lista",
+       "t": "Organizador ou alarme",
+       "d": "Para não esquecer as doses."
+      },
+      {
+       "icone": "proibido",
+       "t": "Não parar de repente",
+       "d": "Pode dar tontura, irritação e sensação de choque."
+      },
+      {
+       "icone": "medico",
+       "t": "Ajuste só com a equipe",
+       "d": "Aumentar ou diminuir por conta própria atrapalha."
+      },
+      {
+       "icone": "escudo",
+       "t": "Remédio mais EPR",
+       "d": "Juntos costumam funcionar melhor que o remédio sozinho."
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Perguntas para a consulta",
+     "colunas": [
+      "Pergunta",
+      "Resposta da equipe"
+     ],
+     "linhas": [
+      [
+       "Qual é a dose-alvo do meu remédio?",
+       ""
+      ],
+      [
+       "Em quanto tempo vamos avaliar o efeito?",
+       ""
+      ],
+      [
+       "Quais efeitos colaterais devo avisar logo?",
+       ""
+      ],
+      [
+       "Se melhorar pouco, qual é o próximo passo?",
+       ""
+      ],
+      [
+       "Onde posso fazer EPR?",
+       ""
+      ]
+     ]
+    }
+   ],
+   "ajuda": [
+    "Pensamentos de morte ou de se machucar, principalmente em jovens com menos de 25 anos no começo do tratamento.",
+    "Agitação muito forte, confusão, febre com tremores e rigidez.",
+    "Alergia com inchaço no rosto ou dificuldade para respirar."
+   ],
+   "fonte": "CANMAT 2014; APA 2007 (atualização 2013); NICE CG31"
   }
  ],
  "Espectro obsessivo": [
@@ -998,6 +1932,18 @@
      "tipo": "texto",
      "titulo": "O que são",
      "texto": "Na **tricotilomania**, a pessoa arranca os próprios fios de cabelo, sobrancelha ou cílios. Na **escoriação** (dermatotilexomania), cutuca, espreme ou arranca pedaços da pele. Nos dois casos, ela tenta parar e não consegue, e isso causa sofrimento, vergonha e marcas.\n\nNão é falta de força de vontade nem automutilação com intenção de se ferir. Muitas vezes acontece sem perceber, em momentos de tédio, tensão ou concentração."
+    },
+    {
+     "tipo": "ciclo",
+     "titulo": "Como o hábito se mantém",
+     "nome": "O hábito",
+     "itens": [
+      "Tensão, tédio ou vontade",
+      "Arrancar ou cutucar",
+      "Alívio ou prazer rápido",
+      "Vergonha e culpa",
+      "Mais tensão"
+     ]
     },
     {
      "tipo": "texto",
@@ -1016,14 +1962,39 @@
      ]
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Ideias para mudar o ambiente",
      "itens": [
-      "Usar luvas finas, curativos nos dedos ou unhas curtas.",
-      "Usar boné, lenço ou prender o cabelo.",
-      "Diminuir o tempo em frente ao espelho e usar luz mais fraca no banheiro.",
-      "Ter à mão objetos para ocupar as mãos (bolinha, massinha, elástico).",
-      "Tirar pinças do alcance."
+      {
+       "icone": "mao",
+       "t": "Barreira nos dedos",
+       "d": "Luvas finas, curativos, unhas curtas."
+      },
+      {
+       "icone": "escudo",
+       "t": "Proteger o cabelo",
+       "d": "Boné, lenço ou cabelo preso."
+      },
+      {
+       "icone": "luz",
+       "t": "Menos espelho",
+       "d": "Menos tempo no espelho e luz mais fraca no banheiro."
+      },
+      {
+       "icone": "check",
+       "t": "Mãos ocupadas",
+       "d": "Bolinha, massinha ou elástico à mão."
+      },
+      {
+       "icone": "proibido",
+       "t": "Longe das pinças",
+       "d": "Tirar pinças e lâminas do alcance."
+      },
+      {
+       "icone": "celular",
+       "t": "Momentos de risco",
+       "d": "Celular, banho, estudo: planejar a barreira antes."
+      }
      ]
     },
     {
@@ -1033,11 +2004,11 @@
       "Dia e hora",
       "Onde e o que fazia",
       "O que sentia antes",
-      "Arranquei ou cutuquei? (sim ou não)",
+      "Arranquei? (sim/não)",
       "O que fiz no lugar"
      ],
      "linhas": [],
-     "linhas_vazias": 7
+     "linhas_vazias": 10
     },
     {
      "tipo": "destaque",
@@ -1049,7 +2020,7 @@
     "Feridas com vermelhidão, calor, pus ou febre (sinais de infecção).",
     "Pensamentos de morte ou de se machucar."
    ],
-   "fonte": "Revisões de Grant e colaboradores; NICE CG31"
+   "fonte": "Revisões de Grant e colaboradores; Azrin e Nunn, 1973 (reversão de hábito)"
   },
   {
    "id": "dismorfico-corporal",
@@ -1063,12 +2034,36 @@
      "texto": "No **transtorno dismórfico corporal**, a pessoa fica muito preocupada com um defeito na aparência que os outros não veem ou acham pequeno: nariz, pele, cabelo, formato do corpo, músculos. Ela passa horas se olhando no espelho, se comparando, se arrumando, disfarçando ou pedindo opinião.\n\nMuitas vezes a pessoa tem certeza de que o defeito é real e grave. Isso faz parte do quadro e não impede o tratamento."
     },
     {
-     "tipo": "lista",
+     "tipo": "ciclo",
+     "titulo": "O ciclo do espelho",
+     "nome": "Dismórfico corporal",
+     "itens": [
+      "Pensamento sobre o defeito",
+      "Angústia e vergonha",
+      "Espelho, comparar, disfarçar",
+      "Alívio curto",
+      "Mais foco no defeito"
+     ]
+    },
+    {
+     "tipo": "icones",
      "titulo": "O que ajuda",
      "itens": [
-      "**TCC específica** para o dismórfico corporal, com exposição e redução dos rituais de espelho e comparação.",
-      "**Antidepressivos ISRS** em doses mais altas, por 12 a 16 semanas para avaliar o efeito.",
-      "Participação da família, reduzindo as garantias repetidas sobre a aparência."
+      {
+       "icone": "conversa",
+       "t": "TCC específica",
+       "d": "Exposição e redução dos rituais de espelho e comparação."
+      },
+      {
+       "icone": "remedio",
+       "t": "ISRS",
+       "d": "Em doses mais altas, por 12 a 16 semanas para avaliar o efeito."
+      },
+      {
+       "icone": "familia",
+       "t": "Família junto",
+       "d": "Menos garantias repetidas sobre a aparência."
+      }
      ]
     },
     {
@@ -1104,6 +2099,110 @@
     "Isolamento completo, sem sair de casa."
    ],
    "fonte": "NICE CG31; revisões de Phillips"
+  },
+  {
+   "id": "menos-espelho",
+   "titulo": "Menos espelho, mais vida",
+   "subtitulo": "Reduzindo aos poucos os rituais de aparência",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "A ideia",
+     "texto": "No transtorno dismórfico corporal, olhar no espelho, se comparar, disfarçar e pedir opinião dão alívio rápido, mas mantêm a atenção presa no defeito. Reduzir esses rituais **aos poucos**, com a ajuda do terapeuta, faz a preocupação perder força.\n\nNão é preciso começar concordando que o defeito não existe. Basta topar testar o que acontece quando você faz menos rituais."
+    },
+    {
+     "tipo": "figura",
+     "figura": "ciclo-toc",
+     "titulo": "Por que checar no espelho prende"
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Rituais comuns",
+     "itens": [
+      {
+       "icone": "luz",
+       "t": "Espelho",
+       "d": "Olhar muitas vezes ou por muito tempo, inclusive vitrines e telas."
+      },
+      {
+       "icone": "balanca",
+       "t": "Comparar",
+       "d": "Com pessoas na rua, em fotos e nas redes."
+      },
+      {
+       "icone": "celular",
+       "t": "Fotos e selfies",
+       "d": "Tirar para conferir o defeito."
+      },
+      {
+       "icone": "conversa",
+       "t": "Pedir opinião",
+       "d": "\"Está muito feio?\" várias vezes."
+      },
+      {
+       "icone": "escudo",
+       "t": "Disfarçar",
+       "d": "Maquiagem pesada, boné, roupas largas, posição da cabeça."
+      },
+      {
+       "icone": "relogio",
+       "t": "Arrumar-se por horas",
+       "d": "Atrasando ou cancelando compromissos."
+      }
+     ]
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Degraus para reduzir o espelho (exemplo)",
+     "itens": [
+      {
+       "nivel": "1",
+       "texto": "Hoje: 40 vezes por dia, até 1 hora seguida."
+      },
+      {
+       "nivel": "2",
+       "texto": "Espelho só no banheiro, no máximo 10 vezes por dia."
+      },
+      {
+       "nivel": "3",
+       "texto": "Tempo máximo de 2 minutos, olhando o rosto inteiro, não só a parte temida."
+      },
+      {
+       "nivel": "4",
+       "texto": "Espelho só para se arrumar de manhã e à noite."
+      },
+      {
+       "nivel": "5",
+       "texto": "Sair de casa sem o disfarce principal."
+      }
+     ],
+     "sentido": "neutro"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu registro de rituais",
+     "texto": "Escolha um ou dois rituais e conte quantas vezes aconteceram por dia.",
+     "colunas": [
+      "Dia",
+      "Ritual",
+      "Quantas vezes",
+      "Meta do dia",
+      "Angústia à noite (0 a 10)"
+     ],
+     "linhas_vazias": 7
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Lembre",
+     "texto": "No começo, a angústia pode aumentar ao reduzir os rituais. Com a repetição, ela diminui. Converse com a equipe antes de qualquer procedimento estético."
+    }
+   ],
+   "ajuda": [
+    "Pensamentos de morte ou de se machucar: no dismórfico corporal esse risco é mais alto e deve ser levado a sério.",
+    "Tentativas de corrigir a aparência por conta própria ou uso de anabolizantes."
+   ],
+   "fonte": "NICE CG31; revisões de Phillips (TCC para o transtorno dismórfico corporal)"
   }
  ],
  "Transtornos de ansiedade": [
@@ -1112,8 +2211,6 @@
    "titulo": "Entendendo a ansiedade",
    "subtitulo": "O alarme do corpo e o ciclo que mantém o medo",
    "publico": "Paciente e família",
-   "figura": "ciclo-ansiedade",
-   "figura_legenda": "Pensamento de perigo, reação do corpo e evitação se alimentam em círculo.",
    "blocos": [
     {
      "tipo": "texto",
@@ -1130,31 +2227,67 @@
      ]
     },
     {
+     "tipo": "figura",
+     "figura": "triangulo-tcc",
+     "titulo": "Pensamentos, corpo e comportamento",
+     "legenda": "Os três lados se influenciam: mudar um deles (por exemplo, enfrentar em vez de evitar) ajuda os outros."
+    },
+    {
      "tipo": "texto",
      "titulo": "O ciclo",
      "texto": "Um pensamento de perigo faz o corpo reagir. As sensações do corpo parecem confirmar o perigo. Para aliviar, a pessoa evita ou foge. O alívio é real, mas curto: o cérebro aprende que a situação era perigosa e, da próxima vez, o alarme toca mais forte e a vida vai ficando menor."
     },
     {
-     "tipo": "lista",
+     "tipo": "figura",
+     "figura": "ciclo-ansiedade",
+     "titulo": "O ciclo da ansiedade",
+     "legenda": "Pensamento de perigo, reação do corpo e evitação se alimentam em círculo."
+    },
+    {
+     "tipo": "icones",
      "titulo": "Como quebrar o ciclo",
      "itens": [
-      "Aprender sobre a ansiedade (como nesta ficha).",
-      "Enfrentar aos poucos o que você evita (exposição).",
-      "Questionar os pensamentos de perigo com a ajuda da terapia.",
-      "Respirar devagar para acalmar o corpo.",
-      "Fazer exercício, dormir bem, reduzir cafeína e álcool.",
-      "Usar remédio quando indicado, junto com a terapia."
+      {
+       "icone": "livro",
+       "t": "Entender",
+       "d": "Aprender sobre a ansiedade, como nesta ficha."
+      },
+      {
+       "icone": "caminhada",
+       "t": "Enfrentar aos poucos",
+       "d": "Voltar ao que você evita (exposição)."
+      },
+      {
+       "icone": "cerebro",
+       "t": "Questionar",
+       "d": "Examinar os pensamentos de perigo com a terapia."
+      },
+      {
+       "icone": "respirar",
+       "t": "Acalmar o corpo",
+       "d": "Respiração lenta."
+      },
+      {
+       "icone": "exercicio",
+       "t": "Cuidar da base",
+       "d": "Exercício, sono, menos cafeína e álcool."
+      },
+      {
+       "icone": "remedio",
+       "t": "Remédio se indicado",
+       "d": "Junto com a terapia, não no lugar dela."
+      }
      ]
     },
     {
      "tipo": "destaque",
      "titulo": "Sobre os calmantes",
-     "texto": "Remédios como clonazepam, diazepam, alprazolam, pregabalina e hidroxizina podem aliviar sintomas, mas **não tratam a causa**. O tratamento de base é a terapia e, muitas vezes, um antidepressivo."
+     "texto": "Remédios como clonazepam, diazepam, alprazolam e hidroxizina podem aliviar sintomas, mas **não tratam a causa**. O tratamento de base é a terapia e, muitas vezes, um antidepressivo."
     },
     {
      "tipo": "anotar",
      "titulo": "O que eu tenho evitado por causa da ansiedade",
-     "linhas_vazias": 5
+     "linhas_vazias": 6
     }
    ],
    "ajuda": [
@@ -1179,15 +2312,39 @@
      "texto": "**Benzodiazepínicos** são calmantes como clonazepam (Rivotril), diazepam, alprazolam, lorazepam e bromazepam. Agem rápido e aliviam a ansiedade e a insônia. Por isso mesmo, é fácil se acostumar com eles.\n\nNa ansiedade, as diretrizes recomendam usar **por pouco tempo** (em geral algumas semanas), como ponte até o tratamento de base fazer efeito, ou em situações bem específicas."
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Riscos do uso prolongado",
      "itens": [
-      "**Tolerância**: com o tempo, a mesma dose faz menos efeito.",
-      "**Dependência**: o corpo passa a precisar do remédio e reclama quando ele falta.",
-      "Sonolência, lentidão, esquecimento e dificuldade de concentração.",
-      "Quedas e fraturas, principalmente em pessoas idosas.",
-      "Risco de acidentes ao dirigir ou operar máquinas.",
-      "Risco grave quando misturado com álcool, opioides ou outros sedativos."
+      {
+       "icone": "balanca",
+       "t": "Tolerância",
+       "d": "A mesma dose passa a fazer menos efeito."
+      },
+      {
+       "icone": "remedio",
+       "t": "Dependência",
+       "d": "O corpo reclama quando o remédio falta."
+      },
+      {
+       "icone": "cerebro",
+       "t": "Mente lenta",
+       "d": "Sonolência, esquecimento, pouca concentração."
+      },
+      {
+       "icone": "idoso",
+       "t": "Quedas",
+       "d": "E fraturas, principalmente em idosos."
+      },
+      {
+       "icone": "carro",
+       "t": "Acidentes",
+       "d": "Ao dirigir ou operar máquinas."
+      },
+      {
+       "icone": "alcool",
+       "t": "Misturas perigosas",
+       "d": "Com álcool, opioides ou outros sedativos."
+      }
      ]
     },
     {
@@ -1220,7 +2377,7 @@
       "Como me senti"
      ],
      "linhas": [],
-     "linhas_vazias": 6
+     "linhas_vazias": 8
     }
    ],
    "ajuda": [
@@ -1244,33 +2401,29 @@
      "texto": "Os antidepressivos do tipo ISRS (como sertralina e escitalopram) e IRSN (como venlafaxina e duloxetina) são tratamentos de primeira escolha para os transtornos de ansiedade, com ou sem depressão junto. Eles **não viciam** e não mudam a personalidade.\n\nO médico costuma começar com uma dose baixa, porque pessoas ansiosas são mais sensíveis aos efeitos do início. A dose depois é ajustada pela equipe."
     },
     {
-     "tipo": "tabela",
+     "tipo": "linha_tempo",
      "titulo": "Linha do tempo aproximada",
-     "colunas": [
-      "Quando",
-      "O que costuma acontecer"
-     ],
-     "linhas": [
-      [
-       "Primeiros dias",
-       "Pode haver enjoo, dor de cabeça, mudança no sono ou um aumento passageiro da ansiedade."
-      ],
-      [
-       "1 a 2 semanas",
-       "Os efeitos colaterais costumam diminuir."
-      ],
-      [
-       "2 a 6 semanas",
-       "Começa a melhora: menos tensão, sono melhor, crises mais fracas."
-      ],
-      [
-       "8 a 12 semanas",
-       "Só aqui dá para avaliar se o remédio funcionou bem na dose certa."
-      ],
-      [
-       "Depois da melhora",
-       "Manter por pelo menos 12 meses, para diminuir o risco de a ansiedade voltar."
-      ]
+     "itens": [
+      {
+       "quando": "Primeiros dias",
+       "o_que": "Pode haver enjoo, dor de cabeça, mudança no sono ou aumento passageiro da ansiedade."
+      },
+      {
+       "quando": "1 a 2 semanas",
+       "o_que": "Os efeitos colaterais costumam diminuir."
+      },
+      {
+       "quando": "2 a 6 semanas",
+       "o_que": "Começa a melhora: menos tensão, sono melhor, crises mais fracas."
+      },
+      {
+       "quando": "8 a 12 semanas",
+       "o_que": "Só aqui dá para avaliar se funcionou bem na dose certa."
+      },
+      {
+       "quando": "Depois da melhora",
+       "o_que": "Manter por pelo menos 12 meses para diminuir o risco de volta."
+      }
      ]
     },
     {
@@ -1288,13 +2441,29 @@
      ]
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Efeitos que valem uma conversa com a equipe",
      "itens": [
-      "Diminuição do desejo ou dificuldade sexual.",
-      "Enjoo, diarreia ou falta de apetite que não passam.",
-      "Agitação intensa, inquietação que não deixa ficar parado.",
-      "Sangramentos com facilidade (principalmente se usar anti-inflamatório ou anticoagulante)."
+      {
+       "icone": "coracao",
+       "t": "Vida sexual",
+       "d": "Menos desejo ou dificuldade sexual."
+      },
+      {
+       "icone": "comida",
+       "t": "Estômago",
+       "d": "Enjoo, diarreia ou falta de apetite que não passam."
+      },
+      {
+       "icone": "alerta",
+       "t": "Inquietação",
+       "d": "Agitação intensa, não conseguir ficar parado."
+      },
+      {
+       "icone": "mao",
+       "t": "Sangramentos",
+       "d": "Roxos ou sangramentos fáceis, sobretudo com anti-inflamatório ou anticoagulante."
+      }
      ]
     },
     {
@@ -1309,6 +2478,180 @@
     "Alergia com inchaço no rosto ou dificuldade para respirar."
    ],
    "fonte": "CANMAT 2014; NICE CG113; bula dos ISRS (alerta de suicidalidade em jovens)"
+  },
+  {
+   "id": "perguntas-consulta",
+   "titulo": "Perguntas para levar à consulta",
+   "subtitulo": "Aproveite melhor o tempo com a equipe",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que se preparar",
+     "texto": "Na consulta é comum ficar nervoso e esquecer o que queria perguntar. Escrever antes ajuda você a participar das decisões sobre o seu tratamento. Leve esta folha, os remédios que usa (ou uma foto das caixas) e, se quiser, alguém de confiança."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-consulta",
+     "titulo": "Como aproveitar a consulta"
+    },
+    {
+     "tipo": "icones",
+     "titulo": "O que levar",
+     "itens": [
+      {
+       "icone": "remedio",
+       "t": "Remédios",
+       "d": "Todos, inclusive chás, suplementos e os que toma só às vezes."
+      },
+      {
+       "icone": "lista",
+       "t": "Registros",
+       "d": "Diários, escadas de exposição, notas de ansiedade."
+      },
+      {
+       "icone": "cafe",
+       "t": "Hábitos",
+       "d": "Quanto café, álcool, cigarro ou outras substâncias usa."
+      },
+      {
+       "icone": "familia",
+       "t": "Acompanhante",
+       "d": "Se quiser, alguém que ajude a lembrar das orientações."
+      }
+     ]
+    },
+    {
+     "tipo": "checklist",
+     "titulo": "Perguntas que muitas pessoas fazem",
+     "itens": [
+      "Qual é o nome do que eu tenho e o que o causa?",
+      "Quais são as opções de tratamento, com e sem remédio?",
+      "Onde posso fazer terapia (TCC) pelo SUS ou perto de casa?",
+      "Quanto tempo leva para eu sentir melhora?",
+      "Quais efeitos colaterais são esperados e quais devo avisar logo?",
+      "Posso beber, dirigir ou trabalhar normalmente com este remédio?",
+      "Por quanto tempo vou tomar e como será a retirada?",
+      "O que faço se tiver uma crise antes da próxima consulta?"
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Desde a última consulta",
+     "colunas": [
+      "Tema",
+      "Como estou"
+     ],
+     "linhas": [
+      [
+       "Ansiedade (0 a 10) na maior parte dos dias",
+       ""
+      ],
+      [
+       "Sono",
+       ""
+      ],
+      [
+       "Crises ou situações difíceis",
+       ""
+      ],
+      [
+       "Efeitos colaterais",
+       ""
+      ],
+      [
+       "O que tenho conseguido fazer",
+       ""
+      ]
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Minhas perguntas e as respostas",
+     "linhas_vazias": 6
+    }
+   ],
+   "fonte": "NICE CG113 (informação e decisão compartilhada); CANMAT 2014"
+  },
+  {
+   "id": "plano-manutencao",
+   "titulo": "Meu plano de manutenção",
+   "subtitulo": "Para continuar bem depois da melhora",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Melhorar e continuar bem",
+     "texto": "Depois que a ansiedade melhora, vem a fase de **manutenção**. O remédio costuma ser mantido por pelo menos 12 meses e retirado aos poucos, com a equipe. As habilidades da terapia continuam valendo para sempre.\n\nÉ normal ter dias piores, principalmente em fases de estresse. Um plano ajuda a perceber cedo e agir antes que a ansiedade volte a tomar conta."
+    },
+    {
+     "tipo": "figura",
+     "figura": "caminho-recuperacao",
+     "titulo": "A melhora não é uma linha reta",
+     "legenda": "Tropeços fazem parte. O que conta é a tendência e voltar logo às ferramentas que funcionam."
+    },
+    {
+     "tipo": "figura",
+     "figura": "termometro",
+     "titulo": "Meu termômetro",
+     "legenda": "Verde: ansiedade de todo dia. Amarelo: hora de reforçar as ferramentas. Vermelho: hora de procurar a equipe."
+    },
+    {
+     "tipo": "semaforo",
+     "titulo": "Meus sinais e o que fazer",
+     "verde": [
+      "Durmo bem, faço minhas atividades, a ansiedade vem e vai.",
+      "Mantenho remédio, exercício e prática das técnicas."
+     ],
+     "amarelo": [
+      "Volto a evitar lugares ou situações.",
+      "Preocupação ou crises aumentando por mais de 1 a 2 semanas.",
+      "Mais café, álcool ou calmante para dar conta.",
+      "O que fazer: retomar a escada de exposição, a respiração e o tempo da preocupação; antecipar a consulta."
+     ],
+     "vermelho": [
+      "Não consigo mais sair de casa ou trabalhar.",
+      "Pensamentos de morte ou de se machucar.",
+      "O que fazer: procurar a equipe, o CAPS ou a emergência hoje."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "O que me ajuda",
+     "colunas": [
+      "Área",
+      "O que funciona para mim"
+     ],
+     "linhas": [
+      [
+       "Técnicas da terapia",
+       ""
+      ],
+      [
+       "Hábitos do dia",
+       ""
+      ],
+      [
+       "Pessoas com quem posso contar",
+       ""
+      ],
+      [
+       "Situações de risco para mim",
+       ""
+      ],
+      [
+       "Contato da equipe",
+       ""
+      ]
+     ]
+    }
+   ],
+   "ajuda": [
+    "Pensamentos de morte, de se machucar ou de que não vale a pena viver.",
+    "Dor no peito forte, falta de ar que não passa, desmaio ou sintomas diferentes das crises habituais.",
+    "Uso de álcool, remédios ou drogas em grande quantidade para aliviar a ansiedade."
+   ],
+   "fonte": "CANMAT 2014; NICE CG113; BAP 2014 (prevenção de recaída)"
   }
  ],
  "Ansiedade de desempenho": [
@@ -1324,24 +2667,56 @@
      "texto": "Quase todo mundo fica nervoso antes de uma apresentação, prova oral, audição, jogo ou entrevista. Uma dose de ansiedade até ajuda a ficar alerta.\n\nNa **ansiedade de desempenho**, o medo é intenso, aparece dias antes, atrapalha a preparação e faz a pessoa recusar oportunidades. O corpo reage forte: tremor, voz trêmula, coração disparado, boca seca, suor, branco. A pessoa teme que os outros percebam e a julguem.\n\nSe o medo também aparece em conversas, reuniões ou ao comer diante de outros, pode ser ansiedade social mais ampla, que tem outro tratamento. Converse com a equipe."
     },
     {
-     "tipo": "lista",
+     "tipo": "figura",
+     "figura": "corpo-ansiedade",
+     "titulo": "O corpo no dia da apresentação",
+     "legenda": "Tremor, voz trêmula, coração disparado, boca seca e suor são a adrenalina agindo. Incomodam, mas não são perigosos e aparecem bem menos para quem assiste."
+    },
+    {
+     "tipo": "icones",
      "titulo": "O que ajuda",
      "itens": [
-      "**TCC e treino de exposição**: é o que trata o medo. Ensaiar em situações cada vez mais parecidas com a real.",
-      "**Propranolol** em dose única antes do evento, se o médico indicar: diminui o tremor e o coração acelerado, mas não trata o medo em si.",
-      "Preparação adequada, sono e alimentação no dia."
+      {
+       "icone": "escola",
+       "t": "Treino de exposição",
+       "d": "Ensaiar em situações cada vez mais parecidas com a real, com TCC."
+      },
+      {
+       "icone": "coracao",
+       "t": "Propranolol",
+       "d": "Dose única antes do evento, se o médico indicar. Diminui tremor e coração acelerado, não o medo."
+      },
+      {
+       "icone": "cama",
+       "t": "Base do dia",
+       "d": "Preparação adequada, sono e alimentação."
+      }
      ]
     },
     {
-     "tipo": "passos",
+     "tipo": "linha_tempo",
      "titulo": "Preparando uma apresentação",
      "itens": [
-      "Prepare bem o conteúdo, mas não decore palavra por palavra: use tópicos.",
-      "Ensaie em voz alta sozinho, depois para uma pessoa, depois para um grupo pequeno.",
-      "Grave um ensaio e assista: quase sempre parece melhor do que você imaginava.",
-      "No dia, chegue cedo, conheça o espaço e respire devagar.",
-      "Leve a atenção para o público e para a mensagem, não para o seu corpo.",
-      "Se der branco, pause, olhe as anotações e continue. Pausas parecem muito menores para quem assiste."
+      {
+       "quando": "Semanas antes",
+       "o_que": "Prepare o conteúdo em tópicos, sem decorar palavra por palavra."
+      },
+      {
+       "quando": "Dias antes",
+       "o_que": "Ensaie em voz alta: sozinho, para uma pessoa, para um grupo pequeno. Grave e assista."
+      },
+      {
+       "quando": "No dia",
+       "o_que": "Chegue cedo, conheça o espaço, respire devagar."
+      },
+      {
+       "quando": "Durante",
+       "o_que": "Atenção no público e na mensagem. Se der branco: pause, olhe as anotações, continue."
+      },
+      {
+       "quando": "Depois",
+       "o_que": "Anote o que deu certo. Não fique revendo cada erro."
+      }
      ]
     },
     {
@@ -1365,7 +2740,7 @@
       "Como foi"
      ],
      "linhas": [],
-     "linhas_vazias": 6
+     "linhas_vazias": 7
     }
    ],
    "fonte": "DSM-5-TR (especificador somente desempenho); CANMAT 2014; NICE CG159"
@@ -1382,13 +2757,30 @@
      "texto": "O **propranolol** é um remédio do grupo dos betabloqueadores, usado também para pressão alta e para o coração. Ele bloqueia parte da ação da adrenalina: diminui o **tremor**, o **coração acelerado** e a voz trêmula. Não dá sono e não vicia.\n\nEle **não tira o medo nem o nervosismo** da cabeça. Funciona melhor para quem se atrapalha principalmente pelos sintomas do corpo."
     },
     {
-     "tipo": "passos",
+     "tipo": "figura",
+     "figura": "pe-propranolol",
+     "titulo": "Quando tomar"
+    },
+    {
+     "tipo": "linha_tempo",
      "titulo": "Como costuma ser usado",
      "itens": [
-      "O médico avalia sua saúde e indica a dose. Não use o remédio de outra pessoa.",
-      "Faça um **teste num dia comum**, sem compromisso, para ver como você reage.",
-      "No dia do evento, tome a dose indicada cerca de **1 hora antes**.",
-      "Use só nas ocasiões combinadas, não todos os dias, a não ser que o médico oriente diferente."
+      {
+       "quando": "Na consulta",
+       "o_que": "O médico avalia sua saúde e indica a dose. Não use o remédio de outra pessoa."
+      },
+      {
+       "quando": "Dias antes",
+       "o_que": "Faça um **teste num dia comum**, sem compromisso, para ver como você reage."
+      },
+      {
+       "quando": "1 hora antes",
+       "o_que": "No dia do evento, tome a dose indicada."
+      },
+      {
+       "quando": "Depois",
+       "o_que": "Use só nas ocasiões combinadas, não todos os dias, salvo orientação diferente."
+      }
      ]
     },
     {
@@ -1404,12 +2796,24 @@
      ]
     },
     {
-     "tipo": "lista",
+     "tipo": "icones",
      "titulo": "Efeitos que podem acontecer",
      "itens": [
-      "Cansaço, mãos e pés frios.",
-      "Tontura ao levantar rápido.",
-      "Raramente, falta de ar em quem tem tendência a asma."
+      {
+       "icone": "pausa",
+       "t": "Cansaço",
+       "d": "E mãos e pés frios."
+      },
+      {
+       "icone": "alerta",
+       "t": "Tontura",
+       "d": "Ao levantar rápido: levante devagar."
+      },
+      {
+       "icone": "respirar",
+       "t": "Falta de ar",
+       "d": "Rara; mais em quem tem tendência a asma."
+      }
      ]
     },
     {
@@ -1423,6 +2827,101 @@
     "Batimentos muito lentos, tontura forte ou confusão."
    ],
    "fonte": "CANMAT 2014 (desempenho isolado); bula do propranolol"
+  },
+  {
+   "id": "dia-da-apresentacao",
+   "titulo": "No dia da apresentação",
+   "subtitulo": "Um roteiro para o grande dia e um cartão de bolso",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O objetivo",
+     "texto": "A meta não é ficar sem ansiedade: é **se apresentar mesmo com ela**. Um pouco de nervosismo até ajuda a ficar alerta. Quase sempre, quem assiste percebe muito menos do que você sente por dentro."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Antes de começar",
+     "itens": [
+      {
+       "icone": "cama",
+       "t": "Dormir",
+       "d": "Uma noite razoável vale mais que revisar até de madrugada."
+      },
+      {
+       "icone": "comida",
+       "t": "Comer leve",
+       "d": "Não vá de estômago vazio."
+      },
+      {
+       "icone": "cafe",
+       "t": "Pouco café",
+       "d": "Cafeína aumenta tremor e coração acelerado."
+      },
+      {
+       "icone": "alcool",
+       "t": "Nada de álcool",
+       "d": "Nem calmante sem orientação: pioram o desempenho."
+      },
+      {
+       "icone": "relogio",
+       "t": "Chegar cedo",
+       "d": "Conhecer o espaço e testar o equipamento."
+      },
+      {
+       "icone": "agua",
+       "t": "Água por perto",
+       "d": "Ajuda na boca seca e dá uma pausa natural."
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "respiracao",
+     "titulo": "Respiração antes de subir",
+     "legenda": "Alguns ciclos de 4-2-6 ajudam a baixar o coração acelerado."
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Se der branco",
+     "itens": [
+      {
+       "t": "Pare e respire",
+       "d": "Uma pausa de alguns segundos parece bem menor para o público.",
+       "icone": "pausa"
+      },
+      {
+       "t": "Olhe as anotações",
+       "d": "Por isso é bom ter tópicos, não um texto decorado.",
+       "icone": "lista"
+      },
+      {
+       "t": "Lembrou onde estava?",
+       "sim": "continue de onde parou, sem pedir desculpas longas.",
+       "nao": "diga \"vou passar para o próximo ponto\" e siga."
+      },
+      {
+       "t": "Depois, anote o que deu certo",
+       "d": "E não fique revendo cada erro.",
+       "icone": "check"
+      }
+     ]
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Eu consigo me apresentar",
+     "icone": "sorriso",
+     "texto": "Ansiedade é energia, não perigo.",
+     "itens": [
+      "Solto o ar devagar: 4, 2, 6.",
+      "Olho para pessoas amigáveis na plateia.",
+      "Foco na mensagem, não no meu corpo.",
+      "Pausas são normais. Se der branco, olho os tópicos.",
+      "Eles percebem muito menos do que eu sinto."
+     ]
+    }
+   ],
+   "fonte": "CANMAT 2014; NICE CG159"
   }
  ]
 }

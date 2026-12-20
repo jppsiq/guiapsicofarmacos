@@ -1,0 +1,391 @@
+{
+ "id": "emt-profunda",
+ "nome": "EMT profunda (bobina H)",
+ "nome_curto": "EMT profunda",
+ "siglas": [
+  "EMTp",
+  "dTMS"
+ ],
+ "sinonimos": [
+  "deep TMS",
+  "bobina H",
+  "H-coil",
+  "bobina H1",
+  "bobina H7",
+  "bobina H4",
+  "estimulação magnética transcraniana profunda"
+ ],
+ "grupo": "magnetica",
+ "situacao": "R",
+ "situacao_nota": "Eficácia demonstrada em depressão, TOC e tabagismo, mas com duas barreiras no Brasil: a Resolução CFM 1.986/2012 classifica a EMT profunda como experimental, e o registro da bobina H na Anvisa foi cancelado em agosto de 2023, o que impede a comercialização de novos equipamentos. Serviços que já tinham o aparelho são poucos.",
+ "evidencia_global": "A",
+ "relacionadas": [
+  "emt-fundamentos",
+  "emtr-depressao",
+  "emt-toc",
+  "emt-outras"
+ ],
+ "resumo": {
+  "uma_frase": "Estimulação magnética com bobinas em forma de capacete, de campo mais largo e de decaimento mais lento, que alcança cerca de 3 a 4 cm de profundidade.",
+  "paragrafo": "As bobinas H foram desenhadas para estimular volumes maiores e mais profundos que a bobina em 8, ao custo de menor focalidade. Cada modelo visa um conjunto de regiões: H1 para o pré-frontal lateral bilateral com predomínio esquerdo (depressão), H7 para o pré-frontal medial e o cíngulo anterior (TOC) e H4 para o pré-frontal lateral e a ínsula bilaterais (tabagismo). Os ensaios multicêntricos de cada indicação foram positivos, com tamanhos de efeito na mesma faixa da EMT convencional; não há demonstração de superioridade sobre a bobina em 8 em comparação direta adequada.",
+  "para_quem": "Depressão resistente, TOC resistente e tabagismo, nas mesmas condições em que a EMT convencional seria considerada.",
+  "como_e_feito": "Capacete acolchoado que contém a bobina, posicionado a partir do ponto motor; sessões diárias de cerca de 20 minutos por 4 a 6 semanas. No TOC e no tabagismo, cada sessão começa com provocação breve dos sintomas."
+ },
+ "comparador": {
+  "sessoes": "20 a 30 (depressão); 29 (TOC); 18 em 6 semanas (tabagismo)",
+  "duracao": "Cerca de 20 minutos",
+  "anestesia": "Nenhuma",
+  "inicio_efeito": "2 a 4 semanas",
+  "resposta": "Depressão: 38% contra 21% com simulada. TOC: 38% contra 11%",
+  "remissao": "Depressão: 33% contra 15%",
+  "durabilidade": "Depressão: resposta mantida em 16 semanas com 2 sessões semanais",
+  "custo": "Alto",
+  "acesso": "Muito restrito no Brasil: registro do equipamento cancelado em 2023"
+ },
+ "visao_geral": {
+  "texto": "O campo de qualquer bobina decai com a distância, e não é possível focalizá-lo em profundidade: aumentar o alcance significa, necessariamente, estimular mais o córtex superficial e alargar o campo. As bobinas H resolvem o compromisso de outra forma que a bobina em 8: somam os campos de vários segmentos de fio dispostos tangencialmente ao crânio, de modo que o decaimento com a profundidade é mais lento. O resultado é a estimulação de um volume amplo, que alcança 3 a 4 cm abaixo do crânio, contra 1,5 a 2,5 cm da bobina em 8.\n\nNa prática, a técnica difere em três pontos: o posicionamento é feito pelo capacete, sem necessidade de localização fina; o limiar motor é medido com a própria bobina H (na mão para H1 e H4, na perna para H7); e, por atingir mais tecido, a sensação local e a contração muscular são mais amplas.",
+  "historia": "As bobinas foram desenvolvidas por Abraham Zangen e Yiftach Roth no início dos anos 2000. Os ensaios multicêntricos foram publicados em 2015 (depressão), 2019 (TOC) e 2021 (tabagismo). No Brasil, o equipamento chegou a ser registrado e teve o registro cancelado em 2023."
+ },
+ "mecanismo": {
+  "texto": "Os mecanismos celulares são os da EMT. A diferença é o volume estimulado: a bobina H1 atinge o pré-frontal dorsolateral e ventrolateral dos dois lados, com intensidade maior à esquerda; a H7 atinge o pré-frontal dorsomedial e o cíngulo anterior dorsal, nós da alça córtico-estriado-tálamo-cortical envolvida no TOC; a H4 atinge o pré-frontal lateral e a ínsula, ligados à fissura e ao controle inibitório. Nos protocolos de TOC e de tabagismo, a provocação de sintomas antes da estimulação busca ativar o circuito-alvo, com base na ideia de que a plasticidade induzida depende do estado do circuito no momento do estímulo.",
+  "pontos": [
+   "Campo mais largo e de decaimento mais lento: alcance de 3 a 4 cm, menor focalidade",
+   "H1: pré-frontal lateral (depressão). H7: pré-frontal medial e cíngulo (TOC). H4: pré-frontal lateral e ínsula (tabagismo)",
+   "Provocação de sintomas antes da sessão no TOC e no tabagismo"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Adultos; falha de 1 a 4 antidepressivos",
+   "papel": "A",
+   "evidencia": "A",
+   "status": "off-label",
+   "texto": "Ensaio multicêntrico com 212 pacientes sem medicação: resposta de 38% contra 21% e remissão de 33% contra 15% após 4 semanas, com manutenção do benefício em 16 semanas. Nível A no consenso europeu para bobina H1 à esquerda. Um ensaio que comparou H1 e bobina em 8 mostrou resposta maior com H1, mas com doses diferentes entre os braços.",
+   "fontes": [
+    "levkovitz2015",
+    "lefaucheur2020",
+    "filipcic2019"
+   ]
+  },
+  {
+   "condicao": "TOC",
+   "populacao": "Adultos com falha de ISRS e de terapia de exposição",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Bobina H7 com provocação de sintomas: resposta (redução de 30% ou mais na Y-BOCS) em 38% contra 11% ao fim de 6 semanas, e 45% contra 18% 1 mês depois. Ver a ficha de EMT no TOC.",
+   "fontes": [
+    "carmi2019"
+   ]
+  },
+  {
+   "condicao": "Tabagismo",
+   "populacao": "Adultos motivados a parar",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Bobina H4 com provocação da fissura: abstinência contínua de 4 semanas em 28% contra 12% entre os que completaram o tratamento. Ver a ficha de outras indicações.",
+   "fontes": [
+    "zangen2021"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "O registro da bobina H na Anvisa foi cancelado em 21 de agosto de 2023, segundo o posicionamento da SBNC de 2026, o que impossibilita a comercialização no país. Aparelhos adquiridos antes disso podem existir em poucos serviços; a situação de manutenção e de peças deve ser verificada.",
+  "cfm": "A Resolução CFM 1.986/2012 mantém a EMT profunda como procedimento experimental. Isso significa que, pela norma vigente, a aplicação deve ocorrer em protocolo de pesquisa aprovado; o posicionamento da SBNC de 2026 lista a bobina H entre as variações de EMT repetitiva e pede a atualização da resolução.",
+  "servico_equipe": "Como para a EMT.",
+  "sus": "Não disponível.",
+  "privado": "Oferta muito restrita.",
+  "consentimento": "Termo que explicite a situação normativa (experimental pela resolução do CFM) e a existência da EMT convencional como alternativa regulamentada.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia": [
+  {
+   "desfecho": "Depressão: resposta e remissão em 4 semanas",
+   "comparador": "Estimulação simulada (n = 212)",
+   "resultado": "Resposta de 38% contra 21%; remissão de 33% contra 15%",
+   "nnt": "6",
+   "durabilidade": "Mantida até a semana 16 com 2 sessões por semana",
+   "fontes": [
+    "levkovitz2015"
+   ]
+  },
+  {
+   "desfecho": "Depressão: H1 contra bobina em 8",
+   "comparador": "Ensaio randomizado (n = 228)",
+   "resultado": "Resposta de 66% com H1, 44% com bobina em 8 e 27% com tratamento habitual; remissão sem diferença significativa entre as bobinas",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "filipcic2019"
+   ]
+  },
+  {
+   "desfecho": "TOC: resposta em 6 semanas",
+   "comparador": "Estimulação simulada (n = 99)",
+   "resultado": "38% contra 11%",
+   "nnt": "4",
+   "durabilidade": "45% contra 18% após 1 mês",
+   "fontes": [
+    "carmi2019"
+   ]
+  },
+  {
+   "desfecho": "Tabagismo: abstinência contínua de 4 semanas",
+   "comparador": "Estimulação simulada (n = 262)",
+   "resultado": "28% contra 12% entre os que completaram; 19% contra 9% por intenção de tratar",
+   "nnt": "6 a 10",
+   "durabilidade": "Diferença mantida em 18 semanas",
+   "fontes": [
+    "zangen2021"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "As da EMT (ver a ficha de fundamentos). Como o volume estimulado é maior, a atenção ao risco de crise deve ser a mesma ou maior: a taxa relatada com bobinas H é da ordem de 1 a cada 1.000 a 2.000 pacientes, um pouco acima da observada com a bobina em 8.",
+  "absolutas": [
+   {
+    "item": "Metal ferromagnético ou dispositivo eletrônico na cabeça",
+    "conduta": "Não realizar."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Epilepsia, lesão cerebral, fármacos que reduzem o limiar, privação de sono, álcool",
+    "conduta": "Evitar ou usar intensidade reduzida; preferir EMT convencional de baixa frequência."
+   },
+   {
+    "item": "Dor na mandíbula, disfunção temporomandibular",
+    "conduta": "O capacete estimula mais os músculos da mastigação; usar protetor bucal."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "anamnese": [
+   "Triagem de segurança da EMT",
+   "No TOC e no tabagismo: levantar os gatilhos pessoais para a provocação de sintomas"
+  ],
+  "exames": [
+   "Nenhum de rotina"
+  ],
+  "avaliacao": [
+   "Medida do limiar motor com a bobina H"
+  ],
+  "escalas_basais": [
+   "HAM-D ou MADRS; Y-BOCS; teste de Fagerström"
+  ],
+  "ajuste_farmacos": "Como na ficha de fundamentos.",
+  "ref_compartilhado": [
+   "seguranca-emt"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Estimulador com capacete que contém a bobina H do modelo indicado, com refrigeração.",
+  "passos": [
+   {
+    "titulo": "Limiar motor",
+    "texto": "Com o capacete, localizar o ponto de maior resposta da mão direita (H1 e H4) ou do pé (H7, pela proximidade da área motora da perna, na linha média) e determinar o limiar motor de repouso."
+   },
+   {
+    "titulo": "Posicionamento",
+    "texto": "H1: avançar o capacete 6 cm à frente do ponto motor. H7: 4 cm à frente do ponto motor da perna. H4: 6 cm à frente do ponto motor, em posição simétrica."
+   },
+   {
+    "titulo": "Provocação de sintomas (TOC e tabagismo)",
+    "texto": "Por 3 a 5 minutos antes da estimulação, expor o paciente a um gatilho individual até desconforto moderado (4 a 7 em escala de 10) no TOC, ou a estímulos associados ao cigarro até fissura moderada no tabagismo."
+   },
+   {
+    "titulo": "Estimulação",
+    "texto": "Depressão (H1): 18 Hz, 120% do limiar motor, trens de 2 segundos com 20 segundos de pausa, 55 trens, 1.980 pulsos. TOC (H7): 20 Hz, 100% do limiar motor da perna, trens de 2 segundos com 20 segundos de pausa, 50 trens, 2.000 pulsos. Tabagismo (H4): 10 Hz, 120% do limiar motor, trens de 3 segundos com 15 segundos de pausa, 60 trens, 1.800 pulsos."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Depressão (H1)",
+    "valor": "18 Hz; 120% do limiar motor; 2 s ligado, 20 s desligado; 1.980 pulsos",
+    "nota": "20 sessões em 4 semanas; depois 2 por semana por 12 semanas"
+   },
+   {
+    "nome": "TOC (H7)",
+    "valor": "20 Hz; 100% do limiar motor da perna; 2 s ligado, 20 s desligado; 2.000 pulsos",
+    "nota": "29 sessões em 6 semanas, com provocação"
+   },
+   {
+    "nome": "Tabagismo (H4)",
+    "valor": "10 Hz; 120% do limiar motor; 3 s ligado, 15 s desligado; 1.800 pulsos",
+    "nota": "15 sessões em 3 semanas, depois 1 por semana por 3 semanas"
+   }
+  ],
+  "individualizacao": "A intensidade pode ser aumentada de forma gradual na primeira semana. Como não há focalização fina, a principal variável individual é a tolerância."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Fase aguda",
+    "sessoes": "20 a 29",
+    "frequencia": "5 por semana",
+    "objetivo": "Resposta."
+   },
+   {
+    "nome": "Continuação (depressão)",
+    "sessoes": "24",
+    "frequencia": "2 por semana por 12 semanas",
+    "objetivo": "Manter a resposta, conforme o ensaio."
+   }
+  ],
+  "criterios_resposta": "Depressão: redução de 50% na HAM-D. TOC: redução de 30% ou mais na Y-BOCS. Tabagismo: abstinência contínua de 4 semanas, confirmada por cotinina.",
+  "quando_trocar": "Como na EMT convencional: sem melhora após 20 sessões, rever e passar a outra estratégia."
+ },
+ "efeitos_adversos_texto": "Perfil semelhante ao da EMT, com sensação local mais ampla.",
+ "efeitos_adversos": [
+  {
+   "nome": "Cefaleia e dor no local de aplicação",
+   "frequencia": "Cefaleia em cerca de 25% a 40%; dor no local em 5% a 25%",
+   "descricao": "Sensação de batida difusa sob o capacete, com contração de músculos do couro cabeludo, da testa e da mandíbula, e cefaleia nas horas seguintes, mais intensas na primeira semana.",
+   "manejo": "Aumento gradual da intensidade, analgésico simples."
+  },
+  {
+   "nome": "Dor na mandíbula e nos dentes",
+   "frequencia": "Até 10%",
+   "descricao": "Contração dos masseteres e dos temporais a cada trem, com dor ao mastigar depois da sessão.",
+   "manejo": "Protetor bucal; ajuste do capacete."
+  },
+  {
+   "nome": "Crise convulsiva",
+   "frequencia": "Da ordem de 1 a cada 1.000 a 2.000 pacientes",
+   "gravidade": "grave",
+   "descricao": "Como na EMT, durante ou logo após o trem; a maior parte dos casos relatados tinha fatores de risco (álcool, privação de sono, fármacos, intensidade alta).",
+   "prevencao": "Triagem e controle dos fatores de risco.",
+   "manejo": "Ver a ficha de fundamentos."
+  }
+ ],
+ "manutencao": {
+  "texto": "No ensaio de depressão, duas sessões semanais por 12 semanas mantiveram o benefício. Para TOC e tabagismo não há esquema de manutenção estabelecido.",
+  "esquemas": [
+   "Depressão: 2 sessões por semana por 12 semanas após a fase aguda",
+   "Reintrodução na recaída"
+  ],
+  "farmacoterapia": "Manter o tratamento de base (antidepressivo; ISRS e terapia de exposição no TOC; apoio comportamental no tabagismo)."
+ },
+ "populacoes": [
+  {
+   "grupo": "Idosos",
+   "nivel": "aceitavel",
+   "texto": "O maior alcance em profundidade é uma vantagem teórica diante da atrofia; dados limitados."
+  },
+  {
+   "grupo": "Gestação, adolescentes",
+   "nivel": "evitar",
+   "texto": "Sem dados."
+  },
+  {
+   "grupo": "Epilepsia e uso de álcool",
+   "nivel": "evitar",
+   "texto": "Risco de crise mais alto que com a bobina em 8."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que é uma variação da estimulação magnética, com um capacete que alcança áreas mais profundas.",
+   "Informar a situação no Brasil: pela norma do CFM é considerada experimental, e o equipamento não tem registro vigente.",
+   "Apresentar a EMT convencional como alternativa regulamentada, com resultados na mesma faixa."
+  ],
+  "mitos": [
+   {
+    "mito": "Por ser profunda, é mais potente que a EMT comum",
+    "fato": "Alcança mais fundo, mas de forma menos precisa. Os resultados nos estudos são semelhantes aos da EMT convencional."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Por que é difícil encontrar no Brasil?",
+    "r": "O registro do equipamento na Anvisa foi cancelado em 2023 e a norma do Conselho Federal de Medicina ainda a trata como experimental."
+   }
+  ]
+ },
+ "escalas": [
+  {
+   "nome": "HAM-D 17",
+   "escala_id": "hamd17",
+   "uso": "Depressão; escala do ensaio de registro."
+  },
+  {
+   "nome": "Y-BOCS",
+   "escala_id": "ybocs",
+   "uso": "TOC."
+  },
+  {
+   "nome": "Fagerström",
+   "escala_id": "ftnd",
+   "uso": "Dependência de nicotina."
+  }
+ ],
+ "pontos_chave": [
+  "Bobinas em capacete com alcance de 3 a 4 cm e menor focalidade.",
+  "H1 (depressão): 18 Hz, 120% do limiar, 1.980 pulsos. H7 (TOC): 20 Hz, com provocação. H4 (tabagismo): 10 Hz, com provocação.",
+  "Ensaios multicêntricos positivos nas três indicações; sem superioridade demonstrada sobre a bobina em 8.",
+  "Risco de crise um pouco maior que o da EMT convencional.",
+  "No Brasil: experimental pela Resolução CFM 1.986/2012 e com registro Anvisa cancelado em 2023."
+ ],
+ "figuras": [
+  {
+   "id": "emt-bobinas",
+   "secao": "visao",
+   "legenda": "**Bobina em formato de 8 e bobina H.** Comparação da profundidade e da focalidade do campo em corte coronal. Esquema ilustrativo, sem escala.",
+   "fonte": "modelagem de campo de Deng, Lisanby e Peterchev (2013)"
+  }
+ ],
+ "referencias": [
+  {
+   "id": "levkovitz2015",
+   "ref": "Levkovitz Y, Isserles M, Padberg F, et al. Efficacy and safety of deep transcranial magnetic stimulation for major depression: a prospective multicenter randomized controlled trial. World Psychiatry 2015;14(1):64-73.",
+   "tipo": "ensaio",
+   "ano": 2015
+  },
+  {
+   "id": "filipcic2019",
+   "ref": "Filipčić I, Šimunović Filipčić I, Milovac Ž, et al. Efficacy of repetitive transcranial magnetic stimulation using a figure-8-coil or an H1-coil in treatment of major depressive disorder: a randomized clinical trial. J Psychiatr Res 2019;114:113-119.",
+   "tipo": "ensaio",
+   "ano": 2019
+  },
+  {
+   "id": "carmi2019",
+   "ref": "Carmi L, Tendler A, Bystritsky A, et al. Efficacy and safety of deep transcranial magnetic stimulation for obsessive-compulsive disorder: a prospective multicenter randomized double-blind placebo-controlled trial. Am J Psychiatry 2019;176(11):931-938.",
+   "tipo": "ensaio",
+   "ano": 2019
+  },
+  {
+   "id": "zangen2021",
+   "ref": "Zangen A, Moshe H, Martinez D, et al. Repetitive transcranial magnetic stimulation for smoking cessation: a pivotal multicenter double-blind randomized controlled trial. World Psychiatry 2021;20(3):397-404.",
+   "tipo": "ensaio",
+   "ano": 2021
+  },
+  {
+   "id": "deng2013",
+   "ref": "Deng ZD, Lisanby SH, Peterchev AV. Electric field depth-focality tradeoff in transcranial magnetic stimulation: simulation comparison of 50 coil designs. Brain Stimul 2013;6(1):1-13.",
+   "tipo": "artigo",
+   "ano": 2013
+  },
+  {
+   "id": "lefaucheur2020",
+   "ref": "Lefaucheur JP, Aleman A, Baeken C, et al. Evidence-based guidelines on the therapeutic use of repetitive transcranial magnetic stimulation (rTMS): an update (2014-2018). Clin Neurophysiol 2020;131(2):474-528.",
+   "tipo": "diretriz",
+   "ano": 2020
+  },
+  {
+   "id": "cfm1986",
+   "ref": "Conselho Federal de Medicina. Resolução CFM nº 1.986/2012. Diário Oficial da União, 2 mai 2012.",
+   "tipo": "normativa",
+   "ano": 2012
+  },
+  {
+   "id": "sbnc2026",
+   "ref": "Sociedade Brasileira de Neurofisiologia Clínica. Posicionamento da SBNC sobre as técnicas de neuromodulação não invasivas. São Paulo: SBNC; 6 fev 2026.",
+   "tipo": "normativa",
+   "ano": 2026
+  }
+ ]
+}

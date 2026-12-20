@@ -1,0 +1,605 @@
+{
+ "descricao": "Dicionário da busca: grupos de sinônimos (cada termo encontra os demais do grupo), palavras que identificam populações especiais e seções das fichas, e atalhos para ferramentas.",
+ "sinonimos": [
+  [
+   "gravidez",
+   "gestação",
+   "gestante",
+   "grávida",
+   "gestacional",
+   "pré-natal",
+   "gravida"
+  ],
+  [
+   "lactação",
+   "amamentação",
+   "amamentar",
+   "amamenta",
+   "lactante",
+   "leite materno",
+   "aleitamento"
+  ],
+  [
+   "idoso",
+   "idosos",
+   "idosa",
+   "geriatria",
+   "geriátrico",
+   "terceira idade",
+   "velhice"
+  ],
+  [
+   "criança",
+   "crianças",
+   "pediatria",
+   "pediátrico",
+   "infantil",
+   "infância",
+   "adolescente",
+   "adolescentes"
+  ],
+  [
+   "insuficiência renal",
+   "renal",
+   "rim",
+   "rins",
+   "doença renal",
+   "drc",
+   "clearance",
+   "clcr",
+   "tfg",
+   "diálise"
+  ],
+  [
+   "insuficiência hepática",
+   "hepática",
+   "hepático",
+   "fígado",
+   "hepatopatia",
+   "hepatopata",
+   "cirrose"
+  ],
+  [
+   "cardiopata",
+   "cardiopatas",
+   "cardiopatia",
+   "cardíaco",
+   "coração",
+   "insuficiência cardíaca",
+   "arritmia"
+  ],
+  [
+   "qt",
+   "qtc",
+   "intervalo qt",
+   "prolongamento do qt",
+   "torsades",
+   "torsade"
+  ],
+  [
+   "insônia",
+   "insonia",
+   "não dorme",
+   "dorme mal",
+   "dificuldade para dormir",
+   "sono ruim"
+  ],
+  [
+   "ganho de peso",
+   "engorda",
+   "engordar",
+   "aumento de peso",
+   "obesidade"
+  ],
+  [
+   "disfunção sexual",
+   "libido",
+   "ereção",
+   "disfunção erétil",
+   "impotência",
+   "anorgasmia",
+   "orgasmo"
+  ],
+  [
+   "sedação",
+   "sonolência",
+   "sonolento",
+   "sedativo"
+  ],
+  [
+   "hiperprolactinemia",
+   "prolactina",
+   "galactorreia",
+   "amenorreia"
+  ],
+  [
+   "eps",
+   "extrapiramidal",
+   "extrapiramidais",
+   "parkinsonismo",
+   "impregnação",
+   "distonia"
+  ],
+  [
+   "acatisia",
+   "inquietação motora"
+  ],
+  [
+   "discinesia tardia",
+   "dt"
+  ],
+  [
+   "snm",
+   "síndrome neuroléptica maligna",
+   "neuroléptica maligna"
+  ],
+  [
+   "síndrome serotoninérgica",
+   "serotoninérgica",
+   "toxicidade serotoninérgica"
+  ],
+  [
+   "convulsão",
+   "convulsões",
+   "epilepsia",
+   "crise convulsiva",
+   "limiar convulsivo"
+  ],
+  [
+   "hiponatremia",
+   "sódio",
+   "siadh"
+  ],
+  [
+   "neutropenia",
+   "agranulocitose",
+   "leucopenia",
+   "neutrófilos"
+  ],
+  [
+   "síndrome metabólica",
+   "metabólico",
+   "diabetes",
+   "glicemia",
+   "dislipidemia",
+   "colesterol"
+  ],
+  [
+   "toc",
+   "obsessivo-compulsivo",
+   "obsessivo compulsivo",
+   "obsessões",
+   "compulsões"
+  ],
+  [
+   "tag",
+   "ansiedade generalizada"
+  ],
+  [
+   "tept",
+   "estresse pós-traumático",
+   "pós-traumático",
+   "trauma"
+  ],
+  [
+   "tdah",
+   "déficit de atenção",
+   "hiperatividade",
+   "desatenção"
+  ],
+  [
+   "bipolar",
+   "tab",
+   "transtorno bipolar",
+   "bipolaridade"
+  ],
+  [
+   "mania",
+   "maníaco",
+   "hipomania",
+   "euforia"
+  ],
+  [
+   "depressão",
+   "depressivo",
+   "depressiva",
+   "tdm",
+   "depressão maior"
+  ],
+  [
+   "esquizofrenia",
+   "esquizofrênico"
+  ],
+  [
+   "psicose",
+   "psicótico",
+   "psicótica",
+   "delírio",
+   "alucinação",
+   "alucinações"
+  ],
+  [
+   "demência",
+   "alzheimer",
+   "declínio cognitivo"
+  ],
+  [
+   "álcool",
+   "alcoolismo",
+   "etilismo",
+   "etilista",
+   "bebida"
+  ],
+  [
+   "tabagismo",
+   "tabaco",
+   "cigarro",
+   "nicotina",
+   "fumar",
+   "fumante"
+  ],
+  [
+   "cocaína",
+   "crack"
+  ],
+  [
+   "opioide",
+   "opioides",
+   "opiáceo",
+   "heroína",
+   "morfina"
+  ],
+  [
+   "benzodiazepínico",
+   "benzodiazepínicos",
+   "bzd",
+   "benzo"
+  ],
+  [
+   "antidepressivo",
+   "antidepressivos"
+  ],
+  [
+   "antipsicótico",
+   "antipsicóticos",
+   "neuroléptico",
+   "neurolépticos"
+  ],
+  [
+   "estabilizador",
+   "estabilizadores",
+   "estabilizador do humor"
+  ],
+  [
+   "isrs",
+   "inibidor seletivo da recaptação de serotonina"
+  ],
+  [
+   "lai",
+   "depósito",
+   "deposito",
+   "injetável de longa ação",
+   "injetável",
+   "depot"
+  ],
+  [
+   "suicídio",
+   "suicida",
+   "ideação suicida",
+   "tentativa de suicídio"
+  ],
+  [
+   "agitação",
+   "agitado",
+   "agressividade",
+   "contenção química",
+   "tranquilização rápida"
+  ],
+  [
+   "abstinência",
+   "retirada",
+   "descontinuação",
+   "desmame",
+   "suspender",
+   "suspensão"
+  ],
+  [
+   "troca",
+   "trocar",
+   "substituir",
+   "switch",
+   "mudar de"
+  ],
+  [
+   "interação",
+   "interações",
+   "associação",
+   "associar",
+   "combinar"
+  ],
+  [
+   "monitoramento",
+   "monitorização",
+   "exames",
+   "exame",
+   "laboratório",
+   "dosagem sérica",
+   "nível sérico"
+  ],
+  [
+   "litemia",
+   "nível de lítio",
+   "lítio sérico"
+  ],
+  [
+   "ect",
+   "eletroconvulsoterapia",
+   "eletrochoque"
+  ],
+  [
+   "emt",
+   "estimulação magnética",
+   "tms"
+  ],
+  [
+   "tcc",
+   "terapia cognitivo-comportamental",
+   "terapia cognitiva"
+  ],
+  [
+   "delirium",
+   "estado confusional"
+  ],
+  [
+   "borderline",
+   "tpb",
+   "personalidade borderline"
+  ],
+  [
+   "tea",
+   "autismo",
+   "autista",
+   "espectro autista"
+  ],
+  [
+   "dor neuropática",
+   "neuropatia",
+   "neuralgia"
+  ],
+  [
+   "enxaqueca",
+   "migrânea",
+   "cefaleia"
+  ],
+  [
+   "pânico",
+   "crise de pânico",
+   "ataque de pânico"
+  ],
+  [
+   "fobia social",
+   "ansiedade social"
+  ],
+  [
+   "superdosagem",
+   "overdose",
+   "intoxicação",
+   "envenenamento"
+  ]
+ ],
+ "populacoes": {
+  "gestacao": [
+   "gravidez",
+   "gestação",
+   "gestante",
+   "grávida",
+   "gestacional",
+   "pré-natal",
+   "gravida"
+  ],
+  "lactacao": [
+   "lactação",
+   "amamentação",
+   "amamentar",
+   "amamenta",
+   "lactante",
+   "leite materno",
+   "aleitamento"
+  ],
+  "idosos": [
+   "idoso",
+   "idosos",
+   "idosa",
+   "geriatria",
+   "geriátrico",
+   "terceira idade",
+   "velhice"
+  ],
+  "pediatria": [
+   "criança",
+   "crianças",
+   "pediatria",
+   "pediátrico",
+   "infantil",
+   "infância",
+   "adolescente",
+   "adolescentes"
+  ],
+  "renal": [
+   "insuficiência renal",
+   "renal",
+   "rim",
+   "rins",
+   "doença renal",
+   "drc",
+   "clearance",
+   "clcr",
+   "tfg",
+   "diálise"
+  ],
+  "hepatica": [
+   "insuficiência hepática",
+   "hepática",
+   "hepático",
+   "fígado",
+   "hepatopatia",
+   "hepatopata",
+   "cirrose"
+  ],
+  "cardiopatas": [
+   "cardiopata",
+   "cardiopatas",
+   "cardiopatia",
+   "cardíaco",
+   "coração",
+   "insuficiência cardíaca",
+   "arritmia"
+  ]
+ },
+ "secoes": {
+  "prescricao": {
+   "titulo": "Como prescrever: monitoramento",
+   "palavras": [
+    "monitoramento",
+    "monitorização",
+    "exames",
+    "exame",
+    "laboratório",
+    "dosagem sérica",
+    "nível sérico",
+    "litemia",
+    "nível de lítio",
+    "lítio sérico",
+    "ecg"
+   ]
+  },
+  "interacoes": {
+   "titulo": "Interações",
+   "palavras": [
+    "interação",
+    "interações",
+    "associação",
+    "associar",
+    "combinar"
+   ]
+  },
+  "suspensao": {
+   "titulo": "Suspensão e troca",
+   "palavras": [
+    "abstinência",
+    "retirada",
+    "descontinuação",
+    "desmame",
+    "suspender",
+    "suspensão",
+    "troca",
+    "trocar",
+    "substituir",
+    "switch",
+    "mudar de"
+   ]
+  },
+  "superdosagem": {
+   "titulo": "Superdosagem",
+   "palavras": [
+    "superdosagem",
+    "overdose",
+    "intoxicação",
+    "envenenamento"
+   ]
+  },
+  "adversos": {
+   "titulo": "Efeitos adversos",
+   "palavras": [
+    "efeito adverso",
+    "efeitos adversos",
+    "efeito colateral",
+    "efeitos colaterais",
+    "reação adversa"
+   ]
+  }
+ },
+ "ferramentas": [
+  {
+   "t": "Verificar interações",
+   "d": "Dois ou mais fármacos, por gravidade",
+   "href": "#interacoes",
+   "palavras": [
+    "interação",
+    "interações",
+    "associação",
+    "associar",
+    "combinar",
+    "verificar interações"
+   ]
+  },
+  {
+   "t": "Calculadora de QTc",
+   "d": "Fridericia, Bazett e risco dos fármacos",
+   "href": "#interacoes~qtc",
+   "palavras": [
+    "qt",
+    "qtc",
+    "intervalo qt",
+    "ecg",
+    "calculadora",
+    "fridericia",
+    "bazett",
+    "torsades"
+   ]
+  },
+  {
+   "t": "Comparar fármacos",
+   "d": "Até quatro lado a lado",
+   "href": "#comparar",
+   "palavras": [
+    "comparar",
+    "comparação",
+    "versus",
+    "vs",
+    "diferença"
+   ]
+  },
+  {
+   "t": "Guia de trocas",
+   "d": "Esquemas de troca e washout",
+   "href": "#trocas",
+   "palavras": [
+    "troca",
+    "trocar",
+    "substituir",
+    "switch",
+    "mudar de",
+    "washout",
+    "cruzada"
+   ]
+  },
+  {
+   "t": "Equivalência de doses",
+   "d": "Conversão aproximada entre fármacos",
+   "href": "#equivalencias",
+   "palavras": [
+    "equivalência",
+    "equivalente",
+    "conversão",
+    "converter",
+    "dose equivalente",
+    "diazepam equivalente",
+    "clorpromazina equivalente"
+   ]
+  },
+  {
+   "t": "Escalas",
+   "d": "Escore e interpretação",
+   "href": "#escalas",
+   "palavras": [
+    "escala",
+    "escalas",
+    "escore",
+    "questionário",
+    "rastreio",
+    "instrumento"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,501 @@
+{
+ "id": "mst",
+ "nome": "Terapia convulsiva magnética",
+ "nome_curto": "Terapia convulsiva magnética",
+ "siglas": [
+  "MST",
+  "TCM"
+ ],
+ "sinonimos": [
+  "magnetic seizure therapy",
+  "magnetoconvulsoterapia",
+  "convulsoterapia magnética"
+ ],
+ "grupo": "convulsoterapia",
+ "situacao": "X",
+ "situacao_nota": "Técnica investigacional. Não há equipamento registrado na Anvisa para essa finalidade nem norma do CFM que a reconheça; no Brasil só deve ocorrer em pesquisa aprovada pelo sistema CEP/Conep.",
+ "evidencia_global": "B",
+ "relacionadas": [
+  "ect",
+  "emt-fundamentos"
+ ],
+ "resumo": {
+  "uma_frase": "Crise generalizada induzida por estimulação magnética de alta frequência sob anestesia, com o objetivo de manter a eficácia da ECT com menos prejuízo de memória.",
+  "paragrafo": "A terapia convulsiva magnética usa um estimulador magnético de alta potência para provocar uma crise terapêutica. Como o campo magnético atravessa o crânio sem ser desviado, a corrente induzida fica restrita ao córtex superficial sob a bobina e não alcança diretamente o hipocampo. Os ensaios mostram reorientação em poucos minutos e pouca ou nenhuma amnésia retrógrada, com eficácia antidepressiva próxima à da ECT unilateral direita de pulso ultrabreve em amostras ainda pequenas.",
+  "para_quem": "Em pesquisa: depressão unipolar ou bipolar resistente com indicação de ECT, sobretudo quando o risco cognitivo pesa na decisão. Estudos iniciais em esquizofrenia resistente e em ideação suicida.",
+  "como_e_feito": "Mesma estrutura da ECT (anestesia geral breve, relaxante muscular, EEG), com bobina circular ou dupla posicionada no vértice ou na região frontal e trem de 25 a 100 Hz por até 10 segundos, 2 a 3 vezes por semana."
+ },
+ "comparador": {
+  "sessoes": "8 a 24 nos ensaios, 2 a 3 por semana",
+  "duracao": "Procedimento de 10 a 15 minutos; recuperação mais curta que a da ECT",
+  "anestesia": "Anestesia geral breve com relaxante muscular",
+  "inicio_efeito": "2 a 3 semanas",
+  "resposta": "40% a 60% nos ensaios",
+  "remissao": "30% a 50%",
+  "durabilidade": "Recaída semelhante à da ECT em 6 meses nos dados disponíveis",
+  "custo": "Não se aplica (pesquisa)",
+  "acesso": "Indisponível no Brasil fora de pesquisa"
+ },
+ "visao_geral": {
+  "texto": "A técnica nasceu de uma pergunta precisa: se o que trata é a crise e o que prejudica a memória é a corrente que atinge o lobo temporal medial, é possível provocar a crise sem expor o hipocampo? Na ECT, o crânio tem resistência alta e desvia a maior parte da corrente, que se espalha de forma pouco controlável. Na estimulação magnética, o campo não sofre essa distorção e decai rapidamente com a distância, de modo que a corrente induzida fica limitada a cerca de 2 a 3 cm de profundidade. A crise começa no córtex sob a bobina e se generaliza por vias fisiológicas.\n\nPara chegar ao limiar convulsivo é preciso um estimulador com capacidade muito acima da usada na EMT clínica (100% da saída, frequência de 100 Hz, trens de até 10 segundos, com refrigeração da bobina) e a mesma estrutura anestésica da ECT.",
+  "historia": "A primeira crise induzida de forma deliberada por estimulação magnética foi obtida em primatas em 1998, por Sarah Lisanby e Harold Sackeim, e o primeiro paciente foi tratado em Berna em 2000. Os aparelhos iniciais operavam a 40 a 60 Hz; a geração de 100 Hz, a partir de 2006, tornou a indução mais confiável. Na década de 2010 surgiram os ensaios comparativos com a ECT e, em 2024, o primeiro ensaio randomizado de maior porte com ECT unilateral direita ultrabreve como comparador."
+ },
+ "mecanismo": {
+  "texto": "O mecanismo terapêutico presumido é o mesmo da ECT: a crise generalizada, com os efeitos anticonvulsivantes, neurotróficos e de conectividade que a seguem. A diferença está na distribuição do campo elétrico. Na terapia convulsiva magnética, o campo no hipocampo é cerca de dez vezes menor que na ECT, e as crises têm amplitude menor, duração mais curta e supressão pós-ictal menos marcada, o que indica menor envolvimento de estruturas profundas. Esse perfil explica a recuperação rápida (o paciente se reorienta em 2 a 7 minutos, contra 10 a 30 na ECT) e a preservação da memória autobiográfica.\n\nA mesma focalidade levanta a questão ainda aberta: se a generalização para o diencéfalo e para o lobo temporal for necessária para o efeito máximo, a técnica pode ter um teto de eficácia um pouco abaixo do da ECT bilateral. Os dados atuais são compatíveis com eficácia semelhante à da ECT unilateral direita.",
+  "pontos": [
+   "Corrente induzida focal e superficial; hipocampo fora do campo direto",
+   "Crises mais curtas e de menor amplitude que as da ECT",
+   "Reorientação em minutos e pouca amnésia retrógrada"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Adultos com indicação de ECT",
+   "papel": "U",
+   "evidencia": "B",
+   "status": "investigacional",
+   "texto": "Ensaios abertos mostram remissão de 30% a 45%. Em ensaio randomizado com 73 pacientes, a eficácia não diferiu de forma significativa da ECT unilateral direita de pulso ultrabreve, com tempo de reorientação menor e menos queixas subjetivas de memória. O CANMAT 2023 a classifica como investigacional.",
+   "fontes": [
+    "deng2024",
+    "daskalakis2020",
+    "canmat2023"
+   ]
+  },
+  {
+   "condicao": "Depressão bipolar",
+   "populacao": "Adultos",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Séries abertas com resposta em torno de 40% e sem virada maníaca relevante.",
+   "fontes": [
+    "tang2020"
+   ]
+  },
+  {
+   "condicao": "Esquizofrenia resistente",
+   "populacao": "Adultos",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Estudos abertos e um ensaio comparativo pequeno com ECT mostram melhora de sintomas positivos com menos efeito cognitivo; dados preliminares.",
+   "fontes": [
+    "tang2018"
+   ]
+  },
+  {
+   "condicao": "Suicídio",
+   "populacao": "Ideação suicida em depressão resistente",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Em estudo aberto, a ideação remitiu em cerca de 45% dos pacientes que a apresentavam na linha de base.",
+   "fontes": [
+    "weissman2020"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Não há estimulador magnético com registro para indução de crise terapêutica. Os aparelhos de EMT registrados no país não atingem os parâmetros necessários.",
+  "cfm": "Sem resolução ou parecer que reconheça a técnica. A Resolução CFM 1.986/2012 trata apenas da EMT superficial sem indução de crise.",
+  "servico_equipe": "Em pesquisa, a mesma estrutura exigida para a ECT pela Resolução CFM 2.057/2013: anestesiologista, suporte à vida e recuperação.",
+  "sus": "Não disponível.",
+  "privado": "Não disponível. Oferta assistencial fora de protocolo de pesquisa seria irregular.",
+  "consentimento": "Termo de consentimento de pesquisa aprovado por Comitê de Ética, com menção explícita ao caráter experimental e à existência da ECT como tratamento estabelecido.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia_texto": "A evidência vem de estudos abertos, de ensaios comparativos pequenos e de um ensaio randomizado de porte médio. O sinal é consistente em dois pontos (vantagem cognitiva e viabilidade) e ainda incerto no terceiro (eficácia equivalente à da ECT), porque as amostras não têm poder para excluir uma diferença clinicamente relevante.",
+ "evidencia": [
+  {
+   "desfecho": "Remissão na depressão resistente",
+   "comparador": "Estudo aberto (n = 86)",
+   "resultado": "Remissão de 33% com 100 Hz, a maior taxa entre as frequências testadas (25, 60 e 100 Hz), que tiveram resultado inferior nas mais baixas",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "daskalakis2020"
+   ]
+  },
+  {
+   "desfecho": "Eficácia contra ECT unilateral direita ultrabreve",
+   "comparador": "Ensaio randomizado (n = 73)",
+   "resultado": "Sem diferença significativa em resposta e remissão; reorientação mais rápida e menos queixas de memória com a técnica magnética",
+   "nnt": "·",
+   "durabilidade": "Recaída semelhante em 6 meses",
+   "fontes": [
+    "deng2024"
+   ]
+  },
+  {
+   "desfecho": "Tempo até a reorientação",
+   "comparador": "ECT",
+   "resultado": "2 a 7 minutos contra 10 a 30 minutos",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "cretaz2015"
+   ]
+  },
+  {
+   "desfecho": "Cognição",
+   "comparador": "Revisões sistemáticas",
+   "resultado": "Sem piora de memória anterógrada ou retrógrada; melhora de fluência verbal e de memória visual em alguns estudos",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "cretaz2015",
+    "jiang2021"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "Somam-se as situações de risco da ECT (ligadas à anestesia e à resposta hemodinâmica à crise) e as contraindicações da estimulação magnética (ligadas ao campo magnético intenso).",
+  "absolutas": [
+   {
+    "item": "Implantes metálicos ferromagnéticos ou eletrônicos na cabeça (implante coclear, clipes de aneurisma, estimuladores, fragmentos metálicos)",
+    "conduta": "Não realizar; se houver indicação de terapia convulsiva, usar ECT."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Todas as situações de risco aumentado da ECT (cardiopatia instável, lesão expansiva, AVC recente, aneurisma)",
+    "conduta": "Mesma conduta da ficha de ECT."
+   },
+   {
+    "item": "Marca-passo ou cardiodesfibrilador",
+    "conduta": "Manter a bobina a mais de 10 cm do gerador; avaliação com a cardiologia."
+   },
+   {
+    "item": "Perda auditiva ou zumbido",
+    "conduta": "Proteção auricular obrigatória para o paciente e a equipe: o ruído de trens de 100 Hz em potência máxima é intenso."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "texto": "Igual à avaliação pré-ECT, acrescida da triagem de segurança para estimulação magnética.",
+  "anamnese": [
+   "Itens da avaliação pré-ECT",
+   "Metal ou dispositivo eletrônico na cabeça e no pescoço",
+   "Perda auditiva"
+  ],
+  "exames": [
+   "Os mesmos da ECT"
+  ],
+  "avaliacao": [
+   "Avaliação pré-anestésica",
+   "Critérios de inclusão e exclusão do protocolo de pesquisa"
+  ],
+  "escalas_basais": [
+   "HAM-D ou MADRS",
+   "Bateria cognitiva do protocolo, com memória autobiográfica"
+  ],
+  "ajuste_farmacos": "Os mesmos princípios da ECT: reduzir benzodiazepínicos e anticonvulsivantes, que dificultam ainda mais a indução, porque a margem do aparelho acima do limiar é pequena.",
+  "ref_compartilhado": [
+   "avaliacao-clinica-geral"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Estimulador magnético de alta capacidade, com saída de 100% sustentada a 100 Hz, bobina circular ou dupla em cone com refrigeração, e a mesma monitorização da ECT (ECG, oximetria, pressão, EEG, capnografia).",
+  "passos": [
+   {
+    "titulo": "Preparo e anestesia",
+    "texto": "Como na ECT: jejum, monitorização, pré-oxigenação, hipnótico em dose baixa e succinilcolina. Protetores auriculares no paciente e na equipe. Protetor bucal (a estimulação magnética contrai menos os masseteres que o estímulo elétrico, mas a crise exige o mesmo cuidado)."
+   },
+   {
+    "titulo": "Posicionamento da bobina",
+    "texto": "Bobina circular centrada no vértice (posição mais usada, com crise de início bilateral em áreas motoras e pré-motoras) ou bobina dupla sobre a região frontal medial. Fixar a bobina com braço articulado."
+   },
+   {
+    "titulo": "Estímulo e titulação",
+    "texto": "Saída de 100%, frequência de 100 Hz. Na primeira sessão, titular a duração do trem (por exemplo 2, 4, 6, 8 e 10 segundos) até obter crise; nas seguintes, usar duração acima do limiar, até o máximo do aparelho (10 segundos, 1.000 pulsos)."
+   },
+   {
+    "titulo": "Monitorização da crise e recuperação",
+    "texto": "Crises de 20 a 60 segundos no EEG, em geral de amplitude menor e com supressão pós-ictal menos nítida que as da ECT. Registrar o tempo até a reorientação, que é a medida que melhor distingue a técnica."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Saída do estimulador",
+    "valor": "100%",
+    "nota": "·"
+   },
+   {
+    "nome": "Frequência",
+    "valor": "100 Hz (25 a 60 Hz em protocolos antigos)",
+    "nota": "Frequência alta induz crise com mais confiabilidade"
+   },
+   {
+    "nome": "Duração do trem",
+    "valor": "Até 10 segundos (1.000 pulsos)",
+    "nota": "Titulada na primeira sessão"
+   },
+   {
+    "nome": "Posição da bobina",
+    "valor": "Vértice ou frontal medial",
+    "nota": "·"
+   },
+   {
+    "nome": "Frequência das sessões",
+    "valor": "2 a 3 por semana",
+    "nota": "·"
+   }
+  ],
+  "individualizacao": "Como o aparelho opera perto do seu limite, pacientes com limiar alto (idosos, uso de anticonvulsivantes ou benzodiazepínicos) podem não convulsionar; nesses casos, reduzir o hipnótico, hiperventilar e rever os fármacos. A falha repetida de indução é motivo para passar à ECT."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Fase aguda",
+    "sessoes": "Até 24 sessões nos ensaios",
+    "frequencia": "2 a 3 por semana",
+    "objetivo": "Remissão; cursos tendem a ser mais longos que os da ECT."
+   },
+   {
+    "nome": "Continuação",
+    "sessoes": "Conforme protocolo",
+    "frequencia": "Redução gradual",
+    "objetivo": "Estudos pequenos sugerem que sessões de continuação mantêm a resposta, com cognição preservada."
+   }
+  ],
+  "criterios_resposta": "Os mesmos da ECT: resposta com redução de 50% na HAM-D ou na MADRS, remissão com HAM-D até 7 ou MADRS até 10.",
+  "quando_trocar": "Ausência de melhora após 9 a 12 sessões adequadas, ou incapacidade de induzir crise: passar à ECT."
+ },
+ "anestesia_monitorizacao": {
+  "texto": "Idêntica à da ECT. A dose de relaxante pode ser menor, porque não há contração muscular direta pelo estímulo.",
+  "farmacos": [
+   {
+    "nome": "Hipnótico",
+    "dose": "Propofol 0,75 a 1 mg/kg ou etomidato 0,15 a 0,2 mg/kg",
+    "nota": "Preferir a menor dose; o etomidato facilita a indução de crise"
+   },
+   {
+    "nome": "Succinilcolina",
+    "dose": "0,5 a 0,75 mg/kg",
+    "nota": "Mesmas contraindicações da ECT"
+   }
+  ],
+  "monitorar": [
+   "ECG, pressão, oximetria e capnografia",
+   "EEG e crise motora",
+   "Tempo até a reorientação"
+  ],
+  "criterios_alta": [
+   "Os mesmos da ECT"
+  ]
+ },
+ "efeitos_adversos": [
+  {
+   "nome": "Confusão pós-ictal breve",
+   "frequencia": "Minutos",
+   "descricao": "O paciente desperta sonolento e se orienta em pessoa, lugar e tempo em 2 a 7 minutos, sem o período de perguntas repetidas e de desorientação que caracteriza a recuperação da ECT.",
+   "mecanismo": "Crise menos generalizada para estruturas temporais mediais.",
+   "manejo": "Observação habitual."
+  },
+  {
+   "nome": "Cefaleia, mialgia e náusea",
+   "frequencia": "Comuns, leves",
+   "descricao": "Semelhantes às da ECT, em geral menos intensas; dor no local da bobina pode ocorrer.",
+   "manejo": "Analgésico simples e antiemético."
+  },
+  {
+   "nome": "Efeitos da anestesia e da crise",
+   "frequencia": "Como na ECT",
+   "descricao": "Resposta hemodinâmica à crise (bradicardia inicial, taquicardia e hipertensão), em geral de menor magnitude que na ECT.",
+   "manejo": "Como na ECT."
+  },
+  {
+   "nome": "Exposição a ruído",
+   "frequencia": "Em todas as sessões",
+   "descricao": "Estalidos de alta intensidade durante o trem, com risco de alteração auditiva transitória se não houver proteção.",
+   "prevencao": "Protetores auriculares para o paciente e a equipe."
+  },
+  {
+   "nome": "Falha de indução de crise",
+   "frequencia": "Variável",
+   "descricao": "Parte dos pacientes não convulsiona mesmo na saída máxima, sobretudo idosos e usuários de anticonvulsivantes.",
+   "manejo": "Rever anestésico e fármacos; se persistir, ECT."
+  }
+ ],
+ "interacoes": [
+  {
+   "alvo": [
+    "sub:Benzodiazepínico"
+   ],
+   "rotulo": "Benzodiazepínicos",
+   "acao": "reduzir",
+   "gravidade": "moderada",
+   "texto": "Elevam o limiar convulsivo e podem impedir a indução da crise, já que o aparelho opera perto do limite.",
+   "conduta": "Reduzir e omitir a dose da véspera, como na ECT."
+  },
+  {
+   "alvo": [
+    "valproato",
+    "carbamazepina",
+    "oxcarbazepina",
+    "lamotrigina",
+    "topiramato",
+    "sub:Gabapentinoide"
+   ],
+   "rotulo": "Anticonvulsivantes",
+   "acao": "reduzir",
+   "gravidade": "moderada",
+   "texto": "Mesmo efeito sobre o limiar.",
+   "conduta": "Reduzir ou omitir a dose da véspera e da manhã, quando usados para humor."
+  },
+  {
+   "alvo": [
+    "litio"
+   ],
+   "rotulo": "Lítio",
+   "acao": "ajustar",
+   "gravidade": "leve",
+   "texto": "Mesmas precauções da ECT quanto a confusão e crise prolongada.",
+   "conduta": "Litemia baixa e omissão na véspera."
+  }
+ ],
+ "manutencao": {
+  "texto": "Os dados de seguimento são limitados. A recaída em 6 meses parece semelhante à da ECT, o que torna a farmacoterapia de continuação igualmente necessária.",
+  "esquemas": [
+   "Sessões de continuação com redução gradual, conforme protocolo de pesquisa"
+  ],
+  "farmacoterapia": "Mesma estratégia da ECT: antidepressivo associado a lítio."
+ },
+ "populacoes": [
+  {
+   "grupo": "Idosos",
+   "nivel": "cautela",
+   "texto": "População que mais se beneficiaria da vantagem cognitiva, mas também a com limiar mais alto e maior chance de falha de indução. Dados escassos."
+  },
+  {
+   "grupo": "Gestação",
+   "nivel": "evitar",
+   "texto": "Sem dados. A ECT é a opção estabelecida."
+  },
+  {
+   "grupo": "Adolescentes",
+   "nivel": "evitar",
+   "texto": "Sem dados."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que se trata de técnica em estudo, aparentada da ECT, e que a ECT continua sendo o tratamento estabelecido.",
+   "Descrever a vantagem esperada (memória) e a incerteza (se a eficácia é igual).",
+   "Esclarecer que, no Brasil, só pode ser oferecida em pesquisa, sem custo para o participante."
+  ],
+  "mitos": [
+   {
+    "mito": "É uma estimulação magnética mais forte, sem anestesia",
+    "fato": "É uma terapia convulsiva: exige anestesia geral e provoca uma crise, como a ECT."
+   },
+   {
+    "mito": "Já substituiu a ECT",
+    "fato": "Ainda não há dados suficientes para afirmar eficácia equivalente."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Posso fazer no Brasil?",
+    "r": "Apenas se houver um estudo aprovado recrutando participantes. Fora disso, a opção disponível e bem estudada é a ECT, que pode ser feita com técnica que reduz o efeito sobre a memória."
+   }
+  ]
+ },
+ "escalas": [
+  {
+   "nome": "HAM-D 17",
+   "escala_id": "hamd17",
+   "uso": "Desfecho principal dos ensaios."
+  },
+  {
+   "nome": "MoCA",
+   "escala_id": "moca",
+   "uso": "Triagem cognitiva; os protocolos usam baterias mais extensas."
+  }
+ ],
+ "pontos_chave": [
+  "Terapia convulsiva em que a crise é induzida por campo magnético: corrente focal e superficial, hipocampo poupado.",
+  "Vantagem consistente: reorientação em minutos e pouca amnésia.",
+  "Eficácia próxima à da ECT unilateral direita ultrabreve em amostras pequenas; equivalência ainda não demonstrada.",
+  "Exige a mesma estrutura anestésica da ECT.",
+  "Investigacional: sem equipamento registrado nem norma do CFM; no Brasil, só em pesquisa."
+ ],
+ "figuras": [
+  {
+   "id": "mst-campo",
+   "secao": "mecanismo",
+   "legenda": "**Distribuição do campo elétrico na ECT e na terapia convulsiva magnética.** Corte coronal: na ECT a corrente se espalha e alcança o lobo temporal medial; na técnica magnética o campo induzido fica sob a bobina. Esquema ilustrativo, sem escala.",
+   "fonte": "modelagem de campo elétrico de Deng, Lisanby e Peterchev (2011)"
+  },
+  {
+   "id": "mst-sessao",
+   "secao": "tecnica",
+   "legenda": "**A sessão e o tempo de reorientação.** A preparação é a da ECT; o estímulo magnético a 100 Hz no vértice induz crise mais focal, e o paciente se reorienta em 2 a 7 minutos, contra 10 a 30 minutos na ECT."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "canmat2023",
+   "ref": "Lam RW, Kennedy SH, Adams C, et al. CANMAT 2023 update on clinical guidelines for management of major depressive disorder in adults. Can J Psychiatry 2024;69(9):641-687.",
+   "tipo": "diretriz",
+   "ano": 2024
+  },
+  {
+   "id": "deng2024",
+   "ref": "Deng ZD, Luber B, McClintock SM, et al. Clinical outcomes of magnetic seizure therapy vs electroconvulsive therapy for major depressive episode: a randomized clinical trial. JAMA Psychiatry 2024;81(3):240-249.",
+   "tipo": "ensaio",
+   "ano": 2024
+  },
+  {
+   "id": "daskalakis2020",
+   "ref": "Daskalakis ZJ, Dimitrova J, McClintock SM, et al. Magnetic seizure therapy (MST) for major depressive disorder. Neuropsychopharmacology 2020;45(2):276-282.",
+   "tipo": "ensaio",
+   "ano": 2020
+  },
+  {
+   "id": "cretaz2015",
+   "ref": "Cretaz E, Brunoni AR, Lafer B. Magnetic seizure therapy for unipolar and bipolar depression: a systematic review. Neural Plast 2015;2015:521398.",
+   "tipo": "revisao",
+   "ano": 2015
+  },
+  {
+   "id": "jiang2021",
+   "ref": "Jiang J, Zhang C, Li C, et al. Magnetic seizure therapy for treatment-resistant depression. Cochrane Database Syst Rev 2021;6:CD013528.",
+   "tipo": "metanalise",
+   "ano": 2021
+  },
+  {
+   "id": "tang2018",
+   "ref": "Tang VM, Blumberger DM, McClintock SM, et al. Magnetic seizure therapy in treatment-resistant schizophrenia: a pilot study. Front Psychiatry 2018;8:310.",
+   "tipo": "ensaio",
+   "ano": 2018
+  },
+  {
+   "id": "tang2020",
+   "ref": "Tang VM, Blumberger DM, Dimitrova J, et al. Magnetic seizure therapy is efficacious and well tolerated for treatment-resistant bipolar depression: an open-label clinical trial. J Psychiatry Neurosci 2020;45(5):313-321.",
+   "tipo": "ensaio",
+   "ano": 2020
+  },
+  {
+   "id": "weissman2020",
+   "ref": "Weissman CR, Blumberger DM, Dimitrova J, et al. Magnetic seizure therapy for suicidality in treatment-resistant depression. JAMA Netw Open 2020;3(8):e207434.",
+   "tipo": "ensaio",
+   "ano": 2020
+  },
+  {
+   "id": "deng2011",
+   "ref": "Deng ZD, Lisanby SH, Peterchev AV. Electric field strength and focality in electroconvulsive therapy and magnetic seizure therapy: a finite element simulation study. J Neural Eng 2011;8(1):016007.",
+   "tipo": "artigo",
+   "ano": 2011
+  },
+  {
+   "id": "lisanby2001",
+   "ref": "Lisanby SH, Schlaepfer TE, Fisch HU, Sackeim HA. Magnetic seizure therapy of major depression. Arch Gen Psychiatry 2001;58(3):303-305.",
+   "tipo": "artigo",
+   "ano": 2001
+  }
+ ]
+}

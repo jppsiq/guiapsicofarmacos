@@ -6,13 +6,85 @@
    "subtitulo": "Quando a dor nasce do próprio nervo",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "texto", "titulo": "O que é", "texto": "A dor neuropática acontece quando um **nervo** foi lesionado ou está doente. Em vez de só avisar sobre um machucado, o nervo passa a mandar sinais de dor por conta própria.\n\nAlgumas causas comuns são o diabetes (dor nos pés), o herpes-zóster (dor que fica depois das bolhas), um nervo apertado na coluna (dor que desce pela perna ou pelo braço), um AVC e a neuralgia do trigêmeo (choques no rosto)."},
-    {"tipo": "lista", "titulo": "Como ela costuma ser sentida", "itens": ["Queimação, ardor ou sensação de choque", "Formigamento, agulhadas ou dormência", "Dor com um toque leve, como o lençol encostando na pele", "Piora à noite ou no frio, em muitas pessoas"]},
-    {"tipo": "texto", "titulo": "Como se trata", "texto": "Os analgésicos comuns (como dipirona e paracetamol) e os anti-inflamatórios costumam ajudar pouco neste tipo de dor. Os remédios mais usados agem no **sistema nervoso**, acalmando os sinais de dor:\n\n• alguns **antidepressivos** (como duloxetina, venlafaxina, amitriptilina e nortriptilina), usados aqui pelo efeito sobre a dor, mesmo em quem não tem depressão;\n\n• remédios da família dos **anticonvulsivantes** (como gabapentina e pregabalina; na neuralgia do trigêmeo, carbamazepina ou oxcarbazepina);\n\n• pomadas ou adesivos, quando a dor fica em uma área pequena.\n\nTratar a causa também importa: controlar bem o açúcar no diabetes, por exemplo, protege os nervos."},
-    {"tipo": "destaque", "titulo": "Uma expectativa honesta", "texto": "O tratamento raramente zera a dor. Uma **redução de 30% a 50%** já é considerada um bom resultado, principalmente se você volta a dormir melhor e a fazer o que gosta. Às vezes é preciso testar mais de um remédio."},
-    {"tipo": "lista", "titulo": "O que também ajuda", "itens": ["Movimentar o corpo com regularidade, com orientação de fisioterapia", "Dormir bem: a falta de sono aumenta a dor", "Cuidar do humor: dor e tristeza se alimentam", "No diabetes, olhar os pés todos os dias, porque a dormência pode esconder feridas"]}
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "A dor neuropática acontece quando um **nervo** foi lesionado ou está doente. Em vez de só avisar sobre um machucado, o nervo passa a mandar sinais de dor por conta própria.\n\nAlgumas causas comuns são o diabetes (dor nos pés), o herpes-zóster (dor que fica depois das bolhas), um nervo apertado na coluna (dor que desce pela perna ou pelo braço), um AVC e a neuralgia do trigêmeo (choques no rosto)."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Como ela costuma ser sentida",
+     "itens": [
+      {
+       "icone": "alerta",
+       "t": "Queimação ou choque",
+       "d": "Ardor, pontadas ou choques que vêm do nada"
+      },
+      {
+       "icone": "mao",
+       "t": "Formigamento",
+       "d": "Agulhadas, dormência ou pele \"adormecida\""
+      },
+      {
+       "icone": "cama",
+       "t": "Dor com toque leve",
+       "d": "Até o lençol encostando na pele pode doer"
+      },
+      {
+       "icone": "lua",
+       "t": "Piora à noite",
+       "d": "Em muitas pessoas, também no frio"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Como se trata",
+     "texto": "Os analgésicos comuns (como dipirona e paracetamol) e os anti-inflamatórios costumam ajudar pouco neste tipo de dor. Os remédios mais usados agem no **sistema nervoso**, acalmando os sinais de dor:\n\n• alguns **antidepressivos** (como duloxetina, venlafaxina, amitriptilina e nortriptilina), usados aqui pelo efeito sobre a dor, mesmo em quem não tem depressão;\n\n• remédios da família dos **anticonvulsivantes** (como gabapentina e pregabalina; na neuralgia do trigêmeo, carbamazepina ou oxcarbazepina);\n\n• pomadas ou adesivos, quando a dor fica em uma área pequena.\n\nTratar a causa também importa: controlar bem o açúcar no diabetes, por exemplo, protege os nervos."
+    },
+    {
+     "tipo": "figura",
+     "figura": "sinapse",
+     "titulo": "Como os remédios agem",
+     "legenda": "Os remédios para dor neuropática mudam a comunicação entre os neurônios e baixam o \"volume\" dos sinais de dor que chegam ao cérebro."
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Uma expectativa honesta",
+     "texto": "O tratamento raramente zera a dor. Uma **redução de 30% a 50%** já é considerada um bom resultado, principalmente se você volta a dormir melhor e a fazer o que gosta. Às vezes é preciso testar mais de um remédio."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "O que também ajuda",
+     "itens": [
+      {
+       "icone": "caminhada",
+       "t": "Movimento regular",
+       "d": "Com orientação de fisioterapia"
+      },
+      {
+       "icone": "cama",
+       "t": "Sono cuidado",
+       "d": "Dormir mal aumenta a dor"
+      },
+      {
+       "icone": "coracao",
+       "t": "Cuidar do humor",
+       "d": "Dor e tristeza se alimentam"
+      },
+      {
+       "icone": "check",
+       "t": "Olhar os pés",
+       "d": "No diabetes, todos os dias: a dormência esconde feridas"
+      }
+     ]
+    }
    ],
-   "ajuda": ["Fraqueza nova em braço ou perna, ou perda de controle da urina ou das fezes", "Ferida nos pés que não cicatriza ou fica vermelha e quente", "Pensamentos de morte ou de que a vida não vale a pena por causa da dor"],
+   "ajuda": [
+    "Fraqueza nova em braço ou perna, ou perda de controle da urina ou das fezes",
+    "Ferida nos pés que não cicatriza ou fica vermelha e quente",
+    "Pensamentos de morte ou de que a vida não vale a pena por causa da dor"
+   ],
    "fonte": "NeuPSIG (Finnerup et al., 2015); NICE CG173"
   },
   {
@@ -23,13 +95,193 @@
    "figura": "curva-remedio",
    "figura_legenda": "Os efeitos colaterais costumam aparecer antes e diminuir; o alívio da dor vem aos poucos, em semanas.",
    "blocos": [
-    {"tipo": "texto", "titulo": "Por que começar devagar", "texto": "Estes remédios começam em **dose baixa** e sobem aos poucos. Assim o corpo se acostuma e os efeitos colaterais ficam menores. Por isso o alívio não é imediato: em geral são necessárias **algumas semanas** na dose certa para saber se o remédio funciona.\n\nSe depois de um tempo adequado não houver melhora, a equipe pode trocar ou associar outro remédio. Isso é comum e não significa que o seu caso não tem jeito."},
-    {"tipo": "tabela", "titulo": "Efeitos mais comuns", "colunas": ["Grupo de remédios", "Efeitos que podem aparecer"], "linhas": [["Gabapentina e pregabalina", "Sonolência, tontura, inchaço nas pernas, ganho de peso"], ["Duloxetina e venlafaxina", "Náusea nos primeiros dias, suor, alteração do sono, aumento da pressão"], ["Amitriptilina e nortriptilina", "Boca seca, sonolência, intestino preso, tontura ao levantar"], ["Carbamazepina e oxcarbazepina", "Tontura, visão dupla, sódio baixo no sangue; exigem exames"]]},
-    {"tipo": "fazer", "titulo": "Cuidados importantes", "sim": ["Tome no horário combinado, todos os dias, mesmo nos dias com pouca dor", "Levante devagar da cama ou da cadeira se sentir tontura", "Avise a equipe sobre todos os remédios que você usa, inclusive para dormir e para dor", "Pergunte se é seguro dirigir enquanto a dose estiver sendo ajustada"], "nao": ["Parar de repente: pode voltar a dor ou surgir mal-estar, e com carbamazepina e oxcarbazepina há risco de crise convulsiva", "Beber álcool, que aumenta a sonolência e o risco de quedas", "Somar por conta própria calmantes, opioides ou outros remédios para dormir", "Aumentar a dose sozinho porque a dor apertou"]},
-    {"tipo": "anotar", "titulo": "Minhas anotações", "texto": "Nome do remédio, horário e dúvidas para a próxima consulta.", "linhas_vazias": 4}
+    {
+     "tipo": "texto",
+     "titulo": "Por que começar devagar",
+     "texto": "Estes remédios começam em **dose baixa** e sobem aos poucos. Assim o corpo se acostuma e os efeitos colaterais ficam menores. Por isso o alívio não é imediato: em geral são necessárias **algumas semanas** na dose certa para saber se o remédio funciona.\n\nSe depois de um tempo adequado não houver melhora, a equipe pode trocar ou associar outro remédio. Isso é comum e não significa que o seu caso não tem jeito."
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "O caminho mais comum",
+     "itens": [
+      {
+       "quando": "Primeiros dias",
+       "o_que": "Dose baixa. Sono ou tontura podem aparecer e costumam diminuir."
+      },
+      {
+       "quando": "Semanas 1 a 4",
+       "o_que": "A dose sobe aos poucos, conforme a tolerância."
+      },
+      {
+       "quando": "Semanas 4 a 8",
+       "o_que": "Na dose certa, avalie com a equipe se a dor e o sono melhoraram."
+      },
+      {
+       "quando": "Sem ganho claro",
+       "o_que": "A equipe troca ou associa outro remédio. Isso é comum."
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Efeitos mais comuns",
+     "colunas": [
+      "Grupo de remédios",
+      "Efeitos possíveis"
+     ],
+     "linhas": [
+      [
+       "Gabapentina e pregabalina",
+       "Sonolência, tontura, inchaço nas pernas, ganho de peso"
+      ],
+      [
+       "Duloxetina e venlafaxina",
+       "Náusea nos primeiros dias, suor, alteração do sono, aumento da pressão"
+      ],
+      [
+       "Amitriptilina e nortriptilina",
+       "Boca seca, sonolência, intestino preso, tontura ao levantar"
+      ],
+      [
+       "Carbamazepina e oxcarbazepina",
+       "Tontura, visão dupla, sódio baixo no sangue; exigem exames"
+      ]
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Cuidados importantes",
+     "sim": [
+      "Tome no horário combinado, todos os dias, mesmo nos dias com pouca dor",
+      "Levante devagar da cama ou da cadeira se sentir tontura",
+      "Avise a equipe sobre todos os remédios que você usa, inclusive para dormir e para dor",
+      "Pergunte se é seguro dirigir enquanto a dose estiver sendo ajustada"
+     ],
+     "nao": [
+      "Parar de repente: pode voltar a dor ou surgir mal-estar, e com carbamazepina e oxcarbazepina há risco de crise convulsiva",
+      "Beber álcool, que aumenta a sonolência e o risco de quedas",
+      "Somar por conta própria calmantes, opioides ou outros remédios para dormir",
+      "Aumentar a dose sozinho porque a dor apertou"
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Minhas anotações",
+     "texto": "Nome do remédio, horário e dúvidas para a próxima consulta.",
+     "linhas_vazias": 4
+    }
    ],
-   "ajuda": ["Manchas, bolhas ou feridas na pele ou na boca, principalmente nos primeiros meses de carbamazepina ou oxcarbazepina", "Sonolência forte, fala enrolada ou respiração lenta", "Confusão, tremores, febre e agitação juntos", "Pensamentos de se ferir"],
+   "ajuda": [
+    "Manchas, bolhas ou feridas na pele ou na boca, principalmente nos primeiros meses de carbamazepina ou oxcarbazepina",
+    "Sonolência forte, fala enrolada ou respiração lenta",
+    "Confusão, tremores, febre e agitação juntos",
+    "Pensamentos de se ferir"
+   ],
    "fonte": "NeuPSIG (Finnerup et al., 2015); NICE CG173"
+  },
+  {
+   "id": "cuidado-pes-diabetes",
+   "titulo": "Cuidado com os pés na neuropatia",
+   "subtitulo": "Quando o pé perde a sensibilidade, os olhos precisam cuidar dele",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que os pés merecem atenção",
+     "texto": "Na neuropatia do diabetes, os nervos dos pés ficam doentes. Às vezes eles doem, às vezes ficam **dormentes**. Com pouca sensibilidade, uma pedrinha no sapato, uma bolha ou um corte podem passar despercebidos e virar uma **ferida grave**.\n\nA boa notícia: a maioria dessas feridas pode ser evitada com cuidados simples, feitos todos os dias. Manter o açúcar do sangue controlado também protege os nervos."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-pes",
+     "titulo": "Todo dia"
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Cuidados de todo dia",
+     "itens": [
+      {
+       "icone": "check",
+       "t": "Olhe os pés",
+       "d": "Todos os dias, inclusive a sola e entre os dedos. Use um espelho ou peça ajuda"
+      },
+      {
+       "icone": "banho",
+       "t": "Lave e seque bem",
+       "d": "Água morna, teste com o cotovelo. Seque entre os dedos"
+      },
+      {
+       "icone": "mao",
+       "t": "Hidrate",
+       "d": "Creme nos pés, mas não entre os dedos"
+      },
+      {
+       "icone": "escudo",
+       "t": "Calce com cuidado",
+       "d": "Sapato confortável e fechado. Olhe e sacuda antes de calçar"
+      },
+      {
+       "icone": "proibido",
+       "t": "Não ande descalço",
+       "d": "Nem dentro de casa ou na areia quente"
+      },
+      {
+       "icone": "medico",
+       "t": "Unhas e calos",
+       "d": "Corte as unhas retas. Calos só com profissional de saúde"
+      }
+     ]
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Achei algo diferente no pé",
+     "itens": [
+      {
+       "t": "Vi bolha, corte, rachadura, mancha ou unha encravada",
+       "icone": "alerta"
+      },
+      {
+       "t": "A área está vermelha, quente, inchada, com pus ou cheiro ruim?",
+       "sim": "Procure atendimento no mesmo dia.",
+       "nao": "Limpe com água e sabão, cubra e observe todos os dias."
+      },
+      {
+       "t": "Não melhorou em 2 ou 3 dias",
+       "d": "Mostre à equipe da UBS ou ao seu médico. Não espere a consulta de rotina.",
+       "icone": "medico"
+      },
+      {
+       "t": "Febre, pé muito inchado ou escurecido",
+       "d": "Procure emergência.",
+       "icone": "hospital",
+       "alerta": true
+      }
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Evite",
+     "sim": [
+      "Levar os pés para exame a cada consulta",
+      "Trocar as meias todos os dias, de preferência claras e sem costura apertada"
+     ],
+     "nao": [
+      "Bolsa de água quente ou aquecedor perto dos pés: a queimadura pode passar despercebida",
+      "Cortar calos ou usar lixa e calicida por conta própria",
+      "Sapatos novos por muitas horas no primeiro dia"
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "O que observei nos meus pés",
+     "linhas_vazias": 4
+    }
+   ],
+   "ajuda": [
+    "Ferida no pé com vermelhidão, calor, pus ou mau cheiro",
+    "Pé frio, arroxeado ou escurecido",
+    "Febre junto com ferida no pé"
+   ],
+   "fonte": "IWGDF, prevenção de úlceras no pé diabético (2023); Sociedade Brasileira de Diabetes"
   }
  ],
  "Dor crônica": [
@@ -39,18 +291,98 @@
    "subtitulo": "Como a dor funciona e por que ela continua",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "texto", "titulo": "A dor é um alarme", "texto": "A dor é um sinal de **proteção** produzido pelo cérebro. Quando você se machuca, ela avisa para você cuidar daquela parte do corpo. Na maioria das vezes, quando o tecido cicatriza, a dor vai embora.\n\nNa **dor crônica**, que dura mais de 3 meses, o alarme continua tocando mesmo quando o perigo já passou ou é pequeno. O sistema nervoso fica **sensível demais**, como um alarme de carro que dispara com o vento. A dor é real, não é \"coisa da cabeça\" nem fingimento."},
-    {"tipo": "lista", "titulo": "O que deixa o alarme mais sensível", "itens": ["Dormir mal", "Estresse, preocupação, tristeza e medo de se mexer", "Ficar muito parado, o que enfraquece músculos e articulações", "Fazer demais nos dias bons e \"pagar\" nos dias seguintes", "Isolamento e falta de atividades prazerosas"]},
-    {"tipo": "mitos", "titulo": "Mitos e fatos", "itens": [
-     {"mito": "Se dói, estou me machucando mais.", "fato": "Na dor crônica, **dor nem sempre significa dano**. Movimento gradual e orientado costuma ser seguro e ajuda o alarme a se acalmar."},
-     {"mito": "Só vou melhorar quando a dor sumir de vez.", "fato": "O objetivo é voltar a viver: dormir, trabalhar, passear. Muitas vezes a função melhora antes, e a dor diminui junto."},
-     {"mito": "Se o médico indicou antidepressivo, acha que a dor é psicológica.", "fato": "Alguns antidepressivos agem nos circuitos da dor, com efeito próprio, mesmo sem depressão."},
-     {"mito": "Remédio mais forte resolve.", "fato": "Opioides e calmantes costumam trazer pouco benefício a longo prazo na dor crônica e têm riscos importantes, como dependência e quedas."}
-    ]},
-    {"tipo": "texto", "titulo": "Como se trata", "texto": "O tratamento que funciona melhor junta várias peças: **exercício gradual**, **terapia** (como a terapia cognitivo-comportamental, que ensina a lidar com a dor e retomar atividades), cuidado com o **sono** e o **humor** e, quando indicado, um remédio como duloxetina ou amitriptilina em dose baixa. O remédio é avaliado em 4 a 8 semanas e só continua se trouxer ganho real."},
-    {"tipo": "destaque", "titulo": "Para a família", "texto": "Acredite na dor da pessoa e, ao mesmo tempo, incentive pequenos passos de atividade. Fazer tudo por ela, com boa intenção, pode deixá-la mais parada e com mais dor."}
+    {
+     "tipo": "texto",
+     "titulo": "A dor é um alarme",
+     "texto": "A dor é um sinal de **proteção** produzido pelo cérebro. Quando você se machuca, ela avisa para você cuidar daquela parte do corpo. Na maioria das vezes, quando o tecido cicatriza, a dor vai embora.\n\nNa **dor crônica**, que dura mais de 3 meses, o alarme continua tocando mesmo quando o perigo já passou ou é pequeno. O sistema nervoso fica **sensível demais**, como um alarme de carro que dispara com o vento. A dor é real, não é \"coisa da cabeça\" nem fingimento."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "O que deixa o alarme mais sensível",
+     "itens": [
+      {
+       "icone": "cama",
+       "t": "Dormir mal",
+       "d": "O sono ruim baixa a tolerância à dor"
+      },
+      {
+       "icone": "cerebro",
+       "t": "Estresse e medo",
+       "d": "Preocupação, tristeza e medo de se mexer"
+      },
+      {
+       "icone": "pausa",
+       "t": "Ficar parado",
+       "d": "Músculos e articulações enfraquecem"
+      },
+      {
+       "icone": "balanca",
+       "t": "Exagerar nos dias bons",
+       "d": "E \"pagar\" nos dias seguintes"
+      },
+      {
+       "icone": "familia",
+       "t": "Isolamento",
+       "d": "Menos contato e menos coisas prazerosas"
+      }
+     ]
+    },
+    {
+     "tipo": "ciclo",
+     "titulo": "O ciclo que mantém a dor",
+     "nome": "Ciclo da dor",
+     "itens": [
+      "Dor",
+      "Medo de se mexer",
+      "Fico parado",
+      "Corpo fraco e sono ruim",
+      "Alarme mais sensível"
+     ]
+    },
+    {
+     "tipo": "mitos",
+     "titulo": "Mitos e fatos",
+     "itens": [
+      {
+       "mito": "Se dói, estou me machucando mais.",
+       "fato": "Na dor crônica, **dor nem sempre significa dano**. Movimento gradual e orientado costuma ser seguro e ajuda o alarme a se acalmar."
+      },
+      {
+       "mito": "Só vou melhorar quando a dor sumir de vez.",
+       "fato": "O objetivo é voltar a viver: dormir, trabalhar, passear. Muitas vezes a função melhora antes, e a dor diminui junto."
+      },
+      {
+       "mito": "Se o médico indicou antidepressivo, acha que a dor é psicológica.",
+       "fato": "Alguns antidepressivos agem nos circuitos da dor, com efeito próprio, mesmo sem depressão."
+      },
+      {
+       "mito": "Remédio mais forte resolve.",
+       "fato": "Opioides e calmantes costumam trazer pouco benefício a longo prazo na dor crônica e têm riscos importantes, como dependência e quedas."
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Como se trata",
+     "texto": "O tratamento que funciona melhor junta várias peças: **exercício gradual**, **terapia** (como a terapia cognitivo-comportamental, que ensina a lidar com a dor e retomar atividades), cuidado com o **sono** e o **humor** e, quando indicado, um remédio como duloxetina ou amitriptilina em dose baixa. O remédio é avaliado em 4 a 8 semanas e só continua se trouxer ganho real."
+    },
+    {
+     "tipo": "figura",
+     "figura": "triangulo-tcc",
+     "titulo": "Pensamentos, emoções e ações",
+     "legenda": "Na dor crônica, pensamentos (\"nunca vou melhorar\"), emoções (medo, tristeza) e ações (parar tudo) se influenciam e mexem no volume da dor. A terapia trabalha esse triângulo."
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Para a família",
+     "texto": "Acredite na dor da pessoa e, ao mesmo tempo, incentive pequenos passos de atividade. Fazer tudo por ela, com boa intenção, pode deixá-la mais parada e com mais dor."
+    }
    ],
-   "ajuda": ["Pensamentos de morte ou de que não aguenta mais viver com a dor", "Uso de mais remédio para dor do que o combinado, ou mistura com álcool ou calmantes", "Dor nova e diferente, com febre, perda de peso, fraqueza nas pernas ou perda de controle da urina"],
+   "ajuda": [
+    "Pensamentos de morte ou de que não aguenta mais viver com a dor",
+    "Uso de mais remédio para dor do que o combinado, ou mistura com álcool ou calmantes",
+    "Dor nova e diferente, com febre, perda de peso, fraqueza nas pernas ou perda de controle da urina"
+   ],
    "fonte": "NICE NG193 (2021); IASP/CID-11 (Treede et al., 2019)"
   },
   {
@@ -59,11 +391,135 @@
    "subtitulo": "Sair do ciclo de exagerar e depois parar",
    "publico": "Paciente",
    "blocos": [
-    {"tipo": "texto", "titulo": "O ciclo do exagero", "texto": "Muitas pessoas com dor crônica fazem tudo de uma vez no dia em que estão melhor. No dia seguinte a dor aumenta e elas ficam de repouso por vários dias. Com o tempo, conseguem fazer cada vez menos.\n\n**Dosar as atividades** é fazer um pouco todos os dias, em quantidade planejada, sem esperar a dor mandar parar."},
-    {"tipo": "passos", "titulo": "Como dosar, passo a passo", "itens": ["Escolha uma atividade importante para você (caminhar, cozinhar, arrumar a casa).", "Descubra quanto você consegue fazer hoje, num dia comum, sem uma piora forte depois. Exemplo: caminhar 8 minutos.", "Comece com um pouco **menos** que isso: 6 minutos. Essa é sua linha de base.", "Faça essa quantidade todos os dias, nos dias bons e nos ruins.", "A cada semana, se estiver bem, aumente só um pouco (por exemplo, 1 minuto ou 10%).", "Divida tarefas longas em partes, com pausas curtas entre elas.", "Um aumento leve da dor, que passa em algumas horas, é esperado. Se a piora durar mais de um dia, volte para a quantidade anterior."]},
-    {"tipo": "lista", "titulo": "Exercício gradual", "itens": ["Caminhada, bicicleta ergométrica, hidroginástica e alongamento são boas opções para começar", "Fortalecimento com orientação de fisioterapia ou educador físico", "Práticas como tai chi, ioga ou pilates adaptados também ajudam", "O melhor exercício é aquele que você consegue manter"]},
-    {"tipo": "checklist", "titulo": "Sono e rotina", "itens": ["Deitar e levantar em horários parecidos todos os dias", "Evitar cochilos longos durante o dia", "Evitar café e energéticos à tarde e à noite", "Incluir uma atividade prazerosa por dia, mesmo pequena", "Manter contato com amigos e família"]},
-    {"tipo": "tabela", "titulo": "Meu plano da semana", "texto": "Anote a atividade, a quantidade combinada e marque o que conseguiu fazer.", "colunas": ["Atividade", "Quantidade", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb", "Dom"], "linhas": [], "linhas_vazias": 5}
+    {
+     "tipo": "texto",
+     "titulo": "O ciclo do exagero",
+     "texto": "Muitas pessoas com dor crônica fazem tudo de uma vez no dia em que estão melhor. No dia seguinte a dor aumenta e elas ficam de repouso por vários dias. Com o tempo, conseguem fazer cada vez menos.\n\n**Dosar as atividades** é fazer um pouco todos os dias, em quantidade planejada, sem esperar a dor mandar parar."
+    },
+    {
+     "tipo": "figura",
+     "figura": "dor-ritmo",
+     "titulo": "Exagerar e parar ou manter o ritmo",
+     "legenda": "No vai e vem, a pessoa faz cada vez menos. No ritmo constante, faz um pouco todo dia e cresce devagar."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Como dosar, passo a passo",
+     "itens": [
+      "Escolha uma atividade importante para você (caminhar, cozinhar, arrumar a casa).",
+      "Descubra quanto você consegue fazer hoje, num dia comum, sem uma piora forte depois. Exemplo: caminhar 8 minutos.",
+      "Comece com um pouco **menos** que isso: 6 minutos. Essa é sua linha de base.",
+      "Faça essa quantidade todos os dias, nos dias bons e nos ruins.",
+      "A cada semana, se estiver bem, aumente só um pouco (por exemplo, 1 minuto ou 10%).",
+      "Divida tarefas longas em partes, com pausas curtas entre elas.",
+      "Um aumento leve da dor, que passa em algumas horas, é esperado. Se a piora durar mais de um dia, volte para a quantidade anterior."
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Exercício gradual",
+     "itens": [
+      {
+       "icone": "caminhada",
+       "t": "Para começar",
+       "d": "Caminhada, bicicleta ergométrica, alongamento"
+      },
+      {
+       "icone": "agua",
+       "t": "Na água",
+       "d": "Hidroginástica é uma ótima opção"
+      },
+      {
+       "icone": "exercicio",
+       "t": "Fortalecer",
+       "d": "Com orientação de fisioterapia ou educador físico"
+      },
+      {
+       "icone": "respirar",
+       "t": "Corpo e mente",
+       "d": "Tai chi, ioga ou pilates adaptados"
+      },
+      {
+       "icone": "check",
+       "t": "O melhor exercício",
+       "d": "É aquele que você consegue manter"
+      }
+     ]
+    },
+    {
+     "tipo": "checklist",
+     "titulo": "Sono e rotina",
+     "itens": [
+      "Deitar e levantar em horários parecidos todos os dias",
+      "Evitar cochilos longos durante o dia",
+      "Evitar café e energéticos à tarde e à noite",
+      "Incluir uma atividade prazerosa por dia, mesmo pequena",
+      "Manter contato com amigos e família"
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu plano da semana",
+     "texto": "No cabeçalho de cada atividade, escreva o nome e a quantidade combinada (por exemplo: caminhar 6 min). Marque um X no dia em que fez e dê nota à dor à noite.",
+     "colunas": [
+      "Dia",
+      "Atividade 1:",
+      "Atividade 2:",
+      "Atividade 3:",
+      "Dor à noite (0 a 10)"
+     ],
+     "linhas": [
+      [
+       "Seg",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Ter",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Qua",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Qui",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sex",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sáb",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Dom",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
    ],
    "fonte": "NICE NG193 (2021)"
   },
@@ -73,10 +529,90 @@
    "subtitulo": "Anotar para entender o que piora e o que ajuda",
    "publico": "Paciente",
    "blocos": [
-    {"tipo": "texto", "titulo": "Para que serve", "texto": "O diário ajuda você e a equipe a enxergar **padrões**: horários de piora, atividades que ajudam, efeito dos remédios e relação com o sono e o humor. Leve-o às consultas.\n\nUse notas de **0 a 10**: 0 é nenhuma dor e 10 é a pior dor que você pode imaginar. Anote também quanto a dor **atrapalhou** suas atividades, de 0 (nada) a 10 (totalmente)."},
-    {"tipo": "tabela", "titulo": "Meu diário", "texto": "Preencha uma linha por dia, de preferência à noite.", "colunas": ["Data", "Dor (0 a 10)", "Atrapalhou (0 a 10)", "Sono (bom, médio, ruim)", "O que fiz", "Remédio extra", "Humor"], "linhas": [], "linhas_vazias": 14},
-    {"tipo": "lista", "titulo": "Na consulta, observe junto com a equipe", "itens": ["A dor média da semana mudou?", "Você está conseguindo fazer mais coisas?", "Quantos dias precisou de remédio extra?", "O sono e o humor melhoraram ou pioraram?"]},
-    {"tipo": "destaque", "titulo": "Lembre", "texto": "O sucesso não é só a nota da dor baixar. Voltar a caminhar, dormir melhor ou retomar um hobby também conta como melhora."}
+    {
+     "tipo": "texto",
+     "titulo": "Para que serve",
+     "texto": "O diário ajuda você e a equipe a enxergar **padrões**: horários de piora, atividades que ajudam, efeito dos remédios e relação com o sono e o humor. Leve-o às consultas.\n\nUse notas de **0 a 10**: 0 é nenhuma dor e 10 é a pior dor que você pode imaginar. Anote também quanto a dor **atrapalhou** suas atividades, de 0 (nada) a 10 (totalmente)."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-escala-dor",
+     "titulo": "Dando nota à dor"
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Como dar nota à dor",
+     "itens": [
+      {
+       "nivel": "10",
+       "texto": "A pior dor que posso imaginar"
+      },
+      {
+       "nivel": "7 a 9",
+       "texto": "Forte: difícil pensar em outra coisa, atrapalha muito"
+      },
+      {
+       "nivel": "4 a 6",
+       "texto": "Moderada: incomoda, mas consigo fazer parte das coisas"
+      },
+      {
+       "nivel": "1 a 3",
+       "texto": "Leve: percebo, mas faço quase tudo"
+      },
+      {
+       "nivel": "0",
+       "texto": "Nenhuma dor"
+      }
+     ],
+     "sentido": "alto_ruim"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu diário",
+     "texto": "Preencha uma linha por dia, de preferência à noite.",
+     "colunas": [
+      "Data",
+      "Dor (0 a 10)",
+      "Atrapalhou (0 a 10)",
+      "Sono (bom, médio, ruim)",
+      "O que fiz",
+      "Remédio extra",
+      "Humor"
+     ],
+     "linhas": [],
+     "linhas_vazias": 14
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Na consulta, observe junto com a equipe",
+     "itens": [
+      {
+       "icone": "termometro",
+       "t": "Dor média",
+       "d": "A nota média da semana mudou?"
+      },
+      {
+       "icone": "caminhada",
+       "t": "Atividades",
+       "d": "Estou conseguindo fazer mais coisas?"
+      },
+      {
+       "icone": "remedio",
+       "t": "Remédio extra",
+       "d": "Em quantos dias precisei?"
+      },
+      {
+       "icone": "lua",
+       "t": "Sono e humor",
+       "d": "Melhoraram ou pioraram?"
+      }
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Lembre",
+     "texto": "O sucesso não é só a nota da dor baixar. Voltar a caminhar, dormir melhor ou retomar um hobby também conta como melhora."
+    }
    ],
    "fonte": "NICE NG193 (2021); escala PEG (Krebs et al., 2009)"
   },
@@ -88,13 +624,197 @@
    "figura": "reducao-gradual",
    "figura_legenda": "A redução é feita em pequenos degraus, com pausas quando necessário.",
    "blocos": [
-    {"tipo": "texto", "titulo": "Por que tanto cuidado", "texto": "**Opioides** (como tramadol, codeína, morfina, oxicodona e metadona) e **calmantes benzodiazepínicos** (como clonazepam, diazepam e alprazolam) podem aliviar por pouco tempo, mas na dor crônica o benefício costuma diminuir com os meses. Os riscos continuam: sonolência, quedas, intestino preso, dependência e, em doses altas ou em mistura, respiração lenta e overdose.\n\nCom o tempo, alguns opioides podem até **aumentar a sensibilidade à dor**."},
-    {"tipo": "destaque", "titulo": "Combinação perigosa", "texto": "Opioide junto com calmante, remédio para dormir ou álcool aumenta muito o risco de a respiração ficar lenta. Não misture sem orientação médica."},
-    {"tipo": "texto", "titulo": "Se você já usa há muito tempo", "texto": "Não pare de repente: isso pode causar abstinência (suor, diarreia, ansiedade, insônia, dor pelo corpo) e, com calmantes, até convulsão. Se o remédio não está trazendo ganho real na sua vida, a equipe pode propor uma **redução gradual**, em geral lenta, ao longo de meses. Você participa das decisões e pode pedir uma pausa se a redução ficar difícil.\n\nMuitas pessoas se surpreendem: ao reduzir, a dor fica igual ou até melhora, e a cabeça fica mais clara."},
-    {"tipo": "fazer", "titulo": "Uso seguro", "sim": ["Tomar só a dose combinada e guardar a receita e os horários", "Guardar os remédios trancados, longe de crianças e de outras pessoas", "Ter um único médico responsável pela prescrição", "Contar à equipe se sentir vontade forte de tomar mais"], "nao": ["Emprestar ou pegar remédio de outra pessoa", "Tomar dose extra para dormir ou para ansiedade", "Dirigir se estiver sonolento", "Parar de repente por conta própria"]}
+    {
+     "tipo": "texto",
+     "titulo": "Por que tanto cuidado",
+     "texto": "**Opioides** (como tramadol, codeína, morfina, oxicodona e metadona) e **calmantes benzodiazepínicos** (como clonazepam, diazepam e alprazolam) podem aliviar por pouco tempo, mas na dor crônica o benefício costuma diminuir com os meses. Os riscos continuam: sonolência, quedas, intestino preso, dependência e, em doses altas ou em mistura, respiração lenta e overdose.\n\nCom o tempo, alguns opioides podem até **aumentar a sensibilidade à dor**."
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Combinação perigosa",
+     "texto": "Opioide junto com calmante, remédio para dormir ou álcool aumenta muito o risco de a respiração ficar lenta. Não misture sem orientação médica."
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Se a pessoa estiver sonolenta demais",
+     "itens": [
+      {
+       "t": "Chame pelo nome e toque com firmeza no ombro",
+       "icone": "mao"
+      },
+      {
+       "t": "Ela acorda, responde e respira bem?",
+       "sim": "Fique junto, não dê mais remédio e avise a equipe hoje.",
+       "nao": "Ligue 192 imediatamente."
+      },
+      {
+       "t": "Ligue 192",
+       "d": "Respiração lenta ou com ronco, lábios arroxeados ou não acorda.",
+       "icone": "telefone",
+       "alerta": true
+      },
+      {
+       "t": "Vire de lado e fique junto",
+       "d": "Posição lateral, para a respiração ficar livre, até o socorro chegar.",
+       "icone": "coracao"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Se você já usa há muito tempo",
+     "texto": "Não pare de repente: isso pode causar abstinência (suor, diarreia, ansiedade, insônia, dor pelo corpo) e, com calmantes, até convulsão. Se o remédio não está trazendo ganho real na sua vida, a equipe pode propor uma **redução gradual**, em geral lenta, ao longo de meses. Você participa das decisões e pode pedir uma pausa se a redução ficar difícil.\n\nMuitas pessoas se surpreendem: ao reduzir, a dor fica igual ou até melhora, e a cabeça fica mais clara."
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Uso seguro",
+     "sim": [
+      "Tomar só a dose combinada e guardar a receita e os horários",
+      "Guardar os remédios trancados, longe de crianças e de outras pessoas",
+      "Ter um único médico responsável pela prescrição",
+      "Contar à equipe se sentir vontade forte de tomar mais"
+     ],
+     "nao": [
+      "Emprestar ou pegar remédio de outra pessoa",
+      "Tomar dose extra para dormir ou para ansiedade",
+      "Dirigir se estiver sonolento",
+      "Parar de repente por conta própria"
+     ]
+    }
    ],
-   "ajuda": ["Pessoa muito sonolenta, difícil de acordar, com respiração lenta ou lábios arroxeados: ligue 192", "Confusão, fala enrolada ou quedas", "Uso fora do controle ou compra sem receita", "Pensamentos de morte"],
+   "ajuda": [
+    "Pessoa muito sonolenta, difícil de acordar, com respiração lenta ou lábios arroxeados: ligue 192",
+    "Confusão, fala enrolada ou quedas",
+    "Uso fora do controle ou compra sem receita",
+    "Pensamentos de morte"
+   ],
    "fonte": "NICE NG193 (2021); CDC, prescrição de opioides (2022)"
+  },
+  {
+   "id": "plano-dias-ruins",
+   "titulo": "Meu plano para os dias de crise de dor",
+   "subtitulo": "O que fazer quando a dor aperta, sem perder o que conquistei",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Crises fazem parte do caminho",
+     "texto": "Mesmo com bom tratamento, haverá dias em que a dor aumenta: depois de uma noite ruim, de um esforço maior, de estresse ou sem motivo claro. Isso **não significa** que você piorou de vez ou que está se machucando.\n\nTer um **plano pronto**, escrito num dia bom, ajuda a atravessar a crise com mais calma e a voltar logo à rotina."
+    },
+    {
+     "tipo": "figura",
+     "figura": "caminho-recuperacao",
+     "titulo": "A melhora não é uma linha reta",
+     "legenda": "Há subidas e descidas. O que importa é a direção ao longo dos meses."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "O que costuma ajudar na crise",
+     "itens": [
+      {
+       "icone": "pausa",
+       "t": "Reduza, não pare",
+       "d": "Faça metade do plano do dia, sem ficar o dia todo deitado"
+      },
+      {
+       "icone": "respirar",
+       "t": "Respiração lenta",
+       "d": "Alguns minutos, várias vezes ao dia"
+      },
+      {
+       "icone": "banho",
+       "t": "Calor ou frio",
+       "d": "Bolsa morna ou compressa fria, o que já funcionou antes"
+      },
+      {
+       "icone": "caminhada",
+       "t": "Movimento leve",
+       "d": "Alongar e caminhar um pouco dentro de casa"
+      },
+      {
+       "icone": "musica",
+       "t": "Distração",
+       "d": "Música, conversa, algo que prenda a atenção"
+      },
+      {
+       "icone": "remedio",
+       "t": "Remédio combinado",
+       "d": "Só o que a equipe deixou para esses dias"
+      }
+     ]
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Passo a passo na crise",
+     "itens": [
+      {
+       "t": "A dor apertou",
+       "d": "Dê uma nota de 0 a 10 e lembre: já passei por isso antes.",
+       "icone": "termometro"
+      },
+      {
+       "t": "É uma dor diferente, com febre, fraqueza nas pernas ou perda de controle da urina?",
+       "sim": "Procure atendimento.",
+       "nao": "Siga o plano abaixo."
+      },
+      {
+       "t": "Use as medidas do seu plano",
+       "d": "Reduza as atividades pela metade e use o que costuma ajudar.",
+       "icone": "lista"
+      },
+      {
+       "t": "Volte ao ritmo em 2 a 3 dias",
+       "d": "Suba de volta à quantidade de antes aos poucos.",
+       "icone": "calendario"
+      },
+      {
+       "t": "Crise que não cede em uma semana",
+       "d": "Converse com a equipe.",
+       "icone": "medico"
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu plano, escrito num dia bom",
+     "colunas": [
+      "Pergunta",
+      "Minha resposta"
+     ],
+     "linhas": [
+      [
+       "O que costuma disparar minhas crises",
+       ""
+      ],
+      [
+       "Sinais de que a crise está começando",
+       ""
+      ],
+      [
+       "O que me ajuda a aliviar",
+       ""
+      ],
+      [
+       "Atividades que mantenho, mesmo em menor quantidade",
+       ""
+      ],
+      [
+       "Remédio combinado para esses dias",
+       ""
+      ],
+      [
+       "Quem posso chamar para ajudar",
+       ""
+      ]
+     ]
+    }
+   ],
+   "ajuda": [
+    "Dor nova e diferente com febre, perda de peso, fraqueza nas pernas ou perda de controle da urina ou das fezes",
+    "Vontade de usar mais remédio do que o combinado",
+    "Pensamentos de morte ou de que não aguenta mais viver com a dor"
+   ],
+   "fonte": "NICE NG193 (2021); manejo de crises na dor crônica em programas de TCC para dor"
   }
  ],
  "Fibromialgia": [
@@ -104,17 +824,81 @@
    "subtitulo": "Dor real, que tem tratamento",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "texto", "titulo": "O que é", "texto": "A fibromialgia causa **dor espalhada pelo corpo**, cansaço, sono que não descansa e dificuldade de concentração e memória (às vezes chamada de \"névoa mental\"). Os exames costumam ser normais, porque o problema não está nos músculos ou nas articulações.\n\nO que acontece é que o **sistema nervoso processa a dor de forma amplificada**, como um volume que ficou alto demais. A dor é verdadeira, mesmo sem lesão visível."},
-    {"tipo": "mitos", "titulo": "Mitos e fatos", "itens": [
-     {"mito": "Fibromialgia é frescura ou invenção.", "fato": "É uma condição reconhecida, com diagnóstico definido por critérios médicos."},
-     {"mito": "Fibromialgia deforma as articulações ou paralisa.", "fato": "Ela não destrói articulações nem músculos. Pode limitar muito, mas não causa lesão permanente."},
-     {"mito": "Com dor, o melhor é repouso.", "fato": "O **exercício gradual** é o tratamento com melhor evidência. Repouso prolongado costuma piorar dor e cansaço."},
-     {"mito": "O remédio vai resolver sozinho.", "fato": "Remédios ajudam parte das pessoas, mas funcionam melhor junto com exercício, sono cuidado e terapia."}
-    ]},
-    {"tipo": "texto", "titulo": "Como se trata", "texto": "A base é **entender a condição** e começar **exercício gradual**. Terapia cognitivo-comportamental e práticas como tai chi e ioga também ajudam.\n\nAlguns remédios podem ser usados: **amitriptilina** em dose baixa à noite (ajuda também o sono), **duloxetina** (ajuda também quando há depressão ou ansiedade) ou **pregabalina**. A avaliação do efeito é feita em algumas semanas; se não houver benefício claro, o remédio é suspenso. Opioides fortes e corticoides não são indicados.\n\nO objetivo é **melhorar a função**: fazer mais, dormir melhor e ter mais disposição."},
-    {"tipo": "lista", "titulo": "Para a família", "itens": ["Acredite na dor, mesmo que ela varie de um dia para o outro", "Incentive atividades em pequenas doses, sem cobrar demais", "Participe: uma caminhada juntos ajuda mais que muitos conselhos", "Fique atento a sinais de tristeza profunda"]}
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "A fibromialgia causa **dor espalhada pelo corpo**, cansaço, sono que não descansa e dificuldade de concentração e memória (às vezes chamada de \"névoa mental\"). Os exames costumam ser normais, porque o problema não está nos músculos ou nas articulações.\n\nO que acontece é que o **sistema nervoso processa a dor de forma amplificada**, como um volume que ficou alto demais. A dor é verdadeira, mesmo sem lesão visível."
+    },
+    {
+     "tipo": "ciclo",
+     "titulo": "Por que um sintoma puxa o outro",
+     "nome": "Ciclo da fibromialgia",
+     "itens": [
+      "Dor pelo corpo",
+      "Sono que não descansa",
+      "Cansaço e névoa mental",
+      "Menos atividade",
+      "Sistema da dor mais sensível"
+     ]
+    },
+    {
+     "tipo": "mitos",
+     "titulo": "Mitos e fatos",
+     "itens": [
+      {
+       "mito": "Fibromialgia é frescura ou invenção.",
+       "fato": "É uma condição reconhecida, com diagnóstico definido por critérios médicos."
+      },
+      {
+       "mito": "Fibromialgia deforma as articulações ou paralisa.",
+       "fato": "Ela não destrói articulações nem músculos. Pode limitar muito, mas não causa lesão permanente."
+      },
+      {
+       "mito": "Com dor, o melhor é repouso.",
+       "fato": "O **exercício gradual** é o tratamento com melhor evidência. Repouso prolongado costuma piorar dor e cansaço."
+      },
+      {
+       "mito": "O remédio vai resolver sozinho.",
+       "fato": "Remédios ajudam parte das pessoas, mas funcionam melhor junto com exercício, sono cuidado e terapia."
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Como se trata",
+     "texto": "A base é **entender a condição** e começar **exercício gradual**. Terapia cognitivo-comportamental e práticas como tai chi e ioga também ajudam.\n\nAlguns remédios podem ser usados: **amitriptilina** em dose baixa à noite (ajuda também o sono), **duloxetina** (ajuda também quando há depressão ou ansiedade) ou **pregabalina**. A avaliação do efeito é feita em algumas semanas; se não houver benefício claro, o remédio é suspenso. Opioides fortes e corticoides não são indicados.\n\nO objetivo é **melhorar a função**: fazer mais, dormir melhor e ter mais disposição."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Para a família",
+     "itens": [
+      {
+       "icone": "coracao",
+       "t": "Acredite na dor",
+       "d": "Mesmo que ela varie de um dia para o outro"
+      },
+      {
+       "icone": "check",
+       "t": "Incentive pequenos passos",
+       "d": "Atividade em doses pequenas, sem cobrar demais"
+      },
+      {
+       "icone": "caminhada",
+       "t": "Participe",
+       "d": "Uma caminhada juntos ajuda mais que conselhos"
+      },
+      {
+       "icone": "triste",
+       "t": "Fique atento",
+       "d": "A sinais de tristeza profunda ou desesperança"
+      }
+     ]
+    }
    ],
-   "ajuda": ["Tristeza intensa, desesperança ou pensamentos de morte", "Febre, perda de peso sem explicação, articulações inchadas ou vermelhas: podem indicar outra doença"],
+   "ajuda": [
+    "Tristeza intensa, desesperança ou pensamentos de morte",
+    "Febre, perda de peso sem explicação, articulações inchadas ou vermelhas: podem indicar outra doença"
+   ],
    "fonte": "ACR 2016; EULAR (Macfarlane et al., 2016)"
   },
   {
@@ -125,10 +909,75 @@
    "figura": "escada-exposicao",
    "figura_legenda": "Cada degrau é um pequeno aumento. Só suba quando o degrau atual estiver confortável.",
    "blocos": [
-    {"tipo": "texto", "titulo": "Por que o exercício ajuda", "texto": "O exercício regular **acalma o sistema da dor**, melhora o sono, o humor e a disposição. No começo pode haver um pouco mais de dor muscular, como acontece com qualquer pessoa que volta a se exercitar. Isso não é sinal de dano e diminui com as semanas."},
-    {"tipo": "passos", "titulo": "Como começar", "itens": ["Escolha uma atividade de baixo impacto: caminhada, hidroginástica, bicicleta ergométrica ou alongamento.", "Comece com pouco: 5 a 10 minutos, em ritmo leve, em que você consegue conversar.", "Repita na maioria dos dias da semana, mesmo nos dias de mais dor (talvez com menos tempo).", "A cada 1 ou 2 semanas, aumente 2 a 5 minutos se estiver tolerando bem.", "A meta é chegar, aos poucos, a cerca de 30 minutos na maior parte dos dias.", "Depois, com orientação, inclua exercícios leves de fortalecimento 2 vezes por semana.", "Se tiver uma piora forte que dure mais de 1 ou 2 dias, volte ao degrau anterior, sem parar de vez."]},
-    {"tipo": "fazer", "titulo": "Dicas", "sim": ["Aquecer e alongar de leve antes e depois", "Preferir água morna quando possível", "Registrar o que fez para ver o progresso", "Dividir a atividade em 2 ou 3 partes curtas no dia"], "nao": ["Compensar os dias ruins fazendo muito nos dias bons", "Começar com treinos intensos ou longos", "Desistir na primeira semana de dor muscular"]},
-    {"tipo": "tabela", "titulo": "Registro do exercício", "colunas": ["Semana", "Atividade", "Minutos por dia", "Dias na semana", "Como me senti"], "linhas": [], "linhas_vazias": 8}
+    {
+     "tipo": "texto",
+     "titulo": "Por que o exercício ajuda",
+     "texto": "O exercício regular **acalma o sistema da dor**, melhora o sono, o humor e a disposição. No começo pode haver um pouco mais de dor muscular, como acontece com qualquer pessoa que volta a se exercitar. Isso não é sinal de dano e diminui com as semanas."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Como começar",
+     "itens": [
+      "Escolha uma atividade de baixo impacto: caminhada, hidroginástica, bicicleta ergométrica ou alongamento.",
+      "Comece com pouco: 5 a 10 minutos, em ritmo leve, em que você consegue conversar.",
+      "Repita na maioria dos dias da semana, mesmo nos dias de mais dor (talvez com menos tempo).",
+      "A cada 1 ou 2 semanas, aumente 2 a 5 minutos se estiver tolerando bem.",
+      "A meta é chegar, aos poucos, a cerca de 30 minutos na maior parte dos dias.",
+      "Depois, com orientação, inclua exercícios leves de fortalecimento 2 vezes por semana.",
+      "Se tiver uma piora forte que dure mais de 1 ou 2 dias, volte ao degrau anterior, sem parar de vez."
+     ]
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "Uma ideia de progressão",
+     "itens": [
+      {
+       "quando": "Semanas 1 e 2",
+       "o_que": "5 a 10 minutos, ritmo leve, na maioria dos dias"
+      },
+      {
+       "quando": "A cada 1 a 2 semanas",
+       "o_que": "Mais 2 a 5 minutos, se estiver tolerando"
+      },
+      {
+       "quando": "Em alguns meses",
+       "o_que": "Cerca de 30 minutos na maior parte dos dias"
+      },
+      {
+       "quando": "Depois",
+       "o_que": "Fortalecimento leve 2 vezes por semana, com orientação"
+      }
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Dicas",
+     "sim": [
+      "Aquecer e alongar de leve antes e depois",
+      "Preferir água morna quando possível",
+      "Registrar o que fez para ver o progresso",
+      "Dividir a atividade em 2 ou 3 partes curtas no dia"
+     ],
+     "nao": [
+      "Compensar os dias ruins fazendo muito nos dias bons",
+      "Começar com treinos intensos ou longos",
+      "Desistir na primeira semana de dor muscular"
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Registro do exercício",
+     "colunas": [
+      "Semana",
+      "Atividade",
+      "Minutos por dia",
+      "Dias na semana",
+      "Como me senti"
+     ],
+     "linhas": [],
+     "linhas_vazias": 8,
+     "texto": "Uma linha por semana. Em \"Como me senti\", anote dor, cansaço e sono."
+    }
    ],
    "fonte": "EULAR (Macfarlane et al., 2016); diretriz alemã AWMF (2017)"
   },
@@ -139,12 +988,221 @@
    "publico": "Paciente",
    "figura": "rotina-dia",
    "blocos": [
-    {"tipo": "texto", "titulo": "Sono e dor andam juntos", "texto": "Dormir mal aumenta a sensibilidade à dor, e a dor atrapalha o sono. Cuidar do sono é uma das formas mais eficazes de quebrar esse ciclo. Se você ronca muito ou para de respirar dormindo, conte à equipe: a apneia do sono piora o cansaço."},
-    {"tipo": "checklist", "titulo": "Hábitos que ajudam o sono", "itens": ["Acordar no mesmo horário todos os dias, inclusive fim de semana", "Ir para a cama só quando estiver com sono", "Se não dormir em cerca de 20 minutos, levantar e fazer algo calmo em outro lugar", "Evitar cochilos longos; se precisar, no máximo 20 a 30 minutos antes das 15 horas", "Evitar café, chá preto, mate e refrigerante de cola à tarde e à noite", "Diminuir telas na última hora antes de dormir", "Fazer exercício de dia, não perto da hora de deitar", "Um banho morno à noite pode relaxar os músculos"]},
-    {"tipo": "lista", "titulo": "Economizar energia durante o dia", "itens": ["Planejar o dia e alternar tarefas pesadas e leves", "Fazer pausas curtas antes de ficar exausto", "Sentar para tarefas que dá para fazer sentado", "Pedir ajuda para tarefas muito pesadas, sem deixar de fazer o que consegue"]},
-    {"tipo": "destaque", "titulo": "Sobre remédios para dormir", "texto": "Calmantes do tipo benzodiazepínico e remédios para dormir usados por muito tempo não tratam a fibromialgia e podem piorar cansaço e memória. Se o sono não melhorar, a equipe pode indicar terapia para insônia ou ajustar o tratamento."}
+    {
+     "tipo": "texto",
+     "titulo": "Sono e dor andam juntos",
+     "texto": "Dormir mal aumenta a sensibilidade à dor, e a dor atrapalha o sono. Cuidar do sono é uma das formas mais eficazes de quebrar esse ciclo. Se você ronca muito ou para de respirar dormindo, conte à equipe: a apneia do sono piora o cansaço."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Hábitos que ajudam o sono",
+     "itens": [
+      {
+       "icone": "relogio",
+       "t": "Mesmo horário",
+       "d": "Acordar na mesma hora todo dia, inclusive fim de semana"
+      },
+      {
+       "icone": "cama",
+       "t": "Cama com sono",
+       "d": "Deitar só quando estiver com sono"
+      },
+      {
+       "icone": "pausa",
+       "t": "Sem sono em 20 min?",
+       "d": "Levante e faça algo calmo em outro lugar"
+      },
+      {
+       "icone": "sol",
+       "t": "Cochilo curto",
+       "d": "No máximo 20 a 30 minutos, antes das 15 horas"
+      },
+      {
+       "icone": "cafe",
+       "t": "Café só de manhã",
+       "d": "Evite café, chá preto, mate e cola à tarde"
+      },
+      {
+       "icone": "tela",
+       "t": "Menos telas",
+       "d": "Na última hora antes de dormir"
+      },
+      {
+       "icone": "exercicio",
+       "t": "Exercício de dia",
+       "d": "Não perto da hora de deitar"
+      },
+      {
+       "icone": "banho",
+       "t": "Banho morno",
+       "d": "À noite, relaxa os músculos"
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "pressao-sono",
+     "titulo": "Por que evitar cochilos longos",
+     "legenda": "Durante o dia, a vontade de dormir vai se acumulando. Um cochilo longo gasta essa pressão e o sono da noite fica mais leve e picado."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Economizar energia durante o dia",
+     "itens": [
+      "Planejar o dia e alternar tarefas pesadas e leves",
+      "Fazer pausas curtas antes de ficar exausto",
+      "Sentar para tarefas que dá para fazer sentado",
+      "Pedir ajuda para tarefas muito pesadas, sem deixar de fazer o que consegue"
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Sobre remédios para dormir",
+     "texto": "Calmantes do tipo benzodiazepínico e remédios para dormir usados por muito tempo não tratam a fibromialgia e podem piorar cansaço e memória. Se o sono não melhorar, a equipe pode indicar terapia para insônia ou ajustar o tratamento."
+    }
    ],
    "fonte": "EULAR (Macfarlane et al., 2016); AASM"
+  },
+  {
+   "id": "fibromialgia-autocuidado",
+   "titulo": "Minha rotina de autocuidado na fibromialgia",
+   "subtitulo": "Os pilares que sustentam a melhora, uma semana de cada vez",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que uma rotina",
+     "texto": "Na fibromialgia, o que mais ajuda não é uma coisa só, mas **várias pequenas coisas feitas com regularidade**. Nenhuma delas resolve sozinha; juntas, elas acalmam o sistema da dor.\n\nEscolha **um ou dois pilares** para começar. Quando estiverem firmes, acrescente outro."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Os pilares",
+     "itens": [
+      {
+       "icone": "caminhada",
+       "t": "Movimento",
+       "d": "Exercício leve na maioria dos dias"
+      },
+      {
+       "icone": "cama",
+       "t": "Sono",
+       "d": "Horários regulares e cochilo curto"
+      },
+      {
+       "icone": "pausa",
+       "t": "Pausas",
+       "d": "Parar antes de chegar à exaustão"
+      },
+      {
+       "icone": "respirar",
+       "t": "Relaxamento",
+       "d": "Respiração lenta ou alongamento, 10 minutos"
+      },
+      {
+       "icone": "sorriso",
+       "t": "Prazer",
+       "d": "Uma atividade boa por dia, mesmo pequena"
+      },
+      {
+       "icone": "familia",
+       "t": "Apoio",
+       "d": "Contato com pessoas queridas"
+      },
+      {
+       "icone": "remedio",
+       "t": "Tratamento",
+       "d": "Remédio como combinado e consultas em dia"
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "rede-apoio",
+     "titulo": "Minha rede de apoio",
+     "legenda": "Escreva nos círculos quem pode ajudar: no centro, os mais próximos; nos de fora, colegas, serviço de saúde, grupos."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Minha semana",
+     "texto": "Notas de 0 a 10. Em \"Algo bom\", anote uma coisa agradável que fez no dia.",
+     "colunas": [
+      "Dia",
+      "Exercício (minutos)",
+      "Sono (0 a 10)",
+      "Dor (0 a 10)",
+      "Cansaço (0 a 10)",
+      "Algo bom que fiz"
+     ],
+     "linhas": [
+      [
+       "Seg",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Ter",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Qua",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Qui",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sex",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sáb",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Dom",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Seja gentil com você",
+     "texto": "Dias ruins vão acontecer. Neles, faça **uma versão menor** da rotina em vez de abandonar tudo. Voltar ao ritmo é mais importante do que nunca falhar."
+    }
+   ],
+   "ajuda": [
+    "Tristeza intensa, desesperança ou pensamentos de morte",
+    "Febre, perda de peso sem explicação ou articulações inchadas e vermelhas"
+   ],
+   "fonte": "EULAR (Macfarlane et al., 2016); diretriz alemã AWMF (2017)"
   }
  ],
  "Cefaleia e enxaqueca": [
@@ -154,12 +1212,93 @@
    "subtitulo": "Tratar a crise e prevenir novas crises",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "texto", "titulo": "Tipos mais comuns", "texto": "A **enxaqueca** é uma dor de cabeça em crises, muitas vezes de um lado só, latejante, que piora com esforço e vem com enjoo e incômodo com luz e barulho. Algumas pessoas têm \"aura\" antes: pontos brilhantes, falhas na visão ou formigamento que duram minutos.\n\nA **cefaleia tensional** é uma dor em aperto ou pressão, dos dois lados, geralmente mais leve e sem vômitos.\n\nA enxaqueca é uma condição do cérebro, muitas vezes herdada, e não um sinal de doença grave."},
-    {"tipo": "lista", "titulo": "Gatilhos frequentes", "texto": "Nem todos valem para todas as pessoas. O diário ajuda a descobrir os seus.", "itens": ["Dormir pouco ou demais, ou mudar muito o horário", "Pular refeições ou beber pouca água", "Estresse, e também o relaxamento logo depois dele", "Ciclo menstrual", "Álcool, principalmente vinho", "Excesso ou retirada brusca de cafeína"]},
-    {"tipo": "texto", "titulo": "Tratamento da crise", "texto": "Tome o remédio **no começo da dor**, não espere ela ficar forte. Anti-inflamatórios, dipirona ou paracetamol ajudam nas crises leves e moderadas; nas fortes, a equipe pode indicar um **triptano**. Um remédio para enjoo pode ser associado.\n\nCuidado: usar remédio para crise em muitos dias do mês faz a dor de cabeça ficar mais frequente (veja a ficha sobre uso excessivo de analgésicos)."},
-    {"tipo": "texto", "titulo": "Tratamento preventivo", "texto": "Quando as crises são frequentes (por exemplo, 4 ou mais dias com dor que atrapalha por mês), a equipe pode indicar um remédio **tomado todos os dias**, mesmo sem dor, para reduzir as crises. Exemplos: amitriptilina, propranolol, topiramato e venlafaxina. A escolha leva em conta o sono, o humor, o peso e a pressão.\n\nO efeito aparece aos poucos e só se avalia depois de **2 a 3 meses** na dose certa. O objetivo é reduzir as crises pela metade ou mais, não acabar com todas.\n\nMulheres que podem engravidar devem conversar sobre anticoncepção antes de usar **topiramato** ou **valproato**, que podem causar malformações no bebê."}
+    {
+     "tipo": "texto",
+     "titulo": "Tipos mais comuns",
+     "texto": "A **enxaqueca** é uma dor de cabeça em crises, muitas vezes de um lado só, latejante, que piora com esforço e vem com enjoo e incômodo com luz e barulho. Algumas pessoas têm \"aura\" antes: pontos brilhantes, falhas na visão ou formigamento que duram minutos.\n\nA **cefaleia tensional** é uma dor em aperto ou pressão, dos dois lados, geralmente mais leve e sem vômitos.\n\nA enxaqueca é uma condição do cérebro, muitas vezes herdada, e não um sinal de doença grave."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-enxaqueca",
+     "titulo": "As fases de uma crise"
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "Como pode ser uma crise de enxaqueca",
+     "itens": [
+      {
+       "quando": "Horas antes",
+       "o_que": "Alguns sinais de aviso: bocejos, fome, irritação, cansaço"
+      },
+      {
+       "quando": "Aura (algumas pessoas)",
+       "o_que": "Luzes, falhas na visão ou formigamento, de 5 a 60 minutos"
+      },
+      {
+       "quando": "A dor",
+       "o_que": "De 4 horas a 3 dias sem tratamento, com enjoo e incômodo com luz"
+      },
+      {
+       "quando": "Depois",
+       "o_que": "Cansaço e sensação de \"ressaca\" por até 1 dia"
+      }
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Gatilhos frequentes",
+     "itens": [
+      {
+       "icone": "cama",
+       "t": "Sono irregular",
+       "d": "Dormir pouco, demais ou mudar o horário"
+      },
+      {
+       "icone": "comida",
+       "t": "Pular refeições",
+       "d": "E beber pouca água"
+      },
+      {
+       "icone": "cerebro",
+       "t": "Estresse",
+       "d": "E também o relaxamento logo depois dele"
+      },
+      {
+       "icone": "calendario",
+       "t": "Ciclo menstrual",
+       "d": "Crises perto da menstruação"
+      },
+      {
+       "icone": "alcool",
+       "t": "Álcool",
+       "d": "Principalmente vinho"
+      },
+      {
+       "icone": "cafe",
+       "t": "Cafeína",
+       "d": "Excesso ou retirada brusca"
+      }
+     ],
+     "texto": "Nem todos valem para todas as pessoas. O diário ajuda a descobrir os seus."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Tratamento da crise",
+     "texto": "Tome o remédio **no começo da dor**, não espere ela ficar forte. Anti-inflamatórios, dipirona ou paracetamol ajudam nas crises leves e moderadas; nas fortes, a equipe pode indicar um **triptano**. Um remédio para enjoo pode ser associado.\n\nCuidado: usar remédio para crise em muitos dias do mês faz a dor de cabeça ficar mais frequente (veja a ficha sobre uso excessivo de analgésicos)."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Tratamento preventivo",
+     "texto": "Quando as crises são frequentes (por exemplo, 4 ou mais dias com dor que atrapalha por mês), a equipe pode indicar um remédio **tomado todos os dias**, mesmo sem dor, para reduzir as crises. Exemplos: amitriptilina, propranolol, topiramato e venlafaxina. A escolha leva em conta o sono, o humor, o peso e a pressão.\n\nO efeito aparece aos poucos e só se avalia depois de **2 a 3 meses** na dose certa. O objetivo é reduzir as crises pela metade ou mais, não acabar com todas.\n\nMulheres que podem engravidar devem conversar sobre anticoncepção antes de usar **topiramato** ou **valproato**, que podem causar malformações no bebê."
+    }
    ],
-   "ajuda": ["Pior dor de cabeça da vida, que chega ao máximo em segundos ou em até 1 minuto", "Dor de cabeça com febre e rigidez na nuca", "Fraqueza, boca torta, fala enrolada, perda de visão ou confusão que não seja a aura de sempre", "Dor de cabeça depois de uma batida na cabeça", "Primeira dor de cabeça forte após os 50 anos, ou dor que muda de padrão e piora a cada semana"],
+   "ajuda": [
+    "Pior dor de cabeça da vida, que chega ao máximo em segundos ou em até 1 minuto",
+    "Dor de cabeça com febre e rigidez na nuca",
+    "Fraqueza, boca torta, fala enrolada, perda de visão ou confusão que não seja a aura de sempre",
+    "Dor de cabeça depois de uma batida na cabeça",
+    "Primeira dor de cabeça forte após os 50 anos, ou dor que muda de padrão e piora a cada semana"
+   ],
    "fonte": "ICHD-3 (2018); American Headache Society (2021); NICE CG150"
   },
   {
@@ -168,10 +1307,66 @@
    "subtitulo": "Registrar as crises para tratar melhor",
    "publico": "Paciente",
    "blocos": [
-    {"tipo": "texto", "titulo": "Como usar", "texto": "Anote **todos os dias com dor de cabeça**, mesmo os leves. Com 1 ou 2 meses de diário, você e a equipe conseguem ver quantos dias de dor há por mês, quais gatilhos se repetem, se o remédio da crise funciona e se você está tomando remédio demais.\n\nIntensidade: **1** leve (consigo fazer tudo), **2** moderada (atrapalha), **3** forte (preciso parar)."},
-    {"tipo": "tabela", "titulo": "Meu diário", "colunas": ["Data", "Hora de início", "Duração", "Intensidade (1 a 3)", "Enjoo, luz, barulho", "Possível gatilho", "Remédio e hora", "Aliviou? (sim, pouco, não)"], "linhas": [], "linhas_vazias": 15},
-    {"tipo": "checklist", "titulo": "No fim do mês, conte", "itens": ["Quantos dias tive dor de cabeça", "Quantos dias a dor me impediu de fazer minhas atividades", "Quantos dias tomei remédio para a crise", "Se houve relação com menstruação, sono ou alimentação"]},
-    {"tipo": "destaque", "titulo": "Sinal de atenção", "texto": "Se você toma remédio para a dor de cabeça em **mais de 2 dias por semana**, mostre o diário à equipe. Pode ser hora de um tratamento preventivo."}
+    {
+     "tipo": "texto",
+     "titulo": "Como usar",
+     "texto": "Anote **todos os dias com dor de cabeça**, mesmo os leves. Com 1 ou 2 meses de diário, você e a equipe conseguem ver quantos dias de dor há por mês, quais gatilhos se repetem, se o remédio da crise funciona e se você está tomando remédio demais."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-escala-dor",
+     "titulo": "Dando nota à dor"
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Intensidade da dor",
+     "itens": [
+      {
+       "nivel": "3",
+       "texto": "Forte: preciso parar o que estou fazendo"
+      },
+      {
+       "nivel": "2",
+       "texto": "Moderada: atrapalha, mas continuo"
+      },
+      {
+       "nivel": "1",
+       "texto": "Leve: consigo fazer tudo"
+      }
+     ],
+     "sentido": "alto_ruim"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu diário",
+     "texto": "Em \"Aliviou?\", escreva sim, pouco ou não, 2 horas depois do remédio.",
+     "colunas": [
+      "Data",
+      "Início e duração",
+      "Intensidade (1 a 3)",
+      "Enjoo, luz, barulho",
+      "Possível gatilho",
+      "Remédio e hora",
+      "Aliviou?"
+     ],
+     "linhas": [],
+     "linhas_vazias": 15
+    },
+    {
+     "tipo": "checklist",
+     "titulo": "No fim do mês, conte",
+     "itens": [
+      "Quantos dias tive dor de cabeça",
+      "Quantos dias a dor me impediu de fazer minhas atividades",
+      "Quantos dias tomei remédio para a crise",
+      "Se houve relação com menstruação, sono ou alimentação"
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Sinal de atenção",
+     "texto": "Se você toma remédio para a dor de cabeça em **mais de 2 dias por semana**, mostre o diário à equipe. Pode ser hora de um tratamento preventivo."
+    }
    ],
    "fonte": "ICHD-3 (2018); American Headache Society (2021)"
   },
@@ -181,13 +1376,199 @@
    "subtitulo": "Quando o remédio para dor passa a causar dor",
    "publico": "Paciente",
    "blocos": [
-    {"tipo": "texto", "titulo": "O que é", "texto": "Quem tem enxaqueca ou outra dor de cabeça frequente e toma remédio para a crise em muitos dias do mês pode desenvolver a **cefaleia por uso excessivo de medicação**. O cérebro se acostuma ao remédio e a dor passa a aparecer quase todos os dias, muitas vezes ao acordar.\n\nIsso não é culpa sua: é um efeito conhecido, que acontece com analgésicos comuns, anti-inflamatórios, triptanos e, com mais força, com remédios que têm codeína, tramadol ou outros opioides, e com combinações que têm cafeína."},
-    {"tipo": "destaque", "titulo": "Limites de referência", "texto": "Em geral, o risco aparece com remédio para crise em **10 dias ou mais por mês** (triptanos, opioides e combinações) ou **15 dias ou mais por mês** (analgésicos simples e anti-inflamatórios), por mais de 3 meses. Um limite prático e seguro é **não passar de 2 dias por semana**."},
-    {"tipo": "passos", "titulo": "Como se sai dessa situação", "itens": ["Converse com a equipe e mostre seu diário de cefaleia.", "Com orientação, o remédio usado em excesso é suspenso. Os analgésicos simples e triptanos costumam ser parados de uma vez; opioides e alguns outros são reduzidos aos poucos.", "Ao mesmo tempo, começa um tratamento preventivo, tomado todos os dias.", "As primeiras 1 a 2 semanas podem ter mais dor, náusea e irritação. A equipe pode indicar um plano para esse período.", "Depois disso, a maioria das pessoas melhora bastante, em geral em 1 a 2 meses.", "Mantenha o diário para não voltar ao excesso."]},
-    {"tipo": "fazer", "titulo": "No dia a dia", "sim": ["Usar o remédio da crise cedo, na dose certa, e só nos dias necessários", "Manter sono, refeições e água em horários regulares", "Usar o preventivo todos os dias, mesmo sem dor"], "nao": ["Tomar remédio \"por precaução\", antes de a dor começar", "Trocar de analgésico a cada dia achando que assim não conta", "Usar remédios com codeína, tramadol ou calmantes para dor de cabeça sem orientação"]}
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "Quem tem enxaqueca ou outra dor de cabeça frequente e toma remédio para a crise em muitos dias do mês pode desenvolver a **cefaleia por uso excessivo de medicação**. O cérebro se acostuma ao remédio e a dor passa a aparecer quase todos os dias, muitas vezes ao acordar.\n\nIsso não é culpa sua: é um efeito conhecido, que acontece com analgésicos comuns, anti-inflamatórios, triptanos e, com mais força, com remédios que têm codeína, tramadol ou outros opioides, e com combinações que têm cafeína."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-analgesico",
+     "titulo": "Contando os dias com remédio"
+    },
+    {
+     "tipo": "semaforo",
+     "titulo": "Quantos dias de remédio para a crise",
+     "verde": [
+      "Até 2 dias por semana: limite prático e seguro"
+     ],
+     "amarelo": [
+      "Mais de 2 dias por semana: mostre o diário à equipe, pode ser hora de um preventivo"
+     ],
+     "vermelho": [
+      "10 dias ou mais por mês com triptanos, opioides ou combinações, ou 15 dias ou mais com analgésicos simples e anti-inflamatórios, por mais de 3 meses",
+      "Dor quase todos os dias, muitas vezes ao acordar"
+     ]
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "Como se sai dessa situação",
+     "itens": [
+      {
+       "quando": "Primeiro passo",
+       "o_que": "Converse com a equipe e mostre seu diário de cefaleia"
+      },
+      {
+       "quando": "Início",
+       "o_que": "O remédio em excesso é suspenso: analgésicos simples e triptanos, em geral de uma vez; opioides e alguns outros, aos poucos. Começa um preventivo diário"
+      },
+      {
+       "quando": "Semanas 1 e 2",
+       "o_que": "Pode haver mais dor, náusea e irritação. A equipe combina um plano para esse período"
+      },
+      {
+       "quando": "1 a 2 meses",
+       "o_que": "A maioria das pessoas melhora bastante"
+      },
+      {
+       "quando": "Sempre",
+       "o_que": "Manter o diário para não voltar ao excesso"
+      }
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "No dia a dia",
+     "sim": [
+      "Usar o remédio da crise cedo, na dose certa, e só nos dias necessários",
+      "Manter sono, refeições e água em horários regulares",
+      "Usar o preventivo todos os dias, mesmo sem dor"
+     ],
+     "nao": [
+      "Tomar remédio \"por precaução\", antes de a dor começar",
+      "Trocar de analgésico a cada dia achando que assim não conta",
+      "Usar remédios com codeína, tramadol ou calmantes para dor de cabeça sem orientação"
+     ]
+    }
    ],
-   "ajuda": ["Dor de cabeça súbita e muito forte, com febre, rigidez na nuca, confusão, fraqueza ou alteração da fala", "Vômitos que não param e impedem de beber líquidos"],
+   "ajuda": [
+    "Dor de cabeça súbita e muito forte, com febre, rigidez na nuca, confusão, fraqueza ou alteração da fala",
+    "Vômitos que não param e impedem de beber líquidos"
+   ],
    "fonte": "ICHD-3 (2018); EAN, cefaleia por uso excessivo de medicação; American Headache Society (2021)"
+  },
+  {
+   "id": "plano-crise-enxaqueca",
+   "titulo": "Meu plano para a crise de enxaqueca",
+   "subtitulo": "Agir cedo e com calma quando a dor começar",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que ter um plano",
+     "texto": "O remédio da crise funciona melhor quando é tomado **no começo da dor**, enquanto ela ainda é leve. Esperar para ver se passa costuma deixar a crise mais longa e mais difícil de tratar.\n\nCombine com a equipe qual remédio usar, quanto e quando repetir, e escreva abaixo. Assim, na hora da dor, você não precisa pensar muito."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-enxaqueca",
+     "titulo": "Agir no começo da crise funciona melhor"
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Passo a passo",
+     "itens": [
+      {
+       "t": "A dor começou",
+       "d": "É do tipo de sempre? Tome o remédio da crise logo, como combinado.",
+       "icone": "remedio"
+      },
+      {
+       "t": "Busque conforto",
+       "d": "Lugar escuro e silencioso, água, compressa fria na testa ou na nuca.",
+       "icone": "lua"
+      },
+      {
+       "t": "Melhorou em 2 horas?",
+       "sim": "Descanse e anote no diário.",
+       "nao": "Use a segunda opção, se a equipe tiver combinado. Não some remédios por conta própria."
+      },
+      {
+       "t": "Anote no diário",
+       "d": "Dia, intensidade, remédio e se aliviou. Conte os dias de remédio no mês.",
+       "icone": "calendario"
+      },
+      {
+       "t": "Dor diferente da de sempre?",
+       "d": "Pior dor da vida, dor súbita, febre com nuca dura, fraqueza, fala enrolada ou confusão: ligue 192.",
+       "icone": "alerta",
+       "alerta": true
+      }
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Medidas de conforto",
+     "itens": [
+      {
+       "icone": "luz",
+       "t": "Pouca luz",
+       "d": "Apague as luzes ou use óculos escuros"
+      },
+      {
+       "icone": "pausa",
+       "t": "Silêncio",
+       "d": "Afaste-se do barulho"
+      },
+      {
+       "icone": "agua",
+       "t": "Água",
+       "d": "Beba em goles, principalmente se vomitou"
+      },
+      {
+       "icone": "cama",
+       "t": "Descanso",
+       "d": "Deitar e, se possível, dormir um pouco"
+      },
+      {
+       "icone": "respirar",
+       "t": "Respiração lenta",
+       "d": "Ajuda a diminuir a tensão"
+      },
+      {
+       "icone": "tela",
+       "t": "Menos telas",
+       "d": "Até a crise passar"
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu plano combinado com a equipe",
+     "colunas": [
+      "Item",
+      "O que foi combinado"
+     ],
+     "linhas": [
+      [
+       "Remédio da crise e dose",
+       ""
+      ],
+      [
+       "Se não melhorar, posso repetir? Quando?",
+       ""
+      ],
+      [
+       "Remédio para enjoo",
+       ""
+      ],
+      [
+       "Máximo de dias de remédio por semana",
+       ""
+      ],
+      [
+       "Remédio preventivo (todo dia)",
+       ""
+      ]
+     ]
+    }
+   ],
+   "ajuda": [
+    "Pior dor de cabeça da vida, que chega ao máximo em segundos ou em até 1 minuto",
+    "Dor com febre e rigidez na nuca",
+    "Fraqueza, boca torta, fala enrolada, perda de visão ou confusão diferentes da aura de sempre",
+    "Vômitos que não param"
+   ],
+   "fonte": "American Headache Society (2021); ICHD-3 (2018); NICE CG150"
   }
  ],
  "Epilepsia": [
@@ -197,17 +1578,84 @@
    "subtitulo": "Uma condição comum, que na maioria das vezes se controla",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "texto", "titulo": "O que é", "texto": "O cérebro funciona com sinais elétricos. Na **epilepsia**, grupos de células do cérebro às vezes disparam de forma exagerada e ao mesmo tempo, causando uma **crise epiléptica**. A pessoa tem tendência a repetir essas crises.\n\nAs crises podem ser muito diferentes: queda com tremores e rigidez do corpo inteiro, desligamentos rápidos em que a pessoa fica olhando para o nada, movimentos repetidos de mão ou boca, sustos musculares ou sensações estranhas. Algumas crises atingem só uma parte do cérebro."},
-    {"tipo": "mitos", "titulo": "Mitos e fatos", "itens": [
-     {"mito": "Epilepsia é contagiosa, inclusive pela saliva.", "fato": "Epilepsia **não pega**. Ninguém se contamina ajudando uma pessoa em crise."},
-     {"mito": "A pessoa pode enrolar a língua e sufocar.", "fato": "Ninguém engole a língua. Colocar a mão ou objetos na boca machuca e é perigoso."},
-     {"mito": "Pessoa com epilepsia não pode trabalhar, estudar ou ter filhos.", "fato": "A maioria leva uma vida normal, estuda, trabalha e pode ter filhos, com planejamento."},
-     {"mito": "Epilepsia é doença mental.", "fato": "É uma condição neurológica. Mas ansiedade e depressão são mais comuns em quem tem epilepsia e têm tratamento."}
-    ]},
-    {"tipo": "texto", "titulo": "Como se trata", "texto": "O tratamento principal são os **remédios anticrise** (também chamados anticonvulsivantes), tomados todos os dias. Cerca de **7 em cada 10 pessoas** ficam sem crises com eles. Se o primeiro remédio não funcionar ou não for bem tolerado, é possível trocar. Quando dois remédios adequados falham, existem outras opções em centros especializados, como cirurgia e dietas especiais.\n\nAnsiedade e depressão também devem ser tratadas: existem antidepressivos seguros para quem tem epilepsia e a psicoterapia ajuda muito. Avise sempre o neurologista antes de começar qualquer remédio novo, porque alguns interagem com os remédios anticrise."},
-    {"tipo": "lista", "titulo": "O que pode provocar crises", "itens": ["Esquecer ou atrasar o remédio", "Dormir pouco", "Álcool e outras drogas", "Febre e infecções", "Alguns remédios, inclusive certos antidepressivos e antipsicóticos em dose alta"]}
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "O cérebro funciona com sinais elétricos. Na **epilepsia**, grupos de células do cérebro às vezes disparam de forma exagerada e ao mesmo tempo, causando uma **crise epiléptica**. A pessoa tem tendência a repetir essas crises.\n\nAs crises podem ser muito diferentes: queda com tremores e rigidez do corpo inteiro, desligamentos rápidos em que a pessoa fica olhando para o nada, movimentos repetidos de mão ou boca, sustos musculares ou sensações estranhas. Algumas crises atingem só uma parte do cérebro."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-crise-epilepsia",
+     "titulo": "O que fazer numa crise"
+    },
+    {
+     "tipo": "mitos",
+     "titulo": "Mitos e fatos",
+     "itens": [
+      {
+       "mito": "Epilepsia é contagiosa, inclusive pela saliva.",
+       "fato": "Epilepsia **não pega**. Ninguém se contamina ajudando uma pessoa em crise."
+      },
+      {
+       "mito": "A pessoa pode enrolar a língua e sufocar.",
+       "fato": "Ninguém engole a língua. Colocar a mão ou objetos na boca machuca e é perigoso."
+      },
+      {
+       "mito": "Pessoa com epilepsia não pode trabalhar, estudar ou ter filhos.",
+       "fato": "A maioria leva uma vida normal, estuda, trabalha e pode ter filhos, com planejamento."
+      },
+      {
+       "mito": "Epilepsia é doença mental.",
+       "fato": "É uma condição neurológica. Mas ansiedade e depressão são mais comuns em quem tem epilepsia e têm tratamento."
+      }
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Na crise, lembre do número 5",
+     "texto": "A maioria das crises para sozinha em poucos minutos. Se a crise durar **mais de 5 minutos**, ou vier uma atrás da outra sem a pessoa acordar, **ligue 192**. Veja a ficha de primeiros socorros."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Como se trata",
+     "texto": "O tratamento principal são os **remédios anticrise** (também chamados anticonvulsivantes), tomados todos os dias. Cerca de **7 em cada 10 pessoas** ficam sem crises com eles. Se o primeiro remédio não funcionar ou não for bem tolerado, é possível trocar. Quando dois remédios adequados falham, existem outras opções em centros especializados, como cirurgia e dietas especiais.\n\nAnsiedade e depressão também devem ser tratadas: existem antidepressivos seguros para quem tem epilepsia e a psicoterapia ajuda muito. Avise sempre o neurologista antes de começar qualquer remédio novo, porque alguns interagem com os remédios anticrise."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "O que pode provocar crises",
+     "itens": [
+      {
+       "icone": "remedio",
+       "t": "Esquecer o remédio",
+       "d": "Ou atrasar as doses"
+      },
+      {
+       "icone": "cama",
+       "t": "Dormir pouco",
+       "d": "Noites em claro são um gatilho forte"
+      },
+      {
+       "icone": "alcool",
+       "t": "Álcool e drogas",
+       "d": "Inclusive na ressaca"
+      },
+      {
+       "icone": "termometro",
+       "t": "Febre e infecções",
+       "d": "Trate cedo e avise a equipe"
+      },
+      {
+       "icone": "alerta",
+       "t": "Alguns remédios",
+       "d": "Certos antidepressivos e antipsicóticos em dose alta"
+      }
+     ]
+    }
    ],
-   "ajuda": ["Crise que dura mais de 5 minutos, ou crises seguidas sem a pessoa acordar entre elas: ligue 192", "Pensamentos de morte ou de se ferir, tristeza profunda ou mudanças fortes de comportamento depois de começar um remédio"],
+   "ajuda": [
+    "Crise que dura mais de 5 minutos, ou crises seguidas sem a pessoa acordar entre elas: ligue 192",
+    "Pensamentos de morte ou de se ferir, tristeza profunda ou mudanças fortes de comportamento depois de começar um remédio"
+   ],
    "fonte": "ILAE (Fisher et al., 2014); NICE NG217 (2022); ILAE, depressão em epilepsia (Mula et al., 2022)"
   },
   {
@@ -216,13 +1664,95 @@
    "subtitulo": "O que fazer e o que evitar",
    "publico": "Família",
    "blocos": [
-    {"tipo": "destaque", "titulo": "Mantenha a calma", "texto": "A maioria das crises para sozinha em **1 a 3 minutos**. Seu papel é **proteger** a pessoa e **marcar o tempo**."},
-    {"tipo": "passos", "titulo": "Durante a crise", "itens": ["Olhe o relógio e marque a hora de início.", "Afaste objetos duros ou pontudos e, se possível, coloque algo macio sob a cabeça.", "Afrouxe roupas apertadas no pescoço e retire os óculos.", "Não segure os movimentos. Deixe a crise acontecer.", "Não coloque nada na boca: nem dedos, nem panos, nem colher.", "Quando os tremores pararem, vire a pessoa **de lado**, para a saliva escorrer e a respiração ficar livre.", "Fique ao lado até ela acordar bem. É normal ficar confusa, sonolenta ou com dor de cabeça por um tempo.", "Fale com calma, explique o que aconteceu e deixe descansar."]},
-    {"tipo": "fazer", "titulo": "Resumo", "sim": ["Proteger a cabeça", "Virar de lado depois dos tremores", "Contar o tempo", "Ficar junto até a recuperação completa"], "nao": ["Colocar algo na boca ou puxar a língua", "Segurar os braços e pernas", "Jogar água ou dar algo para beber ou comer antes de acordar bem", "Deixar a pessoa sozinha"]},
-    {"tipo": "texto", "titulo": "Remédio de resgate", "texto": "Algumas pessoas têm prescrito um **remédio de resgate** (por exemplo, midazolam no nariz ou na bochecha) para crises longas. Se esse for o caso, peça à equipe que ensine exatamente **quando e como** usar e anote abaixo."},
-    {"tipo": "anotar", "titulo": "Meu plano para crises", "texto": "Como são minhas crises, remédio de resgate, quando usar e telefones de contato.", "linhas_vazias": 5}
+    {
+     "tipo": "destaque",
+     "titulo": "Mantenha a calma",
+     "texto": "A maioria das crises para sozinha em **1 a 3 minutos**. Seu papel é **proteger** a pessoa e **marcar o tempo**."
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Durante a crise",
+     "itens": [
+      {
+       "t": "Olhe o relógio",
+       "d": "Marque a hora em que a crise começou.",
+       "icone": "relogio"
+      },
+      {
+       "t": "Proteja a pessoa",
+       "d": "Afaste objetos duros, ponha algo macio sob a cabeça, afrouxe a roupa no pescoço e tire os óculos.",
+       "icone": "escudo"
+      },
+      {
+       "t": "Não segure e não ponha nada na boca",
+       "d": "Nem dedos, nem panos, nem colher. Ninguém engole a língua.",
+       "icone": "proibido"
+      },
+      {
+       "t": "A crise passou de 5 minutos?",
+       "sim": "Ligue 192. Se houver remédio de resgate, use como a equipe ensinou.",
+       "nao": "Continue protegendo e contando o tempo."
+      },
+      {
+       "t": "Ligue 192 também se",
+       "d": "Uma crise vier atrás da outra, houver dificuldade para respirar, ferimento, crise na água, gravidez ou primeira crise da vida.",
+       "icone": "telefone",
+       "alerta": true
+      },
+      {
+       "t": "Os tremores pararam: vire de lado",
+       "d": "Posição lateral de segurança, para a saliva escorrer e a respiração ficar livre.",
+       "icone": "mao"
+      },
+      {
+       "t": "Fique junto até ela acordar bem",
+       "d": "Confusão, sono e dor de cabeça por um tempo são normais. Fale com calma e explique o que aconteceu.",
+       "icone": "coracao"
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "posicao-lateral",
+     "titulo": "Posição lateral de segurança",
+     "legenda": "Depois dos tremores: de lado, joelho de cima dobrado para dar apoio, cabeça levemente para trás e boca voltada para o chão."
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Resumo",
+     "sim": [
+      "Proteger a cabeça",
+      "Virar de lado depois dos tremores",
+      "Contar o tempo",
+      "Ficar junto até a recuperação completa"
+     ],
+     "nao": [
+      "Colocar algo na boca ou puxar a língua",
+      "Segurar os braços e pernas",
+      "Jogar água ou dar algo para beber ou comer antes de acordar bem",
+      "Deixar a pessoa sozinha"
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Remédio de resgate",
+     "texto": "Algumas pessoas têm prescrito um **remédio de resgate** (por exemplo, midazolam no nariz ou na bochecha) para crises longas. Se esse for o caso, peça à equipe que ensine exatamente **quando e como** usar e anote abaixo."
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Meu plano para crises",
+     "texto": "Como são minhas crises, remédio de resgate, quando usar e telefones de contato.",
+     "linhas_vazias": 5
+    }
    ],
-   "ajuda": ["Crise com mais de 5 minutos", "Uma crise seguida de outra sem a pessoa acordar entre elas", "Dificuldade para respirar ou lábios arroxeados depois da crise", "Crise na água, com ferimento importante ou batida forte na cabeça", "Primeira crise da vida, crise em gestante ou em pessoa com diabetes", "A pessoa não volta ao normal depois de cerca de 30 minutos"],
+   "ajuda": [
+    "Crise com mais de 5 minutos",
+    "Uma crise seguida de outra sem a pessoa acordar entre elas",
+    "Dificuldade para respirar ou lábios arroxeados depois da crise",
+    "Crise na água, com ferimento importante ou batida forte na cabeça",
+    "Primeira crise da vida, crise em gestante ou em pessoa com diabetes",
+    "A pessoa não volta ao normal depois de cerca de 30 minutos"
+   ],
    "fonte": "AES, estado de mal epiléptico (Glauser et al., 2016); NICE NG217 (2022)"
   },
   {
@@ -231,13 +1761,92 @@
    "subtitulo": "Hábitos que evitam crises e acidentes",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "texto", "titulo": "O remédio é todo dia", "texto": "O remédio anticrise **protege enquanto está no sangue**. Por isso deve ser tomado todos os dias, nos horários combinados, mesmo quando você está há muito tempo sem crises. Esquecer doses é a causa mais comum de crises em quem estava controlado.\n\nNunca pare o remédio de repente: isso pode causar crises fortes e prolongadas. A retirada só é considerada depois de um bom tempo sem crises (em geral pelo menos 2 anos), junto com o neurologista, e sempre aos poucos."},
-    {"tipo": "checklist", "titulo": "Para não esquecer", "itens": ["Usar alarme no celular", "Usar caixinha organizadora de comprimidos da semana", "Deixar o remédio junto de algo que você faz todo dia, como escovar os dentes", "Buscar a nova receita antes de o remédio acabar", "Levar doses extras em viagens"]},
-    {"tipo": "lista", "titulo": "Se esquecer uma dose", "itens": ["Pergunte à equipe como agir com o seu remédio e anote a resposta", "Em geral, se lembrar logo, tome; se já estiver perto do próximo horário, não tome dose dobrada sem orientação"]},
-    {"tipo": "fazer", "titulo": "Segurança", "sim": ["Tomar banho de chuveiro, com a porta destrancada", "Nadar só acompanhado de alguém que sabe da epilepsia", "Dormir bem e em horários regulares", "Cozinhar preferindo as bocas de trás do fogão", "Usar capacete ao andar de bicicleta", "Contar a colegas de escola ou trabalho o que fazer em uma crise"], "nao": ["Tomar banho de banheira ou nadar sozinho", "Subir em lugares altos sem proteção enquanto as crises não estiverem controladas", "Beber álcool em excesso ou usar drogas", "Dirigir sem liberação: a lei exige um período sem crises e avaliação médica; converse com seu neurologista"]},
-    {"tipo": "tabela", "titulo": "Registro de crises", "texto": "Leve às consultas.", "colunas": ["Data e hora", "Como foi a crise", "Duração", "Esqueci remédio? Dormi mal? Febre? Álcool?"], "linhas": [], "linhas_vazias": 8}
+    {
+     "tipo": "texto",
+     "titulo": "O remédio é todo dia",
+     "texto": "O remédio anticrise **protege enquanto está no sangue**. Por isso deve ser tomado todos os dias, nos horários combinados, mesmo quando você está há muito tempo sem crises. Esquecer doses é a causa mais comum de crises em quem estava controlado.\n\nNunca pare o remédio de repente: isso pode causar crises fortes e prolongadas. A retirada só é considerada depois de um bom tempo sem crises (em geral pelo menos 2 anos), junto com o neurologista, e sempre aos poucos."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Para não esquecer",
+     "itens": [
+      {
+       "icone": "celular",
+       "t": "Alarme no celular",
+       "d": "No horário de cada dose"
+      },
+      {
+       "icone": "check",
+       "t": "Caixinha semanal",
+       "d": "Organizador de comprimidos"
+      },
+      {
+       "icone": "banho",
+       "t": "Junto de um hábito",
+       "d": "Como escovar os dentes"
+      },
+      {
+       "icone": "calendario",
+       "t": "Receita em dia",
+       "d": "Busque antes de o remédio acabar"
+      },
+      {
+       "icone": "carro",
+       "t": "Viagens",
+       "d": "Leve doses extras na bolsa de mão"
+      }
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "organizador",
+     "titulo": "Organizador semanal",
+     "legenda": "Montar a caixinha uma vez por semana ajuda a ver na hora se a dose do dia já foi tomada."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Se esquecer uma dose",
+     "itens": [
+      "Pergunte à equipe como agir com o seu remédio e anote a resposta",
+      "Em geral, se lembrar logo, tome; se já estiver perto do próximo horário, não tome dose dobrada sem orientação"
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Segurança",
+     "sim": [
+      "Tomar banho de chuveiro, com a porta destrancada",
+      "Nadar só acompanhado de alguém que sabe da epilepsia",
+      "Dormir bem e em horários regulares",
+      "Cozinhar preferindo as bocas de trás do fogão",
+      "Usar capacete ao andar de bicicleta",
+      "Contar a colegas de escola ou trabalho o que fazer em uma crise"
+     ],
+     "nao": [
+      "Tomar banho de banheira ou nadar sozinho",
+      "Subir em lugares altos sem proteção enquanto as crises não estiverem controladas",
+      "Beber álcool em excesso ou usar drogas",
+      "Dirigir sem liberação: a lei exige um período sem crises e avaliação médica; converse com seu neurologista"
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Registro de crises",
+     "texto": "Leve às consultas. Em \"Possível gatilho\", anote se esqueceu o remédio, dormiu mal, teve febre ou bebeu álcool.",
+     "colunas": [
+      "Data e hora",
+      "Como foi a crise",
+      "Duração",
+      "Possível gatilho"
+     ],
+     "linhas": [],
+     "linhas_vazias": 8
+    }
    ],
-   "ajuda": ["Manchas, bolhas ou feridas na pele ou na boca depois de começar um remédio novo, sobretudo lamotrigina, carbamazepina, oxcarbazepina ou fenitoína", "Crise que dura mais de 5 minutos: ligue 192"],
+   "ajuda": [
+    "Manchas, bolhas ou feridas na pele ou na boca depois de começar um remédio novo, sobretudo lamotrigina, carbamazepina, oxcarbazepina ou fenitoína",
+    "Crise que dura mais de 5 minutos: ligue 192"
+   ],
    "fonte": "NICE NG217 (2022); ILAE"
   },
   {
@@ -246,14 +1855,137 @@
    "subtitulo": "Planejar para proteger a mãe e o bebê",
    "publico": "Paciente",
    "blocos": [
-    {"tipo": "destaque", "titulo": "A mensagem principal", "texto": "A maioria das mulheres com epilepsia tem **gestações saudáveis**. O segredo é **planejar** com o neurologista antes de engravidar e **nunca parar o remédio por conta própria**, mesmo ao descobrir uma gravidez."},
-    {"tipo": "texto", "titulo": "Por que planejar", "texto": "Alguns remédios anticrise aumentam o risco de malformações e de problemas no desenvolvimento do bebê. O **valproato** (ácido valproico, divalproato) tem o maior risco: cerca de 1 em cada 10 bebês expostos tem malformação, e há também prejuízo no aprendizado. Por isso ele é evitado em mulheres que podem engravidar. **Topiramato**, **fenitoína**, **fenobarbital** e **carbamazepina** também exigem atenção. **Lamotrigina** e **levetiracetam** têm risco menor.\n\nPor outro lado, crises fortes durante a gravidez também são perigosas para a mãe e o bebê. O objetivo é usar o remédio mais seguro que controle as crises."},
-    {"tipo": "checklist", "titulo": "Antes de engravidar", "itens": ["Conversar com o neurologista sobre o desejo de engravidar", "Revisar o remédio e a dose, se preciso trocando com antecedência", "Começar **ácido fólico** antes da gravidez, conforme orientação", "Fazer o pré-natal avisando sobre a epilepsia"]},
-    {"tipo": "texto", "titulo": "Anticoncepção", "texto": "Alguns remédios anticrise (como carbamazepina, oxcarbazepina, fenitoína, fenobarbital e topiramato em dose alta) **diminuem o efeito da pílula** e de outros métodos hormonais. E a pílula com estrogênio **diminui o nível da lamotrigina** no sangue. Converse sobre o método mais seguro; o DIU costuma ser uma boa opção."},
-    {"tipo": "lista", "titulo": "Durante a gravidez e depois do parto", "itens": ["Os níveis de alguns remédios, principalmente a lamotrigina, caem na gravidez e sobem depois do parto: pode ser preciso ajustar a dose e fazer exames", "Na maioria dos casos é possível amamentar; confirme com a equipe", "Dormir é muito importante: combine com a família a ajuda nas mamadas da noite", "Para segurança, trocar a fralda e amamentar sentada no chão ou em lugar baixo, e dar banho no bebê com outra pessoa por perto"]}
+    {
+     "tipo": "figura",
+     "figura": "pe-epilepsia-gestacao",
+     "titulo": "Quatro cuidados"
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "A mensagem principal",
+     "texto": "A maioria das mulheres com epilepsia tem **gestações saudáveis**. O segredo é **planejar** com o neurologista antes de engravidar e **nunca parar o remédio por conta própria**, mesmo ao descobrir uma gravidez."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Por que planejar",
+     "texto": "Alguns remédios anticrise aumentam o risco de malformações e de problemas no desenvolvimento do bebê. O **valproato** (ácido valproico, divalproato) tem o maior risco: cerca de 1 em cada 10 bebês expostos tem malformação, e há também prejuízo no aprendizado. Por isso ele é evitado em mulheres que podem engravidar. **Topiramato**, **fenitoína**, **fenobarbital** e **carbamazepina** também exigem atenção. **Lamotrigina** e **levetiracetam** têm risco menor.\n\nPor outro lado, crises fortes durante a gravidez também são perigosas para a mãe e o bebê. O objetivo é usar o remédio mais seguro que controle as crises."
+    },
+    {
+     "tipo": "checklist",
+     "titulo": "Antes de engravidar",
+     "itens": [
+      "Conversar com o neurologista sobre o desejo de engravidar",
+      "Revisar o remédio e a dose, se preciso trocando com antecedência",
+      "Começar **ácido fólico** antes da gravidez, conforme orientação",
+      "Fazer o pré-natal avisando sobre a epilepsia"
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Anticoncepção",
+     "texto": "Alguns remédios anticrise (como carbamazepina, oxcarbazepina, fenitoína, fenobarbital e topiramato em dose alta) **diminuem o efeito da pílula** e de outros métodos hormonais. E a pílula com estrogênio **diminui o nível da lamotrigina** no sangue. Converse sobre o método mais seguro; o DIU costuma ser uma boa opção."
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "Da decisão ao bebê em casa",
+     "itens": [
+      {
+       "quando": "Antes de engravidar",
+       "o_que": "Revisar remédio e dose com o neurologista e começar ácido fólico"
+      },
+      {
+       "quando": "Na gravidez",
+       "o_que": "Não parar o remédio. O nível de alguns, como a lamotrigina, cai: pode ser preciso ajustar e fazer exames"
+      },
+      {
+       "quando": "Depois do parto",
+       "o_que": "O nível sobe de novo e a dose é revista. Dormir é essencial: combine ajuda nas mamadas da noite"
+      },
+      {
+       "quando": "Com o bebê",
+       "o_que": "Na maioria dos casos dá para amamentar. Troque a fralda em lugar baixo e dê banho com alguém por perto"
+      }
+     ]
+    }
    ],
-   "ajuda": ["Gravidez descoberta usando valproato ou outro remédio anticrise: não pare, procure o neurologista com urgência", "Crise durante a gravidez: procure atendimento"],
+   "ajuda": [
+    "Gravidez descoberta usando valproato ou outro remédio anticrise: não pare, procure o neurologista com urgência",
+    "Crise durante a gravidez: procure atendimento"
+   ],
    "fonte": "NICE NG217 (2022); ILAE; alertas regulatórios sobre valproato na gestação"
+  },
+  {
+   "id": "cartao-epilepsia",
+   "titulo": "Cartão \"Tenho epilepsia\"",
+   "subtitulo": "Para levar na carteira e ajudar quem estiver por perto",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Para que serve",
+     "texto": "Se você tiver uma crise na rua, no trabalho ou na escola, as pessoas por perto podem não saber o que fazer. O cartão explica em poucas linhas como ajudar e quem avisar.\n\nPreencha com a equipe, recorte e guarde junto do documento de identidade. Você também pode tirar uma foto e deixar na tela de bloqueio do celular."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-crise-epilepsia",
+     "titulo": "Se eu tiver uma crise"
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Eu tenho epilepsia",
+     "icone": "alerta",
+     "texto": "Se eu tiver uma crise, fique calmo. A maioria passa em poucos minutos.",
+     "itens": [
+      "Proteja minha cabeça e afaste objetos",
+      "**Não** coloque nada na minha boca e não me segure",
+      "Marque o tempo. **Mais de 5 minutos: ligue 192**",
+      "Quando os tremores pararem, me vire de lado",
+      "Fique comigo até eu acordar bem",
+      "Nome: ____________________",
+      "Remédio que uso: ____________________",
+      "Avisar: ____________________ Tel.: ____________"
+     ]
+    },
+    {
+     "tipo": "cartao",
+     "titulo": "Minhas crises e meu tratamento",
+     "icone": "remedio",
+     "texto": "Informações para a equipe de socorro.",
+     "itens": [
+      "Como são minhas crises: ____________________",
+      "Duração habitual: ____________________",
+      "Remédio de resgate (se houver): ____________________",
+      "Outras condições ou alergias: ____________________",
+      "Neurologista ou serviço: ____________________"
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Outras ideias de segurança",
+     "itens": [
+      {
+       "icone": "familia",
+       "t": "Conte a quem convive",
+       "d": "Colegas de trabalho, escola e amigos próximos"
+      },
+      {
+       "icone": "celular",
+       "t": "Informação no celular",
+       "d": "Contato de emergência na tela de bloqueio"
+      },
+      {
+       "icone": "escudo",
+       "t": "Pulseira ou placa",
+       "d": "Com a palavra epilepsia, se você quiser"
+      }
+     ]
+    }
+   ],
+   "ajuda": [
+    "Crise com mais de 5 minutos ou crises seguidas sem acordar entre elas: ligue 192",
+    "Dificuldade para respirar ou ferimento depois da crise"
+   ],
+   "fonte": "NICE NG217 (2022); ILAE; AES (Glauser et al., 2016)"
   }
  ],
  "Enurese": [
@@ -263,13 +1995,87 @@
    "subtitulo": "Orientações para pais e cuidadores",
    "publico": "Família",
    "blocos": [
-    {"tipo": "texto", "titulo": "O que é", "texto": "**Enurese** é o nome dado ao xixi na cama durante o sono em crianças a partir de 5 anos. É muito comum: acontece com muitas crianças em idade escolar e, a cada ano, parte delas para sozinha.\n\nAs causas são do corpo, não de preguiça ou birra: a bexiga pode ser pequena para a quantidade de urina da noite, o corpo pode produzir muita urina à noite, e o sono pode ser tão profundo que a criança não acorda com a bexiga cheia. Costuma haver casos na família."},
-    {"tipo": "destaque", "titulo": "A criança não faz de propósito", "texto": "**Não brigue, não castigue e não exponha a criança.** Punições aumentam a vergonha e a ansiedade e atrasam a melhora. A criança precisa saber que vocês estão do lado dela."},
-    {"tipo": "fazer", "titulo": "Em casa", "sim": ["Oferecer bastante água de manhã e à tarde, e menos nas 1 a 2 horas antes de dormir", "Pedir para ir ao banheiro de 5 a 7 vezes durante o dia e logo antes de deitar", "Tratar o intestino preso, que piora o xixi na cama", "Deixar o caminho até o banheiro iluminado à noite", "Pedir ajuda da criança na troca de lençóis, sem tom de castigo", "Elogiar o esforço, como ir ao banheiro antes de dormir"], "nao": ["Castigar, gritar ou comparar com irmãos", "Contar para outras pessoas na frente da criança", "Premiar só as noites secas, que ela não controla", "Tirar toda a água à noite a ponto de passar sede", "Oferecer refrigerante, chá e bebidas com cafeína à noite"]},
-    {"tipo": "texto", "titulo": "Tratamentos", "texto": "Antes dos 5 a 6 anos, em geral só se orienta. Depois disso, as opções principais são:\n\n• **Alarme de enurese**: um sensor que toca quando a criança começa a molhar, ensinando o cérebro a perceber a bexiga cheia. É o tratamento com efeito mais duradouro, mas exige algumas semanas e dedicação da família.\n\n• **Desmopressina**: remédio que diminui a urina produzida à noite. Age rápido, é útil para viagens e acampamentos, mas o xixi pode voltar quando se para.\n\nOutros remédios, como a **imipramina**, ficam para casos especiais, com acompanhamento especializado."},
-    {"tipo": "lista", "titulo": "Cuidados com os remédios", "itens": ["Desmopressina: a criança não deve beber líquidos de 1 hora antes de tomar até a manhã seguinte. Se tiver vômitos ou diarreia, suspenda naquele dia e fale com a equipe", "Imipramina: guarde trancada e longe do alcance. Em excesso, mesmo poucos comprimidos podem ser muito perigosos para uma criança"]}
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "**Enurese** é o nome dado ao xixi na cama durante o sono em crianças a partir de 5 anos. É muito comum: acontece com muitas crianças em idade escolar e, a cada ano, parte delas para sozinha.\n\nAs causas são do corpo, não de preguiça ou birra."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-enurese",
+     "titulo": "Por que acontece"
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Por que acontece",
+     "itens": [
+      {
+       "icone": "agua",
+       "t": "Muita urina à noite",
+       "d": "O corpo produz mais urina do que a bexiga consegue guardar"
+      },
+      {
+       "icone": "check",
+       "t": "Bexiga pequena",
+       "d": "Para a quantidade de urina da noite"
+      },
+      {
+       "icone": "cama",
+       "t": "Sono muito profundo",
+       "d": "A criança não acorda com a bexiga cheia"
+      },
+      {
+       "icone": "familia",
+       "t": "Casos na família",
+       "d": "Pais ou tios que também tiveram"
+      }
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "A criança não faz de propósito",
+     "texto": "**Não brigue, não castigue e não exponha a criança.** Punições aumentam a vergonha e a ansiedade e atrasam a melhora. A criança precisa saber que vocês estão do lado dela."
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Em casa",
+     "sim": [
+      "Oferecer bastante água de manhã e à tarde, e menos nas 1 a 2 horas antes de dormir",
+      "Pedir para ir ao banheiro de 5 a 7 vezes durante o dia e logo antes de deitar",
+      "Tratar o intestino preso, que piora o xixi na cama",
+      "Deixar o caminho até o banheiro iluminado à noite",
+      "Pedir ajuda da criança na troca de lençóis, sem tom de castigo",
+      "Elogiar o esforço, como ir ao banheiro antes de dormir"
+     ],
+     "nao": [
+      "Castigar, gritar ou comparar com irmãos",
+      "Contar para outras pessoas na frente da criança",
+      "Premiar só as noites secas, que ela não controla",
+      "Tirar toda a água à noite a ponto de passar sede",
+      "Oferecer refrigerante, chá e bebidas com cafeína à noite"
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Tratamentos",
+     "texto": "Antes dos 5 a 6 anos, em geral só se orienta. Depois disso, as opções principais são:\n\n• **Alarme de enurese**: um sensor que toca quando a criança começa a molhar, ensinando o cérebro a perceber a bexiga cheia. É o tratamento com efeito mais duradouro, mas exige algumas semanas e dedicação da família.\n\n• **Desmopressina**: remédio que diminui a urina produzida à noite. Age rápido, é útil para viagens e acampamentos, mas o xixi pode voltar quando se para.\n\nOutros remédios, como a **imipramina**, ficam para casos especiais, com acompanhamento especializado."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Cuidados com os remédios",
+     "itens": [
+      "Desmopressina: a criança não deve beber líquidos de 1 hora antes de tomar até a manhã seguinte. Se tiver vômitos ou diarreia, suspenda naquele dia e fale com a equipe",
+      "Imipramina: guarde trancada e longe do alcance. Em excesso, mesmo poucos comprimidos podem ser muito perigosos para uma criança"
+     ]
+    }
    ],
-   "ajuda": ["Com desmopressina: dor de cabeça forte, vômitos, confusão, sonolência estranha ou convulsão", "Suspeita de que a criança ou outra pessoa tomou imipramina a mais: procure emergência imediatamente", "Xixi na roupa também de dia, dor ou ardor ao urinar, febre, jato fraco ou gotejamento", "Criança que voltou a molhar a cama depois de muito tempo seca, principalmente se tem muita sede ou emagreceu", "Roncos altos ou pausas na respiração durante o sono"],
+   "ajuda": [
+    "Com desmopressina: dor de cabeça forte, vômitos, confusão, sonolência estranha ou convulsão",
+    "Suspeita de que a criança ou outra pessoa tomou imipramina a mais: procure emergência imediatamente",
+    "Xixi na roupa também de dia, dor ou ardor ao urinar, febre, jato fraco ou gotejamento",
+    "Criança que voltou a molhar a cama depois de muito tempo seca, principalmente se tem muita sede ou emagreceu",
+    "Roncos altos ou pausas na respiração durante o sono"
+   ],
    "fonte": "ICCS (Nevéus et al., 2020); NICE CG111"
   },
   {
@@ -278,11 +2084,180 @@
    "subtitulo": "Passo a passo para usar o alarme e acompanhar o progresso",
    "publico": "Família",
    "blocos": [
-    {"tipo": "texto", "titulo": "Como o alarme funciona", "texto": "O alarme tem um pequeno sensor preso à roupa íntima (ou um tapete sensor na cama). Quando cai a primeira gota de urina, ele toca. Com o tempo, o cérebro aprende a **acordar antes** ou a **segurar** o xixi. Os resultados aparecem em algumas semanas; avalie com a equipe depois de 4 a 8 semanas."},
-    {"tipo": "passos", "titulo": "Passo a passo", "itens": ["Explique o alarme à criança e deixe que ela teste o som com a família de dia.", "Use **todas as noites**, sem pular.", "A criança vai ao banheiro antes de dormir e prende o sensor.", "Quando tocar, a criança deve **acordar de verdade**, desligar o alarme, terminar o xixi no banheiro e voltar a colocar o sensor.", "No começo, muitas crianças não acordam com o som. Um adulto deve ir até ela e ajudá-la a acordar, sem broncas.", "Troquem juntos o que for preciso e voltem a dormir.", "Anotem no calendário cada noite.", "Continue até completar **14 noites secas seguidas**.", "Para diminuir a volta do problema, a equipe pode orientar um período extra, com um pouco mais de água antes de dormir, ainda com o alarme."]},
-    {"tipo": "destaque", "titulo": "Recompense o esforço", "texto": "Combine pequenas recompensas por **cumprir o combinado** (ir ao banheiro antes de dormir, usar o alarme, levantar quando tocar), e não só pelas noites secas."},
-    {"tipo": "tabela", "titulo": "Calendário das noites", "texto": "Marque S para noite seca e M para noite molhada. Anote se o alarme tocou e se a criança acordou.", "colunas": ["Semana", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb", "Dom", "Observações"], "linhas": [], "linhas_vazias": 10},
-    {"tipo": "lista", "titulo": "Se estiver difícil", "itens": ["Toda a família acorda e a criança não: é comum no início e melhora", "Muitas noites molhadas depois de 6 a 8 semanas: converse com a equipe; às vezes se associa desmopressina", "Momento de muito estresse em casa, mudança ou nascimento de irmão: pode ser melhor adiar o alarme"]}
+    {
+     "tipo": "texto",
+     "titulo": "Como o alarme funciona",
+     "texto": "O alarme tem um pequeno sensor preso à roupa íntima (ou um tapete sensor na cama). Quando cai a primeira gota de urina, ele toca. Com o tempo, o cérebro aprende a **acordar antes** ou a **segurar** o xixi. Os resultados aparecem em algumas semanas; avalie com a equipe depois de 4 a 8 semanas."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-calendario-noites",
+     "titulo": "O calendário das noites"
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Passo a passo",
+     "itens": [
+      "Explique o alarme à criança e deixe que ela teste o som com a família de dia.",
+      "Use **todas as noites**, sem pular.",
+      "A criança vai ao banheiro antes de dormir e prende o sensor.",
+      "Quando tocar, a criança deve **acordar de verdade**, desligar o alarme, terminar o xixi no banheiro e voltar a colocar o sensor.",
+      "No começo, muitas crianças não acordam com o som. Um adulto deve ir até ela e ajudá-la a acordar, sem broncas.",
+      "Troquem juntos o que for preciso e voltem a dormir.",
+      "Anotem no calendário cada noite.",
+      "Continue até completar **14 noites secas seguidas**.",
+      "Para diminuir a volta do problema, a equipe pode orientar um período extra, com um pouco mais de água antes de dormir, ainda com o alarme."
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Recompense o esforço",
+     "texto": "Combine pequenas recompensas por **cumprir o combinado** (ir ao banheiro antes de dormir, usar o alarme, levantar quando tocar), e não só pelas noites secas."
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "O que esperar com o alarme",
+     "itens": [
+      {
+       "quando": "Primeiras semanas",
+       "o_que": "Muitas crianças não acordam com o som; o adulto ajuda, sem bronca"
+      },
+      {
+       "quando": "Com o tempo",
+       "o_que": "A criança acorda sozinha, as manchas ficam menores e aparecem noites secas"
+      },
+      {
+       "quando": "4 a 8 semanas",
+       "o_que": "Avalie o progresso com a equipe"
+      },
+      {
+       "quando": "Meta",
+       "o_que": "14 noites secas seguidas"
+      },
+      {
+       "quando": "Depois",
+       "o_que": "Período extra orientado pela equipe, para evitar a volta"
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Calendário das noites",
+     "texto": "Uma linha por noite. Marque S para noite seca e M para molhada. Copie a folha quando acabar.",
+     "colunas": [
+      "Data",
+      "Seca ou molhada (S/M)",
+      "Alarme tocou?",
+      "Acordou sozinha?",
+      "Observações"
+     ],
+     "linhas": [],
+     "linhas_vazias": 28
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Se estiver difícil",
+     "itens": [
+      "Toda a família acorda e a criança não: é comum no início e melhora",
+      "Muitas noites molhadas depois de 6 a 8 semanas: converse com a equipe; às vezes se associa desmopressina",
+      "Momento de muito estresse em casa, mudança ou nascimento de irmão: pode ser melhor adiar o alarme"
+     ]
+    }
+   ],
+   "fonte": "ICCS (Nevéus et al., 2020); NICE CG111"
+  },
+  {
+   "id": "desmopressina-como-usar",
+   "titulo": "Desmopressina: como usar com segurança",
+   "subtitulo": "Cuidados com a água e sinais de alerta",
+   "publico": "Família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Como o remédio age",
+     "texto": "A **desmopressina** faz o corpo produzir **menos urina durante a noite**. Ela começa a agir já nas primeiras noites. É útil quando a família precisa de resultado rápido, como em viagens e acampamentos, ou quando o alarme não é possível.\n\nEla não \"cura\" a enurese: muitas crianças voltam a molhar a cama quando o remédio é parado. Por isso, a equipe costuma fazer pausas de tempos em tempos para ver se ainda é necessário, e às vezes combina o remédio com o alarme."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-desmopressina",
+     "titulo": "Horários importantes",
+     "legenda": "Beber muito líquido com a desmopressina pode baixar o sódio do sangue."
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "A regra mais importante",
+     "texto": "**Pouca água a partir de 1 hora antes de tomar até a manhã seguinte.** Com o remédio agindo, o excesso de líquido fica no corpo e pode baixar o sódio do sangue, o que é perigoso."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Na rotina da noite",
+     "itens": [
+      {
+       "icone": "relogio",
+       "t": "Horário",
+       "d": "Dar o remédio cerca de 1 hora antes de deitar"
+      },
+      {
+       "icone": "agua",
+       "t": "Líquidos",
+       "d": "Beber bem de dia; à noite, só alguns goles se tiver sede"
+      },
+      {
+       "icone": "proibido",
+       "t": "Nada de copão",
+       "d": "Nem suco, leite ou refrigerante antes de dormir"
+      },
+      {
+       "icone": "banho",
+       "t": "Banheiro",
+       "d": "Fazer xixi logo antes de deitar"
+      },
+      {
+       "icone": "escola",
+       "t": "Festas e passeios",
+       "d": "Atenção ao que a criança bebe fora de casa"
+      }
+     ]
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Posso dar o remédio hoje?",
+     "itens": [
+      {
+       "t": "A criança está com vômitos, diarreia ou febre?",
+       "sim": "Não dê o remédio hoje e avise a equipe se continuar.",
+       "nao": "Siga para a próxima pergunta."
+      },
+      {
+       "t": "Bebeu muito líquido à noite (festa, calor, esporte)?",
+       "sim": "É mais seguro pular a dose desta noite.",
+       "nao": "Dê no horário combinado."
+      },
+      {
+       "t": "Dor de cabeça forte, vômitos, confusão, sonolência estranha ou convulsão",
+       "d": "Pare o remédio e procure emergência.",
+       "icone": "hospital",
+       "alerta": true
+      }
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Cuidados",
+     "sim": [
+      "Guardar longe do alcance das crianças",
+      "Seguir a dose da receita, sem aumentar",
+      "Voltar à consulta nas datas combinadas"
+     ],
+     "nao": [
+      "Dar dose extra em noites molhadas",
+      "Usar junto com outros remédios sem avisar a equipe"
+     ]
+    }
+   ],
+   "ajuda": [
+    "Dor de cabeça forte, vômitos, confusão, sonolência estranha ou convulsão durante o uso",
+    "Criança que ficou muito inchada ou ganhou peso de repente"
    ],
    "fonte": "ICCS (Nevéus et al., 2020); NICE CG111"
   }
@@ -294,12 +2269,50 @@
    "subtitulo": "Quando a coceira dura mais de 6 semanas",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "texto", "titulo": "O que é", "texto": "**Prurido** é o nome médico para coceira. Quando dura mais de 6 semanas é chamado de crônico. Pode vir de doenças da pele, mas também de problemas no fígado, nos rins, na tireoide, no sangue, nos nervos ou de efeito de remédios. Por isso a equipe pode pedir exames para achar a causa.\n\nEstresse, ansiedade e noites mal dormidas aumentam a coceira, e a coceira piora o sono e o humor. É comum formar um ciclo."},
-    {"tipo": "texto", "titulo": "Como se trata", "texto": "Primeiro se trata a **causa**, quando ela é encontrada. Ao mesmo tempo, cuida-se da pele e usam-se cremes e antialérgicos.\n\nQuando a coceira continua, a equipe pode indicar remédios que agem nos **nervos e no cérebro**, escolhidos pelo tipo de coceira: por exemplo, gabapentina ou pregabalina, mirtazapina à noite (ajuda também o sono), sertralina ou naltrexona. Esses remédios não significam que a coceira é \"psicológica\": eles agem nos caminhos da coceira no sistema nervoso. O efeito aparece em algumas semanas e pode ser parcial."},
-    {"tipo": "lista", "titulo": "Efeitos que podem aparecer", "itens": ["Sonolência e tontura, principalmente com gabapentina, pregabalina, mirtazapina e hidroxizina", "Aumento do apetite com mirtazapina", "Náusea nos primeiros dias com sertralina e naltrexona", "Idosos devem evitar antialérgicos que dão sono, pelo risco de confusão e quedas"]},
-    {"tipo": "destaque", "titulo": "Importante", "texto": "Se você usa algum remédio para dor forte do tipo opioide, avise antes de começar **naltrexona**: ela bloqueia esses remédios e pode causar abstinência."}
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "**Prurido** é o nome médico para coceira. Quando dura mais de 6 semanas é chamado de crônico. Pode vir de doenças da pele, mas também de problemas no fígado, nos rins, na tireoide, no sangue, nos nervos ou de efeito de remédios. Por isso a equipe pode pedir exames para achar a causa.\n\nEstresse, ansiedade e noites mal dormidas aumentam a coceira, e a coceira piora o sono e o humor. É comum formar um ciclo."
+    },
+    {
+     "tipo": "ciclo",
+     "titulo": "O ciclo da coceira",
+     "nome": "Coceira e coçar",
+     "itens": [
+      "Coceira",
+      "Coçar",
+      "Pele machucada",
+      "Nervos mais sensíveis",
+      "Sono ruim e estresse"
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Como se trata",
+     "texto": "Primeiro se trata a **causa**, quando ela é encontrada. Ao mesmo tempo, cuida-se da pele e usam-se cremes e antialérgicos.\n\nQuando a coceira continua, a equipe pode indicar remédios que agem nos **nervos e no cérebro**, escolhidos pelo tipo de coceira: por exemplo, gabapentina ou pregabalina, mirtazapina à noite (ajuda também o sono), sertralina ou naltrexona. Esses remédios não significam que a coceira é \"psicológica\": eles agem nos caminhos da coceira no sistema nervoso. O efeito aparece em algumas semanas e pode ser parcial."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Efeitos que podem aparecer",
+     "itens": [
+      "Sonolência e tontura, principalmente com gabapentina, pregabalina, mirtazapina e hidroxizina",
+      "Aumento do apetite com mirtazapina",
+      "Náusea nos primeiros dias com sertralina e naltrexona",
+      "Idosos devem evitar antialérgicos que dão sono, pelo risco de confusão e quedas"
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Importante",
+     "texto": "Se você usa algum remédio para dor forte do tipo opioide, avise antes de começar **naltrexona**: ela bloqueia esses remédios e pode causar abstinência."
+    }
    ],
-   "ajuda": ["Coceira com pele ou olhos amarelados, urina escura ou fezes claras", "Coceira com febre, suor noturno ou perda de peso sem explicação", "Manchas, bolhas ou feridas pelo corpo ou na boca depois de um remédio novo", "Sensação de estar com bichos na pele, com muita angústia ou sem dormir"],
+   "ajuda": [
+    "Coceira com pele ou olhos amarelados, urina escura ou fezes claras",
+    "Coceira com febre, suor noturno ou perda de peso sem explicação",
+    "Manchas, bolhas ou feridas pelo corpo ou na boca depois de um remédio novo",
+    "Sensação de estar com bichos na pele, com muita angústia ou sem dormir"
+   ],
    "fonte": "Diretriz europeia S2k de prurido crônico (Weisshaar et al., 2019)"
   },
   {
@@ -308,11 +2321,189 @@
    "subtitulo": "Medidas práticas para aliviar e proteger a pele",
    "publico": "Paciente",
    "blocos": [
-    {"tipo": "texto", "titulo": "O ciclo coceira e coçar", "texto": "Coçar alivia por alguns segundos, mas **machuca a pele** e deixa os nervos mais sensíveis. Logo a coceira volta mais forte. Muitas vezes coçamos sem perceber, por hábito, na frente da TV ou quando estamos nervosos. Quebrar esse ciclo ajuda a pele a sarar."},
-    {"tipo": "checklist", "titulo": "Cuidados diários com a pele", "itens": ["Banho morno e curto, sem esfregar com bucha", "Sabonete suave, sem perfume, só nas áreas necessárias", "Secar a pele com leves toques da toalha", "Passar hidratante logo após o banho e mais vezes ao dia", "Roupas de algodão, leves e folgadas", "Unhas curtas e lixadas", "Quarto fresco à noite"]},
-    {"tipo": "passos", "titulo": "Quando vier a vontade de coçar", "itens": ["Perceba a vontade e dê um nome a ela: \"estou com vontade de coçar\".", "Feche as mãos ou segure um objeto por 1 minuto.", "Troque o coçar por algo que não machuca: compressa fria, pressionar a área com a palma da mão ou passar hidratante gelado.", "Mantenha as mãos ocupadas com outra atividade.", "Anote em que situações a vontade aparece mais, para evitar ou se preparar."]},
-    {"tipo": "fazer", "titulo": "Faça e evite", "sim": ["Usar cremes com mentol quando indicados pela equipe", "Cuidar do sono e do estresse", "Levar à consulta a lista de todos os remédios que usa"], "nao": ["Banho quente e demorado", "Álcool e roupas de lã em contato com a pele", "Usar pomadas ou antialérgicos por conta própria por longos períodos", "Beliscar, arrancar crostas ou usar objetos para coçar"]},
-    {"tipo": "anotar", "titulo": "Quando mais coço", "linhas_vazias": 4}
+    {
+     "tipo": "texto",
+     "titulo": "O ciclo coceira e coçar",
+     "texto": "Coçar alivia por alguns segundos, mas **machuca a pele** e deixa os nervos mais sensíveis. Logo a coceira volta mais forte. Muitas vezes coçamos sem perceber, por hábito, na frente da TV ou quando estamos nervosos. Quebrar esse ciclo ajuda a pele a sarar."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-cocar",
+     "titulo": "O ciclo de coçar"
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Cuidados diários com a pele",
+     "itens": [
+      {
+       "icone": "banho",
+       "t": "Banho morno e curto",
+       "d": "Sem bucha, sabonete suave só onde precisa"
+      },
+      {
+       "icone": "mao",
+       "t": "Secar com toques",
+       "d": "Sem esfregar a toalha"
+      },
+      {
+       "icone": "agua",
+       "t": "Hidratante",
+       "d": "Logo após o banho e mais vezes ao dia"
+      },
+      {
+       "icone": "casa",
+       "t": "Roupas de algodão",
+       "d": "Leves e folgadas"
+      },
+      {
+       "icone": "check",
+       "t": "Unhas curtas",
+       "d": "E lixadas, para machucar menos"
+      },
+      {
+       "icone": "lua",
+       "t": "Quarto fresco",
+       "d": "O calor aumenta a coceira à noite"
+      }
+     ]
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Quando vier a vontade de coçar",
+     "itens": [
+      {
+       "t": "Perceba e dê nome",
+       "d": "\"Estou com vontade de coçar.\"",
+       "icone": "cerebro"
+      },
+      {
+       "t": "Feche as mãos por 1 minuto",
+       "d": "Ou segure um objeto.",
+       "icone": "mao"
+      },
+      {
+       "t": "Troque por algo que não machuca",
+       "d": "Compressa fria, apertar a área com a palma da mão ou hidratante gelado.",
+       "icone": "agua"
+      },
+      {
+       "t": "A vontade diminuiu?",
+       "sim": "Ocupe as mãos com outra atividade.",
+       "nao": "Repita a troca e respire devagar."
+      },
+      {
+       "t": "Anote a situação",
+       "d": "Para se preparar da próxima vez.",
+       "icone": "lista"
+      }
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Faça e evite",
+     "sim": [
+      "Usar cremes com mentol quando indicados pela equipe",
+      "Cuidar do sono e do estresse",
+      "Levar à consulta a lista de todos os remédios que usa"
+     ],
+     "nao": [
+      "Banho quente e demorado",
+      "Álcool e roupas de lã em contato com a pele",
+      "Usar pomadas ou antialérgicos por conta própria por longos períodos",
+      "Beliscar, arrancar crostas ou usar objetos para coçar"
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Quando mais coço",
+     "texto": "Anote as situações em que a vontade aparece. Vontade de 0 (nenhuma) a 10 (insuportável).",
+     "colunas": [
+      "Data e hora",
+      "Situação",
+      "Vontade (0 a 10)",
+      "O que fiz no lugar",
+      "Ajudou?"
+     ],
+     "linhas": [],
+     "linhas_vazias": 7
+    }
+   ],
+   "fonte": "Diretriz europeia S2k de prurido crônico (Weisshaar et al., 2019)"
+  },
+  {
+   "id": "coceira-sono-estresse",
+   "titulo": "Coceira, sono e estresse",
+   "subtitulo": "Como acalmar a coceira da noite e dos dias tensos",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que piora à noite e no nervoso",
+     "texto": "À noite, a pele fica mais quente e não há nada para distrair a atenção. Por isso a coceira costuma parecer mais forte na hora de dormir. O estresse e a ansiedade também **aumentam a sensibilidade** dos nervos da pele.\n\nCuidar do sono e do nervosismo não substitui o tratamento da causa, mas ajuda muito a quebrar o ciclo."
+    },
+    {
+     "tipo": "figura",
+     "figura": "termometro",
+     "titulo": "Termômetro do nervosismo",
+     "legenda": "Quando a tensão sobe para o amarelo ou o vermelho, a coceira costuma subir junto. Perceber cedo dá tempo de agir."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Para a hora de dormir",
+     "itens": [
+      {
+       "icone": "lua",
+       "t": "Quarto fresco",
+       "d": "Ventilado, com lençol leve de algodão"
+      },
+      {
+       "icone": "banho",
+       "t": "Banho morno",
+       "d": "E hidratante logo depois"
+      },
+      {
+       "icone": "mao",
+       "t": "Unhas curtas",
+       "d": "Luvas finas de algodão podem ajudar"
+      },
+      {
+       "icone": "tela",
+       "t": "Menos telas",
+       "d": "Na última hora antes de deitar"
+      },
+      {
+       "icone": "respirar",
+       "t": "Relaxar",
+       "d": "Respiração lenta na cama"
+      },
+      {
+       "icone": "remedio",
+       "t": "Remédio da noite",
+       "d": "No horário combinado, se houver"
+      }
+     ]
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Relaxamento rápido (3 minutos)",
+     "itens": [
+      "Sente ou deite de forma confortável.",
+      "Puxe o ar pelo nariz contando até 4.",
+      "Segure contando até 2.",
+      "Solte pela boca devagar contando até 6.",
+      "Repita por 3 minutos, soltando os ombros e as mãos."
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "O que me deixa mais tenso e o que me acalma",
+     "linhas_vazias": 4
+    }
+   ],
+   "ajuda": [
+    "Coceira que impede dormir várias noites seguidas",
+    "Tristeza, desânimo ou nervosismo muito fortes",
+    "Sensação de bichos na pele, com muita angústia"
    ],
    "fonte": "Diretriz europeia S2k de prurido crônico (Weisshaar et al., 2019)"
   }
@@ -324,12 +2515,64 @@
    "subtitulo": "Calorões da menopausa e opções de tratamento",
    "publico": "Paciente",
    "blocos": [
-    {"tipo": "texto", "titulo": "O que são", "texto": "**Fogachos** (ou calorões) são ondas de calor súbitas, principalmente no rosto, pescoço e peito, com vermelhidão e suor, às vezes com palpitação, seguidas de arrepio. Quando acontecem à noite, causam **suor noturno** e atrapalham o sono.\n\nEles surgem porque, com a queda dos hormônios na menopausa, o \"termostato\" do cérebro fica desregulado. Também podem aparecer com alguns tratamentos do câncer de mama, como o tamoxifeno. Costumam durar alguns anos e melhoram com o tempo, mas em algumas mulheres persistem por muito tempo."},
-    {"tipo": "texto", "titulo": "Opções de tratamento", "texto": "A **terapia hormonal** é a mais eficaz para muitas mulheres, mas não serve para todas. A decisão é tomada com a ginecologia.\n\nQuando o hormônio não é indicado ou não é desejado, há **remédios não hormonais**. Alguns antidepressivos em dose baixa (como venlafaxina, desvenlafaxina, escitalopram ou paroxetina) reduzem os fogachos mesmo em quem não tem depressão. A gabapentina à noite ajuda principalmente no suor noturno e no sono. O efeito costuma aparecer em 1 a 2 semanas e é avaliado em cerca de 4 semanas.\n\nA terapia cognitivo-comportamental e a hipnose clínica também reduzem o incômodo dos fogachos e melhoram o sono."},
-    {"tipo": "destaque", "titulo": "Se você usa tamoxifeno", "texto": "Avise **sempre** a equipe. Paroxetina, fluoxetina e bupropiona podem diminuir o efeito do tamoxifeno e devem ser evitadas. Existem outras opções seguras. Converse também com a oncologia antes de qualquer remédio novo."},
-    {"tipo": "lista", "titulo": "Efeitos que podem aparecer", "itens": ["Antidepressivos: náusea nos primeiros dias, boca seca, alteração do sono, redução do desejo sexual; não pare de repente", "Gabapentina: sonolência e tontura, principalmente no início", "Clonidina: pressão baixa e boca seca"]}
+    {
+     "tipo": "texto",
+     "titulo": "O que são",
+     "texto": "**Fogachos** (ou calorões) são ondas de calor súbitas, principalmente no rosto, pescoço e peito, com vermelhidão e suor, às vezes com palpitação, seguidas de arrepio. Quando acontecem à noite, causam **suor noturno** e atrapalham o sono.\n\nEles surgem porque, com a queda dos hormônios na menopausa, o \"termostato\" do cérebro fica desregulado. Também podem aparecer com alguns tratamentos do câncer de mama, como o tamoxifeno. Costumam durar alguns anos e melhoram com o tempo, mas em algumas mulheres persistem por muito tempo."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Opções de tratamento",
+     "itens": [
+      {
+       "icone": "remedio",
+       "t": "Terapia hormonal",
+       "d": "A mais eficaz para muitas mulheres; decisão com a ginecologia"
+      },
+      {
+       "icone": "remedio",
+       "t": "Antidepressivo em dose baixa",
+       "d": "Venlafaxina, desvenlafaxina, escitalopram ou paroxetina"
+      },
+      {
+       "icone": "lua",
+       "t": "Gabapentina à noite",
+       "d": "Ajuda no suor noturno e no sono"
+      },
+      {
+       "icone": "conversa",
+       "t": "TCC e hipnose clínica",
+       "d": "Reduzem o incômodo e melhoram o sono"
+      }
+     ],
+     "texto": "Os remédios não hormonais funcionam mesmo em quem não tem depressão. O efeito costuma aparecer em 1 a 2 semanas e é avaliado em cerca de 4 semanas."
+    },
+    {
+     "tipo": "figura",
+     "figura": "balanca",
+     "titulo": "Pesando as opções",
+     "legenda": "A escolha pesa o incômodo dos fogachos, a sua saúde, outros remédios em uso e as suas preferências."
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Se você usa tamoxifeno",
+     "texto": "Avise **sempre** a equipe. Paroxetina, fluoxetina e bupropiona podem diminuir o efeito do tamoxifeno e devem ser evitadas. Existem outras opções seguras. Converse também com a oncologia antes de qualquer remédio novo."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Efeitos que podem aparecer",
+     "itens": [
+      "Antidepressivos: náusea nos primeiros dias, boca seca, alteração do sono, redução do desejo sexual; não pare de repente",
+      "Gabapentina: sonolência e tontura, principalmente no início",
+      "Clonidina: pressão baixa e boca seca"
+     ]
+    }
    ],
-   "ajuda": ["Sangramento vaginal depois de 12 meses sem menstruar", "Suor noturno com febre ou perda de peso sem explicação", "Tristeza intensa, desesperança ou pensamentos de morte"],
+   "ajuda": [
+    "Sangramento vaginal depois de 12 meses sem menstruar",
+    "Suor noturno com febre ou perda de peso sem explicação",
+    "Tristeza intensa, desesperança ou pensamentos de morte"
+   ],
    "fonte": "The Menopause Society, terapia não hormonal (2023); NICE NG23"
   },
   {
@@ -337,14 +2580,190 @@
    "titulo": "Medidas práticas contra os fogachos",
    "subtitulo": "Pequenas mudanças que trazem conforto",
    "publico": "Paciente",
-   "figura": "respiracao",
-   "figura_legenda": "Respiração lenta no começo do calorão pode diminuir o incômodo.",
    "blocos": [
-    {"tipo": "texto", "titulo": "Para que servem", "texto": "Estas medidas não curam os fogachos, mas ajudam a passar por eles com mais conforto e a dormir melhor. Podem ser usadas junto com o tratamento."},
-    {"tipo": "checklist", "titulo": "No dia a dia", "itens": ["Vestir roupas em camadas, fáceis de tirar", "Preferir tecidos leves, como algodão", "Levar um leque ou ventilador pequeno", "Ter água gelada por perto", "Manter o quarto fresco e ventilado à noite", "Usar lençóis leves e ter uma roupa de dormir extra ao lado da cama", "Fazer atividade física regular", "Buscar um peso saudável, se houver excesso de peso", "Parar de fumar, com apoio do SUS se desejar"]},
-    {"tipo": "lista", "titulo": "Possíveis gatilhos", "texto": "Variam de pessoa para pessoa.", "itens": ["Bebidas quentes e café", "Álcool", "Comidas muito apimentadas", "Ambientes quentes e abafados", "Estresse"]},
-    {"tipo": "passos", "titulo": "Quando o fogacho começar", "itens": ["Perceba o início do calor.", "Respire devagar: puxe o ar em 4 tempos, segure 2 e solte em 6.", "Repita por alguns minutos, relaxando os ombros.", "Lembre que a onda passa em poucos minutos."]},
-    {"tipo": "tabela", "titulo": "Diário dos fogachos", "texto": "Ajuda a ver o efeito do tratamento. Intensidade: 1 leve, 2 moderado, 3 forte.", "colunas": ["Data", "Nº de fogachos de dia", "Nº à noite", "Intensidade maior (1 a 3)", "Acordei com suor? (sim ou não)", "Possível gatilho"], "linhas": [], "linhas_vazias": 14}
+    {
+     "tipo": "texto",
+     "titulo": "Para que servem",
+     "texto": "Estas medidas não curam os fogachos, mas ajudam a passar por eles com mais conforto e a dormir melhor. Podem ser usadas junto com o tratamento."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "No dia a dia",
+     "itens": [
+      {
+       "icone": "casa",
+       "t": "Roupas em camadas",
+       "d": "Leves, de algodão, fáceis de tirar"
+      },
+      {
+       "icone": "respirar",
+       "t": "Leque ou ventilador",
+       "d": "Sempre por perto"
+      },
+      {
+       "icone": "agua",
+       "t": "Água gelada",
+       "d": "Goles no começo do calorão"
+      },
+      {
+       "icone": "lua",
+       "t": "Quarto fresco",
+       "d": "Lençol leve e roupa extra ao lado da cama"
+      },
+      {
+       "icone": "exercicio",
+       "t": "Atividade física",
+       "d": "Regular, ao longo da semana"
+      },
+      {
+       "icone": "balanca",
+       "t": "Peso saudável",
+       "d": "Se houver excesso de peso"
+      },
+      {
+       "icone": "cigarro",
+       "t": "Parar de fumar",
+       "d": "Com apoio do SUS, se desejar"
+      }
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Possíveis gatilhos",
+     "texto": "Variam de pessoa para pessoa.",
+     "itens": [
+      "Bebidas quentes e café",
+      "Álcool",
+      "Comidas muito apimentadas",
+      "Ambientes quentes e abafados",
+      "Estresse"
+     ]
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Quando o fogacho começar",
+     "itens": [
+      "Perceba o início do calor.",
+      "Respire devagar: puxe o ar em 4 tempos, segure 2 e solte em 6.",
+      "Repita por alguns minutos, relaxando os ombros.",
+      "Lembre que a onda passa em poucos minutos."
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": "respiracao",
+     "titulo": "Respiração 4, 2, 6",
+     "legenda": "Puxe o ar em 4 tempos, segure 2 e solte em 6. No começo do calorão, pode diminuir o incômodo."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Diário dos fogachos",
+     "texto": "Ajuda a ver o efeito do tratamento. Intensidade: 1 leve, 2 moderado, 3 forte.",
+     "colunas": [
+      "Data",
+      "Fogachos de dia (nº)",
+      "Fogachos à noite (nº)",
+      "Mais forte (1 a 3)",
+      "Acordei suada?",
+      "Possível gatilho"
+     ],
+     "linhas": [],
+     "linhas_vazias": 14
+    }
+   ],
+   "fonte": "The Menopause Society, terapia não hormonal (2023); NICE NG23"
+  },
+  {
+   "id": "fogachos-consulta",
+   "titulo": "Fogachos: preparando a consulta",
+   "subtitulo": "O que levar, o que perguntar e como acompanhar o tratamento",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que se preparar",
+     "texto": "A escolha do tratamento dos fogachos depende de muitas coisas: a intensidade dos calorões, como está o sono, outras doenças, remédios em uso e o que você prefere. Chegar à consulta com essas informações ajuda a equipe a acertar mais rápido."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-consulta",
+     "titulo": "Como aproveitar a consulta"
+    },
+    {
+     "tipo": "checklist",
+     "titulo": "Leve para a consulta",
+     "itens": [
+      "O diário dos fogachos de 1 a 2 semanas",
+      "A lista de todos os remédios, vitaminas e chás que usa",
+      "Data da última menstruação",
+      "Se já teve câncer de mama, trombose, AVC ou doença do fígado",
+      "Se usa tamoxifeno ou outro tratamento para câncer",
+      "Como está o sono, o humor e a vida sexual"
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Perguntas que você pode fazer",
+     "itens": [
+      {
+       "icone": "balanca",
+       "t": "Hormônio é para mim?",
+       "d": "Quais os benefícios e riscos no meu caso"
+      },
+      {
+       "icone": "remedio",
+       "t": "E sem hormônio?",
+       "d": "Quais opções existem e seus efeitos"
+      },
+      {
+       "icone": "relogio",
+       "t": "Quando melhora?",
+       "d": "Em quanto tempo devo ver resultado"
+      },
+      {
+       "icone": "calendario",
+       "t": "Por quanto tempo?",
+       "d": "Quando vamos reavaliar o tratamento"
+      },
+      {
+       "icone": "conversa",
+       "t": "Terapias sem remédio",
+       "d": "Onde encontrar TCC ou outras abordagens"
+      }
+     ]
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "Acompanhando o tratamento",
+     "itens": [
+      {
+       "quando": "Início",
+       "o_que": "Começar o tratamento combinado e manter o diário"
+      },
+      {
+       "quando": "1 a 2 semanas",
+       "o_que": "O efeito dos remédios não hormonais costuma começar"
+      },
+      {
+       "quando": "Cerca de 4 semanas",
+       "o_que": "Reavaliar com a equipe: melhorou o suficiente? Houve efeitos?"
+      },
+      {
+       "quando": "De tempos em tempos",
+       "o_que": "Rever se o tratamento ainda é necessário"
+      }
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Minhas perguntas",
+     "linhas_vazias": 5
+    }
+   ],
+   "ajuda": [
+    "Sangramento vaginal depois de 12 meses sem menstruar",
+    "Suor noturno com febre ou perda de peso sem explicação",
+    "Tristeza intensa, desesperança ou pensamentos de morte"
    ],
    "fonte": "The Menopause Society, terapia não hormonal (2023); NICE NG23"
   }
@@ -356,16 +2775,93 @@
    "subtitulo": "Uma queixa comum, com tratamento eficaz",
    "publico": "Paciente",
    "blocos": [
-    {"tipo": "texto", "titulo": "O que é", "texto": "Ejaculação precoce é quando o homem ejacula **mais cedo do que gostaria**, quase sempre, com pouco controle, e isso traz **incômodo** para ele ou para a relação. É uma das queixas sexuais mais comuns.\n\nAlguns homens têm isso desde as primeiras relações. Em outros, começa depois, às vezes junto com dificuldade de ereção, ansiedade, problemas na próstata ou na tireoide. Por isso vale uma avaliação médica."},
-    {"tipo": "mitos", "titulo": "Mitos e fatos", "itens": [
-     {"mito": "É falta de vontade ou fraqueza.", "fato": "É uma condição de saúde, ligada a fatores do corpo e emocionais. Tem tratamento."},
-     {"mito": "Relação boa é relação longa.", "fato": "A satisfação depende mais de conexão, comunicação e prazer do casal do que de minutos."},
-     {"mito": "Ansiedade não tem nada a ver.", "fato": "A ansiedade de desempenho acelera a ejaculação. Falar sobre isso ajuda muito."}
-    ]},
-    {"tipo": "texto", "titulo": "Como se trata", "texto": "O tratamento combina **orientação**, **técnicas comportamentais** (veja a outra ficha) e, se necessário, **remédios**:\n\n• **Uso diário**: alguns antidepressivos em dose baixa, como paroxetina, sertralina ou fluoxetina, retardam a ejaculação. O efeito começa em 5 a 10 dias e fica completo em 2 a 3 semanas.\n\n• **Uso antes da relação**: alguns desses remédios, ou a dapoxetina, tomados horas antes. A dapoxetina não pode ser usada junto com antidepressivo, e por isso a equipe precisa saber tudo o que você toma.\n\n• **Anestésicos locais** (cremes ou sprays) aplicados minutos antes, seguindo a orientação para não passar a dormência para a parceria.\n\nQuando há dificuldade de ereção junto, ela é tratada primeiro."},
-    {"tipo": "fazer", "titulo": "Cuidados com os remédios", "sim": ["Falar com a equipe sobre todos os remédios que você usa", "Relatar efeitos como náusea, sonolência, tontura ou queda do desejo", "Combinar com a equipe como reduzir o remédio diário quando for parar"], "nao": ["Parar o remédio diário de repente: pode causar tontura, irritação e mal-estar", "Misturar com álcool", "Usar tramadol ou outros remédios por conta própria"]}
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "Ejaculação precoce é quando o homem ejacula **mais cedo do que gostaria**, quase sempre, com pouco controle, e isso traz **incômodo** para ele ou para a relação. É uma das queixas sexuais mais comuns.\n\nAlguns homens têm isso desde as primeiras relações. Em outros, começa depois, às vezes junto com dificuldade de ereção, ansiedade, problemas na próstata ou na tireoide. Por isso vale uma avaliação médica."
+    },
+    {
+     "tipo": "mitos",
+     "titulo": "Mitos e fatos",
+     "itens": [
+      {
+       "mito": "É falta de vontade ou fraqueza.",
+       "fato": "É uma condição de saúde, ligada a fatores do corpo e emocionais. Tem tratamento."
+      },
+      {
+       "mito": "Relação boa é relação longa.",
+       "fato": "A satisfação depende mais de conexão, comunicação e prazer do casal do que de minutos."
+      },
+      {
+       "mito": "Ansiedade não tem nada a ver.",
+       "fato": "A ansiedade de desempenho acelera a ejaculação. Falar sobre isso ajuda muito."
+      }
+     ]
+    },
+    {
+     "tipo": "ciclo",
+     "titulo": "O ciclo da ansiedade de desempenho",
+     "nome": "Ansiedade e controle",
+     "itens": [
+      "Preocupação com o tempo",
+      "Tensão no corpo",
+      "Ejaculação mais rápida",
+      "Frustração",
+      "Medo da próxima vez"
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Como se trata",
+     "itens": [
+      {
+       "icone": "conversa",
+       "t": "Orientação",
+       "d": "Entender a condição e conversar com a parceria"
+      },
+      {
+       "icone": "pausa",
+       "t": "Técnicas",
+       "d": "Parar e recomeçar, compressão (veja a outra ficha)"
+      },
+      {
+       "icone": "remedio",
+       "t": "Remédio diário",
+       "d": "Paroxetina, sertralina ou fluoxetina em dose baixa. Efeito em 5 a 10 dias, completo em 2 a 3 semanas"
+      },
+      {
+       "icone": "relogio",
+       "t": "Remédio antes da relação",
+       "d": "Alguns desses remédios, ou dapoxetina, horas antes. A dapoxetina não pode ser usada junto com antidepressivo"
+      },
+      {
+       "icone": "mao",
+       "t": "Anestésico local",
+       "d": "Creme ou spray minutos antes, com cuidado para não passar a dormência à parceria"
+      }
+     ],
+     "texto": "O tratamento combina estas peças. Quando há dificuldade de ereção junto, ela é tratada primeiro."
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Cuidados com os remédios",
+     "sim": [
+      "Falar com a equipe sobre todos os remédios que você usa",
+      "Relatar efeitos como náusea, sonolência, tontura ou queda do desejo",
+      "Combinar com a equipe como reduzir o remédio diário quando for parar"
+     ],
+     "nao": [
+      "Parar o remédio diário de repente: pode causar tontura, irritação e mal-estar",
+      "Misturar com álcool",
+      "Usar tramadol ou outros remédios por conta própria"
+     ]
+    }
    ],
-   "ajuda": ["Desmaio ou tontura forte após tomar o remédio", "Tristeza intensa, agitação ou pensamentos de se ferir depois de começar um antidepressivo", "Dor ao ejacular ou sangue no sêmen"],
+   "ajuda": [
+    "Desmaio ou tontura forte após tomar o remédio",
+    "Tristeza intensa, agitação ou pensamentos de se ferir depois de começar um antidepressivo",
+    "Dor ao ejacular ou sangue no sêmen"
+   ],
    "fonte": "ISSM (Althof et al., 2014); EAU, Saúde Sexual e Reprodutiva (2024)"
   },
   {
@@ -374,12 +2870,188 @@
    "subtitulo": "Treino para perceber e controlar a excitação",
    "publico": "Paciente",
    "blocos": [
-    {"tipo": "texto", "titulo": "A ideia", "texto": "Estas técnicas ensinam a **perceber o momento** em que a excitação chega perto do ponto sem volta e a baixar essa excitação antes dele. É como aprender a controlar a velocidade de um carro. O treino leva semanas, e funciona melhor com paciência, sem cobrança, e junto do tratamento indicado pela equipe."},
-    {"tipo": "destaque", "titulo": "Escala da excitação", "texto": "Imagine uma escala de **0 a 10**: 0 é nenhuma excitação e 10 é a ejaculação. O objetivo é aprender a reconhecer o **7** e parar ali."},
-    {"tipo": "passos", "titulo": "Técnica de parar e recomeçar", "itens": ["Comece sozinho, com masturbação, em um momento tranquilo e sem pressa.", "Preste atenção nas sensações e na escala de excitação.", "Ao chegar perto do 7, pare totalmente o estímulo.", "Respire devagar e espere a excitação baixar (cerca de 30 segundos ou até cair para 4 ou 5).", "Recomece o estímulo.", "Repita 3 vezes antes de permitir a ejaculação.", "Quando se sentir seguro, pratique com a parceria, primeiro com estímulo manual, depois durante a relação, parando o movimento quando necessário.", "Pratique 2 a 3 vezes por semana."]},
-    {"tipo": "texto", "titulo": "Técnica da compressão", "texto": "Uma variação: no momento de parar, você ou a parceria aperta com firmeza, mas sem dor, a base da cabeça do pênis por alguns segundos, até a vontade de ejacular diminuir. Depois recomeça."},
-    {"tipo": "lista", "titulo": "Outras dicas", "itens": ["Exercícios para o assoalho pélvico (contrair e relaxar os músculos que seguram a urina) podem ajudar; peça orientação", "Conversar abertamente com a parceria reduz a ansiedade", "Valorizar outras formas de prazer e carinho tira o peso do tempo", "Álcool e drogas não são solução e podem piorar a ereção"]},
-    {"tipo": "anotar", "titulo": "Meu progresso", "linhas_vazias": 4}
+    {
+     "tipo": "texto",
+     "titulo": "A ideia",
+     "texto": "Estas técnicas ensinam a **perceber o momento** em que a excitação chega perto do ponto sem volta e a baixar essa excitação antes dele. É como aprender a controlar a velocidade de um carro. O treino leva semanas, e funciona melhor com paciência, sem cobrança, e junto do tratamento indicado pela equipe."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-parar-recomecar",
+     "titulo": "Como funciona a técnica"
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Escala da excitação",
+     "itens": [
+      {
+       "nivel": "10",
+       "texto": "Ejaculação"
+      },
+      {
+       "nivel": "8 a 9",
+       "texto": "Ponto sem volta: tarde demais para parar"
+      },
+      {
+       "nivel": "7",
+       "texto": "**Hora de parar.** Aprenda a reconhecer este ponto"
+      },
+      {
+       "nivel": "4 a 6",
+       "texto": "Excitação moderada: pode recomeçar a partir daqui"
+      },
+      {
+       "nivel": "0 a 3",
+       "texto": "Pouca ou nenhuma excitação"
+      }
+     ],
+     "texto": "O objetivo é reconhecer o 7 e parar ali, esperando baixar para 4 ou 5.",
+     "sentido": "neutro"
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Técnica de parar e recomeçar",
+     "itens": [
+      "Comece sozinho, com masturbação, em um momento tranquilo e sem pressa.",
+      "Preste atenção nas sensações e na escala de excitação.",
+      "Ao chegar perto do 7, pare totalmente o estímulo.",
+      "Respire devagar e espere a excitação baixar (cerca de 30 segundos ou até cair para 4 ou 5).",
+      "Recomece o estímulo.",
+      "Repita 3 vezes antes de permitir a ejaculação.",
+      "Quando se sentir seguro, pratique com a parceria, primeiro com estímulo manual, depois durante a relação, parando o movimento quando necessário.",
+      "Pratique 2 a 3 vezes por semana."
+     ]
+    },
+    {
+     "tipo": "linha_tempo",
+     "titulo": "Uma progressão possível",
+     "itens": [
+      {
+       "quando": "Semanas 1 e 2",
+       "o_que": "Sozinho, com masturbação, 2 a 3 vezes por semana"
+      },
+      {
+       "quando": "Semanas 3 e 4",
+       "o_que": "Com a parceria, estímulo manual"
+      },
+      {
+       "quando": "Depois",
+       "o_que": "Durante a relação, parando o movimento quando preciso"
+      },
+      {
+       "quando": "Aos poucos",
+       "o_que": "Menos paradas e mais tempo de relação"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Técnica da compressão",
+     "texto": "Uma variação: no momento de parar, você ou a parceria aperta com firmeza, mas sem dor, a base da cabeça do pênis por alguns segundos, até a vontade de ejacular diminuir. Depois recomeça."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Outras dicas",
+     "itens": [
+      "Exercícios para o assoalho pélvico (contrair e relaxar os músculos que seguram a urina) podem ajudar; peça orientação",
+      "Conversar abertamente com a parceria reduz a ansiedade",
+      "Valorizar outras formas de prazer e carinho tira o peso do tempo",
+      "Álcool e drogas não são solução e podem piorar a ereção"
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Meu progresso",
+     "texto": "Em \"Situação\", escreva sozinho, manual ou relação. Controle de 0 (nenhum) a 10 (total).",
+     "colunas": [
+      "Data",
+      "Situação",
+      "Quantas paradas",
+      "Controle (0 a 10)",
+      "Observações"
+     ],
+     "linhas": [],
+     "linhas_vazias": 8
+    }
+   ],
+   "fonte": "ISSM (Althof et al., 2014); EAU, Saúde Sexual e Reprodutiva (2024)"
+  },
+  {
+   "id": "conversa-parceria",
+   "titulo": "Conversando com a parceria",
+   "subtitulo": "Tirar o peso do assunto e tratar em equipe",
+   "publico": "Paciente",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Por que conversar",
+     "texto": "A ejaculação precoce costuma trazer vergonha, e muitos homens evitam falar do assunto ou até evitam a relação. A parceria, sem entender, pode achar que é falta de interesse. O silêncio aumenta a **ansiedade**, e a ansiedade piora o controle.\n\nConversar com calma quebra esse ciclo. A parceria pode ajudar nas técnicas e o casal pode descobrir outras formas de prazer que tiram o foco do tempo."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-conversa",
+     "titulo": "Uma conversa em quatro passos"
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Dicas para a conversa",
+     "itens": [
+      {
+       "icone": "relogio",
+       "t": "Escolha a hora",
+       "d": "Fora do quarto, num momento tranquilo"
+      },
+      {
+       "icone": "conversa",
+       "t": "Fale de você",
+       "d": "\"Eu me sinto...\" em vez de acusar ou se desculpar demais"
+      },
+      {
+       "icone": "livro",
+       "t": "Explique",
+       "d": "É uma condição comum e tratável"
+      },
+      {
+       "icone": "familia",
+       "t": "Convide",
+       "d": "Proponha tentar as técnicas juntos"
+      },
+      {
+       "icone": "coracao",
+       "t": "Valorize o carinho",
+       "d": "Prazer não depende só do tempo da penetração"
+      },
+      {
+       "icone": "sorriso",
+       "t": "Leveza",
+       "d": "Humor e paciência ajudam mais que cobrança"
+      }
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Na prática",
+     "sim": [
+      "Combinar um sinal para parar durante a relação",
+      "Incluir preliminares e outras formas de prazer",
+      "Levar a parceria a uma consulta, se ela quiser",
+      "Considerar terapia sexual ou de casal"
+     ],
+     "nao": [
+      "Esconder o problema ou evitar a relação",
+      "Usar álcool ou drogas para \"segurar\"",
+      "Transformar cada relação em um teste de tempo"
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "O que quero dizer na conversa",
+     "linhas_vazias": 4
+    }
+   ],
+   "ajuda": [
+    "Tristeza intensa, desânimo ou pensamentos de se ferir",
+    "Conflitos no relacionamento com agressões"
    ],
    "fonte": "ISSM (Althof et al., 2014); EAU, Saúde Sexual e Reprodutiva (2024)"
   }
@@ -391,12 +3063,90 @@
    "subtitulo": "Entender a causa e usar o remédio certo",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "texto", "titulo": "Por que acontecem", "texto": "Náusea (enjoo) e vômitos têm muitas causas: quimioterapia, remédios (como opioides, alguns antidepressivos no início e lítio em nível alto), estômago lento, intestino preso, infecções, gravidez, uso frequente de maconha, ansiedade e doenças mais avançadas. A equipe tenta descobrir a causa, porque isso ajuda a escolher o tratamento."},
-    {"tipo": "texto", "titulo": "Os remédios", "texto": "Existem vários **antieméticos** (remédios contra enjoo), e cada um age em um caminho diferente. Alguns remédios da psiquiatria, em **dose baixa**, são muito úteis aqui:\n\n• **haloperidol** e **olanzapina** em dose baixa, principalmente quando o enjoo vem de remédios, alterações do sangue ou quimioterapia;\n\n• **levomepromazina**, quando há também agitação ou insônia;\n\n• **mirtazapina**, quando junto há tristeza, falta de apetite e insônia.\n\nUsados assim, eles **não significam** que a pessoa tem uma doença mental: é outro uso do mesmo remédio."},
-    {"tipo": "lista", "titulo": "Efeitos para observar", "itens": ["Sonolência e tontura, sobretudo em idosos", "Inquietação, vontade de ficar se mexendo, tremores ou rigidez do corpo, principalmente com metoclopramida e haloperidol", "Intestino preso", "Aumento do apetite com olanzapina e mirtazapina"]},
-    {"tipo": "fazer", "titulo": "Uso seguro", "sim": ["Tomar no horário combinado; em alguns casos, antes das refeições ou antes da quimioterapia", "Avisar a equipe se o enjoo não melhorar em 1 a 2 dias", "Se o enjoo começou com um remédio novo, conversar com quem prescreveu"], "nao": ["Somar vários remédios para enjoo por conta própria", "Parar sozinho um remédio que pode estar causando o enjoo, sem falar com a equipe"]}
+    {
+     "tipo": "texto",
+     "titulo": "Por que acontecem",
+     "texto": "Náusea (enjoo) e vômitos têm muitas causas. A equipe tenta descobrir qual é a sua, porque isso ajuda a escolher o tratamento."
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Causas comuns",
+     "itens": [
+      {
+       "icone": "remedio",
+       "t": "Remédios",
+       "d": "Opioides, alguns antidepressivos no início, lítio em nível alto"
+      },
+      {
+       "icone": "hospital",
+       "t": "Quimioterapia",
+       "d": "E outros tratamentos do câncer"
+      },
+      {
+       "icone": "comida",
+       "t": "Estômago e intestino",
+       "d": "Estômago lento, intestino preso, infecções"
+      },
+      {
+       "icone": "bebe",
+       "t": "Gravidez",
+       "d": "Principalmente nos primeiros meses"
+      },
+      {
+       "icone": "cigarro",
+       "t": "Maconha",
+       "d": "O uso frequente pode causar vômitos repetidos"
+      },
+      {
+       "icone": "cerebro",
+       "t": "Ansiedade",
+       "d": "E doenças mais avançadas"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Os remédios",
+     "texto": "Existem vários **antieméticos** (remédios contra enjoo), e cada um age em um caminho diferente. Alguns remédios da psiquiatria, em **dose baixa**, são muito úteis aqui:\n\n• **haloperidol** e **olanzapina** em dose baixa, principalmente quando o enjoo vem de remédios, alterações do sangue ou quimioterapia;\n\n• **levomepromazina**, quando há também agitação ou insônia;\n\n• **mirtazapina**, quando junto há tristeza, falta de apetite e insônia.\n\nUsados assim, eles **não significam** que a pessoa tem uma doença mental: é outro uso do mesmo remédio."
+    },
+    {
+     "tipo": "figura",
+     "figura": "sinapse",
+     "titulo": "Cada remédio age em um caminho",
+     "legenda": "O enjoo é comandado por mensageiros químicos no cérebro e no intestino. Cada antiemético bloqueia um mensageiro diferente."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Efeitos para observar",
+     "itens": [
+      "Sonolência e tontura, sobretudo em idosos",
+      "Inquietação, vontade de ficar se mexendo, tremores ou rigidez do corpo, principalmente com metoclopramida e haloperidol",
+      "Intestino preso",
+      "Aumento do apetite com olanzapina e mirtazapina"
+     ]
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Uso seguro",
+     "sim": [
+      "Tomar no horário combinado; em alguns casos, antes das refeições ou antes da quimioterapia",
+      "Avisar a equipe se o enjoo não melhorar em 1 a 2 dias",
+      "Se o enjoo começou com um remédio novo, conversar com quem prescreveu"
+     ],
+     "nao": [
+      "Somar vários remédios para enjoo por conta própria",
+      "Parar sozinho um remédio que pode estar causando o enjoo, sem falar com a equipe"
+     ]
+    }
    ],
-   "ajuda": ["Vômitos que não param e impedem beber líquidos por mais de 24 horas", "Sinais de desidratação: boca muito seca, pouca urina, tontura forte ao levantar, confusão", "Vômito com sangue ou parecido com borra de café", "Barriga inchada e dura, dor forte, sem evacuar e sem soltar gases", "Rigidez no pescoço, olhos virados para cima ou contrações musculares fortes depois de um remédio", "Uso de lítio com vômitos, diarreia, tremor forte ou confusão"],
+   "ajuda": [
+    "Vômitos que não param e impedem beber líquidos por mais de 24 horas",
+    "Sinais de desidratação: boca muito seca, pouca urina, tontura forte ao levantar, confusão",
+    "Vômito com sangue ou parecido com borra de café",
+    "Barriga inchada e dura, dor forte, sem evacuar e sem soltar gases",
+    "Rigidez no pescoço, olhos virados para cima ou contrações musculares fortes depois de um remédio",
+    "Uso de lítio com vômitos, diarreia, tremor forte ou confusão"
+   ],
    "fonte": "MASCC/ESMO, antieméticos (2023) e câncer avançado (2017); ASCO (2020)"
   },
   {
@@ -405,13 +3155,193 @@
    "subtitulo": "Comer e beber com mais conforto",
    "publico": "Paciente e família",
    "blocos": [
-    {"tipo": "fazer", "titulo": "Na alimentação", "sim": ["Fazer refeições pequenas, de 2 em 2 ou de 3 em 3 horas", "Preferir alimentos secos e leves: bolacha de água e sal, torrada, pão, arroz, batata", "Comer alimentos frios ou em temperatura ambiente, que têm menos cheiro", "Beber líquidos em pequenos goles ao longo do dia, entre as refeições", "Experimentar picolé, gelatina ou gelo de água de coco", "Ficar sentado ou recostado por 30 a 60 minutos depois de comer", "Comer devagar e mastigar bem", "Manter a boca limpa e fresca"], "nao": ["Alimentos gordurosos, frituras e muito temperados", "Cheiros fortes de comida sendo preparada; se possível, outra pessoa cozinha", "Beber muito líquido junto com a refeição", "Deitar logo depois de comer", "Ficar muito tempo sem comer: o estômago vazio piora o enjoo", "Roupas apertadas na barriga"]},
-    {"tipo": "lista", "titulo": "Outras medidas", "itens": ["Ambiente arejado e fresco", "Respirar devagar quando o enjoo aumentar", "Distrair-se com música, conversa ou TV", "Se o enjoo vem com a quimioterapia, tomar o antiemético nos horários combinados, mesmo sem enjoo, para prevenir"]},
-    {"tipo": "destaque", "titulo": "Hidratação em primeiro lugar", "texto": "Se estiver difícil comer, o mais importante é **beber líquidos**. Soro de reidratação oral, disponível nas unidades de saúde e farmácias, ajuda a repor água e sais depois de vômitos."},
-    {"tipo": "tabela", "titulo": "Registro do enjoo", "texto": "Ajuda a equipe a ajustar o tratamento. Enjoo de 0 (nada) a 10 (o pior).", "colunas": ["Data", "Enjoo (0 a 10)", "Vômitos (quantos)", "Consegui comer? (bem, pouco, nada)", "Líquidos (copos)", "Remédio usado"], "linhas": [], "linhas_vazias": 10}
+    {
+     "tipo": "figura",
+     "figura": "refeicoes-dia",
+     "titulo": "Pouco de cada vez, várias vezes",
+     "legenda": "Refeições pequenas a cada 2 ou 3 horas enjoam menos que poucas refeições grandes."
+    },
+    {
+     "tipo": "fazer",
+     "titulo": "Na alimentação",
+     "sim": [
+      "Fazer refeições pequenas, de 2 em 2 ou de 3 em 3 horas",
+      "Preferir alimentos secos e leves: bolacha de água e sal, torrada, pão, arroz, batata",
+      "Comer alimentos frios ou em temperatura ambiente, que têm menos cheiro",
+      "Beber líquidos em pequenos goles ao longo do dia, entre as refeições",
+      "Experimentar picolé, gelatina ou gelo de água de coco",
+      "Ficar sentado ou recostado por 30 a 60 minutos depois de comer",
+      "Comer devagar e mastigar bem",
+      "Manter a boca limpa e fresca"
+     ],
+     "nao": [
+      "Alimentos gordurosos, frituras e muito temperados",
+      "Cheiros fortes de comida sendo preparada; se possível, outra pessoa cozinha",
+      "Beber muito líquido junto com a refeição",
+      "Deitar logo depois de comer",
+      "Ficar muito tempo sem comer: o estômago vazio piora o enjoo",
+      "Roupas apertadas na barriga"
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Outras medidas",
+     "itens": [
+      {
+       "icone": "casa",
+       "t": "Ambiente arejado",
+       "d": "Fresco e sem cheiros fortes"
+      },
+      {
+       "icone": "respirar",
+       "t": "Respirar devagar",
+       "d": "Quando o enjoo aumentar"
+      },
+      {
+       "icone": "musica",
+       "t": "Distração",
+       "d": "Música, conversa ou TV"
+      },
+      {
+       "icone": "relogio",
+       "t": "Remédio no horário",
+       "d": "Na quimioterapia, mesmo sem enjoo, para prevenir"
+      }
+     ]
+    },
+    {
+     "tipo": "destaque",
+     "titulo": "Hidratação em primeiro lugar",
+     "texto": "Se estiver difícil comer, o mais importante é **beber líquidos**. Soro de reidratação oral, disponível nas unidades de saúde e farmácias, ajuda a repor água e sais depois de vômitos."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Registro do enjoo",
+     "texto": "Ajuda a equipe a ajustar o tratamento. Enjoo de 0 (nada) a 10 (o pior). Em \"Consegui comer?\", escreva bem, pouco ou nada.",
+     "colunas": [
+      "Data",
+      "Enjoo (0 a 10)",
+      "Vômitos (quantos)",
+      "Consegui comer?",
+      "Líquidos (copos)",
+      "Remédio usado"
+     ],
+     "linhas": [],
+     "linhas_vazias": 10
+    }
    ],
-   "ajuda": ["Não consegue manter nenhum líquido por mais de 24 horas", "Pouca urina, urina muito escura, tontura forte ou confusão", "Vômito com sangue", "Perda de peso rápida"],
+   "ajuda": [
+    "Não consegue manter nenhum líquido por mais de 24 horas",
+    "Pouca urina, urina muito escura, tontura forte ou confusão",
+    "Vômito com sangue",
+    "Perda de peso rápida"
+   ],
    "fonte": "MASCC/ESMO (2017); ASCO (2020)"
+  },
+  {
+   "id": "hidratacao-vomitos",
+   "titulo": "Hidratação depois de vômitos",
+   "subtitulo": "Como repor líquidos e quando procurar ajuda",
+   "publico": "Paciente e família",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O mais importante",
+     "texto": "Depois de vomitar, o corpo perde água e sais. Idosos, crianças pequenas e quem usa **lítio** ou **diuréticos** desidratam mais rápido e precisam de atenção redobrada.\n\nO segredo é beber **pouco de cada vez, com frequência**. Um copo cheio de uma vez costuma voltar."
+    },
+    {
+     "tipo": "figura",
+     "figura": "pe-hidratacao",
+     "titulo": "Repor líquidos com calma"
+    },
+    {
+     "tipo": "fluxo",
+     "titulo": "Passo a passo depois de vomitar",
+     "itens": [
+      {
+       "t": "Espere 20 a 30 minutos",
+       "d": "Deixe o estômago descansar. Enxágue a boca.",
+       "icone": "relogio"
+      },
+      {
+       "t": "Comece com goles pequenos",
+       "d": "Uma colher de sopa ou um gole a cada 5 minutos, de preferência soro de reidratação oral.",
+       "icone": "agua"
+      },
+      {
+       "t": "Ficou sem vomitar por 1 hora?",
+       "sim": "Aumente aos poucos a quantidade.",
+       "nao": "Espere mais um pouco e recomece com goles menores."
+      },
+      {
+       "t": "Volte a comer leve",
+       "d": "Quando aceitar líquidos: bolacha de água e sal, arroz, batata, torrada.",
+       "icone": "comida"
+      },
+      {
+       "t": "Não consegue beber nada por muitas horas",
+       "d": "Ou apareceram sinais de desidratação: procure atendimento.",
+       "icone": "hospital",
+       "alerta": true
+      }
+     ]
+    },
+    {
+     "tipo": "semaforo",
+     "titulo": "Como está a hidratação",
+     "verde": [
+      "Urina clara, em quantidade normal",
+      "Boca úmida",
+      "Consegue beber e manter os líquidos"
+     ],
+     "amarelo": [
+      "Urina mais escura e em menor quantidade",
+      "Boca seca e sede",
+      "Tontura leve ao levantar",
+      "Vômitos que voltam a cada tentativa de beber"
+     ],
+     "vermelho": [
+      "Quase sem urina por 8 horas ou mais",
+      "Tontura forte, desmaio ou confusão",
+      "Muita sonolência",
+      "Vômito com sangue ou parecido com borra de café",
+      "Quem usa lítio com vômitos, tremor forte ou confusão"
+     ]
+    },
+    {
+     "tipo": "icones",
+     "titulo": "Boas escolhas para beber",
+     "itens": [
+      {
+       "icone": "agua",
+       "t": "Soro de reidratação oral",
+       "d": "Na UBS e nas farmácias"
+      },
+      {
+       "icone": "agua",
+       "t": "Água",
+       "d": "Em goles, fresca ou gelada"
+      },
+      {
+       "icone": "check",
+       "t": "Picolé de fruta ou gelatina",
+       "d": "Hidratam e são bem aceitos"
+      },
+      {
+       "icone": "proibido",
+       "t": "Evite no início",
+       "d": "Refrigerante, bebida alcoólica e café"
+      }
+     ]
+    }
+   ],
+   "ajuda": [
+    "Não consegue manter nenhum líquido por mais de 24 horas, ou por menos tempo em idosos e crianças pequenas",
+    "Quase sem urina, tontura forte, desmaio ou confusão",
+    "Vômito com sangue ou parecido com borra de café",
+    "Uso de lítio com vômitos, diarreia, tremor forte ou confusão"
+   ],
+   "fonte": "OMS, soro de reidratação oral; MASCC/ESMO (2017)"
   }
  ]
 }

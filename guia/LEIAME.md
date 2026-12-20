@@ -1,8 +1,26 @@
 # Guia de Psicofármacos: projeto editável
 
+Site publicado: https://guiapsicofarmacos.vercel.app (o Vercel serve a pasta `dist/web`, ver `vercel.json` na raiz).
+
+## Como gerar o site
+
+No terminal, dentro da pasta `guia`: `node build.mjs` (Node.js 18 ou superior). Use `node build.mjs -v` para ver também os avisos.
+O build valida os dados e gera:
+
+- `dist/web/`: o site publicado (`index.html`, `escalas.html`, `sw.js`, `manifest.webmanifest`, `fontes/`, `icones/`). É esta pasta que vai para o ar; depois do build, faça commit e push na branch principal.
+- `dist/guia-psicofarmacos.html`: o guia inteiro em um só arquivo, que abre sem internet (as escalas e as fontes vêm do site).
+- `dist/artifact.html`: a mesma página sem o esqueleto `<html>`.
+
+A variável de ambiente `GUIA_VERSAO` fixa o nome do cache do service worker; sem ela, o nome leva a data e a hora do build, o que obriga os aparelhos a baixar a versão nova.
+
 ## Estrutura
 
-- `dist/guia-psicofarmacos.html`: aplicação completa em um único arquivo. Abre com dois cliques e funciona sem internet (as fontes da web são opcionais).
+- `src/`: interface (não precisa mexer para editar conteúdo).
+  - `src/estilos/*.css`: estilos, concatenados em ordem numérica. A ordem importa: arquivos de número maior vêm depois e vencem empates.
+  - `src/app/*.js`: aplicação, concatenada em ordem numérica dentro de um mesmo escopo (os arquivos sozinhos não são JavaScript completo; o primeiro abre e o último fecha a função principal). Um arquivo por módulo: núcleo, ilustrações, motor de interações, busca, layout, início, lista, condições, psicoeducação, escalas, Stahl, ficha, ferramentas, PDF, materiais, psicoterapias, intervenções e assim por diante.
+  - `src/pagina/`: molde do `index.html` (`index.molde.html`, com marcadores `{{...}}`), manifesto e os scripts pequenos da página.
+  - `src/escalas/`: a aplicação de escalas (Psicometria Clínica) já compilada, em `escalas-compilado.html`. Os dois estilos que adaptam as escalas ao guia ficam editáveis em `guia-ajuste.css` e `guia-tema.css`. O código-fonte das escalas é de outro projeto.
+  - `src/fontes/` e `src/icones/`: arquivos copiados para `dist/web`.
 - `dados/`: todo o conteúdo clínico, em JSON.
   - `farmacos/*.json`: uma lista de fichas por arquivo (antidepressivos, antipsicóticos etc.).
   - `classes.json`: classes, cores, diagramas de sinapse e notas que valem para toda a classe.
@@ -17,15 +35,18 @@
   - `psicoeducacao/*.json`: fichas de psicoeducação para pacientes e famílias, por condição (`{ "Condição": [ { id, titulo, subtitulo, publico, figura, blocos, ajuda, fonte } ] }`). Tipos de bloco: texto, lista, passos, checklist, fazer (faça e evite), semaforo, mitos, tabela (com `linhas_vazias` para diários), destaque, anotar. Figuras disponíveis: janela-sono, ciclo-ansiedade, ciclo-toc, ciclo-compulsao, ciclo-panico, humor-bipolar, curva-remedio, onda-fissura, escada-exposicao, respiracao, reducao-gradual, semaforo, rotina-dia. Aparecem na página de cada condição e em Psicoeducação; imprimem em A4 pelo arquivo offline.
   - `complementos/*.json`: camada clínica mesclada às fichas no build (resumo, quando escolher, quando evitar, comparações, pérolas e erros extras, marcadores e textos de risco de interação).
   - `meta.json`: texto da página Sobre e data de revisão.
-- `src/`: código da interface (não precisa mexer para editar conteúdo).
-- `build.mjs`: gera o arquivo final a partir dos dados.
+  - `psicoterapias/`: aba Psicoterapias. `_indice.json` (famílias, formatos, SUS, tipos de combinação, filtros e ordem), `_decisao.json` ("Qual indicar?") e `modulos/NN-id.json`, um arquivo por abordagem (o número define a ordem).
+  - `intervencoes/`: Psiquiatria intervencionista. `_indice.json`, `_compartilhados.json`, `_decisao.json`, `fichas/NN-id.json` (uma por intervenção) e `figuras/*.svg` (figuras das fichas, uma por arquivo).
+  - `busca.json`: dicionário da busca (sinônimos, populações, seções das fichas e atalhos).
+  - `referencias.json`: catálogo de referências das fichas de fármacos.
+  - Fontes das fichas: a referência do Stahl é acrescentada pelo build só quando ainda não está na lista `fontes` da ficha.
+- `build.mjs`: gera o site a partir dos dados e da interface.
 
 ## Como editar
 
 1. Abra o JSON da classe e altere o texto da ficha.
-2. No terminal, dentro da pasta do projeto: `node build.mjs` (requer Node.js 18 ou superior).
-3. O build valida identificadores, classes, gravidades e níveis. Se houver erro, ele aponta o arquivo e o fármaco. Use `node build.mjs -v` para ver também os avisos.
-4. Abra de novo `dist/guia-psicofarmacos.html`.
+2. Rode `node build.mjs`. O build valida identificadores, classes, gravidades e níveis. Se houver erro, ele aponta o arquivo e o fármaco.
+3. Confira `dist/web/index.html` no navegador e publique (commit e push).
 
 ## Valores permitidos
 

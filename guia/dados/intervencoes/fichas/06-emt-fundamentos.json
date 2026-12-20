@@ -1,0 +1,1151 @@
+{
+ "id": "emt-fundamentos",
+ "nome": "EMT: fundamentos, limiar motor, localização e segurança",
+ "nome_curto": "EMT",
+ "siglas": [
+  "EMT",
+  "TMS"
+ ],
+ "sinonimos": [
+  "estimulação magnética transcraniana",
+  "transcranial magnetic stimulation",
+  "limiar motor",
+  "neuronavegação",
+  "Beam F3",
+  "regra dos 5 cm",
+  "bobina em 8"
+ ],
+ "grupo": "magnetica",
+ "situacao": "E",
+ "situacao_nota": "Reconhecida como ato médico pela Resolução CFM 1.986/2012 para depressão uni e bipolar, alucinações auditivas na esquizofrenia e planejamento de neurocirurgia. Equipamentos registrados na Anvisa e ampla oferta em clínicas privadas; fora do rol da ANS e sem financiamento pelo SUS.",
+ "evidencia_global": "A",
+ "relacionadas": [
+  "emtr-depressao",
+  "theta-burst",
+  "emt-acelerada",
+  "emt-profunda",
+  "emt-toc",
+  "emt-outras"
+ ],
+ "resumo": {
+  "uma_frase": "Pulsos magnéticos breves, aplicados por uma bobina sobre o couro cabeludo, induzem corrente elétrica focal no córtex, sem anestesia e sem crise.",
+  "paragrafo": "Esta ficha reúne o que é comum a todos os protocolos de estimulação magnética: o princípio físico, a medida do limiar motor, a localização do alvo, a triagem de segurança, os efeitos adversos e as interações com psicofármacos. As fichas de cada protocolo (alta e baixa frequência na depressão, theta burst, protocolos acelerados, bobina H, TOC e outras indicações) tratam apenas do que é específico e remetem a esta.",
+  "para_quem": "Todo paciente que vai iniciar qualquer protocolo de EMT, e todo profissional que vai indicar, prescrever ou aplicar.",
+  "como_e_feito": "Paciente acordado, sentado em poltrona, com protetor auricular. Mede-se o limiar motor, localiza-se o alvo, fixa-se a bobina e aplicam-se os trens de pulsos. O paciente volta às atividades logo depois, inclusive a dirigir."
+ },
+ "comparador": {
+  "sessoes": "20 a 36 no curso agudo, conforme o protocolo",
+  "duracao": "3 a 40 minutos, conforme o protocolo",
+  "anestesia": "Nenhuma",
+  "inicio_efeito": "2 a 4 semanas",
+  "resposta": "Ver cada protocolo",
+  "remissao": "Ver cada protocolo",
+  "durabilidade": "Cerca de metade dos respondedores mantém a resposta em 12 meses",
+  "custo": "Intermediário por sessão; alto no total do curso",
+  "acesso": "Clínicas privadas nas capitais e cidades médias; raros serviços públicos; fora do rol da ANS"
+ },
+ "visao_geral": {
+  "texto": "A estimulação magnética transcraniana baseia-se na indução eletromagnética: uma corrente muito intensa e muito breve (milhares de ampères em cerca de 0,3 ms) percorre uma bobina de cobre e gera um campo magnético de 1,5 a 2 tesla, que atravessa o couro cabeludo e o crânio sem atenuação nem dor. A variação rápida desse campo induz, no tecido condutor abaixo, uma corrente elétrica de sentido oposto ao da bobina, suficiente para despolarizar axônios corticais. Com a bobina em formato de 8, o foco tem 2 a 3 cm² e o campo cai a menos da metade a 2 a 3 cm de profundidade, de modo que só o córtex da convexidade é atingido diretamente; estruturas profundas são moduladas pelas conexões do alvo.\n\nUm pulso isolado sobre o córtex motor produz uma contração muscular, usada para medir a excitabilidade (limiar motor). Pulsos repetidos em padrões definidos (EMT repetitiva) produzem mudanças de excitabilidade que persistem além da sessão: em geral, frequências de 5 Hz ou mais e o theta burst intermitente aumentam a excitabilidade, e a frequência de 1 Hz e o theta burst contínuo a reduzem. Repetidas por semanas, essas mudanças se consolidam por mecanismos semelhantes à potenciação e à depressão de longo prazo.",
+  "historia": "Anthony Barker, em Sheffield, demonstrou em 1985 a primeira estimulação magnética do córtex motor humano. Nos anos 1990, Mark George e Álvaro Pascual-Leone mostraram efeito antidepressivo da estimulação repetitiva do córtex pré-frontal esquerdo. Os ensaios multicêntricos de 2007 e 2010 firmaram a eficácia na depressão resistente, o theta burst foi descrito em 2005 e validado clinicamente em 2018, e os protocolos acelerados surgiram a partir de 2020. No Brasil, a técnica é estudada desde os anos 1990, e o CFM a reconheceu como ato médico em 2012."
+ },
+ "mecanismo": {
+  "texto": "No nível celular, o pulso despolariza preferencialmente axônios orientados na direção da corrente induzida, tanto de neurônios piramidais quanto de interneurônios. O efeito de um trem depende do padrão: trens de alta frequência com pausas somam potenciais excitatórios e favorecem a entrada de cálcio pelos receptores NMDA, mecanismo da potenciação de longo prazo; a estimulação lenta e contínua favorece a depressão de longo prazo. Bloqueadores de NMDA abolem esses efeitos em estudos fisiológicos, e benzodiazepínicos os atenuam.\n\nNo nível de circuito, o alvo é escolhido pela conectividade. O córtex pré-frontal dorsolateral esquerdo é hipoativo na depressão e se conecta, de forma anticorrelacionada, ao cíngulo anterior subgenual, que é hiperativo. A estimulação excitatória do pré-frontal esquerdo normaliza essa relação e modula, à distância, o estriado ventral, a amígdala e o hipocampo; quanto mais forte a anticorrelação entre o ponto estimulado e o cíngulo subgenual, melhor a resposta clínica, princípio que sustenta a localização guiada por ressonância funcional. Há ainda aumento da liberação de dopamina no estriado, aumento de BDNF e mudanças de conectividade na rede de modo padrão.\n\nA resposta individual é variável: o mesmo protocolo pode aumentar a excitabilidade em uma pessoa e reduzi-la em outra, conforme o estado do córtex no momento da estimulação, a genética, a idade e os fármacos em uso.",
+  "pontos": [
+   "Campo magnético variável induz corrente elétrica focal: foco de 2 a 3 cm², profundidade de 1,5 a 2,5 cm",
+   "Alta frequência e iTBS: em geral excitatórios; 1 Hz e cTBS: em geral inibitórios",
+   "O efeito terapêutico depende do circuito ao qual o alvo está ligado",
+   "A variabilidade entre pessoas é grande e depende do estado do córtex e dos fármacos em uso"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Adultos; falha de 1 ou mais antidepressivos",
+   "papel": "1",
+   "evidencia": "A",
+   "status": "aprovada",
+   "texto": "Indicação principal. O CANMAT 2023 recomenda a EMT como primeira linha para quem não respondeu a pelo menos um antidepressivo. Ver as fichas de EMTr na depressão e de theta burst.",
+   "fontes": [
+    "canmat2023",
+    "lefaucheur2020",
+    "cfm1986"
+   ]
+  },
+  {
+   "condicao": "Depressão bipolar",
+   "populacao": "Adultos em uso de estabilizador",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "aprovada",
+   "texto": "Incluída na resolução do CFM. Eficácia semelhante à da depressão unipolar em metanálises, com risco baixo de virada.",
+   "fontes": [
+    "cfm1986",
+    "mcgirr2016"
+   ]
+  },
+  {
+   "condicao": "TOC",
+   "populacao": "Adultos com TOC resistente",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Reconhecida no posicionamento da SBNC de 2026; ainda não consta da resolução do CFM. Ver a ficha de EMT no TOC.",
+   "fontes": [
+    "sbnc2026"
+   ]
+  },
+  {
+   "condicao": "Esquizofrenia resistente",
+   "populacao": "Alucinações auditivas persistentes",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "aprovada",
+   "texto": "Consta da resolução do CFM de 2012, mas a evidência posterior enfraqueceu e a SBNC propõe a retirada. Ver a ficha de outras indicações.",
+   "fontes": [
+    "cfm1986",
+    "sbnc2026"
+   ]
+  },
+  {
+   "condicao": "Dor neuropática",
+   "populacao": "Dor neuropática crônica; fibromialgia",
+   "papel": "A",
+   "evidencia": "A",
+   "status": "off-label",
+   "texto": "Estimulação de alta frequência do córtex motor: nível A de evidência no consenso europeu. Reconhecida pela SBNC.",
+   "fontes": [
+    "lefaucheur2020",
+    "sbnc2026"
+   ]
+  },
+  {
+   "condicao": "Tabagismo",
+   "populacao": "Adultos motivados a parar",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Reconhecida pela SBNC; o maior ensaio usou bobina H4. Ver a ficha de outras indicações.",
+   "fontes": [
+    "sbnc2026"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Estimuladores magnéticos e bobinas em 8 de vários fabricantes têm registro como equipamentos médicos. O registro atesta segurança e conformidade do equipamento, e não eficácia clínica para cada indicação. O registro da bobina H foi cancelado em agosto de 2023 (ver a ficha de EMT profunda). Sistemas de neuronavegação também têm registro.",
+  "cfm": "Resolução CFM 1.986/2012: reconhece a EMT superficial como ato médico privativo, cientificamente válido para depressões uni e bipolar, alucinações auditivas nas esquizofrenias e planejamento de neurocirurgia; mantém a EMT superficial em outras indicações e a EMT profunda como procedimentos experimentais; determina que a operação do aparelho seja feita exclusivamente por médico. A Resolução CFM 2.057/2013 (art. 27) confirma a aplicação em consultórios, ambulatórios e hospitais. Em fevereiro de 2026, a Sociedade Brasileira de Neurofisiologia Clínica publicou posicionamento em que pede a atualização da norma: reconhece depressão, dor neuropática crônica, fibromialgia, TOC e dependência de nicotina, propõe retirar as alucinações auditivas e defende que a aplicação possa ser feita por profissional de saúde de nível superior treinado, sob supervisão e responsabilidade médica.",
+  "servico_equipe": "Consultório ou ambulatório, sem necessidade de estrutura hospitalar. Médico com formação específica responsável pela indicação, pela prescrição dos parâmetros, pela medida do limiar motor e, segundo a norma vigente, pela aplicação. O serviço deve ter protocolo escrito para síncope e crise convulsiva, protetores auriculares e condições de atendimento de urgência.",
+  "sus": "Sem procedimento na tabela do SUS. Oferta restrita a hospitais universitários e a protocolos de pesquisa.",
+  "privado": "Não consta do rol da ANS em outubro de 2026. A cobertura por planos depende de negociação ou de ação judicial, com decisões nos dois sentidos; o custo de um curso de 20 a 30 sessões é o principal limitante.",
+  "consentimento": "Termo de consentimento com os riscos (cefaleia, desconforto local, risco raro de crise convulsiva e de síncope, alteração auditiva sem protetor), a necessidade de sessões diárias e a declaração de uso off-label quando a indicação não constar da resolução do CFM.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia_texto": "Os dados de eficácia estão em cada ficha de protocolo. Aqui ficam os dados de segurança e de método, comuns a todos.",
+ "evidencia": [
+  {
+   "desfecho": "Crise convulsiva",
+   "comparador": "Levantamento de mais de 300 mil sessões",
+   "resultado": "Menos de 1 crise por 60 mil sessões dentro dos limites de segurança e sem fatores de risco; cerca de 1 por 1.500 a 3.000 sessões quando há fatores de risco ou parâmetros fora dos limites",
+   "nnt": "·",
+   "durabilidade": "Crises autolimitadas, sem epilepsia subsequente",
+   "fontes": [
+    "lerner2019",
+    "rossi2021"
+   ]
+  },
+  {
+   "desfecho": "Localização do alvo",
+   "comparador": "Regra dos 5 cm contra métodos anatômicos",
+   "resultado": "A regra dos 5 cm coloca a bobina fora do pré-frontal dorsolateral em cerca de dois terços dos pacientes; o método de Beam para F3 aproxima-se da neuronavegação",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "herwig2001",
+    "beam2009",
+    "mirmoghtadaei2015"
+   ]
+  },
+  {
+   "desfecho": "Neuronavegação contra localização pelo couro cabeludo",
+   "comparador": "Ensaios randomizados e metanálise",
+   "resultado": "Sem superioridade clínica consistente da neuronavegação por ressonância estrutural sobre o método F3 em protocolos convencionais",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "hebel2021"
+   ]
+  },
+  {
+   "desfecho": "Virada maníaca",
+   "comparador": "Metanálise de ensaios controlados",
+   "resultado": "0,84% com estimulação ativa contra 0,73% com simulada: sem diferença significativa",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "xia2008"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "absolutas": [
+   {
+    "item": "Metal ferromagnético ou dispositivo eletrônico implantado na cabeça ou a menos de 10 cm da bobina: implante coclear, clipes de aneurisma, estimulador cerebral profundo, eletrodos, estilhaços, placas",
+    "conduta": "Não realizar. Implantes de titânio não ferromagnéticos, restaurações e implantes dentários não contraindicam."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Epilepsia ou história de crise convulsiva",
+    "conduta": "Não é contraindicação absoluta. Preferir protocolos de baixa frequência, manter o anticonvulsivante, intensidade conservadora, consentimento específico."
+   },
+   {
+    "item": "Lesão cerebral (AVC, tumor, traumatismo, esclerose múltipla)",
+    "conduta": "Risco de crise um pouco maior. Avaliar com neurologia; evitar estimular sobre a lesão."
+   },
+   {
+    "item": "Fármacos que reduzem o limiar convulsivo (clozapina, bupropiona, tricíclicos, teofilina, estimulantes em dose alta)",
+    "conduta": "Não exigem suspensão. Manter dose estável, medir o limiar motor com o fármaco em uso e evitar aumentos durante o curso."
+   },
+   {
+    "item": "Retirada recente de benzodiazepínicos, anticonvulsivantes ou álcool; privação de sono",
+    "conduta": "Adiar a sessão até a estabilização ou reduzir a intensidade."
+   },
+   {
+    "item": "Marca-passo, cardiodesfibrilador, estimulador do nervo vago ou medular",
+    "conduta": "Seguro se a bobina ficar a mais de 10 cm do gerador e do cabo; não estimular sobre o trajeto do cabo no pescoço."
+   },
+   {
+    "item": "Gestação",
+    "conduta": "O campo no útero é desprezível. Séries de casos mostram segurança; posicionar em decúbito lateral esquerdo ou semissentada no terceiro trimestre para evitar hipotensão."
+   },
+   {
+    "item": "Perda auditiva, zumbido",
+    "conduta": "Protetor auricular em todas as sessões; interromper se houver piora."
+   },
+   {
+    "item": "Síncope prévia, medo de procedimentos",
+    "conduta": "Primeira sessão em posição reclinada, hidratação e alimentação prévias."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "anamnese": [
+   "Triagem de segurança completa (bloco comum abaixo)",
+   "Diagnóstico, episódio atual, tratamentos prévios e resposta a EMT anterior",
+   "Medicações em uso e mudanças recentes",
+   "Padrão de sono e uso de álcool",
+   "Lateralidade manual"
+  ],
+  "exames": [
+   "Nenhum exame é exigido de rotina",
+   "Neuroimagem apenas se houver suspeita de lesão, ou ressonância para neuronavegação quando o protocolo exigir",
+   "EEG apenas se houver dúvida sobre epilepsia"
+  ],
+  "avaliacao": [
+   "Exame neurológico sumário",
+   "Inspeção do couro cabeludo",
+   "Explicação do som, da sensação de batida e da contração dos músculos da face",
+   "Termo de consentimento"
+  ],
+  "escalas_basais": [
+   "Escala do transtorno-alvo (MADRS, HAM-D ou PHQ-9; Y-BOCS; PANSS)",
+   "CGI"
+  ],
+  "ajuste_farmacos": "A regra é a estabilidade: manter os psicofármacos em dose constante desde 2 a 4 semanas antes e durante o curso, porque o limiar motor e a resposta mudam com eles. Reduzir benzodiazepínicos quando possível, de forma gradual e antes de começar, e não durante. Não é necessário suspender antidepressivos, estabilizadores nem antipsicóticos.",
+  "ref_compartilhado": [
+   "seguranca-emt",
+   "avaliacao-clinica-geral"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Estimulador magnético com capacidade para trens repetitivos e, para theta burst, salvas de 50 Hz; bobina em formato de 8 com refrigeração (a ar ou a líquido) para sessões longas; poltrona com apoio de cabeça e braço articulado para fixar a bobina; touca de tecido e fita métrica; protetores auriculares; opcionalmente, eletromiógrafo para a medida do limiar por potencial evocado e sistema de neuronavegação.",
+  "passos": [
+   {
+    "titulo": "Preparo",
+    "texto": "Paciente sentado, confortável, com a cabeça apoiada e os protetores auriculares colocados. Retirar brincos, óculos, grampos, aparelho auditivo e cartões magnéticos. Explicar que cada pulso produz um estalo e uma batida no couro cabeludo, e que os músculos da testa e do olho podem contrair."
+   },
+   {
+    "titulo": "Marcação dos pontos de referência",
+    "texto": "Colocar a touca e marcar o vértice (Cz): ponto médio da linha násio-ínio cruzado com o ponto médio da linha entre os pontos pré-auriculares. Medir e anotar a distância násio-ínio, a distância entre os tragos passando pelo vértice e a circunferência da cabeça.",
+    "figura": "emt-sistema-1020"
+   },
+   {
+    "titulo": "Localização do ponto motor",
+    "texto": "Posicionar a bobina sobre o córtex motor esquerdo, cerca de 5 cm lateral ao vértice na linha entre as orelhas (região de C3), com o cabo voltado para trás e para fora, a 45 graus da linha média. Aplicar pulsos únicos a 50% a 60% da saída e mover a bobina em passos de 0,5 a 1 cm até encontrar o ponto que produz a contração mais nítida e consistente do abdutor curto do polegar direito. Marcar o ponto na touca.",
+    "figura": "emt-limiar-motor"
+   },
+   {
+    "titulo": "Determinação do limiar motor de repouso",
+    "texto": "Com a mão relaxada, reduzir a intensidade em passos de 1% a 2% até encontrar a menor intensidade que produz contração visível do polegar (ou potencial evocado de pelo menos 50 µV) em 5 de 10 pulsos, com intervalo de 5 segundos ou mais entre eles. O valor é expresso em porcentagem da saída máxima do aparelho e vale apenas para aquela bobina e aquele aparelho. O método visual superestima o limiar em cerca de 10% em relação ao eletromiográfico. O limiar motor ativo, medido com contração leve do músculo, é cerca de 20% menor e é usado em alguns protocolos de theta burst."
+   },
+   {
+    "titulo": "Localização do alvo",
+    "texto": "**Método F3 (Beam):** a partir das três medidas da cabeça, calcular a distância ao longo da circunferência (X) e a distância a partir do vértice (Y) que definem F3, e marcar. É o padrão prático. **Regra dos 5 ou 6 cm:** deslocar a bobina para a frente, no plano parassagital, a partir do ponto motor; simples, mas imprecisa em cabeças grandes e pequenas. **Neuronavegação:** registrar a cabeça do paciente à sua ressonância e posicionar a bobina sobre a coordenada desejada; obrigatória nos protocolos guiados por conectividade.",
+    "figura": "emt-localizacao"
+   },
+   {
+    "titulo": "Posicionamento e aplicação",
+    "texto": "Centrar o cruzamento da bobina sobre o alvo, tangente ao crânio, com o cabo a 45 graus da linha média para trás e para fora, e fixar no braço articulado. Ajustar a intensidade em porcentagem do limiar motor. Nas primeiras sessões, subir a intensidade de forma gradual ao longo de alguns trens (por exemplo, de 80% a 120% do limiar) para melhorar a tolerância. Observar o paciente durante toda a sessão: contração da mão indica dispersão para o córtex motor e exige reposicionar ou reduzir a intensidade."
+   },
+   {
+    "titulo": "Registro",
+    "texto": "Anotar em cada sessão: limiar motor e data da medida, alvo e método de localização, intensidade em % do limiar e em % da saída, frequência, duração e número de trens, intervalo, total de pulsos, tolerância e intercorrências."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Limiar motor de repouso",
+    "valor": "Menor intensidade com resposta em 5 de 10 pulsos",
+    "nota": "Em geral 35% a 70% da saída do aparelho; refazer a cada 1 a 2 semanas e a cada mudança de medicação"
+   },
+   {
+    "nome": "Intensidade de tratamento",
+    "valor": "80% a 120% do limiar motor, conforme o protocolo",
+    "nota": "A distância entre a bobina e o córtex é maior na região pré-frontal de idosos: o limiar motor pode subestimar a dose necessária"
+   },
+   {
+    "nome": "Orientação da bobina",
+    "valor": "45 graus da linha média, cabo para trás e para fora",
+    "nota": "Induz corrente de posterior para anterior"
+   },
+   {
+    "nome": "Limites de segurança dos trens",
+    "valor": "A 10 Hz e 120% do limiar: trem de até 4 a 5 s, com intervalo de pelo menos 10 a 26 s",
+    "nota": "Tabelas de consenso (Rossi et al.)"
+   },
+   {
+    "nome": "Posição de F3",
+    "valor": "Calculada pelas medidas da cabeça",
+    "nota": "Valores típicos: X de 5 a 7 cm ao longo da circunferência a partir da linha média; Y de 9 a 11 cm a partir do vértice"
+   },
+   {
+    "nome": "Área motora suplementar",
+    "valor": "Linha média, 15% da distância násio-ínio à frente de Cz",
+    "nota": "Alvo no TOC"
+   },
+   {
+    "nome": "Ponto TP3",
+    "valor": "Meio caminho entre T3 e P3",
+    "nota": "Alvo nas alucinações auditivas"
+   }
+  ],
+  "individualizacao": "O limiar motor muda com fármacos (benzodiazepínicos e anticonvulsivantes elevam; estimulantes e a retirada de sedativos reduzem), com o sono e com o álcool: refazer a medida quando algo mudar, e não apenas por calendário. Em pacientes que não toleram a intensidade plena no pré-frontal, subir de forma gradual ao longo de 3 a 5 sessões, girar levemente a bobina ou deslocá-la alguns milímetros para longe do nervo supraorbital e do músculo temporal. Em idosos com atrofia, considerar intensidade de 120% e, se disponível, ajuste pela distância entre o couro cabeludo e o córtex medida na ressonância."
+ },
+ "protocolo": {
+  "texto": "Os esquemas de sessões estão nas fichas de cada protocolo. Em comum: sessões em dias úteis, avaliação com escala a cada 5 a 10 sessões, nova medida do limiar motor a cada 1 a 2 semanas e decisão formal de continuar, modificar ou encerrar após 15 a 20 sessões.",
+  "criterios_resposta": "Resposta: redução de 50% ou mais na escala do transtorno-alvo. Melhora inferior a 20% a 25% após 15 a 20 sessões prediz ausência de resposta com o mesmo protocolo.",
+  "quando_trocar": "Antes de considerar falha, conferir quatro pontos: o alvo (refazer a localização), a dose (limiar motor atual, intensidade efetivamente tolerada, número de pulsos), a adesão (sessões perdidas) e os interferentes (benzodiazepínicos em dose alta, mudança de fármacos). Depois, trocar o protocolo (lado, frequência ou padrão), estender o curso até 30 a 36 sessões ou passar a outra modalidade."
+ },
+ "efeitos_adversos_texto": "A EMT não causa efeitos sistêmicos nem cognitivos. Os efeitos adversos são locais, ocorrem durante a sessão ou nas horas seguintes e diminuem ao longo da primeira e da segunda semana.",
+ "efeitos_adversos": [
+  {
+   "nome": "Desconforto e dor no local da estimulação",
+   "frequencia": "20% a 40% nas primeiras sessões",
+   "descricao": "A cada pulso o paciente sente uma batida seca no couro cabeludo, como um peteleco, acompanhada de contração brusca dos músculos sob a bobina: na região pré-frontal, o frontal e o temporal contraem, a pálpebra pisca, a mandíbula pode fechar e os dentes batem. Em trens de 10 Hz a sensação é de vibração ou de martelar rápido; no theta burst, de pontadas em salvas. Alguns sentem dor em choque que irradia para a órbita, o dente superior ou a têmpora, pelo ramo supraorbital e por outros ramos do trigêmeo. A intensidade é maior nas primeiras 3 a 5 sessões e diminui por habituação.",
+   "mecanismo": "Estimulação direta de fibras sensitivas do trigêmeo e de fibras motoras superficiais sob a bobina.",
+   "prevencao": "Avisar antes; subir a intensidade de forma gradual nas primeiras sessões; ajustar o ângulo ou deslocar a bobina alguns milímetros; analgésico simples 30 a 60 minutos antes; lidocaína tópica tem efeito modesto.",
+   "manejo": "Pausar, reposicionar, reduzir a intensidade e voltar a subir nas sessões seguintes. Menos de 5% interrompem o tratamento por dor."
+  },
+  {
+   "nome": "Cefaleia",
+   "frequencia": "25% a 35% (cerca de 15% a 20% com estimulação simulada)",
+   "descricao": "Dor em pressão ou em faixa, frontal ou do lado estimulado, que começa durante a sessão ou nas horas seguintes e dura de 1 a 4 horas. Tem o padrão de cefaleia tensional; em quem tem enxaqueca pode desencadear uma crise típica. Costuma desaparecer após a primeira semana.",
+   "mecanismo": "Contração repetida da musculatura pericraniana e estimulação de aferentes do trigêmeo.",
+   "prevencao": "Analgésico antes da sessão nos primeiros dias; boa hidratação; apoio confortável do pescoço.",
+   "manejo": "Dipirona, paracetamol ou anti-inflamatório. Cefaleia intensa, progressiva ou com sinais neurológicos exige avaliação."
+  },
+  {
+   "nome": "Contrações faciais, lacrimejamento e dor de dente",
+   "frequencia": "Comuns durante os trens",
+   "descricao": "Piscar forçado, repuxar da sobrancelha, do canto da boca ou da mandíbula, lacrimejamento do olho do lado estimulado e sensação de choque nos dentes superiores, que cessam ao fim de cada trem.",
+   "mecanismo": "Estimulação de ramos do nervo facial e do trigêmeo.",
+   "manejo": "Reposicionar a bobina; protetor bucal macio em quem tem bruxismo ou dor dentária."
+  },
+  {
+   "nome": "Alteração auditiva e zumbido",
+   "frequencia": "Rara com proteção",
+   "descricao": "O estalo da bobina chega a 120 a 140 dB junto ao aparelho. Sem proteção, pode haver elevação transitória do limiar auditivo e zumbido por horas.",
+   "prevencao": "Protetores auriculares bem colocados em todas as sessões, para o paciente e para o operador.",
+   "manejo": "Interromper e avaliar se houver zumbido persistente ou perda auditiva."
+  },
+  {
+   "nome": "Síncope e pré-síncope",
+   "frequencia": "Mais comum que a crise convulsiva; sobretudo na primeira sessão",
+   "gravidade": "moderada",
+   "descricao": "Palidez, sudorese, náusea, escurecimento da visão e queda do tônus, às vezes com abalos breves dos membros e desvio do olhar para cima por alguns segundos, o que pode ser confundido com crise. A recuperação é rápida (menos de 1 minuto), sem confusão posterior, sem mordedura de língua e sem liberação de esfíncter.",
+   "mecanismo": "Reflexo vasovagal por ansiedade, dor ou desconforto.",
+   "prevencao": "Alimentação e hidratação prévias, explicação detalhada, primeira sessão reclinada.",
+   "manejo": "Interromper, deitar com as pernas elevadas, medir pressão e pulso, observar até a recuperação completa."
+  },
+  {
+   "nome": "Crise convulsiva",
+   "frequencia": "Menos de 1 por 60 mil sessões sem fatores de risco",
+   "gravidade": "grave",
+   "descricao": "Ocorre durante o trem ou segundos depois: em geral começa com contração tônica ou abalos clônicos da mão ou da face do lado oposto à estimulação, que se espalham e generalizam, com perda de consciência, por 1 a 2 minutos, seguidos de confusão pós-ictal de minutos. Um sinal de alerta durante a sessão é a contração da mão que persiste após o fim do trem ou que aumenta de um trem para outro.",
+   "mecanismo": "Dispersão e sincronização da excitação cortical; favorecida por parâmetros altos, fármacos que reduzem o limiar, privação de sono, álcool e lesão cerebral.",
+   "prevencao": "Triagem, respeito aos limites de segurança, observação contínua, nova medida do limiar quando houver mudança de medicação.",
+   "manejo": "Interromper a estimulação e afastar a bobina, deitar em decúbito lateral, proteger a cabeça e a via aérea, cronometrar. A crise é autolimitada; benzodiazepínico IV só se passar de 3 a 5 minutos. Encaminhar para avaliação, registrar e rever a indicação. Uma crise induzida não significa epilepsia e não contraindica de forma absoluta a retomada com protocolo modificado."
+  },
+  {
+   "nome": "Virada maníaca ou hipomaníaca",
+   "frequencia": "Menos de 1%, semelhante à estimulação simulada",
+   "descricao": "Elevação do humor, redução da necessidade de sono, aceleração e irritabilidade durante o curso, mais relatada em pacientes bipolares e com estimulação de alta frequência à esquerda.",
+   "prevencao": "Estabilizador em pacientes bipolares; perguntar por sono e ativação a cada semana.",
+   "manejo": "Suspender as sessões, tratar a virada e reavaliar."
+  },
+  {
+   "nome": "Ansiedade, insônia e piora transitória",
+   "frequencia": "5% a 10% nas primeiras semanas",
+   "descricao": "Inquietação, sensação de ativação e dificuldade de iniciar o sono na primeira ou na segunda semana, mais com protocolos excitatórios à esquerda. Alguns pacientes relatam piora passageira do humor antes da melhora.",
+   "manejo": "Tranquilizar; sessões pela manhã; trocar para 1 Hz à direita se persistir."
+  },
+  {
+   "nome": "Aquecimento ou deslocamento de implantes",
+   "frequencia": "Evitável",
+   "gravidade": "grave",
+   "descricao": "O campo pode aquecer metais condutores, deslocar objetos ferromagnéticos e induzir corrente em eletrodos implantados, com risco de lesão.",
+   "prevencao": "Triagem rigorosa de implantes antes da primeira sessão."
+  }
+ ],
+ "interacoes_texto": "Nenhum psicofármaco é contraindicado com a EMT. As interações são de dois tipos: fármacos que alteram o limiar convulsivo e o limiar motor (questão de segurança e de dose) e fármacos que parecem modificar a resposta clínica (questão de eficácia).",
+ "interacoes": [
+  {
+   "alvo": [
+    "sub:Benzodiazepínico",
+    "sub:Droga Z"
+   ],
+   "rotulo": "Benzodiazepínicos e hipnóticos",
+   "acao": "reduzir",
+   "gravidade": "leve",
+   "texto": "Elevam o limiar motor e atenuam a plasticidade induzida pela estimulação. Em estudos naturalísticos e em análises de ensaios, o uso de benzodiazepínico associou-se a menor taxa de resposta, sobretudo com lorazepam e doses altas.",
+   "conduta": "Reduzir de forma gradual antes de iniciar, quando possível. Não retirar de forma abrupta durante o curso: a abstinência reduz o limiar convulsivo."
+  },
+  {
+   "alvo": [
+    "valproato",
+    "carbamazepina",
+    "oxcarbazepina",
+    "lamotrigina",
+    "topiramato",
+    "sub:Gabapentinoide"
+   ],
+   "rotulo": "Anticonvulsivantes",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Elevam o limiar motor, e a intensidade calculada em relação a ele fica proporcionalmente maior. Podem reduzir o efeito de protocolos excitatórios; os dados clínicos são inconsistentes.",
+   "conduta": "Manter em dose estável; medir o limiar com o fármaco em uso."
+  },
+  {
+   "alvo": [
+    "clozapina"
+   ],
+   "rotulo": "Clozapina",
+   "acao": "monitorar",
+   "gravidade": "moderada",
+   "texto": "Reduz o limiar convulsivo de forma dependente da dose. Há relatos de crise com EMT em uso de clozapina, mas a associação é empregada em alucinações refratárias.",
+   "conduta": "Manter. Preferir baixa frequência, respeitar os limites de segurança, dose estável e nível sérico conhecido."
+  },
+  {
+   "alvo": [
+    "bupropiona"
+   ],
+   "rotulo": "Bupropiona",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "Reduz o limiar convulsivo; nos ensaios de EMT não se associou a mais crises em dose habitual.",
+   "conduta": "Manter até 300 mg por dia; evitar aumentos durante o curso."
+  },
+  {
+   "alvo": [
+    "sub:Tricíclico",
+    "clorpromazina",
+    "x-teofilina",
+    "x-tramadol"
+   ],
+   "rotulo": "Tricíclicos, clorpromazina, teofilina e tramadol",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "Reduzem o limiar convulsivo.",
+   "conduta": "Manter dose estável; intensidade conservadora; evitar associar vários fármacos do grupo."
+  },
+  {
+   "alvo": [
+    "sub:Estimulante",
+    "modafinila"
+   ],
+   "rotulo": "Psicoestimulantes",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Em estudo naturalístico, o uso de estimulantes associou-se a melhor resposta à EMT na depressão. Em dose alta, reduzem o limiar convulsivo.",
+   "conduta": "Manter em dose habitual e estável."
+  },
+  {
+   "alvo": [
+    "sub:ISRS",
+    "sub:IRSN",
+    "mirtazapina",
+    "vortioxetina",
+    "agomelatina"
+   ],
+   "rotulo": "ISRS, IRSN e outros antidepressivos",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "A associação é segura, e a combinação de EMT com antidepressivo tende a ser superior a cada um isolado.",
+   "conduta": "Manter em dose estável durante o curso."
+  },
+  {
+   "alvo": [
+    "litio"
+   ],
+   "rotulo": "Lítio",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Sem interação relevante em nível terapêutico; protege contra virada em pacientes bipolares.",
+   "conduta": "Manter."
+  },
+  {
+   "alvo": [
+    "classe:antipsicoticos"
+   ],
+   "rotulo": "Antipsicóticos",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Dados observacionais sugerem resposta um pouco menor à EMT em uso de antipsicóticos, sem confirmação controlada. Os de baixa potência reduzem o limiar convulsivo.",
+   "conduta": "Manter quando indicados."
+  },
+  {
+   "alvo": [
+    "x-alcool"
+   ],
+   "rotulo": "Álcool",
+   "acao": "evitar",
+   "gravidade": "moderada",
+   "texto": "A ingestão aguda eleva o limiar e a ressaca e a abstinência o reduzem.",
+   "conduta": "Evitar álcool durante o curso; adiar a sessão após consumo excessivo ou noite sem dormir."
+  }
+ ],
+ "manutencao": {
+  "texto": "Os esquemas de manutenção estão nas fichas de protocolo. Em comum: a EMT trata o episódio e não dispensa a farmacoterapia e a psicoterapia de manutenção; a reintrodução de sessões na recaída recupera a resposta na maior parte dos que responderam antes.",
+  "esquemas": [
+   "Redução gradual ao fim do curso agudo (3, 2 e 1 sessão por semana em 3 semanas)",
+   "Manutenção programada: 1 sessão por semana a 1 por mês",
+   "Reintrodução na recaída: 5 a 10 sessões ou novo curso completo"
+  ],
+  "farmacoterapia": "Manter o antidepressivo em uso; a recaída após a EMT é maior em quem interrompe a medicação."
+ },
+ "populacoes": [
+  {
+   "grupo": "Idosos",
+   "nivel": "aceitavel",
+   "texto": "Eficaz e bem tolerada, sem efeito cognitivo. A atrofia aumenta a distância entre a bobina e o córtex: usar intensidade de 120% e número adequado de pulsos."
+  },
+  {
+   "grupo": "Gestação",
+   "nivel": "aceitavel",
+   "texto": "Alternativa aos fármacos na depressão gestacional, com dados de segurança em séries de casos e em um ensaio pequeno. Evitar decúbito dorsal no terceiro trimestre."
+  },
+  {
+   "grupo": "Lactação",
+   "nivel": "preferencial",
+   "texto": "Sem exposição do lactente."
+  },
+  {
+   "grupo": "Adolescentes",
+   "nivel": "cautela",
+   "texto": "Segura nos estudos disponíveis; o maior ensaio em depressão resistente de adolescentes não separou a estimulação ativa da simulada. Uso individualizado, com consentimento dos responsáveis."
+  },
+  {
+   "grupo": "Epilepsia e lesão cerebral",
+   "nivel": "cautela",
+   "texto": "Possível com baixa frequência, anticonvulsivante mantido e consentimento específico."
+  },
+  {
+   "grupo": "Transtorno bipolar",
+   "nivel": "aceitavel",
+   "texto": "Com estabilizador; vigilância de virada."
+  },
+  {
+   "grupo": "Implantes metálicos ou eletrônicos na cabeça",
+   "nivel": "contraindicado",
+   "texto": "Contraindicação absoluta quando ferromagnéticos ou eletrônicos e próximos à bobina."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que a EMT usa pulsos magnéticos, como os da ressonância, para ativar uma pequena área do cérebro ligada ao humor; não é choque, não precisa de anestesia e não afeta a memória.",
+   "Descrever a sessão: sentado, acordado, com protetor de ouvido; estalos e batidas na cabeça; duração conforme o protocolo; depois pode trabalhar e dirigir.",
+   "Explicar a primeira sessão: é mais longa, porque se mede a sensibilidade do cérebro pelo movimento do polegar e se localiza o ponto de tratamento.",
+   "Combinar a frequência: todos os dias úteis por 4 a 6 semanas; faltar reduz a chance de resultado.",
+   "Dar expectativa realista: de cada 10 pessoas, 4 a 6 melhoram de forma importante e 3 chegam à remissão; a melhora costuma aparecer entre a segunda e a quarta semana.",
+   "Avisar dos efeitos: desconforto no local e dor de cabeça nos primeiros dias, que melhoram; risco muito raro de convulsão.",
+   "Pedir que avise sobre mudança de remédios, noite sem dormir ou consumo de álcool."
+  ],
+  "mitos": [
+   {
+    "mito": "É uma forma mais leve de eletrochoque",
+    "fato": "São tratamentos diferentes. A EMT não provoca convulsão, não usa anestesia e não afeta a memória."
+   },
+   {
+    "mito": "O campo magnético faz mal ao cérebro",
+    "fato": "O campo é semelhante ao da ressonância e age em uma área pequena. Décadas de uso não mostraram lesão."
+   },
+   {
+    "mito": "Se não melhorar na primeira semana, não vai funcionar",
+    "fato": "A melhora costuma aparecer entre a segunda e a quarta semana."
+   },
+   {
+    "mito": "Quem faz EMT pode parar os remédios",
+    "fato": "A EMT se soma ao tratamento; os remédios costumam ser mantidos para evitar recaída."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Dói?",
+    "r": "A maioria sente batidas e contração dos músculos da testa, incômodas nos primeiros dias e mais toleráveis depois. A intensidade pode ser ajustada."
+   },
+   {
+    "p": "Posso dirigir e trabalhar depois?",
+    "r": "Sim. Não há sedação."
+   },
+   {
+    "p": "Tenho implante dentário e aparelho. Posso fazer?",
+    "r": "Sim. O que impede é metal dentro do crânio ou aparelhos eletrônicos na cabeça, como implante coclear."
+   },
+   {
+    "p": "E se eu faltar?",
+    "r": "Uma falta isolada não compromete, mas a sequência diária faz parte do tratamento."
+   },
+   {
+    "p": "O efeito dura?",
+    "r": "Cerca de metade das pessoas que melhoram continua bem após 1 ano. Se os sintomas voltarem, novas sessões costumam funcionar."
+   }
+  ],
+  "fichas_pe": [
+   {
+    "rota": "depressao-resistente--emt",
+    "titulo": "Estimulação magnética: o que é e como funciona"
+   }
+  ]
+ },
+ "materiais": [
+  {
+   "id": "emt-triagem-seguranca",
+   "titulo": "Triagem de segurança para estimulação magnética",
+   "subtitulo": "Para preencher antes da primeira sessão",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Antes da primeira sessão; repetir se houver mudança clínica ou de medicação.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Data",
+    "Médico"
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "titulo": "Perguntas",
+     "colunas": [
+      "Pergunta",
+      "Sim",
+      "Não",
+      "Detalhes"
+     ],
+     "pesos": [
+      4,
+      0.5,
+      0.5,
+      2.2
+     ],
+     "linhas": [
+      [
+       "Epilepsia ou convulsão prévia; epilepsia em familiar de primeiro grau",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Desmaio ou síncope",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Traumatismo craniano com perda de consciência, AVC, tumor, cirurgia ou infecção cerebral",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Metal na cabeça ou no pescoço (clipe, estilhaço, placa), exceto dentário",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Implante coclear, estimulador cerebral, vagal ou medular, derivação, bomba",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Marca-passo ou cardiodesfibrilador",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Perda auditiva ou zumbido",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Gestação",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Mudança de medicação nas últimas 4 semanas; retirada de calmante ou anticonvulsivante",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Uso de álcool ou outras substâncias; privação de sono",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Problema em EMT ou ressonância anterior",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Medicações em uso (dose)",
+     "itens": [
+      {
+       "rotulo": "",
+       "linhas": 3
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Conclusão",
+     "itens": [
+      {
+       "rotulo": "Apto, apto com ajuste de protocolo ou não apto; justificativa",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "assinaturas",
+     "titulo": "Assinaturas",
+     "itens": [
+      "Paciente",
+      "Médico"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emt-orientacoes-paciente",
+   "titulo": "Estimulação magnética: orientações para o paciente",
+   "subtitulo": "O que esperar e como se preparar",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na consulta de indicação.",
+   "campos_cabecalho": [
+    "Nome",
+    "Horário das sessões"
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "A estimulação magnética transcraniana usa pulsos magnéticos para ativar uma pequena região do cérebro ligada ao seu problema. Você fica acordado, sentado, sem anestesia, e pode voltar às suas atividades logo depois."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Como é a sessão",
+     "itens": [
+      "Você coloca protetores de ouvido e se senta na poltrona.",
+      "Na primeira vez, o médico procura o ponto que movimenta o seu polegar, para ajustar a intensidade.",
+      "A bobina fica encostada na cabeça. Você ouve estalos e sente batidas no local; os músculos da testa podem mexer.",
+      "A sessão dura de alguns minutos a 40 minutos, conforme o tipo de tratamento."
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Para o tratamento funcionar melhor",
+     "estilo": "caixa",
+     "itens": [
+      "Venha a todas as sessões combinadas.",
+      "Durma bem na véspera e evite bebida alcoólica.",
+      "Não mude nem pare remédios sem falar com o médico.",
+      "Avise se começar um remédio novo, se ficar sem dormir ou se estiver doente."
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Efeitos que podem acontecer",
+     "texto": "Dor de cabeça e incômodo no local nos primeiros dias são comuns e melhoram com analgésico simples. Tontura ou mal-estar passageiro podem ocorrer. Convulsão é muito rara."
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Avise a equipe ou procure atendimento se houver",
+     "texto": "Desmaio, movimentos involuntários, dor de cabeça forte que não passa, zumbido persistente, agitação com pouco sono ou piora dos pensamentos de se machucar.",
+     "estilo": "destaque"
+    }
+   ]
+  },
+  {
+   "id": "emt-roteiro-consentimento",
+   "titulo": "Roteiro de consentimento para estimulação magnética",
+   "subtitulo": "Modelo para adaptar ao termo do serviço",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Antes da primeira sessão.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Indicação",
+    "Data"
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "Foi explicado e eu compreendi que",
+     "estilo": "caixa",
+     "itens": [
+      "A estimulação magnética transcraniana é um tratamento médico sem anestesia, feito em sessões repetidas.",
+      "Para o meu quadro, a indicação está ( ) prevista ( ) não prevista na resolução do Conselho Federal de Medicina; no segundo caso, trata-se de uso fora da norma, com base em estudos.",
+      "O tratamento prevê sessões em dias úteis por 4 a 6 semanas, e o resultado não é garantido.",
+      "Efeitos comuns: dor ou desconforto no local, dor de cabeça, contração dos músculos da face.",
+      "Riscos raros: desmaio, convulsão (menos de 1 a cada 60 mil sessões), alteração da audição sem protetor, virada para euforia.",
+      "Informei corretamente sobre metais e aparelhos no meu corpo e sobre meus remédios.",
+      "Alternativas: medicamentos, psicoterapia, outras formas de estimulação, eletroconvulsoterapia.",
+      "Posso interromper a qualquer momento."
+     ]
+    },
+    {
+     "tipo": "assinaturas",
+     "titulo": "Assinaturas",
+     "itens": [
+      "Paciente",
+      "Médico (nome e CRM)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emt-ficha-sessoes",
+   "titulo": "Ficha de acompanhamento das sessões de EMT",
+   "subtitulo": "Parâmetros e resposta ao longo do curso",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Uma folha por curso.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Protocolo",
+    "Alvo e método de localização"
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "Medidas da cabeça e limiar",
+     "itens": [
+      {
+       "rotulo": "Násio-ínio, trago a trago, circunferência (cm); X e Y de F3",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Limiar motor de repouso (% da saída), datas das medidas",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Sessões",
+     "colunas": [
+      "Nº e data",
+      "Intensidade (% LM e % saída)",
+      "Frequência ou padrão",
+      "Pulsos",
+      "Tolerância (0 a 10)",
+      "Eventos"
+     ],
+     "pesos": [
+      1,
+      1.5,
+      1.2,
+      0.8,
+      1,
+      2
+     ],
+     "linhas_vazias": 18,
+     "altura": "baixa"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Escalas",
+     "colunas": [
+      "Momento",
+      "Escala e escore",
+      "CGI",
+      "Conduta"
+     ],
+     "pesos": [
+      1.2,
+      1.6,
+      0.8,
+      2.4
+     ],
+     "linhas": [
+      [
+       "Linha de base",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sessão 10",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sessão 20",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Fim do curso",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    }
+   ]
+  }
+ ],
+ "escalas": [
+  {
+   "nome": "MADRS",
+   "escala_id": "madrs",
+   "uso": "Depressão: linha de base e a cada 5 a 10 sessões."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Autoaplicada semanal; prática em serviços com muitas sessões diárias."
+  },
+  {
+   "nome": "HAM-D 17",
+   "escala_id": "hamd17",
+   "uso": "Escala dos principais ensaios de EMT."
+  },
+  {
+   "nome": "Y-BOCS",
+   "escala_id": "ybocs",
+   "uso": "TOC: linha de base, meio e fim do curso."
+  },
+  {
+   "nome": "CGI",
+   "escala_id": "cgi",
+   "uso": "Em todas as indicações."
+  },
+  {
+   "nome": "YMRS",
+   "escala_id": "ymrs",
+   "uso": "Vigilância de virada em pacientes bipolares."
+  }
+ ],
+ "escalas_compartilhado": [
+  "escalas-acompanhamento"
+ ],
+ "ferramentas": [
+  {
+   "id": "emt-f3",
+   "secao": "tecnica"
+  },
+  {
+   "id": "calendario-emt",
+   "secao": "protocolo"
+  }
+ ],
+ "pontos_chave": [
+  "Campo magnético breve induz corrente focal no córtex: 2 a 3 cm², até 2,5 cm de profundidade, sem anestesia nem crise.",
+  "Limiar motor de repouso: menor intensidade que move o polegar em 5 de 10 pulsos; a dose de tratamento é uma porcentagem dele e deve ser refeita quando a medicação mudar.",
+  "Localizar o pré-frontal dorsolateral pelo ponto F3 (método de Beam) é mais preciso que a regra dos 5 cm.",
+  "Única contraindicação absoluta: metal ferromagnético ou dispositivo eletrônico na cabeça.",
+  "Efeitos mais comuns: desconforto local e cefaleia, que diminuem na primeira semana. Crise convulsiva em menos de 1 por 60 mil sessões sem fatores de risco.",
+  "Manter psicofármacos estáveis; reduzir benzodiazepínicos antes, e não durante, o curso.",
+  "Norma brasileira: Resolução CFM 1.986/2012 (ato médico; depressão uni e bipolar e alucinações auditivas); a SBNC propôs atualização em 2026."
+ ],
+ "figuras": [
+  {
+   "id": "emt-alvo-bobina",
+   "secao": "visao",
+   "legenda": "**Alvo no córtex pré-frontal dorsolateral esquerdo e bobina em formato de 8.** Vista lateral esquemática do hemisfério esquerdo, com a área motora da mão, onde se mede o limiar motor."
+  },
+  {
+   "id": "emt-circuito-depressao",
+   "secao": "mecanismo",
+   "legenda": "**Circuito da depressão.** O alvo cortical se liga, por conexões funcionais, a estruturas profundas hiperativas ou hipoativas. Esquema ilustrativo, sem escala.",
+   "fonte": "modelo de conectividade de Fox et al. (2012)"
+  },
+  {
+   "id": "emt-fluxo",
+   "secao": "indicacoes",
+   "legenda": "**Quando considerar estimulação magnética.** Fluxograma de decisão na depressão. Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "emt-sistema-1020",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Sistema 10-20 e pontos de referência.** Cabeça em vista superior, com os pontos usados para localizar alvos.",
+   "fonte": "sistema internacional 10-20 (Jasper, 1958)"
+  },
+  {
+   "id": "emt-limiar-motor",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Localização do ponto motor e medida do limiar motor de repouso.** Esquema ilustrativo, sem escala.",
+   "fonte": "critério de 5 respostas em 10 pulsos (Rossini et al., 2015)"
+  },
+  {
+   "id": "emt-localizacao",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Três métodos de localização do pré-frontal dorsolateral esquerdo.** Esquema ilustrativo, sem escala.",
+   "fonte": "Beam et al. (2009) e Herwig et al. (2001)"
+  },
+  {
+   "id": "emt-trens-pulsos",
+   "secao": "tecnica",
+   "legenda": "**Padrões de trens de pulsos.** Alta frequência, baixa frequência, theta burst intermitente e contínuo. Esquema ilustrativo, sem escala.",
+   "fonte": "O'Reardon et al. (2007) e Huang et al. (2005)"
+  }
+ ],
+ "referencias": [
+  {
+   "id": "cfm1986",
+   "ref": "Conselho Federal de Medicina. Resolução CFM nº 1.986/2012: reconhece a estimulação magnética transcraniana superficial como ato médico privativo e cientificamente válido para utilização na prática médica nacional. Diário Oficial da União, 2 mai 2012.",
+   "tipo": "normativa",
+   "ano": 2012
+  },
+  {
+   "id": "sbnc2026",
+   "ref": "Sociedade Brasileira de Neurofisiologia Clínica. Posicionamento da SBNC sobre as técnicas de neuromodulação não invasivas. São Paulo: SBNC; 6 fev 2026.",
+   "tipo": "normativa",
+   "ano": 2026
+  },
+  {
+   "id": "canmat2023",
+   "ref": "Lam RW, Kennedy SH, Adams C, et al. CANMAT 2023 update on clinical guidelines for management of major depressive disorder in adults. Can J Psychiatry 2024;69(9):641-687.",
+   "tipo": "diretriz",
+   "ano": 2024
+  },
+  {
+   "id": "lefaucheur2020",
+   "ref": "Lefaucheur JP, Aleman A, Baeken C, et al. Evidence-based guidelines on the therapeutic use of repetitive transcranial magnetic stimulation (rTMS): an update (2014-2018). Clin Neurophysiol 2020;131(2):474-528.",
+   "tipo": "diretriz",
+   "ano": 2020
+  },
+  {
+   "id": "rossi2021",
+   "ref": "Rossi S, Antal A, Bestmann S, et al. Safety and recommendations for TMS use in healthy subjects and patient populations, with updates on training, ethical and regulatory issues: expert guidelines. Clin Neurophysiol 2021;132(1):269-306.",
+   "tipo": "diretriz",
+   "ano": 2021
+  },
+  {
+   "id": "rossini2015",
+   "ref": "Rossini PM, Burke D, Chen R, et al. Non-invasive electrical and magnetic stimulation of the brain, spinal cord, roots and peripheral nerves: basic principles and procedures for routine clinical and research application. Clin Neurophysiol 2015;126(6):1071-1107.",
+   "tipo": "diretriz",
+   "ano": 2015
+  },
+  {
+   "id": "mcclintock2018",
+   "ref": "McClintock SM, Reti IM, Carpenter LL, et al. Consensus recommendations for the clinical application of repetitive transcranial magnetic stimulation (rTMS) in the treatment of depression. J Clin Psychiatry 2018;79(1):16cs10905.",
+   "tipo": "diretriz",
+   "ano": 2018
+  },
+  {
+   "id": "lerner2019",
+   "ref": "Lerner AJ, Wassermann EM, Tamir DI. Seizures from transcranial magnetic stimulation 2012-2016: results of a survey of active laboratories and clinics. Clin Neurophysiol 2019;130(8):1409-1416.",
+   "tipo": "artigo",
+   "ano": 2019
+  },
+  {
+   "id": "herwig2001",
+   "ref": "Herwig U, Padberg F, Unger J, et al. Transcranial magnetic stimulation in therapy studies: examination of the reliability of standard coil positioning by neuronavigation. Biol Psychiatry 2001;50(1):58-61.",
+   "tipo": "artigo",
+   "ano": 2001
+  },
+  {
+   "id": "beam2009",
+   "ref": "Beam W, Borckardt JJ, Reeves ST, George MS. An efficient and accurate new method for locating the F3 position for prefrontal TMS applications. Brain Stimul 2009;2(1):50-54.",
+   "tipo": "artigo",
+   "ano": 2009
+  },
+  {
+   "id": "mirmoghtadaei2015",
+   "ref": "Mir-Moghtadaei A, Caballero R, Fried P, et al. Concordance between BeamF3 and MRI-neuronavigated target sites for repetitive transcranial magnetic stimulation of the left dorsolateral prefrontal cortex. Brain Stimul 2015;8(5):965-973.",
+   "tipo": "artigo",
+   "ano": 2015
+  },
+  {
+   "id": "hebel2021",
+   "ref": "Hebel T, Göllnitz A, Schoisswohl S, et al. A direct comparison of neuronavigated and non-neuronavigated intermittent theta burst stimulation in the treatment of depression. Brain Stimul 2021;14(2):335-343.",
+   "tipo": "ensaio",
+   "ano": 2021
+  },
+  {
+   "id": "xia2008",
+   "ref": "Xia G, Gajwani P, Muzina DJ, et al. Treatment-emergent mania in unipolar and bipolar depression: focus on repetitive transcranial magnetic stimulation. Int J Neuropsychopharmacol 2008;11(1):119-130.",
+   "tipo": "metanalise",
+   "ano": 2008
+  },
+  {
+   "id": "mcgirr2016",
+   "ref": "McGirr A, Karmani S, Arsappa R, et al. Clinical efficacy and safety of repetitive transcranial magnetic stimulation in acute bipolar depression. World Psychiatry 2016;15(1):85-86.",
+   "tipo": "metanalise",
+   "ano": 2016
+  },
+  {
+   "id": "fox2012",
+   "ref": "Fox MD, Buckner RL, White MP, et al. Efficacy of transcranial magnetic stimulation targets for depression is related to intrinsic functional connectivity with the subgenual cingulate. Biol Psychiatry 2012;72(7):595-603.",
+   "tipo": "artigo",
+   "ano": 2012
+  },
+  {
+   "id": "hunter2019",
+   "ref": "Hunter AM, Minzenberg MJ, Cook IA, et al. Concomitant medication use and clinical outcome of repetitive transcranial magnetic stimulation (rTMS) treatment of major depressive disorder. Brain Behav 2019;9(5):e01275.",
+   "tipo": "artigo",
+   "ano": 2019
+  },
+  {
+   "id": "barker1985",
+   "ref": "Barker AT, Jalinous R, Freeston IL. Non-invasive magnetic stimulation of human motor cortex. Lancet 1985;1(8437):1106-1107.",
+   "tipo": "artigo",
+   "ano": 1985
+  }
+ ]
+}

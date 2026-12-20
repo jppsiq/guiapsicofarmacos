@@ -1,0 +1,2119 @@
+{
+ "id": "cbit",
+ "nome": "CBIT: intervenção comportamental abrangente para tiques",
+ "siglas": [
+  "CBIT",
+  "HRT",
+  "ERP para tiques"
+ ],
+ "sinonimos": [
+  "Comprehensive Behavioral Intervention for Tics",
+  "Reversão de hábito",
+  "Habit reversal training",
+  "Terapia comportamental para tiques",
+  "TCC para Tourette",
+  "Exposição com prevenção de resposta para tiques"
+ ],
+ "familia": "cognitivo-comportamental",
+ "resumo": {
+  "o_que_e": "Tratamento comportamental breve e estruturado para tiques motores e vocais (síndrome de Tourette e transtornos de tique persistentes). Ensina o paciente a reconhecer o tique e o aviso que vem antes dele (a urgência premonitória) e a executar, naquele momento, um movimento incompatível com o tique (resposta competitiva) até a urgência diminuir. Inclui explicação do quadro, análise das situações que aumentam os tiques e mudanças no ambiente, relaxamento, sistema de recompensas e apoio da família. É recomendado como tratamento inicial em diretrizes e funciona sem fármaco. A exposição com prevenção de resposta (ERP) é uma alternativa com a mesma lógica: ficar com a urgência sem fazer o tique.",
+  "para_quem": "Crianças a partir de cerca de 9 anos, adolescentes e adultos com tiques que causam sofrimento, dor, lesão, prejuízo escolar ou social, e que tenham motivação para o treino. Funciona melhor quando o paciente percebe o aviso do tique e consegue praticar. Em tiques leves, sem prejuízo, bastam a explicação e o acompanhamento. Em crianças menores, usa-se uma versão adaptada, com maior papel dos pais.",
+  "como_se_aplica": "Em geral 8 sessões em cerca de 10 semanas (as primeiras semanais, depois quinzenais), com 3 sessões de reforço, individuais, de 45 a 60 minutos, com os pais nas sessões de crianças e adolescentes. O terapeuta faz a psicoeducação, monta a lista de tiques, treina a percepção do tique e da urgência, ensina e ensaia a resposta competitiva, analisa o que piora os tiques, ensina relaxamento e orienta os pais a elogiar o esforço. Entre as sessões, o paciente pratica diariamente em casa por pelo menos 10 minutos.",
+  "o_que_entregar": "Folha de explicação sobre tiques para o paciente e a família, hierarquia de tiques, diário de tiques, folha de percepção, folha de resposta competitiva, quadro de prática e recompensas, guia para a família, carta para a escola, folha de relaxamento e plano de manutenção."
+ },
+ "comparador": {
+  "foco": "Percepção do tique e da urgência premonitória, resposta competitiva e mudança das situações que mantêm os tiques",
+  "n_sessoes": "8 em cerca de 10 semanas, mais 3 de reforço",
+  "duracao_sessao": "45 a 60 minutos (a primeira pode ser mais longa)",
+  "frequencia": "Semanal nas primeiras semanas, depois quinzenal, e reforços mensais",
+  "formatos": [
+   "individual",
+   "familia",
+   "digital"
+  ],
+  "tarefa_de_casa": true,
+  "treino_exigido": "Treino específico em CBIT, com manual e supervisão. O manual é curto e estruturado, e profissionais de saúde mental treinados (psicólogos, psiquiatras, terapeutas ocupacionais) aplicam o método",
+  "sus": "raro",
+  "melhor_para": [
+   "Tiques motores ou vocais que causam sofrimento, dor, lesão ou prejuízo social e escolar",
+   "Crianças e adolescentes de cerca de 9 anos em diante com motivação e apoio dos pais",
+   "Adultos com tiques persistentes que preferem evitar ou reduzir fármacos",
+   "Quem tem efeitos adversos de antipsicóticos ou prefere um tratamento sem fármaco",
+   "Tiques com urgência premonitória bem percebida"
+  ],
+  "limites": [
+   "Exige prática diária e motivação; a resposta é menor em quem não percebe o aviso do tique",
+   "Efeito moderado: reduz os tiques, mas não os elimina",
+   "Oferta muito escassa no SUS, com poucos terapeutas treinados",
+   "Em tiques graves e incapacitantes, o fármaco costuma ser necessário, junto ou antes",
+   "Comorbidades (TDAH, TOC, ansiedade) precisam de tratamento próprio, e o ensaio padrão exclui quadros graves"
+  ]
+ },
+ "visao_geral": {
+  "origem": "A reversão de hábito foi descrita por Azrin e Nunn em 1973 para hábitos nervosos e tiques. Woods, Piacentini e colaboradores sistematizaram o pacote CBIT, com a adição de intervenção funcional, relaxamento e apoio dos pais, e publicaram o manual em 2008. Dois grandes ensaios controlados e cegos mostraram benefício em crianças (Piacentini 2010) e em adultos (Wilhelm 2012). Meta-análises confirmaram efeito moderado (McGuire 2014). A diretriz da American Academy of Neurology (Pringsheim 2019) e as diretrizes europeias (Verdellen 2011; Andrén 2022) recomendam a intervenção comportamental como tratamento inicial. Versões guiadas por terapeuta pela internet (Andrén 2019, 2022) ampliam o acesso.",
+  "modelo": "Os tiques são movimentos ou sons breves, súbitos e repetidos, que surgem de uma base neurobiológica (circuitos que ligam córtex, gânglios da base e tálamo). A maioria dos pacientes sente antes do tique uma urgência premonitória, uma sensação desconfortável (aperto, coceira, tensão), que o tique alivia por pouco tempo (Leckman 1993). Esse alívio reforça o tique, e o ciclo se mantém. Os tiques variam com o contexto: pioram com ansiedade, cansaço, empolgação e quando se pensa neles, e melhoram durante atividades absorventes. A CBIT parte de três ideias: (1) o paciente aprende a perceber o tique e a urgência (treino de percepção); (2) responde com um movimento incompatível, discreto e sustentável até a urgência passar, com o que o tique perde a função de alívio (resposta competitiva); (3) reduz o que aumenta os tiques (intervenção funcional) e recebe apoio e reforço do ambiente. A explicação evita a ideia de que o tique é “culpa” do paciente e mostra que se trata de um padrão aprendido que se pode mudar.",
+  "conceitos": [
+   {
+    "termo": "Tique",
+    "texto": "Movimento ou som breve, súbito e repetido, que o paciente sente como difícil de segurar. Pode ser simples (piscar, pigarrear) ou complexo (sequências de movimentos, palavras)."
+   },
+   {
+    "termo": "Urgência premonitória",
+    "texto": "Sensação desconfortável que antecede o tique (tensão, coceira, aperto). Alivia por pouco tempo com o tique, o que mantém o ciclo."
+   },
+   {
+    "termo": "Resposta competitiva",
+    "texto": "Movimento discreto, incompatível com o tique, mantido por cerca de um minuto ou até a urgência diminuir. Interrompe o ciclo e ensina o cérebro a tolerar a urgência."
+   },
+   {
+    "termo": "Treino de percepção",
+    "texto": "Prática de descrever o tique, notar os primeiros sinais e a urgência. É o passo necessário antes da resposta competitiva."
+   },
+   {
+    "termo": "Intervenção funcional",
+    "texto": "Identificação de situações, emoções, pessoas e consequências que aumentam os tiques, e mudança desses fatores (por exemplo, reduzir a atenção e a cobrança do ambiente)."
+   },
+   {
+    "termo": "Hierarquia de tiques",
+    "texto": "Lista dos tiques ordenados por incômodo e prejuízo. Começa-se pelo que mais atrapalha ou pelo mais fácil de treinar."
+   },
+   {
+    "termo": "Exposição com prevenção de resposta (ERP)",
+    "texto": "Variante em que o paciente tenta ficar com a urgência sem fazer o tique, em sessões estruturadas, e aprende que a urgência diminui sozinha."
+   },
+   {
+    "termo": "Supressão",
+    "texto": "Segurar o tique com esforço. Funciona por pouco tempo e cansa. A CBIT usa a supressão como ferramenta, não como obrigação, com a resposta competitiva e o apoio do ambiente."
+   },
+   {
+    "termo": "Reforço positivo",
+    "texto": "Elogios e recompensas pelo esforço de praticar, e não pela ausência de tiques."
+   },
+   {
+    "termo": "Tiques e comorbidades",
+    "texto": "Tiques costumam vir com TDAH, TOC e ansiedade, que muitas vezes causam mais prejuízo do que os tiques. É preciso avaliar e tratar cada um."
+   }
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Tiques e Tourette",
+   "populacao": "Crianças e adolescentes (cerca de 9 a 17 anos) com tiques que causam sofrimento ou prejuízo",
+   "formatos": [
+    "individual",
+    "familia"
+   ],
+   "evidencia": "A",
+   "papel": "1",
+   "evidencia_texto": "Em um ensaio cego com 126 crianças e adolescentes, a CBIT reduziu a gravidade dos tiques mais do que a psicoeducação com terapia de apoio: cerca de 53% dos pacientes responderam, contra cerca de 19% no grupo controle, e o ganho se manteve na maioria dos que responderam após 6 meses (Piacentini 2010). Meta-análise mostra efeito moderado (McGuire 2014). A diretriz da American Academy of Neurology e as diretrizes europeias recomendam a intervenção comportamental como tratamento inicial, com ou sem fármaco conforme a gravidade (Pringsheim 2019; Verdellen 2011; Andrén 2022).",
+   "fontes": [
+    "piacentini2010",
+    "mcguire2014",
+    "pringsheim2019",
+    "verdellen2011",
+    "andren2022"
+   ]
+  },
+  {
+   "condicao": "Tiques e Tourette",
+   "populacao": "Adultos com tiques persistentes",
+   "formatos": [
+    "individual"
+   ],
+   "evidencia": "B",
+   "papel": "1",
+   "evidencia_texto": "Em um ensaio cego com 122 adultos, 8 sessões de CBIT reduziram os tiques mais do que psicoeducação com terapia de apoio, com cerca de 38% de respondedores contra cerca de 7% (Wilhelm 2012). Os resultados são semelhantes aos de crianças, com amostras menores. As diretrizes recomendam oferecer a intervenção comportamental também a adultos (Pringsheim 2019; Andrén 2022).",
+   "fontes": [
+    "wilhelm2012",
+    "pringsheim2019",
+    "andren2022"
+   ]
+  },
+  {
+   "condicao": "Tiques e Tourette",
+   "populacao": "Exposição com prevenção de resposta (ERP) e reversão de hábito em crianças e adolescentes",
+   "formatos": [
+    "individual",
+    "familia"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "Em um ensaio controlado, a ERP e a reversão de hábito tiveram eficácia semelhante em tiques (Verdellen 2004). A ERP pode ser uma alternativa quando o paciente não percebe bem o aviso do tique ou não aceita a resposta competitiva. As diretrizes europeias recomendam as duas abordagens (Andrén 2022).",
+   "fontes": [
+    "verdellen2004",
+    "andren2022"
+   ]
+  },
+  {
+   "condicao": "Tiques e Tourette",
+   "populacao": "Formato digital guiado por terapeuta, em crianças e adolescentes",
+   "formatos": [
+    "digital",
+    "familia"
+   ],
+   "evidencia": "B",
+   "papel": "A",
+   "evidencia_texto": "Em um ensaio com crianças e adolescentes, a ERP pela internet, com apoio de terapeuta e dos pais, não superou a educação estruturada na redução da gravidade dos tiques (os dois grupos melhoraram de forma semelhante), mas teve mais respondedores, 47% contra 29% (Andrén 2022b), com resultados iniciais favoráveis também em estudo piloto (Andrén 2019). É uma opção quando não há terapeuta treinado na região.",
+   "fontes": [
+    "andren2022b",
+    "andren2019"
+   ]
+  }
+ ],
+ "contraindicacoes": [
+  "Tiques muito graves, com lesões, dor intensa ou risco (por exemplo, tiques de pescoço ou de pancadas com dano) pedem fármaco e acompanhamento neurológico antes ou junto com a CBIT.",
+  "Quadros em que o paciente não percebe o aviso do tique e não consegue praticar (por exemplo, crianças pequenas, déficit cognitivo grave): use versão adaptada, com os pais, ou espere a maturidade.",
+  "Sintomas psiquiátricos que dominam o quadro (depressão grave, psicose, abuso de substâncias, risco de suicídio) devem ser tratados primeiro.",
+  "Movimentos que não são tiques (distonia, coreia, estereotipias do autismo, tremores, movimentos funcionais) exigem diagnóstico diferencial antes da CBIT.",
+  "Não há contraindicação absoluta. A CBIT pode ser feita junto com fármaco e com o tratamento de comorbidades."
+ ],
+ "encaminhar": [
+  "Dúvida diagnóstica (movimentos atípicos, início tardio, regressão, sintomas neurológicos): neurologia ou neuropsiquiatria infantil.",
+  "Tiques graves, com lesão, dor ou sofrimento intenso: início ou ajuste de fármaco e avaliação neurológica.",
+  "TOC comórbido relevante: TCC com ERP para TOC. TDAH comórbido: tratamento de TDAH e treino dos pais.",
+  "Impacto emocional importante (ansiedade, depressão, bullying): psicoterapia específica, apoio escolar e intervenção na escola.",
+  "Sem melhora após o ciclo completo e a prática regular: reavaliar o diagnóstico, a motivação, as comorbidades e a necessidade de fármaco."
+ ],
+ "formato": {
+  "sessoes": "8 sessões em cerca de 10 semanas, mais 3 sessões de reforço, como nos ensaios. Versões breves (4 a 6 sessões) e em grupo são usadas na prática. Em crianças pequenas, concentre o trabalho nos pais.",
+  "duracao": "45 a 60 minutos. A primeira sessão, com avaliação e psicoeducação, costuma ser mais longa.",
+  "frequencia": "Semanal nas primeiras semanas, depois quinzenal, e reforços mensais.",
+  "modalidades": [
+   "Individual presencial, com os pais em crianças e adolescentes",
+   "Telessaúde, com o mesmo roteiro e demonstrações ao vivo",
+   "Programas digitais guiados por terapeuta, com apoio dos pais",
+   "Versão breve na consulta médica, com psicoeducação e resposta competitiva básica",
+   "Grupo de pais, com orientação sobre como apoiar sem pressionar"
+  ],
+  "fases": [
+   {
+    "nome": "Avaliação e psicoeducação",
+    "sessoes": "Sessão 1",
+    "objetivo": "Confirmar o diagnóstico, avaliar gravidade e impacto, montar a hierarquia de tiques e explicar o modelo."
+   },
+   {
+    "nome": "Treino de percepção e resposta competitiva",
+    "sessoes": "Sessões 1 a 3",
+    "objetivo": "Ensinar o paciente a descrever o tique, perceber o aviso e escolher a resposta competitiva."
+   },
+   {
+    "nome": "Intervenção funcional e reforço",
+    "sessoes": "Sessões 2 a 5",
+    "objetivo": "Identificar o que piora os tiques e mudar o ambiente, organizar o sistema de recompensas e o papel dos pais."
+   },
+   {
+    "nome": "Ampliação e relaxamento",
+    "sessoes": "Sessões 4 a 7",
+    "objetivo": "Incluir novos tiques da hierarquia, treinar relaxamento e generalizar para escola e casa."
+   },
+   {
+    "nome": "Manutenção",
+    "sessoes": "Sessão 8 e reforços",
+    "objetivo": "Consolidar o que foi aprendido, planejar o que fazer em caso de piora e espaçar as sessões."
+   }
+  ]
+ },
+ "roteiro": [
+  {
+   "etapa": "Sessão 1: avaliação e psicoeducação",
+   "objetivo": "Avaliar os tiques e o impacto, explicar o modelo e criar motivação para treinar.",
+   "conteudo": [
+    "Avaliar tiques motores e vocais atuais e passados, urgência premonitória, gatilhos e o impacto na escola, no trabalho e nas relações",
+    "Avaliar comorbidades (TDAH, TOC, ansiedade, depressão) e uso de fármacos; aplicar YGTSS, quando disponível",
+    "Explicar o que são tiques, o ciclo urgência e alívio, o papel do contexto e a lógica do tratamento",
+    "Montar a hierarquia de tiques: listar, dar notas de incômodo e escolher o primeiro alvo",
+    "Combinar o formato (sessões, prática diária, papel dos pais)"
+   ],
+   "tarefa": "Preencher o diário de tiques por uma semana (quando, onde, o que sentiu antes).",
+   "materiais": [
+    "entendendo-tiques",
+    "hierarquia-tiques",
+    "diario-tiques"
+   ],
+   "tecnicas": [
+    "psicoeducacao-tiques",
+    "intervencao-funcional"
+   ]
+  },
+  {
+   "etapa": "Sessão 2: treino de percepção e resposta competitiva",
+   "objetivo": "Fazer o paciente perceber o tique e o aviso e praticar a resposta competitiva na sessão.",
+   "conteudo": [
+    "Rever o diário e confirmar o primeiro alvo da hierarquia",
+    "Descrever o tique em detalhe (qual músculo, como começa, como termina) e treinar a percepção diante de espelho",
+    "Identificar o aviso do tique (urgência) e treinar a detecção",
+    "Escolher a resposta competitiva (incompatível, discreta, sustentável) e praticar na sessão por 1 minuto",
+    "Ensinar os pais a ajudar com lembretes gentis e elogios"
+   ],
+   "tarefa": "Praticar a resposta competitiva por 10 minutos por dia, pelo menos 3 vezes por dia (3 minutos cada), mais um uso real por dia.",
+   "materiais": [
+    "percepcao-tiques",
+    "resposta-competitiva",
+    "recompensas-tiques"
+   ],
+   "tecnicas": [
+    "treino-percepcao",
+    "resposta-competitiva",
+    "recompensas-apoio"
+   ]
+  },
+  {
+   "etapa": "Sessões 3 a 5: aplicar no dia a dia e analisar o contexto",
+   "objetivo": "Usar a resposta competitiva em situações reais e reduzir o que piora os tiques.",
+   "conteudo": [
+    "Rever a prática e ajustar a resposta competitiva",
+    "Fazer a análise funcional: situações, emoções, pessoas e consequências que aumentam os tiques",
+    "Combinar mudanças no ambiente (menos cobrança, menos atenção ao tique, pausas na escola)",
+    "Incluir o segundo tique da hierarquia, mantendo a prática do primeiro",
+    "Orientar a escola quando o tique atrapalha a aula (carta para a escola)"
+   ],
+   "tarefa": "Praticar a resposta competitiva nas situações da lista de gatilhos e anotar o resultado.",
+   "materiais": [
+    "guia-familia-tiques",
+    "carta-escola",
+    "diario-tiques"
+   ],
+   "tecnicas": [
+    "intervencao-funcional",
+    "treino-percepcao",
+    "resposta-competitiva",
+    "escola-ambiente"
+   ]
+  },
+  {
+   "etapa": "Sessões 5 a 7: relaxamento, comorbidades e ERP quando indicada",
+   "objetivo": "Reduzir a tensão que piora os tiques e ampliar o tratamento para outros tiques.",
+   "conteudo": [
+    "Ensinar respiração diafragmática e relaxamento muscular progressivo",
+    "Ampliar a resposta competitiva para os próximos tiques da hierarquia",
+    "Se o paciente não percebe bem a urgência ou a resposta competitiva não funciona, considerar ERP",
+    "Avaliar o efeito das comorbidades e do fármaco e articular com o psiquiatra"
+   ],
+   "tarefa": "Praticar o relaxamento 5 a 10 minutos por dia e a resposta competitiva em tiques novos.",
+   "materiais": [
+    "relaxamento-tiques"
+   ],
+   "tecnicas": [
+    "relaxamento-tiques",
+    "erp-tiques",
+    "comorbidades-tiques"
+   ]
+  },
+  {
+   "etapa": "Sessão 8 e reforços: manutenção",
+   "objetivo": "Consolidar o ganho, prever recaídas e espaçar as sessões.",
+   "conteudo": [
+    "Rever o que funcionou e o que o paciente aprendeu",
+    "Medir os tiques (YGTSS ou escala de gravidade global) e comparar com a linha de base",
+    "Preparar o plano de manutenção: prática semanal, sinais de piora e o que fazer",
+    "Combinar as sessões de reforço (mensais) e quando procurar ajuda"
+   ],
+   "tarefa": "Seguir o plano de manutenção e voltar nas sessões de reforço.",
+   "materiais": [
+    "plano-manutencao-tiques",
+    "diario-tiques"
+   ],
+   "tecnicas": [
+    "prevencao-recaida-tiques"
+   ]
+  }
+ ],
+ "tecnicas": [
+  {
+   "id": "psicoeducacao-tiques",
+   "nome": "Psicoeducação sobre tiques e hierarquia de tiques",
+   "tambem_chamada": [
+    "Explicação do modelo da CBIT",
+    "Avaliação inicial e lista de tiques",
+    "Hierarquia de tiques"
+   ],
+   "o_que_e": "Explicação clara do que são tiques, de por que ocorrem e de como o tratamento comportamental funciona, junto com a avaliação sistemática dos tiques atuais. O paciente e os pais saem sabendo que o tique é um comportamento neurobiológico, que a urgência premonitória mantém o ciclo, que o contexto influencia e que o paciente pode aprender a responder de outra forma. Em seguida, listam-se os tiques e organiza-se a hierarquia, que define a ordem do trabalho.",
+   "quando_usar": "Na primeira sessão, antes de qualquer treino. Retome quando os pais cobrarem ou punirem os tiques, quando o paciente se culpar ou quando houver dúvida sobre a necessidade de tratar.",
+   "passos": [
+    "Peça ao paciente e aos pais que descrevam os tiques: quais são, desde quando, como mudaram com o tempo, quais os piores e quais o paciente sente como mais incômodos. Faça perguntas separadas para tiques motores (olhos, cabeça, ombros, braços, tronco, pernas) e vocais (pigarro, fungadas, sons, palavras). Peça que demonstrem os tiques, se se sentirem à vontade.",
+    "Pergunte pela urgência premonitória: “Antes do tique, você sente alguma coisa? Aperto, coceira, tensão, algo que pede para mexer?”. Pergunte onde sente (olhos, pescoço, garganta) e o que acontece depois do tique.",
+    "Avalie o impacto: dor, lesões, cansaço, escola, amizades, bullying, humor, sono. Pergunte quando os tiques pioram e quando melhoram (atividades absorventes, concentração, sono, momentos de calma).",
+    "Avalie comorbidades (TDAH, TOC, ansiedade, depressão, transtorno do espectro autista) e medicamentos em uso. Aplique escalas de gravidade quando possível (YGTSS) e de comorbidades.",
+    "Explique o modelo com palavras simples: “Os tiques vêm de um jeito diferente de o cérebro controlar movimentos, e não são culpa de ninguém. Antes do tique, muita gente sente um aviso desconfortável. O tique alivia por um instante, e por isso o cérebro aprende a repeti-lo. O tratamento ensina outro movimento para esse momento, que ajuda o aviso a diminuir sozinho.”.",
+    "Explique que os tiques variam com o contexto: pioram com cansaço, empolgação, ansiedade e quando se pensa neles, e melhoram durante atividades absorventes. Isso mostra que o contexto pode ser mudado e que não se trata de “falta de vontade”.",
+    "Desfaça mitos: o tique não é manha nem má educação; pedir para parar não ajuda e costuma piorar; o objetivo do tratamento é reduzir e controlar, e não eliminar todos os tiques.",
+    "Monte a hierarquia: liste todos os tiques e peça nota de 0 a 10 para o incômodo e para o prejuízo (dor, ser visto pelos outros, interferência na tarefa). Ordene e escolha o primeiro alvo (em geral o que mais atrapalha ou o mais frequente e fácil de perceber).",
+    "Explique o tratamento: 8 sessões, treino de percepção, resposta competitiva, prática diária, apoio dos pais, reforço e relaxamento. Peça o compromisso de praticar pelo menos 10 minutos por dia e combine o papel dos pais.",
+    "Entregue a folha de explicação e o diário de tiques."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Os tiques são movimentos ou sons que o cérebro faz sem a gente querer. Muita gente sente um aviso antes, como uma coceira que pede para mexer. Você sente isso?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Sinto no pescoço, um aperto, e aí eu mexo a cabeça e fica melhor."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso mesmo. O movimento alivia o aperto por um tempinho, e por isso o cérebro aprende a repetir. Vamos ensinar outro movimento para esse momento, que ajuda o aperto a passar sozinho. Com o tempo, o aviso fica mais fraco e o tique também."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Mas eu nunca consigo segurar o tique."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Você não precisa segurar com força. Vamos praticar um movimento que fica no lugar dele, bem discreto, e você vai ver como funciona. Quem treina melhora."
+    }
+   ],
+   "cuidados": [
+    "Os pais devem ouvir que a repreensão e o “pare com isso” não ajudam e podem piorar os tiques. Substitua por apoio e elogio.",
+    "Evite dizer que o tique vai desaparecer. Prometa redução e controle, e não cura.",
+    "Em adolescentes, converse a sós uma parte da sessão para conhecer o que mais incomoda e para acordar sobre o papel dos pais.",
+    "Não force a demonstração de tiques em público ou diante de familiares se isso gerar vergonha.",
+    "Diferencie tiques de estereotipias, distonias, tiques funcionais e efeitos de medicamentos. Em dúvida, solicite avaliação neurológica."
+   ],
+   "versao_curta": "Em 3 minutos: “Tique é um comportamento do cérebro, e não é culpa sua. Antes dele existe um aviso desconfortável, o tique alivia por pouco tempo e o cérebro aprende a repetir. Dá para aprender outro movimento para esse momento e, com treino, os tiques diminuem. Vamos começar pelo que mais atrapalha”.",
+   "materiais": [
+    "entendendo-tiques",
+    "hierarquia-tiques"
+   ]
+  },
+  {
+   "id": "intervencao-funcional",
+   "nome": "Análise e intervenção funcional dos tiques",
+   "tambem_chamada": [
+    "Análise funcional",
+    "Mudanças no ambiente",
+    "Gatilhos e consequências dos tiques"
+   ],
+   "o_que_e": "Procedimento para identificar quais situações, emoções, pessoas e consequências aumentam ou reduzem os tiques e para mudar esses fatores. Os tiques variam com o contexto: pioram com ansiedade, cansaço, empolgação, tédio, cobrança e atenção dos outros, e podem ser reforçados quando levam a uma consequência (sair de uma tarefa, receber atenção, aliviar a urgência). A intervenção funcional reduz a pressão do ambiente, adapta tarefas e orienta os pais e a escola. Não busca encontrar uma “causa psicológica” do tique.",
+   "quando_usar": "Desde a segunda sessão, em paralelo ao treino de percepção. Use quando o diário mostrar padrões claros de piora (por exemplo, nos deveres de casa, na hora de dormir, em ambientes públicos) ou quando as consequências do tique (dispensa, atenção) o mantêm.",
+   "passos": [
+    "Revise o diário de tiques e pergunte, para cada situação em que os tiques pioram: onde, com quem, o que estava acontecendo, como o paciente se sentia e o que aconteceu depois do tique.",
+    "Organize em quatro grupos: situações (escola, deveres, TV, jogos, silêncio, deslocamentos), emoções (ansiedade, raiva, empolgação, cansaço), pessoas e reações (comentários, olhares, cobrança, imitação, riso) e consequências (sair da tarefa, ganhar atenção, aliviar o aviso).",
+    "Identifique também as situações que melhoram os tiques (atividade absorvente, concentração, esporte, brincar). Elas mostram que o contexto pode ajudar.",
+    "Planeje mudanças com o paciente e os pais: reduzir os comentários sobre os tiques e a cobrança; combinar um sinal discreto para o paciente pedir uma pausa; dividir as tarefas em partes menores; reorganizar o horário de deveres; garantir sono suficiente; incluir atividade física e momentos de calma.",
+    "Oriente os pais a ignorar os tiques como regra: não comentar, não imitar, não pedir que parem. Elogiar o esforço de praticar e as estratégias usadas. Quando for necessário falar de tiques, falar de modo neutro e curto.",
+    "Se o tique leva a uma consequência que o mantém (por exemplo, ser dispensado da aula), combine alternativas: o paciente pode pedir pausa de outra forma, sem que o tique seja a chave da saída.",
+    "Planeje adaptações na escola (ver técnica de escola e ambiente) e em atividades sociais, com o paciente escolhendo o que contar a amigos e professores.",
+    "Revise as mudanças a cada sessão, mantenha as que ajudam e ajuste as que não ajudam. Registre o efeito no diário."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "No seu diário, os tiques foram piores na hora do dever de casa e quando seu pai pergunta se você parou. O que você sente nessas horas?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Fico nervoso, e parece que os tiques vêm mais."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso é comum. Quando a gente fica nervoso, os tiques aumentam. Vamos pensar em coisas que podem ajudar: pausas de 5 minutos no dever, e um combinado com seu pai de não perguntar sobre os tiques. O que você acha?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu gostaria disso."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Pai, a ideia é ignorar os tiques e elogiar quando ele pratica o exercício. Pode tentar essa semana?"
+    }
+   ],
+   "cuidados": [
+    "Não atribua os tiques a “problemas na família”. A intervenção funcional ajuda a reduzir a pressão, mas os tiques têm base neurobiológica.",
+    "Evite que o paciente passe a evitar situações por medo de ter tiques. A meta é viver bem apesar deles.",
+    "Pais ansiosos podem ter dificuldade de ignorar os tiques. Ofereça psicoeducação e um tempo de prática junto com eles.",
+    "Cuidado com o reforço de consequências indesejadas (perder a prova, evitar atividades). Combine regras claras com a escola.",
+    "Mudanças no ambiente reduzem os tiques, mas não os eliminam. Evite criar expectativas irreais."
+   ],
+   "versao_curta": "Em 3 minutos: “Quando os tiques pioram? Com quem? O que você sente antes? O que acontece depois? O que podemos mudar nessas horas (menos cobrança, pausas, sono, atividade)?”.",
+   "materiais": [
+    "diario-tiques",
+    "guia-familia-tiques"
+   ]
+  },
+  {
+   "id": "treino-percepcao",
+   "nome": "Treino de percepção do tique e da urgência premonitória",
+   "tambem_chamada": [
+    "Awareness training",
+    "Descrição do tique e detecção de resposta",
+    "Percepção dos sinais de aviso"
+   ],
+   "o_que_e": "Treino de habilidade que ensina o paciente a perceber o tique no momento em que ocorre e, principalmente, a notar os primeiros sinais (a urgência premonitória ou o início do movimento) antes dele. A percepção é o pré-requisito da resposta competitiva: ninguém consegue responder a um tique que só percebe depois. O treino começa com a descrição detalhada do tique, passa pela detecção do tique pelo próprio paciente (diante de espelho) e termina com a percepção do aviso.",
+   "quando_usar": "Na segunda sessão e sempre que um novo tique entrar na hierarquia. Retome se o paciente disser que “o tique vem do nada”.",
+   "passos": [
+    "Escolha o tique-alvo (o primeiro da hierarquia). Peça ao paciente que o descreva em detalhe: qual parte do corpo se move, como começa, qual é a sequência, como termina, qual é o som, e quais músculos participam. Se o paciente não souber, peça que faça o tique diante de um espelho e descreva o que vê.",
+    "Registre a descrição por escrito, em palavras do paciente, para usar na folha de percepção. Se houver mais de um tique, descreva um de cada vez.",
+    "Faça a detecção da resposta: durante a sessão, converse sobre outro assunto e peça ao paciente que levante a mão ou diga “tique” cada vez que fizer o tique. O terapeuta e os pais contam as detecções e também contam os tiques que o paciente não notou. Use o espelho no início e depois pratique sem espelho.",
+    "Elogie as detecções corretas. Quando o paciente deixar de perceber, aponte o tique de forma gentil e neutra, sem críticas. Registre quantos tiques o paciente percebeu e quantos escaparam, e avance quando ele perceber a maior parte deles.",
+    "Passe à detecção do aviso: pergunte o que o paciente sente imediatamente antes do tique (aperto, coceira, pressão, calor, impulso). Peça que localize a sensação no corpo e a descreva. Se não perceber nada, trabalhe os primeiros movimentos do tique (por exemplo, o início da contração).",
+    "Treine com a técnica da atenção plena: o paciente fecha os olhos ou olha à frente, escaneia o corpo e anota o momento em que a sensação aparece. Use a mesma folha nas tarefas de casa.",
+    "Peça que os pais ajudem a notar o tique de forma discreta (um sinal combinado, como um toque leve no ombro), e apenas durante a prática, e não o dia todo.",
+    "Peça que o paciente pratique em casa por 10 minutos, todos os dias, com espelho, anotando quantas vezes percebeu o aviso antes do tique."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Vamos descrever o seu tique do pescoço. O que acontece no corpo quando você faz?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "A cabeça vai para a direita e para trás, rapidinho, e o ombro sobe junto."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "E antes disso, você sente algo?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Sinto uma tensão aqui no pescoço, como se pedisse para mexer."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Perfeito. Esse aperto é o aviso. Nesta semana, a sua tarefa é perceber o aviso e anotar quantas vezes você sentiu antes do tique. Ainda não precisa fazer nada com ele, só notar."
+    }
+   ],
+   "cuidados": [
+    "Não faça críticas quando o paciente deixar de perceber o tique. A percepção é uma habilidade a aprender.",
+    "Em crianças menores, use jogos e linguagem simples, e ensine os pais a participar.",
+    "A atenção aos tiques pode aumentá-los por algum tempo. Avise o paciente de que isso é esperado e passa.",
+    "Em pacientes que não percebem o aviso, considere ERP ou outra estratégia, e confirme o diagnóstico.",
+    "Evite longas sessões de espelho que causem cansaço ou vergonha. Pratique em blocos curtos."
+   ],
+   "versao_curta": "Em 3 minutos: “Descreva o seu tique. Antes dele, o que você sente? Em que parte do corpo? Nesta semana, tente notar o aviso e anote quantas vezes percebeu”.",
+   "materiais": [
+    "percepcao-tiques"
+   ]
+  },
+  {
+   "id": "resposta-competitiva",
+   "nome": "Treino de resposta competitiva",
+   "tambem_chamada": [
+    "Competing response training",
+    "Reversão de hábito",
+    "Movimento incompatível com o tique"
+   ],
+   "o_que_e": "Técnica central da CBIT. Quando o paciente percebe o aviso do tique ou o início do movimento, faz um movimento discreto, incompatível com o tique, e o mantém por cerca de um minuto ou até a urgência diminuir. O movimento escolhido usa os músculos opostos aos do tique e precisa ser possível de manter em qualquer situação sem chamar atenção. Com a prática, o aviso perde força e o tique diminui, porque o alívio deixa de seguir o tique.",
+   "quando_usar": "Depois que o paciente percebe o tique e o aviso (treino de percepção), na segunda sessão ou assim que a percepção estiver clara. Aplique a cada tique da hierarquia, um de cada vez.",
+   "passos": [
+    "Revise a descrição do tique e do aviso (folha de percepção). Escolha a resposta competitiva junto com o paciente, seguindo três critérios: é incompatível com o tique (usa os músculos opostos ou impede o movimento), é discreta (os outros não notam) e pode ser mantida por pelo menos 1 minuto em qualquer lugar.",
+    "Dê exemplos conforme o tique. Piscar: olhar fixo em um ponto e piscar de forma suave, lenta e deliberada, a cada 3 a 5 segundos. Movimentos de cabeça: tensionar levemente o pescoço, queixo para baixo e olhar em frente. Encolher os ombros: baixar os ombros e pressionar os braços contra o corpo. Careta ou movimentos de boca: manter a boca fechada, lábios suavemente unidos, e respirar pelo nariz. Pigarro ou fungadas: respirar devagar e fundo pelo diafragma. Movimento de braço ou de mão: apertar a mão contra a coxa ou cruzar os braços. Palavras ou sons: respirar devagar e falar em voz normal e baixa, com ritmo lento.",
+    "Mostre a resposta e peça que o paciente a faça na frente do espelho, sentindo a tensão dos músculos opostos e conferindo que não chama atenção. Ajuste até ficar confortável.",
+    "Treine o uso na sessão: peça ao paciente que faça o tique e, ao sentir o aviso, faça a resposta competitiva por 1 minuto, mantendo a respiração calma e o contato visual. Se o aviso voltar, reinicie.",
+    "Simule situações reais: conversar, ler, usar o celular, estar à mesa. O paciente faz a resposta em cada uma, sem interromper a atividade. Peça nota de 0 a 10 para a urgência antes e depois.",
+    "Combine a prática diária: 10 minutos por dia, preferencialmente em três blocos de cerca de 3 minutos, e uso real todas as vezes que perceber o aviso. Os pais ajudam com lembretes gentis e elogios.",
+    "Na sessão seguinte, revise: quantas vezes usou, o que aconteceu com a urgência e com os tiques, o que dificultou. Ajuste a resposta se for incômoda ou chamar atenção.",
+    "Quando o tique-alvo diminuir, incorpore o próximo da hierarquia com a mesma sequência (descrição, percepção, resposta). Mantenha a prática do primeiro por mais algumas semanas.",
+    "Explique que a resposta não precisa ser perfeita e que cada vez que o paciente a usa o ganho se acumula."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Quando você sentir o aperto no pescoço, em vez de mexer a cabeça, vamos fazer o contrário: queixo levemente para baixo e músculos do pescoço firmes, olhando para a frente. Segure por um minuto ou até o aperto diminuir."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Fica meio estranho."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "No começo, sim. Ninguém consegue perceber de fora. Vamos tentar aqui. Quando o aviso aparecer, você faz o movimento e eu conto até 60 com você."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Já passou um pouco o aperto."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É exatamente isso que queremos ver: o aperto passa sozinho, sem o tique. Cada vez que você faz isso, o aviso fica mais fraco."
+    }
+   ],
+   "cuidados": [
+    "A resposta competitiva não deve ser dolorosa, forçada nem visível. Se causar dor ou tensão excessiva, escolha outra.",
+    "Não use como punição nem como exigência de que o paciente nunca tenha tiques. Praticar é o objetivo, e os tiques que escaparem não são fracasso.",
+    "Em tiques de movimentos amplos ou com risco (pancadas, chutes), proteja primeiro o paciente e combine o fármaco quando necessário.",
+    "Em tiques vocais, escolha respostas que não atrapalhem a respiração ou a fala e que sejam seguras.",
+    "Se o paciente relata que a urgência aumenta muito e não passa, avalie ansiedade e considere ERP ou fármaco."
+   ],
+   "versao_curta": "Em 3 minutos: “Quando sentir o aviso, faça o movimento contrário ao do tique, bem discreto, por um minuto ou até o aviso passar. Pratique 10 minutos por dia e use sempre que o aviso aparecer”.",
+   "materiais": [
+    "resposta-competitiva"
+   ]
+  },
+  {
+   "id": "recompensas-apoio",
+   "nome": "Sistema de recompensas e apoio dos pais",
+   "tambem_chamada": [
+    "Reforço positivo",
+    "Pais como treinadores",
+    "Quadro de prática"
+   ],
+   "o_que_e": "Estratégia que organiza o reforço do esforço do paciente em praticar e orienta os pais a atuar como apoio. Pais elogiam e recompensam a prática (e não a ausência de tiques), oferecem lembretes calmos e evitam repreensão, comentários e pressão. O objetivo é sustentar a motivação, que costuma ser a maior dificuldade da CBIT, e proteger a relação entre pais e filho.",
+   "quando_usar": "Desde a segunda sessão, em crianças e adolescentes. Em adultos, o apoio de um parceiro ou amigo pode ter papel semelhante. Retome quando a prática cair.",
+   "passos": [
+    "Explique aos pais que o tratamento depende de prática diária e que o papel deles é ajudar o paciente a praticar, e não vigiar os tiques. Combine que os tiques em si não serão motivo de comentário, reprimenda ou castigo.",
+    "Defina o que será reforçado: praticar a resposta competitiva por 10 minutos por dia, usar a resposta em situações reais, preencher o diário, ir às sessões. Deixe claro que a recompensa é pelo esforço.",
+    "Monte com o paciente uma lista de recompensas: pequenas (tempo de jogo, escolher o jantar, passeio, adesivo) e maiores (programa especial, um presente combinado). Use o que o paciente valoriza. Combine pontos por dia de prática e uma tabela de trocas.",
+    "Combine uma rotina diária de prática com um dos pais (cerca de 10 minutos, de preferência no mesmo horário), com elogio imediato e específico (“gostei de como você manteve a postura quando sentiu o aviso”).",
+    "Combine como o pai ou a mãe vai lembrar: um sinal discreto e positivo (“lembra do que combinamos?”), uma vez, sem insistir, e nunca na frente dos outros. Evite perguntas como “você já parou?”.",
+    "Oriente sobre o que evitar: comentar, imitar, corrigir, castigar, tirar privilégios por tiques, pedir que o filho “segure” em situações sociais.",
+    "Revise na sessão a tabela de prática e as recompensas, ajustando metas quando a prática for difícil. Em adolescentes, reduza a supervisão e dê mais autonomia.",
+    "Cuide também do cansaço e da ansiedade dos pais, que podem ser altos. Oferecer um espaço de conversa e orientação melhora a adesão."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "O seu papel é de treinador. Fique perto na hora da prática, elogie o esforço e ajude a lembrar, sem falar dos tiques em si. Quando ele fizer o exercício, diga o que gostou."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Mas eu fico nervosa quando ele faz o tique na frente dos outros."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "É natural, e muitos pais sentem isso. Vamos pensar juntos em como você pode agir nesses momentos sem chamar atenção para o tique. Posso ensinar um sinal discreto que vocês dois combinam."
+    }
+   ],
+   "cuidados": [
+    "Não vincule a recompensa à ausência de tiques. Isso gera culpa e pode piorar os tiques.",
+    "Evite que as recompensas virem moeda de pressão. Se a prática se torna fonte de briga, reduza as exigências.",
+    "Pais que acham que o tique é “manha” precisam de mais psicoeducação antes de começar.",
+    "Em adolescentes, respeite a privacidade e o desejo de autonomia. O jovem decide como e quando contar para os amigos.",
+    "Em famílias com conflito, trabalhe primeiro a comunicação, em intervenção familiar, antes de depender dos pais como apoio."
+   ],
+   "versao_curta": "Em 3 minutos: “Elogie e recompense o esforço de praticar, e não os tiques. Combine um lembrete calmo, uma vez ao dia, sem comentar os tiques. Escolham juntos uma recompensa pela prática da semana”.",
+   "materiais": [
+    "recompensas-tiques",
+    "guia-familia-tiques"
+   ]
+  },
+  {
+   "id": "relaxamento-tiques",
+   "nome": "Treino de relaxamento e respiração",
+   "tambem_chamada": [
+    "Respiração diafragmática",
+    "Relaxamento muscular progressivo",
+    "Redução da tensão que piora os tiques"
+   ],
+   "o_que_e": "Treino de técnicas que reduzem a tensão do corpo e a ansiedade, que costumam aumentar os tiques. Inclui respiração diafragmática e relaxamento muscular progressivo, e pode ser usado quando o paciente percebe tensão crescente. Não trata os tiques diretamente, mas diminui o estado que os agrava e dá ao paciente mais uma ferramenta.",
+   "quando_usar": "Em torno das sessões 4 a 7, em pacientes com tensão ou ansiedade que parece piorar os tiques, ou quando a prática de resposta competitiva gera muito esforço. Pode ser usado antes, durante ou depois de situações difíceis (provas, apresentações).",
+   "passos": [
+    "Explique a ligação: tensão no corpo e preocupação aumentam os tiques. Relaxar diminui a tensão e dá ao paciente mais controle. Peça que o paciente identifique em que situações sente mais tensão.",
+    "Ensine a respiração diafragmática: sentado, uma mão no peito e outra na barriga. Inspirar pelo nariz contando até 4, levando o ar para a barriga (a mão da barriga sobe). Soltar pela boca, lentamente, contando até 6. Repetir por 3 a 5 minutos. Peça que pratique diariamente.",
+    "Ensine o relaxamento muscular progressivo, em grupos de músculos: mãos e braços, rosto, pescoço e ombros, tronco, pernas e pés. Para cada grupo, tensionar por cerca de 5 segundos e soltar por 10 a 15 segundos, percebendo a diferença entre tensão e relaxamento. Comece com 10 a 15 minutos e reduza para versões curtas.",
+    "Evite tensionar músculos de tiques de forma que provoque o tique. Quando isso acontecer, pule o grupo ou use apenas o relaxamento sem tensão.",
+    "Associe o relaxamento a uma palavra-chave (por exemplo, “calma”) e treine o relaxamento breve (3 respirações lentas), para usar em situações reais sem chamar atenção.",
+    "Combine a prática: 5 a 10 minutos por dia, no mesmo horário (por exemplo, antes de dormir). Use uma gravação guiada, se for útil.",
+    "Use o relaxamento antes de situações difíceis (provas, apresentações) e depois delas. Peça nota de tensão de 0 a 10 antes e depois.",
+    "Revise na sessão seguinte: o que o paciente notou na tensão e nos tiques, e ajuste o método."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Coloque uma mão no peito e outra na barriga. Respire pelo nariz contando até 4 e perceba a mão da barriga subir. Agora solte devagar pela boca, contando até 6."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Ficou mais calmo."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Esse é o objetivo. Quando você notar a tensão aumentando, três respirações assim ajudam a baixar o ritmo. Quer praticar uma vez por dia, antes de dormir?"
+    }
+   ],
+   "cuidados": [
+    "O relaxamento ajuda, mas não substitui a resposta competitiva. Mantenha o foco no treino principal.",
+    "Em crianças pequenas, use jogos e imagens (assoprar um balão, soprar uma vela).",
+    "Em pacientes ansiosos, a atenção ao corpo pode aumentar a ansiedade. Ofereça versões curtas.",
+    "Não prometa que relaxar elimina os tiques.",
+    "Se o paciente tem ansiedade importante, trate o quadro de ansiedade de forma específica."
+   ],
+   "versao_curta": "Em 2 minutos: “Respire pelo nariz contando até 4 e solte devagar pela boca contando até 6, por 3 a 5 vezes. Faça isso quando sentir tensão e antes de dormir”.",
+   "materiais": [
+    "relaxamento-tiques"
+   ]
+  },
+  {
+   "id": "erp-tiques",
+   "nome": "Exposição com prevenção de resposta (ERP) para tiques",
+   "tambem_chamada": [
+    "ERP",
+    "Exposição à urgência premonitória",
+    "Prática de supressão com habituação"
+   ],
+   "o_que_e": "Variante da terapia comportamental em que o paciente pratica ficar com a urgência premonitória sem fazer o tique, por períodos progressivos, em sessões estruturadas. A urgência sobe, mantém-se e diminui sozinha, o que ensina que ela é suportável e que o tique não é necessário para o alívio. A ERP não exige uma resposta competitiva e pode ser útil quando o paciente tem dificuldade com a resposta competitiva ou prefere a abordagem de exposição (Verdellen 2004).",
+   "quando_usar": "Como alternativa à CBIT padrão, quando o paciente percebe bem a urgência mas não tolera ou não aprende a resposta competitiva, em adolescentes e adultos motivados, e em formatos guiados pela internet. Evite em quem tem pouca percepção da urgência.",
+   "passos": [
+    "Explique o modelo da urgência e do alívio. Diga que o objetivo é ficar com a sensação desconfortável, sem fazer o tique, e observar o que acontece com ela, o que mostra que ela diminui sozinha.",
+    "Mapeie a urgência e escolha o tique-alvo. Peça ao paciente que descreva a sensação e a dê nota de 0 a 10.",
+    "Defina períodos de supressão em sessão: comece com 5 a 10 minutos, em um local calmo, sem distrações. O paciente tenta não fazer o tique e registra a urgência a cada minuto (0 a 10), enquanto o terapeuta conta os tiques que escaparam.",
+    "Mostre o gráfico da urgência: em geral ela sobe no início, mantém-se e diminui com o tempo. Pergunte o que o paciente percebeu.",
+    "Aumente progressivamente os períodos (por exemplo, 10, 15 e 20 minutos) e acrescente situações realistas (estudar, assistir TV, conversar). Mantenha o registro.",
+    "Combine a prática em casa: sessões de 10 a 20 minutos, uma a duas vezes por dia, com registro da urgência e dos tiques que escaparam. Combine o apoio dos pais.",
+    "Revise as notas de urgência na sessão seguinte, aponte as reduções e discuta o que dificultou a prática. Ajuste a duração e as situações.",
+    "Quando o tique-alvo diminuir, passe ao próximo da hierarquia. Combine com relaxamento e intervenção funcional, quando for útil."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Agora vamos tentar ficar com o aperto, sem fazer o tique, por 5 minutos. A cada minuto, você me diz de 0 a 10 quanto está incomodando."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Está em 7. Muito forte."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Fique mais um minuto e me diga de novo. Isso é normal no começo."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Agora está em 5."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Viu? A sensação diminuiu sozinha, sem o tique. Esse é o aprendizado."
+    }
+   ],
+   "cuidados": [
+    "Não use em tiques com risco de lesão ou dor intensa, sem controle de segurança.",
+    "Pacientes com muita ansiedade ou com TOC podem achar a exposição difícil. Ofereça apoio e ritmo gradual.",
+    "A supressão prolongada pode ser cansativa e, em alguns casos, levar a mais tiques depois. Combine pausas e avalie o efeito rebote.",
+    "A ERP exige motivação e tempo. Se o paciente não consegue praticar, volte à CBIT padrão.",
+    "Evite exigir a ausência total de tiques. O objetivo é a redução e a tolerância à urgência."
+   ],
+   "versao_curta": "Em 3 minutos: “Escolha um tique, fique com o aviso sem fazer o tique por 5 a 10 minutos e dê nota de 0 a 10 a cada minuto. Você vai ver que o aviso diminui sozinho. Repita todos os dias”.",
+   "materiais": [
+    "percepcao-tiques"
+   ]
+  },
+  {
+   "id": "escola-ambiente",
+   "nome": "Orientação da escola e do ambiente social",
+   "tambem_chamada": [
+    "Carta para a escola",
+    "Adaptações escolares",
+    "Manejo de estigma e bullying"
+   ],
+   "o_que_e": "Conjunto de ações para que professores, colegas e outras pessoas entendam os tiques e não os tratem como mau comportamento. Inclui carta explicativa, adaptações pontuais (pausas, tempo extra, saída discreta da sala, local de prova mais calmo) e orientação ao paciente sobre o que contar aos amigos. Reduz o estresse, a cobrança e o bullying, que pioram os tiques e o humor.",
+   "quando_usar": "Quando os tiques aparecem na escola ou no trabalho e causam reprimenda, bullying, queda no rendimento ou evitação. Use desde as primeiras sessões, junto com a intervenção funcional.",
+   "passos": [
+    "Pergunte ao paciente e aos pais como é a escola ou o trabalho: o que os outros sabem sobre os tiques, como reagem, o que acontece em provas, apresentações e momentos de silêncio. Pergunte se o paciente quer que o assunto seja abordado.",
+    "Combine com o paciente quem contará o quê e a quem: professor, coordenação, colegas. Em adolescentes, o paciente decide o grau de exposição.",
+    "Escreva com os pais uma carta para a escola, em linguagem simples: o que são tiques, que são involuntários, que repreender piora, quais adaptações ajudam (pausas, local calmo em provas, tempo extra quando necessário) e a quem recorrer.",
+    "Se houver autorização, converse com o professor ou a coordenação por telefone ou videochamada, e ofereça orientação sobre como explicar aos colegas.",
+    "Ensine o paciente a responder a perguntas e provocações com uma frase curta e firme (“é um tique, é involuntário, não é contagioso”), e a se afastar quando necessário.",
+    "Em caso de bullying, oriente a escola e os pais, registre os episódios e acione os recursos da escola (coordenação, orientação educacional). Avalie o efeito emocional e encaminhe quando necessário.",
+    "Se o desempenho está afetado, peça uma avaliação pedagógica e, quando indicado, um plano de ensino individualizado, e discuta o direito a adaptações. O psiquiatra pode emitir relatório.",
+    "No trabalho, em adultos, discuta a revelação do diagnóstico a colegas e chefes, e orientações sobre ajustes razoáveis quando necessários."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Na escola, como os professores reagem quando você tem um tique durante a aula?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Uma professora me manda parar. Os colegas riem."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Isso machuca e piora os tiques. Podemos escrever uma carta para a escola explicando que os tiques são involuntários e o que ajuda. Você gostaria de contar algo aos seus colegas ou prefere que a escola cuide disso?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu prefiro que a professora fale, mas sem me expor."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Combinado. Vamos incluir isso na carta."
+    }
+   ],
+   "cuidados": [
+    "Respeite a decisão do paciente de contar ou não. A revelação forçada pode gerar mais estigma.",
+    "A carta não deve dar a impressão de que o paciente precisa de isenção de tarefas. Peça adaptações específicas.",
+    "Evite exposição pública de informações médicas. Compartilhe só o necessário.",
+    "Em bullying persistente, acione a escola e, se preciso, os órgãos de proteção, além do apoio psicológico.",
+    "Em adultos, avalie o risco de discriminação antes de revelar o diagnóstico no trabalho."
+   ],
+   "versao_curta": "Em 3 minutos: “Quem na escola sabe sobre os tiques? Como reagem? O que você gostaria que mudasse? Vamos escrever uma carta curta explicando que são involuntários e o que ajuda”.",
+   "materiais": [
+    "carta-escola"
+   ]
+  },
+  {
+   "id": "comorbidades-tiques",
+   "nome": "Manejo de TDAH, TOC e ansiedade junto com os tiques",
+   "tambem_chamada": [
+    "Tratar o que mais atrapalha",
+    "Ordem do tratamento nas comorbidades"
+   ],
+   "o_que_e": "Estratégia para identificar e tratar as comorbidades que acompanham os tiques (TDAH, TOC, ansiedade, depressão, dificuldades de aprendizagem, irritabilidade), muitas vezes mais incapacitantes do que os próprios tiques. Define o que tratar primeiro, como combinar fármacos e psicoterapias e como ajustar a CBIT quando o paciente tem atenção reduzida, obsessões ou ansiedade alta.",
+   "quando_usar": "Na avaliação inicial e em toda reavaliação. Use quando a CBIT não evolui, quando o prejuízo é maior do que os tiques explicam ou quando há dúvidas sobre a ordem do tratamento.",
+   "passos": [
+    "Avalie as comorbidades na primeira sessão: atenção e hiperatividade (SNAP-IV), obsessões e compulsões (Y-BOCS ou CY-BOCS), ansiedade (GAD-7 ou SCARED), humor (PHQ-9 ou CDI), raiva e irritabilidade, problemas de aprendizagem e de sono.",
+    "Pergunte o que mais atrapalha a vida do paciente: tiques, atenção, obsessões, humor ou relações. Trate primeiro o que causa mais prejuízo e sofrimento e o que impede o tratamento dos demais.",
+    "Em TDAH, o tratamento do TDAH (treino dos pais, adaptações escolares, fármacos) costuma vir primeiro ou em paralelo, porque a CBIT exige atenção e prática. Estimulantes costumam ser usados com acompanhamento dos tiques, e alfa-2 agonistas (guanfacina, clonidina) tratam os dois problemas.",
+    "Em TOC, use a TCC com ERP para obsessões e compulsões, e a CBIT para os tiques. Em geral, trate primeiro o que mais prejudica. Evite confundir compulsões (feitas para reduzir ansiedade ligada a uma ideia) com tiques complexos (movimentos sem ideia associada).",
+    "Em ansiedade, incorpore relaxamento, exposição gradual e treino dos pais. Avalie se a ansiedade está piorando os tiques e se justifica um fármaco.",
+    "Em depressão e baixa autoestima, avalie o impacto do estigma e do bullying. Considere psicoterapia específica e, quando indicado, fármaco.",
+    "Ajuste a CBIT à comorbidade: sessões mais curtas e mais estruturadas em TDAH, uso de lembretes visuais, apoio dos pais e divisão da prática em blocos pequenos.",
+    "Revise o quadro e o fármaco a cada sessão. Registre mudanças na gravidade dos tiques e das comorbidades."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Você tem tiques, mas também me contou que tem muita dificuldade de prestar atenção na aula e fica muito nervoso nas provas. O que mais atrapalha você hoje?"
+    },
+    {
+     "quem": "paciente",
+     "texto": "A atenção. Os tiques eu aguento mais."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Então vamos cuidar bem da atenção, com o seu médico e com a escola, e usar a CBIT para os tiques que mais incomodam, em sessões curtas. Assim você consegue praticar melhor."
+    }
+   ],
+   "cuidados": [
+    "Não suponha que os tiques sejam o problema principal. Pergunte sempre o que mais atrapalha.",
+    "Em TDAH e tiques, o fármaco é decidido pelo médico, com acompanhamento dos tiques e do uso de estimulantes.",
+    "Evite confundir tiques com compulsões e com estereotipias do autismo.",
+    "Se a ansiedade, o TOC ou a depressão são graves, trate-os antes ou junto, com tratamento específico.",
+    "Em crianças, avalie também o impacto na família e o estresse dos pais."
+   ],
+   "versao_curta": "Em 3 minutos: “Além dos tiques, há problemas de atenção, preocupações ou rituais? O que mais atrapalha a vida? Trate primeiro o que mais prejudica e combine os tratamentos”.",
+   "materiais": []
+  },
+  {
+   "id": "prevencao-recaida-tiques",
+   "nome": "Manutenção e prevenção de piora",
+   "tambem_chamada": [
+    "Plano de manutenção",
+    "Sessões de reforço",
+    "O que fazer quando os tiques pioram"
+   ],
+   "o_que_e": "Procedimento que consolida o que o paciente aprendeu e prepara o que fazer quando os tiques piorarem. Tiques têm curso que oscila, com fases de melhora e de piora, e muitas pioras vêm de estresse, doença, mudança de rotina ou fim da prática. O plano mantém uma prática mínima, combina sinais de alerta e define quando retomar o treino ou procurar ajuda.",
+   "quando_usar": "A partir da sessão 7 e nas sessões de reforço, e sempre que o paciente tiver piora ou receber alta do tratamento.",
+   "passos": [
+    "Revise o ganho: compare a gravidade atual dos tiques (YGTSS ou escala de gravidade global) com a linha de base. Peça ao paciente e à família que descrevam o que melhorou na rotina e nas relações.",
+    "Pergunte o que mais ajudou (percepção, resposta competitiva, relaxamento, apoio dos pais, mudanças no ambiente) e o que o paciente quer manter.",
+    "Explique que os tiques oscilam e que as pioras são esperadas, sobretudo em períodos de estresse, doença, mudanças e falta de prática. Isso não significa que o tratamento falhou.",
+    "Defina uma prática de manutenção: por exemplo, 5 a 10 minutos por semana de resposta competitiva e relaxamento, e uso real sempre que sentir o aviso.",
+    "Liste os sinais de que os tiques estão piorando (mais frequência, novos tiques, dor, queda na escola ou no trabalho) e os possíveis gatilhos.",
+    "Planeje o que fazer: retomar a prática diária por 2 semanas, rever o diário, rever o ambiente, contar com apoio dos pais e agendar uma sessão de reforço se não houver melhora.",
+    "Combine as sessões de reforço (mensais, por 3 meses) e a data de revisão do plano. Entregue a folha de manutenção.",
+    "Defina quando procurar o médico: tiques novos e intensos, dor ou lesão, piora do humor, queda importante no funcionamento ou dúvida diagnóstica."
+   ],
+   "exemplo_fala": [
+    {
+     "quem": "terapeuta",
+     "texto": "Os seus tiques diminuíram bastante. Vamos pensar no que fazer se piorarem em períodos de prova ou de estresse."
+    },
+    {
+     "quem": "paciente",
+     "texto": "Eu pratico o exercício por duas semanas e volto a anotar no diário."
+    },
+    {
+     "quem": "terapeuta",
+     "texto": "Ótimo. E se, mesmo assim, não melhorar, você me avisa e agendamos uma sessão. A piora é comum e a gente sabe o que fazer."
+    }
+   ],
+   "cuidados": [
+    "Não apresente a alta como cura. Os tiques podem voltar, e o paciente precisa saber como agir.",
+    "Evite que a piora seja entendida como fracasso do paciente ou dos pais.",
+    "Combine uma prática de manutenção realista, curta o bastante para ser mantida.",
+    "Em piora súbita ou com sintomas neurológicos, psiquiátricos ou infecção recente, avalie outras causas.",
+    "Registre o plano por escrito e entregue uma cópia ao paciente e aos pais."
+   ],
+   "versao_curta": "Em 2 minutos: “Os tiques vão e vêm. Quando piorarem, volte a praticar por duas semanas e use o diário. Se não melhorar, me procure para uma sessão de reforço”.",
+   "materiais": [
+    "plano-manutencao-tiques"
+   ]
+  }
+ ],
+ "frases_chave": [
+  {
+   "momento": "Explicação do quadro",
+   "frases": [
+    "Os tiques são movimentos ou sons que o cérebro faz sem a gente querer. Não é manha, nem falta de educação, nem culpa sua.",
+    "Muita gente sente um aviso antes do tique, como uma coceira que pede para mexer. Você sente isso?",
+    "O tique alivia por um instante, e é por isso que o cérebro aprende a repetir. Dá para aprender outra resposta.",
+    "Os tiques pioram com cansaço, empolgação e ansiedade, e melhoram quando você está concentrado em algo de que gosta.",
+    "O tratamento não elimina todos os tiques, mas diminui bastante em muitas pessoas, e o que você aprende fica."
+   ]
+  },
+  {
+   "momento": "Avaliação e hierarquia",
+   "frases": [
+    "Quais são os tiques que mais incomodam você? Algum causa dor ou machucado?",
+    "Em que horas ou situações os tiques são piores? E quando melhoram?",
+    "Como os tiques afetam a escola, o trabalho, os amigos e o sono?",
+    "Vamos listar os tiques e dar uma nota de 0 a 10 para o incômodo de cada um. Qual vamos escolher para começar?",
+    "O que mais atrapalha a sua vida: os tiques, a atenção, os rituais ou a ansiedade?"
+   ]
+  },
+  {
+   "momento": "Treino de percepção e resposta competitiva",
+   "frases": [
+    "Descreva o seu tique: qual parte do corpo se move e como começa?",
+    "Antes do tique, o que você sente? Em que parte do corpo?",
+    "Quando sentir o aviso, faça o movimento contrário ao do tique, bem discreto, por um minuto ou até o aviso passar.",
+    "Se o aviso voltar, recomece. Não precisa ser perfeito, e cada vez que você faz, o aviso fica mais fraco.",
+    "Pratique 10 minutos por dia e use sempre que perceber o aviso."
+   ]
+  },
+  {
+   "momento": "Orientação aos pais",
+   "frases": [
+    "O seu papel é de treinador: elogie o esforço de praticar e deixe de comentar os tiques.",
+    "Pedir para ele parar, comentar ou imitar costuma piorar os tiques. Se precisar lembrar, faça um sinal combinado, uma vez, de modo calmo.",
+    "Recompense a prática, e não a ausência de tiques.",
+    "Vocês também podem se cansar. Conversem comigo se isso pesar.",
+    "Se os tiques piorarem em uma fase de estresse, é esperado. Retomem a prática por duas semanas."
+   ]
+  },
+  {
+   "momento": "Escola, amigos e estigma",
+   "frases": [
+    "Como é na escola? Os professores e os colegas sabem dos tiques?",
+    "Você quer que a escola explique para a turma ou prefere cuidar disso você mesmo?",
+    "Uma frase curta ajuda: “é um tique, é involuntário e não pega”.",
+    "Se alguém provocar, você pode se afastar e avisar a coordenação. Isso é importante.",
+    "Vamos escrever uma carta curta para a escola explicando o que ajuda."
+   ]
+  },
+  {
+   "momento": "Fármaco e comorbidades",
+   "frases": [
+    "O remédio ajuda quando os tiques são fortes ou machucam, e a terapia ensina a controlar. Os dois podem ser combinados.",
+    "Como você tem se sentido com o remédio? Alguma sonolência, aumento de peso ou inquietação?",
+    "Além dos tiques, tem dificuldade de atenção ou muito nervosismo? Vamos cuidar de tudo isso.",
+    "Algum ritual ou ideia fixa que você precisa repetir até se sentir bem?",
+    "Se o tique provocar dor ou machucado, avise logo, para ajustarmos o tratamento."
+   ]
+  },
+  {
+   "momento": "Manutenção",
+   "frases": [
+    "Os tiques vão e vêm. A piora não é fracasso.",
+    "Quando notar que os tiques estão aumentando, volte à prática diária por duas semanas.",
+    "Se não melhorar, agendamos uma sessão de reforço.",
+    "O que mais ajudou você e o que quer manter?",
+    "Quando você notar um tique novo ou uma dor, me avise."
+   ]
+  }
+ ],
+ "na_consulta": {
+  "principio": "A CBIT completa pede terapeuta treinado e 8 sessões, mas o psiquiatra pode usar o essencial em consultas de 15 a 30 minutos: explicar o que são tiques e por que ocorrem, tirar o peso da culpa, orientar os pais (não comentar, não punir, elogiar o esforço), ensinar a percepção do aviso e uma resposta competitiva simples, rever o contexto que piora os tiques e decidir sobre fármaco e comorbidades. Em tiques leves e sem prejuízo, a explicação e o acompanhamento bastam. Em tiques moderados a graves, encaminhe para CBIT completa e associe o fármaco quando indicado.",
+  "roteiro": [
+   {
+    "tempo": "3 min",
+    "acao": "Perguntar sobre os tiques atuais, o impacto (dor, escola, humor, sono) e as situações em que pioram.",
+    "fala": "Como estiveram os tiques? Algum machucou? Em que horas pioram mais?"
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Rever a prática (diário, resposta competitiva) e o que aconteceu com o aviso. Elogiar o esforço.",
+    "fala": "Você conseguiu praticar? Quando percebeu o aviso, o que fez? O que aconteceu depois?"
+   },
+   {
+    "tempo": "5 min",
+    "acao": "Treinar na consulta uma resposta competitiva para um tique, com demonstração e prática por 1 minuto.",
+    "fala": "Vamos praticar agora. Quando sentir o aviso, faça este movimento discreto e segure por um minuto."
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Orientar os pais: lembrete calmo, elogio, recompensa pela prática, sem comentar os tiques.",
+    "fala": "Combine com ele um sinal. Elogie quando praticar e deixe de falar dos tiques o resto do dia."
+   },
+   {
+    "tempo": "4 min",
+    "acao": "Avaliar comorbidades (atenção, rituais, ansiedade) e efeitos adversos de fármacos.",
+    "fala": "E a atenção, o nervosismo, os rituais? O remédio tem causado sono, peso ou inquietação?"
+   },
+   {
+    "tempo": "3 min",
+    "acao": "Combinar a prática da semana, encaminhamento para CBIT completa quando indicado e o retorno.",
+    "fala": "Esta semana, 10 minutos por dia de prática. Se puder, vamos encaminhar para a terapia completa, que ajuda muito."
+   }
+  ],
+  "limites": [
+   "A consulta curta não substitui a CBIT completa. Em tiques moderados a graves, encaminhe para terapeuta treinado.",
+   "Não peça que o paciente “segure” os tiques em consulta como teste. Isso gera vergonha e piora a relação.",
+   "Em dor, lesão ou sofrimento intenso, o fármaco não pode esperar a terapia.",
+   "Em início súbito, atípico ou com sintomas neurológicos, investigue antes de tratar como tique.",
+   "Não use a consulta para discutir culpa dos pais. Concentre-se em orientações práticas."
+  ]
+ },
+ "medidas": [
+  {
+   "nome": "YGTSS (Escala global de gravidade de tiques de Yale)",
+   "escala_id": null,
+   "uso": "Padrão para medir gravidade de tiques motores e vocais, com subescores de número, frequência, intensidade, complexidade e interferência, e escore de prejuízo. Aplicar na linha de base, na semana 8 e nos reforços. Reduções de cerca de 25% a 35% no escore total costumam ser consideradas melhora clinicamente relevante.",
+   "referencia": "Leckman JF, Riddle MA, Hardin MT, et al. The Yale Global Tic Severity Scale: initial testing of a clinician-rated scale of tic severity. J Am Acad Child Adolesc Psychiatry 1989;28(4):566-573.",
+   "onde_obter": "Escala publicada de uso clínico e de pesquisa. Confirme a versão em português e as condições de uso."
+  },
+  {
+   "nome": "PUTS (Escala de urgência premonitória para tiques)",
+   "escala_id": null,
+   "uso": "Avalia a urgência premonitória em crianças e adolescentes a partir de cerca de 10 anos. Ajuda a decidir sobre o treino de percepção e a acompanhar mudanças.",
+   "referencia": "Woods DW, Piacentini J, Himle MB, Chang S. Premonitory Urge for Tics Scale (PUTS): initial psychometric results and examination of the premonitory urge phenomenon in youths with tic disorders. J Dev Behav Pediatr 2005;26(6):397-403.",
+   "onde_obter": "Publicada na referência original. Confirme a versão em português e a permissão de uso."
+  },
+  {
+   "nome": "Contagem de tiques em 5 minutos",
+   "escala_id": null,
+   "uso": "Registro simples feito na sessão e em casa: número de tiques observados em 5 minutos de conversa ou de leitura. Mostra a variação ao longo do tratamento e orienta a prática.",
+   "referencia": "Woods DW, Piacentini JC, Chang SW, et al. Managing Tourette syndrome: a behavioral intervention for children and adults, therapist guide. New York: Oxford University Press; 2008."
+  },
+  {
+   "nome": "CGI (impressão clínica global)",
+   "escala_id": "cgi",
+   "uso": "Impressão global de gravidade e de melhora, útil na consulta curta e para decidir sobre fármaco e encaminhamento.",
+   "referencia": "Guy W. ECDEU assessment manual for psychopharmacology. Rockville: US Department of Health, Education, and Welfare; 1976."
+  },
+  {
+   "nome": "SNAP-IV",
+   "escala_id": "snapiv",
+   "uso": "Rastreio e acompanhamento de TDAH, comórbido em boa parte dos pacientes com tiques e que pode atrapalhar a prática da CBIT.",
+   "referencia": "Swanson JM, Kraemer HC, Hinshaw SP, et al. Clinical relevance of the primary findings of the MTA: success rates based on severity of ADHD and ODD symptoms at the end of treatment. J Am Acad Child Adolesc Psychiatry 2001;40(2):168-179."
+  },
+  {
+   "nome": "Y-BOCS",
+   "escala_id": "ybocs",
+   "uso": "Avaliação de obsessões e compulsões em pacientes com tiques e suspeita de TOC. Em crianças, usa-se a versão infantil (CY-BOCS).",
+   "referencia": "Goodman WK, Price LH, Rasmussen SA, et al. The Yale-Brown Obsessive Compulsive Scale. I. Development, use, and reliability. Arch Gen Psychiatry 1989;46(11):1006-1011."
+  },
+  {
+   "nome": "SDQ",
+   "escala_id": "sdq",
+   "uso": "Rastreio breve de sintomas emocionais, de conduta, hiperatividade e problemas com colegas em crianças e adolescentes com tiques.",
+   "referencia": "Goodman R. The Strengths and Difficulties Questionnaire: a research note. J Child Psychol Psychiatry 1997;38(5):581-586."
+  }
+ ],
+ "dificuldades": {
+  "resistencias": [
+   {
+    "situacao": "O paciente não percebe o aviso do tique",
+    "manejo": "Volte ao treino de percepção, com espelho e atenção ao corpo. Se não houver urgência perceptível, use a ERP ou considere o fármaco. Confirme que os movimentos são tiques e não outros movimentos."
+   },
+   {
+    "situacao": "O tique aumenta quando o paciente presta atenção nele",
+    "manejo": "Avise que isso é esperado no início e passa. Pratique em blocos curtos e use atividades de distração para treinar a resposta."
+   },
+   {
+    "situacao": "O paciente não pratica em casa",
+    "manejo": "Investigue o que atrapalha (vergonha, cansaço, rotina, desânimo). Simplifique (3 minutos, 3 vezes por dia), use lembretes e recompensas e envolva os pais. Peça a prática na sessão também."
+   },
+   {
+    "situacao": "A criança ou o adolescente recusa o tratamento",
+    "manejo": "Pergunte o que mais incomoda e use esse alvo como motivação. Valide a vontade de não fazer. Ofereça escolha (qual tique tratar, como praticar) e use sessões curtas e linguagem leve."
+   },
+   {
+    "situacao": "Os pais cobram, repreendem ou comentam os tiques",
+    "manejo": "Explique o efeito (piora dos tiques) e ofereça alternativas concretas: elogio, sinal discreto e momento de prática. Trabalhe a ansiedade dos pais e, se necessário, a comunicação familiar."
+   },
+   {
+    "situacao": "A resposta competitiva é visível, dolorosa ou chama atenção",
+    "manejo": "Escolha outro movimento, mais discreto e confortável, e reduza a tensão. Treine diante do espelho e peça opinião do paciente."
+   },
+   {
+    "situacao": "Novos tiques aparecem quando o primeiro melhora",
+    "manejo": "É comum e faz parte do curso. Acrescente o novo tique à hierarquia, repita o método e reforce que o paciente já tem as ferramentas."
+   },
+   {
+    "situacao": "Início súbito, muito dramático ou diferente dos tiques típicos",
+    "manejo": "Considere tiques funcionais, outros transtornos de movimento ou causas neurológicas. Avalie estresse, uso de redes sociais e fatores psicológicos, e peça avaliação especializada. A CBIT padrão pode não ser a melhor abordagem."
+   },
+   {
+    "situacao": "Tiques que machucam ou impedem a vida",
+    "manejo": "Avalie o uso de fármaco (aripiprazol, risperidona) e proteja o paciente. A CBIT pode ser feita em paralelo."
+   }
+  ],
+  "erros": [
+   "Pedir ao paciente que pare de fazer tiques, repreender ou castigar.",
+   "Tratar os tiques como problema psicológico, sem explicar a base neurobiológica e a lógica do tratamento.",
+   "Pular o treino de percepção e passar direto à resposta competitiva.",
+   "Escolher resposta competitiva dolorosa, longa demais ou visível.",
+   "Prometer eliminação dos tiques.",
+   "Ignorar TDAH, TOC, ansiedade e depressão, que costumam ser mais prejudiciais do que os tiques.",
+   "Esquecer de envolver os pais, de orientar a escola e de combinar o reforço.",
+   "Confundir tiques com compulsões ou com estereotipias.",
+   "Encerrar sem plano de manutenção e sem avisar que os tiques oscilam."
+  ]
+ },
+ "farmaco": {
+  "interacao": "A CBIT é recomendada como tratamento inicial em tiques com prejuízo, e o fármaco entra quando os tiques são graves, causam dor ou lesão, ou não respondem à terapia, ou quando não há terapeuta treinado. Os dois podem ser combinados, e os ensaios de CBIT permitiram pacientes em uso estável de fármaco. Entre os fármacos para tiques, aripiprazol e risperidona têm a melhor evidência entre os antipsicóticos, e clonidina e guanfacina têm efeito menor e são úteis quando há TDAH (Pringsheim 2019; Roessner 2022). Os efeitos adversos (ganho de peso, sedação, acatisia) são um motivo importante para preferir a CBIT ou reduzir a dose depois do treino. Comorbidades como TDAH e TOC têm tratamento próprio.",
+  "combinacoes": [
+   {
+    "condicao": "Tiques e Tourette",
+    "tipo": "sequencial",
+    "titulo": "CBIT primeiro em tiques leves a moderados, fármaco em tiques graves ou resistentes",
+    "texto": "As diretrizes recomendam oferecer a intervenção comportamental como tratamento inicial para tiques com prejuízo (Pringsheim 2019; Andrén 2022). O fármaco entra quando os tiques são graves, causam dor ou lesão, não respondem à CBIT ou quando não há acesso à terapia. Escolha o fármaco conforme as comorbidades e os efeitos adversos esperados.",
+    "farmacos": [
+     "aripiprazol",
+     "risperidona",
+     "clonidina",
+     "guanfacina"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "Tiques e Tourette",
+    "tipo": "sinergia",
+    "titulo": "Fármaco e CBIT juntos em tiques graves",
+    "texto": "Em tiques graves, o fármaco reduz os tiques mais rápido, e a CBIT ensina uma habilidade que permanece e pode permitir reduzir a dose depois. Nos ensaios de CBIT, os pacientes puderam manter doses estáveis de fármaco durante o tratamento. Comece pelo tique que mais incomoda e reavalie a necessidade de fármaco depois de cada ciclo.",
+    "farmacos": [
+     "aripiprazol",
+     "risperidona",
+     "haloperidol",
+     "tetrabenazina"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "Tiques e Tourette",
+    "tipo": "cuidado",
+    "titulo": "Efeitos adversos dos antipsicóticos e redução de dose",
+    "texto": "Ganho de peso, sedação, acatisia, sintomas extrapiramidais e alterações metabólicas e de prolactina limitam o uso prolongado de antipsicóticos em crianças e adolescentes. Monitore peso, glicemia, lipídios e movimentos. Uma boa resposta à CBIT pode permitir reduzir a dose ou suspender o fármaco com acompanhamento.",
+    "farmacos": [
+     "risperidona",
+     "aripiprazol",
+     "haloperidol"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "TDAH",
+    "tipo": "cuidado",
+    "titulo": "TDAH com tiques",
+    "texto": "Em TDAH com tiques, o tratamento do TDAH costuma ser prioridade, porque a atenção e o comportamento prejudicam mais a vida do paciente e a prática da CBIT. Os alfa-2 agonistas (guanfacina, clonidina) e o metilfenidato são opções usadas, com acompanhamento dos tiques; a atomoxetina é outra alternativa. Use a CBIT para os tiques e o treino dos pais para o TDAH.",
+    "farmacos": [
+     "guanfacina",
+     "clonidina",
+     "metilfenidato",
+     "atomoxetina"
+    ],
+    "classes": []
+   },
+   {
+    "condicao": "TOC",
+    "tipo": "potencializacao",
+    "titulo": "TOC com tiques",
+    "texto": "Quando o TOC e os tiques coexistem, trate o TOC com TCC e ERP, com ISRS se necessário, e os tiques com CBIT. A potencialização com antipsicótico em dose baixa é usada em TOC com tiques, com monitoramento dos efeitos adversos. Defina o foco pelo que mais prejudica a vida do paciente.",
+    "farmacos": [
+     "fluoxetina",
+     "sertralina",
+     "fluvoxamina",
+     "aripiprazol",
+     "risperidona"
+    ],
+    "classes": []
+   }
+  ]
+ },
+ "formacao": {
+  "caminho": "A formação em CBIT é curta e prática. Parte do manual de Woods e colaboradores (Managing Tourette syndrome: a behavioral intervention for children and adults, 2008), de cursos de treinamento (em geral online, em inglês, oferecidos por associações como a Tourette Association of America) e de supervisão de casos. É importante ter base em TCC e em manejo de comorbidades (TDAH, TOC, ansiedade). Psicólogos, psiquiatras, neuropediatras e terapeutas ocupacionais com formação clínica podem ser treinados.",
+  "supervisao": "A supervisão de casos, com revisão do diário, da hierarquia e das respostas competitivas, ajuda a ajustar o método e a escolher respostas discretas. Procure supervisão em serviços de neuropsiquiatria infantil e de transtornos do espectro obsessivo-compulsivo.",
+  "regulamentacao": "No Brasil a psicoterapia não tem lei específica de regulamentação. Psicólogos e psiquiatras são os profissionais reconhecidos pelos respectivos conselhos (CFP e CFM). Confira o registro profissional e pergunte se o terapeuta tem formação específica em CBIT ou em terapia comportamental para tiques.",
+  "onde_encontrar": "Ambulatórios de tiques, de neuropsiquiatria infantil e de TOC em hospitais universitários, serviços-escola de psicologia, clínicas de TCC e de terapia comportamental, e associações de pacientes e familiares, que orientam sobre serviços. Ao encaminhar, pergunte se o serviço usa um protocolo estruturado (percepção, resposta competitiva, intervenção funcional) e se envolve os pais.",
+  "sus": "A CBIT é pouco disponível no SUS. Serviços de saúde mental infantojuvenil (CAPSi), ambulatórios universitários e programas de pesquisa podem oferecê-la. Na ausência de vaga, o psiquiatra pode aplicar a versão breve na consulta, orientar os pais e a escola, e usar materiais impressos e programas digitais guiados quando disponíveis."
+ },
+ "materiais": [
+  {
+   "id": "entendendo-tiques",
+   "titulo": "Entendendo os tiques",
+   "subtitulo": "O que são, por que acontecem e o que ajuda",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na primeira sessão, depois da explicação do modelo, para o paciente e a família lerem juntos.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leia com calma, sozinho ou com os seus pais. Anote as dúvidas para perguntar na sessão.",
+    "Preencha o quadro no final com o que você já percebe nos seus tiques.",
+    "Os tiques não são culpa sua nem dos seus pais."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que são tiques",
+     "texto": "Tiques são **movimentos ou sons rápidos que o cérebro faz sem a gente querer**, como piscar, mexer os ombros, pigarrear ou fazer um barulho. Muitas pessoas têm tiques, e eles costumam melhorar com o tempo e com o tratamento.\n\nTiques **não são manha, nem falta de educação**. Eles vêm de um jeito diferente do cérebro de controlar os movimentos. Em geral, **pioram** quando a pessoa está cansada, nervosa, muito empolgada ou pensando neles, e **melhoram** quando ela está concentrada em algo de que gosta."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "O ciclo do tique",
+     "itens": [
+      "**O aviso:** antes do tique, muita gente sente uma coceira, um aperto ou uma vontade de mexer, em alguma parte do corpo.",
+      "**O tique:** o corpo faz o movimento ou o som para aliviar esse aviso.",
+      "**O alívio:** o desconforto some por um tempinho. É por isso que o cérebro aprende a repetir o tique.",
+      "**O aviso volta:** depois de um tempo, o aviso aparece de novo, e o ciclo recomeça."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "O que o tratamento ensina",
+     "texto": "Você vai aprender a **perceber o aviso** e a fazer, naquele momento, **outro movimento, discreto, por cerca de um minuto**, até o aviso diminuir sozinho. Com a prática, o aviso fica mais fraco e os tiques diminuem. Você também vai aprender a relaxar e a mudar o que piora os tiques. Quem treina melhora.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Os meus tiques",
+     "itens": [
+      {
+       "rotulo": "Os tiques que eu tenho (movimentos e sons)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Quando eles pioram",
+       "linhas": 1,
+       "meia": true
+      },
+      {
+       "rotulo": "Quando eles melhoram",
+       "linhas": 1,
+       "meia": true
+      },
+      {
+       "rotulo": "O que eu sinto antes do tique (o aviso)",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hierarquia-tiques",
+   "titulo": "A lista dos meus tiques",
+   "subtitulo": "Para escolher por qual começar",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na primeira sessão, para organizar o tratamento por ordem de incômodo e de prejuízo.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escreva todos os tiques que você tem ou teve, mesmo os pequenos.",
+    "Dê notas de 0 a 10: o quanto incomoda e o quanto atrapalha ou machuca.",
+    "Junto com o seu terapeuta, escolha o primeiro tique a treinar."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Tique (descreva)",
+      "Movimento ou som",
+      "Incomoda (0 a 10)",
+      "Atrapalha ou machuca (0 a 10)",
+      "Ordem para treinar"
+     ],
+     "pesos": [
+      3,
+      1,
+      1,
+      1.2,
+      1
+     ],
+     "linhas": [
+      [
+       "Exemplo: encolher o ombro direito",
+       "Movimento",
+       "6",
+       "4",
+       "1"
+      ]
+     ],
+     "linhas_vazias": 10,
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "O meu primeiro alvo",
+     "itens": [
+      {
+       "rotulo": "O tique que vamos treinar primeiro",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Por que escolhi esse",
+       "linhas": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diario-tiques",
+   "titulo": "Meu diário de tiques e de prática",
+   "subtitulo": "Para ver o que muda com o treino",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na primeira sessão e a cada semana de tratamento, para registrar a prática e os gatilhos.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Preencha no fim do dia. Pode escrever pouco.",
+    "Anote quantos minutos você praticou e quantas vezes percebeu o aviso e usou a resposta.",
+    "Não se preocupe com a quantidade de tiques. O importante é treinar."
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "titulo": "Minha semana",
+     "colunas": [
+      "Dia",
+      "Pratiquei (minutos)",
+      "Vezes que percebi o aviso",
+      "Vezes que usei a resposta",
+      "Situação mais difícil",
+      "Tiques do dia (0 a 10)"
+     ],
+     "pesos": [
+      0.9,
+      1,
+      1.1,
+      1.1,
+      2.2,
+      1
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "quebra"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Quando os tiques pioram ou melhoram",
+     "colunas": [
+      "Situação (onde, com quem, o que fazia)",
+      "Piorou ou melhorou?",
+      "O que eu sentia"
+     ],
+     "pesos": [
+      3,
+      1.2,
+      2
+     ],
+     "linhas_vazias": 8,
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "No fim da semana",
+     "itens": [
+      {
+       "rotulo": "O que deu certo",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que foi difícil",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "percepcao-tiques",
+   "titulo": "Percebendo o meu tique e o aviso",
+   "subtitulo": "O primeiro passo para controlar o tique",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na segunda sessão, no treino de percepção do tique-alvo.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Descreva o seu tique-alvo com detalhes. Olhar no espelho ajuda.",
+    "Descreva o aviso que você sente antes do tique: onde está no corpo e como é.",
+    "Pratique todos os dias por alguns minutos e anote o que percebeu."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O meu tique",
+     "itens": [
+      {
+       "rotulo": "O tique que vou treinar",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Como ele é: qual parte do corpo se mexe, como começa e como termina",
+       "linhas": 3
+      },
+      {
+       "rotulo": "O som que faz, se tiver",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "O meu aviso",
+     "itens": [
+      {
+       "rotulo": "Onde sinto o aviso (em que parte do corpo)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Como ele é (aperto, coceira, calor, vontade de mexer)",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Quanto o aviso incomoda",
+     "texto": "Circule um número.",
+     "de": 0,
+     "ate": 10,
+     "rotulo_de": "nada",
+     "rotulo_ate": "muito"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Praticando a percepção",
+     "colunas": [
+      "Dia",
+      "Tiques que percebi no começo",
+      "Tiques que percebi só depois",
+      "O que aprendi"
+     ],
+     "pesos": [
+      0.9,
+      1.4,
+      1.4,
+      2.6
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    }
+   ]
+  },
+  {
+   "id": "resposta-competitiva",
+   "titulo": "Minha resposta para o aviso do tique",
+   "subtitulo": "Um movimento discreto no lugar do tique",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na segunda sessão, depois que o paciente percebe o tique e o aviso.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Escolha com o seu terapeuta um movimento que seja o contrário do tique, discreto e fácil de manter por 1 minuto.",
+    "Pratique todos os dias, diante do espelho e em situações do dia a dia.",
+    "Se doer ou chamar atenção, avise o terapeuta. Vamos escolher outro movimento."
+   ],
+   "blocos": [
+    {
+     "tipo": "passos",
+     "titulo": "Como usar",
+     "itens": [
+      "**Percebo o aviso** ou o começo do tique.",
+      "**Faço o movimento combinado**, no lugar do tique, com firmeza e sem exagero.",
+      "**Seguro por 1 minuto** ou até o aviso passar. Respiro devagar, olhando para a frente.",
+      "**Se o aviso voltar**, começo de novo. Não preciso ser perfeito.",
+      "**Continuo o que estava fazendo.** Ninguém precisa notar."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Exemplos de movimentos (o seu terapeuta ajusta para você)",
+     "colunas": [
+      "Tique",
+      "Exemplo de resposta"
+     ],
+     "pesos": [
+      1.3,
+      3.7
+     ],
+     "linhas": [
+      [
+       "Piscar",
+       "Olhar um ponto fixo e piscar de modo suave e devagar, a cada 3 a 5 segundos."
+      ],
+      [
+       "Mexer a cabeça",
+       "Queixo levemente para baixo, músculos do pescoço firmes, olhar para a frente."
+      ],
+      [
+       "Encolher os ombros",
+       "Baixar os ombros e apertar os braços contra o corpo."
+      ],
+      [
+       "Careta ou boca",
+       "Manter os lábios suavemente unidos e respirar pelo nariz."
+      ],
+      [
+       "Pigarro ou fungada",
+       "Respirar devagar e fundo pela barriga."
+      ],
+      [
+       "Mão ou braço",
+       "Apertar a mão contra a coxa ou cruzar os braços."
+      ],
+      [
+       "Palavras ou sons",
+       "Respirar devagar e falar baixo, num ritmo lento."
+      ]
+     ],
+     "altura": "baixa"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "A minha resposta",
+     "colunas": [
+      "Meu tique",
+      "O aviso que sinto",
+      "O movimento que vou fazer",
+      "Funciona? (sim, mais ou menos, não)"
+     ],
+     "pesos": [
+      1.4,
+      1.6,
+      2.4,
+      1.2
+     ],
+     "linhas_vazias": 3,
+     "altura": "normal"
+    }
+   ]
+  },
+  {
+   "id": "recompensas-tiques",
+   "titulo": "Quadro de prática e recompensas",
+   "subtitulo": "Ganhar pontos pelo esforço de treinar",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na segunda sessão, junto com os pais, para organizar o reforço da prática.",
+   "campos_cabecalho": [
+    "Nome",
+    "Semana de"
+   ],
+   "instrucoes": [
+    "Os pontos são pelo esforço de praticar, e não por ter menos tiques.",
+    "Os pais elogiam a prática e deixam de comentar os tiques.",
+    "Escolham juntos as recompensas antes de começar."
+   ],
+   "blocos": [
+    {
+     "tipo": "quadro",
+     "titulo": "A regra",
+     "texto": "Ganhamos pontos por **praticar** (10 minutos por dia) e por **usar a resposta quando sentimos o aviso**. Nunca perdemos pontos por causa dos tiques.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Minha semana",
+     "colunas": [
+      "Dia",
+      "Pratiquei 10 minutos? (1 ponto)",
+      "Usei a resposta? (1 ponto)",
+      "Total",
+      "Elogio que recebi"
+     ],
+     "pesos": [
+      0.9,
+      1.4,
+      1.4,
+      0.7,
+      2
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "baixa"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Recompensas combinadas",
+     "itens": [
+      {
+       "rotulo": "Recompensas pequenas (por dia de prática)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Recompensa maior (por pontos na semana)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Pontos necessários",
+       "linhas": 1,
+       "meia": true
+      },
+      {
+       "rotulo": "Quem entrega a recompensa",
+       "linhas": 1,
+       "meia": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guia-familia-tiques",
+   "titulo": "Como a família pode ajudar",
+   "subtitulo": "Orientações para pais e cuidadores",
+   "modelo": "folha",
+   "publico": "familia",
+   "origem": "original",
+   "quando_entregar": "Na primeira ou segunda sessão, aos pais e cuidadores, e relembrar nas revisões.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Leiam com calma e guardem em um lugar acessível.",
+    "Conversem com o terapeuta sobre as dúvidas e as dificuldades.",
+    "Combinem com o seu filho um sinal discreto, para os lembretes."
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é bom saber",
+     "texto": "Os tiques são **involuntários**. A criança ou o adolescente não faz de propósito e **não consegue parar só porque lhe pedem**. Pedir que pare, comentar, imitar ou castigar costuma **aumentar a tensão e piorar os tiques**. O tratamento ensina uma habilidade, e a família é um apoio muito importante."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que ajuda",
+     "itens": [
+      "Elogiar o esforço de praticar e de usar a resposta, com frases específicas.",
+      "Ignorar os tiques no dia a dia, sem olhar, comentar ou rir.",
+      "Fazer 10 minutos de prática juntos, todos os dias, no mesmo horário.",
+      "Dar um lembrete calmo e discreto, uma vez, quando for hora de praticar.",
+      "Garantir sono, atividade física e momentos de calma.",
+      "Explicar os tiques para parentes, escola e amigos com palavras simples."
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que evitar",
+     "itens": [
+      "Dizer “pare com isso”, “de novo?” ou “você está fazendo de propósito”.",
+      "Imitar os tiques, rir ou chamar a atenção dos outros para eles.",
+      "Castigar ou tirar privilégios por causa dos tiques.",
+      "Pedir que “segure” o tique em público.",
+      "Falar dos tiques o dia inteiro."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Quando procurar o médico sem esperar a próxima sessão",
+     "texto": "Procure o médico se houver **dor ou machucado causado pelos tiques**, **tiques novos e intensos que surgiram de repente**, **tristeza intensa, ideias de se machucar** ou queda grande na escola ou nas relações. Em situação de risco, ligue para o **SAMU (192)** ou vá a um pronto atendimento.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "carta-escola",
+   "titulo": "Carta para a escola",
+   "subtitulo": "Modelo para a família preencher e entregar à escola",
+   "modelo": "folha",
+   "publico": "familia",
+   "origem": "original",
+   "quando_entregar": "Quando os tiques aparecem na escola e causam reprimenda, bullying ou queda no rendimento, com a concordância do aluno.",
+   "campos_cabecalho": [
+    "Nome do aluno",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o aluno e com o terapeuta. O aluno decide o que quer que a escola saiba.",
+    "Marque com X as adaptações que ajudam no caso dele e apague as que não servem.",
+    "Entregue à coordenação ou ao professor e combine uma conversa, se for necessário."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "Identificação",
+     "itens": [
+      {
+       "rotulo": "Escola e turma",
+       "linhas": 1,
+       "meia": true
+      },
+      {
+       "rotulo": "Para (professor ou coordenação)",
+       "linhas": 1,
+       "meia": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Informação para a escola",
+     "texto": "O aluno acima acompanha tratamento de saúde para **tiques**. Tiques são **movimentos ou sons breves e involuntários**, que a pessoa não faz de propósito, e **não são mau comportamento nem falta de educação**. Eles podem aumentar com cansaço, nervosismo e cobrança, e diminuem quando o aluno está tranquilo e concentrado. **Repreender ou chamar a atenção para os tiques costuma piorá-los.** O tratamento ajuda o aluno a controlar parte dos tiques, e o apoio da escola faz muita diferença."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que ajuda (marque com X)",
+     "estilo": "caixa",
+     "itens": [
+      "Não repreender nem comentar os tiques durante a aula.",
+      "Permitir pausas curtas ou saída discreta da sala, quando o aluno pedir.",
+      "Oferecer um local mais calmo para provas e tempo extra, se necessário.",
+      "Evitar exposição diante da turma e ajudar a turma a entender, apenas se o aluno e a família concordarem.",
+      "Tratar com seriedade qualquer provocação ou bullying e avisar a família.",
+      "Manter contato com a família quando houver mudança importante."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Contato",
+     "itens": [
+      {
+       "rotulo": "Responsável e telefone",
+       "linhas": 1,
+       "meia": true
+      },
+      {
+       "rotulo": "Profissional de saúde (se houver autorização)",
+       "linhas": 1,
+       "meia": true
+      }
+     ]
+    },
+    {
+     "tipo": "assinaturas",
+     "titulo": "Responsável",
+     "itens": [
+      "Responsável"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relaxamento-tiques",
+   "titulo": "Respirar e relaxar",
+   "subtitulo": "Para diminuir a tensão que piora os tiques",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Nas sessões 4 a 7, quando a tensão ou a ansiedade parecem piorar os tiques.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Pratique de 5 a 10 minutos por dia, em um lugar calmo, sentado ou deitado.",
+    "Se um exercício piorar o tique, pule aquela parte e avise o terapeuta."
+   ],
+   "blocos": [
+    {
+     "tipo": "passos",
+     "titulo": "Respiração pela barriga",
+     "itens": [
+      "Sente-se com as costas apoiadas. Coloque uma mão no peito e a outra na barriga.",
+      "Inspire pelo nariz contando até 4. A mão da barriga deve subir mais que a do peito.",
+      "Solte o ar devagar pela boca contando até 6.",
+      "Repita de 5 a 10 vezes, em um ritmo calmo."
+     ]
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Relaxamento dos músculos (um grupo de cada vez)",
+     "itens": [
+      "**Mãos e braços:** aperte os punhos por 5 segundos e solte por 10 segundos.",
+      "**Rosto:** feche os olhos com força e solte; depois una os lábios e solte.",
+      "**Pescoço e ombros:** levante os ombros até as orelhas, segure e solte.",
+      "**Barriga e pernas:** contraia a barriga e aperte as coxas, segure e solte.",
+      "Perceba a diferença entre tensão e relaxamento em cada parte."
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "colunas": [
+      "Dia",
+      "Tempo (minutos)",
+      "Tensão antes (0 a 10)",
+      "Tensão depois (0 a 10)"
+     ],
+     "pesos": [
+      1.2,
+      1.2,
+      1.4,
+      1.4
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Terça",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quarta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Quinta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sexta",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sábado",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domingo",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "plano-manutencao-tiques",
+   "titulo": "Meu plano para manter os ganhos",
+   "subtitulo": "O que fazer quando os tiques piorarem",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na última sessão e nas sessões de reforço.",
+   "campos_cabecalho": [
+    "Nome",
+    "Data"
+   ],
+   "instrucoes": [
+    "Preencha com o seu terapeuta e guarde uma cópia em casa.",
+    "Os tiques vão e vêm. A piora não quer dizer que você falhou."
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "O que eu faço para manter",
+     "itens": [
+      {
+       "rotulo": "A minha prática semanal (quanto tempo, em que dia)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "O que mais me ajudou",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Quem me apoia",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Sinais de que os tiques estão piorando (marque os meus)",
+     "estilo": "caixa",
+     "itens": [
+      "Mais tiques que o de costume por mais de uma semana.",
+      "Um tique novo que incomoda ou machuca.",
+      "Estou mais tenso, cansado ou com mais estresse na escola ou no trabalho.",
+      "Parei de praticar há algumas semanas.",
+      "Os tiques estão atrapalhando o que eu faço."
+     ]
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Se os tiques piorarem",
+     "itens": [
+      "Volto a praticar todos os dias, por 10 minutos, durante 2 semanas.",
+      "Retomo o diário de tiques e vejo o que mudou.",
+      "Cuido do sono e do estresse e peço apoio da família ou de uma pessoa de confiança.",
+      "Se não melhorar, marco uma sessão de reforço."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Quando procurar o médico",
+     "texto": "Procure o médico se houver **dor ou machucado**, tiques novos e intensos, tristeza forte ou queda importante nas atividades. Em emergência, **SAMU 192**.",
+     "estilo": "alerta"
+    }
+   ]
+  },
+  {
+   "id": "ygtss-indicacao",
+   "titulo": "YGTSS",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Yale Global Tic Severity Scale (YGTSS)",
+   "referencia": "Leckman JF, Riddle MA, Hardin MT, et al. The Yale Global Tic Severity Scale: initial testing of a clinician-rated scale of tic severity. J Am Acad Child Adolesc Psychiatry 1989;28(4):566-573.",
+   "onde_obter": "Escala publicada, de uso clínico e de pesquisa. Confirme a versão em português validada e as condições de uso com os detentores dos direitos.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. É a medida padrão da gravidade dos tiques, usada para definir a linha de base e acompanhar a resposta à CBIT."
+  },
+  {
+   "id": "puts-indicacao",
+   "titulo": "PUTS",
+   "modelo": "indicacao-externa",
+   "publico": "clinico",
+   "nome": "Premonitory Urge for Tics Scale (PUTS)",
+   "referencia": "Woods DW, Piacentini J, Himle MB, Chang S. Premonitory Urge for Tics Scale (PUTS): initial psychometric results and examination of the premonitory urge phenomenon in youths with tic disorders. J Dev Behav Pediatr 2005;26(6):397-403.",
+   "onde_obter": "Publicada na referência original. Confirme a versão em português e a permissão de uso com os autores.",
+   "motivo": "Instrumento com direitos de autor, sem reprodução neste guia. Avalia a urgência premonitória, base da resposta competitiva, e ajuda a decidir sobre o treino de percepção."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "piacentini2010",
+   "ref": "Piacentini J, Woods DW, Scahill L, et al. Behavior therapy for children with Tourette disorder: a randomized controlled trial. JAMA 2010;303(19):1929-1937.",
+   "tipo": "ensaio",
+   "ano": 2010
+  },
+  {
+   "id": "wilhelm2012",
+   "ref": "Wilhelm S, Peterson AL, Piacentini J, et al. Randomized trial of behavior therapy for adults with Tourette syndrome. Arch Gen Psychiatry 2012;69(8):795-803.",
+   "tipo": "ensaio",
+   "ano": 2012
+  },
+  {
+   "id": "mcguire2014",
+   "ref": "McGuire JF, Piacentini J, Brennan EA, et al. A meta-analysis of behavior therapy for Tourette syndrome. J Psychiatr Res 2014;50:106-112.",
+   "tipo": "metanalise",
+   "ano": 2014
+  },
+  {
+   "id": "pringsheim2019",
+   "ref": "Pringsheim T, Okun MS, Müller-Vahl K, et al. Practice guideline recommendations summary: treatment of tics in people with Tourette syndrome and chronic tic disorders. Neurology 2019;92(19):896-906.",
+   "tipo": "diretriz",
+   "ano": 2019
+  },
+  {
+   "id": "verdellen2011",
+   "ref": "Verdellen C, van de Griendt J, Hartmann A, Murphy T; ESSTS Guidelines Group. European clinical guidelines for Tourette syndrome and other tic disorders. Part III: behavioural and psychosocial interventions. Eur Child Adolesc Psychiatry 2011;20(4):197-207.",
+   "tipo": "diretriz",
+   "ano": 2011
+  },
+  {
+   "id": "andren2022",
+   "ref": "Andrén P, Jakubovski E, Murphy TL, et al. European clinical guidelines for Tourette syndrome and other tic disorders: version 2.0. Part II: psychological interventions. Eur Child Adolesc Psychiatry 2022;31(3):403-423.",
+   "tipo": "diretriz",
+   "ano": 2022
+  },
+  {
+   "id": "roessner2022",
+   "ref": "Roessner V, Eichele H, Stern JS, et al. European clinical guidelines for Tourette syndrome and other tic disorders: version 2.0. Part III: pharmacological treatment. Eur Child Adolesc Psychiatry 2022;31(3):425-441.",
+   "tipo": "diretriz",
+   "ano": 2022
+  },
+  {
+   "id": "verdellen2004",
+   "ref": "Verdellen CW, Keijsers GP, Cath DC, Hoogduin CA. Exposure with response prevention versus habit reversal in Tourettes's syndrome: a controlled study. Behav Res Ther 2004;42(5):501-511.",
+   "tipo": "ensaio",
+   "ano": 2004
+  },
+  {
+   "id": "andren2019",
+   "ref": "Andrén P, Aspvall K, Fernández de la Cruz L, et al. Therapist-guided and parent-guided internet-delivered behaviour therapy for paediatric Tourette's disorder: a pilot randomised controlled trial with long-term follow-up. BMJ Open 2019;9(2):e024685.",
+   "tipo": "ensaio",
+   "ano": 2019
+  },
+  {
+   "id": "andren2022b",
+   "ref": "Andrén P, Aspvall K, Fernández de la Cruz L, et al. Therapist-supported Internet-delivered exposure and response prevention for children and adolescents with Tourette syndrome: a randomized clinical trial. JAMA Netw Open 2022;5(8):e2225614.",
+   "tipo": "ensaio",
+   "ano": 2022
+  },
+  {
+   "id": "azrin1973",
+   "ref": "Azrin NH, Nunn RG. Habit-reversal: a method of eliminating nervous habits and tics. Behav Res Ther 1973;11(4):619-628.",
+   "tipo": "artigo",
+   "ano": 1973
+  },
+  {
+   "id": "woods2008",
+   "ref": "Woods DW, Piacentini JC, Chang SW, et al. Managing Tourette syndrome: a behavioral intervention for children and adults, therapist guide. New York: Oxford University Press; 2008.",
+   "tipo": "manual",
+   "ano": 2008
+  },
+  {
+   "id": "leckman1993",
+   "ref": "Leckman JF, Walker DE, Cohen DJ. Premonitory urges in Tourette's syndrome. Am J Psychiatry 1993;150(1):98-102.",
+   "tipo": "artigo",
+   "ano": 1993
+  },
+  {
+   "id": "conelea2008",
+   "ref": "Conelea CA, Woods DW. The influence of contextual factors on tic expression in Tourette's syndrome: a review. J Psychosom Res 2008;65(5):487-496.",
+   "tipo": "revisao",
+   "ano": 2008
+  }
+ ]
+}

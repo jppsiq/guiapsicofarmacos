@@ -1,0 +1,1702 @@
+{
+ "id": "ect",
+ "nome": "Eletroconvulsoterapia (ECT)",
+ "nome_curto": "ECT",
+ "siglas": [
+  "ECT"
+ ],
+ "sinonimos": [
+  "eletroconvulsoterapia",
+  "terapia eletroconvulsiva",
+  "eletrochoque",
+  "ECT de manutenção",
+  "ECT de continuação"
+ ],
+ "grupo": "convulsoterapia",
+ "situacao": "E",
+ "situacao_nota": "Regulamentada pela Resolução CFM 2.057/2013 e oferecida em hospitais universitários, alguns hospitais públicos estaduais e clínicas privadas. Não consta da tabela de procedimentos do SUS nem do rol da ANS, o que faz o acesso depender de financiamento local, de pagamento direto ou de decisão judicial.",
+ "evidencia_global": "A",
+ "relacionadas": [
+  "mst",
+  "cetamina",
+  "emtr-depressao"
+ ],
+ "resumo": {
+  "uma_frase": "Indução de uma crise generalizada breve, por estímulo elétrico sob anestesia geral e relaxamento muscular, repetida 2 a 3 vezes por semana.",
+  "paragrafo": "A ECT é o tratamento com a maior taxa de remissão em psiquiatria para episódios depressivos graves, e o de ação mais rápida em catatonia, depressão psicótica e risco de suicídio. O efeito terapêutico depende da crise generalizada, e não da passagem da corrente em si; a posição dos eletrodos, a largura do pulso e a carga acima do limiar determinam o equilíbrio entre eficácia e efeito cognitivo. O principal limite não é a eficácia aguda, e sim a recaída: sem tratamento de continuação, metade ou mais dos pacientes recai em 6 meses.",
+  "para_quem": "Depressão unipolar ou bipolar grave, psicótica, catatônica ou resistente; catatonia de qualquer etiologia; mania e estados mistos refratários; esquizofrenia resistente à clozapina; risco iminente de suicídio ou de morte por recusa alimentar; gestantes e idosos com quadros graves.",
+  "como_e_feito": "Em sala com suporte anestésico: hipnótico de ação curta, succinilcolina, ventilação com oxigênio, estímulo de 0,5 a 8 segundos e crise de 20 a 60 segundos monitorada por EEG. O paciente acorda em 5 a 10 minutos e recebe alta em cerca de 1 hora. Curso agudo de 6 a 12 sessões."
+ },
+ "comparador": {
+  "sessoes": "6 a 12 na fase aguda (até 20 em esquizofrenia e em casos selecionados), 2 a 3 por semana",
+  "duracao": "Procedimento de 10 a 15 minutos; permanência de 60 a 90 minutos",
+  "anestesia": "Anestesia geral breve com relaxante muscular, por anestesiologista",
+  "inicio_efeito": "Melhora perceptível em 1 a 2 semanas (3 a 6 sessões); catatonia pode responder em 1 a 3 sessões",
+  "resposta": "70% a 80% na depressão em geral; 50% a 70% na depressão resistente",
+  "remissao": "60% a 80% na depressão; até 95% na depressão psicótica; cerca de 50% na depressão resistente",
+  "durabilidade": "Sem continuação, recaída de 50% ou mais em 6 meses; com lítio e antidepressivo ou ECT de continuação, 30% a 40%",
+  "custo": "Alto no setor privado (anestesia, sala e equipe a cada sessão); sem código na tabela do SUS",
+  "acesso": "Hospitais universitários, alguns hospitais públicos estaduais e clínicas privadas; fora do rol da ANS"
+ },
+ "visao_geral": {
+  "texto": "A ECT consiste em provocar, de forma controlada, uma crise tônico-clônica generalizada por meio de um trem de pulsos elétricos aplicado ao couro cabeludo. Na forma atual (chamada de ECT modificada), o paciente está sob anestesia geral, com relaxamento muscular quase completo, oxigenado e monitorado por ECG, oximetria, pressão arterial e EEG. O estímulo é um trem de pulsos retangulares breves ou ultrabreves, de corrente constante, cuja carga é ajustada ao limiar convulsivo de cada paciente.\n\nTrês decisões técnicas definem o resultado: onde colocar os eletrodos (bitemporal, bifrontal ou unilateral direito), que largura de pulso usar (breve ou ultrabreve) e quanto acima do limiar estimular. A combinação bitemporal com pulso breve é a mais potente e a mais rápida, ao custo de mais amnésia; a unilateral direita com pulso ultrabreve em 6 vezes o limiar preserva melhor a memória, com eficácia um pouco menor e resposta um pouco mais lenta.",
+  "historia": "A ideia de tratar psicoses com convulsões veio de Ladislas Meduna, que em 1934 usou cânfora e depois pentilenotetrazol. Em 1938, em Roma, Ugo Cerletti e Lucio Bini substituíram o agente químico pelo estímulo elétrico, mais previsível. Nas décadas de 1940 e 1950 a técnica se difundiu, inclusive no Brasil, ainda sem anestesia, o que causava fraturas e deixou a imagem negativa que persiste. A introdução da anestesia e da succinilcolina, a partir dos anos 1950, eliminou esses riscos. O pulso breve substituiu a onda senoidal nos anos 1970 e 1980, com redução clara do prejuízo cognitivo, e o pulso ultrabreve com eletrodos unilaterais consolidou-se nos anos 2000. No Brasil, o CFM regulamentou a ECT em 2002 (Resolução 1.640) e atualizou as normas em 2013 (Resolução 2.057), que exige anestesia, suporte à vida e aparelhos registrados na Anvisa."
+ },
+ "mecanismo": {
+  "texto": "Não há um mecanismo único estabelecido; as hipóteses mais sustentadas se complementam. A primeira é a **hipótese anticonvulsivante**: ao longo do curso, o cérebro reage às crises repetidas elevando o limiar convulsivo e encurtando as crises, por aumento do tônus GABAérgico e de outros sistemas inibitórios. Esse processo de inibição, visível no EEG como supressão pós-ictal bem marcada e como aumento de ondas lentas pré-frontais entre as sessões, correlaciona-se com a resposta clínica.\n\nA segunda é a **hipótese neurotrófica**. Crises eletroconvulsivas aumentam BDNF e outros fatores tróficos, estimulam a neurogênese no giro denteado e a formação de sinapses. Em humanos, estudos de ressonância (consórcio GEMRIC) mostram aumento de volume do hipocampo e da amígdala após o curso, mais acentuado no lado estimulado e proporcional ao número de sessões e ao campo elétrico local. O aumento de volume, porém, não se correlaciona de forma consistente com a melhora clínica, o que sugere que ele seja marcador de plasticidade, e não a causa direta do efeito.\n\nA terceira é a **hipótese neuroendócrina e diencefálica**: a crise generalizada que atinge o diencéfalo produz liberação aguda de prolactina, ACTH, cortisol, ocitocina e vasopressina e normaliza, ao longo do curso, a hiperatividade do eixo hipotálamo-hipófise-adrenal típica da depressão melancólica. A generalização da crise para estruturas centrais explica por que crises focais ou abortadas não são terapêuticas.\n\nPor fim, a ECT aumenta a transmissão de dopamina, serotonina e noradrenalina (o que explica a melhora de sintomas motores no Parkinson e o efeito na catatonia) e reorganiza a conectividade funcional: reduz a hiperconectividade do córtex pré-frontal dorsolateral e do cíngulo subgenual, circuito também visado pela EMT e pela DBS.",
+  "pontos": [
+   "O agente terapêutico é a crise generalizada adequada, e não a corrente",
+   "Carga muito próxima do limiar em posição unilateral gera crise, mas com pouca eficácia: a dose em relação ao limiar importa",
+   "Sinais de boa crise no EEG: amplitude alta, complexos espícula-onda regulares e simétricos, término abrupto e supressão pós-ictal nítida",
+   "O limiar sobe 25% a 200% ao longo do curso, sinal do efeito anticonvulsivante"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Adultos e idosos",
+   "papel": "2",
+   "evidencia": "A",
+   "status": "aprovada",
+   "texto": "Tratamento com a maior taxa de remissão após falha de fármacos: cerca de 50% a 60% em amostras resistentes e 70% a 80% quando a resistência não é critério de entrada. O CANMAT 2023 a classifica como segunda linha em geral e como primeira linha quando há sintomas psicóticos, ideação suicida aguda, catatonia, deterioração física rápida, resposta prévia à ECT ou preferência do paciente. Resistência a fármacos reduz um pouco a chance de resposta e aumenta a de recaída, mas não contraindica.",
+   "fontes": [
+    "canmat2023",
+    "ukect2003",
+    "heijnen2010"
+   ]
+  },
+  {
+   "condicao": "Depressão psicótica",
+   "populacao": "Adultos e idosos",
+   "papel": "1",
+   "evidencia": "A",
+   "status": "aprovada",
+   "texto": "Indicação de primeira linha. A presença de delírios ou alucinações prediz resposta melhor e mais rápida: remissão de até 95% nos pacientes que completaram o curso no estudo CORE, contra 83% nos não psicóticos. A alternativa farmacológica (antidepressivo com antipsicótico) é mais lenta e menos eficaz.",
+   "fontes": [
+    "petrides2001",
+    "canmat2023"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Episódio grave com risco de vida, idosos",
+   "papel": "1",
+   "evidencia": "A",
+   "status": "aprovada",
+   "texto": "Primeira linha quando há recusa alimentar, desidratação, estupor, risco iminente de suicídio ou necessidade de resposta rápida. Idade avançada prediz melhor resposta: no estudo PRIDE, 62% dos pacientes com 60 anos ou mais remitiram com ECT unilateral direita de pulso ultrabreve associada a venlafaxina.",
+   "fontes": [
+    "kellner2016a",
+    "ukect2003"
+   ]
+  },
+  {
+   "condicao": "Depressão bipolar",
+   "populacao": "Adultos",
+   "papel": "2",
+   "evidencia": "B",
+   "status": "aprovada",
+   "texto": "Eficácia semelhante à da depressão unipolar, com resposta em menos sessões. No ensaio norueguês em depressão bipolar resistente, a resposta foi de 74% com ECT contra 35% com tratamento farmacológico por algoritmo. Segunda linha no CANMAT e ISBD 2018; primeira linha em quadros psicóticos, catatônicos ou com risco de vida. Risco de virada maníaca de cerca de 5% a 10%: manter estabilizador.",
+   "fontes": [
+    "schoeyen2015",
+    "yatham2018"
+   ]
+  },
+  {
+   "condicao": "Mania",
+   "populacao": "Mania e estados mistos refratários, delirium maníaco",
+   "papel": "2",
+   "evidencia": "B",
+   "status": "aprovada",
+   "texto": "Resposta em cerca de 80% dos casos, inclusive em estados mistos e em mania com exaustão ou delirium, quando passa a ser primeira escolha. Em geral usa-se posição bilateral e sessões diárias nos primeiros dias em quadros graves.",
+   "fontes": [
+    "yatham2018",
+    "mukherjee1994"
+   ]
+  },
+  {
+   "condicao": "Catatonia",
+   "populacao": "Qualquer etiologia; primeira linha na forma maligna",
+   "papel": "1",
+   "evidencia": "B",
+   "status": "aprovada",
+   "texto": "Tratamento definitivo quando o lorazepam falha ou a resposta é parcial, e primeira escolha na catatonia maligna, sem aguardar teste terapêutico. Resposta de 80% a 100% nas séries, frequentemente após 1 a 4 sessões. Usa-se posição bitemporal, sessões diárias nos casos malignos e carga generosa. Não há ensaios randomizados grandes, mas a magnitude e a consistência do efeito sustentam a recomendação de todas as diretrizes.",
+   "fontes": [
+    "rogers2023",
+    "leroy2018"
+   ]
+  },
+  {
+   "condicao": "SNM",
+   "populacao": "Síndrome neuroléptica maligna sem resposta ao suporte e aos fármacos",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Indicada quando não há melhora após 48 a 72 horas de suporte, suspensão do antipsicótico e tratamento farmacológico, ou quando há catatonia residual. Séries de casos mostram resposta em cerca de 6 sessões. Preferir relaxante não despolarizante se houver rabdomiólise ou hipercalemia.",
+   "fontes": [
+    "rogers2023"
+   ]
+  },
+  {
+   "condicao": "Esquizofrenia resistente",
+   "populacao": "Resposta insuficiente à clozapina",
+   "papel": "P",
+   "evidencia": "B",
+   "status": "aprovada",
+   "texto": "Potencialização da clozapina com ECT bilateral: no ensaio de Petrides e colaboradores, 50% dos pacientes responderam em 8 semanas, contra nenhum no grupo que manteve só a clozapina. Metanálises confirmam o benefício sobre sintomas positivos, com resposta em torno de 50% a 65%. Exige cursos mais longos (12 a 20 sessões) e a recaída é frequente sem continuação.",
+   "fontes": [
+    "petrides2015",
+    "wang2018"
+   ]
+  },
+  {
+   "condicao": "Esquizofrenia",
+   "populacao": "Episódio agudo com catatonia, agitação grave ou sintomas afetivos proeminentes",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "aprovada",
+   "texto": "Associada ao antipsicótico, acelera a resposta no episódio agudo, sobretudo com catatonia, sintomas afetivos e curta duração de doença. O efeito sobre sintomas negativos é pequeno.",
+   "fontes": [
+    "sinclair2019"
+   ]
+  },
+  {
+   "condicao": "Suicídio",
+   "populacao": "Ideação suicida aguda em transtorno de humor",
+   "papel": "1",
+   "evidencia": "B",
+   "status": "aprovada",
+   "texto": "Efeito rápido sobre a ideação: no estudo CORE, entre os pacientes com ideação ativa no início, ela cessou em 38% após 3 sessões, em 61% após 6 e em 81% ao fim do curso. Estudos de registro associam ECT a menor risco de suicídio no ano seguinte em pacientes internados com depressão grave.",
+   "fontes": [
+    "kellner2005",
+    "ronnqvist2021"
+   ]
+  },
+  {
+   "condicao": "Depressão pós-parto",
+   "populacao": "Gestação e puerpério, quadros graves ou psicóticos",
+   "papel": "2",
+   "evidencia": "C",
+   "status": "aprovada",
+   "texto": "Opção segura e rápida na depressão grave e na psicose puerperal, e na gestação quando o risco de não tratar supera o do procedimento. Evita exposição fetal prolongada a polifarmácia. Ver cuidados na seção de populações especiais.",
+   "fontes": [
+    "ward2018"
+   ]
+  },
+  {
+   "condicao": "Doença de Parkinson",
+   "populacao": "Depressão ou psicose com sintomas motores refratários",
+   "papel": "A",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Melhora humor e, de forma transitória, os sintomas motores e o fenômeno on-off, por aumento da transmissão dopaminérgica. Pode exigir redução da levodopa durante o curso para evitar discinesias e delirium.",
+   "fontes": [
+    "takamiya2021"
+   ]
+  },
+  {
+   "condicao": "Agitação na demência",
+   "populacao": "Agitação ou agressividade grave e refratária",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Séries de casos mostram redução de agitação grave refratária a fármacos, com tolerância aceitável. Reservar a casos com risco para o paciente ou para cuidadores, com consentimento do representante legal e espaçamento das sessões.",
+   "fontes": [
+    "van-den-berg2018"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Os aparelhos de ECT são equipamentos médicos com registro obrigatório; a Resolução CFM 2.057/2013 exige máquinas modernas, registradas e certificadas pela Anvisa (art. 26). Estão em uso no país aparelhos de pulso breve e ultrabreve com corrente constante e monitorização de EEG. Os anestésicos e relaxantes são de uso hospitalar corrente.",
+  "cfm": "Resolução CFM 2.057/2013, arts. 21 a 26: a ECT é ato médico privativo; só pode ser feita com anestesia; exige ambiente com suporte à vida, a procedimentos anestésicos e à recuperação; tem indicações precisas na literatura; o uso em menores de 16 anos só em condições excepcionais. A resolução anterior (1.640/2002) foi incorporada por ela. A ABP reconhece a ECT como tratamento eficaz e seguro em suas diretrizes.",
+  "servico_equipe": "Psiquiatra responsável pela indicação, pela técnica e pelo estímulo; anestesiologista presente em todas as sessões; enfermagem treinada em recuperação anestésica. Sala com fonte de oxigênio, aspirador, material de via aérea, desfibrilador, monitor multiparamétrico e leito de recuperação. Pode ser feita em regime ambulatorial (hospital-dia) para pacientes estáveis.",
+  "sus": "Não há procedimento de ECT na tabela do SUS (SIGTAP), portanto não há financiamento federal por produção. A oferta pública existe por iniciativa de hospitais universitários e de alguns hospitais estaduais, custeada por orçamento próprio. Em 2025 o Ministério Público Federal recomendou ao Ministério da Saúde e à Conitec que avaliassem a incorporação; até outubro de 2026 ela não ocorreu.",
+  "privado": "Não consta do rol de procedimentos da ANS. A cobertura por planos depende de negociação ou de decisão judicial, com base na Lei 14.454/2022 (rol como referência básica, com possibilidade de cobertura fora dele quando há evidência e recomendação). Em clínicas privadas, o custo por sessão inclui honorários do psiquiatra e do anestesiologista e taxa de sala.",
+  "consentimento": "Termo específico de ECT assinado pelo paciente ou, se ele não tiver capacidade, pelo representante legal, antes da primeira sessão e renovado na passagem para a manutenção. Em pacientes internados involuntariamente, a ECT não é vedada (a vedação da resolução refere-se a procedimentos invasivos irreversíveis), mas exige consentimento do responsável e registro cuidadoso da indicação.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia_texto": "A base de evidência da ECT é a mais antiga e uma das mais robustas da psiquiatria. Seis ensaios contra ECT simulada (anestesia sem estímulo) e dezoito contra fármacos foram reunidos na metanálise do UK ECT Review Group: a ECT real foi superior à simulada e aos antidepressivos, a posição bilateral foi superior à unilateral e doses mais altas foram superiores às baixas. Estudos posteriores refinaram a técnica (unilateral direita em dose alta e pulso ultrabreve) e mostraram que o ponto fraco é a manutenção do resultado.",
+ "evidencia": [
+  {
+   "desfecho": "Sintomas depressivos",
+   "comparador": "ECT simulada",
+   "resultado": "Diferença padronizada de cerca de 0,9 a favor da ECT real (redução média de 9,7 pontos na HAM-D)",
+   "nnt": "·",
+   "durabilidade": "Efeito agudo; depende de continuação",
+   "fontes": [
+    "ukect2003"
+   ]
+  },
+  {
+   "desfecho": "Sintomas depressivos",
+   "comparador": "Antidepressivos",
+   "resultado": "Diferença padronizada de cerca de 0,8 a favor da ECT (5,2 pontos na HAM-D)",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "ukect2003"
+   ]
+  },
+  {
+   "desfecho": "Remissão na depressão",
+   "comparador": "Coorte (CORE), bitemporal",
+   "resultado": "75% da amostra por intenção de tratar (n = 253); 34% já remitidos na 2ª semana e 65% em 3 a 4 semanas; 54% com primeira resposta ao fim da 1ª semana",
+   "nnt": "·",
+   "durabilidade": "Recaída de 32% a 37% em 6 meses mesmo com continuação (46% seguiram em remissão)",
+   "fontes": [
+    "husain2004",
+    "kellner2006"
+   ]
+  },
+  {
+   "desfecho": "Remissão em depressão resistente",
+   "comparador": "Metanálise de coortes",
+   "resultado": "48% em pacientes com falha de fármacos contra 65% sem falha prévia",
+   "nnt": "·",
+   "durabilidade": "Resistência prévia aumenta a recaída",
+   "fontes": [
+    "heijnen2010"
+   ]
+  },
+  {
+   "desfecho": "Unilateral direita ultrabreve (6 vezes o limiar) contra bitemporal breve",
+   "comparador": "Ensaio randomizado",
+   "resultado": "Remissão de 73% contra 65% (bitemporal 2,5 vezes o limiar), com menos amnésia retrógrada na ultrabreve; metanálise posterior mostra eficácia um pouco menor e mais sessões com ultrabreve",
+   "nnt": "·",
+   "durabilidade": "Semelhante",
+   "fontes": [
+    "sackeim2008",
+    "tor2015"
+   ]
+  },
+  {
+   "desfecho": "Idosos, unilateral direita ultrabreve mais venlafaxina",
+   "comparador": "Coorte (PRIDE fase 1)",
+   "resultado": "Remissão de 62%, resposta de 70%, em média 7 sessões",
+   "nnt": "·",
+   "durabilidade": "ECT de continuação flexível com lítio e venlafaxina manteve menor HAM-D em 6 meses",
+   "fontes": [
+    "kellner2016a",
+    "kellner2016b"
+   ]
+  },
+  {
+   "desfecho": "Recaída após remissão",
+   "comparador": "Placebo, nortriptilina ou nortriptilina com lítio",
+   "resultado": "Recaída em 6 meses: 84% com placebo, 60% com nortriptilina, 39% com nortriptilina e lítio",
+   "nnt": "2 a 3 (combinação contra placebo)",
+   "durabilidade": "Maior parte das recaídas nos primeiros 3 meses",
+   "fontes": [
+    "sackeim2001",
+    "jelovac2013"
+   ]
+  },
+  {
+   "desfecho": "ECT contra cetamina IV",
+   "comparador": "Ensaios randomizados",
+   "resultado": "Depressão não psicótica ambulatorial (ELEKT-D): resposta de 41% com ECT e 55% com cetamina, não inferioridade da cetamina. Internados, incluindo psicóticos (KetECT): remissão de 63% com ECT e 46% com cetamina",
+   "nnt": "·",
+   "durabilidade": "Recaída semelhante em 6 a 12 meses",
+   "fontes": [
+    "anand2023",
+    "ekstrand2022"
+   ]
+  },
+  {
+   "desfecho": "Clozapina com ECT na esquizofrenia resistente",
+   "comparador": "Clozapina isolada",
+   "resultado": "Resposta de 50% contra 0% em 8 semanas; 47% dos que cruzaram para ECT também responderam",
+   "nnt": "2",
+   "durabilidade": "Recaída frequente sem continuação",
+   "fontes": [
+    "petrides2015"
+   ]
+  },
+  {
+   "desfecho": "Mortalidade",
+   "comparador": "Metanálise de 15 estudos",
+   "resultado": "2,1 mortes por 100.000 sessões, menor que a da anestesia geral para cirurgias",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "torring2017"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "Não há contraindicação absoluta à ECT. Há condições que aumentam o risco e exigem estabilização, ajuste de técnica anestésica ou decisão compartilhada com cardiologista, neurologista e anestesiologista. A crise produz, em sequência, descarga vagal de poucos segundos (bradicardia, às vezes assistolia breve) e descarga simpática de alguns minutos (taquicardia, hipertensão, aumento do consumo de oxigênio pelo miocárdio e da pressão intracraniana): os riscos derivam dessa resposta.",
+  "absolutas": [],
+  "relativas": [
+   {
+    "item": "Infarto do miocárdio recente (menos de 3 meses), angina instável, insuficiência cardíaca descompensada",
+    "conduta": "Adiar e estabilizar sempre que o quadro psiquiátrico permitir. Se a ECT for urgente, fazer com cardiologista, betabloqueador de ação curta (esmolol ou labetalol) e monitorização invasiva se necessário."
+   },
+   {
+    "item": "Estenose aórtica grave, arritmias ventriculares não controladas",
+    "conduta": "Avaliação cardiológica e ecocardiograma; controlar frequência e pressão na sessão; evitar hipotensão na indução."
+   },
+   {
+    "item": "Aneurisma cerebral ou aórtico, malformação vascular",
+    "conduta": "Discutir com neurocirurgia ou cirurgia vascular; controle rigoroso da pressão durante a crise (betabloqueador, nitroprussiato ou nitroglicerina). Há séries de casos sem ruptura com esse cuidado."
+   },
+   {
+    "item": "Lesão expansiva intracraniana com efeito de massa ou hipertensão intracraniana",
+    "conduta": "Risco de herniação. Lesões pequenas sem edema (meningiomas, por exemplo) costumam ser toleradas; nas demais, tratar a lesão antes ou usar corticoide, hiperventilação e anti-hipertensivo, em decisão conjunta com neurocirurgia."
+   },
+   {
+    "item": "AVC isquêmico ou hemorrágico recente (menos de 1 mês)",
+    "conduta": "Adiar quando possível; manter pressão estável; a ECT é eficaz na depressão pós-AVC após a fase aguda."
+   },
+   {
+    "item": "Feocromocitoma",
+    "conduta": "Bloqueio alfa e beta prévio, em conjunto com a endocrinologia; idealmente tratar o tumor antes."
+   },
+   {
+    "item": "Descolamento de retina recente, glaucoma de ângulo fechado não tratado",
+    "conduta": "Avaliação oftalmológica; a pressão intraocular sobe transitoriamente durante a crise."
+   },
+   {
+    "item": "Doença pulmonar grave, asma não controlada, apneia do sono grave",
+    "conduta": "Otimizar o tratamento, usar broncodilatador antes da sessão, suspender teofilina (risco de crise prolongada), planejar a via aérea."
+   },
+   {
+    "item": "Risco anestésico alto (ASA 4 ou 5), via aérea difícil",
+    "conduta": "Fazer em centro cirúrgico, com recursos de via aérea avançada."
+   },
+   {
+    "item": "Fratura instável, osteoporose grave, prótese dentária solta, dentes abalados",
+    "conduta": "Relaxamento muscular completo (dose maior de succinilcolina), protetor bucal bem posicionado, avaliação odontológica."
+   },
+   {
+    "item": "Marca-passo, cardiodesfibrilador implantável, estimulador cerebral ou do nervo vago",
+    "conduta": "Marca-passo: seguro, testar antes. Cardiodesfibrilador: desativar a detecção de arritmia durante a sessão, com desfibrilador externo disponível. Estimulador cerebral ou vagal: desligar o gerador e posicionar os eletrodos longe do trajeto do cabo."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "texto": "A avaliação tem três objetivos: confirmar a indicação e a capacidade de consentir, identificar e estabilizar condições que aumentem o risco da anestesia e da resposta hemodinâmica à crise, e registrar a linha de base clínica e cognitiva para medir resposta e efeito adverso.",
+  "anamnese": [
+   "Diagnóstico, episódio atual, tratamentos prévios e resposta a ECT anterior (posição, número de sessões, efeitos cognitivos)",
+   "Doença cardiovascular, hipertensão, arritmia, dispositivos implantados",
+   "Doença neurológica: epilepsia, AVC, tumor, traumatismo, cefaleia nova, sinais focais",
+   "Doença pulmonar, refluxo, hérnia de hiato, apneia do sono",
+   "Anestesias prévias e complicações pessoais ou familiares (hipertermia maligna, deficiência de pseudocolinesterase, despertar prolongado)",
+   "Dentes abalados, próteses, pontes; glaucoma; osteoporose e fraturas",
+   "Imobilidade prolongada, catatonia há mais de 1 a 2 semanas, queimaduras, doença neuromuscular (risco de hipercalemia com succinilcolina)",
+   "Gestação e método contraceptivo",
+   "Todas as medicações em uso, com dose e horário"
+  ],
+  "exames": [
+   "Hemograma, sódio, potássio, creatinina, glicemia",
+   "ECG em todos os adultos; ecocardiograma ou avaliação cardiológica se houver cardiopatia, sopro ou dispneia",
+   "Radiografia de tórax se houver doença pulmonar ou cardíaca",
+   "Teste de gravidez em mulheres em idade fértil",
+   "Neuroimagem (tomografia ou ressonância) apenas se houver sinais neurológicos, cefaleia nova, primeiro episódio atípico tardio ou suspeita de lesão; não é exigência de rotina",
+   "Radiografia de coluna só se houver osteoporose grave ou dor",
+   "TSH, função hepática e outros conforme o quadro clínico e os fármacos em uso (litemia, nível de valproato, de clozapina)"
+  ],
+  "avaliacao": [
+   "Avaliação pré-anestésica formal: classificação ASA, via aérea (Mallampati, abertura bucal, mobilidade cervical), jejum, alergias",
+   "Exame físico com pressão arterial, ausculta cardíaca e pulmonar e exame neurológico sumário",
+   "Exame da cavidade oral; encaminhar ao dentista se houver dentes móveis",
+   "Avaliação da capacidade de consentir e obtenção do termo",
+   "Definição prévia de posição de eletrodos, largura de pulso e método de dose, registrada em prontuário"
+  ],
+  "escalas_basais": [
+   "MADRS ou HAM-D 17 (depressão); YMRS (mania); Bush-Francis (catatonia); BPRS ou PANSS (psicose)",
+   "CGI de gravidade",
+   "MoCA ou MEEM, e perguntas sobre memória autobiográfica recente (eventos dos últimos meses) para comparação posterior",
+   "Avaliação de risco de suicídio (C-SSRS ou entrevista estruturada)"
+  ],
+  "ajuste_farmacos": "Reduzir ou suspender o que eleva o limiar convulsivo ou encurta a crise (benzodiazepínicos e anticonvulsivantes), reduzir o lítio a nível baixo e omiti-lo na véspera, suspender a teofilina, e manter o que protege contra recaída e o que controla doenças clínicas (anti-hipertensivos, antianginosos e medicações para refluxo são tomados na manhã da sessão com um gole de água). Hipoglicemiantes orais e insulina rápida são omitidos na manhã do jejum. A tabela de interações detalha cada classe.",
+  "ref_compartilhado": [
+   "avaliacao-clinica-geral",
+   "consentimento-marco-legal"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Aparelho de ECT de corrente constante (em geral 800 a 900 mA), com pulso breve ou ultrabreve bidirecional, controle independente de largura de pulso, frequência e duração do trem, medida de impedância e registro de EEG de 2 canais (alguns também de EMG e ECG). Eletrodos de estímulo metálicos com gel condutor ou adesivos descartáveis. Sala com monitor multiparamétrico, capnografia, fonte de oxigênio, sistema de ventilação com máscara e bolsa, aspirador, material de via aérea, desfibrilador e fármacos de emergência. Protetor bucal macio, manguito de pressão extra para a técnica do membro isolado e estimulador de nervo periférico (opcional) para conferir o relaxamento.",
+  "passos": [
+   {
+    "titulo": "Preparo e checagem",
+    "texto": "Conferir identidade, termo de consentimento, jejum (6 a 8 horas para sólidos, 2 horas para líquidos claros), medicações tomadas e omitidas, retirada de próteses dentárias móveis, lentes e adornos, bexiga vazia. Cabelo limpo e seco, sem cremes. Registrar sinais vitais."
+   },
+   {
+    "titulo": "Monitorização e acesso",
+    "texto": "ECG, oximetria, pressão não invasiva e capnografia. Acesso venoso periférico. Eletrodos de EEG nas posições frontomastoideas (fronte e mastoide do mesmo lado, nos dois lados). Limpar a pele dos pontos de estímulo com álcool ou solução abrasiva suave e aplicar gel: impedância alta (acima de cerca de 3.000 ohms no teste do aparelho) indica mau contato e risco de queimadura."
+   },
+   {
+    "titulo": "Posicionamento dos eletrodos de estímulo",
+    "texto": "**Bitemporal:** centro de cada eletrodo 2,5 cm acima do ponto médio da linha entre o canto externo do olho e o trago. **Bifrontal:** 5 cm acima do canto externo de cada olho. **Unilateral direito (d'Elia):** um eletrodo na posição frontotemporal direita e outro 2,5 cm à direita do vértice (o vértice é o cruzamento da linha násio-ínio com a linha entre os dois tragos). Em canhotos, a lateralização da linguagem é esquerda em cerca de 70%; mantém-se o lado direito e observa-se a confusão pós-ictal.",
+    "figura": "ect-eletrodos"
+   },
+   {
+    "titulo": "Indução anestésica e manguito",
+    "texto": "Pré-oxigenar com oxigênio a 100% por 2 a 3 minutos. Injetar o hipnótico. Assim que o paciente perde a consciência, insuflar o manguito no tornozelo ou no antebraço 50 a 100 mmHg acima da pressão sistólica e só então injetar a succinilcolina, para que o membro isolado mostre a crise motora. Ventilar com máscara; uma hiperventilação leve antes do estímulo reduz o limiar e prolonga a crise.",
+    "figura": "ect-manguito"
+   },
+   {
+    "titulo": "Proteção bucal e estímulo",
+    "texto": "Aguardar o fim das fasciculações (cerca de 60 a 90 segundos; nos pés por último). Colocar o protetor bucal entre os dentes, sustentar a mandíbula para cima e conferir que a língua está livre: o estímulo contrai diretamente os masseteres, mesmo com relaxamento completo. Testar a impedância e aplicar o estímulo."
+   },
+   {
+    "titulo": "Monitorização da crise",
+    "texto": "Cronometrar a crise motora no membro isolado e a crise no EEG. Crise adequada: generalizada, com pelo menos 20 segundos de atividade motora ou 25 segundos no EEG, e com boa qualidade (amplitude alta, espícula-onda regular, término abrupto e supressão pós-ictal). Duração isolada é um critério fraco: crises curtas de boa morfologia podem ser eficazes, sobretudo no fim do curso e em idosos.",
+    "figura": "ect-crise-eeg"
+   },
+   {
+    "titulo": "Crise ausente, curta ou prolongada",
+    "texto": "**Sem crise:** aguardar 20 a 30 segundos, conferir contato dos eletrodos e reestimular com carga 50% a 100% maior (até 3 a 4 estímulos na sessão de titulação). **Crise curta ou de má qualidade:** na sessão seguinte, aumentar a carga em 50%, reduzir a dose do hipnótico, hiperventilar, trocar propofol por etomidato ou cetamina, rever benzodiazepínicos e anticonvulsivantes. **Crise prolongada (mais de 120 segundos no EEG):** interromper com propofol 0,5 a 1 mg/kg ou midazolam 1 a 2 mg IV, manter ventilação e, na sessão seguinte, reduzir a carga."
+   },
+   {
+    "titulo": "Recuperação",
+    "texto": "Ventilar até a respiração espontânea plena. Desinsuflar o manguito. Retirar o protetor bucal. Decúbito lateral ou cabeceira elevada, oxigênio suplementar, monitorização até o despertar e a orientação. Registrar carga, duração motora e do EEG, qualidade da crise, pressão e frequência máximas, intercorrências e tempo até a orientação (pergunta-se nome, local, data e idade a cada 5 minutos)."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Corrente",
+    "valor": "800 a 900 mA (constante)",
+    "nota": "Fixa na maioria dos aparelhos; a carga é ajustada pelos demais parâmetros"
+   },
+   {
+    "nome": "Largura do pulso",
+    "valor": "Breve: 0,5 a 1,0 ms. Ultrabreve: 0,25 a 0,3 ms",
+    "nota": "Ultrabreve só com posição unilateral direita; em bilateral, perde eficácia"
+   },
+   {
+    "nome": "Frequência",
+    "valor": "20 a 120 Hz (pares de pulsos por segundo)",
+    "nota": "Preferir aumentar a duração do trem antes da frequência"
+   },
+   {
+    "nome": "Duração do trem",
+    "valor": "0,5 a 8 segundos",
+    "nota": "·"
+   },
+   {
+    "nome": "Carga",
+    "valor": "25 a 500 mC na maior parte dos pacientes; teto de cerca de 1.000 mC conforme o aparelho",
+    "nota": "Carga (mC) = corrente × largura × 2 × frequência × duração"
+   },
+   {
+    "nome": "Dose em relação ao limiar",
+    "valor": "Bilateral: 1,5 a 2 vezes o limiar. Unilateral direita: 6 vezes (5 a 8)",
+    "nota": "Unilateral perto do limiar tem eficácia muito baixa"
+   },
+   {
+    "nome": "Crise adequada",
+    "valor": "Motora de 20 s ou mais, EEG de 25 s ou mais, com boa morfologia e supressão pós-ictal",
+    "nota": "Acima de 120 s: interromper"
+   }
+  ],
+  "individualizacao": "**Escolha da posição.** Unilateral direita de pulso ultrabreve em 6 vezes o limiar é o ponto de partida razoável para a maioria das depressões sem urgência, pela menor amnésia. Bitemporal de pulso breve é a escolha quando há urgência (catatonia, sobretudo maligna, risco de vida, mania grave, recusa alimentar), em esquizofrenia e quando a unilateral falhou após 4 a 6 sessões. Bifrontal é alternativa com eficácia semelhante à bitemporal e, em alguns estudos, um pouco menos de prejuízo de memória verbal.\n\n**Escolha da dose.** A titulação empírica na primeira sessão (estímulos crescentes até obter crise) é o método mais preciso, porque o limiar varia até 40 vezes entre pessoas: é maior em homens, idosos, na posição bilateral, com pulso breve e com fármacos anticonvulsivantes. O limiar inicial médio fica em torno de 30 a 50 mC na unilateral ultrabreve e de 80 a 120 mC na bilateral breve. Alternativas: método da idade (porcentagem da saída máxima do aparelho igual à idade na unilateral, ou à metade da idade na bilateral) e dose alta fixa, úteis quando se quer evitar estímulos subconvulsivos, por exemplo em cardiopatas, pelo risco de bradicardia vagal sem a compensação simpática da crise.\n\n**Ao longo do curso.** O limiar sobe: aumentar a carga em 25% a 50% quando a crise encurtar para menos de 20 segundos, perder amplitude ou supressão pós-ictal, ou quando a melhora clínica estacionar. Se surgir prejuízo cognitivo relevante: trocar bitemporal por unilateral, pulso breve por ultrabreve, reduzir a frequência para 2 vezes por semana e rever fármacos que pioram a cognição (lítio em nível alto, anticolinérgicos, benzodiazepínicos)."
+ },
+ "protocolo": {
+  "texto": "O curso agudo não tem número fixo de sessões: termina quando o paciente atinge a remissão ou quando a melhora estaciona por 2 sessões seguidas.",
+  "fases": [
+   {
+    "nome": "Fase aguda",
+    "sessoes": "6 a 12 sessões (até 20)",
+    "frequencia": "2 a 3 por semana",
+    "objetivo": "Atingir a remissão. Três vezes por semana responde mais rápido; duas vezes por semana têm eficácia final semelhante com menos efeito cognitivo. Em catatonia maligna e mania grave, sessões diárias nos primeiros 3 a 5 dias."
+   },
+   {
+    "nome": "Continuação",
+    "sessoes": "Cerca de 10 sessões em 6 meses",
+    "frequencia": "Semanal por 4 semanas, quinzenal por 8, depois mensal",
+    "objetivo": "Prevenir recaída do episódio tratado, sempre com farmacoterapia. No esquema flexível do estudo PRIDE, sessões extras são acrescentadas quando a HAM-D sobe."
+   },
+   {
+    "nome": "Manutenção",
+    "sessoes": "Sem limite predefinido",
+    "frequencia": "A cada 3 a 8 semanas",
+    "objetivo": "Prevenir novos episódios em quem recaiu com fármacos isolados. Reavaliar a necessidade a cada 6 meses."
+   }
+  ],
+  "criterios_resposta": "Resposta: redução de 50% ou mais na MADRS ou na HAM-D. Remissão: MADRS até 10 ou HAM-D 17 até 7, em duas avaliações consecutivas. Em catatonia, queda do Bush-Francis e retomada de alimentação, fala e movimento. Avaliar a cada 3 sessões, com pelo menos 24 horas de intervalo desde a última, para não confundir com o estado pós-ictal. Melhora precoce (20% a 30% após 6 sessões unilaterais) prediz remissão.",
+  "quando_trocar": "Sem melhora após 4 a 6 sessões unilaterais adequadas: passar para bitemporal ou aumentar a dose. Sem resposta após 10 a 12 sessões bilaterais com crises adequadas e fármacos interferentes revistos: considerar o curso como falho, rever o diagnóstico (transtorno de personalidade, uso de substâncias, causa orgânica) e passar a outra estratégia. Interromper ou espaçar se houver delirium persistente entre as sessões, amnésia incapacitante, complicação cardiovascular ou retirada do consentimento."
+ },
+ "anestesia_monitorizacao": {
+  "texto": "O objetivo anestésico é incomum: inconsciência de poucos minutos, relaxamento muscular suficiente para evitar lesões, e a menor interferência possível na crise. Quase todos os hipnóticos são anticonvulsivantes, de modo que a regra é usar a menor dose que garanta amnésia do período de paralisia.",
+  "farmacos": [
+   {
+    "nome": "Propofol",
+    "dose": "0,75 a 1,5 mg/kg IV",
+    "nota": "O mais disponível. Encurta a crise e eleva o limiar de forma dependente da dose; boa estabilidade hemodinâmica e menos náusea. Compensar com carga maior se a crise encurtar."
+   },
+   {
+    "nome": "Etomidato",
+    "dose": "0,15 a 0,3 mg/kg IV",
+    "nota": "Crises mais longas: opção quando o propofol impede crises adequadas. Causa mioclonias, dor à injeção e supressão adrenal transitória; mais hipertensão na crise."
+   },
+   {
+    "nome": "Cetamina",
+    "dose": "0,5 a 1,0 mg/kg IV (até 2 mg/kg como agente único)",
+    "nota": "Não eleva o limiar. Alternativa para crises inadequadas. Mais hipertensão, taquicardia e fenômenos dissociativos no despertar; não acelerou a resposta antidepressiva nos ensaios."
+   },
+   {
+    "nome": "Tiopental",
+    "dose": "2 a 4 mg/kg IV",
+    "nota": "Alternativa clássica ao metoexital, que não é comercializado no Brasil; disponibilidade irregular."
+   },
+   {
+    "nome": "Remifentanil (adjuvante)",
+    "dose": "0,5 a 1 µg/kg IV",
+    "nota": "Permite reduzir a dose do hipnótico e prolongar a crise; atenua a resposta hipertensiva."
+   },
+   {
+    "nome": "Succinilcolina",
+    "dose": "0,5 a 1,0 mg/kg IV (até 1,5 mg/kg em osteoporose ou fratura)",
+    "nota": "Padrão. Contraindicada em hipercalemia, história de hipertermia maligna, deficiência de pseudocolinesterase, queimadura extensa, doença neuromuscular e imobilidade prolongada (inclui catatonia de mais de 1 a 2 semanas)."
+   },
+   {
+    "nome": "Rocurônio com sugamadex",
+    "dose": "Rocurônio 0,3 a 0,6 mg/kg; sugamadex 2 a 4 mg/kg ao fim (até 16 mg/kg para reversão imediata)",
+    "nota": "Substituto quando a succinilcolina é contraindicada. Aguardar o bloqueio (2 a 3 min) antes do estímulo."
+   },
+   {
+    "nome": "Atropina ou glicopirrolato",
+    "dose": "Atropina 0,4 a 1,0 mg IV antes da indução",
+    "nota": "Não é rotina. Usar na titulação de limiar (estímulos subconvulsivos), em uso de betabloqueador e quando houve bradicardia ou assistolia em sessão anterior."
+   },
+   {
+    "nome": "Esmolol ou labetalol",
+    "dose": "Esmolol 0,5 a 1 mg/kg; labetalol 5 a 20 mg IV",
+    "nota": "Para pico hipertensivo e taquicardia em cardiopatas, aneurismas e idosos. O esmolol pode encurtar a crise se dado antes do estímulo."
+   },
+   {
+    "nome": "Analgésico e antiemético",
+    "dose": "Dipirona 1 g ou cetorolaco 30 mg IV; ondansetrona 4 mg IV",
+    "nota": "Para cefaleia, mialgia e náusea recorrentes, de forma preventiva nas sessões seguintes."
+   }
+  ],
+  "monitorar": [
+   "ECG contínuo, pressão arterial a cada 1 a 3 minutos durante e após a crise, oximetria e capnografia",
+   "EEG de 2 canais e crise motora no membro isolado, com cronometragem",
+   "Relaxamento: fim das fasciculações ou estimulador de nervo periférico",
+   "Na recuperação: sinais vitais a cada 5 a 15 minutos, saturação, nível de consciência e tempo até a orientação",
+   "Em gestantes: cardiotocografia antes e depois da sessão após a viabilidade fetal"
+  ],
+  "criterios_alta": [
+   "Acordado, orientado em pessoa e lugar, obedecendo comandos",
+   "Sinais vitais estáveis e próximos da linha de base, saturação adequada em ar ambiente",
+   "Índice de Aldrete e Kroulik de 9 ou mais",
+   "Sem náusea intensa, cefaleia controlada, deambulação segura",
+   "Alta ambulatorial só com acompanhante adulto; não dirigir, não operar máquinas e não tomar decisões financeiras ou legais importantes durante a fase aguda e por 1 a 2 semanas após"
+  ]
+ },
+ "efeitos_adversos_texto": "A maior parte dos efeitos adversos é transitória e relacionada à anestesia e à crise. O efeito que mais preocupa pacientes e que limita o tratamento é o cognitivo, e ele depende diretamente da técnica.",
+ "efeitos_adversos": [
+  {
+   "nome": "Confusão pós-ictal",
+   "frequencia": "Quase universal, por 10 a 30 minutos",
+   "descricao": "Ao despertar, o paciente está sonolento, lentificado, com o olhar vago, não sabe onde está nem por que, pergunta repetidamente a mesma coisa e esquece a resposta em segundos. Reconhece pessoas próximas antes de se orientar no lugar e, por último, no tempo. Pode tentar levantar-se ou retirar o acesso sem agressividade. A orientação volta em ordem (pessoa, lugar, tempo), em geral em 10 a 30 minutos; com posição bitemporal, em idosos e em quem tem doença cerebral prévia, pode levar 45 a 60 minutos ou mais. Um tempo de reorientação longo prediz mais amnésia retrógrada ao fim do curso.",
+   "mecanismo": "Estado pós-ictal fisiológico (supressão da atividade cortical após a crise), somado ao efeito residual do anestésico.",
+   "prevencao": "Posição unilateral direita, pulso ultrabreve, menor carga eficaz, duas sessões por semana, evitar benzodiazepínicos e anticolinérgicos.",
+   "manejo": "Ambiente calmo, pouca luz, reorientação verbal simples e repetida por pessoa conhecida, grades elevadas. Não exige medicação. Registrar o tempo até a orientação em cada sessão."
+  },
+  {
+   "nome": "Delirium pós-ictal agitado",
+   "frequencia": "5% a 10% dos pacientes",
+   "gravidade": "moderada",
+   "descricao": "Nos primeiros minutos após a crise, antes de retomar a consciência plena, o paciente se debate, tenta sair da maca, faz movimentos repetitivos e sem propósito, não responde a comandos, pode gritar ou agredir quem o contém. Tem amnésia do episódio. Dura de 5 a 30 minutos e tende a se repetir nas sessões seguintes do mesmo paciente.",
+   "mecanismo": "Despertar incompleto com atividade motora desinibida; associa-se a crises mal generalizadas, dose baixa de relaxante com recuperação motora antes da consciência, lactato elevado e ansiedade prévia.",
+   "prevencao": "Nas sessões seguintes: propofol 0,5 a 1 mg/kg ou midazolam 1 a 2 mg IV logo após o fim da crise; dexmedetomidina 0,5 µg/kg antes da indução é alternativa; garantir relaxamento e hipnose adequados.",
+   "manejo": "Contenção manual suave pela equipe, proteção contra queda, midazolam 1 a 2 mg ou propofol 20 a 40 mg IV, oxigênio. Excluir hipoxemia, crise prolongada não convulsiva (olhar o EEG) e bexiga cheia."
+  },
+  {
+   "nome": "Amnésia anterógrada",
+   "frequencia": "Comum durante o curso; resolve em 2 a 4 semanas",
+   "descricao": "Dificuldade de fixar informações novas durante as semanas do tratamento: o paciente esquece conversas do dia anterior, onde guardou objetos, o enredo do que leu, compromissos e nomes de pessoas que conheceu na internação. A família nota perguntas repetidas. O aprendizado volta ao normal, ou fica acima da linha de base pela melhora da depressão, entre 2 e 4 semanas após a última sessão.",
+   "mecanismo": "Disfunção transitória do hipocampo e de estruturas temporais mediais, mais expostas à corrente na posição bitemporal.",
+   "prevencao": "Unilateral direita, ultrabreve, espaçamento das sessões.",
+   "manejo": "Avisar antes; pedir que anote o que for importante; adiar decisões e provas; tranquilizar sobre a reversibilidade. Se intenso, mudar a técnica."
+  },
+  {
+   "nome": "Amnésia retrógrada",
+   "frequencia": "Variável; mais com bitemporal e onda senoidal",
+   "gravidade": "moderada",
+   "descricao": "Lacunas para fatos ocorridos antes e durante o tratamento. É mais densa para o período do curso e para as semanas a meses anteriores, e rareia para o passado remoto (gradiente temporal). Afeta mais fatos impessoais e eventos (uma viagem, um aniversário, notícias, o que foi feito na internação) do que a identidade e as habilidades. O paciente relata “buracos”: vê fotos de um evento recente e não se lembra de ter estado lá. Boa parte retorna em semanas a meses, mas lacunas do período próximo ao tratamento podem ser permanentes. Uma minoria relata perdas mais extensas e duradouras, queixa que deve ser acolhida e investigada, e não atribuída só à depressão.",
+   "mecanismo": "Interferência na consolidação e na recuperação de memórias dependentes do hipocampo e do lobo temporal; dependente de dose, largura de pulso e posição dos eletrodos.",
+   "prevencao": "É o principal motivo para preferir unilateral direita ultrabreve quando não há urgência. Evitar carga muito acima da necessária e sessões além da remissão.",
+   "manejo": "Monitorar com perguntas autobiográficas a cada 3 a 6 sessões. Se surgir: trocar para unilateral, ultrabreve, 2 vezes por semana. Orientar a família a manter registro (diário, fotos) do período. Após o curso, se a queixa persistir por mais de 6 meses, avaliação neuropsicológica."
+  },
+  {
+   "nome": "Cefaleia",
+   "frequencia": "Até 45% das sessões",
+   "descricao": "Dor frontal ou bitemporal, em pressão ou pulsátil, que começa ao despertar e dura algumas horas, às vezes com fotofobia e náusea, semelhante a enxaqueca em quem tem história. Costuma ser mais intensa nas primeiras sessões.",
+   "mecanismo": "Contração do temporal e do masseter pelo estímulo direto e alterações vasculares da crise.",
+   "prevencao": "Dipirona, paracetamol ou anti-inflamatório antes ou logo após a sessão nas seguintes; sumatriptano em quem tem enxaqueca.",
+   "manejo": "Analgésico simples, repouso em ambiente escuro."
+  },
+  {
+   "nome": "Mialgia e dor na mandíbula",
+   "frequencia": "Comum nas primeiras sessões",
+   "descricao": "Dor muscular difusa, como após exercício intenso, sobretudo em panturrilhas, ombros e pescoço, e dor ao mastigar no dia da sessão.",
+   "mecanismo": "Fasciculações da succinilcolina e contração direta dos masseteres; relaxamento insuficiente.",
+   "prevencao": "Ajustar a dose de succinilcolina; pequena dose de relaxante não despolarizante prévia reduz fasciculações em casos selecionados.",
+   "manejo": "Analgésico simples, calor local."
+  },
+  {
+   "nome": "Náusea e vômitos",
+   "frequencia": "Até 25%",
+   "descricao": "Náusea ao despertar, por vezes com vômito, mais em mulheres, em quem tem enxaqueca ou cinetose e com etomidato.",
+   "mecanismo": "Anestésicos, ar no estômago pela ventilação com máscara e a própria crise.",
+   "prevencao": "Ondansetrona 4 mg IV antes da indução nas sessões seguintes; preferir propofol.",
+   "manejo": "Antiemético, cabeceira elevada, atenção à via aérea."
+  },
+  {
+   "nome": "Alterações cardiovasculares",
+   "frequencia": "Fisiológicas em todos; complicação em menos de 1%",
+   "gravidade": "grave",
+   "descricao": "Em sequência: bradicardia ou pausa de 2 a 5 segundos no momento do estímulo (mais marcada se não houver crise), depois taquicardia de 120 a 160 batimentos por minuto e elevação da pressão sistólica em 30% a 40% por 3 a 5 minutos, com extrassístoles ocasionais. Em cardiopatas podem ocorrer isquemia transitória, arritmias sustentadas e, raramente, cardiomiopatia de estresse (Takotsubo), infarto ou edema pulmonar.",
+   "mecanismo": "Descarga vagal direta seguida de descarga simpática e de catecolaminas adrenais.",
+   "prevencao": "Estabilizar cardiopatias, manter anti-hipertensivos, atropina em quem teve assistolia, betabloqueador de curta ação em risco alto, evitar estímulos subconvulsivos repetidos.",
+   "manejo": "Conforme o evento: atropina, esmolol ou labetalol, suporte avançado. Reavaliar com cardiologia antes da sessão seguinte."
+  },
+  {
+   "nome": "Crise prolongada, crise tardia e estado de mal",
+   "frequencia": "Crise prolongada em 1% a 2%; estado de mal é raro",
+   "gravidade": "grave",
+   "descricao": "Crise que passa de 120 a 180 segundos no EEG, com ou sem movimento visível (a paralisia pode esconder a atividade motora, e por isso o EEG é obrigatório). Mais rara é a crise espontânea horas após a sessão. Estado de mal não convulsivo apresenta-se como paciente que não desperta, ou que desperta e volta a ficar confuso, arresponsivo e com automatismos.",
+   "mecanismo": "Limiar baixo (jovens, primeira sessão), teofilina, lítio em nível alto, hiperventilação excessiva, retirada brusca de benzodiazepínico ou anticonvulsivante, hiponatremia.",
+   "prevencao": "Suspender teofilina, corrigir eletrólitos, evitar retirada abrupta de anticonvulsivantes, titular a carga.",
+   "manejo": "Propofol 0,5 a 1 mg/kg ou midazolam 1 a 2 mg IV, repetir se preciso; manter ventilação; EEG prolongado se o paciente não despertar; investigar causas."
+  },
+  {
+   "nome": "Lesões orais e dentárias",
+   "frequencia": "1% a 2%",
+   "descricao": "Mordedura de língua, lábio ou bochecha, fratura ou avulsão de dente frágil, luxação da articulação temporomandibular.",
+   "mecanismo": "Contração dos masseteres pelo estímulo elétrico direto, que o relaxante não impede.",
+   "prevencao": "Avaliação odontológica, protetor bucal macio e bem posicionado, sustentação da mandíbula, retirada de próteses móveis.",
+   "manejo": "Hemostasia local, avaliação odontológica."
+  },
+  {
+   "nome": "Virada maníaca ou hipomaníaca",
+   "frequencia": "5% a 10% em depressão bipolar",
+   "descricao": "Elevação do humor, redução da necessidade de sono, aceleração e desinibição durante o curso. Deve ser diferenciada da euforia orgânica pós-ictal, em que há desorientação e a alteração dura horas.",
+   "mecanismo": "Efeito antidepressivo potente em paciente bipolar.",
+   "prevencao": "Manter estabilizador (lítio em nível baixo, antipsicótico) durante o curso.",
+   "manejo": "A própria ECT trata a mania: pode-se continuar o curso; ou interromper, otimizar o estabilizador e observar."
+  },
+  {
+   "nome": "Mortalidade",
+   "frequencia": "Cerca de 2 por 100.000 sessões",
+   "gravidade": "grave",
+   "descricao": "Evento muito raro, quase sempre cardiovascular ou respiratório, concentrado em pacientes com doença clínica grave. O risco é comparável ao de pequenos procedimentos sob anestesia geral e muito menor que o da depressão grave não tratada.",
+   "mecanismo": "Complicações da anestesia e da resposta hemodinâmica.",
+   "prevencao": "Avaliação pré-anestésica, estabilização clínica e equipe treinada.",
+   "manejo": "Suporte avançado de vida."
+  }
+ ],
+ "interacoes_texto": "A regra prática: fármacos que dificultam a crise são reduzidos, fármacos que previnem a recaída são mantidos, e nenhuma retirada deve ser abrupta a ponto de causar abstinência ou crise espontânea.",
+ "interacoes": [
+  {
+   "alvo": [
+    "sub:Benzodiazepínico"
+   ],
+   "rotulo": "Benzodiazepínicos",
+   "acao": "reduzir",
+   "gravidade": "moderada",
+   "texto": "Elevam o limiar, encurtam a crise e reduzem a eficácia, sobretudo na posição unilateral direita.",
+   "conduta": "Reduzir gradualmente à menor dose possível e omitir a dose da noite anterior e da manhã. Se a retirada não for viável (catatonia em uso de lorazepam, dependência), manter e reverter com flumazenil 0,2 a 0,5 mg IV 1 a 2 minutos antes do estímulo, repondo o benzodiazepínico após a crise. Preferir posição bilateral."
+  },
+  {
+   "alvo": [
+    "sub:Droga Z"
+   ],
+   "rotulo": "Zolpidem, zopiclona e eszopiclona",
+   "acao": "ajustar",
+   "gravidade": "leve",
+   "texto": "Efeito anticonvulsivante menor que o dos benzodiazepínicos, mas presente.",
+   "conduta": "Evitar na véspera da sessão; se necessário para insônia, usar a menor dose."
+  },
+  {
+   "alvo": [
+    "valproato",
+    "carbamazepina",
+    "oxcarbazepina",
+    "lamotrigina",
+    "topiramato",
+    "sub:Gabapentinoide",
+    "x-fenitoina",
+    "x-fenobarbital"
+   ],
+   "rotulo": "Anticonvulsivantes usados como estabilizadores",
+   "acao": "reduzir",
+   "gravidade": "moderada",
+   "texto": "Elevam o limiar e encurtam a crise; a lamotrigina interfere menos e costuma ser mantida.",
+   "conduta": "Quando usados para humor: reduzir a dose ou suspender durante a fase aguda (redução gradual em 1 a 2 semanas se o quadro permitir) e omitir a dose da noite anterior e da manhã. Quando usados para epilepsia: manter, omitir apenas a dose da manhã e aumentar a carga."
+  },
+  {
+   "alvo": [
+    "litio"
+   ],
+   "rotulo": "Lítio",
+   "acao": "reduzir",
+   "gravidade": "moderada",
+   "texto": "Associado a mais confusão pós-ictal e delirium, a crises prolongadas e a prolongamento do bloqueio pela succinilcolina, sobretudo com litemia acima de 0,8 mmol/L e em idosos. Por outro lado, é o fármaco que mais protege contra recaída após a ECT.",
+   "conduta": "Não é preciso suspender. Manter litemia baixa (0,4 a 0,6 mmol/L) durante a fase aguda e omitir a dose nas 12 a 24 horas antes de cada sessão. Suspender se surgir delirium entre as sessões. Retomar a dose plena ao fim do curso."
+  },
+  {
+   "alvo": [
+    "clozapina"
+   ],
+   "rotulo": "Clozapina",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Reduz o limiar convulsivo; a associação com ECT é a estratégia de potencialização mais bem estudada na esquizofrenia resistente. Há relatos raros de crise prolongada ou tardia e de taquicardia mais acentuada.",
+   "conduta": "Manter a dose. Omitir a dose da manhã da sessão, começar com carga conservadora, monitorar EEG até o fim da crise e a frequência cardíaca."
+  },
+  {
+   "alvo": [
+    "bupropiona"
+   ],
+   "rotulo": "Bupropiona",
+   "acao": "ajustar",
+   "gravidade": "moderada",
+   "texto": "Reduz o limiar de forma dependente da dose; relatos de crise prolongada e de crise tardia.",
+   "conduta": "Manter dose de até 300 mg por dia em liberação prolongada ou trocar por outro antidepressivo; não tomar na manhã da sessão; monitorar o EEG."
+  },
+  {
+   "alvo": [
+    "x-teofilina"
+   ],
+   "rotulo": "Teofilina e aminofilina",
+   "acao": "suspender",
+   "gravidade": "grave",
+   "texto": "Associadas a crise prolongada e estado de mal, mesmo em nível sérico terapêutico.",
+   "conduta": "Suspender ou substituir por outro broncodilatador antes de iniciar. A cafeína como prolongadora de crise caiu em desuso pelo mesmo motivo."
+  },
+  {
+   "alvo": [
+    "sub:ISRS",
+    "sub:IRSN",
+    "mirtazapina",
+    "vortioxetina",
+    "agomelatina",
+    "trazodona"
+   ],
+   "rotulo": "ISRS, IRSN e outros antidepressivos modernos",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Seguros durante a ECT. Iniciar ou manter antidepressivo durante o curso pode aumentar um pouco a taxa de remissão e adianta a prevenção de recaída (venlafaxina no estudo PRIDE). A venlafaxina em dose acima de 300 mg por dia associa-se a mais taquicardia e a relatos de assistolia.",
+   "conduta": "Manter. Com venlafaxina, limitar a 225 a 300 mg por dia e monitorar pressão e frequência."
+  },
+  {
+   "alvo": [
+    "sub:Tricíclico"
+   ],
+   "rotulo": "Tricíclicos",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Seguros na maioria; a nortriptilina associada ao lítio é a combinação com melhor evidência para prevenir recaída. Em cardiopatas, somam efeito sobre a condução e a frequência.",
+   "conduta": "Manter; ECG prévio; preferir nortriptilina."
+  },
+  {
+   "alvo": [
+    "sub:IMAO"
+   ],
+   "rotulo": "IMAO",
+   "acao": "manter",
+   "gravidade": "moderada",
+   "texto": "Não é necessário suspender. O risco está na anestesia: simpaticomiméticos de ação indireta (efedrina) e meperidina são contraindicados.",
+   "conduta": "Manter e avisar o anestesiologista. Para hipotensão, usar fenilefrina em dose reduzida."
+  },
+  {
+   "alvo": [
+    "classe:antipsicoticos"
+   ],
+   "rotulo": "Antipsicóticos",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Seguros e sinérgicos na depressão psicótica, na mania e na esquizofrenia. Fenotiazinas de baixa potência somam hipotensão com a anestesia.",
+   "conduta": "Manter. Na catatonia e na suspeita de SNM, suspender os antipsicóticos até a resolução."
+  },
+  {
+   "alvo": [
+    "sub:Estimulante",
+    "modafinila"
+   ],
+   "rotulo": "Estimulantes e modafinila",
+   "acao": "ajustar",
+   "gravidade": "leve",
+   "texto": "Somam taquicardia e hipertensão à resposta simpática da crise.",
+   "conduta": "Omitir na manhã da sessão."
+  },
+  {
+   "alvo": [
+    "sub:Inibidor de colinesterase"
+   ],
+   "rotulo": "Inibidores de colinesterase",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Podem acentuar a bradicardia vagal e prolongar o efeito da succinilcolina; há dados de que atenuem o prejuízo cognitivo da ECT.",
+   "conduta": "Manter; considerar atropina antes do estímulo."
+  },
+  {
+   "alvo": [
+    "x-levodopa",
+    "pramipexol"
+   ],
+   "rotulo": "Levodopa e agonistas dopaminérgicos",
+   "acao": "reduzir",
+   "gravidade": "moderada",
+   "texto": "A ECT aumenta a sensibilidade dopaminérgica: podem surgir discinesias e delirium durante o curso.",
+   "conduta": "Reduzir a levodopa em 25% a 50% ao longo do curso se aparecerem discinesias ou confusão."
+  },
+  {
+   "alvo": [
+    "propranolol",
+    "x-metoprolol",
+    "x-atenolol"
+   ],
+   "rotulo": "Betabloqueadores de uso crônico",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Protegem contra a resposta simpática, mas podem acentuar a bradicardia inicial e encurtar a crise.",
+   "conduta": "Manter e tomar na manhã da sessão; ter atropina disponível."
+  },
+  {
+   "alvo": [
+    "x-varfarina",
+    "x-rivaroxabana",
+    "x-apixabana",
+    "x-dabigatrana"
+   ],
+   "rotulo": "Anticoagulantes",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Séries de casos mostram segurança com anticoagulação em nível terapêutico; o risco é o de sangramento intracraniano com pico hipertensivo.",
+   "conduta": "Manter; com varfarina, INR até 3,0 a 3,5; controlar a pressão durante a crise."
+  },
+  {
+   "alvo": [
+    "metformina"
+   ],
+   "rotulo": "Hipoglicemiantes e insulina",
+   "acao": "ajustar",
+   "gravidade": "leve",
+   "texto": "Jejum com hipoglicemiante causa hipoglicemia; a crise eleva a glicemia transitoriamente.",
+   "conduta": "Marcar a sessão cedo, omitir o hipoglicemiante oral e a insulina rápida da manhã, reduzir a insulina basal conforme orientação, medir a glicemia antes e depois."
+  }
+ ],
+ "manutencao": {
+  "texto": "Remitir com ECT e não planejar a continuação é o erro mais comum. O risco de recaída é máximo nos primeiros 3 meses e é maior em quem tinha depressão resistente, sintomas psicóticos, remissão incompleta e comorbidade de personalidade. A prevenção começa durante o curso agudo.",
+  "esquemas": [
+   "**Farmacoterapia isolada:** antidepressivo de classe diferente da que falhou, associado a lítio (litemia de 0,5 a 0,8 mmol/L), por pelo menos 6 a 12 meses. É o mínimo para todos.",
+   "**ECT de continuação com esquema fixo:** semanal por 4 semanas, quinzenal por 8 semanas, depois mensal até completar 6 meses.",
+   "**ECT de continuação flexível (algoritmo do PRIDE):** 4 sessões no primeiro mês e, depois, sessões adicionais apenas quando a HAM-D sobe, somadas a venlafaxina e lítio. Foi superior à farmacoterapia isolada em idosos.",
+   "**ECT de manutenção:** a cada 3 a 8 semanas, por tempo indeterminado, para quem recai repetidamente fora da ECT. Usar a posição e a dose que funcionaram na fase aguda; o limiar deve ser reavaliado porque cai com o espaçamento.",
+   "**Psicoterapia:** terapia cognitivo-comportamental em grupo após o curso reduziu recaída em um ensaio e pode ser associada."
+  ],
+  "farmacoterapia": "Iniciar ou ajustar o antidepressivo durante a fase aguda, e não só ao final. A combinação com melhor evidência é nortriptilina com lítio (recaída de 39% em 6 meses contra 84% com placebo); venlafaxina com lítio teve resultado equivalente. Na depressão bipolar, estabilizador com ou sem antipsicótico atípico. Na depressão psicótica, antidepressivo com antipsicótico por pelo menos 4 a 6 meses. Na esquizofrenia, manter a clozapina. Não repetir, sem modificação, o esquema que falhou antes da ECT."
+ },
+ "populacoes": [
+  {
+   "grupo": "Idosos",
+   "nivel": "preferencial",
+   "texto": "Respondem melhor e mais rápido que adultos jovens, e a ECT evita os riscos da polifarmácia. O limiar é mais alto e a confusão pós-ictal é mais longa: começar por unilateral direita ultrabreve, duas vezes por semana se houver confusão, e rever anticolinérgicos. Avaliar risco cardiovascular e de queda no dia da sessão."
+  },
+  {
+   "grupo": "Gestação",
+   "nivel": "aceitavel",
+   "texto": "Pode ser feita nos três trimestres quando o quadro é grave (psicose, catatonia, risco de suicídio, recusa alimentar). A partir de 20 semanas: deslocamento uterino para a esquerda com coxim sob o quadril direito, hidratação, profilaxia de aspiração (antiácido não particulado, considerar intubação no terceiro trimestre), evitar hiperventilação excessiva, monitorização fetal antes e depois e obstetra de sobreaviso. Os eventos mais relatados são contrações uterinas transitórias e bradicardia fetal breve; parto prematuro é incomum."
+  },
+  {
+   "grupo": "Puerpério e lactação",
+   "nivel": "preferencial",
+   "texto": "Resposta rápida na psicose puerperal e na depressão pós-parto grave. Os anestésicos passam ao leite em quantidade mínima: a amamentação pode ser retomada quando a mãe estiver desperta e alerta."
+  },
+  {
+   "grupo": "Adolescentes",
+   "nivel": "cautela",
+   "texto": "Eficácia semelhante à de adultos em catatonia, depressão grave e mania. O limiar é baixo e as crises são mais longas: começar com carga baixa e estar pronto para interromper a crise. A Resolução CFM 2.057/2013 restringe o uso em menores de 16 anos a condições excepcionais; exige consentimento dos responsáveis, assentimento do paciente e, por boa prática, segunda opinião de psiquiatra da infância e adolescência."
+  },
+  {
+   "grupo": "Cardiopatia",
+   "nivel": "cautela",
+   "texto": "A maior parte dos cardiopatas estáveis tolera bem. Manter a medicação cardiovascular, avaliar com cardiologia, controlar a resposta hemodinâmica com betabloqueador de ação curta e evitar estímulos subconvulsivos. Marca-passo não exige mudança; cardiodesfibrilador deve ter a detecção desativada durante a sessão."
+  },
+  {
+   "grupo": "Epilepsia",
+   "nivel": "aceitavel",
+   "texto": "Não é contraindicação. Manter o anticonvulsivante, omitir a dose da manhã, esperar limiar mais alto e usar posição bilateral ou carga maior."
+  },
+  {
+   "grupo": "Demência e doença neurológica",
+   "nivel": "cautela",
+   "texto": "Eficaz na depressão associada à demência, ao Parkinson e ao AVC antigo, com maior risco de delirium entre as sessões. Usar unilateral, espaçar para 2 vezes por semana ou menos e monitorar a cognição com instrumento simples."
+  },
+  {
+   "grupo": "Hipertensão intracraniana e lesão expansiva",
+   "nivel": "evitar",
+   "texto": "Situação de maior risco. Só após avaliação com neurocirurgia e com medidas para conter a elevação da pressão intracraniana."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Começar perguntando o que o paciente e a família já ouviram sobre a ECT e o que os assusta. A maioria das imagens vem do cinema e da época sem anestesia.",
+   "Explicar por que a indicação surgiu agora: gravidade, falha de tratamentos, urgência ou boa resposta anterior. Dizer que não é “último recurso”, e sim o tratamento mais eficaz para esse tipo de quadro.",
+   "Descrever a sessão em ordem: jejum, chegada, monitores, anestesia pela veia, sono de poucos minutos, despertar na recuperação, lanche e alta com acompanhante. O paciente não sente o estímulo nem vê a crise; o corpo quase não se move.",
+   "Dar números honestos: de cada 10 pessoas com depressão grave, 6 a 8 melhoram muito; a melhora costuma aparecer na segunda semana; sem tratamento de manutenção, metade recai em 6 meses.",
+   "Falar da memória de forma direta: confusão na primeira hora é esperada; dificuldade de guardar coisas novas dura algumas semanas; lembranças do período do tratamento e dos meses anteriores podem ficar falhadas, e algumas não voltam. A técnica é escolhida para reduzir isso e a memória será acompanhada.",
+   "Combinar as regras práticas: jejum, acompanhante, não dirigir durante o curso, adiar decisões importantes, que remédios tomar e quais não tomar na manhã da sessão.",
+   "Explicar que o consentimento pode ser retirado a qualquer momento e que o plano de manutenção será definido junto."
+  ],
+  "mitos": [
+   {
+    "mito": "É um tratamento ultrapassado e usado como castigo",
+    "fato": "É um procedimento médico atual, feito com anestesia, indicado por critérios clínicos e regulado pelo CFM. O uso punitivo do passado é uma violação ética que a técnica e as normas atuais não permitem."
+   },
+   {
+    "mito": "A pessoa se debate e sente dor",
+    "fato": "O paciente dorme antes do estímulo e recebe relaxante muscular. O que se vê é um leve movimento dos pés ou das mãos por menos de 1 minuto."
+   },
+   {
+    "mito": "Queima ou lesa o cérebro",
+    "fato": "Estudos de imagem e de marcadores de lesão neuronal não mostram dano. Há, ao contrário, aumento de volume do hipocampo e sinais de plasticidade."
+   },
+   {
+    "mito": "Apaga a memória e muda a personalidade",
+    "fato": "Pode haver lacunas de memória do período próximo ao tratamento, e isso precisa ser dito. Identidade, habilidades, inteligência e personalidade não mudam; a atenção e o raciocínio costumam melhorar com a remissão da depressão."
+   },
+   {
+    "mito": "Quem faz uma vez fica dependente",
+    "fato": "Não causa dependência. Alguns pacientes precisam de sessões de manutenção, da mesma forma que outros precisam manter o remédio."
+   },
+   {
+    "mito": "Só serve quando nada mais funcionou",
+    "fato": "Em quadros como catatonia, depressão psicótica e risco de vida, é a primeira escolha, justamente por ser mais rápida e eficaz."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Quantas sessões vou precisar?",
+    "r": "Em geral de 6 a 12, duas ou três por semana. Não há número fixo: paramos quando você estiver bem ou quando a melhora parar de avançar."
+   },
+   {
+    "p": "Posso continuar tomando meus remédios?",
+    "r": "A maioria sim. Alguns, como calmantes e certos estabilizadores, atrapalham o tratamento e serão reduzidos; outros são mantidos para evitar recaída. Você receberá uma lista do que tomar na manhã de cada sessão."
+   },
+   {
+    "p": "Posso trabalhar ou estudar durante o tratamento?",
+    "r": "Nos dias de sessão, não. Nos demais, depende de como estiver sua memória e concentração. Não dirija nem tome decisões importantes até 1 a 2 semanas depois do fim da fase aguda."
+   },
+   {
+    "p": "E se eu não melhorar?",
+    "r": "Ajustamos a técnica (posição dos eletrodos, dose). Se após cerca de 10 a 12 sessões bem feitas não houver resposta, discutimos outras opções."
+   },
+   {
+    "p": "O efeito dura para sempre?",
+    "r": "A ECT trata o episódio, mas não cura a doença de base. Por isso a manutenção com remédio, e às vezes com sessões espaçadas, faz parte do tratamento desde o início."
+   },
+   {
+    "p": "Quem decide se a pessoa não tem condições de consentir?",
+    "r": "Quando a doença impede a pessoa de compreender e decidir, o consentimento é dado pelo representante legal ou familiar responsável, e a pessoa volta a ser consultada assim que melhora."
+   }
+  ],
+  "fichas_pe": [
+   {
+    "rota": "depressao-resistente--ect-perguntas",
+    "titulo": "ECT: perguntas frequentes"
+   },
+   {
+    "rota": "catatonia--ect-o-que-esperar",
+    "titulo": "ECT na catatonia: o que esperar"
+   }
+  ]
+ },
+ "materiais": [
+  {
+   "id": "ect-checklist-pre",
+   "titulo": "Checklist de avaliação pré-ECT",
+   "subtitulo": "Para preencher antes da primeira sessão",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Na indicação, para anexar ao prontuário junto com o termo de consentimento.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Data",
+    "Médico"
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "Indicação",
+     "itens": [
+      {
+       "rotulo": "Diagnóstico e motivo da indicação",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Tratamentos prévios (fármaco, dose, tempo, resposta)",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Avaliação clínica",
+     "estilo": "caixa",
+     "itens": [
+      "História cardiovascular, neurológica e pulmonar revisada",
+      "Anestesias prévias e história familiar de complicações",
+      "Imobilidade prolongada ou catatonia há mais de 1 a 2 semanas (succinilcolina)",
+      "Exame oral: dentes móveis, próteses, pontes",
+      "Hemograma, sódio, potássio, creatinina, glicemia",
+      "ECG",
+      "Teste de gravidez, se aplicável",
+      "Neuroimagem, se houver indicação clínica",
+      "Avaliação pré-anestésica (ASA, via aérea)"
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Psicofármacos",
+     "estilo": "caixa",
+     "itens": [
+      "Benzodiazepínicos reduzidos; plano para a véspera",
+      "Anticonvulsivantes reduzidos ou dose da véspera e da manhã omitida",
+      "Lítio: litemia até 0,6 mmol/L; omitir 12 a 24 h antes",
+      "Teofilina suspensa",
+      "Bupropiona até 300 mg; clozapina: omitir dose da manhã",
+      "Lista do que tomar na manhã da sessão entregue ao paciente"
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Linha de base e consentimento",
+     "estilo": "caixa",
+     "itens": [
+      "Escala de sintomas aplicada (MADRS, HAM-D, YMRS, Bush-Francis ou BPRS)",
+      "MoCA ou MEEM e perguntas de memória autobiográfica",
+      "Avaliação de risco de suicídio",
+      "Capacidade de consentir avaliada",
+      "Termo de consentimento assinado",
+      "Orientações escritas entregues ao paciente e ao acompanhante"
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Plano técnico",
+     "itens": [
+      {
+       "rotulo": "Posição dos eletrodos e largura de pulso",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Método de dose (titulação, idade ou fixa)",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Frequência semanal e local",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "assinaturas",
+     "titulo": "Responsáveis",
+     "itens": [
+      "Psiquiatra",
+      "Anestesiologista"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ect-orientacoes-paciente",
+   "titulo": "ECT: orientações para o paciente e o acompanhante",
+   "subtitulo": "O que fazer antes e depois de cada sessão",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na consulta em que o tratamento é combinado, e de novo na véspera da primeira sessão.",
+   "campos_cabecalho": [
+    "Nome",
+    "Dias e horário das sessões"
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "A eletroconvulsoterapia é um tratamento feito com anestesia. Enquanto você dorme por alguns minutos, o médico aplica um estímulo elétrico breve que provoca uma reação controlada do cérebro. Você não sente dor e não se lembra do procedimento."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Na véspera e na manhã da sessão",
+     "itens": [
+      "Não coma nada sólido nas 8 horas antes. Água pode ser tomada até 2 horas antes.",
+      "Tome apenas os remédios marcados pelo médico, com um gole de água.",
+      "Lave o cabelo e não use creme, gel ou óleo. Não use maquiagem nem esmalte escuro.",
+      "Deixe joias e objetos de valor em casa. Retire dentadura, aparelho móvel e lentes de contato antes de entrar.",
+      "Venha com um acompanhante adulto, que deve ficar até a alta."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Remédios da manhã da sessão (preenchido pelo médico)",
+     "itens": [
+      {
+       "rotulo": "Tomar",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Não tomar",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Depois da sessão",
+     "itens": [
+      "É normal acordar confuso e sem saber onde está por alguns minutos. Isso passa.",
+      "Dor de cabeça, enjoo e dor muscular podem acontecer no dia. Use o analgésico orientado.",
+      "Descanse no dia da sessão. Não fique sozinho nas primeiras horas.",
+      "Não dirija, não opere máquinas e não tome decisões importantes durante o tratamento e até 2 semanas depois.",
+      "Anote compromissos e informações importantes: a memória para fatos recentes pode falhar por algumas semanas."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Procure o serviço ou uma emergência se houver",
+     "texto": "Dor no peito, falta de ar, desmaio, confusão que não melhora ao longo do dia, convulsão em casa, dor de cabeça muito forte ou pensamentos de se machucar.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Contatos",
+     "itens": [
+      {
+       "rotulo": "Telefone do serviço",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Médico responsável",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ect-roteiro-consentimento",
+   "titulo": "Roteiro de consentimento informado para ECT",
+   "subtitulo": "Modelo para adaptar ao termo do serviço",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Antes da primeira sessão, lido com o paciente e o familiar; renovar ao passar para a manutenção.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Responsável legal (se houver)",
+    "Data"
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "Declaração",
+     "texto": "Fui informado(a) pelo médico de que tenho indicação de eletroconvulsoterapia (ECT) para o tratamento do meu quadro, e tive a oportunidade de fazer perguntas."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Foi explicado e eu compreendi que",
+     "estilo": "caixa",
+     "itens": [
+      "A ECT é feita com anestesia geral breve e relaxante muscular, por psiquiatra e anestesiologista, em sala com recursos de emergência.",
+      "O tratamento prevê de 6 a 12 sessões, 2 a 3 por semana, podendo ser ajustado conforme a resposta.",
+      "A maioria das pessoas com quadro como o meu melhora, mas não há garantia de resultado, e pode haver recaída se não houver tratamento de manutenção.",
+      "Efeitos comuns: confusão ao acordar, dor de cabeça, dor muscular, enjoo e dificuldade de memória para fatos novos por algumas semanas.",
+      "Pode haver falhas de memória para fatos do período do tratamento e dos meses anteriores, e parte delas pode ser permanente.",
+      "Riscos raros: complicações cardíacas ou respiratórias, lesão de dentes ou da boca, crise prolongada. O risco de morte é de cerca de 2 a cada 100 mil sessões.",
+      "Existem alternativas (medicamentos, psicoterapia, estimulação magnética, cetamina ou escetamina, ou não tratar), e fui informado(a) do que esperar de cada uma.",
+      "Devo seguir o jejum, vir com acompanhante e não dirigir durante o tratamento.",
+      "Posso retirar este consentimento a qualquer momento, sem prejuízo do meu atendimento."
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Observações e dúvidas discutidas",
+     "itens": [
+      {
+       "rotulo": "",
+       "linhas": 3
+      }
+     ]
+    },
+    {
+     "tipo": "assinaturas",
+     "titulo": "Assinaturas",
+     "itens": [
+      "Paciente",
+      "Responsável legal ou familiar",
+      "Médico (nome e CRM)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ect-ficha-sessoes",
+   "titulo": "Ficha de acompanhamento das sessões de ECT",
+   "subtitulo": "Registro técnico e clínico do curso",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Uma folha por curso; preencher a cada sessão.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Posição dos eletrodos",
+    "Largura do pulso",
+    "Limiar (mC)"
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "titulo": "Sessões",
+     "colunas": [
+      "Nº e data",
+      "Hipnótico e dose",
+      "Relaxante",
+      "Carga",
+      "Motora (s)",
+      "EEG (s)",
+      "Boa crise?",
+      "PA e FC máx.",
+      "Orient. (min)",
+      "Observações"
+     ],
+     "pesos": [
+      1,
+      1.2,
+      1.1,
+      0.8,
+      0.9,
+      0.8,
+      0.9,
+      1,
+      0.9,
+      1.7
+     ],
+     "linhas_vazias": 12,
+     "altura": "normal"
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Avaliações",
+     "colunas": [
+      "Momento",
+      "Escala de sintomas",
+      "CGI",
+      "MoCA ou MEEM",
+      "Memória autobiográfica",
+      "Conduta"
+     ],
+     "pesos": [
+      1,
+      1.2,
+      0.6,
+      1,
+      1.4,
+      1.8
+     ],
+     "linhas": [
+      [
+       "Linha de base",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Após 3 sessões",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Após 6 sessões",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Após 9 sessões",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Fim do curso",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Plano de continuação",
+     "itens": [
+      {
+       "rotulo": "Farmacoterapia",
+       "linhas": 1
+      },
+      {
+       "rotulo": "ECT de continuação (esquema)",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "escalas": [
+  {
+   "nome": "MADRS",
+   "escala_id": "madrs",
+   "uso": "Depressão: linha de base e a cada 3 sessões. Resposta com redução de 50%; remissão com escore até 10."
+  },
+  {
+   "nome": "HAM-D 17",
+   "escala_id": "hamd17",
+   "uso": "Alternativa à MADRS; remissão com escore até 7. É a escala dos principais ensaios de ECT."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Autoaplicada, útil na manutenção ambulatorial; pouco confiável no paciente muito grave ou confuso."
+  },
+  {
+   "nome": "Bush-Francis",
+   "escala_id": "bfcrs",
+   "uso": "Catatonia: antes de cada sessão nas primeiras semanas."
+  },
+  {
+   "nome": "YMRS",
+   "escala_id": "ymrs",
+   "uso": "Mania e vigilância de virada em pacientes bipolares."
+  },
+  {
+   "nome": "BPRS",
+   "escala_id": "bprs",
+   "uso": "Esquizofrenia resistente: linha de base, a cada 4 a 6 sessões e ao fim."
+  },
+  {
+   "nome": "CGI",
+   "escala_id": "cgi",
+   "uso": "Gravidade e melhora global, em todas as indicações."
+  },
+  {
+   "nome": "MoCA",
+   "escala_id": "moca",
+   "uso": "Cognição: linha de base, a cada 3 a 6 sessões e ao fim, com 24 horas ou mais desde a última sessão. Queda de 2 pontos ou mais motiva ajuste de técnica."
+  },
+  {
+   "nome": "MEEM",
+   "escala_id": "meem",
+   "uso": "Alternativa em baixa escolaridade ou quadro grave; menos sensível que o MoCA."
+  },
+  {
+   "nome": "C-SSRS",
+   "escala_id": "cssrs",
+   "uso": "Risco de suicídio na linha de base e a cada semana."
+  }
+ ],
+ "escalas_compartilhado": [
+  "escalas-acompanhamento"
+ ],
+ "ferramentas": [
+  {
+   "id": "ect-checklist",
+   "secao": "pre"
+  },
+  {
+   "id": "ect-carga",
+   "secao": "tecnica"
+  },
+  {
+   "id": "calendario-ect",
+   "secao": "protocolo"
+  }
+ ],
+ "pontos_chave": [
+  "O que trata é a crise generalizada de boa qualidade; posição, largura de pulso e dose acima do limiar definem eficácia e efeito cognitivo.",
+  "Primeira linha em depressão psicótica, catatonia (sobretudo maligna), risco iminente de suicídio, recusa alimentar e resposta prévia; segunda linha na depressão resistente e na mania.",
+  "Não há contraindicação absoluta; os riscos vêm da resposta vagal e simpática à crise e da anestesia.",
+  "Unilateral direita ultrabreve a 6 vezes o limiar para poupar memória; bitemporal breve a 1,5 a 2 vezes o limiar quando há urgência ou falha da unilateral.",
+  "Reduzir benzodiazepínicos e anticonvulsivantes, baixar o lítio e omiti-lo na véspera, suspender teofilina; manter antidepressivos, antipsicóticos e clozapina.",
+  "Confusão pós-ictal e amnésia anterógrada são transitórias; a amnésia retrógrada do período próximo ao tratamento pode ser permanente e deve ser dita no consentimento.",
+  "Sem continuação, metade recai em 6 meses: antidepressivo com lítio, com ou sem ECT de continuação, desde a fase aguda.",
+  "No Brasil: Resolução CFM 2.057/2013 (anestesia e suporte à vida obrigatórios); fora da tabela do SUS e do rol da ANS."
+ ],
+ "figuras": [
+  {
+   "id": "ect-fluxo-indicacao",
+   "secao": "indicacoes",
+   "legenda": "**Quando indicar ECT.** Fluxograma de decisão a partir da gravidade, da urgência e da resposta a tratamentos prévios. Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "ect-linha-tempo-sessao",
+   "secao": "tecnica",
+   "legenda": "**Linha do tempo de uma sessão.** Do preparo à alta, com os tempos aproximados. Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "ect-eletrodos",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Posicionamento dos eletrodos de estímulo.** Bitemporal, bifrontal e unilateral direito na posição de d'Elia, em vista superior.",
+   "fonte": "posições descritas por d'Elia (1970) e padronizadas pela força-tarefa da APA (2001)"
+  },
+  {
+   "id": "ect-manguito",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Técnica do membro isolado.** O manguito insuflado antes do relaxante mantém um pé ou uma mão sem bloqueio, o que permite ver e cronometrar a crise motora. Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "ect-crise-eeg",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Traçado esquemático de uma crise adequada.** Fases do EEG, resposta motora no membro isolado e resposta da frequência cardíaca. Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "ect-largura-pulso",
+   "secao": "tecnica",
+   "legenda": "**Formas de onda.** A redução da largura do pulso aproxima o estímulo da cronaxia neuronal e reduz a carga desperdiçada. Esquema ilustrativo, sem escala.",
+   "fonte": "Sackeim et al., 2008"
+  },
+  {
+   "id": "ect-titulacao",
+   "secao": "tecnica",
+   "legenda": "**Titulação do limiar e dose de tratamento.** Na primeira sessão, estímulos crescentes até a primeira crise adequada; nas seguintes, múltiplos do limiar conforme a posição. Valores de exemplo; esquema ilustrativo, sem escala.",
+   "fonte": "Sackeim et al., 2000 e 2008"
+  },
+  {
+   "id": "ect-calendario",
+   "secao": "protocolo",
+   "legenda": "**Calendário de um curso.** Fase aguda, continuação com redução gradual e manutenção. Esquema ilustrativo, sem escala.",
+   "fonte": "esquema de continuação dos estudos CORE e PRIDE (Kellner et al., 2006 e 2016)"
+  }
+ ],
+ "referencias": [
+  {
+   "id": "canmat2023",
+   "ref": "Lam RW, Kennedy SH, Adams C, et al. Canadian Network for Mood and Anxiety Treatments (CANMAT) 2023 update on clinical guidelines for management of major depressive disorder in adults. Can J Psychiatry 2024;69(9):641-687.",
+   "tipo": "diretriz",
+   "ano": 2024
+  },
+  {
+   "id": "milev2016",
+   "ref": "Milev RV, Giacobbe P, Kennedy SH, et al. CANMAT 2016 clinical guidelines for the management of adults with major depressive disorder: section 4, neurostimulation treatments. Can J Psychiatry 2016;61(9):561-575.",
+   "tipo": "diretriz",
+   "ano": 2016
+  },
+  {
+   "id": "yatham2018",
+   "ref": "Yatham LN, Kennedy SH, Parikh SV, et al. CANMAT and ISBD 2018 guidelines for the management of patients with bipolar disorder. Bipolar Disord 2018;20(2):97-170.",
+   "tipo": "diretriz",
+   "ano": 2018
+  },
+  {
+   "id": "apa2001",
+   "ref": "American Psychiatric Association Committee on Electroconvulsive Therapy. The practice of electroconvulsive therapy: recommendations for treatment, training, and privileging. 2nd ed. Washington: APA; 2001.",
+   "tipo": "diretriz",
+   "ano": 2001
+  },
+  {
+   "id": "cfm2057",
+   "ref": "Conselho Federal de Medicina. Resolução CFM nº 2.057/2013: consolida as diversas resoluções da área da Psiquiatria. Diário Oficial da União, 12 nov 2013.",
+   "tipo": "normativa",
+   "ano": 2013
+  },
+  {
+   "id": "ukect2003",
+   "ref": "UK ECT Review Group. Efficacy and safety of electroconvulsive therapy in depressive disorders: a systematic review and meta-analysis. Lancet 2003;361(9360):799-808.",
+   "tipo": "metanalise",
+   "ano": 2003
+  },
+  {
+   "id": "heijnen2010",
+   "ref": "Heijnen WT, Birkenhäger TK, Wierdsma AI, van den Broek WW. Antidepressant pharmacotherapy failure and response to subsequent electroconvulsive therapy: a meta-analysis. J Clin Psychopharmacol 2010;30(5):616-619.",
+   "tipo": "metanalise",
+   "ano": 2010
+  },
+  {
+   "id": "petrides2001",
+   "ref": "Petrides G, Fink M, Husain MM, et al. ECT remission rates in psychotic versus nonpsychotic depressed patients: a report from CORE. J ECT 2001;17(4):244-253.",
+   "tipo": "ensaio",
+   "ano": 2001
+  },
+  {
+   "id": "husain2004",
+   "ref": "Husain MM, Rush AJ, Fink M, et al. Speed of response and remission in major depressive disorder with acute electroconvulsive therapy: a CORE report. J Clin Psychiatry 2004;65(4):485-491.",
+   "tipo": "ensaio",
+   "ano": 2004
+  },
+  {
+   "id": "kellner2005",
+   "ref": "Kellner CH, Fink M, Knapp R, et al. Relief of expressed suicidal intent by ECT: a CORE report. Am J Psychiatry 2005;162(5):977-982.",
+   "tipo": "ensaio",
+   "ano": 2005
+  },
+  {
+   "id": "kellner2006",
+   "ref": "Kellner CH, Knapp RG, Petrides G, et al. Continuation electroconvulsive therapy vs pharmacotherapy for relapse prevention in major depression (CORE). Arch Gen Psychiatry 2006;63(12):1337-1344.",
+   "tipo": "ensaio",
+   "ano": 2006
+  },
+  {
+   "id": "kellner2016a",
+   "ref": "Kellner CH, Husain MM, Knapp RG, et al. Right unilateral ultrabrief pulse ECT in geriatric depression: phase 1 of the PRIDE study. Am J Psychiatry 2016;173(11):1101-1109.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "kellner2016b",
+   "ref": "Kellner CH, Husain MM, Knapp RG, et al. A novel strategy for continuation ECT in geriatric depression: phase 2 of the PRIDE study. Am J Psychiatry 2016;173(11):1110-1118.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "sackeim2001",
+   "ref": "Sackeim HA, Haskett RF, Mulsant BH, et al. Continuation pharmacotherapy in the prevention of relapse following electroconvulsive therapy: a randomized controlled trial. JAMA 2001;285(10):1299-1307.",
+   "tipo": "ensaio",
+   "ano": 2001
+  },
+  {
+   "id": "sackeim2008",
+   "ref": "Sackeim HA, Prudic J, Nobler MS, et al. Effects of pulse width and electrode placement on the efficacy and cognitive effects of electroconvulsive therapy. Brain Stimul 2008;1(2):71-83.",
+   "tipo": "ensaio",
+   "ano": 2008
+  },
+  {
+   "id": "tor2015",
+   "ref": "Tor PC, Bautovich A, Wang MJ, et al. A systematic review and meta-analysis of brief versus ultrabrief right unilateral electroconvulsive therapy for depression. J Clin Psychiatry 2015;76(9):e1092-e1098.",
+   "tipo": "metanalise",
+   "ano": 2015
+  },
+  {
+   "id": "jelovac2013",
+   "ref": "Jelovac A, Kolshus E, McLoughlin DM. Relapse following successful electroconvulsive therapy for major depression: a meta-analysis. Neuropsychopharmacology 2013;38(12):2467-2474.",
+   "tipo": "metanalise",
+   "ano": 2013
+  },
+  {
+   "id": "schoeyen2015",
+   "ref": "Schoeyen HK, Kessler U, Andreassen OA, et al. Treatment-resistant bipolar depression: a randomized controlled trial of electroconvulsive therapy versus algorithm-based pharmacological treatment. Am J Psychiatry 2015;172(1):41-51.",
+   "tipo": "ensaio",
+   "ano": 2015
+  },
+  {
+   "id": "mukherjee1994",
+   "ref": "Mukherjee S, Sackeim HA, Schnur DB. Electroconvulsive therapy of acute manic episodes: a review of 50 years' experience. Am J Psychiatry 1994;151(2):169-176.",
+   "tipo": "revisao",
+   "ano": 1994
+  },
+  {
+   "id": "rogers2023",
+   "ref": "Rogers JP, Oldham MA, Fricchione G, et al. Evidence-based consensus guidelines for the management of catatonia: recommendations from the British Association for Psychopharmacology. J Psychopharmacol 2023;37(4):327-369.",
+   "tipo": "diretriz",
+   "ano": 2023
+  },
+  {
+   "id": "leroy2018",
+   "ref": "Leroy A, Naudet F, Vaiva G, et al. Is electroconvulsive therapy an evidence-based treatment for catatonia? A systematic review and meta-analysis. Eur Arch Psychiatry Clin Neurosci 2018;268(7):675-687.",
+   "tipo": "metanalise",
+   "ano": 2018
+  },
+  {
+   "id": "petrides2015",
+   "ref": "Petrides G, Malur C, Braga RJ, et al. Electroconvulsive therapy augmentation in clozapine-resistant schizophrenia: a prospective, randomized study. Am J Psychiatry 2015;172(1):52-58.",
+   "tipo": "ensaio",
+   "ano": 2015
+  },
+  {
+   "id": "wang2018",
+   "ref": "Wang G, Zheng W, Li XB, et al. ECT augmentation of clozapine for clozapine-resistant schizophrenia: a meta-analysis of randomized controlled trials. J Psychiatr Res 2018;105:23-32.",
+   "tipo": "metanalise",
+   "ano": 2018
+  },
+  {
+   "id": "sinclair2019",
+   "ref": "Sinclair DJ, Zhao S, Qi F, et al. Electroconvulsive therapy for treatment-resistant schizophrenia. Cochrane Database Syst Rev 2019;3:CD011847.",
+   "tipo": "metanalise",
+   "ano": 2019
+  },
+  {
+   "id": "ronnqvist2021",
+   "ref": "Rönnqvist I, Nilsson FK, Nordenskjöld A. Electroconvulsive therapy and the risk of suicide in hospitalized patients with major depressive disorder. JAMA Netw Open 2021;4(7):e2116589.",
+   "tipo": "artigo",
+   "ano": 2021
+  },
+  {
+   "id": "ward2018",
+   "ref": "Ward HB, Fromson JA, Cooper JJ, et al. Recommendations for the use of ECT in pregnancy: literature review and proposed clinical protocol. Arch Womens Ment Health 2018;21(6):715-722.",
+   "tipo": "revisao",
+   "ano": 2018
+  },
+  {
+   "id": "takamiya2021",
+   "ref": "Takamiya A, Seki M, Kudo S, et al. Electroconvulsive therapy for Parkinson's disease: a systematic review and meta-analysis. Mov Disord 2021;36(1):50-58.",
+   "tipo": "metanalise",
+   "ano": 2021
+  },
+  {
+   "id": "van-den-berg2018",
+   "ref": "van den Berg JF, Kruithof HC, Kok RM, et al. Electroconvulsive therapy for agitation and aggression in dementia: a systematic review. Am J Geriatr Psychiatry 2018;26(4):419-434.",
+   "tipo": "revisao",
+   "ano": 2018
+  },
+  {
+   "id": "anand2023",
+   "ref": "Anand A, Mathew SJ, Sanacora G, et al. Ketamine versus ECT for nonpsychotic treatment-resistant major depression (ELEKT-D). N Engl J Med 2023;388(25):2315-2325.",
+   "tipo": "ensaio",
+   "ano": 2023
+  },
+  {
+   "id": "ekstrand2022",
+   "ref": "Ekstrand J, Fattah C, Persson M, et al. Racemic ketamine as an alternative to electroconvulsive therapy for unipolar depression: a randomized, open-label, non-inferiority trial (KetECT). Int J Neuropsychopharmacol 2022;25(5):339-349.",
+   "tipo": "ensaio",
+   "ano": 2022
+  },
+  {
+   "id": "torring2017",
+   "ref": "Tørring N, Sanghani SN, Petrides G, et al. The mortality rate of electroconvulsive therapy: a systematic review and pooled analysis. Acta Psychiatr Scand 2017;135(5):388-397.",
+   "tipo": "metanalise",
+   "ano": 2017
+  },
+  {
+   "id": "semkovska2010",
+   "ref": "Semkovska M, McLoughlin DM. Objective cognitive performance associated with electroconvulsive therapy for depression: a systematic review and meta-analysis. Biol Psychiatry 2010;68(6):568-577.",
+   "tipo": "metanalise",
+   "ano": 2010
+  },
+  {
+   "id": "oltedal2018",
+   "ref": "Oltedal L, Narr KL, Abbott C, et al. Volume of the human hippocampus and clinical response following electroconvulsive therapy (GEMRIC). Biol Psychiatry 2018;84(8):574-581.",
+   "tipo": "artigo",
+   "ano": 2018
+  },
+  {
+   "id": "espinoza2022",
+   "ref": "Espinoza RT, Kellner CH. Electroconvulsive therapy. N Engl J Med 2022;386(7):667-672.",
+   "tipo": "revisao",
+   "ano": 2022
+  }
+ ]
+}

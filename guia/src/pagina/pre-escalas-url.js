@@ -1,0 +1,1 @@
+window.ESCALAS_URL='escalas.html';

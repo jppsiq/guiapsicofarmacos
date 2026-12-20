@@ -1,0 +1,1543 @@
+{
+ "id": "cetamina",
+ "nome": "Cetamina e escetamina injetável (IV, IM, SC, oral)",
+ "nome_curto": "Cetamina",
+ "siglas": [
+  "Cetamina IV"
+ ],
+ "sinonimos": [
+  "ketamina",
+  "quetamina",
+  "cetamina racêmica",
+  "escetamina injetável",
+  "esketamina endovenosa",
+  "infusão de cetamina",
+  "cetamina subcutânea",
+  "Ketamin",
+  "Ketalar",
+  "dextrocetamina"
+ ],
+ "grupo": "glutamatergica",
+ "situacao": "E",
+ "situacao_nota": "Medicamento registrado na Anvisa como anestésico; o uso em transtornos mentais é off-label, admitido pelo Parecer CFM 20/2024 em hospital ou hospital-dia, com termo de consentimento. Disponível em serviços universitários e clínicas privadas; sem cobertura pelo SUS ou pelo rol da ANS para essa finalidade.",
+ "evidencia_global": "A",
+ "relacionadas": [
+  "escetamina-intranasal",
+  "ect",
+  "oxido-nitroso"
+ ],
+ "farmacos_ficha": [],
+ "resumo": {
+  "uma_frase": "Antagonista do receptor NMDA usado em dose subanestésica, em ambiente monitorado, para obter efeito antidepressivo em horas.",
+  "paragrafo": "Uma dose única de 0,5 mg/kg de cetamina racêmica em 40 minutos produz resposta antidepressiva em cerca de metade dos pacientes com depressão resistente em 24 horas, e reduz a ideação suicida no mesmo intervalo. O efeito de uma dose dura de 3 a 7 dias; séries de 6 a 8 aplicações prolongam a resposta por semanas. O que limita o tratamento não é a fase aguda, e sim a manutenção: não há esquema de longo prazo bem estabelecido, e a segurança do uso repetido por anos (bexiga, fígado, cognição, potencial de abuso) é menos conhecida que a de qualquer outro antidepressivo.",
+  "para_quem": "Depressão resistente unipolar ou bipolar sem sintomas psicóticos; ideação suicida aguda em episódio depressivo; ponte até o efeito de outro tratamento. Evidência menor em TEPT, TOC e transtornos de ansiedade refratários.",
+  "como_e_feito": "Em hospital ou hospital-dia, com monitorização de pressão, frequência, saturação e consciência: infusão IV de 40 minutos (ou injeção IM ou SC), observação por 1 a 2 horas, alta com acompanhante. Série inicial de 2 aplicações por semana por 2 a 4 semanas."
+ },
+ "comparador": {
+  "sessoes": "6 a 8 na fase inicial (2 por semana); manutenção individualizada",
+  "duracao": "Infusão de 40 minutos; permanência de 1,5 a 2,5 horas",
+  "anestesia": "Sem anestesia. Dose subanestésica com monitorização; anestesiologista recomendável na via IV (Parecer CFM 20/2024)",
+  "inicio_efeito": "2 a 4 horas; pico em 24 horas",
+  "resposta": "50% a 70% após dose única em 24 horas; cerca de 60% após série",
+  "remissao": "25% a 35% após série de aplicações",
+  "durabilidade": "3 a 7 dias após dose única; mediana de 2 a 3 semanas após a série, sem manutenção",
+  "custo": "Fármaco barato; o custo é o da estrutura e da equipe (sessão particular de valor intermediário entre a EMT e a escetamina intranasal)",
+  "acesso": "Serviços universitários e clínicas com estrutura hospitalar; uso off-label, sem cobertura obrigatória"
+ },
+ "visao_geral": {
+  "texto": "A cetamina é um anestésico dissociativo, derivado da fenciclidina, usado desde 1970. É uma mistura racêmica de dois enantiômeros: a S-cetamina (escetamina), com afinidade três a quatro vezes maior pelo receptor NMDA, e a R-cetamina (arcetamina). No Brasil estão registradas, como anestésicos, a cetamina racêmica e a escetamina em solução injetável (dextrocetamina), esta última muito difundida nos hospitais brasileiros; por isso o parecer do CFM trata especificamente da escetamina injetável. A equivalência usada na prática e testada em ensaio brasileiro é de escetamina 0,25 mg/kg para cetamina racêmica 0,5 mg/kg.\n\nEm psiquiatria, a dose é subanestésica: o paciente permanece acordado, responde a comandos e mantém reflexos de via aérea e respiração espontânea. O que caracteriza o tratamento é a combinação de efeito rápido, curta duração e necessidade de ambiente monitorado, o que o aproxima mais de um procedimento do que de uma prescrição.",
+  "historia": "Sintetizada em 1962 por Calvin Stevens e introduzida na anestesia em 1970. Em 2000, Berman e colaboradores, em Yale, mostraram em sete pacientes que uma infusão subanestésica produzia melhora da depressão em 72 horas. O ensaio de Zarate, em 2006, replicou o achado em depressão resistente e inaugurou a linha de pesquisa que levou à escetamina intranasal, registrada no Brasil em 2020. Grupos brasileiros contribuíram com o ensaio de não inferioridade entre escetamina e cetamina IV (Salvador, 2020) e com a experiência de aplicação subcutânea (São Paulo). Em 2024 o CFM publicou o Parecer 20, que define as condições para o uso off-label."
+ },
+ "mecanismo": {
+  "texto": "A cetamina bloqueia o canal do receptor NMDA de glutamato de forma não competitiva e dependente de uso: só entra no canal quando ele está aberto. Em dose baixa, o bloqueio atinge de preferência os interneurônios GABAérgicos do córtex, que disparam de forma tônica e têm seus receptores NMDA mais frequentemente abertos. Com o freio inibitório enfraquecido, os neurônios piramidais são desinibidos e liberam um surto de glutamato. Como os receptores NMDA pós-sinápticos continuam bloqueados, esse glutamato ativa sobretudo os receptores AMPA.\n\nA ativação de AMPA despolariza o neurônio, abre canais de cálcio e provoca liberação de BDNF, que ativa o receptor TrkB e, por ele, a via de mTORC1. Em paralelo, o bloqueio de receptores NMDA em repouso inibe a quinase de eEF2 e desreprime a tradução de BDNF. O resultado, demonstrado em roedores em 24 horas, é o aumento da síntese de proteínas sinápticas e do número e da função de espinhos dendríticos no córtex pré-frontal, com reversão da atrofia sináptica causada pelo estresse crônico. O efeito clínico acompanha esse curso: começa quando a droga já foi eliminada (meia-vida de 2 a 3 horas) e dura enquanto durarem as novas sinapses.\n\nOutros mecanismos contribuem. Na habênula lateral, a cetamina interrompe o disparo em salvas que suprime os centros de recompensa, o que pode explicar o efeito rápido sobre a anedonia. O metabólito hidroxinorcetamina tem ação antidepressiva em animais sem bloquear NMDA. A participação do sistema opioide foi sugerida por um estudo em que a naltrexona atenuou o efeito antidepressivo, achado não replicado de forma consistente. Os efeitos dissociativos e a elevação da pressão decorrem, respectivamente, do bloqueio de NMDA em circuitos tálamo-corticais e da estimulação simpática central com inibição da recaptação de catecolaminas; nenhum dos dois é necessário para o efeito antidepressivo.",
+  "pontos": [
+   "Bloqueio de NMDA em interneurônios, desinibição e surto de glutamato",
+   "Ativação de AMPA, liberação de BDNF, mTORC1 e formação de sinapses em 24 horas",
+   "A intensidade da dissociação não é condição para a resposta",
+   "A droga sai em horas; o efeito dura dias porque depende da plasticidade que ela desencadeia"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Adultos, sem sintomas psicóticos",
+   "papel": "2",
+   "evidencia": "A",
+   "status": "off-label",
+   "texto": "Dose única IV de 0,5 mg/kg produz resposta em 24 horas em 50% a 70% dos pacientes, contra 0% a 28% com placebo ou midazolam. Séries de 6 infusões elevam a resposta acumulada a cerca de 60% a 70%. O CANMAT 2023 classifica a cetamina IV como segunda linha para depressão de difícil tratamento. O Parecer CFM 20/2024 exige falha de dois ou mais antidepressivos em dose adequada por pelo menos 6 semanas.",
+   "fontes": [
+    "zarate2006",
+    "murrough2013",
+    "phillips2019",
+    "canmat2023",
+    "cfm20"
+   ]
+  },
+  {
+   "condicao": "Suicídio",
+   "populacao": "Ideação suicida aguda em episódio depressivo",
+   "papel": "S",
+   "evidencia": "A",
+   "status": "off-label",
+   "texto": "Reduz a ideação suicida em 24 horas, com efeito moderado a grande que persiste por até 1 semana e que é parcialmente independente da melhora do humor. No ensaio francês com 156 pacientes internados, a ideação remitiu no terceiro dia em 63% com cetamina e 32% com placebo, com efeito mais claro no transtorno bipolar. Não há demonstração de redução de tentativas ou de mortes: não substitui internação nem plano de segurança.",
+   "fontes": [
+    "wilkinson2018",
+    "grunebaum2018",
+    "abbar2022"
+   ]
+  },
+  {
+   "condicao": "Depressão bipolar",
+   "populacao": "Adultos em uso de estabilizador",
+   "papel": "A",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Dois ensaios cruzados mostraram resposta em cerca de 70% contra 6% com placebo, com o paciente em uso de lítio ou valproato. A virada maníaca foi rara e transitória. Terceira linha no CANMAT e ISBD 2018.",
+   "fontes": [
+    "diazgranados2010",
+    "yatham2018"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Episódio depressivo grave com necessidade de resposta rápida, como ponte",
+   "papel": "S",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Usada para ganhar tempo até o efeito de um antidepressivo recém-iniciado ou até a organização de ECT. Em depressão não psicótica ambulatorial foi não inferior à ECT; em internados e em depressão psicótica, a ECT foi superior.",
+   "fontes": [
+    "anand2023",
+    "ekstrand2022"
+   ]
+  },
+  {
+   "condicao": "TEPT",
+   "populacao": "TEPT crônico",
+   "papel": "U",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Em civis, seis infusões em 2 semanas reduziram os sintomas em relação ao midazolam, com resposta em 67% e duração mediana de 4 semanas. Em veteranos, o resultado foi negativo para a dose padrão. Evidência mista.",
+   "fontes": [
+    "feder2021"
+   ]
+  },
+  {
+   "condicao": "TOC",
+   "populacao": "TOC refratário",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Um ensaio cruzado pequeno mostrou redução rápida de obsessões por até 1 semana. Efeito transitório; uso excepcional.",
+   "fontes": [
+    "rodriguez2013"
+   ]
+  },
+  {
+   "condicao": "Transtornos de ansiedade",
+   "populacao": "Ansiedade social e generalizada refratárias",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Estudos pequenos com redução de ansiedade por 1 a 2 semanas após dose de 0,5 a 1 mg/kg. Sem dados de manutenção.",
+   "fontes": [
+    "glue2018"
+   ]
+  },
+  {
+   "condicao": "Depressão psicótica",
+   "populacao": "Qualquer",
+   "papel": "X",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Não recomendada como tratamento principal: os ensaios excluíram psicose, há risco de piora transitória de sintomas psicóticos e a ECT é claramente superior nesse perfil.",
+   "fontes": [
+    "ekstrand2022"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Cetamina racêmica e escetamina (dextrocetamina) em solução injetável são registradas como anestésicos de uso hospitalar e constam da lista B1 (psicotrópicos) da Portaria SVS/MS 344/1998, na atualização da RDC 999/2025, com adendo que só permite a dispensação e o uso em estabelecimentos de saúde. Não há indicação psiquiátrica em bula: todo uso em transtornos mentais por via IV, IM, SC ou oral é off-label. A única formulação com indicação psiquiátrica em bula é a escetamina intranasal.",
+  "cfm": "Parecer CFM 20/2024: o uso da escetamina injetável em transtornos mentais é off-label, deve ser indicado de modo criterioso, após falha de tratamentos estabelecidos, com termo de consentimento livre e esclarecido e registro em prontuário do diagnóstico, dos tratamentos prévios e da justificativa. O parecer lista como condições em que há respaldo a depressão resistente, a depressão bipolar moderada a grave, a ideação suicida aguda, o TEPT, o TOC refratário e os transtornos de ansiedade resistentes. Pareceres regionais (por exemplo, o do Cremec de 2021 e o do CRM-PR de 2025) seguem a mesma linha e reforçam que as vias não previstas em bula são de responsabilidade do médico que as indica.",
+  "servico_equipe": "Aplicação em hospital ou hospital-dia; o parecer veda a realização em unidades tipo I (consultório simples). Poltrona reclinável ou maca. Equipamentos obrigatórios: oxímetro, fonte de oxigênio, ambu e máscara, desfibrilador, eletrocardiógrafo, esfigmomanômetro, material de acesso venoso e medicamentos de reanimação. Indicação e avaliação por psiquiatra treinado; médico presente durante todo o procedimento; presença de anestesiologista recomendável na via intravenosa.",
+  "sus": "Sem protocolo nem financiamento para uso psiquiátrico. Oferta em ambulatórios de pesquisa e em alguns hospitais universitários.",
+  "privado": "Fora do rol da ANS para essa finalidade. Clínicas privadas com estrutura de hospital-dia oferecem o tratamento por pagamento direto.",
+  "consentimento": "Termo específico e obrigatório, com menção ao uso off-label, aos efeitos dissociativos e cardiovasculares, à duração limitada do efeito, à incerteza sobre o uso prolongado e ao potencial de abuso.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia_texto": "A eficácia aguda da cetamina IV está entre os achados mais replicados da psicofarmacologia recente. As metanálises mostram efeito grande em 24 horas, que diminui para moderado em 7 dias. A comparação indireta sugere que a cetamina racêmica IV tem efeito maior e menos abandono que a escetamina intranasal, com a ressalva de que os ensaios da intranasal são maiores e mais longos. O cegamento é uma limitação geral: os efeitos dissociativos revelam a alocação, mesmo com midazolam como comparador ativo.",
+ "evidencia": [
+  {
+   "desfecho": "Resposta em 24 horas, dose única",
+   "comparador": "Placebo salino (cruzado)",
+   "resultado": "71% contra 0%; remissão de 29%",
+   "nnt": "2",
+   "durabilidade": "35% mantinham resposta em 1 semana",
+   "fontes": [
+    "zarate2006"
+   ]
+  },
+  {
+   "desfecho": "Resposta em 24 horas, dose única",
+   "comparador": "Midazolam",
+   "resultado": "64% contra 28%",
+   "nnt": "3",
+   "durabilidade": "Diferença presente até o 7º dia",
+   "fontes": [
+    "murrough2013"
+   ]
+  },
+  {
+   "desfecho": "Série de infusões",
+   "comparador": "Ensaio com fase aberta de 6 infusões em 2 semanas",
+   "resultado": "Resposta acumulada de 59%; infusões semanais mantiveram a resposta por mais 4 semanas",
+   "nnt": "·",
+   "durabilidade": "Sem manutenção, recaída mediana em cerca de 18 dias",
+   "fontes": [
+    "phillips2019",
+    "murrough2013b"
+   ]
+  },
+  {
+   "desfecho": "Duas contra três infusões por semana",
+   "comparador": "Placebo",
+   "resultado": "Eficácia semelhante entre 2 e 3 vezes por semana, ambas superiores ao placebo",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "singh2016"
+   ]
+  },
+  {
+   "desfecho": "Faixa de dose",
+   "comparador": "Midazolam; doses de 0,1 a 1,0 mg/kg",
+   "resultado": "0,5 e 1,0 mg/kg superiores ao controle; 0,1 e 0,2 mg/kg sem efeito claro",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "fava2020"
+   ]
+  },
+  {
+   "desfecho": "Escetamina IV 0,25 mg/kg contra cetamina IV 0,5 mg/kg",
+   "comparador": "Ensaio brasileiro de não inferioridade",
+   "resultado": "Remissão em 24 horas de 29% contra 24%: não inferior",
+   "nnt": "·",
+   "durabilidade": "Semelhante em 7 dias",
+   "fontes": [
+    "correia-melo2020"
+   ]
+  },
+  {
+   "desfecho": "Cetamina subcutânea, 2 vezes por semana por 4 semanas",
+   "comparador": "Midazolam (KADS)",
+   "resultado": "Remissão de 20% contra 2% com dose flexível de 0,5 a 0,9 mg/kg; dose fixa de 0,5 mg/kg não se separou do controle",
+   "nnt": "6",
+   "durabilidade": "Benefício não se manteve 4 semanas após o fim",
+   "fontes": [
+    "loo2023"
+   ]
+  },
+  {
+   "desfecho": "Ideação suicida em 24 horas",
+   "comparador": "Metanálise de dados individuais",
+   "resultado": "Tamanho de efeito de 0,5 a 0,85 conforme a medida; 55% sem ideação em 24 horas contra 20%",
+   "nnt": "3 a 4",
+   "durabilidade": "Até 7 dias",
+   "fontes": [
+    "wilkinson2018"
+   ]
+  },
+  {
+   "desfecho": "Cetamina contra ECT",
+   "comparador": "ELEKT-D e KetECT",
+   "resultado": "Resposta de 55% contra 41% em depressão não psicótica ambulatorial; remissão de 46% contra 63% em internados, incluindo psicóticos",
+   "nnt": "·",
+   "durabilidade": "Recaída semelhante em 6 a 12 meses",
+   "fontes": [
+    "anand2023",
+    "ekstrand2022"
+   ]
+  },
+  {
+   "desfecho": "Racêmica IV contra escetamina intranasal",
+   "comparador": "Metanálise (comparação indireta)",
+   "resultado": "Maior resposta e remissão e menos abandono com a racêmica IV",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "bahji2021"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "absolutas": [
+   {
+    "item": "Hipertensão não controlada, crise hipertensiva recente",
+    "conduta": "Controlar a pressão antes. Não aplicar se a pressão no dia estiver acima de 160/100 mmHg; entre 140/90 e 160/100, decidir pelo risco individual e considerar anti-hipertensivo prévio."
+   },
+   {
+    "item": "Aneurisma, malformação arteriovenosa, hemorragia intracraniana prévia, hipertensão intracraniana",
+    "conduta": "Não usar: o pico pressórico pode ser catastrófico."
+   },
+   {
+    "item": "Evento cardiovascular recente (infarto, AVC ou angina instável nas últimas 6 semanas), insuficiência cardíaca descompensada, doença coronariana instável",
+    "conduta": "Adiar e reavaliar com a cardiologia."
+   },
+   {
+    "item": "Psicose ativa (esquizofrenia, mania psicótica, depressão psicótica)",
+    "conduta": "Não usar como tratamento principal; preferir ECT."
+   },
+   {
+    "item": "Gestação",
+    "conduta": "Evitar: neurotoxicidade em modelos animais em desenvolvimento. Teste de gravidez antes do início; contracepção durante o tratamento."
+   },
+   {
+    "item": "Hipersensibilidade à cetamina; porfiria",
+    "conduta": "Não usar."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Transtorno por uso de substâncias em atividade, sobretudo álcool, cetamina e outros dissociativos",
+    "conduta": "Tratar a dependência antes; se a indicação for forte, usar com controle rigoroso, sem fornecimento para uso domiciliar e com vigilância de busca de doses."
+   },
+   {
+    "item": "Hipertireoidismo não tratado, feocromocitoma",
+    "conduta": "Tratar antes: risco de hipertensão e taquicardia graves."
+   },
+   {
+    "item": "Glaucoma de ângulo fechado, pressão intraocular elevada",
+    "conduta": "Avaliação oftalmológica."
+   },
+   {
+    "item": "Doença hepática grave",
+    "conduta": "Reduzir a dose e monitorar enzimas; evitar uso repetido."
+   },
+   {
+    "item": "Obesidade mórbida, apneia do sono grave, DPOC, insuficiência renal",
+    "conduta": "Listadas pelo parecer do CFM: avaliar via aérea, calcular a dose pelo peso ideal ou ajustado, monitorar saturação por mais tempo."
+   },
+   {
+    "item": "Sintomas urinários ou cistite prévia",
+    "conduta": "Investigar antes; interromper se surgirem sintomas."
+   },
+   {
+    "item": "História de transtorno dissociativo ou de reação grave a dissociativos",
+    "conduta": "Preparar o paciente, começar com dose menor e infusão mais lenta."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "anamnese": [
+   "Diagnóstico, episódio atual e tratamentos prévios: confirmar falha de 2 ou mais antidepressivos adequados",
+   "Sintomas psicóticos atuais ou prévios, mania, transtorno dissociativo",
+   "Uso de álcool e outras substâncias, incluindo uso recreativo de cetamina",
+   "Hipertensão, cardiopatia, arritmia, AVC, aneurisma",
+   "Sintomas urinários, doença hepática, glaucoma",
+   "Apneia do sono, doença pulmonar",
+   "Gestação, lactação e contracepção",
+   "Medicações do dia: benzodiazepínicos, estimulantes, IMAO, opioides, naltrexona"
+  ],
+  "exames": [
+   "Pressão arterial em mais de uma medida; meta abaixo de 140/90 mmHg",
+   "ECG se houver mais de 50 anos, hipertensão, cardiopatia ou uso de fármacos que afetem a condução",
+   "Enzimas hepáticas na linha de base e a cada 3 meses no uso repetido",
+   "Teste de gravidez em mulheres em idade fértil",
+   "Exame de urina e toxicológico conforme a história",
+   "TSH se houver suspeita de hipertireoidismo"
+  ],
+  "avaliacao": [
+   "Peso e altura para o cálculo da dose (peso ideal ou ajustado se IMC acima de 30)",
+   "Avaliação de via aérea e de risco anestésico simplificada",
+   "Capacidade de consentir e assinatura do termo com menção ao uso off-label",
+   "Combinar acompanhante para a alta e a proibição de dirigir até o dia seguinte",
+   "Preparar o paciente para a experiência dissociativa: o que pode sentir, que é passageiro, e que pode pedir para interromper"
+  ],
+  "escalas_basais": [
+   "MADRS (ou HAM-D) e CGI",
+   "Ideação suicida (C-SSRS ou item 10 da MADRS)",
+   "CADSS para dissociação e BPRS (itens positivos) antes e 40 minutos após, ao menos nas primeiras sessões",
+   "PHQ-9 para acompanhamento entre as sessões"
+  ],
+  "ajuste_farmacos": "Manter o antidepressivo e o estabilizador. No dia da aplicação, evitar benzodiazepínicos nas 8 a 12 horas anteriores (atenuam a resposta), omitir estimulantes e descongestionantes pela manhã (somam pressão) e tomar o anti-hipertensivo habitual. Jejum de 6 horas para sólidos e 2 horas para líquidos, conforme o parecer do CFM.",
+  "ref_compartilhado": [
+   "avaliacao-clinica-geral",
+   "estadiamento-resistencia",
+   "consentimento-marco-legal"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Sala silenciosa, com luz baixa, poltrona reclinável ou maca com grades. Monitor de pressão não invasiva, oxímetro e ECG; fonte de oxigênio, aspirador, ambu, máscara e material de via aérea; desfibrilador; bomba de infusão ou de seringa para a via IV. Fármacos à mão: midazolam, ondansetrona, anti-hipertensivo de ação rápida (clonidina oral, labetalol ou hidralazina IV), atropina e fármacos de reanimação.",
+  "passos": [
+   {
+    "titulo": "Checagem",
+    "texto": "Conferir jejum, medicações do dia, acompanhante e termo. Medir pressão, frequência e saturação em repouso. Se a pressão estiver acima de 140/90 mmHg, repetir após 10 a 15 minutos de repouso; se persistir acima de 160/100 mmHg, não aplicar."
+   },
+   {
+    "titulo": "Preparo da dose",
+    "texto": "**Via IV:** cetamina racêmica 0,5 mg/kg (ou escetamina 0,25 mg/kg) diluída em 100 mL de soro fisiológico, para correr em 40 minutos em bomba. **Via IM ou SC:** 0,5 mg/kg de cetamina racêmica (ou 0,25 a 0,5 mg/kg de escetamina), sem diluição ou com pequena diluição, em deltoide (IM) ou em abdome ou braço (SC). Calcular pelo peso real; se o IMC for de 30 ou mais, usar o peso ideal ou o ajustado para reduzir pico de pressão e dissociação. Conferir a concentração da ampola: a cetamina racêmica costuma vir a 50 mg/mL e a escetamina também, mas com metade da dose em mg.",
+    "figura": "cet-vias"
+   },
+   {
+    "titulo": "Ambiente e postura",
+    "texto": "Paciente reclinado, com acesso venoso (mesmo nas vias IM e SC, por segurança nas primeiras sessões), olhos fechados ou com máscara, música calma se desejar. Um profissional permanece na sala. Evitar conversa, telas e estímulos: a dissociação é mais bem tolerada com pouca estimulação e com a orientação prévia de “deixar passar”."
+   },
+   {
+    "titulo": "Aplicação e monitorização",
+    "texto": "Iniciar a infusão. Medir pressão, frequência e saturação a cada 10 a 15 minutos durante a infusão (ou aos 15, 30 e 45 minutos após IM ou SC). O pico de pressão e de dissociação ocorre perto do fim da infusão. Elevação sistólica acima de 180 mmHg ou diastólica acima de 110 mmHg, ou sintomas (cefaleia intensa, dor torácica, alteração visual): interromper a infusão e tratar. Dissociação intensa com sofrimento ou agitação: reduzir a velocidade ou pausar, tranquilizar e, se preciso, midazolam 1 a 2 mg IV.",
+    "figura": "cet-linha-tempo"
+   },
+   {
+    "titulo": "Recuperação",
+    "texto": "Manter em repouso, com pouca luz, por pelo menos 30 a 60 minutos após o fim. Medir sinais vitais ao fim da infusão e a cada 15 a 30 minutos até a normalização. Oferecer água e alimento leve quando a náusea e a tontura cederem. Aplicar a escala de dissociação aos 40 minutos nas primeiras sessões e registrar a experiência relatada."
+   },
+   {
+    "titulo": "Alta",
+    "texto": "Em geral 1,5 a 2 horas após o início, com sinais vitais na faixa de base, sem dissociação relevante, marcha segura e acompanhante. Orientar a não dirigir, não operar máquinas e não assinar documentos até o dia seguinte, após uma noite de sono, e a evitar álcool no dia."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Dose IV de cetamina racêmica",
+    "valor": "0,5 mg/kg em 40 minutos",
+    "nota": "Faixa de 0,5 a 1,0 mg/kg; doses abaixo de 0,5 mg/kg são menos eficazes"
+   },
+   {
+    "nome": "Dose IV de escetamina",
+    "valor": "0,25 mg/kg em 40 minutos",
+    "nota": "Faixa de 0,2 a 0,4 mg/kg; não inferior à racêmica em ensaio brasileiro"
+   },
+   {
+    "nome": "Via IM",
+    "valor": "Racêmica 0,5 mg/kg (até 1,0 mg/kg)",
+    "nota": "Biodisponibilidade de cerca de 93%; pico em 5 a 15 minutos, mais abrupto"
+   },
+   {
+    "nome": "Via SC",
+    "valor": "Racêmica 0,5 a 0,9 mg/kg; escetamina 0,5 a 1,0 mg/kg",
+    "nota": "Pico mais lento e mais baixo: menos dissociação e menos elevação de pressão. Foi preciso titular acima de 0,5 mg/kg para obter efeito no ensaio KADS"
+   },
+   {
+    "nome": "Via oral ou sublingual",
+    "valor": "1 a 2 mg/kg por dose (oral); formulações magistrais",
+    "nota": "Biodisponibilidade de 16% a 30%, absorção variável e evidência limitada; uso domiciliar aumenta o risco de desvio e não é respaldado pelo parecer do CFM"
+   },
+   {
+    "nome": "Frequência",
+    "valor": "2 vezes por semana",
+    "nota": "Igual a 3 vezes por semana em eficácia"
+   },
+   {
+    "nome": "Peso para o cálculo",
+    "valor": "Peso real; peso ideal ou ajustado se IMC de 30 ou mais",
+    "nota": "Peso ajustado = peso ideal + 0,4 × (peso real − peso ideal)"
+   },
+   {
+    "nome": "Limites de pressão",
+    "valor": "Não iniciar acima de 160/100 mmHg; interromper acima de 180/110 mmHg ou com sintomas",
+    "nota": "Limiares de consenso; individualizar em cardiopatas"
+   }
+  ],
+  "individualizacao": "**Escolha da via.** A via IV em bomba é a mais estudada e a única que permite interromper a dose em curso; é a preferida nas primeiras aplicações e em pacientes com risco cardiovascular. A via SC é uma alternativa prática, com menos pico de pressão e de dissociação, mas pode exigir dose maior. A via IM tem absorção rápida e completa e efeitos mais abruptos. As vias oral e sublingual têm absorção baixa e errática, geram mais norcetamina e só se sustentam em estudos pequenos.\n\n**Ajuste da dose.** Se não houver nenhuma melhora após 2 a 3 aplicações de 0,5 mg/kg bem toleradas, pode-se aumentar para 0,75 mg/kg e, depois, para 1,0 mg/kg, com monitorização mais atenta. Em idosos e em pacientes muito sensíveis, começar com 0,25 a 0,4 mg/kg ou prolongar a infusão para 60 minutos. Dissociação intensa e desagradável pede infusão mais lenta, e não necessariamente dose menor.\n\n**Pré-medicação.** Ondansetrona 4 a 8 mg para quem teve náusea. Clonidina 0,1 a 0,15 mg por via oral 30 a 60 minutos antes atenua a elevação de pressão e a dissociação em quem teve picos. Evitar benzodiazepínico preventivo de rotina, que pode reduzir o efeito antidepressivo; reservar para a agitação."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Teste terapêutico",
+    "sessoes": "2 a 4 aplicações",
+    "frequencia": "2 por semana",
+    "objetivo": "Verificar se há resposta. A maior parte dos respondedores mostra melhora após a primeira ou a segunda aplicação; a ausência de qualquer melhora após 4 aplicações (com tentativa de dose maior) prediz falha."
+   },
+   {
+    "nome": "Série de indução",
+    "sessoes": "6 a 8 aplicações no total",
+    "frequencia": "2 por semana por 3 a 4 semanas",
+    "objetivo": "Consolidar a resposta e buscar a remissão."
+   },
+   {
+    "nome": "Redução e manutenção",
+    "sessoes": "Individualizado",
+    "frequencia": "Semanal por 4 semanas, depois a cada 2 a 4 semanas",
+    "objetivo": "Manter a resposta com o maior intervalo possível, reavaliando a necessidade a cada 2 a 3 meses. Sem ensaios de longo prazo com a via IV."
+   }
+  ],
+  "criterios_resposta": "Resposta: redução de 50% ou mais na MADRS, medida 24 horas após a aplicação e antes da seguinte. Remissão: MADRS até 10. Para a ideação suicida, queda do item 10 da MADRS ou da escala de ideação em 24 horas. Avaliar o humor nos dias entre as aplicações, e não só no dia seguinte, para distinguir resposta sustentada de efeito fugaz.",
+  "quando_trocar": "Interromper se não houver resposta após 4 a 6 aplicações com dose otimizada; se o efeito durar menos de 2 a 3 dias mesmo com a série; se houver efeitos adversos importantes (pico hipertensivo repetido, sintomas psicóticos, sintomas urinários, elevação de enzimas hepáticas) ou sinais de uso indevido. Passar a ECT nos quadros graves, ou a EMT nos moderados."
+ },
+ "anestesia_monitorizacao": {
+  "texto": "Não se trata de anestesia nem de sedação profunda: o alvo é o paciente acordado, que responde a comandos. Ainda assim, a cetamina é um anestésico com margem ampla, mas não ilimitada, e a monitorização tem de ser capaz de detectar pico pressórico, sedação excessiva e, raramente, laringoespasmo ou depressão respiratória, sobretudo se houver outros depressores do sistema nervoso.",
+  "farmacos": [
+   {
+    "nome": "Cetamina racêmica",
+    "dose": "0,5 mg/kg IV em 40 min; 0,5 a 1,0 mg/kg IM ou SC",
+    "nota": "Dose anestésica de indução é de 1 a 2 mg/kg IV em bolus: quatro vezes mais, e em segundos"
+   },
+   {
+    "nome": "Escetamina injetável",
+    "dose": "0,25 mg/kg IV em 40 min; 0,5 a 1,0 mg/kg SC",
+    "nota": "Metade da dose da racêmica na via IV"
+   },
+   {
+    "nome": "Midazolam (resgate)",
+    "dose": "1 a 2 mg IV, repetir uma vez se necessário",
+    "nota": "Para agitação ou dissociação intensa com sofrimento. Não usar de rotina"
+   },
+   {
+    "nome": "Ondansetrona",
+    "dose": "4 a 8 mg IV ou oral antes da aplicação",
+    "nota": "Para náusea em sessões anteriores"
+   },
+   {
+    "nome": "Clonidina",
+    "dose": "0,1 a 0,15 mg oral, 30 a 60 min antes",
+    "nota": "Atenua pico de pressão e dissociação"
+   },
+   {
+    "nome": "Anti-hipertensivo de resgate",
+    "dose": "Labetalol 10 a 20 mg IV, hidralazina 5 a 10 mg IV ou captopril 25 mg oral",
+    "nota": "Se a pressão persistir acima de 180/110 mmHg após interromper a infusão"
+   }
+  ],
+  "monitorar": [
+   "Pressão arterial, frequência cardíaca e saturação antes, a cada 10 a 15 minutos durante a aplicação, ao fim e a cada 15 a 30 minutos até a alta",
+   "Nível de consciência e resposta a comandos, de forma contínua",
+   "Frequência respiratória",
+   "Dissociação (CADSS ou descrição livre) e sintomas psicóticos aos 40 minutos",
+   "Náusea, cefaleia, tontura",
+   "Observação por 60 a 90 minutos após o fim da infusão, até a recuperação completa (Parecer CFM 20/2024)"
+  ],
+  "criterios_alta": [
+   "Pressão e frequência de volta à faixa de base ou em queda, sem sintomas",
+   "Acordado, orientado, sem dissociação relevante nem sintomas psicóticos",
+   "Marcha segura, sem náusea intensa",
+   "Acompanhante adulto presente",
+   "Orientações entregues por escrito: não dirigir até o dia seguinte, evitar álcool, telefone de contato"
+  ]
+ },
+ "efeitos_adversos_texto": "Os efeitos agudos são frequentes, previsíveis e quase sempre resolvidos em 2 horas. Os efeitos do uso repetido por longos períodos são a principal incerteza: os dados de usuários recreativos de doses altas e diárias (cistite ulcerativa, lesão hepática, prejuízo de memória, dependência) não se transpõem diretamente para doses clínicas espaçadas, mas justificam vigilância.",
+ "efeitos_adversos": [
+  {
+   "nome": "Dissociação",
+   "frequencia": "Maioria dos pacientes na via IV, em algum grau",
+   "descricao": "Começa 5 a 10 minutos após o início da infusão, atinge o pico perto dos 40 minutos e desaparece em 1 a 2 horas. Na forma leve, o paciente descreve formigamento nos lábios e nas mãos, leveza, sensação de flutuar ou de afundar na poltrona, sons que parecem distantes e tempo que passa devagar. Na forma moderada, o corpo parece estranho, grande, pequeno ou sem dono; os membros parecem mudar de tamanho; o ambiente fica irreal, como em sonho ou filme; cores e sons ficam mais intensos; os pensamentos ficam vagos e a fala, lenta e pastosa. Muitos relatam a experiência como curiosa ou agradável; outros, como angustiante. Na forma intensa, rara na dose padrão, há perda da noção do corpo e do eu, sensação de morte ou de dissolução e medo intenso. O paciente mantém, em geral, a noção de que aquilo é efeito do remédio. A intensidade diminui ao longo das sessões.",
+   "mecanismo": "Bloqueio de NMDA em circuitos tálamo-corticais e de integração sensorial, com desconexão entre percepção do corpo e do ambiente.",
+   "prevencao": "Preparar antes (dizer o que pode acontecer e que passa), ambiente calmo, olhos fechados, infusão em 40 minutos ou mais lenta, via SC, clonidina prévia.",
+   "manejo": "Presença calma, frases curtas, orientar no tempo e no lugar. Se houver sofrimento: reduzir a velocidade ou pausar a infusão; midazolam 1 a 2 mg IV se houver agitação. Conversar sobre a experiência antes da alta."
+  },
+  {
+   "nome": "Elevação da pressão arterial e da frequência cardíaca",
+   "frequencia": "Elevação média de 10 a 20 mmHg na sistólica; picos acima de 180/100 mmHg ou frequência acima de 110 bpm em até 30% em ensaios, com anti-hipertensivo necessário em até 14%",
+   "gravidade": "moderada",
+   "descricao": "A pressão começa a subir nos primeiros 10 minutos, atinge o máximo entre 30 e 50 minutos e volta ao valor inicial em 1 a 2 horas após o fim. A maioria não tem sintomas; alguns referem palpitação, calor ou cefaleia. Em hipertensos mal controlados, o pico pode passar de 180/110 mmHg.",
+   "mecanismo": "Estimulação simpática central e inibição da recaptação de noradrenalina.",
+   "prevencao": "Tratar a hipertensão antes de iniciar, tomar o anti-hipertensivo no dia, omitir estimulantes, clonidina prévia em quem teve pico, dose pelo peso ideal em obesos.",
+   "manejo": "Acima de 180/110 mmHg ou com sintomas: interromper a infusão, repouso, repetir a medida em 5 minutos; se persistir, anti-hipertensivo de ação rápida. Dor torácica, déficit neurológico ou cefaleia súbita intensa: emergência."
+  },
+  {
+   "nome": "Náusea e vômitos",
+   "frequencia": "20% a 30%",
+   "descricao": "Náusea durante ou logo após a aplicação, pior com movimento da cabeça e ao levantar; vômito em menos de 10%.",
+   "mecanismo": "Efeito vestibular e central.",
+   "prevencao": "Jejum, ondansetrona prévia, cabeça apoiada e imóvel.",
+   "manejo": "Antiemético, levantar devagar."
+  },
+  {
+   "nome": "Tontura, nistagmo, visão turva e diplopia",
+   "frequencia": "Comuns",
+   "descricao": "Sensação de rotação ou de balanço, visão dupla ou embaçada e dificuldade de focalizar, que cedem em 1 a 2 horas. A marcha fica insegura no período.",
+   "mecanismo": "Efeito sobre vias vestibulares e oculomotoras.",
+   "manejo": "Repouso até a resolução; não deambular sem apoio."
+  },
+  {
+   "nome": "Sedação",
+   "frequencia": "Comum, leve",
+   "descricao": "Sonolência durante a aplicação; o paciente desperta ao chamado. Sedação profunda ou depressão respiratória são raras na dose subanestésica e sugerem associação com benzodiazepínico, opioide ou álcool, ou erro de dose.",
+   "prevencao": "Conferir a dose em mg e em mL com dupla checagem; evitar depressores no dia.",
+   "manejo": "Estimular, oxigênio, suporte de via aérea se necessário."
+  },
+  {
+   "nome": "Ansiedade, sintomas psicóticos transitórios e reação de emergência",
+   "frequencia": "Ansiedade em cerca de 15%; sintomas psicóticos são incomuns em quem não tem psicose",
+   "descricao": "Medo, inquietação e sensação de perda de controle durante o pico; ilusões visuais, ideias de referência passageiras e desorganização leve do pensamento, que cedem com a queda do nível da droga. No despertar de doses maiores podem ocorrer sonhos vívidos e confusão.",
+   "mecanismo": "O mesmo da dissociação; a cetamina é usada como modelo farmacológico de psicose.",
+   "prevencao": "Excluir psicose, preparar o paciente, ambiente calmo.",
+   "manejo": "Tranquilizar; midazolam se necessário. Sintomas psicóticos que persistem após a alta contraindicam novas doses."
+  },
+  {
+   "nome": "Cefaleia",
+   "frequencia": "10% a 20%",
+   "descricao": "Dor leve a moderada nas horas seguintes.",
+   "manejo": "Analgésico simples."
+  },
+  {
+   "nome": "Sintomas urinários e cistite",
+   "frequencia": "Raros em doses clínicas espaçadas; frequentes no uso recreativo diário",
+   "gravidade": "moderada",
+   "descricao": "Urgência, aumento da frequência, noctúria, dor suprapúbica, ardor e, nos casos avançados, hematúria e bexiga de pequena capacidade com parede espessada. No uso recreativo intenso pode haver hidronefrose e lesão irreversível.",
+   "mecanismo": "Toxicidade direta da cetamina e de metabólitos sobre o urotélio.",
+   "prevencao": "Menor dose e maior intervalo eficazes; perguntar por sintomas urinários a cada sessão.",
+   "manejo": "Suspender; exame de urina e avaliação urológica. Costuma reverter se interrompida cedo."
+  },
+  {
+   "nome": "Alterações hepáticas",
+   "frequencia": "Elevação transitória de enzimas em uso frequente",
+   "descricao": "Aumento de transaminases e de enzimas canaliculares, em geral sem sintomas; no uso recreativo crônico há relatos de colangiopatia com dor abdominal e dilatação de vias biliares.",
+   "prevencao": "Dosar enzimas na linha de base e a cada 3 meses na manutenção.",
+   "manejo": "Espaçar ou suspender se houver elevação acima de 3 vezes o limite."
+  },
+  {
+   "nome": "Uso indevido, tolerância e dependência",
+   "frequencia": "Incomum em uso supervisionado; risco aumenta com acesso domiciliar e com história de dependência",
+   "gravidade": "grave",
+   "descricao": "Sinais de alerta: pedido de aumento de dose ou de frequência sem piora clínica correspondente, busca do efeito dissociativo, obtenção de cetamina por outras fontes, perda do efeito com as mesmas doses. Parte dos pacientes relata fissura.",
+   "mecanismo": "Propriedades reforçadoras por via dopaminérgica e possivelmente opioide.",
+   "prevencao": "Aplicação sempre supervisionada, sem entrega de doses; triagem de uso de substâncias; registro de todas as aplicações.",
+   "manejo": "Reavaliar a indicação, espaçar e encerrar; encaminhar para tratamento da dependência."
+  },
+  {
+   "nome": "Prejuízo cognitivo",
+   "frequencia": "Agudo e transitório; não demonstrado no uso clínico espaçado",
+   "descricao": "Durante o efeito há prejuízo de atenção e de memória de trabalho. Nos ensaios de até alguns meses, a cognição não piorou e em geral melhorou com a remissão da depressão. Em usuários recreativos pesados há prejuízo persistente de memória.",
+   "manejo": "Vigiar na manutenção prolongada; avaliar se houver queixa."
+  },
+  {
+   "nome": "Virada maníaca",
+   "frequencia": "Rara e transitória",
+   "descricao": "Elevação do humor e ativação nas horas seguintes à aplicação em pacientes bipolares, quase sempre resolvida no mesmo dia.",
+   "prevencao": "Manter estabilizador.",
+   "manejo": "Observar; suspender se persistir."
+  }
+ ],
+ "interacoes_texto": "As interações que importam são de três tipos: fármacos que reduzem o efeito antidepressivo, fármacos que somam pressão arterial e fármacos que somam sedação. O metabolismo por CYP3A4 e CYP2B6 pesa nas vias oral e sublingual.",
+ "interacoes": [
+  {
+   "alvo": [
+    "sub:Benzodiazepínico",
+    "sub:Droga Z"
+   ],
+   "rotulo": "Benzodiazepínicos e hipnóticos",
+   "acao": "ajustar",
+   "gravidade": "moderada",
+   "texto": "Uso concomitante, sobretudo em dose alta, associa-se a resposta menor, mais tardia e de menor duração, e soma sedação.",
+   "conduta": "Reduzir a dose diária quando possível e não tomar nas 8 a 12 horas antes da aplicação. Reservar o midazolam para resgate."
+  },
+  {
+   "alvo": [
+    "sub:Estimulante",
+    "modafinila",
+    "atomoxetina"
+   ],
+   "rotulo": "Estimulantes, modafinila e atomoxetina",
+   "acao": "ajustar",
+   "gravidade": "moderada",
+   "texto": "Somam elevação de pressão e de frequência cardíaca.",
+   "conduta": "Omitir a dose na manhã da aplicação; monitorar a pressão."
+  },
+  {
+   "alvo": [
+    "sub:IMAO"
+   ],
+   "rotulo": "IMAO",
+   "acao": "monitorar",
+   "gravidade": "moderada",
+   "texto": "Risco teórico de resposta pressórica exagerada; séries de casos com tranilcipromina não mostraram crises hipertensivas.",
+   "conduta": "Não é contraindicação. Primeira dose baixa e lenta, com monitorização mais frequente da pressão."
+  },
+  {
+   "alvo": [
+    "naltrexona"
+   ],
+   "rotulo": "Naltrexona",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "Um estudo pequeno mostrou atenuação do efeito antidepressivo com pré-tratamento por naltrexona; outros não confirmaram.",
+   "conduta": "Manter se houver indicação clara (dependência de álcool); se a resposta for fraca, considerar a interação."
+  },
+  {
+   "alvo": [
+    "lamotrigina"
+   ],
+   "rotulo": "Lamotrigina",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Reduz a liberação de glutamato e atenuou os efeitos dissociativos em voluntários; não há prova clínica de perda do efeito antidepressivo.",
+   "conduta": "Manter."
+  },
+  {
+   "alvo": [
+    "litio",
+    "valproato"
+   ],
+   "rotulo": "Lítio e valproato",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Usados como base nos ensaios em depressão bipolar. O lítio não prolongou o efeito da cetamina em ensaio controlado.",
+   "conduta": "Manter."
+  },
+  {
+   "alvo": [
+    "classe:antidepressivos"
+   ],
+   "rotulo": "Antidepressivos",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Seguros em associação; a manutenção do antidepressivo oral é a base da prevenção de recaída.",
+   "conduta": "Manter ou iniciar. Com tricíclicos e IRSN em dose alta, atenção à pressão."
+  },
+  {
+   "alvo": [
+    "clozapina",
+    "haloperidol",
+    "risperidona",
+    "olanzapina"
+   ],
+   "rotulo": "Antipsicóticos",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "A clozapina e, em menor grau, outros antipsicóticos atenuam os efeitos psicotomiméticos da cetamina; não há evidência clara de perda do efeito antidepressivo.",
+   "conduta": "Manter quando usados como potencialização."
+  },
+  {
+   "alvo": [
+    "memantina"
+   ],
+   "rotulo": "Memantina",
+   "acao": "evitar",
+   "gravidade": "leve",
+   "texto": "Outro antagonista de NMDA: soma de efeitos dissociativos sem benefício adicional.",
+   "conduta": "Evitar a associação no dia da aplicação."
+  },
+  {
+   "alvo": [
+    "metadona",
+    "buprenorfina",
+    "x-tramadol",
+    "x-morfina",
+    "x-oxicodona",
+    "x-codeina",
+    "x-fentanil",
+    "x-alcool"
+   ],
+   "rotulo": "Opioides e álcool",
+   "acao": "evitar",
+   "gravidade": "grave",
+   "texto": "Somam sedação e depressão respiratória e aumentam o risco de aspiração.",
+   "conduta": "Sem álcool nas 24 horas anteriores e no dia. Opioides de uso crônico: manter a menor dose, monitorar saturação por mais tempo."
+  },
+  {
+   "alvo": [
+    "x-claritromicina",
+    "x-cetoconazol",
+    "x-ritonavir",
+    "x-toranja",
+    "fluvoxamina"
+   ],
+   "rotulo": "Inibidores de CYP3A4 e de CYP2B6",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "Elevam os níveis de cetamina, sobretudo por via oral.",
+   "conduta": "Na via IV, pouco impacto; na via oral, reduzir a dose."
+  },
+  {
+   "alvo": [
+    "carbamazepina",
+    "x-rifampicina",
+    "x-fenitoina",
+    "x-fenobarbital",
+    "x-erva-sao-joao"
+   ],
+   "rotulo": "Indutores enzimáticos",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "Reduzem os níveis de cetamina e podem encurtar o efeito, sobretudo por via oral.",
+   "conduta": "Considerar ao interpretar falta de resposta."
+  },
+  {
+   "alvo": [
+    "x-teofilina"
+   ],
+   "rotulo": "Teofilina e aminofilina",
+   "acao": "evitar",
+   "gravidade": "moderada",
+   "texto": "A associação reduz o limiar convulsivo.",
+   "conduta": "Evitar."
+  },
+  {
+   "alvo": [
+    "x-levotiroxina",
+    "liotironina"
+   ],
+   "rotulo": "Hormônio tireoidiano",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "Relatos de hipertensão e taquicardia acentuadas.",
+   "conduta": "Monitorar a pressão; não é motivo para suspender."
+  },
+  {
+   "alvo": [
+    "clonidina"
+   ],
+   "rotulo": "Clonidina",
+   "acao": "manter",
+   "gravidade": "leve",
+   "texto": "Atenua a elevação de pressão e os efeitos dissociativos sem prejuízo conhecido da resposta.",
+   "conduta": "Pode ser usada como pré-medicação."
+  }
+ ],
+ "manutencao": {
+  "texto": "O efeito de uma série de aplicações se perde, na maioria, em 2 a 4 semanas. A estratégia de manutenção é a parte menos estudada do tratamento, e deve ser discutida antes da primeira aplicação.",
+  "esquemas": [
+   "**Farmacoterapia otimizada:** aproveitar a janela de melhora para ajustar o antidepressivo, associar potencialização (lítio, antipsicótico atípico) e iniciar psicoterapia. É a base em todos os casos.",
+   "**Redução gradual das aplicações:** semanal por 4 semanas, depois a cada 2 semanas e a cada 3 a 4 semanas, mantendo o maior intervalo que sustente a resposta.",
+   "**Aplicações sob demanda:** reaplicar ao primeiro sinal de recaída, medido por escala, em vez de calendário fixo.",
+   "**Transição para escetamina intranasal:** opção para manutenção com esquema e dados de segurança de longo prazo em bula, quando o custo permitir.",
+   "**Encerramento:** se forem necessárias aplicações com intervalo menor que 2 semanas por mais de 3 a 6 meses, reavaliar e considerar ECT com continuação."
+  ],
+  "farmacoterapia": "Manter o antidepressivo oral durante e após a série. Não há fármaco com prova de prolongar o efeito da cetamina: lítio e riluzol foram negativos em ensaios controlados. A psicoterapia cognitivo-comportamental iniciada durante a janela de resposta prolongou o benefício em estudo pequeno."
+ },
+ "populacoes": [
+  {
+   "grupo": "Idosos",
+   "nivel": "cautela",
+   "texto": "Resposta menor e mais lenta em alguns estudos; mais sensibilidade a pressão, tontura e confusão. Começar com 0,25 a 0,5 mg/kg em 40 a 60 minutos, ECG prévio, vigilância de quedas."
+  },
+  {
+   "grupo": "Gestação",
+   "nivel": "contraindicado",
+   "texto": "Evitar. Em quadros graves na gestação, a ECT é a opção mais segura."
+  },
+  {
+   "grupo": "Lactação",
+   "nivel": "cautela",
+   "texto": "Passa ao leite em pequena quantidade, com meia-vida curta. Se usada, descartar o leite por 12 a 24 horas após a aplicação."
+  },
+  {
+   "grupo": "Adolescentes",
+   "nivel": "evitar",
+   "texto": "Um ensaio pequeno mostrou efeito agudo de uma dose em depressão resistente de adolescentes. Sem dados de segurança de uso repetido no cérebro em desenvolvimento; só em pesquisa ou em situação excepcional com segunda opinião."
+  },
+  {
+   "grupo": "Transtorno bipolar",
+   "nivel": "aceitavel",
+   "texto": "Eficaz na depressão bipolar, com o paciente em uso de estabilizador. Monitorar virada."
+  },
+  {
+   "grupo": "Transtorno por uso de substâncias",
+   "nivel": "cautela",
+   "texto": "Risco de uso indevido. Em dependência de álcool em abstinência, há ensaios em que a cetamina associada a psicoterapia prolongou a abstinência; uso apenas em serviço especializado."
+  },
+  {
+   "grupo": "Cardiopatia e hipertensão",
+   "nivel": "cautela",
+   "texto": "Tratar a hipertensão antes. Em cardiopatia estável, via IV lenta ou SC, dose pelo peso ideal, monitorização com ECG. Contraindicada em doença instável e em aneurismas."
+  },
+  {
+   "grupo": "Hepatopatia",
+   "nivel": "cautela",
+   "texto": "Metabolismo hepático: reduzir a dose e evitar manutenção frequente em doença avançada."
+  },
+  {
+   "grupo": "Psicose",
+   "nivel": "evitar",
+   "texto": "Pode agravar sintomas psicóticos de forma transitória. Na depressão psicótica, ECT."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que a cetamina é um anestésico antigo e seguro, usado aqui em dose baixa, e que o uso para depressão é fora da bula, com respaldo de estudos e de parecer do CFM.",
+   "Dizer o que esperar em números: cerca de metade melhora já no dia seguinte; o efeito de uma aplicação dura alguns dias; por isso se faz uma série e se planeja a manutenção.",
+   "Descrever a sessão: jejum, poltrona, monitores, 40 minutos de infusão, 1 hora de repouso, alta com acompanhante.",
+   "Preparar para a dissociação com exemplos concretos (formigamento, leveza, sensação de sonho, corpo estranho, tempo lento) e combinar que o paciente pode avisar se estiver desconfortável e que a infusão pode ser pausada.",
+   "Explicar a pressão arterial: sobe um pouco e volta em 1 a 2 horas; por isso é medida várias vezes.",
+   "Falar dos limites: não é cura; não substitui o antidepressivo nem a psicoterapia; o uso frequente por longo prazo tem riscos ainda pouco conhecidos, e o remédio tem potencial de abuso, razão pela qual só é aplicado no serviço.",
+   "Regras do dia: jejum, sem álcool, sem dirigir até o dia seguinte, acompanhante."
+  ],
+  "mitos": [
+   {
+    "mito": "É a mesma coisa que usar a droga de rua",
+    "fato": "A substância é a mesma, mas a dose é muito menor, espaçada, de origem farmacêutica e aplicada com monitorização. O uso recreativo envolve doses altas e repetidas, com riscos sérios para bexiga, fígado e memória."
+   },
+   {
+    "mito": "Se eu não “viajar”, não vai funcionar",
+    "fato": "A melhora da depressão não depende da intensidade da experiência dissociativa."
+   },
+   {
+    "mito": "Uma aplicação resolve a depressão",
+    "fato": "O efeito de uma dose dura dias. O tratamento envolve uma série e um plano de manutenção com remédio oral e psicoterapia."
+   },
+   {
+    "mito": "É um tratamento sem riscos por ser rápido",
+    "fato": "Eleva a pressão, causa efeitos perceptivos e exige monitorização; por isso só pode ser feito em ambiente hospitalar ou de hospital-dia."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Vou ficar inconsciente?",
+    "r": "Não. Você fica acordado, pode ficar sonolento e com sensações diferentes por cerca de 1 hora, e consegue falar com a equipe o tempo todo."
+   },
+   {
+    "p": "Em quanto tempo sei se funciona?",
+    "r": "Quem responde costuma perceber melhora no dia seguinte à primeira ou à segunda aplicação. Se não houver nenhuma melhora após 4 aplicações, em geral paramos."
+   },
+   {
+    "p": "Posso continuar meus remédios?",
+    "r": "Sim, o antidepressivo deve ser mantido. Calmantes e estimulantes têm orientação especial no dia da aplicação."
+   },
+   {
+    "p": "Posso fazer em casa, com comprimido ou pastilha?",
+    "r": "Não é recomendado. A absorção por boca é irregular, os estudos são poucos e o uso sem supervisão aumenta os riscos, inclusive o de dependência."
+   },
+   {
+    "p": "Vicia?",
+    "r": "Em uso médico espaçado e supervisionado o risco é baixo, mas existe. Avise se sentir vontade de usar mais vezes ou de buscar o efeito."
+   },
+   {
+    "p": "Qual a diferença para o spray nasal?",
+    "r": "O spray contém escetamina, uma parte da molécula da cetamina, tem indicação aprovada em bula para depressão resistente e um esquema de manutenção estudado por anos; o custo do medicamento é muito mais alto."
+   }
+  ]
+ },
+ "materiais": [
+  {
+   "id": "cet-checklist-sessao",
+   "titulo": "Cetamina: checklist e registro de monitorização da sessão",
+   "subtitulo": "Uma folha por aplicação",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Preencher em cada aplicação e arquivar no prontuário.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Data",
+    "Sessão nº",
+    "Peso (kg)"
+   ],
+   "blocos": [
+    {
+     "tipo": "lista",
+     "titulo": "Antes de aplicar",
+     "estilo": "caixa",
+     "itens": [
+      "Termo de consentimento (uso off-label) assinado",
+      "Jejum: 6 h para sólidos e 2 h para líquidos",
+      "Sem benzodiazepínico nas últimas 8 a 12 h; sem estimulante hoje; sem álcool",
+      "Anti-hipertensivo habitual tomado",
+      "Acompanhante presente",
+      "Pressão abaixo de 160/100 mmHg (ideal abaixo de 140/90)",
+      "Sem sintomas psicóticos, urinários ou de intoxicação",
+      "Material de emergência e oxigênio conferidos",
+      "Dose conferida por duas pessoas (mg e mL)"
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Prescrição",
+     "itens": [
+      {
+       "rotulo": "Fármaco (cetamina racêmica ou escetamina), dose em mg/kg e em mg, via e tempo de infusão",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Pré-medicação",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Monitorização",
+     "colunas": [
+      "Momento",
+      "PA",
+      "FC",
+      "SpO2",
+      "Consciência",
+      "Dissociação (0 a 4)",
+      "Náusea",
+      "Observações"
+     ],
+     "pesos": [
+      1.1,
+      0.9,
+      0.6,
+      0.7,
+      1,
+      1,
+      0.7,
+      1.8
+     ],
+     "linhas": [
+      [
+       "Antes",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "10 min",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "20 min",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "30 min",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "40 min (fim)",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "60 min",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "90 min",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Alta",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "altura": "normal"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Critérios de alta",
+     "estilo": "caixa",
+     "itens": [
+      "Sinais vitais na faixa de base",
+      "Orientado, sem dissociação relevante",
+      "Marcha segura, sem náusea intensa",
+      "Acompanhante e orientações por escrito"
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Intercorrências e conduta",
+     "itens": [
+      {
+       "rotulo": "",
+       "linhas": 2
+      }
+     ]
+    },
+    {
+     "tipo": "assinaturas",
+     "titulo": "Responsáveis",
+     "itens": [
+      "Médico",
+      "Enfermagem"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cet-orientacoes-paciente",
+   "titulo": "Cetamina: orientações para o paciente",
+   "subtitulo": "Antes, durante e depois de cada aplicação",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Na consulta de indicação e na primeira aplicação.",
+   "campos_cabecalho": [
+    "Nome",
+    "Dias e horário"
+   ],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "titulo": "O que é",
+     "texto": "A cetamina é um anestésico usado há décadas. Em dose baixa, aplicada sob monitorização, pode aliviar a depressão em horas a dias. O efeito de cada aplicação é passageiro, por isso o tratamento é feito em série e junto com o seu remédio habitual."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "No dia",
+     "itens": [
+      "Fique sem comer por 6 horas e sem beber por 2 horas antes.",
+      "Tome seus remédios de pressão. Não tome calmantes nem estimulantes sem orientação.",
+      "Não beba álcool na véspera nem no dia.",
+      "Venha com acompanhante adulto. Você não poderá dirigir até o dia seguinte.",
+      "Use roupa confortável. Vá ao banheiro antes."
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "O que você pode sentir",
+     "texto": "Durante a aplicação e por cerca de 1 hora: formigamento, leveza, sensação de flutuar, de estar em um sonho ou de que o corpo e o ambiente estão diferentes, tontura, visão embaçada, enjoo. Isso é esperado e passa. Fique de olhos fechados, respire devagar e avise a equipe se estiver desconfortável."
+    },
+    {
+     "tipo": "passos",
+     "titulo": "Depois",
+     "itens": [
+      "Descanse no dia. Não dirija, não opere máquinas e não tome decisões importantes até o dia seguinte.",
+      "Alimente-se de leve.",
+      "Anote como ficou o seu humor nos dias seguintes: isso ajuda a ajustar o tratamento."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "titulo": "Procure atendimento se houver",
+     "texto": "Dor no peito, dor de cabeça muito forte, falta de ar, confusão ou sensações estranhas que não passam em algumas horas, dor ou ardor para urinar, ou pensamentos de se machucar.",
+     "estilo": "destaque"
+    },
+    {
+     "tipo": "escala",
+     "titulo": "Meu humor nos dias seguintes",
+     "texto": "Marque de 0 (pior) a 10 (melhor).",
+     "de": 0,
+     "ate": 10,
+     "itens": [
+      "Dia seguinte",
+      "3 dias depois",
+      "Antes da próxima aplicação"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cet-roteiro-consentimento",
+   "titulo": "Roteiro de consentimento para cetamina ou escetamina injetável",
+   "subtitulo": "Uso off-label, conforme o Parecer CFM 20/2024. Modelo para adaptar",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Antes da primeira aplicação.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Responsável legal (se houver)",
+    "Data"
+   ],
+   "blocos": [
+    {
+     "tipo": "campos",
+     "titulo": "Registro exigido",
+     "itens": [
+      {
+       "rotulo": "Hipótese diagnóstica",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Tratamentos prévios (fármaco, dose, tempo, resultado)",
+       "linhas": 2
+      },
+      {
+       "rotulo": "Motivo da escolha deste tratamento",
+       "linhas": 1
+      }
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Foi explicado e eu compreendi que",
+     "estilo": "caixa",
+     "itens": [
+      "A cetamina e a escetamina injetável são registradas no Brasil como anestésicos; o uso para o meu quadro é off-label (fora da bula).",
+      "O tratamento é feito em hospital ou hospital-dia, com monitorização, por via intravenosa, intramuscular ou subcutânea.",
+      "Cerca de metade das pessoas melhora nos primeiros dias; o efeito de cada aplicação é temporário e não há garantia de resultado.",
+      "Efeitos comuns durante cerca de 1 a 2 horas: sensações de irrealidade, tontura, enjoo, sonolência e aumento da pressão.",
+      "Riscos menos comuns: pico de pressão, agitação, sintomas urinários e alterações do fígado com uso repetido, uso indevido e dependência.",
+      "A segurança do uso por períodos longos não é bem conhecida.",
+      "Alternativas: medicamentos, psicoterapia, escetamina intranasal, estimulação magnética, eletroconvulsoterapia.",
+      "Devo fazer jejum, vir com acompanhante e não dirigir até o dia seguinte.",
+      "Posso interromper o tratamento a qualquer momento."
+     ]
+    },
+    {
+     "tipo": "assinaturas",
+     "titulo": "Assinaturas",
+     "itens": [
+      "Paciente",
+      "Responsável legal ou familiar",
+      "Médico (nome e CRM)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cet-ficha-acompanhamento",
+   "titulo": "Ficha de acompanhamento do curso de cetamina",
+   "subtitulo": "Resposta e segurança ao longo das aplicações",
+   "modelo": "folha",
+   "publico": "clinico",
+   "origem": "original",
+   "quando_entregar": "Uma folha por curso.",
+   "campos_cabecalho": [
+    "Paciente",
+    "Diagnóstico",
+    "Via e dose inicial"
+   ],
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "titulo": "Aplicações",
+     "colunas": [
+      "Nº e data",
+      "Dose (mg/kg e mg)",
+      "Via",
+      "PA máx.",
+      "Dissociação",
+      "MADRS antes",
+      "MADRS 24 h",
+      "Ideação",
+      "Dias de efeito",
+      "Eventos"
+     ],
+     "pesos": [
+      1,
+      1.1,
+      0.6,
+      0.8,
+      0.9,
+      0.8,
+      0.8,
+      0.7,
+      0.9,
+      1.6
+     ],
+     "linhas_vazias": 12,
+     "altura": "normal"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "A cada mês de manutenção",
+     "estilo": "caixa",
+     "itens": [
+      "Sintomas urinários",
+      "Sinais de uso indevido ou de busca do efeito",
+      "Enzimas hepáticas (a cada 3 meses)",
+      "Cognição e funcionamento",
+      "Necessidade de continuar: tentativa de aumentar o intervalo"
+     ]
+    },
+    {
+     "tipo": "campos",
+     "titulo": "Plano de manutenção",
+     "itens": [
+      {
+       "rotulo": "Farmacoterapia e psicoterapia",
+       "linhas": 1
+      },
+      {
+       "rotulo": "Intervalo entre aplicações e critério de encerramento",
+       "linhas": 1
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "escalas": [
+  {
+   "nome": "MADRS",
+   "escala_id": "madrs",
+   "uso": "Antes de cada aplicação e 24 horas depois nas primeiras. Resposta com redução de 50%; remissão com escore até 10. O item 10 acompanha a ideação suicida."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Autoaplicada entre as sessões e na manutenção, para detectar perda de efeito."
+  },
+  {
+   "nome": "C-SSRS",
+   "escala_id": "cssrs",
+   "uso": "Ideação e comportamento suicida na linha de base e a cada sessão quando essa é a indicação."
+  },
+  {
+   "nome": "CGI",
+   "escala_id": "cgi",
+   "uso": "Gravidade e melhora global."
+  },
+  {
+   "nome": "BPRS",
+   "escala_id": "bprs",
+   "uso": "Itens de sintomas positivos antes e 40 minutos após a aplicação, nas primeiras sessões."
+  },
+  {
+   "nome": "YMRS",
+   "escala_id": "ymrs",
+   "uso": "Vigilância de virada em pacientes bipolares."
+  },
+  {
+   "nome": "CADSS (Clinician-Administered Dissociative States Scale)",
+   "uso": "Dissociação aos 40 minutos. Não disponível na aba Escalas; na prática, pode-se usar descrição livre e nota de 0 a 4."
+  }
+ ],
+ "escalas_compartilhado": [
+  "escalas-acompanhamento"
+ ],
+ "ferramentas": [
+  {
+   "id": "cetamina-dose",
+   "secao": "tecnica"
+  }
+ ],
+ "pontos_chave": [
+  "Dose padrão: cetamina racêmica 0,5 mg/kg IV em 40 minutos, ou escetamina 0,25 mg/kg, 2 vezes por semana, por 6 a 8 aplicações.",
+  "Resposta em 24 horas em cerca de metade dos pacientes com depressão resistente; efeito de uma dose dura 3 a 7 dias.",
+  "Reduz a ideação suicida em 24 horas; não há prova de redução de tentativas.",
+  "Uso off-label no Brasil: hospital ou hospital-dia, termo de consentimento, monitorização de pressão, saturação e consciência (Parecer CFM 20/2024).",
+  "Dissociação e elevação de pressão têm pico aos 40 minutos e cedem em 1 a 2 horas; não iniciar acima de 160/100 mmHg.",
+  "Evitar benzodiazepínicos nas 8 a 12 horas anteriores; omitir estimulantes no dia.",
+  "Não usar em psicose ativa, hipertensão não controlada, aneurisma, evento cardiovascular recente ou gestação.",
+  "Sem resposta após 4 a 6 aplicações: interromper. A manutenção de longo prazo não tem esquema validado e exige vigilância urinária, hepática e de uso indevido."
+ ],
+ "figuras": [
+  {
+   "id": "cet-fluxo-escolha",
+   "secao": "indicacoes",
+   "legenda": "**Cetamina, escetamina intranasal ou ECT.** Fluxograma de escolha na depressão resistente. Esquema ilustrativo, sem escala.",
+   "fonte": "ensaios ELEKT-D (2023) e KetECT (2022) e Parecer CFM 20/2024"
+  },
+  {
+   "id": "cet-mecanismo",
+   "secao": "mecanismo",
+   "legenda": "**Mecanismo glutamatérgico simplificado.** Do bloqueio de NMDA no interneurônio à formação de novas sinapses. Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "cet-vias",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Vias de administração e biodisponibilidade aproximada.** Esquema ilustrativo, sem escala.",
+   "fonte": "Clements et al. (1982), Yanagihara et al. (2003) e Peltoniemi et al. (2016)"
+  },
+  {
+   "id": "cet-linha-tempo",
+   "secao": "tecnica",
+   "inline": true,
+   "legenda": "**Linha do tempo de uma sessão.** Dissociação e pressão arterial acompanham o nível da droga; o efeito antidepressivo aparece depois. Curvas esquemáticas; esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "cet-sala",
+   "secao": "anestesia",
+   "legenda": "**Sala e monitorização.** Esquema ilustrativo, sem escala.",
+   "fonte": "Parecer CFM 20/2024"
+  },
+  {
+   "id": "cet-dissociacao",
+   "secao": "adversos",
+   "legenda": "**Espectro da dissociação e conduta.** Esquema ilustrativo, sem escala."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "cfm20",
+   "ref": "Conselho Federal de Medicina. Parecer CFM nº 20/2024: uso da escetamina para o tratamento de transtornos mentais. Brasília: CFM; 2024.",
+   "tipo": "normativa",
+   "ano": 2024
+  },
+  {
+   "id": "canmat2023",
+   "ref": "Lam RW, Kennedy SH, Adams C, et al. CANMAT 2023 update on clinical guidelines for management of major depressive disorder in adults. Can J Psychiatry 2024;69(9):641-687.",
+   "tipo": "diretriz",
+   "ano": 2024
+  },
+  {
+   "id": "swainson2021",
+   "ref": "Swainson J, McGirr A, Blier P, et al. The CANMAT task force recommendations for the use of racemic ketamine in adults with major depressive disorder. Can J Psychiatry 2021;66(2):113-125.",
+   "tipo": "diretriz",
+   "ano": 2021
+  },
+  {
+   "id": "mcintyre2021",
+   "ref": "McIntyre RS, Rosenblat JD, Nemeroff CB, et al. Synthesizing the evidence for ketamine and esketamine in treatment-resistant depression: an international expert opinion on the available evidence and implementation. Am J Psychiatry 2021;178(5):383-399.",
+   "tipo": "diretriz",
+   "ano": 2021
+  },
+  {
+   "id": "yatham2018",
+   "ref": "Yatham LN, Kennedy SH, Parikh SV, et al. CANMAT and ISBD 2018 guidelines for the management of patients with bipolar disorder. Bipolar Disord 2018;20(2):97-170.",
+   "tipo": "diretriz",
+   "ano": 2018
+  },
+  {
+   "id": "berman2000",
+   "ref": "Berman RM, Cappiello A, Anand A, et al. Antidepressant effects of ketamine in depressed patients. Biol Psychiatry 2000;47(4):351-354.",
+   "tipo": "ensaio",
+   "ano": 2000
+  },
+  {
+   "id": "zarate2006",
+   "ref": "Zarate CA Jr, Singh JB, Carlson PJ, et al. A randomized trial of an N-methyl-D-aspartate antagonist in treatment-resistant major depression. Arch Gen Psychiatry 2006;63(8):856-864.",
+   "tipo": "ensaio",
+   "ano": 2006
+  },
+  {
+   "id": "murrough2013",
+   "ref": "Murrough JW, Iosifescu DV, Chang LC, et al. Antidepressant efficacy of ketamine in treatment-resistant major depression: a two-site randomized controlled trial. Am J Psychiatry 2013;170(10):1134-1142.",
+   "tipo": "ensaio",
+   "ano": 2013
+  },
+  {
+   "id": "murrough2013b",
+   "ref": "Murrough JW, Perez AM, Pillemer S, et al. Rapid and longer-term antidepressant effects of repeated ketamine infusions in treatment-resistant major depression. Biol Psychiatry 2013;74(4):250-256.",
+   "tipo": "ensaio",
+   "ano": 2013
+  },
+  {
+   "id": "singh2016",
+   "ref": "Singh JB, Fedgchin M, Daly EJ, et al. A double-blind, randomized, placebo-controlled, dose-frequency study of intravenous ketamine in patients with treatment-resistant depression. Am J Psychiatry 2016;173(8):816-826.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "phillips2019",
+   "ref": "Phillips JL, Norris S, Talbot J, et al. Single, repeated, and maintenance ketamine infusions for treatment-resistant depression: a randomized controlled trial. Am J Psychiatry 2019;176(5):401-409.",
+   "tipo": "ensaio",
+   "ano": 2019
+  },
+  {
+   "id": "fava2020",
+   "ref": "Fava M, Freeman MP, Flynn M, et al. Double-blind, placebo-controlled, dose-ranging trial of intravenous ketamine as adjunctive therapy in treatment-resistant depression. Mol Psychiatry 2020;25(7):1592-1603.",
+   "tipo": "ensaio",
+   "ano": 2020
+  },
+  {
+   "id": "correia-melo2020",
+   "ref": "Correia-Melo FS, Leal GC, Vieira F, et al. Efficacy and safety of adjunctive therapy using esketamine or racemic ketamine for adult treatment-resistant depression: a randomized, double-blind, non-inferiority study. J Affect Disord 2020;264:527-534.",
+   "tipo": "ensaio",
+   "ano": 2020
+  },
+  {
+   "id": "loo2023",
+   "ref": "Loo C, Glozier N, Barton D, et al. Efficacy and safety of a 4-week course of repeated subcutaneous ketamine injections for treatment-resistant depression (KADS study): randomised double-blind active-controlled trial. Br J Psychiatry 2023;223(6):533-541.",
+   "tipo": "ensaio",
+   "ano": 2023
+  },
+  {
+   "id": "wilkinson2018",
+   "ref": "Wilkinson ST, Ballard ED, Bloch MH, et al. The effect of a single dose of intravenous ketamine on suicidal ideation: a systematic review and individual participant data meta-analysis. Am J Psychiatry 2018;175(2):150-158.",
+   "tipo": "metanalise",
+   "ano": 2018
+  },
+  {
+   "id": "grunebaum2018",
+   "ref": "Grunebaum MF, Galfalvy HC, Choo TH, et al. Ketamine for rapid reduction of suicidal thoughts in major depression: a midazolam-controlled randomized clinical trial. Am J Psychiatry 2018;175(4):327-335.",
+   "tipo": "ensaio",
+   "ano": 2018
+  },
+  {
+   "id": "abbar2022",
+   "ref": "Abbar M, Demattei C, El-Hage W, et al. Ketamine for the acute treatment of severe suicidal ideation: double blind, randomised placebo controlled trial. BMJ 2022;376:e067194.",
+   "tipo": "ensaio",
+   "ano": 2022
+  },
+  {
+   "id": "diazgranados2010",
+   "ref": "Diazgranados N, Ibrahim L, Brutsche NE, et al. A randomized add-on trial of an N-methyl-D-aspartate antagonist in treatment-resistant bipolar depression. Arch Gen Psychiatry 2010;67(8):793-802.",
+   "tipo": "ensaio",
+   "ano": 2010
+  },
+  {
+   "id": "anand2023",
+   "ref": "Anand A, Mathew SJ, Sanacora G, et al. Ketamine versus ECT for nonpsychotic treatment-resistant major depression (ELEKT-D). N Engl J Med 2023;388(25):2315-2325.",
+   "tipo": "ensaio",
+   "ano": 2023
+  },
+  {
+   "id": "ekstrand2022",
+   "ref": "Ekstrand J, Fattah C, Persson M, et al. Racemic ketamine as an alternative to electroconvulsive therapy for unipolar depression (KetECT). Int J Neuropsychopharmacol 2022;25(5):339-349.",
+   "tipo": "ensaio",
+   "ano": 2022
+  },
+  {
+   "id": "bahji2021",
+   "ref": "Bahji A, Vazquez GH, Zarate CA Jr. Comparative efficacy of racemic ketamine and esketamine for depression: a systematic review and meta-analysis. J Affect Disord 2021;278:542-555.",
+   "tipo": "metanalise",
+   "ano": 2021
+  },
+  {
+   "id": "feder2021",
+   "ref": "Feder A, Costi S, Rutter SB, et al. A randomized controlled trial of repeated ketamine administration for chronic posttraumatic stress disorder. Am J Psychiatry 2021;178(2):193-202.",
+   "tipo": "ensaio",
+   "ano": 2021
+  },
+  {
+   "id": "rodriguez2013",
+   "ref": "Rodriguez CI, Kegeles LS, Levinson A, et al. Randomized controlled crossover trial of ketamine in obsessive-compulsive disorder: proof-of-concept. Neuropsychopharmacology 2013;38(12):2475-2483.",
+   "tipo": "ensaio",
+   "ano": 2013
+  },
+  {
+   "id": "glue2018",
+   "ref": "Glue P, Neehoff SM, Medlicott NJ, et al. Safety and efficacy of maintenance ketamine treatment in patients with treatment-refractory generalised anxiety and social anxiety disorders. J Psychopharmacol 2018;32(6):663-667.",
+   "tipo": "ensaio",
+   "ano": 2018
+  },
+  {
+   "id": "short2018",
+   "ref": "Short B, Fong J, Galvez V, et al. Side-effects associated with ketamine use in depression: a systematic review. Lancet Psychiatry 2018;5(1):65-78.",
+   "tipo": "revisao",
+   "ano": 2018
+  },
+  {
+   "id": "sanacora2017",
+   "ref": "Sanacora G, Frye MA, McDonald W, et al. A consensus statement on the use of ketamine in the treatment of mood disorders. JAMA Psychiatry 2017;74(4):399-405.",
+   "tipo": "diretriz",
+   "ano": 2017
+  },
+  {
+   "id": "zanos2018",
+   "ref": "Zanos P, Gould TD. Mechanisms of ketamine action as an antidepressant. Mol Psychiatry 2018;23(4):801-811.",
+   "tipo": "revisao",
+   "ano": 2018
+  },
+  {
+   "id": "peltoniemi2016",
+   "ref": "Peltoniemi MA, Hagelberg NM, Olkkola KT, Saari TI. Ketamine: a review of clinical pharmacokinetics and pharmacodynamics in anesthesia and pain therapy. Clin Pharmacokinet 2016;55(9):1059-1077.",
+   "tipo": "revisao",
+   "ano": 2016
+  }
+ ]
+}

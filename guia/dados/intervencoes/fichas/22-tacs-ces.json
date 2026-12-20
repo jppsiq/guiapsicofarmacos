@@ -1,0 +1,392 @@
+{
+ "id": "tacs-ces",
+ "nome": "Corrente alternada (tACS) e eletroterapia craniana",
+ "nome_curto": "tACS e eletroterapia craniana",
+ "siglas": [
+  "tACS",
+  "CES",
+  "tRNS"
+ ],
+ "sinonimos": [
+  "estimulação transcraniana por corrente alternada",
+  "estimulação craniana por eletroterapia",
+  "cranial electrotherapy stimulation",
+  "eletrossono",
+  "estimulação por ruído aleatório",
+  "microcorrente craniana"
+ ],
+ "grupo": "eletrica",
+ "situacao": "X",
+ "situacao_nota": "Evidência preliminar (tACS) ou fraca e inconsistente (eletroterapia craniana). Sem norma do CFM; a SBNC, em 2026, não as incluiu entre as técnicas com eficácia comprovada. Há aparelhos de microcorrente com registro na Anvisa como eletroestimuladores, o que não equivale a reconhecimento de eficácia em transtornos mentais.",
+ "evidencia_global": "C",
+ "relacionadas": [
+  "tdcs",
+  "nervos-cranianos"
+ ],
+ "resumo": {
+  "uma_frase": "Correntes alternadas ou pulsadas de baixa intensidade aplicadas no couro cabeludo ou nos lóbulos das orelhas, com o objetivo de modular ritmos cerebrais.",
+  "paragrafo": "A tACS aplica uma corrente senoidal em frequência escolhida para sincronizar oscilações cerebrais; ensaios pequenos em depressão têm resultados promissores, mas heterogêneos. A eletroterapia craniana usa microcorrentes pulsadas, em geral por clipes nas orelhas, e é comercializada há décadas para ansiedade, insônia e depressão; as revisões sistemáticas concluem que a evidência é insuficiente, e o ensaio de maior porte em depressão foi negativo. A estimulação por ruído aleatório é usada em pesquisa cognitiva.",
+  "para_quem": "Pesquisa. Na prática clínica, a ficha serve para posicionar essas técnicas diante de pacientes que perguntam sobre aparelhos vendidos ao público.",
+  "como_e_feito": "tACS: mesma estrutura da tDCS, com eletrodos em esponja e sessões de 20 a 40 minutos por 1 a 4 semanas. Eletroterapia craniana: clipes nos lóbulos, 20 a 60 minutos por dia, em casa."
+ },
+ "comparador": {
+  "sessoes": "tACS: 5 a 20. Eletroterapia craniana: diária por semanas",
+  "duracao": "20 a 60 minutos",
+  "anestesia": "Nenhuma",
+  "inicio_efeito": "Incerto",
+  "resposta": "Sem estimativa confiável",
+  "remissao": "·",
+  "durabilidade": "Desconhecida",
+  "custo": "Baixo por sessão; custo do aparelho no uso domiciliar",
+  "acesso": "Pesquisa; aparelhos de microcorrente vendidos ao público"
+ },
+ "visao_geral": {
+  "texto": "As três técnicas têm em comum com a tDCS a baixa intensidade e a ausência de disparo neuronal direto; diferem na forma da corrente. Na **tACS**, a corrente oscila em uma frequência fixa (por exemplo, 10 Hz, na faixa alfa, ou 40 Hz, na faixa gama), e a hipótese é que populações de neurônios passem a oscilar em fase com o estímulo. Na depressão, o alvo mais estudado é a assimetria alfa frontal. Uma variante de corrente alta (15 mA, 77,5 Hz, com eletrodos na fronte e nas mastoides), desenvolvida na China, aproxima-se, pelos locais de aplicação, da eletroterapia craniana.\n\nA **eletroterapia craniana** descende do “eletrossono” soviético dos anos 1950: pulsos de 0,1 a 0,5 mA, com frequências de 0,5 a 100 Hz, aplicados por clipes nos lóbulos ou por eletrodos na fronte e na nuca. A fração da corrente que alcança o cérebro é mínima, e o mecanismo proposto envolve nervos cranianos e tronco encefálico. A **estimulação por ruído aleatório** aplica corrente de frequência e amplitude aleatórias e aumenta a excitabilidade cortical por ressonância estocástica.",
+  "historia": "O eletrossono foi introduzido na União Soviética em 1949 e difundiu-se no Ocidente nos anos 1960 e 1970. A tACS moderna surgiu no fim dos anos 2000, com a demonstração de efeitos sobre oscilações e desempenho em tarefas; os primeiros ensaios clínicos em depressão são de 2019 em diante."
+ },
+ "mecanismo": {
+  "texto": "Registros em animais e em humanos mostram que campos alternados fracos podem deslocar o momento dos disparos de neurônios já ativos, sem alterar a taxa de disparo, quando a frequência aplicada está próxima da frequência natural da rede. O efeito durante a estimulação está bem documentado; a persistência após a sessão, necessária para efeito terapêutico, é menos consistente, e há debate sobre quanto do efeito se deve à estimulação de nervos cutâneos e da retina, e não do córtex. Para a eletroterapia craniana, propõem-se alterações de atividade alfa no EEG e de neurotransmissores, sem demonstração sólida.",
+  "pontos": [
+   "tACS: arrasta oscilações em frequência escolhida",
+   "Eletroterapia craniana: microcorrente pulsada; mecanismo incerto",
+   "Efeitos fisiológicos pequenos e dependentes do estado da rede"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão",
+   "populacao": "tACS de 10 Hz ou 40 Hz frontal",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Ensaio piloto com 32 pacientes: sem diferença no desfecho principal, com mais respondedores no grupo de 10 Hz após 2 semanas. Outros ensaios pequenos com 40 Hz. Evidência preliminar.",
+   "fontes": [
+    "alexander2019"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "tACS de 77,5 Hz e 15 mA, primeira ocorrência sem medicação",
+   "papel": "U",
+   "evidencia": "B",
+   "status": "investigacional",
+   "texto": "Ensaio chinês com 100 pacientes: remissão de 54% contra 19% em 8 semanas. Resultado de um único grupo, com equipamento e parâmetros específicos, ainda sem replicação independente.",
+   "fontes": [
+    "wang2022"
+   ]
+  },
+  {
+   "condicao": "Transtornos de ansiedade",
+   "populacao": "Eletroterapia craniana em ansiedade e insônia",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "off-label",
+   "texto": "Ensaios pequenos, muitos financiados por fabricantes, sugerem redução de ansiedade; revisões sistemáticas independentes classificam a evidência como de baixa qualidade e insuficiente.",
+   "fontes": [
+    "shekelle2018"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Eletroterapia craniana em depressão na atenção primária",
+   "papel": "X",
+   "evidencia": "B",
+   "status": "off-label",
+   "texto": "Ensaio britânico com 236 pacientes (8 semanas de uso domiciliar) não mostrou diferença em relação ao aparelho simulado. Não recomendada.",
+   "fontes": [
+    "morriss2023"
+   ]
+  },
+  {
+   "condicao": "Esquizofrenia",
+   "populacao": "tACS para alucinações e cognição",
+   "papel": "U",
+   "evidencia": "D",
+   "status": "investigacional",
+   "texto": "Estudos piloto.",
+   "fontes": [
+    "elyamany2021"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Estimuladores de pesquisa com modos de corrente alternada e de ruído e aparelhos de microcorrente têm registro como equipamentos de eletroestimulação. O registro não implica indicação reconhecida para transtornos mentais.",
+  "cfm": "Sem norma. O posicionamento da SBNC de 2026 limitou-se à EMT e à tDCS, por considerar insuficiente a evidência das demais técnicas.",
+  "servico_equipe": "Em pesquisa, a mesma da tDCS.",
+  "sus": "Não disponível.",
+  "privado": "Aparelhos de microcorrente são vendidos e alugados diretamente ao público; não há cobertura.",
+  "consentimento": "Termo de pesquisa.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia": [
+  {
+   "desfecho": "Remissão em 8 semanas (tACS de 77,5 Hz, 15 mA)",
+   "comparador": "Estimulação simulada (n = 100)",
+   "resultado": "54% contra 19%",
+   "nnt": "3",
+   "durabilidade": "·",
+   "fontes": [
+    "wang2022"
+   ]
+  },
+  {
+   "desfecho": "MADRS em 4 semanas (tACS de 10 Hz e de 40 Hz)",
+   "comparador": "Estimulação simulada (n = 32)",
+   "resultado": "Sem diferença no desfecho principal; resposta em 2 semanas maior com 10 Hz",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "alexander2019"
+   ]
+  },
+  {
+   "desfecho": "Eletroterapia craniana na depressão",
+   "comparador": "Aparelho simulado (n = 236)",
+   "resultado": "Sem diferença em 16 semanas",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "morriss2023"
+   ]
+  },
+  {
+   "desfecho": "Eletroterapia craniana em ansiedade, depressão e insônia",
+   "comparador": "Revisão sistemática independente",
+   "resultado": "Evidência insuficiente; possível benefício modesto em ansiedade com depressão; baixa qualidade",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "shekelle2018"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "As mesmas da tDCS.",
+  "absolutas": [
+   {
+    "item": "Lesão de pele sob os eletrodos; implante metálico ou eletrônico no crânio no trajeto da corrente",
+    "conduta": "Não aplicar."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Epilepsia",
+    "conduta": "Cautela com tACS: a estimulação rítmica poderia, em teoria, facilitar atividade epileptiforme; sem casos documentados em dose convencional."
+   },
+   {
+    "item": "Marca-passo e cardiodesfibrilador",
+    "conduta": "Evitar a eletroterapia craniana e montagens com retorno fora da cabeça."
+   },
+   {
+    "item": "Gestação",
+    "conduta": "Sem dados."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "anamnese": [
+   "Como na tDCS: pele, implantes, epilepsia"
+  ],
+  "exames": [
+   "Nenhum"
+  ],
+  "avaliacao": [
+   "Critérios do protocolo de pesquisa"
+  ],
+  "escalas_basais": [
+   "Escala do transtorno-alvo"
+  ],
+  "ajuste_farmacos": "Sem ajuste específico.",
+  "ref_compartilhado": [
+   "avaliacao-clinica-geral"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Estimulador com modo de corrente alternada e eletrodos em esponja (tACS), ou aparelho de microcorrente com clipes auriculares (eletroterapia craniana).",
+  "passos": [
+   {
+    "titulo": "tACS frontal",
+    "texto": "Preparo da pele e das esponjas como na tDCS. Montagem com eletrodos em F3 e F4 e retorno em Cz, ou bifrontal. Corrente senoidal de 1 a 2 mA de pico a pico, em 10 Hz ou 40 Hz, por 20 a 40 minutos, 5 dias por semana por 1 a 4 semanas."
+   },
+   {
+    "titulo": "tACS de corrente alta",
+    "texto": "Eletrodos na fronte e nas duas mastoides; 77,5 Hz, 15 mA, 40 minutos, 20 sessões em 4 semanas. Requer equipamento específico."
+   },
+   {
+    "titulo": "Eletroterapia craniana",
+    "texto": "Clipes umedecidos nos lóbulos das orelhas; 0,5 Hz, 100 a 500 µA, ajustados abaixo do limiar de tontura, 20 a 60 minutos por dia."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "tACS convencional",
+    "valor": "1 a 2 mA; 10 Hz ou 40 Hz; 20 a 40 min",
+    "nota": "Fosfenos são comuns com eletrodos frontais em 10 a 20 Hz"
+   },
+   {
+    "nome": "tACS de corrente alta",
+    "valor": "15 mA; 77,5 Hz; 40 min",
+    "nota": "Protocolo de um único grupo"
+   },
+   {
+    "nome": "Eletroterapia craniana",
+    "valor": "100 a 500 µA; 0,5 a 100 Hz; 20 a 60 min",
+    "nota": "Parâmetros variam entre fabricantes"
+   }
+  ],
+  "individualizacao": "Protocolos em pesquisa ajustam a frequência da tACS ao ritmo alfa individual medido no EEG; sem benefício clínico demonstrado."
+ },
+ "protocolo": {
+  "fases": [
+   {
+    "nome": "Curso",
+    "sessoes": "5 a 20",
+    "frequencia": "Diária",
+    "objetivo": "Conforme o protocolo de pesquisa."
+   }
+  ],
+  "criterios_resposta": "Os da escala do transtorno-alvo.",
+  "quando_trocar": "Diante de indicação clínica real, usar tratamentos com eficácia estabelecida."
+ },
+ "efeitos_adversos_texto": "Semelhantes aos da tDCS, com algumas particularidades da corrente alternada.",
+ "efeitos_adversos": [
+  {
+   "nome": "Fosfenos",
+   "frequencia": "Comuns na tACS frontal entre 8 e 20 Hz",
+   "descricao": "Luzes que piscam na periferia do campo visual, no ritmo da estimulação, durante toda a sessão. São inofensivos, mas incômodos e comprometem o cegamento.",
+   "mecanismo": "Estimulação da retina pela corrente que se espalha pela órbita.",
+   "manejo": "Afastar os eletrodos dos olhos, reduzir a intensidade."
+  },
+  {
+   "nome": "Formigamento, prurido e vermelhidão",
+   "frequencia": "Comuns",
+   "descricao": "Como na tDCS, em geral menos intensos.",
+   "manejo": "Preparo adequado dos eletrodos."
+  },
+  {
+   "nome": "Tontura e sensação de balanço",
+   "frequencia": "Comum na eletroterapia craniana e na tACS com eletrodos nas mastoides",
+   "descricao": "Sensação de oscilação ou de vertigem leve durante a estimulação, por ativação vestibular.",
+   "manejo": "Reduzir a corrente."
+  },
+  {
+   "nome": "Cefaleia",
+   "frequencia": "Ocasional",
+   "descricao": "Leve e transitória.",
+   "manejo": "Analgésico simples."
+  }
+ ],
+ "interacoes": [
+  {
+   "alvo": [
+    "sub:Benzodiazepínico"
+   ],
+   "rotulo": "Benzodiazepínicos",
+   "acao": "monitorar",
+   "gravidade": "leve",
+   "texto": "Alteram as oscilações do EEG (aumento de atividade beta) e, em tese, a resposta à tACS; sem dados clínicos.",
+   "conduta": "Manter dose estável durante protocolos de pesquisa."
+  }
+ ],
+ "manutencao": {
+  "texto": "Sem dados.",
+  "esquemas": [],
+  "farmacoterapia": "Manter o tratamento estabelecido."
+ },
+ "populacoes": [
+  {
+   "grupo": "Idosos, gestantes, crianças e adolescentes",
+   "nivel": "evitar",
+   "texto": "Sem dados que sustentem o uso clínico."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Explicar que são variações da estimulação elétrica fraca, ainda em estudo.",
+   "Sobre aparelhos de microcorrente vendidos para ansiedade, insônia e depressão: os estudos independentes não confirmam benefício consistente, e o maior estudo em depressão foi negativo.",
+   "Orientar a não substituir tratamentos eficazes."
+  ],
+  "mitos": [
+   {
+    "mito": "Aparelhos de microcorrente tratam ansiedade e depressão sem remédio",
+    "fato": "A evidência é fraca. Podem ser inofensivos, mas não têm eficácia demonstrada de forma convincente."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Qual a diferença para a tDCS?",
+    "r": "Na tDCS a corrente é constante; aqui, ela oscila ou vem em pulsos. A tDCS tem estudos maiores e resultado mais bem estabelecido na depressão."
+   }
+  ]
+ },
+ "escalas": [
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Depressão."
+  },
+  {
+   "nome": "GAD-7",
+   "escala_id": "gad7",
+   "uso": "Ansiedade."
+  },
+  {
+   "nome": "ISI",
+   "escala_id": "isi",
+   "uso": "Insônia."
+  }
+ ],
+ "pontos_chave": [
+  "tACS: corrente senoidal em frequência escolhida para arrastar oscilações; evidência preliminar em depressão.",
+  "Eletroterapia craniana: microcorrente pulsada por clipes auriculares; evidência insuficiente e ensaio grande negativo em depressão.",
+  "Efeitos adversos leves: fosfenos, tontura, formigamento.",
+  "Sem norma do CFM e sem reconhecimento pela SBNC; uso clínico não recomendado."
+ ],
+ "figuras": [
+  {
+   "id": "eletrica-comparacao",
+   "secao": "visao",
+   "legenda": "**Formas de corrente na estimulação elétrica transcraniana.** tDCS, tACS, ruído aleatório e eletroterapia craniana. Esquema ilustrativo, sem escala."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "alexander2019",
+   "ref": "Alexander ML, Alagapan S, Lugo CE, et al. Double-blind, randomized pilot clinical trial targeting alpha oscillations with transcranial alternating current stimulation (tACS) for the treatment of major depressive disorder (MDD). Transl Psychiatry 2019;9(1):106.",
+   "tipo": "ensaio",
+   "ano": 2019
+  },
+  {
+   "id": "wang2022",
+   "ref": "Wang H, Wang K, Xue Q, et al. Transcranial alternating current stimulation for treating depression: a randomized controlled trial. Brain 2022;145(1):83-91.",
+   "tipo": "ensaio",
+   "ano": 2022
+  },
+  {
+   "id": "morriss2023",
+   "ref": "Morriss R, Patel S, Boutry C, et al. Clinical effectiveness of active Alpha-Stim AID versus sham Alpha-Stim AID in major depression in primary care in England (Alpha-Stim-D): a multicentre, parallel group, double-blind, randomised controlled trial. Lancet Psychiatry 2023;10(3):172-183.",
+   "tipo": "ensaio",
+   "ano": 2023
+  },
+  {
+   "id": "shekelle2018",
+   "ref": "Shekelle PG, Cook IA, Miake-Lye IM, et al. Benefits and harms of cranial electrical stimulation for chronic painful conditions, depression, anxiety, and insomnia: a systematic review. Ann Intern Med 2018;168(6):414-421.",
+   "tipo": "revisao",
+   "ano": 2018
+  },
+  {
+   "id": "elyamany2021",
+   "ref": "Elyamany O, Leicht G, Herrmann CS, Mulert C. Transcranial alternating current stimulation (tACS): from basic mechanisms towards first applications in psychiatry. Eur Arch Psychiatry Clin Neurosci 2021;271(1):135-156.",
+   "tipo": "revisao",
+   "ano": 2021
+  },
+  {
+   "id": "antal2017",
+   "ref": "Antal A, Alekseichuk I, Bikson M, et al. Low intensity transcranial electric stimulation: safety, ethical, legal regulatory and application guidelines. Clin Neurophysiol 2017;128(9):1774-1809.",
+   "tipo": "diretriz",
+   "ano": 2017
+  }
+ ]
+}

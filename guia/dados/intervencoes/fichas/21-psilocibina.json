@@ -1,0 +1,844 @@
+{
+ "id": "psilocibina",
+ "nome": "Terapia assistida por psilocibina",
+ "nome_curto": "Psilocibina",
+ "siglas": [
+  "PAT"
+ ],
+ "sinonimos": [
+  "psilocybin",
+  "cogumelos",
+  "terapia psicodélica",
+  "psicodélicos clássicos",
+  "COMP360"
+ ],
+ "grupo": "psicodelicos",
+ "situacao": "X",
+ "situacao_nota": "Investigacional. A psilocibina e a psilocina constam da Lista F2 (substâncias psicotrópicas de uso proscrito) da RDC Anvisa 999/2025. Não há medicamento registrado nem norma do CFM; o uso só é lícito em pesquisa aprovada pelo sistema CEP/Conep, com autorização da Anvisa para a substância.",
+ "evidencia_global": "B",
+ "relacionadas": [
+  "mdma",
+  "lsd-ayahuasca-ibogaina",
+  "cetamina",
+  "escetamina-intranasal"
+ ],
+ "farmacos_ficha": [],
+ "resumo": {
+  "uma_frase": "Uma ou duas doses orais de um agonista 5-HT2A, dadas em sessão de 6 a 8 horas com dois terapeutas, entre encontros de preparação e de integração; reduz sintomas depressivos por semanas, com efeito menor nos ensaios grandes do que nos primeiros estudos.",
+  "paragrafo": "A psilocibina é um pró-fármaco da psilocina, agonista parcial do receptor 5-HT2A. Nos ensaios clínicos ela não é usada como um remédio de uso contínuo, e sim como parte de um pacote: preparação, uma ou duas sessões de dosagem em ambiente controlado e encontros de integração. Estudos de fase 2 mostraram efeito antidepressivo rápido e de grande magnitude; os dois ensaios de fase 3 em depressão resistente confirmaram superioridade sobre o controle, com diferença média próxima de 4 pontos na MADRS, magnitude modesta. A quebra do cegamento, a expectativa e a seleção de voluntários limitam a interpretação. No Brasil não existe acesso assistencial.",
+  "para_quem": "Em pesquisa: depressão maior e depressão resistente, sofrimento existencial em doença grave, transtorno por uso de álcool e tabagismo. Estudos iniciais em TOC, anorexia nervosa e cefaleia em salvas.",
+  "como_e_feito": "Triagem médica e psiquiátrica, retirada de fármacos que interferem, 2 a 3 encontros de preparação, sessão de dosagem com 25 mg por via oral (paciente deitado, com viseira e música, dois terapeutas presentes), alta com acompanhante e 2 a 4 encontros de integração."
+ },
+ "comparador": {
+  "sessoes": "1 a 2 sessões de dosagem, mais 4 a 7 encontros sem substância",
+  "duracao": "6 a 8 horas por sessão de dosagem",
+  "anestesia": "Não; paciente acordado, com apoio psicológico contínuo",
+  "inicio_efeito": "1 dia a 1 semana",
+  "resposta": "Fase 2: 37% a 70%; fase 3: resposta mantida em cerca de 25% a 40%",
+  "remissao": "Fase 2b: 29% em 3 semanas com 25 mg",
+  "durabilidade": "Semanas a meses nos respondedores; recaída frequente em depressão resistente",
+  "custo": "Não se aplica (pesquisa)",
+  "acesso": "Indisponível no Brasil fora de pesquisa"
+ },
+ "visao_geral": {
+  "texto": "A terapia assistida por psilocibina se diferencia de todos os outros tratamentos desta seção por um ponto: o desfecho depende de uma experiência subjetiva intensa, de várias horas, vivida em um enquadre psicoterápico. A substância altera a percepção, o afeto e o senso de si; o preparo e o ambiente determinam se essa alteração será vivida como algo suportável e significativo ou como pânico. Por isso os ensaios descrevem um procedimento, e não apenas uma dose.\n\nO entusiasmo inicial precisa ser lido com cuidado. Os primeiros estudos eram pequenos, sem cegamento eficaz e com voluntários que procuravam ativamente a experiência. À medida que os ensaios cresceram, o tamanho de efeito caiu: de diferenças de 12 pontos na MADRS em estudos com poucas dezenas de pessoas para cerca de 4 pontos nos ensaios de fase 3 com centenas. O efeito existe e é rápido, mas sua magnitude real e sua durabilidade na depressão resistente ainda estão sendo definidas.",
+  "historia": "O uso ritual de cogumelos do gênero Psilocybe na Mesoamérica é pré-colombiano. Albert Hofmann isolou e sintetizou a psilocibina em 1958, e a substância foi comercializada para uso em psicoterapia até a proibição internacional pela Convenção de 1971. A pesquisa clínica foi retomada nos anos 2000 por grupos da Johns Hopkins, de Nova York e do Imperial College. A Austrália autorizou em 2023 a prescrição por psiquiatras credenciados para depressão resistente; alguns países europeus criaram programas de uso compassivo a partir de 2025. O pedido de registro do primeiro produto industrial (COMP360) estava em submissão em 2026."
+ },
+ "mecanismo": {
+  "texto": "A psilocibina é desfosforilada no intestino e no fígado em psilocina, que atravessa a barreira hematoencefálica e age como agonista parcial dos receptores 5-HT2A, 5-HT2C e 5-HT1A. Os efeitos subjetivos dependem do 5-HT2A: a ocupação desse receptor medida por PET se correlaciona com a intensidade da experiência, e a cetanserina, antagonista 5-HT2A, a bloqueia.\n\nO receptor 5-HT2A é mais denso nos neurônios piramidais da camada V do córtex associativo. Sua ativação aumenta a liberação de glutamato e torna o disparo cortical menos sincronizado. Em neuroimagem, isso aparece como queda da integridade da rede de modo padrão e aumento da comunicação entre redes que normalmente operam separadas. No plano fenomenológico, corresponde ao afrouxamento das fronteiras do eu e à quebra dos padrões habituais de pensamento.\n\nEm modelos animais, uma dose única aumenta a densidade de espinhos dendríticos no córtex pré-frontal por semanas, por vias que envolvem TrkB e mTOR. A hipótese clínica é que essa janela de maior plasticidade, somada à experiência e à psicoterapia, permite rever crenças rígidas e padrões de ruminação. Não se sabe se a experiência subjetiva é necessária para o efeito terapêutico ou se é um epifenômeno do mecanismo plástico.",
+  "pontos": [
+   "Pró-fármaco: a psilocina é a molécula ativa; meia-vida de 2 a 3 horas",
+   "Agonismo parcial 5-HT2A em neurônios piramidais corticais",
+   "Desintegração transitória da rede de modo padrão e maior conectividade global",
+   "Aumento de espinhos dendríticos em modelos animais",
+   "Sem ação dopaminérgica direta relevante; baixo potencial de dependência",
+   "Tolerância rápida e cruzada com LSD: doses diárias perdem efeito"
+  ]
+ },
+ "indicacoes": [
+  {
+   "condicao": "Depressão resistente",
+   "populacao": "Adultos com falha de 2 a 4 antidepressivos, sem psicose ou bipolaridade tipo I",
+   "papel": "U",
+   "evidencia": "B",
+   "status": "investigacional",
+   "texto": "No ensaio de fase 2b (n = 233), 25 mg reduziram a MADRS em 6,6 pontos a mais que 1 mg na semana 3, com remissão de 29% contra 8%; a resposta sustentada em 12 semanas foi de 20%. Os dois ensaios de fase 3 mostraram diferença de 3,6 e 3,8 pontos na semana 6. O CANMAT 2023 classifica a psilocibina como investigacional.",
+   "fontes": [
+    "goodwin2022",
+    "compass2026",
+    "canmat2023"
+   ]
+  },
+  {
+   "condicao": "Depressão",
+   "populacao": "Adultos com episódio depressivo maior moderado a grave",
+   "papel": "U",
+   "evidencia": "B",
+   "status": "investigacional",
+   "texto": "Ensaio multicêntrico (n = 104) com dose única de 25 mg contra niacina mostrou diferença de 12 pontos na MADRS no dia 43. Na comparação direta com escitalopram por 6 semanas (n = 59), não houve diferença significativa no desfecho primário, com vantagem da psilocibina em desfechos secundários.",
+   "fontes": [
+    "raison2023",
+    "carhartharris2021",
+    "davis2021"
+   ]
+  },
+  {
+   "condicao": "Transtornos de ansiedade",
+   "populacao": "Ansiedade e depressão associadas a câncer avançado ou doença com risco de vida",
+   "papel": "U",
+   "evidencia": "B",
+   "status": "investigacional",
+   "texto": "Dois ensaios cruzados (n = 51 e n = 29) mostraram redução ampla e sustentada por 6 meses de ansiedade, depressão e desmoralização após dose única alta, com 60% a 80% de resposta. Foram os estudos que reabriram o campo.",
+   "fontes": [
+    "griffiths2016",
+    "ross2016"
+   ]
+  },
+  {
+   "condicao": "Alcoolismo",
+   "populacao": "Adultos com dependência de álcool em psicoterapia",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Em ensaio com 95 participantes, duas sessões de psilocibina somadas a 12 semanas de psicoterapia reduziram os dias de consumo pesado para 9,7%, contra 23,6% com difenidramina, ao longo de 32 semanas.",
+   "fontes": [
+    "bogenschutz2022"
+   ]
+  },
+  {
+   "condicao": "Tabagismo",
+   "populacao": "Fumantes em terapia cognitivo-comportamental",
+   "papel": "U",
+   "evidencia": "C",
+   "status": "investigacional",
+   "texto": "Estudo aberto com 15 fumantes mostrou abstinência de 80% em 6 meses; ensaio comparativo com adesivo de nicotina sugeriu abstinência maior com psilocibina. Dados de pequenos grupos de um único centro.",
+   "fontes": [
+    "johnson2014"
+   ]
+  },
+  {
+   "condicao": "TOC",
+   "populacao": "Adultos com TOC resistente",
+   "papel": "U",
+   "evidencia": "D",
+   "status": "investigacional",
+   "texto": "Série pequena mostrou redução aguda de sintomas em horas, sem relação clara com a dose. Ensaios controlados em andamento.",
+   "fontes": [
+    "moreno2006"
+   ]
+  },
+  {
+   "condicao": "Anorexia nervosa",
+   "populacao": "Adultas com anorexia crônica",
+   "papel": "U",
+   "evidencia": "D",
+   "status": "investigacional",
+   "texto": "Estudo aberto de viabilidade com 10 mulheres mostrou boa tolerabilidade e melhora de preocupações com peso e forma em parte delas, sem ganho ponderal consistente.",
+   "fontes": [
+    "peck2023"
+   ]
+  }
+ ],
+ "regulatorio": {
+  "anvisa": "Psilocibina e psilocina estão na Lista F2 da RDC 999/2025 (psicotrópicos de uso proscrito). Não há medicamento registrado. Pesquisa com a substância exige autorização especial da Anvisa para importação e guarda, além da aprovação ética. Os cogumelos não constam nominalmente da lista de plantas e fungos proscritos, o que gera insegurança jurídica sobre cultivo e venda, mas não cria uso médico lícito.",
+  "cfm": "Não há resolução nem parecer que reconheça a terapia assistida por psicodélicos. Pela Resolução CFM 2.428/2025 e pelo Código de Ética Médica, procedimento experimental só pode ser oferecido dentro de protocolo de pesquisa, sem cobrança.",
+  "servico_equipe": "Nos ensaios: psiquiatra responsável, dois terapeutas com formação específica presentes durante toda a sessão, sala reservada, monitorização de pressão e frequência cardíaca, medicação de resgate e leito disponível.",
+  "sus": "Não disponível.",
+  "privado": "Não disponível. Oferta comercial de sessões com psilocibina ou com cogumelos, mesmo sob o nome de retiro ou de terapia, não tem amparo sanitário nem profissional.",
+  "consentimento": "Termo de consentimento de pesquisa. Há um ponto próprio dessa terapia: o participante consente em estado habitual com algo que viverá em estado alterado, com sugestionabilidade aumentada. Regras sobre toque, presença de dois terapeutas e gravação da sessão devem ser combinadas antes.",
+  "ref_compartilhado": [
+   "consentimento-marco-legal"
+  ]
+ },
+ "evidencia_texto": "A evidência cresceu em três ondas. A primeira, de estudos abertos e ensaios cruzados pequenos, mostrou efeitos grandes e duradouros. A segunda, de ensaios de fase 2 com 50 a 230 pessoas, confirmou a rapidez do efeito, mas com magnitude menor e recaídas a partir da terceira semana. A terceira, de fase 3 em depressão resistente, mostrou diferença estatisticamente significativa e clinicamente modesta.\n\nTrês problemas atravessam toda essa literatura. O cegamento falha: mais de 90% dos participantes identificam o que receberam, e a decepção de quem recebe o controle pode piorar o desfecho desse grupo. A amostra é selecionada: pessoas com psicose, bipolaridade tipo I, risco suicida alto e doença cardiovascular são excluídas, e muitos voluntários já usaram psicodélicos. E o componente psicoterápico varia entre os estudos e raramente é descrito em detalhe. Metanálises estimam tamanho de efeito grande nos primeiros estudos e moderado quando se restringem a ensaios com baixo risco de viés.",
+ "evidencia": [
+  {
+   "desfecho": "MADRS em 3 semanas, depressão resistente",
+   "comparador": "25 mg contra 1 mg (n = 233)",
+   "resultado": "Diferença de 6,6 pontos a favor de 25 mg; 10 mg não diferiu de 1 mg",
+   "nnt": "Remissão: cerca de 5",
+   "durabilidade": "Resposta sustentada em 12 semanas: 20% contra 10%",
+   "fontes": [
+    "goodwin2022"
+   ]
+  },
+  {
+   "desfecho": "MADRS em 6 semanas, depressão resistente (fase 3)",
+   "comparador": "25 mg contra placebo (n = 258) e 25 mg contra 1 mg, duas doses (n = 581)",
+   "resultado": "Diferença de 3,6 e de 3,8 pontos",
+   "nnt": "·",
+   "durabilidade": "Efeito mantido até a semana 26 nos respondedores, segundo dados divulgados pelo fabricante",
+   "fontes": [
+    "compass2026"
+   ]
+  },
+  {
+   "desfecho": "MADRS no dia 43, depressão maior",
+   "comparador": "25 mg contra niacina (n = 104)",
+   "resultado": "Diferença de 12,3 pontos; resposta sustentada de 42% contra 11%",
+   "nnt": "Cerca de 3",
+   "durabilidade": "6 semanas",
+   "fontes": [
+    "raison2023"
+   ]
+  },
+  {
+   "desfecho": "QIDS-SR em 6 semanas",
+   "comparador": "Duas doses de 25 mg contra escitalopram diário (n = 59)",
+   "resultado": "Sem diferença significativa no desfecho primário; remissão de 57% contra 28% em desfecho secundário",
+   "nnt": "·",
+   "durabilidade": "Seguimento de 6 meses com ganhos semelhantes nos dois grupos",
+   "fontes": [
+    "carhartharris2021"
+   ]
+  },
+  {
+   "desfecho": "Sintomas depressivos, síntese",
+   "comparador": "Metanálise de ensaios randomizados",
+   "resultado": "Tamanho de efeito grande (g próximo de 1,6), com heterogeneidade alta e efeito menor em estudos maiores e com escalas aplicadas por avaliador cego",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "metaxa2024"
+   ]
+  },
+  {
+   "desfecho": "Ideação e comportamento suicida",
+   "comparador": "Fase 2b",
+   "resultado": "Eventos de ideação, autolesão ou comportamento suicida em 14% com 25 mg, 17% com 10 mg e 9% com 1 mg ao longo de 12 semanas",
+   "nnt": "·",
+   "durabilidade": "·",
+   "fontes": [
+    "goodwin2022"
+   ]
+  }
+ ],
+ "contraindicacoes": {
+  "texto": "São os critérios de exclusão dos ensaios, que definem a população em que a segurança foi estudada. Fora deles não há dados.",
+  "absolutas": [
+   {
+    "item": "Esquizofrenia, transtorno esquizoafetivo, transtorno delirante ou episódio psicótico prévio",
+    "conduta": "Não incluir. Risco de psicose prolongada."
+   },
+   {
+    "item": "Transtorno bipolar tipo I ou história de mania",
+    "conduta": "Não incluir. Há relatos de virada maníaca após psicodélicos."
+   },
+   {
+    "item": "Parente de primeiro grau com esquizofrenia ou bipolar tipo I",
+    "conduta": "Exclusão na maioria dos protocolos."
+   },
+   {
+    "item": "Gestação e lactação",
+    "conduta": "Não incluir; teste de gravidez no dia da sessão."
+   },
+   {
+    "item": "Doença cardiovascular não controlada: hipertensão acima de 140/90 mmHg, coronariopatia, arritmia, AVC, aneurisma",
+    "conduta": "Não incluir. A dose eleva a pressão sistólica em 20 a 30 mmHg por algumas horas."
+   }
+  ],
+  "relativas": [
+   {
+    "item": "Risco de suicídio alto ou tentativa recente",
+    "conduta": "Excluído nos ensaios; a ideação pode aumentar nos dias seguintes à sessão."
+   },
+   {
+    "item": "Transtorno de personalidade borderline e trauma complexo com dissociação",
+    "conduta": "Pouco estudados; maior risco de desorganização e de dependência do vínculo com os terapeutas."
+   },
+   {
+    "item": "Epilepsia",
+    "conduta": "Excluída na maioria dos protocolos."
+   },
+   {
+    "item": "Uso de lítio",
+    "conduta": "Associação com crises convulsivas em relatos de uso recreativo; suspender ou não incluir."
+   },
+   {
+    "item": "Valvopatia cardíaca",
+    "conduta": "Preocupação teórica com agonismo 5-HT2B em uso repetido; irrelevante para 1 a 2 doses, relevante para microdosagem crônica."
+   }
+  ]
+ },
+ "pre_procedimento": {
+  "texto": "A triagem tem duas funções: excluir quem corre risco e começar a preparar quem vai entrar. A preparação é parte do tratamento, e não um trâmite.",
+  "anamnese": [
+   "História pessoal e familiar de psicose e de mania, investigada com entrevista estruturada",
+   "Experiências prévias com psicodélicos, inclusive as difíceis",
+   "História cardiovascular, crises convulsivas, gestação",
+   "Fármacos em uso: antidepressivos, antipsicóticos, lítio, tramadol",
+   "Expectativas: o que a pessoa espera que aconteça e o que teme",
+   "Rede de apoio e quem acompanhará na saída"
+  ],
+  "exames": [
+   "ECG",
+   "Pressão arterial em mais de uma medida",
+   "Hemograma, função hepática e renal",
+   "Teste de gravidez",
+   "Triagem toxicológica de urina, conforme protocolo"
+  ],
+  "avaliacao": [
+   "2 a 3 encontros de preparação com os dois terapeutas que estarão na sessão",
+   "Combinação de regras: não sair da sala, toque apenas se combinado, o que fazer na ansiedade intensa",
+   "Definição de uma intenção para a sessão, sem roteiro rígido"
+  ],
+  "escalas_basais": [
+   "MADRS ou HAM-D",
+   "C-SSRS",
+   "GAD-7"
+  ],
+  "ajuste_farmacos": "A maioria dos ensaios exige retirada do antidepressivo por pelo menos 2 semanas (5 a 6 para a fluoxetina), o que por si só expõe a risco de piora e de sintomas de descontinuação. Estudos menores sugerem que a psilocibina mantém efeito em quem continua com ISRS, com experiência subjetiva algo atenuada. Antipsicóticos com antagonismo 5-HT2A bloqueiam o efeito.",
+  "ref_compartilhado": [
+   "avaliacao-clinica-geral",
+   "estadiamento-resistencia"
+  ]
+ },
+ "tecnica": {
+  "equipamento": "Sala silenciosa com aparência de sala de estar, cama ou sofá, viseira, fones com lista de músicas preparada, monitor de pressão, medicação de resgate (benzodiazepínico oral e antipsicótico) e banheiro próximo.",
+  "passos": [
+   {
+    "titulo": "Preparação",
+    "texto": "Em 2 a 3 encontros, os terapeutas constroem a aliança, colhem a história, explicam o curso da sessão e treinam a atitude básica diante de conteúdos difíceis: aproximar-se em vez de fugir, respirar, pedir ajuda. O paciente é avisado de que podem surgir medo intenso, tristeza, lembranças e sensação de perda de controle, e de que isso passa.",
+    "figura": "psi-sessao"
+   },
+   {
+    "titulo": "Dia da sessão",
+    "texto": "Desjejum leve, checagem de sinais vitais, teste de gravidez e revisão do estado mental. A cápsula é tomada pela manhã. O paciente deita, coloca a viseira e os fones. Os dois terapeutas permanecem na sala o tempo todo, em postura não diretiva: acompanham, acolhem e pouco interpretam.",
+    "figura": "psi-ambiente"
+   },
+   {
+    "titulo": "Curso da experiência",
+    "texto": "Os efeitos começam em 20 a 40 minutos, com ondas de sensação corporal, bocejos, frio ou náusea leve. O pico ocorre entre 60 e 120 minutos: formas geométricas e cenas com os olhos fechados, cores e superfícies que parecem respirar com os olhos abertos, sinestesia, tempo dilatado, emoções intensas e mutáveis, pensamento por imagens. Em doses altas pode ocorrer dissolução do eu, vivida como unidade e paz ou como aniquilação. O retorno é gradual a partir da terceira hora e o estado habitual volta em 5 a 6 horas.",
+    "figura": "psi-curso-temporal"
+   },
+   {
+    "titulo": "Encerramento e alta",
+    "texto": "Ao fim, refeição leve e uma conversa breve, sem pressa de interpretar. Alta após 6 a 8 horas, com sinais vitais normais, orientação preservada e acompanhante. Sem dirigir até o dia seguinte."
+   },
+   {
+    "titulo": "Integração",
+    "texto": "No dia seguinte e nas semanas seguintes, 2 a 4 encontros para narrar a experiência, dar-lhe sentido e ligá-la a mudanças concretas. É também o momento de vigiar ansiedade, insônia, humor elevado e ideação suicida."
+   }
+  ],
+  "parametros": [
+   {
+    "nome": "Dose",
+    "valor": "25 mg por via oral, dose fixa",
+    "nota": "Estudos antigos usaram 0,2 a 0,4 mg/kg; a dose fixa mostrou efeito equivalente"
+   },
+   {
+    "nome": "Número de sessões",
+    "valor": "1 a 2, com 3 semanas de intervalo",
+    "nota": "Duas doses parecem superiores a uma nos dados de fase 3"
+   },
+   {
+    "nome": "Início, pico e duração",
+    "valor": "20 a 40 min; 60 a 120 min; 4 a 6 h",
+    "nota": "·"
+   },
+   {
+    "nome": "Controle nos ensaios",
+    "valor": "1 mg de psilocibina, niacina ou placebo inerte",
+    "nota": "Nenhum preserva o cegamento"
+   },
+   {
+    "nome": "Terapeutas",
+    "valor": "Dois, presentes do início ao fim",
+    "nota": "Proteção para o paciente e para a equipe"
+   }
+  ],
+  "individualizacao": "Não há ajuste de dose por peso, idade ou gravidade com base em evidência. Quem usa ISRS pode ter experiência menos intensa. Uma segunda dose costuma ser decidida pela resposta clínica e pela vontade do participante."
+ },
+ "protocolo": {
+  "texto": "O modelo dos ensaios é breve e concentrado: um pacote de cerca de 6 a 8 semanas, e não um tratamento de manutenção.",
+  "fases": [
+   {
+    "nome": "Triagem e retirada de fármacos",
+    "sessoes": "2 a 6 semanas",
+    "frequencia": "Consultas semanais",
+    "objetivo": "Confirmar elegibilidade e retirar antidepressivos quando o protocolo exige."
+   },
+   {
+    "nome": "Preparação",
+    "sessoes": "2 a 3 encontros de 60 a 90 minutos",
+    "frequencia": "Na semana anterior à dosagem",
+    "objetivo": "Aliança, expectativas, regras e intenção."
+   },
+   {
+    "nome": "Dosagem",
+    "sessoes": "1 a 2 sessões de 6 a 8 horas",
+    "frequencia": "Intervalo de 3 semanas quando há duas",
+    "objetivo": "Experiência com suporte."
+   },
+   {
+    "nome": "Integração",
+    "sessoes": "2 a 4 encontros",
+    "frequencia": "Dia seguinte, 1 semana e depois",
+    "objetivo": "Elaboração e vigilância de eventos adversos."
+   }
+  ],
+  "criterios_resposta": "Redução de 50% na MADRS; remissão com MADRS até 10. Avaliar em 3 e em 6 semanas, e não apenas no dia seguinte, quando há um brilho inicial que nem sempre se sustenta.",
+  "quando_trocar": "Sem resposta após duas sessões, não há base para repetir. Em depressão resistente, os tratamentos estabelecidos (ECT, EMT, escetamina, potencialização farmacológica) continuam sendo a conduta."
+ },
+ "anestesia_monitorizacao": {
+  "texto": "Não há sedação. A monitorização é clínica e discreta, para não quebrar o ambiente.",
+  "farmacos": [
+   {
+    "nome": "Resgate para ansiedade intensa que não cede com apoio",
+    "dose": "Lorazepam 1 a 2 mg ou diazepam 5 a 10 mg por via oral",
+    "nota": "Raramente necessário; a primeira medida é presença, respiração e mudança de posição"
+   },
+   {
+    "nome": "Resgate para agitação psicótica",
+    "dose": "Risperidona 1 a 2 mg ou olanzapina 5 a 10 mg",
+    "nota": "Antagonistas 5-HT2A encerram o efeito"
+   }
+  ],
+  "monitorar": [
+   "Pressão e frequência cardíaca antes, aos 30, 60, 90, 120 minutos e depois a cada hora",
+   "Estado mental, por observação e perguntas breves",
+   "Náusea e vômitos na primeira hora"
+  ],
+  "criterios_alta": [
+   "Pelo menos 6 horas da dose",
+   "Orientação, juízo e marcha normais",
+   "Sinais vitais no nível basal",
+   "Sem ideação suicida ativa",
+   "Acompanhante adulto e contato de emergência"
+  ]
+ },
+ "efeitos_adversos_texto": "Com triagem e ambiente adequados, a maioria dos eventos é transitória e limitada ao dia da dose. Os eventos que importam são psicológicos e aparecem em minoria, mas podem ser graves.",
+ "efeitos_adversos": [
+  {
+   "nome": "Ansiedade e pânico durante a sessão",
+   "frequencia": "Algum grau em 20% a 30%",
+   "gravidade": "moderada",
+   "descricao": "Costuma surgir na subida do efeito ou no pico. O paciente sente que está perdendo o controle, enlouquecendo ou morrendo; pode ficar agitado, tirar a viseira, querer sair da sala, perguntar repetidamente quando vai acabar. Há taquicardia, tremor, suor e respiração curta. Pode vir acompanhada de ideias de referência sobre os terapeutas (sentir-se observado, testado ou enganado).",
+   "mecanismo": "Hiperativação serotoninérgica com perda dos referenciais habituais; resistência à experiência amplia o medo.",
+   "prevencao": "Preparação cuidadosa, aliança, ambiente tranquilo, combinar antes o que fazer.",
+   "manejo": "Presença calma, voz baixa, lembrar que o efeito é da substância e vai passar, respiração guiada, oferecer a mão se combinado. Benzodiazepínico oral apenas se não ceder."
+  },
+  {
+   "nome": "Cefaleia",
+   "frequencia": "20% a 35%",
+   "descricao": "Dor em pressão, bilateral, que começa no fim da sessão ou à noite e dura até 24 horas. É dependente da dose.",
+   "mecanismo": "Provável efeito vascular serotoninérgico.",
+   "manejo": "Analgésico comum."
+  },
+  {
+   "nome": "Náusea e vômitos",
+   "frequencia": "15% a 25%",
+   "descricao": "Na primeira hora, junto com a subida do efeito; ondas de enjoo com salivação e bocejos.",
+   "mecanismo": "Agonismo serotoninérgico periférico e central.",
+   "prevencao": "Refeição leve antes da dose.",
+   "manejo": "Autolimitada; ondansetrona se necessário."
+  },
+  {
+   "nome": "Aumento de pressão e frequência cardíaca",
+   "frequencia": "Maioria",
+   "descricao": "Elevação de 20 a 30 mmHg na sistólica e de 5 a 10 bpm, com pico em 60 a 90 minutos, assintomática na maioria.",
+   "mecanismo": "Efeito simpaticomimético serotoninérgico.",
+   "manejo": "Observação; protocolos definem limite (em geral 200/110 mmHg) para intervenção."
+  },
+  {
+   "nome": "Piora de ideação suicida e autolesão",
+   "frequencia": "Até 10% a 15% em depressão resistente, nas semanas seguintes",
+   "gravidade": "grave",
+   "descricao": "Ocorre sobretudo em quem não respondeu: a expectativa era alta, a experiência não trouxe alívio e o paciente conclui que nada mais funcionará. Pode também seguir uma sessão em que emergiu material traumático sem elaboração.",
+   "mecanismo": "Frustração de expectativa, labilidade emocional pós-sessão, retirada prévia de antidepressivo.",
+   "prevencao": "Manejo de expectativas na preparação; plano de segurança.",
+   "manejo": "Contato próximo na primeira semana, C-SSRS nas visitas, retomada do tratamento convencional."
+  },
+  {
+   "nome": "Sintomas psicóticos ou maníacos prolongados",
+   "frequencia": "Raro em amostras triadas",
+   "gravidade": "grave",
+   "descricao": "Persistência de desconfiança, ideias delirantes, desorganização ou humor elevado, com pouca necessidade de sono e grandiosidade de tom místico, além de 24 a 48 horas da dose.",
+   "mecanismo": "Desencadeamento em pessoa vulnerável.",
+   "prevencao": "Triagem rigorosa de história pessoal e familiar.",
+   "manejo": "Antipsicótico; investigar bipolaridade."
+  },
+  {
+   "nome": "Transtorno perceptivo persistente por alucinógeno",
+   "frequencia": "Raro",
+   "descricao": "Semanas ou meses depois, o paciente percebe rastros atrás de objetos em movimento, halos, neve visual, intensificação de cores ou padrões geométricos em superfícies lisas, com crítica preservada. Incomoda sobretudo quando gera medo de dano permanente.",
+   "mecanismo": "Desconhecido; possível desinibição do processamento visual.",
+   "manejo": "Tranquilização; evitar cannabis e estimulantes; lamotrigina ou clonazepam em casos persistentes, com evidência de relatos."
+  },
+  {
+   "nome": "Dificuldades após a sessão",
+   "frequencia": "Variável",
+   "descricao": "Dias de fragilidade emocional, choro fácil, insônia, sensação de irrealidade ou de que algo foi aberto e não fechado. Alguns pacientes passam a reinterpretar a própria história de forma abrupta e tomam decisões importantes sob esse impacto.",
+   "mecanismo": "Material emocional mobilizado sem integração.",
+   "manejo": "Integração; orientar a adiar decisões grandes por algumas semanas."
+  },
+  {
+   "nome": "Vulnerabilidade a violações de limites",
+   "frequencia": "Relatos em ensaios e fora deles",
+   "gravidade": "grave",
+   "descricao": "Em estado de sugestionabilidade e confiança ampliadas, o paciente fica exposto a condutas inadequadas de terapeutas, inclusive contato físico e envolvimento afetivo.",
+   "mecanismo": "Assimetria de poder amplificada pelo estado alterado.",
+   "prevencao": "Dois terapeutas, gravação da sessão, regras de toque combinadas antes, supervisão.",
+   "manejo": "Canal de denúncia independente."
+  }
+ ],
+ "interacoes_texto": "As interações relevantes são de três tipos: fármacos que bloqueiam ou atenuam o efeito, fármacos que aumentam o risco e a retirada do antidepressivo exigida pelos protocolos.",
+ "interacoes": [
+  {
+   "alvo": [
+    "sub:ISRS",
+    "sub:IRSN"
+   ],
+   "rotulo": "ISRS e IRSN",
+   "acao": "ajustar",
+   "gravidade": "moderada",
+   "texto": "O uso crônico pode atenuar a experiência subjetiva, provavelmente por dessensibilização do 5-HT2A. Estudos pequenos mostram que o efeito antidepressivo se mantém em quem continua com ISRS.",
+   "conduta": "Seguir o protocolo do estudo. Se houver retirada, reduzir de forma gradual e vigiar recaída e sintomas de descontinuação."
+  },
+  {
+   "alvo": [
+    "classe:antipsicoticos",
+    "trazodona",
+    "mirtazapina"
+   ],
+   "rotulo": "Antagonistas 5-HT2A (antipsicóticos atípicos, trazodona, mirtazapina)",
+   "acao": "evitar",
+   "gravidade": "moderada",
+   "texto": "Bloqueiam o receptor que medeia o efeito e anulam a experiência.",
+   "conduta": "Critério de exclusão ou retirada prévia; são, por outro lado, o resgate em caso de reação grave."
+  },
+  {
+   "alvo": [
+    "litio"
+   ],
+   "rotulo": "Lítio",
+   "acao": "evitar",
+   "gravidade": "grave",
+   "texto": "Relatos de uso recreativo associam lítio com psicodélicos clássicos a crises convulsivas e a experiências muito adversas.",
+   "conduta": "Não associar."
+  },
+  {
+   "alvo": [
+    "sub:IMAO"
+   ],
+   "rotulo": "IMAO",
+   "acao": "evitar",
+   "gravidade": "moderada",
+   "texto": "A psilocina é metabolizada em parte pela MAO; a inibição prolonga e intensifica o efeito.",
+   "conduta": "Não associar."
+  },
+  {
+   "alvo": [
+    "sub:Tricíclico"
+   ],
+   "rotulo": "Tricíclicos",
+   "acao": "evitar",
+   "gravidade": "moderada",
+   "texto": "Relatos antigos de intensificação dos efeitos de psicodélicos, além de carga cardiovascular.",
+   "conduta": "Retirar antes, conforme protocolo."
+  },
+  {
+   "alvo": [
+    "sub:Benzodiazepínico"
+   ],
+   "rotulo": "Benzodiazepínicos",
+   "acao": "reduzir",
+   "gravidade": "leve",
+   "texto": "Atenuam a experiência e a ansiedade; são usados como resgate.",
+   "conduta": "Evitar na manhã da sessão; reservar para resgate."
+  },
+  {
+   "alvo": [
+    "sub:Estimulante",
+    "bupropiona",
+    "x-tramadol"
+   ],
+   "rotulo": "Estimulantes, bupropiona e tramadol",
+   "acao": "suspender",
+   "gravidade": "moderada",
+   "texto": "Somam efeito pressórico ou reduzem o limiar convulsivo.",
+   "conduta": "Omitir no dia da sessão ou retirar antes, conforme protocolo."
+  }
+ ],
+ "manutencao": {
+  "texto": "Não há esquema de manutenção estabelecido. Em depressão maior não resistente, estudos pequenos mostram respostas que duram 6 a 12 meses. Em depressão resistente, a maioria dos respondedores recai em semanas a poucos meses. Programas de fase 3 testam o retratamento quando há recaída.",
+  "esquemas": [
+   "Retratamento com nova sessão em caso de recaída, em estudo",
+   "Retomada do antidepressivo após a sessão, prática de parte dos protocolos"
+  ],
+  "farmacoterapia": "Não se sabe se manter ou retomar o antidepressivo prolonga a resposta. Fora de pesquisa, o paciente deve seguir com o tratamento estabelecido."
+ },
+ "populacoes": [
+  {
+   "grupo": "Idosos",
+   "nivel": "cautela",
+   "texto": "Pouco representados; resposta pressórica e risco de queda no período de alteração perceptiva."
+  },
+  {
+   "grupo": "Gestantes e lactantes",
+   "nivel": "contraindicado",
+   "texto": "Excluídas de todos os estudos."
+  },
+  {
+   "grupo": "Crianças e adolescentes",
+   "nivel": "contraindicado",
+   "texto": "Sem estudos."
+  },
+  {
+   "grupo": "Transtorno bipolar tipo II",
+   "nivel": "cautela",
+   "texto": "Um estudo aberto com 15 pessoas em depressão bipolar tipo II, sem antidepressivo, mostrou resposta sem virada maníaca. Insuficiente para qualquer recomendação."
+  },
+  {
+   "grupo": "Doença grave com risco de vida",
+   "nivel": "aceitavel",
+   "texto": "População em que os primeiros ensaios mostraram os efeitos mais consistentes sobre ansiedade e desmoralização, sempre em pesquisa."
+  },
+  {
+   "grupo": "Psicose ou bipolar tipo I",
+   "nivel": "contraindicado",
+   "texto": "Risco de descompensação."
+  }
+ ],
+ "psicoeducacao": {
+  "roteiro": [
+   "Reconhecer o interesse do paciente sem desdenhar nem estimular: os estudos são sérios, os resultados são promissores e ainda incertos.",
+   "Explicar que o que foi testado é um pacote com triagem, preparo, dois terapeutas e acompanhamento, e não o consumo de cogumelos por conta própria.",
+   "Informar que no Brasil não há acesso médico legal; a única via é a participação em pesquisa.",
+   "Perguntar de forma aberta se a pessoa já usou ou pretende usar. Quem vai usar de qualquer modo se beneficia de saber os riscos: psicose e mania em vulneráveis, interação com lítio, não usar sozinho, não parar antidepressivo por conta própria.",
+   "Lembrar que existem tratamentos de ação rápida disponíveis e estudados (escetamina, cetamina, ECT, EMT)."
+  ],
+  "mitos": [
+   {
+    "mito": "Uma sessão cura a depressão",
+    "fato": "Nos estudos maiores, cerca de um quarto a um terço dos pacientes com depressão resistente mantém resposta, e muitos recaem em semanas ou meses."
+   },
+   {
+    "mito": "É natural, portanto seguro",
+    "fato": "A dose em cogumelos varia muito, e os riscos psicológicos não dependem da origem. Os estudos usam substância sintética em dose exata, depois de triagem."
+   },
+   {
+    "mito": "Microdoses têm o mesmo efeito, sem a viagem",
+    "fato": "Ensaios controlados de microdosagem não mostraram benefício superior ao placebo, e o uso diário prolongado levanta dúvida sobre as valvas cardíacas."
+   },
+   {
+    "mito": "Psicodélicos causam dependência como outras drogas",
+    "fato": "A psilocibina tem baixo potencial de dependência e tolerância rápida. O risco principal é psiquiátrico agudo, e não aditivo."
+   }
+  ],
+  "perguntas": [
+   {
+    "p": "Posso participar de um estudo no Brasil?",
+    "r": "Há grupos de pesquisa em universidades brasileiras que estudam psicodélicos. A participação depende de critérios rigorosos e de haver estudo recrutando. A busca pode ser feita na Plataforma Brasil e no Registro Brasileiro de Ensaios Clínicos."
+   },
+   {
+    "p": "Devo parar meu antidepressivo para tentar?",
+    "r": "Não. A retirada por conta própria é uma das principais causas de piora e de risco nesse contexto."
+   },
+   {
+    "p": "E se eu tiver uma experiência ruim?",
+    "r": "Experiências difíceis são comuns e, com apoio, costumam ser passageiras. Sem preparo e sem acompanhamento, podem levar a pânico, acidentes e, em pessoas vulneráveis, a quadros psicóticos."
+   }
+  ]
+ },
+ "materiais": [
+  {
+   "id": "psi-conversa-paciente",
+   "titulo": "Psicodélicos: o que se sabe e o que não se sabe",
+   "subtitulo": "Folha para quem pergunta sobre psilocibina, MDMA, ayahuasca e outros",
+   "modelo": "folha",
+   "publico": "paciente",
+   "origem": "original",
+   "quando_entregar": "Quando o paciente traz o assunto ou conta que pretende usar.",
+   "campos_cabecalho": [],
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Você pode ter lido que substâncias como a psilocibina (dos cogumelos) e o MDMA estão sendo estudadas para depressão e trauma. Isso é verdade. Esta folha resume o que os estudos mostram até agora e o que isso significa para você."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que os estudos mostram",
+     "itens": [
+      "Em parte dos pacientes, a melhora é rápida e dura semanas ou meses.",
+      "Nos estudos maiores, o benefício foi menor do que nos primeiros.",
+      "O que foi testado é um conjunto: avaliação médica, encontros de preparo, sessão acompanhada por dois terapeutas e encontros depois. A substância sozinha não é o tratamento.",
+      "Pessoas com psicose, transtorno bipolar e problemas cardíacos foram excluídas, por risco."
+     ]
+    },
+    {
+     "tipo": "quadro",
+     "estilo": "destaque",
+     "titulo": "No Brasil",
+     "texto": "Não existe tratamento médico autorizado com psilocibina, MDMA ou LSD. Essas substâncias são proibidas fora de pesquisa. Clínicas, retiros ou terapeutas que oferecem sessões pagas não têm autorização sanitária. A única forma legal de acesso é participar de um estudo aprovado."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Riscos que você precisa conhecer",
+     "itens": [
+      "Crises de pânico e confusão durante o efeito, com risco de acidentes.",
+      "Desencadeamento de psicose ou de mania em quem tem predisposição pessoal ou familiar.",
+      "Combinação perigosa com lítio, com alguns antidepressivos e com remédios para o coração.",
+      "Piora depois de parar o antidepressivo por conta própria para usar.",
+      "Produtos de origem desconhecida podem conter outra substância ou outra dose."
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que fazer",
+     "itens": [
+      "Converse abertamente com seu médico, mesmo que já tenha usado ou pretenda usar.",
+      "Não interrompa seus remédios sem orientação.",
+      "Pergunte sobre os tratamentos de ação rápida que já estão disponíveis.",
+      "Se tiver interesse em pesquisa, peça ajuda para procurar estudos em andamento."
+     ]
+    },
+    {
+     "tipo": "anotar",
+     "titulo": "Minhas dúvidas para a próxima consulta",
+     "linhas": 5
+    }
+   ]
+  }
+ ],
+ "escalas": [
+  {
+   "nome": "MADRS",
+   "escala_id": "madrs",
+   "uso": "Desfecho principal dos ensaios em depressão."
+  },
+  {
+   "nome": "C-SSRS",
+   "escala_id": "cssrs",
+   "uso": "Vigilância de ideação e comportamento suicida antes e depois de cada sessão."
+  },
+  {
+   "nome": "PHQ-9",
+   "escala_id": "phq9",
+   "uso": "Acompanhamento autoaplicado no seguimento."
+  }
+ ],
+ "pontos_chave": [
+  "Agonista 5-HT2A usado em 1 a 2 sessões longas, dentro de um pacote com preparação e integração.",
+  "Efeito antidepressivo rápido; diferença de cerca de 4 pontos na MADRS nos ensaios de fase 3 em depressão resistente, bem menor que a dos primeiros estudos.",
+  "Cegamento falho e amostras selecionadas limitam a confiança no tamanho de efeito.",
+  "Contraindicada em psicose, bipolar tipo I, gestação e doença cardiovascular não controlada; não associar a lítio.",
+  "Riscos principais: pânico na sessão, piora de ideação suicida em não respondedores, psicose ou mania em vulneráveis, violações de limites.",
+  "No Brasil: Lista F2 da RDC 999/2025, sem registro e sem norma do CFM; acesso apenas em pesquisa."
+ ],
+ "figuras": [
+  {
+   "id": "psi-mecanismo-5ht2a",
+   "secao": "mecanismo",
+   "legenda": "**Do receptor 5-HT2A à janela terapêutica.** A ativação do receptor em neurônios piramidais corticais produz o efeito agudo e, nos dias seguintes, um período de maior plasticidade em que a psicoterapia atuaria. Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "psi-sessao",
+   "secao": "tecnica",
+   "legenda": "**As três etapas da terapia assistida por psicodélicos.** Modelo usado nos ensaios clínicos, com a curva de efeito de 25 mg de psilocibina. Esquema ilustrativo, sem escala.",
+   "fonte": "protocolos de Goodwin et al. (2022) e Raison et al. (2023)"
+  },
+  {
+   "id": "psi-ambiente",
+   "secao": "tecnica",
+   "legenda": "**Sala e equipe na sessão de dosagem.** Esquema ilustrativo, sem escala."
+  },
+  {
+   "id": "psi-curso-temporal",
+   "secao": "tecnica",
+   "legenda": "**Curso temporal do efeito de diferentes substâncias.** A duração define o tempo de permanência no serviço. Curvas esquemáticas, sem escala."
+  }
+ ],
+ "referencias": [
+  {
+   "id": "canmat2023",
+   "ref": "Lam RW, Kennedy SH, Adams C, et al. CANMAT 2023 update on clinical guidelines for management of major depressive disorder in adults. Can J Psychiatry 2024;69(9):641-687.",
+   "tipo": "diretriz",
+   "ano": 2024
+  },
+  {
+   "id": "goodwin2022",
+   "ref": "Goodwin GM, Aaronson ST, Alvarez O, et al. Single-dose psilocybin for a treatment-resistant episode of major depression. N Engl J Med 2022;387(18):1637-1648.",
+   "tipo": "ensaio",
+   "ano": 2022
+  },
+  {
+   "id": "compass2026",
+   "ref": "Compass Pathways. Resultados dos ensaios de fase 3 COMP005 e COMP006 com COMP360 em depressão resistente: comunicados de junho de 2025, fevereiro de 2026 e julho de 2026.",
+   "tipo": "ensaio",
+   "ano": 2026
+  },
+  {
+   "id": "raison2023",
+   "ref": "Raison CL, Sanacora G, Woolley J, et al. Single-dose psilocybin treatment for major depressive disorder: a randomized clinical trial. JAMA 2023;330(9):843-853.",
+   "tipo": "ensaio",
+   "ano": 2023
+  },
+  {
+   "id": "carhartharris2021",
+   "ref": "Carhart-Harris R, Giribaldi B, Watts R, et al. Trial of psilocybin versus escitalopram for depression. N Engl J Med 2021;384(15):1402-1411.",
+   "tipo": "ensaio",
+   "ano": 2021
+  },
+  {
+   "id": "davis2021",
+   "ref": "Davis AK, Barrett FS, May DG, et al. Effects of psilocybin-assisted therapy on major depressive disorder: a randomized clinical trial. JAMA Psychiatry 2021;78(5):481-489.",
+   "tipo": "ensaio",
+   "ano": 2021
+  },
+  {
+   "id": "griffiths2016",
+   "ref": "Griffiths RR, Johnson MW, Carducci MA, et al. Psilocybin produces substantial and sustained decreases in depression and anxiety in patients with life-threatening cancer. J Psychopharmacol 2016;30(12):1181-1197.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "ross2016",
+   "ref": "Ross S, Bossis A, Guss J, et al. Rapid and sustained symptom reduction following psilocybin treatment for anxiety and depression in patients with life-threatening cancer. J Psychopharmacol 2016;30(12):1165-1180.",
+   "tipo": "ensaio",
+   "ano": 2016
+  },
+  {
+   "id": "bogenschutz2022",
+   "ref": "Bogenschutz MP, Ross S, Bhatt S, et al. Percentage of heavy drinking days following psilocybin-assisted psychotherapy vs placebo in the treatment of adult patients with alcohol use disorder. JAMA Psychiatry 2022;79(10):953-962.",
+   "tipo": "ensaio",
+   "ano": 2022
+  },
+  {
+   "id": "johnson2014",
+   "ref": "Johnson MW, Garcia-Romeu A, Cosimano MP, Griffiths RR. Pilot study of the 5-HT2AR agonist psilocybin in the treatment of tobacco addiction. J Psychopharmacol 2014;28(11):983-992.",
+   "tipo": "ensaio",
+   "ano": 2014
+  },
+  {
+   "id": "moreno2006",
+   "ref": "Moreno FA, Wiegand CB, Taitano EK, Delgado PL. Safety, tolerability, and efficacy of psilocybin in 9 patients with obsessive-compulsive disorder. J Clin Psychiatry 2006;67(11):1735-1740.",
+   "tipo": "ensaio",
+   "ano": 2006
+  },
+  {
+   "id": "peck2023",
+   "ref": "Peck SK, Shao S, Gruen T, et al. Psilocybin therapy for females with anorexia nervosa: a phase 1, open-label feasibility study. Nat Med 2023;29(8):1947-1953.",
+   "tipo": "ensaio",
+   "ano": 2023
+  },
+  {
+   "id": "metaxa2024",
+   "ref": "Metaxa AM, Clarke M. Efficacy of psilocybin for treating symptoms of depression: systematic review and meta-analysis. BMJ 2024;385:e078084.",
+   "tipo": "metanalise",
+   "ano": 2024
+  },
+  {
+   "id": "johnson2008",
+   "ref": "Johnson MW, Richards WA, Griffiths RR. Human hallucinogen research: guidelines for safety. J Psychopharmacol 2008;22(6):603-620.",
+   "tipo": "manual",
+   "ano": 2008
+  },
+  {
+   "id": "rdc999",
+   "ref": "Agência Nacional de Vigilância Sanitária. RDC 999/2025: atualização das listas de substâncias sujeitas a controle especial da Portaria SVS/MS 344/1998.",
+   "tipo": "normativa",
+   "ano": 2025
+  }
+ ]
+}

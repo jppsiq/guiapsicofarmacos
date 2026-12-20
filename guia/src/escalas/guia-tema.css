@@ -1,0 +1,37 @@
+html.embed{--g-bg:#F5F3EE;--g-surface:#fff;--g-surface2:#F1EEE7;--g-ink:#13201E;--g-ink2:#4E5C59;--g-ink3:#6E7A77;--g-line:#E6E2D9;--g-line2:#D6D1C5;--g-accent:#C2410C;--g-accent2:#FBEDE5;--g-accent-ink:#fff;--g-shadow:0 1px 2px rgba(16,32,28,.05),0 10px 28px -14px rgba(16,32,28,.22)}
+html.embed.dark{--g-bg:#0D1413;--g-surface:#151E1D;--g-surface2:#1B2624;--g-ink:#E8EFEC;--g-ink2:#A9B8B3;--g-ink3:#83918C;--g-line:#24302D;--g-line2:#334240;--g-accent:#FF9A5C;--g-accent2:#33241B;--g-accent-ink:#1A0D05;--g-shadow:0 1px 2px rgba(0,0,0,.4),0 12px 28px -14px rgba(0,0,0,.7)}
+html.embed body{font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif !important}
+html.embed main h1,html.embed main button.group span.text-xl,html.embed main h2:not(section > h2),html.embed main h3{font-family:"Fraunces",Georgia,serif !important}
+html.embed main h1{font-weight:600 !important;letter-spacing:-.02em !important}
+html.embed main section > h2{font-family:"Inter",system-ui,sans-serif !important;font-size:.75rem !important;letter-spacing:.07em !important;color:var(--g-accent) !important}
+html.embed main button.group{border-radius:18px !important;border-color:var(--g-line) !important;box-shadow:var(--g-shadow);transition:transform .15s}
+html.embed main button.group:hover{transform:translateY(-2px);border-color:var(--g-accent) !important}
+html.embed main button.group span.text-xl{color:var(--g-ink) !important}
+html.embed main button.group:hover span.text-xl{color:var(--g-accent) !important}
+html.embed main button.rounded-full{border-color:var(--g-line2) !important}
+html.embed main button.rounded-full.bg-petrol-600{background:var(--g-accent) !important;border-color:var(--g-accent) !important;color:var(--g-accent-ink) !important}
+html.embed main input{border-radius:12px !important;border-color:var(--g-line2) !important}
+html.embed main input:focus{outline:2px solid color-mix(in srgb,var(--g-accent) 55%,transparent) !important;border-color:var(--g-accent) !important}
+html.embed main .rounded-lg:not(.sheet):not(.sheet *),html.embed main .rounded-xl:not(.sheet):not(.sheet *),html.embed main .rounded-md:not(.sheet):not(.sheet *){border-radius:16px !important}
+html.embed main button.rounded-lg,html.embed main button.rounded-md,html.embed main a.rounded-lg{border-radius:12px !important}
+html.embed ::selection{background:color-mix(in srgb,var(--g-accent) 24%,transparent)}
+html.embed main button.group span.text-xl{font-weight:600 !important}
+html.embed main button.group span.text-xl{font-family:"Inter",system-ui,sans-serif !important;font-size:1.0625rem !important;letter-spacing:-.011em !important}
+html.embed main h2.text-sm,html.embed main h3,html.embed main h2.text-lg:not(section > h2){font-family:"Inter",system-ui,sans-serif !important;font-weight:600 !important;letter-spacing:-.01em}
+html.embed b,html.embed strong,html.embed .font-bold:not(h1){font-weight:600 !important}
+/* modo escuro neutro, igual ao guia */
+html.embed.dark{--g-bg:#0E1012;--g-surface:#16191C;--g-surface2:#1C2024;--g-ink:#E9ECEE;--g-ink2:#AEB5BB;--g-ink3:#868E95;--g-line:#262B30;--g-line2:#353B42;--g-accent2:#2A1E17}
+/* cabeçalho da escala aberta: o mesmo cartão escuro das páginas do guia */
+html.embed main div.no-print.no-print.no-print:has(> h1){position:relative;border-radius:22px;padding:22px 24px 16px;margin-bottom:18px;color:#F8F7F5;overflow:hidden;
+  background-color:color-mix(in srgb,#C2410C 22%,#07080A);
+  background-image:radial-gradient(120% 140% at 100% 0%,rgba(251,146,60,.20),transparent 55%),radial-gradient(rgba(255,255,255,.06) 1px,transparent 1.2px);background-size:auto,22px 22px}
+html.embed.dark main div.no-print:has(> h1){background-color:color-mix(in srgb,#C2410C 17%,#050607)}
+html.embed main div.no-print.no-print.no-print:has(> h1) h1{color:#fff !important;font-size:clamp(1.9rem,4vw,2.6rem) !important}
+html.embed main div.no-print.no-print.no-print:has(> h1) p{color:rgba(255,255,255,.82) !important}
+html.embed main div.no-print.no-print.no-print:has(> h1) > button:first-child{color:#FDBA8C !important}
+html.embed main div.no-print.no-print.no-print:has(> h1) [role=tablist]{border:0 !important;gap:4px;margin-top:16px;padding:4px;background:rgba(255,255,255,.07);border-radius:14px;width:max-content;max-width:100%}
+html.embed main div.no-print.no-print.no-print:has(> h1) [role=tab]{border:0 !important;margin:0 !important;border-radius:10px !important;color:rgba(255,255,255,.78) !important;padding:7px 14px !important}
+html.embed main div.no-print.no-print.no-print:has(> h1) [role=tab]:hover{background:rgba(255,255,255,.08)}
+html.embed main div.no-print.no-print.no-print:has(> h1) [role=tab][aria-selected=true]{background:#FB923C !important;color:#1A0D05 !important;font-weight:600 !important}
+html.embed main fieldset{border-radius:18px !important}
+html.embed main label.rounded-md{border-radius:999px !important}
