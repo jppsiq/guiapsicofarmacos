@@ -96,8 +96,3 @@ function renderReferencias(arg){
 /* menu "Mais" do celular: Referências antes de Sobre (no computador, pelo rodapé da navegação em tema.js) */
 (()=>{ try{ if(!SHEETS.mais.l.some(x=>x[0]==='referencias')) SHEETS.mais.l.splice(SHEETS.mais.l.findIndex(x=>x[0]==='sobre'),0,['referencias','Referências',IC.refs,'Fontes de todas as fichas, com busca']); }catch(e){} })();
 
-shell();
-window.addEventListener('hashchange',()=>{ window.onscroll=null; vtRender(); });
-window.guiaMotor={interacoesPar,byAny,pkOf,cargaCombinada,mapaMetabolico};
-render();
-})();

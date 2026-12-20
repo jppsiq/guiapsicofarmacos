@@ -32,7 +32,7 @@
 }
 body{font-family:var(--f-ui);font-size:15px;letter-spacing:-.003em}
 h1,h2,h3{font-family:var(--f-display)}
-.eyebrow,.fsec h3,.dc-c dt,.grp-h,.cp-h,.itable th,.eqt th{font-family:var(--f-mono);font-weight:600;letter-spacing:.06em}
+.eyebrow,.fsec h3,.dc-c dt,.grp-h,.cp-h,.itable th,.eqt th{font-family:var(--f-mono);font-weight:600;letter-spacing:0}
 .eyebrow{color:var(--accent)}
 
 /* ---------- topo escuro ---------- */
@@ -70,7 +70,7 @@ h1,h2,h3{font-family:var(--f-display)}
 .btn:hover{background:var(--surface-2)}
 .btn.pri,.btn.primario{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
 .chip,.ub,.fchip{border-radius:999px}
-.badge{border-radius:8px;font-family:var(--f-ui);font-size:.75rem;font-weight:600;letter-spacing:.01em;font-variant-numeric:tabular-nums}
+.badge{border-radius:8px;font-family:var(--f-ui);font-size:.75rem;font-weight:600;letter-spacing:0;font-variant-numeric:tabular-nums}
 .fchip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 :focus-visible{outline-color:var(--accent)}
 a{color:var(--accent)}
@@ -78,7 +78,7 @@ a{color:var(--accent)}
 /* ---------- início ---------- */
 .hero2{position:relative;margin:-22px calc(50% - 50vw) 0;padding:34px max(16px,calc(50vw - 604px)) 96px;color:var(--noite-ink);
   background-image:radial-gradient(900px 300px at 90% 0%,color-mix(in srgb,var(--brilho) 26%,transparent),transparent 60%),radial-gradient(700px 260px at 0% 110%,rgba(233,185,73,.10),transparent 60%),radial-gradient(rgba(255,255,255,.07) 1.1px,transparent 1.2px)}
-.hero2 .eyebrow{color:var(--ouro);font-size:.75rem;letter-spacing:.08em}
+.hero2 .eyebrow{color:var(--ouro);font-size:.75rem;letter-spacing:0}
 .hero2 h1{color:#fff;font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:1.04;letter-spacing:-.02em;margin-top:10px}
 .hero2 h1 em{font-style:italic}
 .hero2 .hero-sub{color:var(--noite-ink2);font-size:1.05rem;max-width:58ch;margin:14px 0 0}
@@ -92,8 +92,8 @@ a{color:var(--accent)}
 .hero2+.sec{display:none}
 .tools{position:relative;margin-top:0;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
 .hero2~.tools{margin-top:-46px}
-.tool{padding:18px;flex-direction:column;gap:10px;border-style:solid;transition:transform .15s,box-shadow .15s}
-.tool:hover{transform:translateY(-2px);border-color:var(--line)}
+.tool{padding:18px;flex-direction:column;gap:10px;border-style:solid;transition:color .15s,background-color .15s,border-color .15s}
+.tool:hover{border-color:var(--line)}
 .tool svg{width:44px;height:44px;padding:11px;border-radius:13px;background:var(--tc,var(--accent));color:#fff;margin:0}
 .tool:nth-child(1){--tc:#E0435E}.tool:nth-child(2){--tc:#8B5CF6}.tool:nth-child(3){--tc:#3B6FE0}.tool:nth-child(4){--tc:#D98E04}
 .tool:nth-child(5){--tc:#0B8F75}.tool:nth-child(6){--tc:#7C3AED}.tool:nth-child(7){--tc:#F2643C}.tool:nth-child(8){--tc:#4C7A9A}.tool:nth-child(n+9){--tc:#16A34A}
@@ -103,9 +103,9 @@ h2.sec,.sec{font-family:var(--f-display);font-weight:600;font-size:1.5rem;letter
 .ccard{padding:16px 16px 16px 78px;min-height:84px;justify-content:center}
 .ccard::before{inset:16px auto auto 16px;width:48px;height:48px;border-radius:14px;background:var(--cc)}
 .ccard::after{content:"";position:absolute;left:28px;top:34px;width:24px;height:12px;border-radius:6px;background:linear-gradient(90deg,#fff 50%,rgba(255,255,255,.55) 50%)}
-.ccard:hover{border-color:var(--line);transform:translateY(-2px)}
+.ccard:hover{border-color:var(--line)}
 .ccard h3{order:-1}
-.ccard .n{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.ccard .n{font-family:var(--f-mono);font-size:.8125rem;letter-spacing:0;text-transform:none;color:var(--ink-3)}
 .ccard p{-webkit-line-clamp:2;font-size:.8125rem}
 
 /* ---------- fichas (fármaco, intervenção) ---------- */

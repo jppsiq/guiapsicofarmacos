@@ -19,7 +19,7 @@ b b,strong b,b strong{font-weight:inherit}
 h2.sec,.sec,.fsec>h2,details.fsec>summary>h2,.ps-resumo>h2,.itx-h{font-family:var(--f-display);font-weight:600;letter-spacing:-.015em}
 .fsec>h2,details.fsec>summary>h2,.ps-resumo>h2{font-size:1.375rem}
 /* rótulos em caixa alta: um só estilo */
-.eyebrow,.fsec h3,.dc-c dt,.grp-h,.cp-h,.itable th,.eqt th,.filtros legend,.cmp tbody th,.ccard .n,.ps-r h3{font-size:.6875rem !important;font-weight:600;letter-spacing:.07em;text-transform:uppercase}
+.eyebrow,.fsec h3,.dc-c dt,.grp-h,.cp-h,.itable th,.eqt th,.filtros legend,.cmp tbody th,.ccard .n,.ps-r h3{font-size:.8125rem !important;font-weight:600;letter-spacing:0;text-transform:none}
 /* números alinhados */
 .badge,.num,.eqt td,.dc-c dd,.ub{font-variant-numeric:tabular-nums}
 
@@ -31,13 +31,12 @@ main.com-esc{padding-bottom:0}
 .esc-host.pronto .esc-frame{opacity:1}
 .esc-load{position:absolute;left:16px;right:16px;top:0;display:flex;flex-direction:column;gap:14px;pointer-events:none;transition:opacity .2s}
 .esc-host.pronto .esc-load{opacity:0;visibility:hidden}
-.esc-sk,.esc-sk-chips i{background:linear-gradient(90deg,var(--surface-2),var(--surface),var(--surface-2));background-size:200% 100%;animation:escsk 1.2s linear infinite}
+.esc-sk,.esc-sk-chips i{background:linear-gradient(90deg,var(--surface-2),var(--surface),var(--surface-2));background-size:200% 100%}
 .esc-sk-b{height:46px;border-radius:12px}
 .esc-sk-chips{display:flex;flex-wrap:wrap;gap:8px}
 .esc-sk-chips i{display:block;width:96px;height:30px;border-radius:999px}
 .esc-sk-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
 .esc-sk-g .esc-sk{height:130px;border-radius:18px}
-@keyframes escsk{to{background-position:-200% 0}}
 @media (prefers-reduced-motion:reduce){.esc-sk,.esc-sk-chips i{animation:none}}
 @media print{.esc-host.fora{display:none}.esc-load{display:none}.esc-host{padding:0}}
 .dc-h h2{font-family:var(--f-display) !important;font-size:1.375rem;letter-spacing:-.015em}

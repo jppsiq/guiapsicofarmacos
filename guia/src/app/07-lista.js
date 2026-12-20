@@ -28,6 +28,7 @@ function renderLista(){
   const titulo = fl.classe? clsName(fl.classe) : S.q? `Resultados para “${esc(S.q)}”` : 'Todos os fármacos';
   const ativos = (fl.classe?1:0)+(fl.indicacao?1:0)+(fl.pop?1:0)+fl.ae.length;
   const cdesc = fl.classe && CL[fl.classe] ? CL[fl.classe] : null;
+  const bgOutros = S.q ? buscaGrupos(S.q) : '';
   M.innerHTML = `<div class="lista-wrap">
     <aside class="filtros" id="filtros" aria-label="Filtros">
       <fieldset><legend class="eyebrow">Classe</legend><select id="f-classe"><option value="">Todas</option>${D.classes.map(c=>`<option value="${c.id}" ${fl.classe===c.id?'selected':''}>${esc(c.nome)}</option>`).join('')}</select></fieldset>
@@ -38,11 +39,11 @@ function renderLista(){
     </aside>
     <section>
       <div class="res-head"><h1>${titulo}</h1><div style="display:flex;gap:8px;align-items:center"><span class="muted small">${rs.length} ${rs.length===1?'fármaco':'fármacos'}</span><button class="btn filtros-toggle" id="ftog">Filtros${ativos?` (${ativos})`:''}</button></div></div>
-      ${S.q?buscaGrupos(S.q):''}
-      
+
       <p class="legenda small muted"><span class="badge rec">C1</span> tipo de receita (C1, B1, A1 etc. são listas da Portaria 344/98) · <span class="badge ok">RENAME</span> consta na Relação Nacional de Medicamentos Essenciais</p>
       ${cdesc?`<div class="panel" style="margin-bottom:14px"><p style="margin:0 0 10px;max-width:80ch">${md(cdesc.descricao||cdesc.resumo||'')}</p>${sinapseSVG(cdesc.diagrama)}</div>`:''}
-      ${listaHTML(rs, agrupar)}
+      ${S.q&&rs.length?'<h2 class="sec bg-farm-h">Fármacos</h2>':''}${S.q&&!rs.length&&bgOutros?'':listaHTML(rs, agrupar)}
+      ${bgOutros}
     </section></div>`;
   const re=()=>renderLista();
   document.getElementById('f-classe').onchange=e=>{fl.classe=e.target.value;re();};

@@ -31,7 +31,7 @@
   background-color:var(--noite);
   background-image:radial-gradient(640px 240px at 100% 0%,color-mix(in srgb,var(--brilho) 30%,transparent),transparent 62%),radial-gradient(rgba(255,255,255,.07) 1.1px,transparent 1.2px);
   background-size:auto,22px 22px}
-.page-h::before,.res-head::before{content:var(--area-nome);display:block;font-weight:600;text-transform:uppercase;margin-bottom:8px}
+.page-h::before,.res-head::before{content:var(--area-nome);display:block;font-weight:600;text-transform:none;margin-bottom:8px}
 .page-h::after,.res-head::after{content:"";position:absolute;right:22px;top:22px;width:12px;height:12px;border-radius:4px;box-shadow:-18px 0 0 color-mix(in srgb,var(--brilho) 55%,transparent),-36px 0 0 color-mix(in srgb,var(--brilho) 25%,transparent)}
 .page-h h1,.res-head h1{color:#fff;font-weight:600;font-size:clamp(1.9rem,4vw,2.75rem);letter-spacing:-.022em;line-height:1.08;margin:0;max-width:24ch}
 .page-h p,.page-h .cond-res,.page-h .cond-res p{color:var(--noite-ink2);font-size:1rem;margin-top:10px;max-width:72ch}
@@ -69,7 +69,7 @@ input[type=checkbox],input[type=radio]{accent-color:var(--accent)}
 .fchip:hover{border-color:var(--accent);color:var(--accent)}
 .fchip.on,.fchip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .filtros{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);padding:16px 16px 18px;top:128px}
-.filtros legend,.filtros .eyebrow{font-family:var(--f-mono);font-size:.6875rem;letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
+.filtros legend,.filtros .eyebrow{font-family:var(--f-mono);font-size:.8125rem;letter-spacing:0;text-transform:none;color:var(--accent)}
 
 /* tabelas */
 .eqt,.cmp,.itable{background:var(--surface)}
@@ -83,7 +83,7 @@ input[type=checkbox],input[type=radio]{accent-color:var(--accent)}
 .cmp tbody tr:last-child>*{border-bottom:0}
 .cmp thead th{background:var(--noite);color:#fff;font-family:var(--f-display);font-weight:600}
 .cmp thead th a{color:#fff}
-.cmp tbody th{font-family:var(--f-mono);font-size:.6875rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+.cmp tbody th{font-family:var(--f-mono);font-size:.8125rem;letter-spacing:0;text-transform:none;color:var(--ink-3);font-weight:600}
 .itable th{font-size:.6875rem;color:var(--ink-3)}
 .scroll-x{border-radius:var(--r-card)}
 
@@ -97,8 +97,8 @@ input[type=checkbox],input[type=radio]{accent-color:var(--accent)}
 .empty{border-radius:var(--r-card)}
 
 /* listas: condições, psicoeducação, cartões de psicoterapia e intervenção */
-.citem{border-radius:14px;padding:12px 14px;box-shadow:none;transition:transform .12s,border-color .12s}
-.citem:hover{border-color:var(--accent);transform:translateY(-1px)}
+.citem{border-radius:14px;padding:12px 14px;box-shadow:none;transition:color .15s,background-color .15s,border-color .15s}
+.citem:hover{border-color:var(--accent)}
 .citem b{font-family:var(--f-display);font-weight:600}
 .carea>h2.eyebrow,.carea h2{color:var(--accent)}
 .pe-g{overflow:hidden}
@@ -108,9 +108,9 @@ input[type=checkbox],input[type=radio]{accent-color:var(--accent)}
 .pe-card{border-left:1px solid var(--line);border-radius:14px;position:relative;padding-left:18px}
 .pe-card::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:4px;border-radius:0 4px 4px 0;background:var(--accent)}
 .pe-card:hover{border-color:var(--accent)}
-.ps-card{border-top:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);overflow:hidden;transition:transform .15s}
+.ps-card{border-top:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);overflow:hidden;transition:color .15s,background-color .15s,border-color .15s}
 .ps-card::before{content:"";display:block;height:6px;background:linear-gradient(90deg,var(--accent),color-mix(in srgb,var(--accent) 35%,transparent))}
-.ps-card:hover{transform:translateY(-2px);border-color:var(--line)}
+.ps-card:hover{border-color:var(--line)}
 .ps-card-a{padding:16px 18px 14px}
 .ps-card-act{top:14px}
 .ps-hit{border-left:1px solid var(--line);border-radius:14px;padding:10px 14px;box-shadow:none;position:relative}

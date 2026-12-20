@@ -19,7 +19,6 @@ function inicioExtra(){
       <span class="ig-k">O que é o guia</span>
       <h2 class="ig-h">Uma referência de bolso para <em>prescrever com segurança</em>.</h2>
       <p class="ig-lead">Consulta rápida de psicofarmacologia clínica, em português e com foco no Brasil: o que está disponível aqui, o que a Anvisa aprova, o que o SUS oferece e qual receita usar. Cada ficha segue a mesma ordem, para que a resposta esteja sempre no mesmo lugar.</p>
-      <p class="ig-aviso">${I.alert||''}<span>Ferramenta de apoio à decisão clínica. Não substitui a bula, o julgamento clínico nem as diretrizes vigentes.</span></p>
     </div>
     <div class="ig-g">
       <div class="ig-c"><span class="ig-ic">${IC.psi||''}</span><b>Para quem</b><p>Psiquiatras, residentes, médicos de outras especialidades que prescrevem psicofármacos e equipes de CAPS, enfermaria e emergência.</p></div>

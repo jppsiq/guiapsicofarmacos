@@ -9,7 +9,7 @@ main{scroll-margin-top:120px}
 .aviso{display:flex;align-items:center;justify-content:center;gap:14px;text-align:left}
 .aviso-ok{border:1px solid color-mix(in srgb,var(--bg) 55%,transparent);background:transparent;padding:4px 12px;cursor:pointer;font-size:.8125rem;white-space:nowrap}
 .nav-sep{width:1px;margin:9px 6px;flex-shrink:0}
-.nav-g{align-self:center;text-transform:uppercase;padding:0 0 0 2px;white-space:nowrap}
+.nav-g{align-self:center;text-transform:none;padding:0 0 0 2px;white-space:nowrap}
 @media (max-width:1240px){.nav-g{display:none}}
 .tabbar{display:none}
 .totop{position:fixed;right:14px;bottom:18px;z-index:35;width:44px;height:44px;border:1px solid var(--line-2);background:var(--surface);color:var(--ink);box-shadow:var(--shadow);cursor:pointer;display:grid;place-items:center}
@@ -45,7 +45,7 @@ main{scroll-margin-top:120px}
 .dc-h h2{font-weight:600}
 .dc-h a{font-size:.875rem}
 .dc-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px 20px;margin:0}
-.dc-c dt{font-size:.8125rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+.dc-c dt{font-size:.8125rem;letter-spacing:0;text-transform:none;color:var(--ink-3);font-weight:600}
 .dc-c dd{margin:2px 0 0}
 .fmodo{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 0}
 details.fsec>summary{list-style:none;cursor:pointer;display:block}
@@ -53,7 +53,7 @@ details.fsec>summary::-webkit-details-marker{display:none}
 details.fsec>summary>h2{font-family:var(--f-display);font-size:1.375rem;font-weight:600;margin:0;display:flex;align-items:baseline;gap:10px}
 details.fsec[open]>summary>h2{margin-bottom:12px}
 details.fsec>summary>h2 .num{font-family:var(--f-mono);font-size:.8125rem;color:var(--ink-3);font-weight:400}
-details.fsec>summary>h2::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);transform:rotate(45deg);transition:transform .15s;align-self:center;flex-shrink:0}
+details.fsec>summary>h2::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);transform:rotate(45deg);transition:color .15s,background-color .15s,border-color .15s;align-self:center;flex-shrink:0}
 details.fsec[open]>summary>h2::after{transform:rotate(-135deg)}
 details.fsec>summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:6px}
 
@@ -68,7 +68,7 @@ details.fsec>summary:focus-visible{outline:2px solid var(--accent);outline-offse
 .pe-g>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px}
 .pe-g>summary::-webkit-details-marker{display:none}
 .pe-gn{font-family:var(--f-display);font-weight:600}
-.pe-g>summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);transform:rotate(45deg);transition:transform .15s;flex-shrink:0}
+.pe-g>summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);transform:rotate(45deg);transition:color .15s,background-color .15s,border-color .15s;flex-shrink:0}
 .pe-g[open]>summary::after{transform:rotate(-135deg)}
 .pe-g>summary>span:nth-child(2){margin-left:auto}
 
@@ -76,12 +76,12 @@ details.fsec>summary:focus-visible{outline:2px solid var(--accent);outline-offse
 .cartao{display:none}
 .ct-h h1{font-family:var(--f-display);font-size:20pt;margin:0}
 .ct-h p{margin:2px 0 6px;color:#333;font-size:9pt}
-.ct-b h3{font-size:8pt;letter-spacing:.07em;text-transform:uppercase;color:#444;margin:8px 0 2px;border-bottom:1px solid #bbb}
+.ct-b h3{font-size:8pt;letter-spacing:0;text-transform:none;color:#444;margin:8px 0 2px;border-bottom:1px solid #bbb}
 .ct-b ul{margin:2px 0;padding-left:1.1em}.ct-b li{margin:1px 0}
 .ct-b p{margin:2px 0}
 .ct-2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
 .ct-dl{display:grid;grid-template-columns:1fr 1fr;gap:2px 16px;margin:2px 0}
-.ct-dl dt{font-size:7.5pt;text-transform:uppercase;letter-spacing:.05em;color:#555}.ct-dl dd{margin:0 0 3px}
+.ct-dl dt{font-size:7.5pt;text-transform:none;letter-spacing:0;color:#555}.ct-dl dd{margin:0 0 3px}
 .ct-b table{border-collapse:collapse;width:100%;font-size:9pt}.ct-b td{border-bottom:1px solid #ddd;padding:2px 4px 2px 0;vertical-align:top}
 .ct-f{font-size:7.5pt;color:#555;border-top:1px solid #999;margin-top:8px;padding-top:4px}
 @media print{
@@ -95,7 +95,7 @@ details.fsec>summary:focus-visible{outline:2px solid var(--accent);outline-offse
 /* celular */
 @media (max-width:700px){
   .nav{display:none}
-  .tabbar{display:flex;position:fixed;z-index:40;border-top:1px solid var(--line);transition:transform .2s}
+  .tabbar{display:flex;position:fixed;z-index:40;border-top:1px solid var(--line);transition:color .15s,background-color .15s,border-color .15s}
   .tabbar.hide{transform:translateY(100%)}
   .tabbar a,.tabbar button{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:56px;padding:6px 2px;font-size:.8125rem;line-height:1.1;color:var(--ink-2);text-decoration:none;background:none;border:0;cursor:pointer}
   .tabbar a{position:relative}
@@ -137,9 +137,9 @@ details.fsec>summary:focus-visible{outline:2px solid var(--accent);outline-offse
 .ctoc{position:sticky;top:calc(env(safe-area-inset-top,0px) + 108px);z-index:6;background:var(--bg);padding:6px 0 8px;margin-bottom:4px}
 .ctoc-btn{display:flex;align-items:center;gap:10px;width:100%;max-width:440px;min-height:44px;padding:8px 14px;border:1px solid var(--line-2);border-radius:var(--r);background:var(--surface);cursor:pointer;text-align:left}
 .ctoc-btn:hover{border-color:var(--accent)}
-.ctoc-l{font-size:.8125rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);white-space:nowrap}
+.ctoc-l{font-size:.8125rem;text-transform:none;letter-spacing:0;color:var(--ink-3);white-space:nowrap}
 .ctoc-btn b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
-.ctoc-btn svg{width:18px;height:18px;flex-shrink:0;transition:transform .15s}
+.ctoc-btn svg{width:18px;height:18px;flex-shrink:0;transition:color .15s,background-color .15s,border-color .15s}
 .ctoc-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
 .ctoc-lista{position:absolute;left:0;top:calc(100% - 4px);z-index:7;width:min(100%,460px);max-height:min(62vh,440px);overflow:auto;background:var(--surface);border:1px solid var(--line-2);border-radius:10px;box-shadow:var(--shadow);padding:6px;display:flex;flex-direction:column}
 .ctoc-lista a{display:flex;align-items:center;min-height:44px;padding:8px 12px;border-radius:6px;text-decoration:none;color:var(--ink)}

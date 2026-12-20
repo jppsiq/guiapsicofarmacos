@@ -8,7 +8,7 @@ function renderInicio(){
   <section class="hero2">
     <div class="eyebrow">Psicofarmacologia clínica · Brasil</div>
     <span class="hero-luz" aria-hidden="true"></span><h1>Da dúvida à <span class="nw"><em>conduta</em>,</span><br class="br-d"> em segundos.</h1><p class="hero-sub">${n} fármacos, ${Object.keys(COND).length} condições, ${PSM.length} psicoterapias e intervenções. Doses, interações e trocas para o consultório e a enfermaria.</p>
-    <form class="hero-busca" id="hb" role="search"><div class="search">${I.search}<input id="hq" type="search" placeholder="Buscar fármaco, nome comercial, indicação, efeito adverso, psicoterapia ou intervenção" autocomplete="off" aria-label="Buscar no guia" enterkeyhint="search"></div><button class="btn primario" type="submit">Buscar</button></form>
+    <form class="hero-busca" id="hb" role="search"><div class="search">${I.search}<input id="hq" type="search" placeholder="Buscar fármaco, nome comercial, indicação, efeito adverso, psicoterapia ou intervenção" autocomplete="off" aria-label="Buscar no guia" enterkeyhint="search"></div></form>
     <div class="hero-ex"><span class="small muted">Experimente:</span>
       <a class="fchip" href="#lista" data-q="sertralina">sertralina</a>
       <a class="fchip" href="#lista" data-q="insônia">insônia</a>
@@ -37,6 +37,7 @@ function renderInicio(){
   <p class="revisao small muted">${n} fichas em ${nc} classes e ${arr(D.pares).length} pares de interação cadastrados. Dados revisados em ${esc(D.meta.revisao||'')}. <a href="#sobre">Fontes e método</a>.</p>`;
   const buscar_=q=>{ S.q=q; const t=document.getElementById('q'); if(t) t.value=q; if(location.hash==='#lista') renderLista(); else location.hash='lista'; };
   document.getElementById('hb').addEventListener('submit',e=>{ e.preventDefault(); const v=document.getElementById('hq').value.trim(); if(v) buscar_(v); });
+  bxLiga(document.getElementById('hq'),{tela:bxTela});
   M.querySelectorAll('[data-q]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); buscar_(a.dataset.q); }));
 }
 

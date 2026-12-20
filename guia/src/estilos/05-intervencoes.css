@@ -12,7 +12,7 @@
 .iv-frase{margin:4px 0 8px;max-width:75ch}
 .iv-ficha .fbody p{max-width:82ch}
 .iv-ficha .fbody h3{margin:16px 0 6px;font-size:1rem}
-.iv-ficha .fbody h4{margin:12px 0 4px;font-size:.8125rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.iv-ficha .fbody h4{margin:12px 0 4px;font-size:.8125rem;letter-spacing:0;text-transform:none;color:var(--ink-2)}
 .iv-ficha .rc-b p{margin:0}
 /* figuras */
 .iv-fig{margin:14px 0 18px;padding:0}
@@ -48,7 +48,7 @@
 .iv-ea summary{cursor:pointer;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
 .iv-ea summary .sev{min-width:0}
 .iv-ea-b p{margin:.3em 0}
-.iv-acao{display:inline-block;padding:1px 8px;border-radius:6px;font-size:.8125rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--line-2);white-space:nowrap}
+.iv-acao{display:inline-block;padding:1px 8px;border-radius:6px;font-size:.8125rem;font-weight:700;letter-spacing:0;text-transform:none;border:1px solid var(--line-2);white-space:nowrap}
 .iv-acao.a-suspender,.iv-acao.a-evitar{border-color:var(--bad);color:var(--bad)}
 .iv-acao.a-reduzir,.iv-acao.a-ajustar{border-color:var(--warn);color:var(--warn)}
 .iv-acao.a-manter{border-color:var(--ok);color:var(--ok)}

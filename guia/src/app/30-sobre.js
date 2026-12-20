@@ -35,6 +35,7 @@ function renderSobre(){
     <p class="sb-rev">Revisão dos dados: <b>${esc(D.meta.revisao||'')}</b>.</p>
   </section>
   <section class="sb-sec" id="sb-limites"><h2 class="sb-h">Limites de uso</h2>
+    <p class="sb-aviso">${esc(AVISO_TXT)}</p>
     <ul class="sb-lim">${arr(S0.limites).map(t=>`<li>${I.alert||''}<span>${esc(t)}</span></li>`).join('')}</ul>
   </section>
   <section class="sb-sec" id="sb-uso"><h2 class="sb-h">No dia a dia</h2>

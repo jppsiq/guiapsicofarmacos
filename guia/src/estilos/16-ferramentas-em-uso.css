@@ -4,21 +4,19 @@
    ===================================================================== */
 @media (prefers-reduced-motion:no-preference){
   @media (max-width:700px){
-    .tabbar{transition:transform .38s var(--ease-padrao) !important;will-change:transform;transform:translate3d(0,0,0)}
+    .tabbar{transition:color .15s,background-color .15s,border-color .15s !important;will-change:transform;transform:translate3d(0,0,0)}
     .tabbar.hide{transform:translate3d(0,calc(100% + 28px),0) !important}
   }
-  .ctoc-btn svg,.toc-btn svg{transition:transform .3s var(--ease-padrao) !important}
-  @keyframes flut-abre{from{opacity:0;transform:translate3d(0,-8px,0) scale(.985)}to{opacity:1;transform:none}}
-  @keyframes flut-fecha{from{opacity:1;transform:none}to{opacity:0;transform:translate3d(0,-6px,0) scale(.985)}}
+  .ctoc-btn svg,.toc-btn svg{transition:color .15s,background-color .15s,border-color .15s !important}
   @media (max-width:1099px){
-    .ctoc-lista:not([hidden]){animation:flut-abre .28s var(--ease-padrao) both;transform-origin:top center;will-change:transform,opacity}
-    .ctoc-lista.sai{animation:flut-fecha .2s var(--ease-padrao) both;pointer-events:none}
+    .ctoc-lista:not([hidden]){transform-origin:top center;will-change:transform,opacity}
+    .ctoc-lista.sai{pointer-events:none}
   }
   @media (max-width:900px){
-    .toc.aberto .toc-lista{animation:flut-abre .28s var(--ease-padrao) both;transform-origin:top center;will-change:transform,opacity}
-    .toc.fechando .toc-lista{display:flex;animation:flut-fecha .2s var(--ease-padrao) both;pointer-events:none}
+    .toc.aberto .toc-lista{transform-origin:top center;will-change:transform,opacity}
+    .toc.fechando .toc-lista{display:flex;pointer-events:none}
   }
-  .nav-fer-p.sai{animation:flut-fecha .18s var(--ease-padrao) both;pointer-events:none}
+  .nav-fer-p.sai{pointer-events:none}
 }
 
 /* ferramentas em uso (trocar classe, somar fármaco, filtrar): o conteúdo é redesenhado

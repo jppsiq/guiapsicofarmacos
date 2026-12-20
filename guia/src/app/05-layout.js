@@ -28,9 +28,9 @@ function shell(){
     <div class="top-in">
       <a class="brand" href="#inicio" aria-label="Guia de Psicofármacos, início">
         <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0FA88A"/><rect x="6.5" y="12" width="19" height="8" rx="4" fill="#fff"/><path d="M16 12h5.5a4 4 0 0 1 0 8H16z" fill="#E9B949"/></svg>
-        <span><b>Guia de <i>Psicofármacos</i></b><small>consulta clínica rápida</small></span>
+        <span><b>Guia de Psicofármacos</b><small>consulta clínica rápida</small></span>
       </a>
-      <div class="search">${I.search}<input id="q" type="search" placeholder="${curto?'Buscar fármaco ou psicoterapia':'Buscar por fármaco, nome comercial, classe, indicação, efeito adverso, psicoterapia ou intervenção'}" autocomplete="off" aria-label="Buscar" enterkeyhint="search"></div>
+      <div class="search">${I.search}<input id="q" type="search" placeholder="${curto?'Buscar no guia':'Buscar fármaco, condição, efeito adverso ou técnica'}" autocomplete="off" aria-label="Buscar no guia" enterkeyhint="search"><kbd class="bx-k" aria-hidden="true">/</kbd></div>
       <button class="iconbtn" id="tema" aria-label="Alternar modo escuro"></button>
     </div>
     <nav class="nav" id="nav" aria-label="Navegação principal">${navHTML()}</nav>
@@ -48,13 +48,11 @@ function shell(){
   <div class="sheet-bg noprint" id="sheet" hidden><div class="sheet" role="dialog" aria-modal="true" aria-label="Menu" id="sheet-box"></div></div>
   <button type="button" class="totop noprint" id="totop" aria-label="Voltar ao topo" hidden>${'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>'}</button>`;
   const q=document.getElementById('q');
-  q.addEventListener('input',()=>{ S.q=q.value; if(route().v!=='lista') location.hash='lista'; else renderLista(); });
-  q.addEventListener('keydown',e=>{ if(e.key==='Enter'){ const r=buscar(q.value); if(r.length===1) location.hash='ficha-'+r[0].f.id; }});
+  bxLiga(q,{tela:bxTela});
   const tb=document.getElementById('tema');
   const setIcon=()=>{ tb.innerHTML = curTheme()==='dark'?I.sun:I.moon; };
   setIcon();
   tb.addEventListener('click',()=>{ const n=curTheme()==='dark'?'light':'dark'; applyTheme(n); store.set('tema',n); setIcon(); escPost({tipo:'tema',valor:n}); });
-  document.addEventListener('keydown',e=>{ if(e.key==='/'&&!/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)){ e.preventDefault(); q.focus(); } });
   const ok=document.getElementById('aviso-ok'); if(ok) ok.onclick=()=>{ store.set('aviso_ok',true); ok.closest('.aviso').remove(); };
   // menus do celular
   const sh=document.getElementById('sheet'), sb=document.getElementById('sheet-box');

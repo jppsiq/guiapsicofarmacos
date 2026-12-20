@@ -35,3 +35,16 @@ html.embed main div.no-print.no-print.no-print:has(> h1) [role=tab]:hover{backgr
 html.embed main div.no-print.no-print.no-print:has(> h1) [role=tab][aria-selected=true]{background:#FB923C !important;color:#1A0D05 !important;font-weight:600 !important}
 html.embed main fieldset{border-radius:18px !important}
 html.embed main label.rounded-md{border-radius:999px !important}
+/* revisão de interface (dez. 2026): cores do guia, Escalas em oliva, rótulos em caixa normal, sem sombra e sem movimento */
+html.embed{--g-bg:#F2F3EF;--g-surface:#FFFFFF;--g-surface2:#EBEDE8;--g-ink:#17201C;--g-ink2:#525E58;--g-ink3:#66706B;--g-line:#DFE3DD;--g-line2:#C8CFC9;--g-accent:#5F6B1C;--g-accent2:#EFF0E8;--g-accent-ink:#FFFFFF;--g-shadow:none}
+html.embed.dark{--g-bg:#131917;--g-surface:#1A221F;--g-surface2:#202925;--g-ink:#E6EAE7;--g-ink2:#A9B3AE;--g-ink3:#828C87;--g-line:#2C3631;--g-line2:#3C4842;--g-accent:#9AA46A;--g-accent2:#262D1E;--g-accent-ink:#131917;--g-shadow:none}
+html.embed .uppercase{text-transform:none!important}
+html.embed [class*="tracking-"],html.embed main section > h2{letter-spacing:0!important}
+html.embed main section > h2{font-size:.8125rem!important;font-weight:600!important}
+html.embed main h1{letter-spacing:0!important}
+html.embed *,html.embed *::before,html.embed *::after{animation:none!important;transition-property:color,background-color,border-color,opacity!important;transition-duration:.15s!important}
+html.embed main button.group:hover{transform:none!important}
+html.embed main button.group,html.embed main .rounded-lg,html.embed main .rounded-xl{box-shadow:none!important}
+html.embed main .rounded-lg:not(.sheet):not(.sheet *),html.embed main .rounded-xl:not(.sheet):not(.sheet *),html.embed main .rounded-md:not(.sheet):not(.sheet *),html.embed main button.group{border-radius:10px!important}
+html.embed main button.rounded-lg,html.embed main button.rounded-md,html.embed main a.rounded-lg,html.embed main input{border-radius:8px!important}
+html.embed main h2,html.embed main h3,html.embed main span,html.embed main p,html.embed main div{text-transform:none!important}

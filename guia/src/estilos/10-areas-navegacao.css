@@ -21,7 +21,7 @@
 .nav-fer-b.on::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--olho,var(--brilho));margin-right:3px}
 .nav-fer-at{color:#fff;font-weight:600}
 .nav-fer-n:not(:empty){min-width:18px;height:18px;border-radius:9px;background:var(--ar-interacoes);color:#fff;font:600 .6875rem/18px var(--f-ui);text-align:center;padding:0 5px;margin-left:4px}
-.nav-fer-c{width:15px;height:15px;transition:transform .15s;opacity:.8}
+.nav-fer-c{width:15px;height:15px;transition:color .15s,background-color .15s,border-color .15s;opacity:.8}
 .nav-fer-b[aria-expanded="true"] .nav-fer-c{transform:rotate(180deg)}
 .nav-fer-p{position:absolute;left:0;top:calc(100% + 8px);z-index:60;width:320px;padding:8px;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 48px -16px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.08)}
 .nav-fer-p[hidden]{display:none}
@@ -61,7 +61,7 @@
 /* 5. Psicoterapias: rótulos de grupo em Inter, títulos de condição sem sublinhado, cartões sem a borda lateral antiga */
 .ps-didx{gap:14px}
 .ps-didx section{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);padding:14px 16px 8px}
-.ps-didx h3{font-family:var(--f-ui) !important;font-size:.6875rem !important;font-weight:600;letter-spacing:.07em;color:var(--accent) !important;margin:0 0 6px}
+.ps-didx h3{font-family:var(--f-ui) !important;font-size:.6875rem !important;font-weight:600;letter-spacing:0;color:var(--accent) !important;margin:0 0 6px}
 .ps-didx button{color:var(--ink);font-weight:500;justify-content:space-between}
 .ps-didx button::after{content:"›";color:var(--ink-3);font-size:1.1rem}
 .ps-didx button:last-child{border-bottom:0}
@@ -71,7 +71,7 @@
 .ps-fgrp .itx-h a::after{content:" ›";color:var(--ink-3)}
 .ps-combo{border-left:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);padding:14px 16px 14px;--tc:var(--ink-3)}
 .ps-combo.t-sinergia{--tc:var(--ok)} .ps-combo.t-sequencial{--tc:var(--c-ad)} .ps-combo.t-retirada{--tc:var(--c-ap)} .ps-combo.t-potencializacao{--tc:var(--accent)} .ps-combo.t-cuidado{--tc:var(--warn)}
-.ps-tipo{display:inline-flex;align-items:center;gap:6px;font-size:.6875rem;font-weight:600;letter-spacing:.07em;color:var(--tc)}
+.ps-tipo{display:inline-flex;align-items:center;gap:6px;font-size:.6875rem;font-weight:600;letter-spacing:0;color:var(--tc)}
 .ps-tipo::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--tc)}
 .ps-combo h4{font-family:var(--f-ui);font-weight:600}
 /* qualquer rótulo em caixa alta que ainda herde a serifa vira Inter */

@@ -17,6 +17,8 @@ A variável de ambiente `GUIA_VERSAO` fixa o nome do cache do service worker; se
 
 - `src/`: interface (não precisa mexer para editar conteúdo).
   - `src/estilos/*.css`: estilos, concatenados em ordem numérica. A ordem importa: arquivos de número maior vêm depois e vencem empates.
+    - `80-tokens.css`: sistema de cores (papel, folha, tinta, grafite, cinza, linha; uma cor por área; gravidade, receita, evidência e situação no Brasil), claro e escuro. É gerado por `ferramentas/cores.py`, que também calcula o contraste; para mudar uma cor, altere o script e rode `python3 ferramentas/cores.py src/estilos/80-tokens.css ../relatorios/contraste.md`.
+    - `81-base.css` em diante: a interface revista em dezembro de 2026 (sem enfeites, topo claro, busca). Os arquivos de 01 a 17 são as camadas anteriores, que continuam valendo onde não foram substituídas.
   - `src/app/*.js`: aplicação, concatenada em ordem numérica dentro de um mesmo escopo (os arquivos sozinhos não são JavaScript completo; o primeiro abre e o último fecha a função principal). Um arquivo por módulo: núcleo, ilustrações, motor de interações, busca, layout, início, lista, condições, psicoeducação, escalas, Stahl, ficha, ferramentas, PDF, materiais, psicoterapias, intervenções e assim por diante.
   - `src/pagina/`: molde do `index.html` (`index.molde.html`, com marcadores `{{...}}`), manifesto e os scripts pequenos da página.
   - `src/escalas/`: a aplicação de escalas (Psicometria Clínica) já compilada, em `escalas-compilado.html`. Os dois estilos que adaptam as escalas ao guia ficam editáveis em `guia-ajuste.css` e `guia-tema.css`. O código-fonte das escalas é de outro projeto.
@@ -47,6 +49,10 @@ A variável de ambiente `GUIA_VERSAO` fixa o nome do cache do service worker; se
 1. Abra o JSON da classe e altere o texto da ficha.
 2. Rode `node build.mjs`. O build valida identificadores, classes, gravidades e níveis. Se houver erro, ele aponta o arquivo e o fármaco.
 3. Confira `dist/web/index.html` no navegador e publique (commit e push).
+
+## Ferramentas de checagem
+
+Em `ferramentas/` (Python 3 com Playwright e Chrome): `checa.py URL` confere as contagens e os testes de busca; `checa_extra.py URL PASTA` confere teclado, impressão e modo sem internet; `shots.py URL PASTA` tira as capturas das telas principais, no claro e no escuro.
 
 ## Valores permitidos
 

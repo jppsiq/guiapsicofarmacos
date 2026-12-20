@@ -1,5 +1,15 @@
-/* ---------- BUSCA: tolerante a erro de digitação, com sinônimos, populações e resultados por tipo ----------
-   O dicionário (sinônimos, populações, seções e atalhos) fica em dados/guia/busca.json. */
+/* ---------- BUSCA: início de palavra a partir de 2 letras, siglas, sinônimos, populações e erros de digitação ----------
+   O dicionário (sinônimos, populações, seções, atalhos e fármacos mais usados) fica em dados/busca.json.
+   Regras:
+   - consulta e índice sem acento, sem pontuação e em minúsculas;
+   - cada palavra da consulta casa com o início de uma palavra do texto (2 letras bastam); com 3 letras ou mais,
+     também casa no meio da palavra, com peso menor;
+   - siglas exatas (QT, TOC, TAG, ECT...) vêm primeiro quando a consulta é a própria sigla, sem bloquear o prefixo;
+   - palavras vazias (de, que, para...) só saem quando há outras palavras na consulta;
+   - erro de digitação corrigido a partir de 4 letras;
+   - ordem: nome genérico, nome comercial, sinônimo, condição, psicoterapia ou intervenção, psicoeducação, ferramenta;
+     dentro de cada grupo, exato, depois início de palavra, depois meio de palavra; empate pelos fármacos mais usados
+     e, depois, em ordem alfabética. */
 const BQ=(()=>{
   const B=D.busca||{};
   const STOP=new Set('de da do das dos e em na no nas nos para por com a o as os um uma que ao aos se sem como qual quais pra pro'.split(' '));
@@ -8,69 +18,99 @@ const BQ=(()=>{
   const frase=s=>tok(s).join(' ');
   const SIN=arr(B.sinonimos).map(g=>g.map(frase));
   const semStop=p=>p.split(' ').filter(w=>!STOP.has(w)).join(' ');
-  const FR=[]; SIN.forEach((g,i)=>g.forEach(p=>{ const k=semStop(p); if(k) FR.push([k,i]); })); FR.sort((a,b)=>b[0].length-a[0].length);
+  const FR=[]; SIN.forEach((g,i)=>g.forEach(p=>{ const k=semStop(p); if(k&&k.includes(' ')) FR.push([k,i]); })); FR.sort((a,b)=>b[0].length-a[0].length);
+  const SINW=new Map(); SIN.forEach((g,i)=>g.forEach(p=>{ if(!p.includes(' ')) SINW.set(p,i); }));
   const POPW=Object.fromEntries(Object.entries(B.populacoes||{}).map(([k,l])=>[k,l.map(frase)]));
   const SECW=Object.fromEntries(Object.entries(B.secoes||{}).map(([k,o])=>[k,arr(o.palavras).map(frase)]));
-  /* uma alternativa casa com o texto como palavra inteira (siglas curtas) ou como início de palavra */
-  const casa=(txt,alt)=>alt.length<=3?txt.includes(' '+alt+' '):txt.includes(' '+alt);
-  /* sinônimos e correções casam só com a palavra inteira (aceitando plural), para 'grávida' não achar 'gravidade' */
+  const FREQ=new Map(arr(B.frequentes).map((id,i)=>[id,i]));
+  /* siglas conhecidas: escritas em maiúsculas nos nomes, siglas dos módulos e palavras curtas dos atalhos */
+  const SIGLAS=new Set();
+  const addSig=s=>String(s||'').split(/[^A-Za-zÀ-ÿ0-9]+/).forEach(w=>{ if(w.length>=2&&w.length<=6&&w===w.toUpperCase()&&/[A-Z]/.test(w)) SIGLAS.add(norm(w)); });
+  /* casamento de uma palavra: 0 exato (palavra inteira, aceitando plural), 1 início de palavra, 2 meio de palavra, -1 não casa */
+  const nivel=(txt,w)=>{ if(txt.includes(' '+w+' ')||txt.includes(' '+w+'s ')||txt.includes(' '+w+'es ')) return 0; if(txt.includes(' '+w)) return 1; if(w.length>=3&&txt.includes(w)) return 2; return -1; };
   const inteira=(txt,alt)=>txt.includes(' '+alt+' ')||txt.includes(' '+alt+'s ')||txt.includes(' '+alt+'es ');
-  const casaG=(txt,g)=>g.alts.some(a=>casa(txt,a))||g.int.some(a=>inteira(txt,a));
-  const PERFIL_W={sedacao:'sedação sonolência',peso:'ganho de peso',qt:'prolongamento do QT',sexual:'disfunção sexual',anticolinergico:'efeito anticolinérgico',hipotensao:'hipotensão ortostática',convulsao:'convulsão limiar convulsivo',metabolico:'síndrome metabólica',eps:'sintomas extrapiramidais EPS',prolactina:'hiperprolactinemia prolactina',dependencia:'dependência',serotoninergico:'efeito serotoninérgico',insonia:'insônia',sangramento:'sangramento',depressao_respiratoria:'depressão respiratória'};
-  const W=[100,80,60,40,30,20,8];
-  /* fármacos: campos com peso decrescente */
+  /* compatibilidade com o código antigo */
+  const casa=(txt,alt)=>nivel(txt,alt)>=0&&nivel(txt,alt)<2;
+  const PERFIL_W={sedacao:'sedação sonolência',peso:'ganho de peso',qt:'prolongamento do QT',sexual:'disfunção sexual',anticolinergico:'efeito anticolinérgico',hipotensao:'hipotensão ortostática',convulsao:'convulsão limiar convulsivo',metabolico:'síndrome metabólica',eps:'sintomas extrapiramidais EPS',prolactina:'hiperprolactinemia prolactina',serotoninergico:'síndrome serotoninérgica',sangramento:'sangramento',depressao_respiratoria:'depressão respiratória',dependencia:'dependência',insonia:'insônia'};
+  /* fármacos: campos em ordem de prioridade */
+  const ROT=['Nome','Nome comercial','Sinônimo','Classe','Indicação','Efeito adverso','Resumo'];
+  /* nome principal: o nome sem sal nem forma (Carbonato de lítio → lítio; Aripiprazol de depósito → aripiprazol) */
+  const FORMA=new Set('de do da e carbonato acido decanoato enantato acetato palmitato pamoato liberacao prolongada deposito terapia reposicao'.split(' '));
+  const principal=n=>tok(n).filter(w=>!FORMA.has(w)).join(' ');
+  const FORMA_COM=new Set('depot retard xr lp cr sr er od odt ud xl la mr gotas solucao injetavel sublingual'.split(' '));
+  const comercial=l=>arr(l).map(n=>tok(n).filter(w=>!FORMA_COM.has(w)).join(' ')).join(' · ');
   const FD=F.map(f=>{ const ea=f.efeitos_adversos||{};
-    const campos=[f.nome, arr(f.nomes_comerciais).join(' · '), arr(f.sinonimos).join(' '), clsName(f.classe)+' '+(f.subclasse||''),
+    const campos=[principal(f.nome), comercial(f.nomes_comerciais), arr(f.sinonimos).join(' ')+' · '+f.nome+' · '+arr(f.nomes_comerciais).join(' · '), clsName(f.classe)+' '+(f.subclasse||''),
       arr(f.indicacoes).map(i=>i.condicao+(i.grupo?' ('+i.grupo+')':'')).join(' · '),
       [].concat(...['muito_comuns','comuns','raros_graves'].map(k=>arr(ea[k]))).concat(Object.entries(f.perfil||{}).filter(([,v])=>v>=2).map(([k])=>PERFIL_W[k]||'')).join(' · '),
       arr((f.clinica||{}).resumo).join(' ')];
+    addSig(f.nome); arr(f.sinonimos).forEach(addSig);
     return {f,raw:campos,txt:campos.map(pad)}; });
-  const ROT=['Nome','Nome comercial','Sinônimo','Classe','Indicação','Efeito adverso','Resumo'];
-  /* demais tipos: documentos genéricos */
+  /* demais tipos (o primeiro campo é o título) */
   const DOCS=[];
-  const doc=(tipo,t,sub,href,campos)=>DOCS.push({tipo,t,sub,href,raw:campos,txt:campos.map(pad)});
+  const doc=(tipo,t,sub,href,campos,extra)=>{ const d={tipo,t,sub,href,raw:campos,txt:campos.map(pad),...(extra||{})}; DOCS.push(d); return d; };
   const DC=D.condicoes||{};
-  Object.keys(COND).forEach(g=>doc('cond',g,`${COND[g].length} fármacos`+((DC[g]||{}).area?' · '+DC[g].area:''),'#condicao-'+slugCond(g),[g,'',(DC[g]||{}).area||'','']));
-  (typeof PSM!=='undefined'?PSM:[]).forEach(m=>{ doc('psi',m.nome,arr(m.siglas).join(', '),'#psicoterapia-'+m.id,[m.nome,arr(m.siglas).join(' '),arr(m.sinonimos).join(' '),arr(m.indicacoes).map(i=>i.condicao).join(' · ')]);
-    arr(m.tecnicas).forEach(t=>doc('tec',t.nome,arr(m.siglas)[0]||m.nome,'#psicoterapia-'+m.id+'--t-'+t.id,[t.nome,'',arr(t.tambem_chamada).join(' '),''])); });
-  (typeof IVM!=='undefined'?IVM:[]).forEach(m=>doc('iv',m.nome,arr(m.siglas).join(', '),'#intervencao-'+m.id,[m.nome,arr(m.siglas).join(' '),arr(m.sinonimos).join(' '),arr(m.indicacoes).map(i=>i.condicao).join(' · ')]));
-  Object.entries(typeof ESC_NOMES!=='undefined'?ESC_NOMES:{}).forEach(([id,n])=>doc('esc',n,'Escala','#escalas-'+id,[n+' '+id,'','','']));
-  Object.entries(typeof PE!=='undefined'?PE:{}).forEach(([g,l])=>arr(l).forEach(s=>doc('pe',s.titulo,g+(s.publico?' · '+s.publico:''),'#psico-'+slugCond(g)+'--'+s.id,[s.titulo,s.subtitulo||'',g,''])));
-  arr(B.ferramentas).forEach(x=>doc('fer',x.t,x.d,x.href,[x.t,arr(x.palavras).join(' · '),'','']));
-  (typeof CLIN!=='undefined'?CLIN:[]).forEach(c=>doc('cli',c.nome,c.grupo||'Fármaco clínico','',[c.nome,'',arr(c.sinonimos).join(' '),'']));
-  const DOCID=new Map(); DOCS.forEach((d,i)=>{ if(d.tipo==='cli') DOCID.set(d,(CLIN.find(c=>c.nome===d.t)||{}).id); });
-  /* vocabulário para correção de digitação */
+  Object.keys(COND).forEach(g=>{ addSig(g); doc('cond',g,`${COND[g].length} fármacos`+((DC[g]||{}).area?' · '+DC[g].area:''),'#condicao-'+slugCond(g),[g,(DC[g]||{}).area||'','',''],{peso:COND[g].length}); });
+  (typeof PSM!=='undefined'?PSM:[]).forEach(m=>{ arr(m.siglas).forEach(s=>SIGLAS.add(norm(s)));
+    doc('psi',m.nome,arr(m.siglas).join(', ')||'Psicoterapia','#psicoterapia-'+m.id,[m.nome+' '+arr(m.siglas).join(' '),arr(m.sinonimos).join(' '),arr(m.indicacoes).map(i=>i.condicao).join(' · '),'']);
+    arr(m.tecnicas).forEach(t=>doc('tec',t.nome,'Técnica · '+(arr(m.siglas)[0]||m.nome),'#psicoterapia-'+m.id+'--t-'+t.id,[t.nome,arr(t.tambem_chamada).join(' '),'','']));
+    arr(m.materiais).forEach(x=>doc('mat',x.titulo||x.nome,(PS_PUB[x.publico]||'')+' · '+(arr(m.siglas)[0]||m.nome),'#material-'+m.id+'--'+x.id,[x.titulo||x.nome||'',x.subtitulo||'','',''],{imprime:x.modelo!=='indicacao-externa'})); });
+  (typeof IVM!=='undefined'?IVM:[]).forEach(m=>{ arr(m.siglas).forEach(s=>SIGLAS.add(norm(s)));
+    doc('iv',m.nome,arr(m.siglas).join(', ')||'Intervenção','#intervencao-'+m.id,[m.nome+' '+arr(m.siglas).join(' '),arr(m.sinonimos).join(' '),arr(m.indicacoes).map(i=>i.condicao).join(' · '),'']);
+    arr(m.materiais).forEach(x=>doc('mat',x.titulo||x.nome,(PS_PUB[x.publico]||'')+' · '+(m.nome_curto||m.nome),'#material-'+m.id+'--'+x.id,[x.titulo||x.nome||'',x.subtitulo||'','',''],{imprime:true})); });
+  Object.entries(typeof ESC_NOMES!=='undefined'?ESC_NOMES:{}).forEach(([id,n])=>{ addSig(n); doc('esc',n,'Escala','#escalas-'+id,[n+' '+id,'','','']); });
+  Object.entries(typeof PE!=='undefined'?PE:{}).forEach(([g,l])=>arr(l).forEach(s=>doc('pe',s.titulo,(s.publico||'Paciente e família')+' · '+g,'#psico-'+slugCond(g)+'--'+s.id,[s.titulo,s.subtitulo||'',g,''],{imprime:true})));
+  arr(B.ferramentas).forEach(x=>{ arr(x.palavras).forEach(addSig); doc('fer',x.t,x.d,x.href,[x.t,arr(x.palavras).join(' · '),'','']); });
+  (typeof CLIN!=='undefined'?CLIN:[]).forEach(c=>doc('cli',c.nome,c.grupo||'Fármaco clínico','',[c.nome,arr(c.sinonimos).join(' '),'',''],{cid:c.id}));
+  ['qt','qtc','toc','tag','tept','ect','emt','tcc','dbt','tdah','tpb','tea','snm','imao','isrs','irsn'].forEach(s=>SIGLAS.add(s));
+  /* vocabulário para correção de digitação e para completar */
   const VS=new Set(), EXIBE=new Map();
   const addV=raw=>String(raw||'').toLowerCase().split(/[^0-9a-zà-öø-ÿ]+/).forEach(w=>{ const n=norm(w); if(n.length>=3&&!/^\d+$/.test(n)){ VS.add(n); if(!EXIBE.has(n)||w!==n) EXIBE.set(n,w); } });
   FD.forEach(d=>d.raw.slice(0,6).forEach(addV)); DOCS.forEach(d=>d.raw.forEach(addV)); arr(B.sinonimos).forEach(g=>g.forEach(addV));
+  Object.values(B.secoes||{}).forEach(o=>arr(o.palavras).forEach(addV)); Object.values(B.populacoes||{}).forEach(l=>l.forEach(addV));
   const VOC=[...VS].sort();
-  const temPrefixo=w=>{ let lo=0,hi=VOC.length; while(lo<hi){ const m=(lo+hi)>>1; if(VOC[m]<w) lo=m+1; else hi=m; } return lo<VOC.length&&VOC[lo].startsWith(w); };
+  const iniVoc=w=>{ let lo=0,hi=VOC.length; while(lo<hi){ const m=(lo+hi)>>1; if(VOC[m]<w) lo=m+1; else hi=m; } return lo; };
+  const temPrefixo=w=>{ const i=iniVoc(w); return i<VOC.length&&VOC[i].startsWith(w); };
+  const comPrefixo=(w,n)=>{ const o=[]; for(let i=iniVoc(w);i<VOC.length&&VOC[i].startsWith(w)&&o.length<n;i++) o.push(VOC[i]); return o; };
   const dist=(a,b,max)=>{ const m=a.length,n=b.length; if(Math.abs(m-n)>max) return max+1; let p2=null,p=Array.from({length:n+1},(_,j)=>j);
     for(let i=1;i<=m;i++){ const c=[i]; let mn=i; for(let j=1;j<=n;j++){ let v=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1)); if(p2&&i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1]) v=Math.min(v,p2[j-2]+1); c.push(v); if(v<mn) mn=v; } if(mn>max) return max+1; p2=p; p=c; } return p[n]; };
   const corrige=w=>{ const max=w.length>=8?2:w.length>=4?1:0; if(!max) return []; let best=max+1, l=[];
     for(const v of VOC){ if(Math.abs(v.length-w.length)>max) continue; const d=dist(w,v,max); if(d<best){ best=d; l=[v]; } else if(d===best&&l.length<4) l.push(v); }
     return best<=max?l:[]; };
   const cache=new Map();
+  /* grupos da consulta: cada um é uma palavra ou uma expressão de sinônimos; cada grupo precisa casar */
   function analisa(q){
     if(cache.has(q)) return cache.get(q);
-    let s=' '+tok(q).filter(w=>!STOP.has(w)).join(' ')+' ';
+    const ws=tok(q); const temConteudo=ws.some(w=>!STOP.has(w));
+    let s=' '+ws.filter(w=>!temConteudo||!STOP.has(w)).join(' ')+' ';
     const grupos=[], corr=[];
-    for(const [p,i] of FR){ const k=' '+p+' '; if(s.includes(k)){ grupos.push({alts:[p],int:SIN[i],orig:p,exato:true}); s=s.split(k).join(' '); } }
+    for(const [p,i] of FR){ const k=' '+p+' '; if(s.includes(k)){ grupos.push({w:p,alts:[p],int:SIN[i],exato:true,frase:true}); s=s.split(k).join(' '); } }
     s.trim().split(' ').filter(Boolean).forEach(w=>{
-      if(temPrefixo(w)||w.length<4) { grupos.push({alts:[w],int:[],orig:w,exato:true}); return; }
-      const c=corrige(w);
-      if(!c.length){ grupos.push({alts:[w],int:[],orig:w,exato:true}); return; }
-      const alts=new Set(c); c.forEach(x=>FR.forEach(([p,i])=>{ if(p===x) SIN[i].forEach(y=>alts.add(y)); }));
-      grupos.push({alts:[],int:[...alts],orig:w,exato:false}); corr.push([w,EXIBE.get(c[0])||c[0]]);
+      if(w.length<2&&ws.length>1) return;
+      const g={w,alts:[w],int:[],exato:true,sigla:SIGLAS.has(w)};
+      if(SINW.has(w)) g.int=SIN[SINW.get(w)].filter(x=>x!==w);
+      if(w.length>=4&&!temPrefixo(w)){ const c=corrige(w);
+        if(c.length){ g.alts=[]; g.exato=false; const al=new Set(c); c.forEach(x=>{ if(SINW.has(x)) SIN[SINW.get(x)].forEach(y=>al.add(y)); }); g.int=[...al]; corr.push([w,EXIBE.get(c[0])||c[0]]); } }
+      grupos.push(g);
     });
     grupos.forEach(g=>{ const tod=g.alts.concat(g.int); g.pop=Object.keys(POPW).find(k=>tod.some(a=>POPW[k].includes(a)))||null; g.sec=Object.keys(SECW).find(k=>tod.some(a=>SECW[k].includes(a)))||null; g.mod=!!(g.pop||g.sec); });
-    const r={grupos,corr}; cache.set(q,r); if(cache.size>60) cache.delete(cache.keys().next().value); return r;
+    const r={grupos,corr,q}; cache.set(q,r); if(cache.size>80) cache.delete(cache.keys().next().value); return r;
   }
-  const melhor=(txts,g)=>{ for(let i=0;i<txts.length;i++){ if(casaG(txts[i],g)) return i; } return -1; };
+  /* melhor casamento de um grupo num texto: nível 0, 1 ou 2; -1 se não casa */
+  /* restrito: em campos longos (indicações, efeitos, resumo), palavras de 2 letras e o meio de palavra não contam */
+  const nivelG=(txt,g,restrito)=>{ let best=-1; for(const a of g.alts){ let n=g.frase?(inteira(txt,a)?0:-1):nivel(txt,a); if(restrito&&(n===2||(n===1&&a.length<=2))) n=-1; if(n>=0&&(best<0||n<best)) best=n; if(best===0) return 0; }
+    for(const a of g.int){ if(inteira(txt,a)) return 0; } return best; };
+  /* posto de um item: campo*3 + nível (quanto menor, melhor); siglas exatas primeiro */
+  const posto=(txts,gs,curtos,meio)=>{ let tot=0, primeiro=null;
+    for(const g of gs){ let b=null; for(let i=0;i<txts.length;i++){ let n=nivelG(txts[i],g,i>curtos); if(n===2&&g.w.length<(meio||3)) n=nivelG(txts[i],g,true); if(n<0) continue; const v=i*3+n; if(b===null||v<b.v) b={v,i,n}; }
+      if(!b) return null; if(g.sigla&&b.n===0) b.v-=100; tot+=b.v; if(!primeiro) primeiro=b; }
+    return {v:tot,campo:primeiro?primeiro.i:9,nivel:primeiro?primeiro.n:9}; };
+  const freq=f=>FREQ.has(f.id)?FREQ.get(f.id):999;
+  const ordF=(a,b)=>a.v-b.v||freq(a.f)-freq(b.f)||a.f.nome.localeCompare(b.f.nome,'pt');
   function farmacos(q){
     const A=analisa(q); const gs=A.grupos; if(!gs.length) return {res:F.map(f=>({f,score:0})),A};
-    const nucleo=gs.filter(g=>!g.mod); const usa=nucleo.length?nucleo:[];
-    if(!usa.length){ /* só população ou seção: todos os fármacos com essa orientação */
+    const nucleo=gs.filter(g=>!g.mod);
+    if(!nucleo.length){ /* só população ou seção: todos os fármacos com essa orientação */
       const pk=(gs.find(g=>g.pop)||{}).pop;
       if(pk){ const ORD={preferencial:0,aceitavel:1,cautela:2,evitar:3,contraindicado:4}; const rot=(POPS.find(p=>p[0]===pk)||[])[1]||pk;
         const res=F.filter(f=>(f.populacoes||{})[pk]).map(f=>{ const p=f.populacoes[pk]; const o=typeof p==='string'?{texto:p}:p; return {f,score:100-(ORD[o.nivel]??5),why:`${rot}: ${o.nivel==='aceitavel'?'aceitável':(o.nivel||'ver ficha')}${o.texto?'. '+String(o.texto).slice(0,90):''}`,alvo:'populacoes~'+pk}; });
@@ -78,32 +118,42 @@ const BQ=(()=>{
       return {res:[],A};
     }
     const res=[];
-    FD.forEach(({f,raw,txt})=>{ let score=0, why=null, ok=true, nome=true;
-      usa.forEach((g,gi)=>{ const i=melhor(txt,g); if(i<0){ ok=false; return; } if(i>2) nome=false; score+=W[i]*(g.exato?1:.85);
-        if(gi===0&&i>=3&&i<6){ const hit=raw[i].split(' · ').find(p=>casaG(pad(p),g)); why=ROT[i]+': '+(hit||raw[i]).slice(0,90); } });
-      if(!ok) return;
-      const nq=frase(q); if(txt[0].startsWith(' '+nq)) score+=40;
-      res.push({f,score,why,nome});
-    });
-    return {res:res.sort((a,b)=>b.score-a.score||a.f.nome.localeCompare(b.f.nome,'pt')),A};
+    FD.forEach(({f,raw,txt})=>{ const p=posto(txt,nucleo,2); if(!p) return;
+      let why=null; if(p.campo>=3&&p.campo<6){ const g=nucleo[0]; const hit=raw[p.campo].split(' · ').find(x=>nivelG(pad(x),g)>=0); why=ROT[p.campo]+': '+(hit||raw[p.campo]).slice(0,90); }
+      res.push({f,v:p.v,score:1000-p.v,why,nome:p.campo<=2,campo:p.campo}); });
+    return {res:res.sort(ordF),A};
   }
   function outros(q){
-    const A=analisa(q); const gs=A.grupos; const out={}; if(!gs.length) return out;
-    DOCS.forEach(d=>{ let score=0, ok=true; gs.forEach(g=>{ const i=melhor(d.txt,g); if(i<0) ok=false; else score+=W[i]*(g.exato?1:.85); }); if(ok) (out[d.tipo]=out[d.tipo]||[]).push({d,score}); });
-    Object.values(out).forEach(l=>l.sort((a,b)=>b.score-a.score||a.d.t.localeCompare(b.d.t,'pt')));
+    const A=analisa(q); const gs=A.grupos.filter(g=>!g.mod).length?A.grupos.filter(g=>!g.mod):A.grupos; const out={}; if(!gs.length) return out;
+    DOCS.forEach(d=>{ const p=posto(d.txt,gs,1,4); if(p) (out[d.tipo]=out[d.tipo]||[]).push({d,v:p.v,score:1000-p.v,campo:p.campo,nivel:p.nivel}); });
+    Object.values(out).forEach(l=>l.sort((a,b)=>a.v-b.v||(b.d.peso||0)-(a.d.peso||0)||a.d.t.localeCompare(b.d.t,'pt')));
     return out;
   }
-  /* itens citados pelo nome, para o atalho de interação */
+  /* fármacos citados pelo nome (para o atalho do verificador de interações) */
   function porNome(q){
     const A=analisa(q); const ids=[];
-    A.grupos.filter(g=>!g.mod).forEach(g=>{ const f=F.find(f=>{ const t=pad(f.nome+' '+arr(f.nomes_comerciais).join(' ')+' '+arr(f.sinonimos).join(' ')); return g.alts.some(a=>a.length>=4&&casa(t,a))||g.int.some(a=>a.length>=4&&inteira(t,a)); })
-      || (typeof CLIN!=='undefined'?CLIN:[]).find(c=>{ const t=pad(c.nome+' '+arr(c.sinonimos).join(' ')); return g.alts.some(a=>a.length>=4&&casa(t,a))||g.int.some(a=>a.length>=4&&inteira(t,a)); });
-      if(f&&!ids.includes(f.id)) ids.push(f.id); });
+    A.grupos.filter(g=>!g.mod&&g.w.length>=4).forEach(g=>{
+      const f=FD.find(d=>nivelG(pad(d.raw[0]+' '+d.raw[1]+' '+d.raw[2]),g)===0||(g.w.length>=5&&nivelG(pad(d.raw[0]),g)===1));
+      const c=f?null:(typeof CLIN!=='undefined'?CLIN:[]).find(c=>nivelG(pad(c.nome+' '+arr(c.sinonimos).join(' ')),g)===0);
+      const id=f?f.f.id:c?c.id:null; if(id&&!ids.includes(id)) ids.push(id); });
     return ids;
   }
-  return {analisa,farmacos,outros,porNome,pad,casa,cliId:d=>DOCID.get(d)};
+  /* sugestões para completar: palavras do índice e combinações do fármaco com populações e seções */
+  const POP_FRASE={gestacao:'na gravidez',lactacao:'na amamentação',idosos:'em idosos',pediatria:'em crianças',renal:'renal',hepatica:'hepático',cardiopatas:'em cardiopatas'};
+  function completar(q,top){
+    const A=analisa(q); const ws=tok(q); if(!ws.length) return [];
+    const ult=ws[ws.length-1], antes=ws.slice(0,-1).join(' ');
+    const out=[]; const add=s=>{ s=s.trim(); if(s&&norm(s)!==norm(q)&&!out.some(x=>norm(x)===norm(s))) out.push(s); };
+    if(top&&ws.length===1&&A.grupos.length===1&&!A.grupos[0].mod){
+      const nm=(tok(top.nome).find(w=>w.startsWith(ult))&&EXIBE.get(tok(top.nome).find(w=>w.startsWith(ult))))||top.nome.toLowerCase();
+      ['renal','gestacao','idosos','hepatica','lactacao','pediatria','cardiopatas'].filter(k=>(top.populacoes||{})[k]).slice(0,2).forEach(k=>add(nm+' '+POP_FRASE[k]));
+    }
+    const doNome=top?tok(top.nome):[];
+    if(ult.length>=2) comPrefixo(ult,12).filter(v=>v!==ult&&v.length>ult.length+1&&!doNome.includes(v)).forEach(v=>{ if(out.length<4) add((antes?antes+' ':'')+(EXIBE.get(v)||v)); });
+    return out.slice(0,4);
+  }
+  return {analisa,farmacos,outros,porNome,completar,pad,casa,tok,nivel,cliId:d=>d.cid,SIGLAS};
 })();
 
-/* substitui a busca antiga: mesma forma de retorno ({f,score,why}) */
+/* lista de fármacos (página de resultados e seletores das ferramentas) */
 function buscar(q){ return BQ.farmacos(q).res; }
-

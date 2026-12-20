@@ -17,7 +17,7 @@
 .il-rot2{font-size:10.5px;fill:var(--ink-2)}
 .il-pt{fill:var(--surface);stroke:var(--accent);stroke-width:2}
 .il-mini{font-size:10.5px;fill:var(--ink-3)}
-.il-tit{font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink-3)}
+.il-tit{font-size:10.5px;font-weight:600;letter-spacing:0;text-transform:none;fill:var(--ink-3)}
 .il-ponta{fill:var(--ink-3)}
 .il-trava{stroke:var(--sev-ci);stroke-width:2.4}
 .il-cent{fill:var(--accent)}
@@ -38,7 +38,7 @@
 
 /* perfil de efeitos */
 .il-perfil .il-fig-s{padding:12px 16px 10px;overflow:visible}
-.ilp-h{display:grid;grid-template-columns:minmax(150px,210px) minmax(150px,1fr) 84px;gap:12px;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);padding:0 0 6px;border-bottom:1px solid var(--line)}
+.ilp-h{display:grid;grid-template-columns:minmax(150px,210px) minmax(150px,1fr) 84px;gap:12px;font-size:.8125rem;font-weight:600;letter-spacing:0;text-transform:none;color:var(--ink-3);padding:0 0 6px;border-bottom:1px solid var(--line)}
 .ilp-lg{text-transform:none;letter-spacing:0;font-weight:500;display:flex;align-items:center;gap:6px;justify-content:flex-end;white-space:nowrap}
 .ilp-lg i{width:2px;height:14px;background:var(--ink);border-radius:2px}
 .ilp-r{display:grid;grid-template-columns:minmax(150px,210px) minmax(150px,1fr) 84px;gap:12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
@@ -56,7 +56,7 @@
 .il-mapa .ilm-g{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:10px}
 .ilm-c{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);padding:12px 12px 10px;min-width:0}
 .ilm-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 2px 8px}
-.ilm-h b{font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.ilm-h b{font-size:.8125rem;font-weight:600;letter-spacing:0;text-transform:none;color:var(--accent)}
 .ilm-h span{font-size:.75rem;color:var(--ink-3);font-variant-numeric:tabular-nums}
 .ilm-c.p1{background:color-mix(in srgb,var(--accent) 6%,var(--surface));border-color:color-mix(in srgb,var(--accent) 30%,var(--line))}
 .ilm-c.pU .ilm-h b,.ilm-c.pS .ilm-h b{color:var(--ink-2)}
@@ -64,7 +64,7 @@
 .ilm-f{display:inline-flex;align-items:center;gap:6px;padding:4px 9px 4px 7px;border-radius:999px;background:var(--surface);border:1px solid var(--line-2);color:var(--ink);text-decoration:none;font-size:.8125rem;font-weight:500;white-space:nowrap}
 .ilm-f:hover{border-color:var(--cc);color:var(--ink)}
 .ilm-f i{width:9px;height:9px;border-radius:50%;background:var(--cc);flex:none}
-.ilm-e{font-size:.5625rem;letter-spacing:1px;color:var(--ink-3)}
+.ilm-e{font-size:.5625rem;letter-spacing:0;color:var(--ink-3)}
 @media (max-width:900px){.il-mapa .ilm-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.il-mapa .ilm-g{grid-template-columns:1fr}}
 
@@ -77,7 +77,7 @@
 /* condições: escolha por perfil */
 .il-esc{display:flex;flex-direction:column;gap:8px}
 .ile-r{display:grid;grid-template-columns:minmax(180px,250px) 1fr;gap:14px;align-items:start;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.ile-se span{display:block;font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.ile-se span{display:block;font-size:.8125rem;font-weight:600;letter-spacing:0;text-transform:none;color:var(--ink-3)}
 .ile-se b{font-weight:600;font-size:.9375rem;line-height:1.35}
 .ile-o{display:flex;flex-direction:column;gap:6px}
 .ile-g{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
@@ -105,7 +105,7 @@ a.ile-c:hover{text-decoration:underline}
 .ilps-ic svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .ilps-ic.s{width:24px;height:24px;border-radius:7px;margin:0}
 .ilps-ic.s svg{width:14px;height:14px}
-.ilps-k{font-size:.6875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.ilps-k{font-size:.8125rem;font-weight:600;letter-spacing:0;text-transform:none;color:var(--ink-3)}
 .ilps-t b{font-size:.9375rem;font-weight:600;line-height:1.35}
 .ilps-f{grid-column:span 2}
 .ilps-f>div{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
@@ -118,7 +118,7 @@ a.ile-c:hover{text-decoration:underline}
 .ilr-i::before{content:"";position:absolute;left:14px;right:0;top:13px;height:3px;background:color-mix(in srgb,var(--accent) 35%,var(--line))}
 .ilr-i:last-child::before{display:none}
 .ilr-n{position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:700;font-size:.8125rem;z-index:1;box-shadow:0 0 0 4px var(--surface)}
-.ilr-s{display:block;font-size:.6875rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+.ilr-s{display:block;font-size:.8125rem;font-weight:600;letter-spacing:0;text-transform:none;color:var(--accent);margin-bottom:2px}
 .ilr-i b{display:block;font-size:.875rem;font-weight:600;line-height:1.35}
 .il-rot .il-fig-s,.il-cons .il-fig-s{padding:16px}
 .il-rot{margin-top:4px}
