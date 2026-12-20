@@ -148,3 +148,11 @@ IBM Plex Sans (texto) e IBM Plex Serif (títulos), dos pacotes @fontsource, com 
 ## Contagens
 
 Iguais às de antes: 124 fichas, 8 classes, 71 condições, 21 psicoterapias, 25 intervenções, 47 escalas, 266 fichas de psicoeducação, 167 pares.
+
+## No endereço publicado
+
+O Vercel publicou o commit 059a640 (deploy dpl_9cXpcJqMppQAULfwjViwSEZK8Gfb, pronto). Em https://guiapsicofarmacos.vercel.app: o service worker já é a versão `2026-12-20-fase3` e lista os cinco arquivos de área; o arquivo das notas do Stahl responde com compressão; a biblioteca filtrada por tipo (`#psicoeducacao?tipo=plano`) mostra 61 materiais com as miniaturas; a busca "clo" traz clonazepam, clozapina, clomipramina e clonidina; a ficha da clozapina abre com a dose na primeira tela do celular, as notas do Stahl e a faixa "Para entregar ao paciente".
+
+## Como voltar atrás
+
+Cada fase tem um ponto de volta no GitHub (branches `antes-etapa-0`, `antes-fase-1`, `antes-fase-2` e `antes-fase-3`; o proxy deste ambiente não deixa enviar tags) e no Vercel (deploys de produção de cada fase: etapa 0 dpl_G9vBDqu9T9bxDx323eUeEsYVjobi, fase 1 dpl_DSwj3fkivFd7R2svVqo1DLNtFMep, fase 2 dpl_GgEf3ehbA6QgmCBNi2hXq3tBzCrX, fase 3 dpl_9cXpcJqMppQAULfwjViwSEZK8Gfb). No painel do Vercel, "Promote" no deploy anterior volta o site em um clique.
