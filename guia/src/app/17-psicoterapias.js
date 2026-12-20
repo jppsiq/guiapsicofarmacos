@@ -15,17 +15,17 @@ const PS_PUB = {paciente:'Para o paciente',familia:'Para a família',clinico:'Pa
 const PS_ORIGEM = {original:'Material original do Guia','adaptacao':'Adaptação','dominio-publico':'Domínio público','uso-livre':'Uso livre'};
 const EV_ORD = ['A','B','C','D'];
 const PS_REFT = {diretriz:'Diretriz',metanalise:'Meta-análise',revisao:'Revisão',ensaio:'Ensaio clínico',manual:'Manual',artigo:'Artigo',normativa:'Norma',livro:'Livro'};
-const PS_ST = {q:'',ind:'',fmt:'',ev:'',fam:'',fav:false};
+const PS_ST = {q:'',ind:'',cond:'',fmt:'',ev:'',fam:'',fav:false};
 S.pcmp = store.get('pcmp',[]).filter(id=>PSMid[id]);
 const psSaveCmp = () => store.set('pcmp',S.pcmp);
 const psIsFav = id => S.fav.has('psi:'+id);
 function psToggleFav(id){ const k='psi:'+id; if(S.fav.has(k)) S.fav.delete(k); else S.fav.add(k); saveSets(); toast(S.fav.has(k)?'Abordagem adicionada aos favoritos':'Removida dos favoritos'); }
 const psBest = m => { const l=arr(m.indicacoes).filter(i=>i.papel!=='X').map(i=>i.evidencia).sort(); return l[0]||'D'; };
 const psMats = m => arr(m.materiais).filter(x=>x.modelo==='folha');
-const psEv = e => `<span class="ub ev e${e}" title="${esc(EVID_D[e])}">${esc(EVID_T[e])}</span>`;
+const psEv = e => `<span class="evt" title="${esc(EVID_D[e])}">${evPontos(e)}${esc(EVID_T[e])}</span>`;
 const psPapel = p => `<span class="ub pp p${p}">${esc(PAPEL_T[p])}</span>`;
 const psFmtChips = l => arr(l).map(f=>`<span class="chip">${esc(PS_FMT[f]||f)}</span>`).join('');
-const psSusBadge = m => { const k=(m.comparador||{}).sus; return k?`<span class="badge ${k==='amplo'?'ok':k==='parcial'?'':'warn'}" title="${esc(PS_SUS[k]||'')}">SUS: ${esc({amplo:'amplo',parcial:'parcial',raro:'pouco disponível'}[k]||k)}</span>`:''; };
+const psSusBadge = m => { const k=(m.comparador||{}).sus; return k?`<span class="fh-t" title="${esc(PS_SUS[k]||'')}">SUS: ${esc({amplo:'amplo',parcial:'parcial',raro:'pouco disponível'}[k]||k)}</span>`:''; };
 const psSlug = s => norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 IC.psi = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5.5h16v11H10l-5 4v-4H4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>';
 I.print = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg>';
@@ -73,72 +73,13 @@ function psNav(a){
 }
 
 /* ---------- PÁGINA INICIAL DA ABA ---------- */
-function psFiltrar(){
-  const terms=norm(PS_ST.q).trim().split(/\s+/).filter(Boolean);
-  const conds=PS_ST.ind?new Set((PS_FILTROS.find(x=>x.id===PS_ST.ind)||{condicoes:[]}).condicoes):null;
-  const emax=PS_ST.ev?EV_ORD.indexOf(PS_ST.ev):3;
-  let rs=PSM.filter(m=>{
-    if(PS_ST.fam&&m.familia!==PS_ST.fam) return false;
-    if(PS_ST.fmt&&!(arr((m.comparador||{}).formatos).includes(PS_ST.fmt)||arr(m.indicacoes).some(i=>arr(i.formatos).includes(PS_ST.fmt)))) return false;
-    if(PS_ST.fav&&!psIsFav(m.id)) return false;
-    const ind=arr(m.indicacoes).filter(i=>i.papel!=='X'&&(!conds||conds.has(i.condicao)));
-    if(conds&&!ind.length) return false;
-    if(PS_ST.ev&&!ind.some(i=>EV_ORD.indexOf(i.evidencia)<=emax)) return false;
-    if(terms.length&&!terms.every(w=>m._busca.includes(w))) return false;
-    return true;
-  });
-  if(conds){ const sc=m=>Math.min(...arr(m.indicacoes).filter(i=>conds.has(i.condicao)&&i.papel!=='X').map(i=>EV_ORD.indexOf(i.evidencia)*10+PAPEL_ORD.indexOf(i.papel))); rs=rs.slice().sort((a,b)=>sc(a)-sc(b)); }
-  return rs;
-}
-function psCard(m){
-  const conds=PS_ST.ind?new Set((PS_FILTROS.find(x=>x.id===PS_ST.ind)||{condicoes:[]}).condicoes):null;
-  let ind=arr(m.indicacoes).filter(i=>i.papel!=='X'); if(conds) ind=ind.filter(i=>conds.has(i.condicao)).concat(ind.filter(i=>!conds.has(i.condicao)));
-  const vistos=new Set(); const top=ind.filter(i=>{ if(vistos.has(i.condicao)) return false; vistos.add(i.condicao); return true; }).slice(0,4);
-  const fav=psIsFav(m.id), cmp=S.pcmp.includes(m.id);
-  return `<article class="ps-card"><a class="ps-card-a" href="#psicoterapia-${m.id}">
-    <span class="ps-fam">${esc((PS_FAM[m.familia]||{}).nome||'')}</span>
-    <h3>${esc(m.nome)}</h3>
-    <p>${esc((m.resumo||{}).o_que_e||'')}</p>
-    <ul class="ps-ind">${top.map(i=>`<li><span>${esc(i.condicao)}</span>${psEv(i.evidencia)}</li>`).join('')}</ul>
-    <div class="ps-meta">${psFmtChips((m.comparador||{}).formatos)}</div>
-    <div class="ps-cnt small muted">${arr(m.tecnicas).length} técnicas · ${psMats(m).length} materiais para imprimir</div></a>
-    <div class="ps-card-act noprint"><button type="button" class="iconbtn ps-fav ${fav?'on':''}" data-fav="${m.id}" aria-pressed="${fav}" aria-label="${fav?'Remover dos favoritos':'Favoritar'} ${esc(m.nome)}" title="${fav?'Remover dos favoritos':'Favoritar'}">${fav?I.star:I.staro}</button><button type="button" class="iconbtn ps-cmpb ${cmp?'on':''}" data-cmp="${m.id}" aria-pressed="${cmp}" aria-label="${cmp?'Remover da comparação':'Comparar'} ${esc(m.nome)}" title="${cmp?'Remover da comparação':'Adicionar ao comparador (até 3)'}">${I.cols}</button></div></article>`;
-}
 function renderPsicoterapias(arg){
   const [sub,extra]=String(arg||'').split('--');
   if(sub==='decisao') return psRenderDecisao(extra);
   if(sub==='comparar') return psRenderComparar();
   if(sub==='farmacos') return psRenderFarmacos(extra);
   if(sub==='materiais') return psRenderMateriais();
-  const M=document.getElementById('main');
-  const cnt=id=>{ const f=PS_FILTROS.find(x=>x.id===id); const s=new Set(f.condicoes); return PSM.filter(m=>arr(m.indicacoes).some(i=>i.papel!=='X'&&s.has(i.condicao))).length; };
-  const inds=PS_FILTROS.filter(f=>cnt(f.id)>0);
-  const chip=(k,v,l,on)=>`<button type="button" class="fchip ${on?'on':''}" data-f="${k}" data-v="${esc(v)}" aria-pressed="${!!on}">${l}</button>`;
-  M.innerHTML=`<div class="page-h"><h1>Psicoterapias</h1><p>${PSM.length} ${PSM.length===1?'abordagem':'abordagens'}, ${PS_NTEC} técnicas descritas passo a passo e ${PS_NMAT} materiais para imprimir. Cada módulo responde: o que é, para quem serve, como se aplica e o que entregar ao paciente.</p></div>
-   ${psNav('')}
-   <div class="ps-filtros noprint">
-    <div class="cfiltro"><input id="ps-q" type="search" placeholder="Buscar abordagem, técnica, material ou condição (ex.: exposição, DBT, diário do sono)" autocomplete="off" aria-label="Buscar em Psicoterapias" value="${esc(PS_ST.q)}"></div>
-    <details class="ps-fdet" ${window.innerWidth>700||PS_ST.ind||PS_ST.fmt||PS_ST.ev||PS_ST.fam||PS_ST.fav?'open':''}><summary>Filtros${(PS_ST.ind?1:0)+(PS_ST.fmt?1:0)+(PS_ST.ev?1:0)+(PS_ST.fam?1:0)+(PS_ST.fav?1:0)?` (${(PS_ST.ind?1:0)+(PS_ST.fmt?1:0)+(PS_ST.ev?1:0)+(PS_ST.fam?1:0)+(PS_ST.fav?1:0)} ativos)`:''}</summary>
-    <div class="fbar" role="group" aria-label="Indicação clínica"><span class="small muted">Indicação:</span>${chip('ind','','Todas',!PS_ST.ind)}${inds.map(f=>chip('ind',f.id,`${esc(f.nome)} <span class="muted">${cnt(f.id)}</span>`,PS_ST.ind===f.id)).join('')}</div>
-    <div class="fbar" role="group" aria-label="Formato"><span class="small muted">Formato:</span>${chip('fmt','','Todos',!PS_ST.fmt)}${arr(PSX.formatos).map(f=>chip('fmt',f.id,esc(f.nome),PS_ST.fmt===f.id)).join('')}</div>
-    <div class="fbar" role="group" aria-label="Nível de evidência"><span class="small muted">Evidência:</span>${chip('ev','','Qualquer',!PS_ST.ev)}${chip('ev','A','Alta (A)',PS_ST.ev==='A')}${chip('ev','B','Moderada ou melhor (A, B)',PS_ST.ev==='B')}${chip('ev','C','Baixa ou melhor (A a C)',PS_ST.ev==='C')}</div>
-    <div class="fbar"><span class="small muted">Família:</span><select id="ps-fam" aria-label="Família de abordagens"><option value="">Todas</option>${arr(PSX.familias).map(f=>`<option value="${f.id}" ${PS_ST.fam===f.id?'selected':''}>${esc(f.nome)}</option>`).join('')}</select>${chip('fav','1','Só favoritos',PS_ST.fav)}<button type="button" class="fchip limpa" id="ps-limpa">Limpar filtros</button><span class="small muted" id="ps-n" aria-live="polite"></span></div>
-    </details>
-    <details class="como"><summary>Como ler os níveis de evidência</summary><p>${Object.entries(EVID_T).map(([k,v])=>`<b>${k}</b>: ${esc(v)} (${esc(EVID_D[k])})`).join('. ')}. O nível vale para cada indicação e população, e não para a abordagem inteira. O filtro considera a indicação escolhida.</p></details>
-   </div>
-   <div id="ps-out"></div>`;
-  const out=document.getElementById('ps-out');
-  const pintar=()=>{ const rs=psFiltrar(); out.innerHTML=rs.length?`<div class="ps-cards">${rs.map(psCard).join('')}</div>`:'<div class="panel empty">Nenhuma abordagem encontrada com esses filtros. Remova um filtro ou tente outro termo.</div>'; document.getElementById('ps-n').textContent=`${rs.length} ${rs.length===1?'abordagem':'abordagens'}`; };
-  pintar();
-  document.getElementById('ps-q').addEventListener('input',e=>{ PS_ST.q=e.target.value; pintar(); });
-  document.getElementById('ps-fam').onchange=e=>{ PS_ST.fam=e.target.value; pintar(); };
-  M.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{ const k=b.dataset.f,v=b.dataset.v; if(k==='fav') PS_ST.fav=!PS_ST.fav; else PS_ST[k]=v; M.querySelectorAll(`[data-f="${k}"]`).forEach(x=>{ const on=k==='fav'?PS_ST.fav:(x.dataset.v===PS_ST[k]); x.classList.toggle('on',on); x.setAttribute('aria-pressed',String(on)); }); pintar(); });
-  document.getElementById('ps-limpa').onclick=()=>{ PS_ST.q='';PS_ST.ind=PS_ST.fmt=PS_ST.ev=PS_ST.fam='';PS_ST.fav=false; renderPsicoterapias(''); };
-  out.addEventListener('click',e=>{
-    const f=e.target.closest('[data-fav]'); if(f){ e.preventDefault(); psToggleFav(f.dataset.fav); pintar(); return; }
-    const c=e.target.closest('[data-cmp]'); if(c){ e.preventDefault(); psToggleCmp(c.dataset.cmp); pintar(); }
-  });
-  document.title='Psicoterapias · Guia de Psicofármacos';
+  return psRenderLista();
 }
 function psToggleCmp(id){
   if(S.pcmp.includes(id)){ S.pcmp=S.pcmp.filter(x=>x!==id); toast('Removida do comparador'); }
@@ -253,18 +194,17 @@ function renderPsicoterapia(arg){
   M.innerHTML=`<div class="ficha ps-ficha">
    <nav class="toc" id="toc" aria-label="Seções da abordagem">${[['resumo','Em resumo']].concat(ord).map(([k,t])=>`<a href="#psicoterapia-${m.id}" data-s="${k}">${t}</a>`).join('')}</nav>
    <article>
-    <header class="fhead">
-      <div class="fh-id"><div class="tags fh-cls"><a class="chip cls" style="--cc:var(--accent)" href="#psicoterapias"><span class="dot"></span>${esc((PS_FAM[m.familia]||{}).nome||'Psicoterapias')}</a>${psFmtChips(c.formatos)}</div>
+    <header class="fhead fhead2 fh-ps">
+      <div class="fh-id">
+        <div class="fh-cls"><span class="fh-pt" aria-hidden="true"></span><a href="#psicoterapias?fam=${esc(m.familia)}">${esc((PS_FAM[m.familia]||{}).nome||'Psicoterapias')}</a></div>
         <h1>${esc(m.nome)}</h1>
-        ${arr(m.siglas).length||arr(m.sinonimos).length?`<div class="brands">${esc(arr(m.siglas).concat(arr(m.sinonimos)).join(' · '))}</div>`:''}
-        <div class="tags">${psEv(psBest(m))}${psSusBadge(m)}<span class="badge">${arr(m.tecnicas).length} técnicas</span><span class="badge">${mats.length} materiais para imprimir</span></div>
-      </div>
-      <div class="factions noprint">
-        <div class="fa-g"><button class="btn ${fav?'on':''}" id="b-fav">${fav?I.star:I.staro}${fav?'Favorita':'Favoritar'}</button>
-        <button class="btn ${inC?'on':''}" id="b-cmp">${I.cols}${inC?'No comparador':'Comparar'}</button>
-        <a class="btn" href="#psicoterapias-comparar">${I.scale}Abrir comparador${S.pcmp.length?` (${S.pcmp.length})`:''}</a></div>
-        <div class="fa-g fa-x"><button class="btn" id="b-card" title="Resumo, técnicas, consulta breve e combinações em uma página">${I.pdf}Cartão (1 pág.)</button>
-        <button class="btn" id="b-pdf" title="Página inteira em PDF">${I.pdf}PDF completo</button>${mats.length?`<button class="btn" id="b-mats" title="Todos os materiais para imprimir em um PDF">${I.dl}Materiais (PDF)</button>`:''}</div>
+        ${arr(m.siglas).length||arr(m.sinonimos).length?`<p class="brands">${esc(arr(m.siglas).concat(arr(m.sinonimos)).join(', '))}</p>`:''}
+        <div class="fh-tags">${psEv(psBest(m))}${psSusBadge(m)}${arr(c.formatos).length?`<span class="fh-t">${esc(arr(c.formatos).map(x=>String(PS_FMT[x]||x).toLowerCase()).join(', ').replace(/^./,x=>x.toUpperCase()))}</span>`:''}<span class="fh-t">${arr(m.tecnicas).length} técnicas e ${mats.length} materiais para imprimir</span></div>
+        <div class="factions noprint">
+          <button class="btn ${fav?'on':''}" id="b-fav" aria-pressed="${fav}">${fav?I.star:I.staro}<span>${fav?'Favorita':'Favoritar'}</span></button>
+          <button class="btn ${inC?'on':''}" id="b-cmp" aria-pressed="${inC}">${inC?'Na comparação':'Comparar'}</button>
+          ${impMenuHTML([['b-card','Cartão de 1 página','Resumo, técnicas, consulta breve e combinações'],['b-pdf','PDF completo','A página inteira']].concat(mats.length?[['b-mats','Materiais em PDF',`Os ${mats.length} materiais para o paciente`]]:[]))}
+        </div>
       </div>
     </header>
     <section class="resumo-cl ps-resumo" id="s-resumo"><h2><span class="num">··</span>Em resumo</h2>
@@ -284,6 +224,7 @@ function renderPsicoterapia(arg){
   document.getElementById('b-pdf').onclick=()=>exportarPDF(m);
   document.getElementById('b-card').onclick=()=>psExportarCartao(m);
   const bm=document.getElementById('b-mats'); if(bm) bm.onclick=()=>psMatAllPDF(m.id);
+  impMenuLiga();
   M.onclick=e=>{
     const t=e.target.closest('[data-tabre]'); if(t){ M.querySelectorAll('details.ps-tec').forEach(d=>d.open=t.dataset.tabre==='1'); return; }
     const mt=e.target.closest('[data-mt]'); if(mt){ e.preventDefault(); psMatAcao(mt.dataset.mt,mt.dataset.m,mt.dataset.x); return; }
@@ -427,11 +368,11 @@ function psRenderComparar(){
   ];
   const sug=PS_SUGCMP.map(g=>g.filter(id=>PSMid[id])).filter(g=>g.length>=2);
   M.innerHTML=`<div class="page-h"><h1>Psicoterapias</h1><p>Compare até três abordagens lado a lado. A comparação fica salva neste navegador.</p></div>${psNav('comparar')}
-    <div id="ps-pk"></div>
+    ${cmpCaixas(PSM,S.pcmp,3,'data-ck','abordagens')}
     <div class="sel">${ms.map(m=>`<span class="chip" style="--cc:var(--accent)"><span class="dot"></span><a href="#psicoterapia-${m.id}" style="color:inherit;text-decoration:none">${esc(m.nome)}</a><button data-rm="${m.id}" aria-label="Remover ${esc(m.nome)}">×</button></span>`).join('')}</div>
-    ${ms.length<2?`<div class="panel empty">Adicione pelo menos duas abordagens. Sugestões: ${sug.map(g=>`<a href="#psicoterapias-comparar" data-set="${g.join(',')}">${g.map(id=>esc(psSigla(PSMid[id]))).join(' × ')}</a>`).join(' · ')}<p class="small">Também é possível adicionar pelo botão Comparar em cada abordagem.</p></div>`:
+    ${ms.length<2?`<div class="panel empty">Adicione pelo menos duas abordagens. Exemplos prontos: ${sug.map(g=>`<a href="#psicoterapias-comparar" data-set="${g.join(',')}">${g.map(id=>esc(psSigla(PSMid[id]))).join(' × ')}</a>`).join(' · ')}</div>`:
     `<p class="small muted cmp-dica">Deslize a tabela para o lado para ver todas as abordagens. A primeira coluna fica fixa.</p><div class="scroll-x cmp-wrap"><table class="cmp ps-cmp"><thead><tr><th></th>${ms.map(m=>`<th><a href="#psicoterapia-${m.id}" style="color:inherit">${esc(m.nome)}</a></th>`).join('')}</tr></thead><tbody>${linhas.map(([l,fn])=>`<tr><th>${l}</th>${ms.map(m=>`<td>${fn(m)||''}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`}`;
-  psPicker(document.getElementById('ps-pk'),m=>{ if(!S.pcmp.includes(m.id)){ if(S.pcmp.length>=3){ S.pcmp.shift(); toast('Comparador com até 3 abordagens: a mais antiga saiu'); } S.pcmp.push(m.id); psSaveCmp(); psRenderComparar(); } });
+  M.querySelectorAll('[data-ck]').forEach(c=>c.onchange=()=>{ const id=c.dataset.ck; if(c.checked){ if(!S.pcmp.includes(id)){ if(S.pcmp.length>=3){ S.pcmp.shift(); toast('Até 3 abordagens: a mais antiga saiu'); } S.pcmp.push(id); } } else S.pcmp=S.pcmp.filter(x=>x!==id); psSaveCmp(); psRenderComparar(); const d=M.querySelector('.cmp-cx'); if(d) d.open=true; });
   M.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{ S.pcmp=S.pcmp.filter(x=>x!==b.dataset.rm); psSaveCmp(); psRenderComparar(); });
   M.querySelectorAll('[data-set]').forEach(a=>a.onclick=e=>{ e.preventDefault(); S.pcmp=a.dataset.set.split(',').filter(id=>PSMid[id]).slice(0,3); psSaveCmp(); psRenderComparar(); });
   document.title='Comparar psicoterapias · Guia de Psicofármacos';
@@ -440,34 +381,6 @@ function psRenderComparar(){
 /* ---------- QUAL ABORDAGEM INDICAR? ---------- */
 const PS_DEC={aba:'diag',cond:''};
 const psEvCond=(m,c)=>{ const l=arr(m.indicacoes).filter(i=>i.condicao===c).sort((a,b)=>EV_ORD.indexOf(a.evidencia)-EV_ORD.indexOf(b.evidencia)); return l[0]; };
-function psRenderDecisao(extra){
-  const M=document.getElementById('main'); const dec=PSI.decisao||{diagnosticos:[],por_perfil:[]};
-  const dg=arr(dec.diagnosticos), pf=arr(dec.por_perfil);
-  if(extra){ if(extra==='perfil') PS_DEC.aba='perfil'; else { const d=dg.find(x=>slugCond(x.condicao)===extra); if(d){ PS_DEC.aba='diag'; PS_DEC.cond=d.condicao; } } }
-  const item=(x,cond,cls)=>{ const m=PSMid[x.id]; if(!m) return ''; const ic=(cond&&cls!=='c')?psEvCond(m,cond):null; return `<li class="${cls}"><div class="ps-di-h"><a href="#psicoterapia-${m.id}"><b>${esc(m.nome)}</b></a>${ic?psEv(ic.evidencia):''}</div>${x.porque?`<p>${md(x.porque)}</p>`:''}</li>`; };
-  const DG_AREA={'Humor':'Humor','Ansiedade':'Ansiedade, TOC e trauma','Sono':'Sono','Personalidade':'Personalidade e autolesão','Alimentar':'Transtornos alimentares','Psicose':'Psicoses','Neurodesenvolvimento':'Neurodesenvolvimento','Substâncias':'Dependências','Dor':'Dor e sintomas somáticos'};
-  const DG_FIX={'Autolesão':'Personalidade','Transtornos de personalidade':'Personalidade','Transtorno de sintomas somáticos':'Dor'};
-  const dgArea=d=>{ const a=DG_FIX[d.condicao]||((D.condicoes||{})[d.condicao]||{}).area; return DG_AREA[a]||'Outros quadros'; };
-  const dgG=[]; dg.forEach(d=>{ const a=dgArea(d); let g=dgG.find(x=>x[0]===a); if(!g){ g=[a,[]]; dgG.push(g); } g[1].push(d); });
-  { const i=dgG.findIndex(x=>x[0]==='Outros quadros'); if(i>-1) dgG.push(dgG.splice(i,1)[0]); }
-  const col=(t,l,cond,cls)=>arr(l).length?`<div class="ps-dcol ${cls}"><h4>${t}</h4><ul>${arr(l).map(x=>item(x,cond,cls)).join('')}</ul></div>`:'';
-  const diagHTML=()=>{
-    const d=dg.find(x=>x.condicao===PS_DEC.cond);
-    if(!d) return `<p class="muted" style="margin:14px 0 10px">Escolha um diagnóstico para ver, por perfil do paciente, a abordagem de primeira linha, as alternativas e o que evitar.</p><div class="ps-didx">${dgG.map(([a,l])=>`<section><h3>${esc(a)}</h3>${l.map(x=>`<button type="button" data-cond="${esc(x.condicao)}">${esc(x.condicao)}</button>`).join('')}</section>`).join('')}</div>`;
-    return `<article class="ps-diag"><div class="ps-diag-h"><h2>${esc(d.condicao)}</h2>${COND[d.condicao]?`<a class="small" href="#condicao-${slugCond(d.condicao)}">Ver psicofármacos para ${esc(d.condicao)}</a>`:''}</div>
-      ${d.resumo?`<p>${md(d.resumo)}</p>`:''}${d.alerta?`<div class="callout"><h3>Atenção</h3><p>${md(d.alerta)}</p></div>`:''}
-      ${arr(d.perfis).map(p=>`<section class="ps-perfil"><h3>${esc(p.perfil)}</h3>${p.descricao?`<p class="muted">${md(p.descricao)}</p>`:''}<div class="ps-dcols">${col('Primeira linha',p.primeira_linha,d.condicao,'a')}${col('Alternativas',p.alternativas,d.condicao,'b')}${col('Evitar ou não indicado',p.evitar,d.condicao,'c')}</div>${p.farmaco?`<p class="ps-dfar"><b>E o psicofármaco?</b> ${md(p.farmaco)}</p>`:''}</section>`).join('')}</article>`;
-  };
-  const perfHTML=()=>pf.length?`<div class="ps-perfs">${pf.map(p=>`<article class="ps-pcard"><h3>${esc(p.nome)}</h3><p>${md(p.texto)}</p><ul class="ps-dl1">${arr(p.sugestoes).map(x=>{ const m=PSMid[x.id]; return m?`<li><a href="#psicoterapia-${m.id}"><b>${esc(m.nome)}</b></a>${x.porque?`: ${md(x.porque)}`:''}</li>`:''; }).join('')}</ul>${arr(p.cuidados).length?`<div class="callout"><h3>Cuidados</h3>${lista(p.cuidados)}</div>`:''}</article>`).join('')}</div>`:'<div class="panel empty">Os perfis ainda não foram carregados.</div>';
-  M.innerHTML=`<div class="page-h"><h1>Psicoterapias</h1><p>${esc(dec.introducao||'Qual abordagem indicar? Escolha pelo diagnóstico ou pelo perfil do paciente.')}</p></div>${psNav('decisao')}
-    <div class="ps-dtabs noprint" role="tablist"><button type="button" class="fchip ${PS_DEC.aba==='diag'?'on':''}" data-aba="diag" role="tab" aria-selected="${PS_DEC.aba==='diag'}">Por diagnóstico</button><button type="button" class="fchip ${PS_DEC.aba==='perfil'?'on':''}" data-aba="perfil" role="tab" aria-selected="${PS_DEC.aba==='perfil'}">Por perfil do paciente</button></div>
-    ${PS_DEC.aba==='diag'?`<div class="fbar ps-dsel noprint"><label for="ps-dsel">Diagnóstico</label><select id="ps-dsel"><option value="">Escolher diagnóstico (${dg.length})</option>${dgG.map(([a,l])=>`<optgroup label="${esc(a)}">${l.map(x=>`<option value="${esc(x.condicao)}" ${PS_DEC.cond===x.condicao?'selected':''}>${esc(x.condicao)}</option>`).join('')}</optgroup>`).join('')}</select>${PS_DEC.cond?`<button type="button" class="btn" id="ps-dtodos">Ver todos os diagnósticos</button>`:''}</div><div id="ps-dout">${diagHTML()}</div>`:`<div id="ps-dout">${perfHTML()}</div>`}
-    <p class="small muted" style="margin-top:14px">A indicação final depende da avaliação clínica, da preferência do paciente, da gravidade, da comorbidade e do que existe disponível na rede. Este quadro orienta a decisão e não a substitui.</p>`;
-  M.querySelectorAll('[data-aba]').forEach(b=>b.onclick=()=>{ PS_DEC.aba=b.dataset.aba; psRenderDecisao(); });
-  { const sl=document.getElementById('ps-dsel'); if(sl) sl.onchange=()=>{ PS_DEC.cond=sl.value; psRenderDecisao(); }; const bt=document.getElementById('ps-dtodos'); if(bt) bt.onclick=()=>{ PS_DEC.cond=''; psRenderDecisao(); }; }
-  M.querySelectorAll('[data-cond]').forEach(b=>b.onclick=()=>{ PS_DEC.cond=b.dataset.cond; psRenderDecisao(); window.scrollTo({top:M.querySelector('.fbar').getBoundingClientRect().top+window.scrollY-120}); });
-  document.title='Qual abordagem indicar? · Psicoterapias · Guia de Psicofármacos';
-}
 
 /* ---------- PSICOTERAPIA + PSICOFÁRMACO ---------- */
 const PS_CB=[]; PSM.forEach(m=>arr((m.farmaco||{}).combinacoes).forEach(c=>PS_CB.push({m,c})));

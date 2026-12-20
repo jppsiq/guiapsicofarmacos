@@ -1,7 +1,7 @@
 /* ---------- placeholders das buscas: o texto mais longo que cabe inteiro no campo ---------- */
 const PH_OPC={
   q:['Buscar fármaco, condição, efeito adverso ou técnica','Buscar fármaco, condição ou técnica','Buscar no guia'],
-  hq:['Buscar fármaco, nome comercial, condição, efeito adverso ou psicoterapia','Buscar fármaco, condição ou efeito adverso','Fármaco, condição ou sintoma','Buscar no guia']
+  hq:['Buscar fármaco, condição, efeito adverso ou técnica','Buscar fármaco, condição ou técnica','Buscar no guia']
 };
 let phCtx=null;
 function ajustaPlaceholders(){

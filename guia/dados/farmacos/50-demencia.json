@@ -829,7 +829,16 @@
       "PCDT Doença de Alzheimer (MS)",
       "Stahl SM. Prescriber’s Guide: Stahl’s Essential Psychopharmacology, 6.ª ed. Cambridge University Press, 2017",
       "Maudsley 15.ª ed."
-    ]
+    ],
+    "teto_risco": {
+      "dose": 16,
+      "unidade": "mg/dia",
+      "grupos": [
+        "insuficiência renal moderada",
+        "insuficiência hepática moderada"
+      ],
+      "fonte": "Bula Reminyl ER (Anvisa); ficha: dose máxima e populações especiais"
+    }
   },
   {
     "id": "memantina",
@@ -1084,7 +1093,15 @@
       "Maudsley 15.ª ed.",
       "NICE NG97",
       "Bula Ebix solução oral (Anvisa)"
-    ]
+    ],
+    "teto_risco": {
+      "dose": 10,
+      "unidade": "mg/dia",
+      "grupos": [
+        "clearance de 5 a 29 mL/min"
+      ],
+      "fonte": "Bula Ebix (Anvisa); ficha: dose máxima e populações especiais"
+    }
   },
   {
     "id": "donanemabe",

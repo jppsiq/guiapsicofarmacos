@@ -25,7 +25,7 @@ function renderSobre(){
   M.innerHTML=`<div class="page-h"><h1>Sobre o guia</h1><p>${esc(S0.lead||'')}</p></div>
   <nav class="sb-nav" aria-label="Nesta página"><a href="#sb-oque">O que é</a><a href="#sb-ler">Como ler as fichas</a><a href="#sb-fontes">Fontes</a><a href="#sb-limites">Limites de uso</a><a href="#sb-uso">No dia a dia</a></nav>
   <section class="sb-sec" id="sb-oque"><h2 class="sb-h">O que é</h2>
-    <div class="sb-g3">${arr(S0.destaques).map(x=>`<div class="sb-c"><h3 class="sb-ct">${esc(x.t)}</h3><p class="sb-p">${esc(x.d)}</p></div>`).join('')}</div>
+    <div class="sb-g3">${arr(S0.destaques).map(x=>`<div class="sb-c"><h3 class="sb-ct">${esc(x.t)}</h3><p class="sb-p">${esc(x.d)}</p></div>`).join('')}<div class="sb-c"><h3 class="sb-ct">Como usar</h3><p class="sb-p">Busque pelo nome, pela condição ou pelo efeito adverso. Use as ferramentas para combinações, trocas e equivalências, e imprima o cartão de uma página ou a ficha para o paciente.</p></div></div>
     <div class="sb-conta">${contas.filter(c=>c[0]).map(([n,t,h])=>`<a href="${h}"><b class="mono">${n}</b><span>${t}</span></a>`).join('')}</div>
     <p class="sb-p sb-ferr">Ferramentas: <a href="#interacoes">verificar interações</a> (com calculadora de QTc), <a href="#comparar">comparar fármacos</a>, <a href="#trocas">guia de trocas</a> e <a href="#equivalencias">equivalência de doses</a>.</p>
   </section>
@@ -35,7 +35,6 @@ function renderSobre(){
     <p class="sb-rev">Revisão dos dados: <b>${esc(D.meta.revisao||'')}</b>.</p>
   </section>
   <section class="sb-sec" id="sb-limites"><h2 class="sb-h">Limites de uso</h2>
-    <p class="sb-aviso">${esc(AVISO_TXT)}</p>
     <ul class="sb-lim">${arr(S0.limites).map(t=>`<li>${I.alert||''}<span>${esc(t)}</span></li>`).join('')}</ul>
   </section>
   <section class="sb-sec" id="sb-uso"><h2 class="sb-h">No dia a dia</h2>

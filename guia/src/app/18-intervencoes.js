@@ -15,7 +15,7 @@ const IV_SIT = IVX.situacoes || {};
 const IV_FILTROS = arr(IVX.filtros_transtorno);
 const IV_COMUM = Object.fromEntries(arr(IVD.compartilhados).map(c=>[c.id,c]));
 const IV_DEC = arr(IVD.decisao);
-const IV_ST = {q:'',grp:'',tr:'',sit:'',fav:false};
+const IV_ST = {q:'',grp:'',tr:'',cond:'',sit:'',ev:'',fav:false};
 const IV_STATUS = {aprovada:'Indicação reconhecida no Brasil',diretriz:'Recomendada em diretrizes','off-label':'Off-label',investigacional:'Investigacional'};
 const IV_ACAO = {manter:'Manter',reduzir:'Reduzir',suspender:'Suspender',ajustar:'Ajustar',evitar:'Evitar',monitorar:'Monitorar'};
 const IV_ACAO_G = {manter:'leve',monitorar:'leve',ajustar:'moderada',reduzir:'moderada',suspender:'grave',evitar:'grave'};
@@ -31,7 +31,7 @@ function ivToggleCmp(id){
   else { if(S.icmp.length>=4){ S.icmp.shift(); toast('Comparador com até 4 intervenções: a mais antiga saiu'); } else toast('Adicionada ao comparador'); S.icmp.push(id); }
   store.set('icmp',S.icmp);
 }
-const ivSit = (m,longo) => { const s=IV_SIT[m.situacao]||{}; return `<span class="badge iv-sit s${esc(m.situacao)}" title="${esc(s.descricao||'')}">${esc(longo?(s.nome||m.situacao):(s.curto||s.nome||m.situacao))}</span>`; };
+const ivSit = (m,longo) => { const s=IV_SIT[m.situacao]||{}; return `<span class="sit" title="${esc(s.descricao||'')}"><span class="sit-pt s${esc(m.situacao)}" aria-hidden="true"></span>${esc(longo?(s.nome||m.situacao):(s.curto||s.nome||m.situacao))}</span>`; };
 const ivGrp = m => (IV_GRP[m.grupo]||{}).nome||'';
 const ivNome = m => m.nome_curto||arr(m.siglas)[0]||m.nome;
 const ivInds = m => arr(m.indicacoes).filter(i=>i.papel!=='X');
@@ -96,34 +96,6 @@ function ivNav(a){
   const t=[['','Intervenções'],['decisao','Quando indicar?'],['comparar','Comparar'+(S.icmp.length?` (${S.icmp.length})`:'')],['preparo','Preparo de medicação'],['materiais','Materiais para imprimir']];
   return `<nav class="ps-sub noprint" aria-label="Seções de Psiquiatria intervencionista">${t.map(([k,l])=>`<a href="#intervencoes${k?'-'+k:''}" ${(a||'')===k?'aria-current="page"':''}>${l}</a>`).join('')}</nav>`;
 }
-function ivFiltrar(){
-  const terms=norm(IV_ST.q).trim().split(/\s+/).filter(Boolean);
-  const conds=IV_ST.tr?new Set((IV_FILTROS.find(x=>x.id===IV_ST.tr)||{condicoes:[]}).condicoes):null;
-  let rs=IVM.filter(m=>{
-    if(IV_ST.grp&&m.grupo!==IV_ST.grp) return false;
-    if(IV_ST.sit&&m.situacao!==IV_ST.sit) return false;
-    if(IV_ST.fav&&!ivIsFav(m.id)) return false;
-    if(conds&&!ivInds(m).some(i=>conds.has(i.condicao))) return false;
-    if(terms.length&&!terms.every(w=>m._busca.includes(w))) return false;
-    return true;
-  });
-  if(conds){ const sc=m=>Math.min(...ivInds(m).filter(i=>conds.has(i.condicao)).map(i=>EV_ORD.indexOf(i.evidencia)*10+PAPEL_ORD.indexOf(i.papel))); rs=rs.slice().sort((a,b)=>sc(a)-sc(b)); }
-  return rs;
-}
-function ivCard(m){
-  const conds=IV_ST.tr?new Set((IV_FILTROS.find(x=>x.id===IV_ST.tr)||{condicoes:[]}).condicoes):null;
-  let ind=ivInds(m); if(conds) ind=ind.filter(i=>conds.has(i.condicao)).concat(ind.filter(i=>!conds.has(i.condicao)));
-  const vistos=new Set(); const top=ind.filter(i=>{ if(vistos.has(i.condicao)) return false; vistos.add(i.condicao); return true; }).slice(0,4);
-  const fav=ivIsFav(m.id), cmp=S.icmp.includes(m.id);
-  return `<article class="ps-card iv-card s${esc(m.situacao)}"><a class="ps-card-a" href="#intervencao-${m.id}">
-    <span class="ps-fam">${esc(ivGrp(m))}</span>
-    <h3>${esc(m.nome)}</h3>
-    <p>${esc((m.resumo||{}).uma_frase||'')}</p>
-    <ul class="ps-ind">${top.map(i=>`<li><span>${esc(i.condicao)}</span>${psEv(i.evidencia)}</li>`).join('')}</ul>
-    <div class="ps-meta">${ivSit(m)}</div>
-    <div class="ps-cnt small muted">${arr(m.figuras).length} ${arr(m.figuras).length===1?'figura':'figuras'} · ${ivMats(m).length} materiais para imprimir</div></a>
-    <div class="ps-card-act noprint"><button type="button" class="iconbtn ps-fav ${fav?'on':''}" data-fav="${m.id}" aria-pressed="${fav}" aria-label="${fav?'Remover dos favoritos':'Favoritar'} ${esc(m.nome)}" title="${fav?'Remover dos favoritos':'Favoritar'}">${fav?I.star:I.staro}</button><button type="button" class="iconbtn ps-cmpb ${cmp?'on':''}" data-cmp="${m.id}" aria-pressed="${cmp}" aria-label="${cmp?'Remover da comparação':'Comparar'} ${esc(m.nome)}" title="${cmp?'Remover da comparação':'Adicionar ao comparador (até 4)'}">${I.cols}</button></div></article>`;
-}
 function renderIntervencoes(arg){
   const [sub,extra]=String(arg||'').split('--');
   if(sub==='decisao') return ivRenderDecisao(extra);
@@ -131,38 +103,7 @@ function renderIntervencoes(arg){
   if(sub==='materiais') return ivRenderMateriais();
   if(sub==='preparo') return ivRenderPreparo(extra);
   if(sub==='figuras') return ivRenderFiguras();
-  const M=document.getElementById('main');
-  const nfig=IVM.reduce((s,m)=>s+arr(m.figuras).length,0), nmat=IVM.reduce((s,m)=>s+ivMats(m).length,0);
-  const cnt=id=>{ const f=IV_FILTROS.find(x=>x.id===id); const s=new Set(f.condicoes); return IVM.filter(m=>ivInds(m).some(i=>s.has(i.condicao))).length; };
-  const chip=(k,v,l,on)=>`<button type="button" class="fchip ${on?'on':''}" data-f="${k}" data-v="${esc(v)}" aria-pressed="${!!on}">${l}</button>`;
-  const nat=(IV_ST.grp?1:0)+(IV_ST.tr?1:0)+(IV_ST.sit?1:0)+(IV_ST.fav?1:0);
-  M.innerHTML=`<div class="page-h"><h1>Psiquiatria intervencionista</h1><p>${IVM.length} intervenções, ${nfig} figuras e ${nmat} materiais para imprimir. Cada ficha responde: como funciona, quando indicar, como é feita, o que monitorar e como conversar com o paciente, com a situação regulatória no Brasil.</p></div>
-   ${ivNav('')}
-   <div class="ps-filtros noprint">
-    <div class="cfiltro"><input id="iv-q" type="search" placeholder="Buscar intervenção, transtorno, efeito adverso ou material (ex.: catatonia, theta burst, dissociação)" autocomplete="off" aria-label="Buscar em Psiquiatria intervencionista" value="${esc(IV_ST.q)}"></div>
-    <details class="ps-fdet" ${window.innerWidth>700||nat?'open':''}><summary>Filtros${nat?` (${nat} ativos)`:''}</summary>
-    <div class="fbar" role="group" aria-label="Grupo de técnicas"><span class="small muted">Técnica:</span>${chip('grp','','Todas',!IV_ST.grp)}${arr(IVX.grupos).filter(g=>IVM.some(m=>m.grupo===g.id)).map(g=>chip('grp',g.id,esc(g.curto||g.nome),IV_ST.grp===g.id)).join('')}</div>
-    <div class="fbar" role="group" aria-label="Transtorno"><span class="small muted">Transtorno:</span>${chip('tr','','Todos',!IV_ST.tr)}${IV_FILTROS.filter(f=>cnt(f.id)>0).map(f=>chip('tr',f.id,`${esc(f.nome)} <span class="muted">${cnt(f.id)}</span>`,IV_ST.tr===f.id)).join('')}</div>
-    <div class="fbar" role="group" aria-label="Situação no Brasil"><span class="small muted">No Brasil:</span>${chip('sit','','Qualquer',!IV_ST.sit)}${Object.entries(IV_SIT).map(([k,s])=>chip('sit',k,esc(s.curto||s.nome),IV_ST.sit===k)).join('')}${chip('fav','1','Só favoritos',IV_ST.fav)}<button type="button" class="fchip limpa" id="iv-limpa">Limpar filtros</button><span class="small muted" id="iv-n" aria-live="polite"></span></div>
-    </details>
-    <details class="como"><summary>Como ler a situação no Brasil e os níveis de evidência</summary><p>${Object.values(IV_SIT).map(s=>`<b>${esc(s.nome)}</b>: ${esc(s.descricao||'')}`).join(' ')}</p><p>${Object.entries(EVID_T).map(([k,v])=>`<b>${k}</b>: ${esc(v)} (${esc(EVID_D[k])})`).join('. ')}. O nível vale para cada indicação, e não para a técnica inteira.</p></details>
-   </div>
-   <div id="iv-out"></div>`;
-  const out=document.getElementById('iv-out');
-  const pintar=()=>{ const rs=ivFiltrar();
-    if(!rs.length){ out.innerHTML='<div class="panel empty">Nenhuma intervenção encontrada com esses filtros. Remova um filtro ou tente outro termo.</div>'; }
-    else if(IV_ST.q||IV_ST.tr||IV_ST.sit||IV_ST.fav||IV_ST.grp){ out.innerHTML=`<div class="ps-cards">${rs.map(ivCard).join('')}</div>`; }
-    else { out.innerHTML=arr(IVX.grupos).map(g=>{ const l=rs.filter(m=>m.grupo===g.id); return l.length?`<section class="iv-grupo"><h2 class="sec">${esc(g.nome)}</h2>${g.resumo?`<p class="small muted iv-grupo-r">${esc(g.resumo)}</p>`:''}<div class="ps-cards">${l.map(ivCard).join('')}</div></section>`:''; }).join(''); }
-    document.getElementById('iv-n').textContent=`${rs.length} ${rs.length===1?'intervenção':'intervenções'}`; };
-  pintar();
-  document.getElementById('iv-q').addEventListener('input',e=>{ IV_ST.q=e.target.value; pintar(); });
-  M.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{ const k=b.dataset.f,v=b.dataset.v; if(k==='fav') IV_ST.fav=!IV_ST.fav; else IV_ST[k]=v; M.querySelectorAll(`[data-f="${k}"]`).forEach(x=>{ const on=k==='fav'?IV_ST.fav:(x.dataset.v===IV_ST[k]); x.classList.toggle('on',on); x.setAttribute('aria-pressed',String(on)); }); pintar(); });
-  document.getElementById('iv-limpa').onclick=()=>{ IV_ST.q='';IV_ST.grp=IV_ST.tr=IV_ST.sit='';IV_ST.fav=false; renderIntervencoes(''); };
-  out.addEventListener('click',e=>{
-    const f=e.target.closest('[data-fav]'); if(f){ e.preventDefault(); ivToggleFav(f.dataset.fav); pintar(); return; }
-    const c=e.target.closest('[data-cmp]'); if(c){ e.preventDefault(); ivToggleCmp(c.dataset.cmp); pintar(); }
-  });
-  document.title='Psiquiatria intervencionista · Guia de Psicofármacos';
+  return ivRenderLista();
 }
 
 /* ---------- FICHA DE UMA INTERVENÇÃO ---------- */
@@ -241,18 +182,17 @@ function renderIntervencao(arg){
   M.innerHTML=`<div class="ficha ps-ficha iv-ficha">
    <nav class="toc" id="toc" aria-label="Seções da intervenção">${[['resumo','Em resumo']].concat(ord).map(([k,t])=>`<a href="#intervencao-${m.id}" data-s="${k}">${t}</a>`).join('')}</nav>
    <article>
-    <header class="fhead">
-      <div class="fh-id"><div class="tags fh-cls"><a class="chip cls" style="--cc:var(--accent)" href="#intervencoes"><span class="dot"></span>${esc(ivGrp(m)||'Psiquiatria intervencionista')}</a></div>
+    <header class="fhead fhead2 fh-ps">
+      <div class="fh-id">
+        <div class="fh-cls"><span class="fh-pt" aria-hidden="true"></span><a href="#intervencoes?grp=${esc(m.grupo)}">${esc(ivGrp(m)||'Psiquiatria intervencionista')}</a></div>
         <h1>${esc(m.nome)}</h1>
-        ${arr(m.siglas).length||arr(m.sinonimos).length?`<div class="brands">${esc(arr(m.siglas).concat(arr(m.sinonimos)).join(' · '))}</div>`:''}
-        <div class="tags">${ivSit(m,true)}${psEv(ivBest(m))}<span class="badge">${arr(m.figuras).length} figuras</span><span class="badge">${mats.length} materiais para imprimir</span></div>
-      </div>
-      <div class="factions noprint">
-        <div class="fa-g"><button class="btn ${fav?'on':''}" id="b-fav">${fav?I.star:I.staro}${fav?'Favorita':'Favoritar'}</button>
-        <button class="btn ${inC?'on':''}" id="b-cmp">${I.cols}${inC?'No comparador':'Comparar'}</button>
-        <a class="btn" href="#intervencoes-comparar">${I.scale}Abrir comparador${S.icmp.length?` (${S.icmp.length})`:''}</a></div>
-        <div class="fa-g fa-x"><button class="btn" id="b-card" title="Resumo, indicações, parâmetros e pontos-chave em uma página">${I.pdf}Cartão (1 pág.)</button>
-        <button class="btn" id="b-pdf" title="Ficha inteira em PDF, com as figuras">${I.pdf}PDF completo</button>${mats.length?`<button class="btn" id="b-mats" title="Todos os materiais para imprimir em um PDF">${I.dl}Materiais (PDF)</button>`:''}</div>
+        ${arr(m.siglas).length||arr(m.sinonimos).length?`<p class="brands">${esc(arr(m.siglas).concat(arr(m.sinonimos)).join(', '))}</p>`:''}
+        <div class="fh-tags">${ivSit(m,true)}${psEv(ivBest(m))}<span class="fh-t">${arr(m.figuras).length} figuras e ${mats.length} materiais para imprimir</span></div>
+        <div class="factions noprint">
+          <button class="btn ${fav?'on':''}" id="b-fav" aria-pressed="${fav}">${fav?I.star:I.staro}<span>${fav?'Favorita':'Favoritar'}</span></button>
+          <button class="btn ${inC?'on':''}" id="b-cmp" aria-pressed="${inC}">${inC?'Na comparação':'Comparar'}</button>
+          ${impMenuHTML([['b-card','Cartão de 1 página','Resumo, indicações, parâmetros e pontos-chave'],['b-pdf','PDF completo','A ficha inteira, com as figuras']].concat(mats.length?[['b-mats','Materiais em PDF',`Os ${mats.length} materiais para imprimir`]]:[]))}
+        </div>
       </div>
     </header>
     ${m.situacao==='X'?`<div class="warnbox iv-exp"><b>${esc((IV_SIT.X||{}).nome||'Emergente ou experimental')}.</b> ${md(m.situacao_nota||'')}</div>`:''}
@@ -273,6 +213,7 @@ function renderIntervencao(arg){
   document.getElementById('b-pdf').onclick=()=>exportarPDF(m);
   document.getElementById('b-card').onclick=()=>psExportarCartao(m);
   const bm=document.getElementById('b-mats'); if(bm) bm.onclick=()=>psMatAllPDF(m.id);
+  impMenuLiga();
   M.querySelectorAll('[data-tool]').forEach(el=>{ const t=IV_TOOLS[el.dataset.tool]; if(t){ try{ t(el,m); }catch(e){ el.innerHTML=''; } } });
   M.onclick=e=>{
     const t=e.target.closest('[data-ivab]'); if(t){ M.querySelectorAll('details.iv-ea').forEach(d=>d.open=t.dataset.ivab==='1'); return; }
@@ -306,24 +247,16 @@ function ivDecHTML(d,opt){
     <ol class="calg">${arr(d.passos).map((a,i)=>`<li><div class="ca-box"><span class="ca-n">${i+1}</span><div><b>${esc(a.passo||'')}</b><p>${md(a.acao||'')}</p>${arr(a.intervencoes).length?`<div class="ps-links">${arr(a.intervencoes).map(lk).join('')}</div>`:''}</div></div>${a.se_falha&&i<d.passos.length-1?`<div class="ca-seta"><span>${md(a.se_falha)}</span></div>`:a.se_falha?`<div class="ca-fim">${md(a.se_falha)}</div>`:''}</li>`).join('')}</ol>
     ${COND[d.condicao]&&!opt.semTitulo?`<p class="small"><a href="#condicao-${slugCond(d.condicao)}">Abrir a página da condição: ${esc(d.condicao)}</a></p>`:''}</section>`;
 }
-function ivRenderDecisao(extra){
-  const M=document.getElementById('main');
-  M.innerHTML=`<div class="page-h"><h1>Quando indicar uma intervenção?</h1><p>Fluxogramas por condição clínica: em que ponto da conduta cada procedimento entra, o que precisa ter sido tentado antes e o que muda a ordem (gravidade, risco de suicídio, catatonia, psicose, gestação, idade).</p></div>${ivNav('decisao')}
-   <div class="sel noprint">${IV_DEC.map(d=>`<a class="fchip" href="#intervencoes-decisao--${slugCond(d.condicao)}">${esc(d.titulo||d.condicao)}</a>`).join('')}</div>
-   <div class="iv-decs">${IV_DEC.map(d=>ivDecHTML(d)).join('')}</div>`;
-  document.title='Quando indicar · Psiquiatria intervencionista · Guia de Psicofármacos';
-  if(extra){ setTimeout(()=>{ const el=document.getElementById('d-'+extra); if(el) irPara(el); },60); }
-}
 
 /* ---------- COMPARADOR (até 4) ---------- */
 function ivRenderComparar(){
   const M=document.getElementById('main'); const ms=S.icmp.map(id=>IVid[id]).filter(Boolean);
   const linhas=[['Grupo',m=>esc(ivGrp(m))],['Situação no Brasil',m=>ivSit(m,true)],['O que é',m=>md((m.resumo||{}).uma_frase)],['Para quem',m=>md((m.resumo||{}).para_quem)],['Principais indicações',m=>{ const v=new Set(); return ivInds(m).filter(i=>{ if(v.has(i.condicao)) return false; v.add(i.condicao); return true; }).slice(0,5).map(i=>`${esc(i.condicao)} ${psEv(i.evidencia)}`).join('<br>'); }],['Sessões',m=>md((m.comparador||{}).sessoes)],['Duração da sessão',m=>md((m.comparador||{}).duracao)],['Anestesia ou sedação',m=>md((m.comparador||{}).anestesia)],['Início do efeito',m=>md((m.comparador||{}).inicio_efeito)],['Resposta',m=>md((m.comparador||{}).resposta)],['Remissão',m=>md((m.comparador||{}).remissao)],['Durabilidade',m=>md((m.comparador||{}).durabilidade)],['Principais efeitos adversos',m=>arr(m.efeitos_adversos).slice(0,5).map(e=>esc(e.nome)).join('; ')],['Contraindicações absolutas',m=>arr((m.contraindicacoes||{}).absolutas).map(x=>md(x.item)).join('; ')||'Nenhuma absoluta'],['Custo',m=>md((m.comparador||{}).custo)],['Acesso no Brasil',m=>md((m.comparador||{}).acesso)]];
   M.innerHTML=`<div class="page-h"><h1>Comparar intervenções</h1><p>Até quatro intervenções lado a lado: indicações, logística, resposta esperada, riscos e acesso.</p></div>${ivNav('comparar')}
-   <div class="fbar noprint"><span class="small muted">Adicionar:</span><select id="iv-add" aria-label="Adicionar intervenção ao comparador"><option value="">Escolha uma intervenção</option>${IVM.filter(m=>!S.icmp.includes(m.id)).map(m=>`<option value="${m.id}">${esc(m.nome)}</option>`).join('')}</select>${[['Depressão resistente',['ect','emtr-depressao','cetamina','escetamina-intranasal']],['Neuromodulação não invasiva',['emtr-depressao','theta-burst','tdcs']],['TOC refratário',['emt-toc','dbs','neurocirurgia-ablativa']]].filter(([,l])=>l.every(id=>IVid[id])).map(([t,l])=>`<button type="button" class="fchip" data-ex="${l.join(',')}">${esc(t)}</button>`).join('')}${ms.length?'<button type="button" class="fchip limpa" id="iv-clr">Limpar</button>':''}</div>
+   ${cmpCaixas(IVM,S.icmp,4,'data-ck','intervenções')}<div class="fbar noprint"><span class="small muted">Exemplos prontos:</span>${[['Depressão resistente',['ect','emtr-depressao','cetamina','escetamina-intranasal']],['Neuromodulação não invasiva',['emtr-depressao','theta-burst','tdcs']],['TOC refratário',['emt-toc','dbs','neurocirurgia-ablativa']]].filter(([,l])=>l.every(id=>IVid[id])).map(([t,l])=>`<button type="button" class="fchip" data-ex="${l.join(',')}">${esc(t)}</button>`).join('')}${ms.length?'<button type="button" class="fchip limpa" id="iv-clr">Limpar</button>':''}</div>
    ${ms.length<2?'<div class="panel empty">Adicione pelo menos duas intervenções para comparar. Use o seletor acima, um dos exemplos, ou o botão “Comparar” de cada ficha.</div>':''}
    ${ms.length?`<p class="small muted cmp-dica noprint">Deslize a tabela para os lados para ver todas as colunas.</p><div class="scroll-x"><table class="cmp iv-cmp"><thead><tr><th></th>${ms.map(m=>`<th scope="col"><a href="#intervencao-${m.id}">${esc(m.nome)}</a> <button type="button" class="iconbtn noprint" data-rmc="${m.id}" aria-label="Remover ${esc(m.nome)}">×</button></th>`).join('')}</tr></thead><tbody>${linhas.map(([t,fn])=>`<tr><th scope="row">${t}</th>${ms.map(m=>`<td>${fn(m)||'·'}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:''}`;
-  document.getElementById('iv-add').onchange=e=>{ if(e.target.value){ ivToggleCmp(e.target.value); ivRenderComparar(); } };
+  M.querySelectorAll('[data-ck]').forEach(c=>c.onchange=()=>{ const id=c.dataset.ck; if(c.checked!==S.icmp.includes(id)) ivToggleCmp(id); ivRenderComparar(); const d=M.querySelector('.cmp-cx'); if(d) d.open=true; });
   M.querySelectorAll('[data-rmc]').forEach(b=>b.onclick=()=>{ ivToggleCmp(b.dataset.rmc); ivRenderComparar(); });
   M.querySelectorAll('[data-ex]').forEach(b=>b.onclick=()=>{ S.icmp=b.dataset.ex.split(','); store.set('icmp',S.icmp); ivRenderComparar(); });
   const cl=document.getElementById('iv-clr'); if(cl) cl.onclick=()=>{ S.icmp=[]; store.set('icmp',S.icmp); ivRenderComparar(); };

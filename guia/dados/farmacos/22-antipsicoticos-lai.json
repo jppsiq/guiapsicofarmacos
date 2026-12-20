@@ -949,7 +949,15 @@
     "fontes": [
       "Bula Clopixol Acuphase (Anvisa)",
       "Maudsley Prescribing Guidelines 15ª ed."
-    ]
+    ],
+    "teto_risco": {
+      "dose": 100,
+      "unidade": "mg por aplicação",
+      "grupos": [
+        "idosos"
+      ],
+      "fonte": "Bula Clopixol Acuphase (Anvisa); ficha: dose máxima e populações especiais"
+    }
   },
   {
     "id": "pipotiazina-palmitato",

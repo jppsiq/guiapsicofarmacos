@@ -651,7 +651,16 @@
     "fontes": [
       "Bula Prysma (Anvisa)",
       "FDA label Lunesta"
-    ]
+    ],
+    "teto_risco": {
+      "dose": 2,
+      "unidade": "mg",
+      "grupos": [
+        "idosos",
+        "insuficiência hepática grave"
+      ],
+      "fonte": "Bula Prysma (Anvisa); ficha: dose máxima e populações especiais"
+    }
   },
   {
     "id": "buspirona",
@@ -1131,7 +1140,15 @@
       "Bula Hixizine (Anvisa)",
       "EMA PRAC 2015 (hidroxizina e QT)",
       "Guaiana G et al. Cochrane 2010"
-    ]
+    ],
+    "teto_risco": {
+      "dose": 50,
+      "unidade": "mg/dia",
+      "grupos": [
+        "idosos"
+      ],
+      "fonte": "Bula Hixizine (Anvisa); ficha: dose máxima e populações especiais"
+    }
   },
   {
     "id": "prometazina",
@@ -1979,7 +1996,15 @@
       "Anvisa: Dayvigo, novo registro (2025)",
       "Rosenberg R et al. SUNRISE-1. JAMA Netw Open 2019",
       "FDA label Dayvigo"
-    ]
+    ],
+    "teto_risco": {
+      "dose": 5,
+      "unidade": "mg",
+      "grupos": [
+        "insuficiência hepática moderada"
+      ],
+      "fonte": "ficha: dose máxima e populações especiais (bula do produto de referência)"
+    }
   },
   {
     "id": "daridorexanto",

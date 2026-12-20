@@ -31,6 +31,10 @@ function shell(){
         <span><b>Guia de Psicofármacos</b><small>consulta clínica rápida</small></span>
       </a>
       <div class="search">${I.search}<input id="q" type="search" placeholder="${curto?'Buscar no guia':'Buscar fármaco, condição, efeito adverso ou técnica'}" autocomplete="off" aria-label="Buscar no guia" enterkeyhint="search"><kbd class="bx-k" aria-hidden="true">/</kbd></div>
+      <div class="pref"><button class="iconbtn" id="pref-b" aria-label="Preferências" aria-haspopup="true" aria-expanded="false" aria-controls="pref-p"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+        <div class="pref-p" id="pref-p" role="dialog" aria-label="Preferências" hidden><b class="pref-t">Ordem das seções nas fichas</b>
+          <label class="pref-o"><input type="radio" name="fmodo" value="consulta"><span><b>Consulta</b><small>Começa por dose, efeitos adversos, interações e populações especiais: o que se procura no atendimento.</small></span></label>
+          <label class="pref-o"><input type="radio" name="fmodo" value="estudo"><span><b>Estudo</b><small>Segue a ordem de um livro: identificação, mecanismo, farmacocinética e só depois a clínica.</small></span></label></div></div>
       <button class="iconbtn" id="tema" aria-label="Alternar modo escuro"></button>
     </div>
     <nav class="nav" id="nav" aria-label="Navegação principal">${navHTML()}</nav>
@@ -49,6 +53,12 @@ function shell(){
   <button type="button" class="totop noprint" id="totop" aria-label="Voltar ao topo" hidden>${'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>'}</button>`;
   const q=document.getElementById('q');
   bxLiga(q,{tela:bxTela});
+  { const pb=document.getElementById('pref-b'), pp=document.getElementById('pref-p');
+    const fecha=()=>{ pp.hidden=true; pb.setAttribute('aria-expanded','false'); };
+    pb.onclick=e=>{ e.stopPropagation(); const ab=pp.hidden; pp.hidden=!ab; pb.setAttribute('aria-expanded',String(ab)); if(ab){ const m=store.get('fmodo','consulta'); pp.querySelectorAll('input').forEach(i=>{ i.checked=i.value===m; }); (pp.querySelector('input:checked')||pp.querySelector('input')).focus(); } };
+    pp.addEventListener('change',e=>{ if(e.target.name==='fmodo'){ store.set('fmodo',e.target.value); toast(e.target.value==='estudo'?'Fichas na ordem de estudo':'Fichas na ordem de consulta'); if(route().v==='ficha') render(); } });
+    document.addEventListener('click',e=>{ if(!pp.hidden&&!e.target.closest('.pref')) fecha(); });
+    document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&!pp.hidden){ fecha(); pb.focus(); } }); }
   const tb=document.getElementById('tema');
   const setIcon=()=>{ tb.innerHTML = curTheme()==='dark'?I.sun:I.moon; };
   setIcon();
@@ -70,7 +80,7 @@ function shell(){
   window.addEventListener('afterprint',()=>{ document.querySelectorAll('details.fsec,details.ps-mais').forEach(d=>{ d.open=d.dataset.era==='1'; }); });
 }
 function counters(){ document.querySelectorAll('.ncmp').forEach(e=>{ e.textContent=S.cmp.length?`(${S.cmp.length})`:''; }); document.querySelectorAll('.nitx').forEach(e=>{ e.textContent=S.itx.length?(e.classList.contains('nb')?String(S.itx.length):`(${S.itx.length})`):''; }); }
-function route(){ const h=decodeURIComponent(location.hash.slice(1)); if(!h) return {v:'inicio'}; const i=h.indexOf('-'); return i<0?{v:h}:{v:h.slice(0,i),arg:h.slice(i+1)}; }
+function route(){ const h=decodeURIComponent(location.hash.slice(1).split('?')[0]); if(!h) return {v:'inicio'}; const i=h.indexOf('-'); return i<0?{v:h}:{v:h.slice(0,i),arg:h.slice(i+1)}; }
 function render(){
   const r=route(); const M=document.getElementById('main'); temaArea(r); escSair(r);
   document.querySelectorAll('#nav a, #tabbar [data-k]').forEach(a=>{ const k=a.dataset.k; const on = k===r.v || (r.v==='condicao'&&k==='condicoes') || (r.v==='psico'&&k==='psicoeducacao') || (r.v==='ficha'&&k==='lista') || (r.v==='classe'&&k==='lista') || (r.v==='psicoterapia'&&k==='psicoterapias') || (r.v==='material'&&k===(IVid[String(r.arg||'').split('--')[0]]?'intervencoes':'psicoterapias')) || (r.v==='intervencao'&&k==='intervencoes') || (k==='ter'&&['psicoterapias','psicoterapia','material','intervencoes','intervencao'].includes(r.v)) || (k==='ferr'&&['interacoes','comparar','equivalencias','trocas','escalas'].includes(r.v)) || (k==='mais'&&['condicoes','condicao','psicoeducacao','psico','favoritos','sobre','referencias'].includes(r.v)); if(on) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });

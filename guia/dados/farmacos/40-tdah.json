@@ -647,7 +647,15 @@
       "Bula Venvanse (Anvisa)",
       "Cortese S et al. Lancet Psychiatry 2018",
       "NICE NG87"
-    ]
+    ],
+    "teto_risco": {
+      "dose": 50,
+      "unidade": "mg/dia",
+      "grupos": [
+        "TFG de 15 a 30"
+      ],
+      "fonte": "Bula Venvanse (Anvisa); ficha: dose máxima e populações especiais"
+    }
   },
   {
     "id": "atomoxetina",

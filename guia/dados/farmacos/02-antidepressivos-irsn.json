@@ -628,7 +628,16 @@
     "fontes": [
       "Bula Pristiq (Anvisa)",
       "Maudsley Prescribing Guidelines 15ª ed."
-    ]
+    ],
+    "teto_risco": {
+      "dose": 50,
+      "unidade": "mg/dia",
+      "grupos": [
+        "clearance de 30 a 50 mL/min"
+      ],
+      "nota": "Insuficiência hepática: até 100 mg/dia.",
+      "fonte": "Bula Pristiq (Anvisa); ficha: dose máxima e populações especiais"
+    }
   },
   {
     "id": "duloxetina",

@@ -52,7 +52,16 @@ A variável de ambiente `GUIA_VERSAO` fixa o nome do cache do service worker; se
 
 ## Ferramentas de checagem
 
-Em `ferramentas/` (Python 3 com Playwright e Chrome): `checa.py URL` confere as contagens e os testes de busca; `checa_extra.py URL PASTA` confere teclado, impressão e modo sem internet; `shots.py URL PASTA` tira as capturas das telas principais, no claro e no escuro.
+Em `ferramentas/` (Python 3 com Playwright e Chrome): `checa.py URL` confere as contagens e os testes de busca; `checa_extra.py URL PASTA` confere teclado, impressão e modo sem internet; `shots.py URL PASTA` tira as capturas das telas principais, no claro e no escuro. `checa_filtros.py URL` testa os filtros em menus (endereço, contagem, chips, teclado, folha no celular); `contraste_pagina.py URL rotas` mede o contraste real dos textos no claro e no escuro; `transbordo.py URL rotas` procura, no celular, página mais larga que a tela, caixa alta e animação; `escuros.py URL rotas` procura blocos escuros que sobraram no tema claro.
+
+## Componentes da interface (fase 2)
+
+- `src/app/12-ficha.js`: cabeçalho da ficha, régua de dose (`reguaDados`, `reguaSVG`), números grandes para fármacos dosados por nível sérico, resumo em duas colunas e `fichaOrganiza` (notas de margem, Stahl como "S" sobrescrito, listas curtas viram frase).
+- `src/app/39-filtros.js`: filtros em menus (um componente para todas as listas), pontos de evidência e menu Imprimir das fichas de psicoterapia e intervenção.
+- `src/app/40-listas.js`: lista de fármacos, cartões de psicoterapias e intervenções por família, "Qual indicar?" e caixas de seleção da comparação.
+- `src/app/06-inicio.js`: página inicial (busca grande, Continuar, Favoritos, ferramentas, classes, temas e pérola).
+- Estilos: `83-cabecalhos.css`, `84-ficha.css`, `85-listas.css`.
+- Campos novos nos dados: `teto_risco` (fármacos), `resumo_curto` (psicoterapias e intervenções). Ver `relatorios/campos-novos.md`.
 
 ## Valores permitidos
 

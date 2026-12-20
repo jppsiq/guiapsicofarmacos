@@ -80,7 +80,7 @@ function bxRotulo(h){
   return null;
 }
 function bxRegistra(){
-  const h=location.hash.split('~')[0]; const rot=bxRotulo(h); if(!rot) return;
+  const h=location.hash.split('~')[0].split('?')[0]; const rot=bxRotulo(h); if(!rot) return;
   const l=store.get('recentes',[]).filter(x=>x.h!==h); l.unshift({h}); store.set('recentes',l.slice(0,10));
 }
 function bxRecentes(n){ return store.get('recentes',[]).map(x=>({h:x.h,r:bxRotulo(x.h)})).filter(x=>x.r).slice(0,n); }

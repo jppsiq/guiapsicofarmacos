@@ -63,8 +63,7 @@ function renderCondicaoBase(slug){
   if(escSecao(g)) blocos.push(['escalas','Escalas',escSecao(g)]);
   if(arr(PE[g]).length) blocos.push(['psico','Psicoeducação ('+PE[g].length+')',peSecao(g)]);
   const toc=blocos.map(([id,t])=>[id,t]).concat([['farmacos','Fármacos ('+l.length+')']]).concat(info.diretrizes?[['diretrizes','Diretrizes']]:[]);
-  M.innerHTML=`<p class="small" style="margin:0 0 6px"><a href="#condicoes">Condições</a>${info.area?' · '+esc(info.area):''}</p>
-   <div class="page-h"><h1>${esc(g)}</h1>${info.resumo?`<p class="cond-res">${md(info.resumo)}</p>`:''}</div>
+  M.innerHTML=`<div class="page-h"><p class="ph-cam"><a href="#condicoes">Condições</a>${info.area?' · '+esc(info.area):''}</p><h1>${esc(g)}</h1>${info.resumo?`<p class="cond-res">${md(info.resumo)}</p>`:''}</div>
    <div class="ctoc noprint"><button type="button" class="ctoc-btn" id="ctoc-btn" aria-expanded="false" aria-controls="ctoc-lista"><span class="ctoc-l">Nesta condição</span><b id="ctoc-atual">${esc(toc[0][1])}</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
      <nav class="ctoc-lista" id="ctoc-lista" aria-label="Seções desta condição" hidden>${toc.map(([id,t])=>`<a href="#condicao-${slug}" data-ir="c-${id}">${esc(t)}</a>`).join('')}</nav></div>
    ${blocos.map(([id,t,h],i)=>`<details class="cbloco fsec cdet" id="c-${id}" ${(window.innerWidth>700||i<1)?'open':''}><summary><h2>${esc(t)}</h2></summary><div class="fbody">${h}</div></details>`).join('')}

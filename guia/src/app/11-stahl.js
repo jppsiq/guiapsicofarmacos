@@ -1,5 +1,5 @@
 /* ---------- CAMADA DO GUIA DE PRESCRIÇÃO (Stahl, 6.ª ed., 2017) ---------- */
-const ST_TAG='<span class="st-tag" title="Conteúdo baseado no Stahl’s Prescriber’s Guide, 6.ª edição (2017)">Stahl</span>';
+const ST_TAG='<sup class="st-s" title="Stahl’s Prescriber’s Guide, 6.ª edição (2017)">S</sup>';
 const stH=t=>`<h3 class="st-h">${t} ${ST_TAG}</h3>`;
 function psFr(t){ const s=String(t||'').trim(), out=[]; let d=0,c=''; for(let i=0;i<s.length;i++){ const ch=s[i]; c+=ch; if(ch==='(')d++; else if(ch===')')d=Math.max(0,d-1); else if(d===0&&(ch==='.'||ch==='!'||ch==='?')&&(i===s.length-1||(s[i+1]===' '&&/[A-ZÀ-Ý"“(0-9]/.test(s[i+2]||'')))){ out.push(c.trim()); c=''; } } if(c.trim()) out.push(c.trim()); return out; }
 function psItens(t){ const f=psFr(t); if(f.length!==1) return f; const s=f[0].replace(/\.$/,''), out=[]; let d=0,c=''; for(const ch of s){ if(ch==='(')d++; if(ch===')')d--; if((ch===','||ch===';')&&d===0){ out.push(c.trim()); c=''; } else c+=ch; } if(c.trim()) out.push(c.trim()); if(out.length<3) return f; return out.map(x=>{ x=x.replace(/^e\s+/,''); return x.charAt(0).toUpperCase()+x.slice(1); }); }

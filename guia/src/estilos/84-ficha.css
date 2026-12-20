@@ -1,0 +1,179 @@
+/* =====================================================================
+   FICHAS (fármaco, psicoterapia, intervenção): uma folha branca única,
+   sumário "Nesta ficha" à esquerda; seções separadas por linhas finas;
+   coluna de leitura de até 680 px e margem para notas a partir de 1200 px
+   ===================================================================== */
+.ficha{grid-template-columns:200px minmax(0,1fr)!important;gap:24px!important}
+@media (max-width:900px){.ficha{grid-template-columns:minmax(0,1fr)!important;gap:12px!important}}
+.ficha>article{background:var(--folha);border:1px solid var(--linha);border-radius:10px;padding:8px 32px 24px;min-width:0}
+.toc{top:132px!important;gap:1px!important}
+@media (max-width:900px){.toc{top:101px!important}}
+@media (max-width:700px){.toc{top:63px!important}}
+.toc a{border:0!important;border-left:2px solid transparent!important;border-radius:0!important;padding:6px 10px!important;color:var(--grafite)!important;background:none!important;font-size:.875rem;line-height:1.35}
+.toc a:hover{color:var(--tinta)!important;background:none!important}
+.toc a.on{color:var(--tinta)!important;border-left-color:var(--area)!important;font-weight:600!important;background:none!important}
+
+/* seções: sem caixa, separadas por linha */
+.ficha .fsec,.ficha details.fsec,.ficha .dose-card,.ficha .resumo-cl{background:none!important;border:0!important;border-top:1px solid var(--linha)!important;border-radius:0!important;box-shadow:none!important;padding:22px 0!important;margin:0!important}
+.ficha details.fsec>summary>h2,.ficha .fsec>h2,.ficha .dc-h h2,.ficha .resumo-cl>h2{font-family:var(--fonte-titulo)!important;font-size:1.375rem!important;font-weight:600!important;letter-spacing:0!important;color:var(--tinta)}
+.ficha details.fsec>summary>h2 .num,.ficha .fsec>h2 .num{background:none!important;color:var(--cinza-texto)!important;padding:0!important;font:500 .8125rem var(--fonte-texto)!important;min-width:1.6em}
+.ficha .fsec h3,.ficha .fbody h3,.ficha .fbody h4{font-family:var(--fonte-texto)!important;font-size:1rem!important;font-weight:600!important;color:var(--tinta)!important;text-transform:none!important;letter-spacing:0!important;margin:18px 0 6px!important}
+.ficha .fbody{display:grid;grid-template-columns:minmax(0,680px);column-gap:40px}
+@media (min-width:1200px){.ficha .fbody:not(.sem-marg){grid-template-columns:minmax(0,680px) minmax(200px,260px)}}
+.fb-txt{min-width:0}
+.fb-marg{display:flex;flex-direction:column;gap:14px;min-width:0}
+@media (max-width:1199px){.fb-marg{margin-top:14px}}
+.nm,.nota-classe{margin:0!important;padding:2px 0 2px 12px!important;border:0!important;border-left:2px solid var(--linha-forte)!important;border-radius:0!important;background:none!important;color:var(--grafite)!important;font-size:.8125rem!important;line-height:1.5;max-width:none}
+.nm b{display:block;color:var(--tinta);font-weight:600;font-size:.8125rem}
+.nm .nm-c{display:block;color:var(--cinza-texto);font-size:.75rem}
+.nm p{margin:4px 0 0!important;font-size:.8125rem!important}
+.st-s{font:700 .6875rem/1 var(--fonte-texto);color:var(--area-texto);margin-left:1px;vertical-align:super;cursor:help}
+.st-tag{display:none}
+.lista-frase{margin:.3em 0 .7em!important}
+
+/* termo e valor: lista de definição, sem fundo */
+dl.kv,div.kv{display:block!important;border:0!important;border-radius:0!important;background:none!important;overflow:visible!important;margin:6px 0 10px;max-width:680px}
+dl.kv>div{display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr);gap:4px 16px;padding:8px 0;border-bottom:1px solid var(--linha)}
+dl.kv>div:last-child{border-bottom:0}
+dl.kv dt{color:var(--grafite);font-size:.875rem;font-weight:500}
+dl.kv dd{margin:0;color:var(--tinta)}
+div.kv{display:grid!important;grid-template-columns:minmax(120px,190px) minmax(0,1fr)}
+div.kv>div{padding:8px 16px 8px 0!important;border-bottom:1px solid var(--linha)!important;background:none!important;font-size:inherit!important}
+div.kv>div:nth-child(odd){color:var(--grafite)!important;font-weight:500!important;font-size:.875rem!important}
+div.kv>div:nth-last-child(-n+2){border-bottom:0!important}
+.kv.iv-abs>div:nth-child(odd){color:var(--g-ci)!important}
+@media (max-width:600px){dl.kv>div,div.kv{grid-template-columns:1fr!important}dl.kv>div{gap:2px}div.kv>div:nth-child(odd){padding-bottom:0!important;border-bottom:0!important}}
+
+/* tabelas: sem fundo colorido */
+.itable th{font-size:.8125rem!important;color:var(--grafite)!important;background:none!important}
+.itable td,.itable th{background:none!important}
+.itable tbody tr:hover td{background:var(--papel)!important}
+
+/* alertas: um estilo só, filete vermelho e título vermelho com ícone */
+.callout,.warnbox{background:none!important;border:0!important;border-left:3px solid var(--g-ci)!important;border-radius:0!important;padding:2px 0 2px 14px!important;margin:12px 0!important;max-width:680px}
+.callout>h3,.warnbox>b:first-child{display:flex!important;align-items:center;gap:6px;color:var(--g-ci)!important;margin:0 0 4px!important;font-size:1rem!important}
+.callout>h3 svg{width:16px;height:16px;flex:none}
+.warnbox::before{display:none!important}
+.warnbox{padding-left:14px!important}
+.nota-amb,.alerta{margin:12px 0 0!important;padding:4px 0 4px 12px!important;border:0!important;border-left:3px solid var(--ambar)!important;border-radius:0!important;background:none!important;color:var(--tinta)!important;font-size:.9375rem;max-width:68ch}
+.perola{background:none!important;border:0!important;border-left:2px solid var(--area-35)!important;border-radius:0!important;padding:2px 0 2px 12px!important;margin:8px 0!important;max-width:680px}
+
+/* populações especiais: linhas, sem caixas */
+.ficha .pop{display:block!important;margin-top:8px}
+.ficha .popc{border:0!important;border-top:1px solid var(--linha)!important;border-radius:0!important;background:none!important;padding:10px 0!important;max-width:680px}
+.ficha .popc h4{justify-content:flex-start!important;gap:10px!important;font-size:1rem!important;margin:0 0 4px!important}
+.ficha .cols2{gap:8px 28px!important}
+
+/* ---------- cabeçalho da ficha do fármaco ---------- */
+.fhead2{display:grid!important;grid-template-columns:minmax(0,1fr) 190px;gap:24px;align-items:start;background:none!important;color:var(--tinta)!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:24px 0 22px!important;margin:0!important;overflow:visible!important}
+.fhead2::before,.fhead2::after{display:none!important}
+.fh-cls{display:flex;align-items:center;gap:8px;color:var(--grafite);font-size:.875rem;font-weight:500}
+.fh-pt{width:9px;height:9px;border-radius:50%;background:var(--cc);flex:none}
+.fhead2 h1{font-family:var(--fonte-titulo)!important;font-size:2.625rem!important;font-weight:600!important;line-height:1.1!important;letter-spacing:0!important;color:var(--tinta)!important;margin:6px 0 2px!important}
+.fhead2 .brands{color:var(--grafite)!important;margin:0!important;font-size:1rem}
+.fh-tags{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:12px}
+.fh-t{color:var(--grafite);font-size:.875rem}
+.rtira{display:inline-flex;align-items:stretch;border:1px solid var(--linha-forte);border-left:4px solid var(--grafite);border-radius:3px;background:var(--folha);font-size:.8125rem;line-height:1.2;overflow:hidden}
+.rtira b{display:flex;align-items:center;padding:3px 8px;font-weight:700;border-right:1px solid var(--linha-forte)}
+.rtira span{display:flex;align-items:center;padding:3px 9px;color:var(--tinta)}
+.rtira.rec-c1,.rtira.rec-c2,.rtira.rec-c3,.rtira.rec-c4,.rtira.rec-c5{border-left-color:var(--rec-c1);background:var(--rec-c1-fundo)}
+.rtira.rec-b1,.rtira.rec-b2{border-left-color:var(--rec-b1);background:var(--rec-b1-fundo)}
+.rtira.rec-a1,.rtira.rec-a2,.rtira.rec-a3{border-left-color:var(--rec-a);background:var(--rec-a-fundo)}
+.rtira-n{border-left-color:var(--linha-forte)}
+.fhead2 .factions{display:flex!important;flex-wrap:wrap;gap:8px;margin-top:16px;padding:0!important;border:0!important}
+.fhead2 .btn,.ficha .fhead .btn{background:var(--folha)!important;border:1px solid var(--linha-forte)!important;color:var(--tinta)!important;border-radius:8px!important;box-shadow:none!important;font-weight:500}
+.fhead2 .btn:hover,.ficha .fhead .btn:hover{border-color:var(--area)!important}
+.fhead2 .btn.on,.ficha .fhead .btn.on{background:var(--area-12)!important;border-color:var(--area-35)!important;color:var(--area-forte)!important}
+.fa-imp{position:relative}
+.menu-imp{position:absolute;z-index:40;top:calc(100% + 6px);left:0;min-width:250px;display:flex;flex-direction:column;padding:6px;background:var(--folha);border:1px solid var(--linha);border-radius:10px;box-shadow:var(--sombra-menu)}
+.menu-imp[hidden]{display:none}
+.menu-imp button{display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:left;border:0;background:none;padding:8px 10px;border-radius:8px;color:var(--tinta);font-weight:600;cursor:pointer}
+.menu-imp button small{font-weight:400;color:var(--grafite);font-size:.8125rem}
+.menu-imp button:hover,.menu-imp button:focus-visible{background:var(--papel)}
+.fh-pill{margin:0;display:flex;flex-direction:column;gap:6px}
+.fh-quadro{background:var(--papel);border:1px solid var(--linha);border-radius:10px;padding:14px;display:grid;place-items:center;min-height:110px}
+.fh-quadro svg{width:150px;max-width:100%;height:auto}
+.fh-pill figcaption{font-size:.78125rem;line-height:1.45;color:var(--grafite)}
+.fh-rel{margin:2px 0 0;font-size:.8125rem;color:var(--grafite)}
+.fh-rel a{color:var(--area-texto)}
+/* psicoterapia e intervenção: mesmo cabeçalho claro */
+.ficha .fhead:not(.fhead2){background:none!important;color:var(--tinta)!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:24px 0 22px!important;margin:0!important}
+.ficha .fhead:not(.fhead2) h1{color:var(--tinta)!important;font-family:var(--fonte-titulo)!important;font-size:2.25rem!important;letter-spacing:0!important;line-height:1.12!important}
+.ficha .fhead:not(.fhead2) p,.ficha .fhead:not(.fhead2) .muted,.ficha .fhead:not(.fhead2) .brands{color:var(--grafite)!important}
+.ficha .fhead a{color:var(--area-texto)!important}
+.ficha .fhead .chip,.ficha .fhead .badge,.ficha .fhead .ub{background:var(--folha)!important;border-color:var(--linha-forte)!important;color:var(--tinta)!important}
+.ficha .fhead .chip.cls{color:var(--tinta)!important}
+@media (max-width:820px){.fhead2{grid-template-columns:minmax(0,1fr) 96px;gap:14px}.fhead2 h1{font-size:2rem!important}.fh-pill figcaption,.fh-rel{display:none}.fh-quadro{min-height:0;padding:8px}}
+
+/* ---------- dose ---------- */
+.ficha .dose-card{border-top:1px solid var(--linha)!important}
+.dc-h{display:flex;align-items:baseline;gap:16px;margin-bottom:10px!important}
+.dc-h a{font-size:.875rem;color:var(--area-texto)}
+.regua-w{max-width:700px}
+.regua{display:block;width:100%;height:auto;overflow:visible}
+.regua.rg-cel{display:none}
+@media (max-width:560px){.regua.rg-pc{display:none}.regua.rg-cel{display:block}}
+.rg-t{font:600 13px var(--fonte-texto);fill:var(--tinta)}
+.rg-r{font:500 12px var(--fonte-texto);fill:var(--grafite)}
+.rg-a{font:500 11.5px var(--fonte-texto);fill:var(--grafite)}
+.rg-n{font:500 12px var(--fonte-texto);fill:var(--grafite);font-variant-numeric:tabular-nums}
+.rg-u{font:500 12px var(--fonte-texto);fill:var(--cinza-texto)}
+.rg-l{stroke:var(--linha-forte);stroke-width:2}
+.rg-e{stroke:var(--linha-forte);stroke-width:1}
+.rg-f{fill:var(--area)}
+.rg-i{fill:var(--folha);stroke:var(--tinta);stroke-width:2}
+.rg-alt{fill:var(--folha);stroke:var(--tinta);stroke-width:1.5;stroke-dasharray:2.5 2}
+.rg-m{stroke:var(--tinta);stroke-width:3}
+.rg-tt{fill:var(--ambar)}
+.rg-ttm{stroke:var(--ambar-texto);stroke-width:3}
+.dose-teto{margin:12px 0 0!important;padding:2px 0 2px 12px;border-left:3px solid var(--ambar);color:var(--tinta);max-width:68ch}
+.dose-num{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:4px 0 0;max-width:780px}
+.dn-c{padding:4px 18px 4px 0;margin-right:18px;border-right:1px solid var(--linha);min-width:0}
+.dn-c:last-child{border-right:0;margin-right:0}
+.dn-c dt{font-size:.8125rem;font-weight:600;color:var(--grafite)}
+.dn-c dd{margin:4px 0 0}
+.dn-n{display:block;font-family:var(--fonte-texto);font-size:1.875rem;font-weight:600;line-height:1.15;color:var(--tinta);font-variant-numeric:tabular-nums}
+.dn-n small{font-size:.9375rem;font-weight:500;color:var(--grafite);margin-left:5px}
+.dn-nota{display:block;margin-top:4px;font-size:.8125rem;color:var(--grafite);line-height:1.45}
+.dn-tx{display:block;font-size:.9375rem}
+@media (max-width:560px){.dose-num{grid-template-columns:1fr 1fr}.dn-c{border-right:0;margin-right:0;padding:6px 0}.dn-n{font-size:1.5rem}}
+.dose-fatos{display:flex;flex-wrap:wrap;gap:8px 26px;margin:16px 0 0;padding-top:12px;border-top:1px solid var(--linha);max-width:780px}
+.dose-fatos>div{min-width:0;max-width:260px}
+.dose-fatos dt{font-size:.8125rem;font-weight:600;color:var(--grafite)}
+.dose-fatos dd{margin:2px 0 0;font-size:.875rem;color:var(--tinta)}
+.df-comp{max-width:none!important}
+.df-comp dd{display:flex;flex-wrap:wrap;gap:4px 12px}
+.dfc{display:inline-flex;align-items:center;gap:5px;font-size:.8125rem;color:var(--grafite)}
+.dfc svg{width:26px;height:auto}
+
+/* ---------- resumo ---------- */
+.rc-top{max-width:68ch!important;margin:0 0 14px!important;padding-left:1.1em}
+.rc-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px 32px;max-width:900px}
+.rc-col h3{margin:0 0 6px!important;font-size:1rem!important;color:var(--tinta)!important}
+.rc-sinais{list-style:none;margin:0!important;padding:0!important}
+.rc-sinais li{display:grid;grid-template-columns:16px minmax(0,1fr);gap:8px;margin:6px 0!important;align-items:start}
+.sinal{width:16px;height:16px;border-radius:50%;display:grid;place-items:center;font:700 12px/1 var(--fonte-texto);margin-top:3px}
+.sinal.sim{color:var(--sinal-mais);background:var(--sinal-mais-fundo)}
+.sinal.nao{color:var(--sinal-menos);background:var(--sinal-menos-fundo)}
+.rc-mon{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;margin:14px 0 0!important;padding-top:10px;border-top:1px solid var(--linha);max-width:900px}
+.rc-mon dt{font-weight:600;color:var(--grafite);font-size:.875rem}
+.rc-mon dd{margin:0}
+.rc-grid,.rc-b{display:none}
+
+@media (max-width:700px){
+  .ficha>article{padding:4px 16px 16px;border-radius:0;border-inline:0;margin-inline:-16px}
+}
+@media print{.ficha>article{border:0;padding:0}.menu-imp{display:none!important}.regua.rg-cel{display:none!important}.regua.rg-pc{display:block!important}}
+dl.kv>div{background:none!important;color:inherit!important;font-weight:inherit!important;font-size:inherit!important;padding:8px 0!important}
+.toc{background:none!important;border:0!important;box-shadow:none!important}
+.fhead2 .fh-rel,.fhead2 figcaption{color:var(--grafite)!important;text-align:left}
+.fhead2 .fh-rel a{display:inline!important;color:var(--area-texto)!important}
+.fhead2 .fh-cls{color:var(--grafite)!important}
+/* cabeçalho de psicoterapia e intervenção: o do fármaco, sem a figura do comprimido */
+.fhead2.fh-ps{grid-template-columns:minmax(0,1fr)!important}
+.fh-ps .fh-pt{background:var(--area)}
+.fh-ps .fh-cls a{color:var(--grafite)!important;text-decoration:none}
+.fh-ps .fh-cls a:hover{color:var(--area-texto)!important;text-decoration:underline}
+.evt{display:inline-flex;align-items:center;gap:7px;color:var(--tinta);font-size:.875rem}
+.fh-tags .sit{font-size:.875rem;color:var(--tinta)}
+.fhead2 h1{hyphens:manual!important;-webkit-hyphens:manual!important}

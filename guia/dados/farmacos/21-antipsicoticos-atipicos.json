@@ -2427,7 +2427,17 @@
       "Maudsley Prescribing Guidelines 15ª ed.",
       "Stahl SM. Prescriber’s Guide: Stahl’s Essential Psychopharmacology, 6.ª ed. Cambridge University Press, 2017",
       "Maudsley 15.ª ed."
-    ]
+    ],
+    "teto_risco": {
+      "dose": 3,
+      "unidade": "mg/dia",
+      "grupos": [
+        "clearance abaixo de 60 mL/min",
+        "insuficiência hepática moderada a grave"
+      ],
+      "nota": "Na depressão, o teto nesses grupos é 2 mg/dia.",
+      "fonte": "Bula Rexulti (Anvisa); ficha: dose máxima e populações especiais"
+    }
   },
   {
     "id": "cariprazina",
@@ -2985,7 +2995,17 @@
       "Bula Latuda (Anvisa)",
       "Loebel A et al. PREVAIL 2014",
       "Maudsley Prescribing Guidelines 15ª ed."
-    ]
+    ],
+    "teto_risco": {
+      "dose": 80,
+      "unidade": "mg/dia",
+      "grupos": [
+        "clearance abaixo de 50 mL/min",
+        "insuficiência hepática moderada"
+      ],
+      "nota": "Insuficiência hepática grave: 40 mg/dia.",
+      "fonte": "Bula Latuda (Anvisa); ficha: dose máxima e populações especiais"
+    }
   },
   {
     "id": "asenapina",

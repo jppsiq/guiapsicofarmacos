@@ -1431,7 +1431,16 @@
       "Bula Brintellix (Anvisa)",
       "Maudsley Prescribing Guidelines 15ª ed.",
       "Montgomery SA et al. REVIVE 2014"
-    ]
+    ],
+    "teto_risco": {
+      "dose": 10,
+      "unidade": "mg/dia",
+      "grupos": [
+        "metabolizador lento do CYP2D6",
+        "com bupropiona, fluoxetina ou paroxetina"
+      ],
+      "fonte": "Bula Brintellix (Anvisa); ficha: dose máxima e populações especiais"
+    }
   },
   {
     "id": "vilazodona",
@@ -1692,7 +1701,15 @@
     "fontes": [
       "Bula Aymee (Libbs/Anvisa)",
       "Maudsley Prescribing Guidelines 15ª ed."
-    ]
+    ],
+    "teto_risco": {
+      "dose": 20,
+      "unidade": "mg/dia",
+      "grupos": [
+        "com inibidor forte do CYP3A4"
+      ],
+      "fonte": "Bula Aymee (Libbs/Anvisa); ficha: dose máxima e populações especiais"
+    }
   },
   {
     "id": "agomelatina",
@@ -2215,7 +2232,17 @@
     "fontes": [
       "Bula Stablon (Anvisa)",
       "Gassaway MM et al. Transl Psychiatry 2014 (agonismo μ)"
-    ]
+    ],
+    "teto_risco": {
+      "dose": 25,
+      "unidade": "mg/dia",
+      "grupos": [
+        "acima de 70 anos",
+        "insuficiência renal",
+        "cirrose grave (Child C)"
+      ],
+      "fonte": "Bula Stablon (Anvisa); ficha: dose máxima e populações especiais"
+    }
   },
   {
     "id": "reboxetina",

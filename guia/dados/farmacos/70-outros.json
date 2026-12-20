@@ -2364,7 +2364,15 @@
       "Maudsley Prescribing Guidelines 15ª ed.",
       "de Silva VA et al. BMC Psychiatry 2016 (metanálise)",
       "Diretriz da Sociedade Brasileira de Diabetes 2023"
-    ]
+    ],
+    "teto_risco": {
+      "dose": 1000,
+      "unidade": "mg/dia",
+      "grupos": [
+        "TFG de 30 a 45"
+      ],
+      "fonte": "ficha: dose máxima e populações especiais (bula do produto de referência)"
+    }
   },
   {
     "id": "tetrabenazina",
@@ -2568,7 +2576,15 @@
     "fontes": [
       "APA Practice Guideline for Schizophrenia 2020",
       "FDA label Xenazine"
-    ]
+    ],
+    "teto_risco": {
+      "dose": 50,
+      "unidade": "mg/dia",
+      "grupos": [
+        "com inibidor forte do CYP2D6"
+      ],
+      "fonte": "ficha: dose máxima e populações especiais (bula do produto de referência)"
+    }
   },
   {
     "id": "liotironina",

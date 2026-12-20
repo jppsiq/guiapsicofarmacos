@@ -1119,7 +1119,17 @@
       "Bula Paxil (Anvisa)",
       "Maudsley Prescribing Guidelines 15ª ed.",
       "Critérios de Beers AGS 2023"
-    ]
+    ],
+    "teto_risco": {
+      "dose": 40,
+      "unidade": "mg/dia",
+      "grupos": [
+        "idosos",
+        "clearance abaixo de 30 mL/min",
+        "insuficiência hepática"
+      ],
+      "fonte": "Bula Paxil (Anvisa); ficha: dose máxima e populações especiais"
+    }
   },
   {
     "id": "citalopram",
@@ -1405,7 +1415,18 @@
       "FDA Drug Safety Communication 2011/2012",
       "Maudsley Prescribing Guidelines 15ª ed.",
       "Porsteinsson AP et al. CitAD. JAMA 2014"
-    ]
+    ],
+    "teto_risco": {
+      "dose": 20,
+      "unidade": "mg/dia",
+      "grupos": [
+        "acima de 65 anos",
+        "insuficiência hepática",
+        "metabolizador lento do CYP2C19",
+        "com omeprazol ou fluconazol"
+      ],
+      "fonte": "Bula Cipramil (Anvisa); ficha: dose máxima e populações especiais"
+    }
   },
   {
     "id": "escitalopram",
@@ -1720,7 +1741,17 @@
       "Bula Lexapro (Anvisa)",
       "Cipriani A et al. Lancet 2018",
       "Maudsley Prescribing Guidelines 15ª ed."
-    ]
+    ],
+    "teto_risco": {
+      "dose": 10,
+      "unidade": "mg/dia",
+      "grupos": [
+        "acima de 65 anos",
+        "insuficiência hepática leve a moderada",
+        "metabolizador lento do CYP2C19"
+      ],
+      "fonte": "Bula Lexapro (Anvisa); ficha: dose máxima e populações especiais"
+    }
   },
   {
     "id": "fluvoxamina",
@@ -2046,6 +2077,14 @@
     "fontes": [
       "Bula Luvox (Anvisa)",
       "Maudsley Prescribing Guidelines 15ª ed."
-    ]
+    ],
+    "teto_risco": {
+      "dose": 200,
+      "unidade": "mg/dia",
+      "grupos": [
+        "crianças"
+      ],
+      "fonte": "Bula Luvox (Anvisa); ficha: dose máxima e populações especiais"
+    }
   }
 ]

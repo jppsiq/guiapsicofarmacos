@@ -1,43 +1,30 @@
 /* ---------- INÍCIO ---------- */
 function renderInicio(){
   const M=document.getElementById('main');
-  const n = F.length, nc=D.classes.length;
-  const pl=(n,s,p)=>`${n} ${n===1?s:p}`;
-  const cont = id => F.filter(f=>f.classe===id||arr(f.classes_secundarias).includes(id)).length;
-  M.innerHTML = `
-  <section class="hero2">
-    <div class="eyebrow">Psicofarmacologia clínica · Brasil</div>
-    <span class="hero-luz" aria-hidden="true"></span><h1>Da dúvida à <span class="nw"><em>conduta</em>,</span><br class="br-d"> em segundos.</h1><p class="hero-sub">${n} fármacos, ${Object.keys(COND).length} condições, ${PSM.length} psicoterapias e intervenções. Doses, interações e trocas para o consultório e a enfermaria.</p>
-    <form class="hero-busca" id="hb" role="search"><div class="search">${I.search}<input id="hq" type="search" placeholder="Buscar fármaco, nome comercial, indicação, efeito adverso, psicoterapia ou intervenção" autocomplete="off" aria-label="Buscar no guia" enterkeyhint="search"></div></form>
-    <div class="hero-ex"><span class="small muted">Experimente:</span>
-      <a class="fchip" href="#lista" data-q="sertralina">sertralina</a>
-      <a class="fchip" href="#lista" data-q="insônia">insônia</a>
-      <a class="fchip" href="#lista" data-q="ganho de peso">ganho de peso</a>
-      <a class="fchip" href="#lista" data-q="gravidez">gravidez</a>
-      <a class="fchip" href="#lista" data-q="lítio renal">lítio renal</a>
-      <a class="fchip" href="#lista" data-q="QTc">QTc</a>
-    </div>
+  const cont=id=>F.filter(f=>f.classe===id||arr(f.classes_secundarias).includes(id));
+  const FQ=arr((D.busca||{}).frequentes); const fq=f=>{ const i=FQ.indexOf(f.id); return i<0?999:i; };
+  const ex=id=>cont(id).filter(f=>f.classe===id).sort((a,b)=>fq(a)-fq(b)||a.nome.localeCompare(b.nome,'pt')).slice(0,4);
+  const rec=bxRecentes(4), fav=bxFavoritos(5);
+  const nEsc=Object.keys(typeof ESC_NOMES!=='undefined'?ESC_NOMES:{}).length;
+  const EXEMPLOS=['lítio na gravidez','insônia em idosos','clozapina e fluvoxamina','trocar para aripiprazol','QTc'];
+  const FERR=[['interacoes','Verificar interações','Dois ou mais fármacos, por gravidade',I.alert],['comparar','Comparar','Até quatro fármacos lado a lado',I.cols],['trocas','Trocar','Esquemas de troca, depósito e desmame',I.swap],['equivalencias','Equivalência de doses','Conversão entre fármacos da mesma classe',I.scale],['escalas','Escalas',`${nEsc} instrumentos com escore`,I.lista||I.cols]];
+  const TEMAS=[['condicoes','Condições',`${Object.keys(COND).length} condições`,'condicoes'],['psicoterapias','Psicoterapias',`${PSM.length} abordagens`,'psicoterapias'],['intervencoes','Intervenções',`${typeof IVM!=='undefined'?IVM.length:0} intervenções`,'intervencoes'],['psicoeducacao','Psicoeducação e materiais',`${PE_N} fichas para pacientes e famílias`,'psicoeducacao']];
+  const itemRot=x=>`<a class="in-it" href="${x.h}">${x.r.f?`<span class="in-pt" style="--cc:${clsColor(x.r.f.classe)}"></span>`:`<span class="in-pt" style="--cc:var(--ar-${BX_ICONE[x.r.k]||'sobre'})"></span>`}<span><b>${esc(x.r.t)}</b><small>${esc(x.r.s)}</small></span></a>`;
+  M.innerHTML=`<h1 class="sr-only">Guia de Psicofármacos</h1>
+  <section class="in-busca" role="search">
+    <div class="search in-campo">${I.search}<input id="hq" type="search" placeholder="Buscar fármaco, condição, efeito adverso ou técnica" autocomplete="off" aria-label="Buscar no guia" enterkeyhint="search"><kbd class="bx-k" aria-hidden="true">/</kbd></div>
+    <div class="in-ex"><span>Exemplos</span>${EXEMPLOS.map(q=>`<button type="button" class="in-exb" data-exq="${esc(q)}">${esc(q)}</button>`).join('')}</div>
   </section>
-  <h2 class="sec">Ferramentas</h2>
-  <div class="tools">
-    <a class="tool" href="#interacoes">${I.alert}<div><b>Verificar interações</b><span>Dois ou mais fármacos, por gravidade</span></div></a>
-    <a class="tool" href="#comparar">${I.cols}<div><b>Comparar lado a lado</b><span>Até quatro fármacos, com perfil de efeitos</span></div></a>
-    <a class="tool" href="#trocas">${I.swap}<div><b>Guia de trocas</b><span>Antidepressivos, antipsicóticos e depósito</span></div></a>
-    <a class="tool" href="#equivalencias">${I.scale}<div><b>Equivalência de doses</b><span>Antipsicóticos, benzodiazepínicos, antidepressivos</span></div></a>
-    <a class="tool" href="#condicoes">${I.search}<div><b>Condições e usos clínicos</b><span>${Object.keys(COND).length} condições, com usos fora de bula e grau de evidência</span></div></a>
-    <a class="tool" href="#psicoterapias">${IC.psi}<div><b>Psicoterapias</b><span>${PSM.length} abordagens, técnicas passo a passo, materiais para imprimir e combinação com fármacos</span></div></a>
-    <a class="tool" href="#intervencoes">${IC.iv}<div><b>Psiquiatria intervencionista</b><span>${IVM.length} intervenções: ECT, EMT, cetamina, neuromodulação, com técnica, monitorização e situação no Brasil</span></div></a>
-    <a class="tool" href="#escalas">${I.lista||I.cols}<div><b>Escalas</b><span>${Object.keys(ESC_NOMES).length} instrumentos com escore e interpretação</span></div></a>
-    <a class="tool" href="#psicoeducacao">${I.pdf}<div><b>Psicoeducação</b><span>${PE_N} fichas para pacientes e famílias, prontas para imprimir</span></div></a>
+  <div class="in-dupla">
+    <section class="in-bloco"><h2 class="in-h">Continuar</h2>${rec.length?`<div class="in-its">${rec.map(itemRot).join('')}</div>`:'<p class="in-vazio">As páginas que você abrir aparecem aqui.</p>'}</section>
+    <section class="in-bloco"><h2 class="in-h">Favoritos${fav.length?`<a href="#favoritos">Ver todos</a>`:''}</h2>${fav.length?`<div class="in-its">${fav.map(itemRot).join('')}</div>`:'<p class="in-vazio">Toque na estrela de uma ficha para guardá-la aqui.</p>'}</section>
   </div>
-  ${inicioExtra()}
-  <h2 class="sec">Fármacos por classe</h2>
-  <div class="classes">${D.classes.map(c=>`<a class="ccard" href="#classe-${c.id}" style="--cc:var(--c-${c.cor})"><span class="n">${pl(cont(c.id),'fármaco','fármacos')}</span><h3>${esc(c.nome)}</h3><p>${esc(c.resumo||'')}</p></a>`).join('')}</div>
-  ${[...S.fav].some(id=>byId[id])?`<h2 class="sec">Favoritos</h2>${listaHTML([...S.fav].filter(id=>byId[id]).map(id=>({f:byId[id]})))}`:''}${psiFavoritos()}${ivFavoritos()}
-  <p class="revisao small muted">${n} fichas em ${nc} classes e ${arr(D.pares).length} pares de interação cadastrados. Dados revisados em ${esc(D.meta.revisao||'')}. <a href="#sobre">Fontes e método</a>.</p>`;
-  const buscar_=q=>{ S.q=q; const t=document.getElementById('q'); if(t) t.value=q; if(location.hash==='#lista') renderLista(); else location.hash='lista'; };
-  document.getElementById('hb').addEventListener('submit',e=>{ e.preventDefault(); const v=document.getElementById('hq').value.trim(); if(v) buscar_(v); });
-  bxLiga(document.getElementById('hq'),{tela:bxTela});
-  M.querySelectorAll('[data-q]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); buscar_(a.dataset.q); }));
+  <section class="in-ferr" aria-label="Ferramentas">${FERR.map(([k,t,d,ic])=>`<a href="#${k}" style="--ic:var(--ar-${k})"><span class="in-ic">${ic}</span><b>${t}</b><small>${d}</small></a>`).join('')}</section>
+  <section class="in-sec"><h2 class="in-h">Fármacos por classe</h2><div class="in-cls">${D.classes.map(c=>{ const l=cont(c.id); return `<a href="#lista?classe=${c.id}"><span class="in-pt" style="--cc:var(--c-${c.cor})"></span><span class="in-cn"><b>${esc(c.nome)}</b><span class="in-n">${l.length}</span></span><small>${ex(c.id).map(f=>esc(f.nome)).join(', ')}</small></a>`; }).join('')}</div></section>
+  <section class="in-sec"><h2 class="in-h">Por tema</h2><div class="in-temas">${TEMAS.map(([k,t,d,a])=>`<a href="#${k}"><span class="in-pt" style="--cc:var(--ar-${a})"></span><b>${t}</b><small>${d}</small></a>`).join('')}</div></section>
+  <section class="perola-l" id="perola">${perolaHTML()}</section>`;
+  const hq=document.getElementById('hq');
+  bxLiga(hq,{tela:bxTela});
+  M.querySelectorAll('[data-exq]').forEach(b=>b.addEventListener('click',()=>{ if(window.innerWidth<768){ bxTela(true); const t=document.getElementById('q-tela'); if(t){ t.value=b.dataset.exq; t.dispatchEvent(new Event('input')); } return; } hq.value=b.dataset.exq; hq.focus(); hq.dispatchEvent(new Event('input')); }));
 }
 
