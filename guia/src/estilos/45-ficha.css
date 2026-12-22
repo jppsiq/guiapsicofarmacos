@@ -106,9 +106,9 @@ details.fsec>summary>h2 .num{border-radius:8px}
 /* apresentações: .pcard */
 .pcard{display:flex;flex-direction:column;border-radius:var(--r-card);border:1px solid var(--linha);background:var(--folha);padding:0;gap:0;overflow:hidden;box-shadow:none}
 .pcard .pd{font-size:.875rem;display:flex;flex-wrap:wrap;gap:6px;padding:8px 16px 0;font-family:var(--fonte-texto);color:var(--tinta)}
-.pcard .pdoses svg{width:64px;height:42px}
-.pcard>svg:first-child{display:block;box-sizing:border-box;width:100%;height:118px;padding:16px 18px;background:radial-gradient(120% 100% at 50% 0%,color-mix(in srgb,var(--area-texto) 9%,var(--papel-2)),var(--papel-2));border-bottom:1px solid var(--linha)}
-.pcard>.pdoses{box-sizing:border-box;width:100%;background:radial-gradient(120% 100% at 50% 0%,color-mix(in srgb,var(--area-texto) 9%,var(--papel-2)),var(--papel-2));border-bottom:1px solid var(--linha);display:flex;height:auto;min-height:118px;padding:14px 12px}
+.pcard .pdoses svg{width:60px;height:60px;margin-block:-6px}
+.pcard>svg:first-child{display:block;box-sizing:border-box;width:100%;--med-linha:2;height:118px;padding:12px 18px;background:var(--papel);border-bottom:1px solid var(--linha)}
+.pcard>.pdoses{box-sizing:border-box;width:100%;background:var(--papel);border-bottom:1px solid var(--linha);display:flex;height:auto;min-height:118px;padding:14px 12px}
 .pcard .pf{padding:12px 16px 0;font-size:1rem;font-weight:600;color:var(--tinta)}
 .pcard .pd span{padding:3px 10px;border-radius:999px;background:var(--area-12);font-size:.8125rem;font-weight:600;white-space:nowrap;line-height:1.5;color:var(--area-forte)}
 .pcard .pn{padding:10px 16px 0;font-size:.8125rem;line-height:1.5;color:var(--grafite)}
@@ -210,8 +210,8 @@ details.fsec>summary>h2 .num{border-radius:8px}
 .fh-tags{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:12px}
 .fh-t{color:var(--grafite);font-size:.875rem}
 .fh-pill{margin:0;display:flex;flex-direction:column;gap:6px}
-.fh-quadro{background:var(--papel);border:1px solid var(--linha);border-radius:10px;padding:14px;display:grid;place-items:center;min-height:110px}
-.fh-quadro svg{width:150px;max-width:100%;height:auto}
+.fh-quadro{display:grid;place-items:center}
+.fh-quadro svg{--med-linha:1.8;width:150px;max-width:100%;height:auto}
 .fh-pill figcaption{font-size:.78125rem;line-height:1.45}
 .fh-rel{margin:2px 0 0;font-size:.8125rem}
 .fh-ps .fh-pt{background:var(--area)}
@@ -219,7 +219,6 @@ details.fsec>summary>h2 .num{border-radius:8px}
 .fh-ps .fh-cls a:hover{text-decoration:underline;color:var(--area-texto)}
 .fh-tags .sit{font-size:.875rem;color:var(--tinta)}
 @media (max-width:820px){
-  .fh-quadro{min-height:0;padding:8px}
   .fh-pill figcaption,.fh-rel{display:none}
 }
 @media (max-width:700px){.fh-tags{gap:4px 10px;margin-top:8px}}
@@ -230,7 +229,7 @@ details.fsec>summary>h2 .num{border-radius:8px}
 @media print{.fhead h1{background:none}}
 
 /* doses: .pdoses */
-.pdoses{flex-wrap:wrap;gap:6px 4px;justify-content:center;align-items:flex-end}
+.pdoses{flex-wrap:wrap;gap:6px 4px;justify-content:center;align-content:center;align-items:center}
 .pdoses figure{margin:0;display:flex;flex-direction:column;align-items:center;width:64px}
 .pdoses figcaption{font-family:var(--fonte-texto);font-size:.8125rem;color:var(--grafite);text-align:center;line-height:1.15;white-space:nowrap}
 
@@ -283,7 +282,6 @@ details.fsec>summary>h2 .num{border-radius:8px}
   .fhead2 .factions>.btn,.fhead2 .fa-imp>.btn{flex-direction:column;align-items:center;justify-content:center;gap:3px;width:100%;min-height:54px;line-height:1.15;text-align:center;display:flex;padding:6px 2px;font-size:.75rem}
   .fhead2 .factions .btn svg{width:18px;height:18px;margin:0}
   .fhead2 .fh-pill{align-self:start}
-  .fhead2 .fh-quadro{min-height:0;padding:6px}
 }
 
 @media (max-width:700px){.fa-imp .menu-imp{left:auto;right:0}}
@@ -334,10 +332,20 @@ details.fsec>summary>h2 .num{border-radius:8px}
 }
 
 .df-comp{max-width:none!important}
-.df-comp dd{display:flex;flex-wrap:wrap;gap:4px 12px}
+.df-comp dd{display:grid;gap:8px}
+/* uma linha por forma farmacêutica: o nome à esquerda e as doses, cada uma com a sua cor quando a bula informa */
+.dfl{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:4px 20px;align-items:center}
+.dfl-n{font-size:.875rem;line-height:1.4;color:var(--grafite)}
+.dfl-d{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
+.dfm{font-size:.8125rem;color:var(--grafite)}
 
-.dfc{display:inline-flex;align-items:center;gap:5px;font-size:.8125rem;color:var(--grafite)}
-.dfc svg{width:26px;height:auto}
+.dfc{display:inline-flex;align-items:center;gap:8px;font-size:.875rem;font-weight:600;color:var(--tinta)}
+.dfc svg{width:44px;height:44px;margin-block:-4px}
+@media (max-width:560px){
+  .dfl{grid-template-columns:1fr}
+  .dfl-d{gap:6px 14px}
+  .dfc svg{width:38px;height:38px}
+}
 
 /* sinal de aumento ou redução: .sinal */
 .sinal{width:16px;height:16px;border-radius:50%;display:grid;place-items:center;font:700 12px/1 var(--fonte-texto);margin-top:3px}

@@ -8,7 +8,7 @@
 .search input:focus~.bx-k,.search input:not(:placeholder-shown)~.bx-k,.bx-rod:empty{display:none}
 .search .bx svg{position:static;transform:none;left:auto;top:auto}
 .search .bx .bx-ic svg{width:20px;height:20px;color:var(--ic,var(--area))}
-.search .bx .bx-pill svg{width:30px;height:auto}
+.search .bx .bx-pill svg{--med-linha:3.2;width:34px;height:34px}
 @media (max-width:700px){
   .search{order:0;flex:1 1 0;min-width:0}
   .search input{font-size:16px;min-height:44px}

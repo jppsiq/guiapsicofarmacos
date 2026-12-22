@@ -83,7 +83,24 @@
         "aparencia": {
           "formato": "oblongo",
           "cor": "amarelo",
-          "descricao": "Concerta 18 mg amarelo, 36 mg branco, 54 mg marrom-avermelhado; efeito de cerca de 12 horas; não partir; a carcaça sai nas fezes."
+          "descricao": "Concerta 18 mg amarelo, 36 mg branco, 54 mg marrom-avermelhado; efeito de cerca de 12 horas; não partir; a carcaça sai nas fezes.",
+          "por_dose": [
+            {
+              "dose": "18 mg",
+              "cor": "amarelo",
+              "formato": "oblongo"
+            },
+            {
+              "dose": "36 mg",
+              "cor": "branco",
+              "formato": "oblongo"
+            },
+            {
+              "dose": "54 mg",
+              "cor": "marrom-avermelhado",
+              "formato": "oblongo"
+            }
+          ]
         }
       }
     ],

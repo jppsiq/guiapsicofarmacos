@@ -35,7 +35,15 @@
           "formato": "oblongo",
           "cor": "branco",
           "sulco": true,
-          "descricao": "Risperdal: comprimidos oblongos sulcados, com cores que variam por dose (1 mg branco). Genéricos variam."
+          "descricao": "Risperdal: comprimidos oblongos sulcados, com cores que variam por dose (1 mg branco). Genéricos variam.",
+          "por_dose": [
+            {
+              "dose": "1 mg",
+              "cor": "branco",
+              "sulco": true,
+              "formato": "oblongo"
+            }
+          ]
         }
       },
       {
@@ -1801,7 +1809,19 @@
         "aparencia": {
           "formato": "oblongo",
           "cor": "rosa",
-          "descricao": "Abilify: comprimidos com cores por dose (10 mg rosa, 15 mg amarelo). Genéricos variam."
+          "descricao": "Abilify: comprimidos com cores por dose (10 mg rosa, 15 mg amarelo). Genéricos variam.",
+          "por_dose": [
+            {
+              "dose": "10 mg",
+              "cor": "rosa",
+              "formato": "oblongo"
+            },
+            {
+              "dose": "15 mg",
+              "cor": "amarelo",
+              "formato": "oblongo"
+            }
+          ]
         }
       }
     ],

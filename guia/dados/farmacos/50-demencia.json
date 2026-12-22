@@ -614,7 +614,24 @@
           "formato": "capsula",
           "cor": "branco",
           "cor2": "branco",
-          "descricao": "Reminyl ER: cápsulas opacas, 8 mg brancas, 16 mg cor-de-rosa e 24 mg caramelo (bula Reminyl ER, Janssen). Genéricos variam."
+          "descricao": "Reminyl ER: cápsulas opacas, 8 mg brancas, 16 mg cor-de-rosa e 24 mg caramelo (bula Reminyl ER, Janssen). Genéricos variam.",
+          "por_dose": [
+            {
+              "dose": "8 mg",
+              "cor": "branco",
+              "formato": "capsula"
+            },
+            {
+              "dose": "16 mg",
+              "cor": "rosa",
+              "formato": "capsula"
+            },
+            {
+              "dose": "24 mg",
+              "cor": "caramelo",
+              "formato": "capsula"
+            }
+          ]
         }
       }
     ],
@@ -869,7 +886,20 @@
           "formato": "oval",
           "cor": "branco",
           "sulco": true,
-          "descricao": "Ebix 10 mg: oblongo branco, sulcado dos dois lados. Ebix 20 mg: oval-oblongo rosa, gravado 20 de um lado e MEM do outro, sem sulco. Genéricos variam."
+          "descricao": "Ebix 10 mg: oblongo branco, sulcado dos dois lados. Ebix 20 mg: oval-oblongo rosa, gravado 20 de um lado e MEM do outro, sem sulco. Genéricos variam.",
+          "por_dose": [
+            {
+              "dose": "10 mg",
+              "cor": "branco",
+              "formato": "oblongo",
+              "sulco": true
+            },
+            {
+              "dose": "20 mg",
+              "cor": "rosa",
+              "formato": "oval"
+            }
+          ]
         }
       },
       {

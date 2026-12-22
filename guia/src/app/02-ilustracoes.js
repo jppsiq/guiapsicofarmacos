@@ -1,72 +1,57 @@
 /* ---------- ILUSTRAÇÕES ---------- */
-const COR = {branco:'#FAFAF7',amarelo:'#F2D35B','amarelo-claro':'#F6E7A1',laranja:'#EE9A4D',rosa:'#F2A7BE','rosa-claro':'#F7CFDB',vermelho:'#D6534B',vinho:'#8E2F3C',azul:'#4C7FD0','azul-claro':'#A9C8EE','azul-escuro':'#274E8C',verde:'#5DAF6E','verde-claro':'#B6DDB4',lilas:'#B9A1DB',roxo:'#7C5AB8',marrom:'#9A6B45',bege:'#E8D9BC',cinza:'#B7BDBA',preto:'#2B2B2B',transparente:'#E9F1F4',incolor:'#E9F1F4',creme:'#F3EBD3',salmao:'#F4B09A',pessego:'#F6C3A0',caramelo:'#C98B4F','verde-agua':'#9FD9CF','amarelo-palido':'#F5EEC0','azul-acinzentado':'#8FA1B5','roxo-claro':'#C3B0E0','laranja-claro':'#F6C08A','laranja-amarronzado':'#C9793A','marrom-claro-avermelhado':'#B9755A','marrom-avermelhado':'#9C4A38'};
+/* DESENHO DOS MEDICAMENTOS
+   Mesmo traço dos ícones do guia, preenchido com a cor descrita na bula. O contorno, o vidro e as tampas vêm do tema
+   (76-medicamentos.css); só a cor do medicamento é fixa. Sem cor descrita, o contorno fica tracejado e vazio. */
+const COR = {branco:'#FFFFFF',amarelo:'#EFC04A','amarelo-claro':'#F6E09A','amarelo-palido':'#F8EDC6',laranja:'#E88D3D','laranja-claro':'#F4B87E','laranja-amarronzado':'#C47B3F','laranja-escuro':'#C9652B','laranja-avermelhado':'#DB6B45',pessego:'#F3B592',salmao:'#F0A48C',rosa:'#E791AA','rosa-claro':'#F4C9D4',vermelho:'#C9483E',vinho:'#8A3440',azul:'#4377BA','azul-claro':'#A9C7E8','azul-escuro':'#2B4F88','azul-acinzentado':'#8B9FB5',verde:'#459B6E','verde-claro':'#B2D9B8','verde-agua':'#9CD3C8',lilas:'#B7A0D6',roxo:'#7E5CA6','roxo-claro':'#C1AEDD',marrom:'#94664A','marrom-claro-avermelhado':'#B87C62','marrom-avermelhado':'#994C3A',caramelo:'#C58D52',bege:'#E6D6B6',creme:'#F3E9D0',cinza:'#B3BCB8',preto:'#2F3633'};
 const corHex = c => COR[norm(c).replace(/\s+/g,'-')] || COR.branco;
-function shade(hex,amt){ const n=parseInt(hex.slice(1),16); let r=(n>>16)+amt,g=(n>>8&255)+amt,b=(n&255)+amt; r=Math.max(0,Math.min(255,r));g=Math.max(0,Math.min(255,g));b=Math.max(0,Math.min(255,b)); return '#'+((1<<24)+(r<<16)+(g<<8)+b).toString(16).slice(1); }
-let gid=0;
 // apresentação que representa o fármaco na lista: a primeira com cor descrita; senão, a primeira
 function apPrincipal(f){
   const l=arr(f.apresentacoes); if(!l.length) return null;
   return l.find(a=>a.aparencia&&a.aparencia.cor) || l[0];
 }
+/* silhuetas centradas em 0,0, numa área de 80 x 80; s é a linha do sulco */
+const MED_FORMA=(()=>{ const F={
+  redondo:{d:'M-28 0a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z',s:'M-28 0H28',x:'M0 -28V28'},
+  sublingual:{d:'M-19 0a19 19 0 1 0 38 0a19 19 0 1 0 -38 0Z',s:'M-19 0H19',x:'M0 -19V19'},
+  oblongo:{d:'M-22 -15H22a15 15 0 0 1 0 30H-22a15 15 0 0 1 0 -30Z',s:'M0 -15V15'},
+  oval:{d:'M-36 0C-36 -13 -20 -20 0 -20S36 -13 36 0S20 20 0 20S-36 13 -36 0Z',s:'M0 -20V20'},
+  losango:{d:'M-5.5 -29Q0 -34 5.5 -29L30 -5Q35 0 30 5L5.5 29Q0 34 -5.5 29L-30 5Q-35 0 -30 -5Z',s:'M-32 0H32'},
+  pentagonal:{d:'M-3.5 -28.5Q0 -31 3.5 -28.5L26.5 -11.8Q30 -9 28.6 -5L19.8 22Q18.4 26 14 26H-14Q-18.4 26 -19.8 22L-28.6 -5Q-30 -9 -26.5 -11.8Z',s:'M-25 5H25'},
+  triangular:{d:'M-4.5 -25Q0 -32 4.5 -25L29 18Q32.5 25 25 25H-25Q-32.5 25 -29 18Z',s:'M0 -28V25'},
+  quadrado:{d:'M-18 -26H18a8 8 0 0 1 8 8V18a8 8 0 0 1 -8 8H-18a8 8 0 0 1 -8 -8V-18a8 8 0 0 1 8 -8Z',s:'M0 -26V26'},
+  goma:{d:'M-24 -18H24a7 7 0 0 1 7 7V11a7 7 0 0 1 -7 7H-24a7 7 0 0 1 -7 -7V-11a7 7 0 0 1 7 -7Z',s:'M0 -18V18'}}; F.pastilha=F.sublingual; return F; })();
+const MED_CAPSULA={corpo:'M2 -15H-20a15 15 0 0 0 0 30H2Z',tampa:'M-2 -16.5H20a16.5 16.5 0 0 1 0 33H-2a2 2 0 0 1 -2 -2V-14.5a2 2 0 0 1 2 -2Z'};
+/* recipientes: v vidro, l líquido, t tampa ou êmbolo, e etiqueta, c corpo opaco, g traço solto */
+const MED_FRASCO={
+  gotas:{p:[['v','M-14 -12H14Q21 -10 21 -3V28a6 6 0 0 1 -6 6H-15a6 6 0 0 1 -6 -6V-3Q-21 -10 -14 -12Z'],['l','M-21 6H21V28a6 6 0 0 1 -6 6H-15a6 6 0 0 1 -6 -6Z'],['t','M-10 -24H10a2.5 2.5 0 0 1 2.5 2.5V-12H-12.5V-21.5A2.5 2.5 0 0 1 -10 -24Z'],['t','M-5 -24V-31Q-5 -37 0 -37T5 -31V-24Z'],['e','M-13 12H13V26H-13Z']]},
+  solucao:{p:[['v','M-13 -18H13Q24 -14 24 -3V28a6 6 0 0 1 -6 6H-18a6 6 0 0 1 -6 -6V-3Q-24 -14 -13 -18Z'],['l','M-24 2H24V28a6 6 0 0 1 -6 6H-18a6 6 0 0 1 -6 -6Z'],['t','M-13 -33H13a2.5 2.5 0 0 1 2.5 2.5V-18H-15.5V-30.5A2.5 2.5 0 0 1 -13 -33Z'],['e','M-15 9H15V26H-15Z']]},
+  ampola:{p:[['v','M-5 -36Q0 -39 5 -36L4 -18Q4 -14 9 -11Q13 -8 13 -2V30a5 5 0 0 1 -5 5H-8a5 5 0 0 1 -5 -5V-2Q-13 -8 -9 -11Q-4 -14 -4 -18Z'],['l','M-13 2H13V30a5 5 0 0 1 -5 5H-8a5 5 0 0 1 -5 -5Z'],['g','M-4.4 -19H4.4']]},
+  seringa:{gira:-38,p:[['v','M-20 -9H18V9H-20a4 4 0 0 1 -4 -4V-5a4 4 0 0 1 4 -4Z'],['l','M-20 -9H4V9H-20a4 4 0 0 1 -4 -4V-5a4 4 0 0 1 4 -4Z'],['t','M4 -8H8V8H4Z'],['t','M8 -2.5H30V2.5H8Z'],['t','M18 -14H22V14H18Z'],['t','M30 -9H34V9H30Z'],['g','M-24 0H-40'],['g','M-14 -9V-3M-7 -9V-3M0 -9V-3']]},
+  caneta:{gira:-38,p:[['c','M-20 -8.5H18a4 4 0 0 1 4 4V4.5a4 4 0 0 1 -4 4H-20Z'],['t','M-36 -7H-20V7H-36a3 3 0 0 1 -3 -3V-4a3 3 0 0 1 3 -3Z'],['t','M25 -8H33a3 3 0 0 1 3 3V5a3 3 0 0 1 -3 3H25Z'],['e','M-12 -4.5H6V4.5H-12Z']]},
+  adesivo:{p:[['c','M-20 -30H20a10 10 0 0 1 10 10V20a10 10 0 0 1 -10 10H-20a10 10 0 0 1 -10 -10V-20a10 10 0 0 1 10 -10Z'],['m','M-14 -20H14a6 6 0 0 1 6 6V14a6 6 0 0 1 -6 6H-14a6 6 0 0 1 -6 -6V-14a6 6 0 0 1 6 -6Z']]},
+  spray:{p:[['c','M-13 -1H13a5 5 0 0 1 5 5V29a5 5 0 0 1 -5 5H-13a5 5 0 0 1 -5 -5V4a5 5 0 0 1 5 -5Z'],['t','M-24 -8H24a3 3 0 0 1 0 7H-24a3 3 0 0 1 0 -7Z'],['c','M-7 -8L-4.5 -32Q0 -38 4.5 -32L7 -8Z'],['e','M-10 10H10V24H-10Z']]}};
+/* nome do formato nos dados para o desenho; a ordem importa: "gotas" antes de "solução" */
+const MED_NOME=[['capsula','capsula'],['gota','gotas'],['ampola','ampola'],['solucao','solucao'],['frasco','solucao'],['xarope','solucao'],['caneta','caneta'],['seringa','seringa'],['adesivo','adesivo'],['spray','spray'],['nasal','spray'],
+  ['oblong','oblongo'],['oval','oval'],['eliptic','oval'],['losango','losango'],['triang','triangular'],['pentag','pentagonal'],['quadrad','quadrado'],['retang','goma'],['goma','goma'],['pastilha','pastilha'],['sublingual','sublingual'],['mini','sublingual']];
+const medFormato=t=>{ const f=norm(t||''); return (MED_NOME.find(x=>f.includes(x[0]))||[0,'redondo'])[1]; };
 function pillSVG(ap,mini){
-  const a = (ap && ap.aparencia) || {};
-  const fmt = norm(a.formato||'');
-  const gen = !a.cor;
-  const c1 = gen?'#E3E6E4':corHex(a.cor), c2 = gen?'#E3E6E4':corHex(a.cor2||a.cor);
-  const st = gen?'#8A948F':shade(c1,-60), st2 = gen?'#8A948F':shade(c2,-60);
-  const id='g'+(++gid);
-  const grad = (c,i)=>`<linearGradient id="${id}${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${shade(c,22)}"/><stop offset=".55" stop-color="${c}"/><stop offset="1" stop-color="${shade(c,-22)}"/></linearGradient>`;
-  const defs = `<defs>${grad(c1,'a')}${grad(c2,'b')}</defs>`;
-  const W=160,H=90,cx=80,cy=45;
-  const grav = (a.gravacao && !mini) ? `<text x="${cx}" y="${cy+4}" text-anchor="middle" font-size="10" font-family="monospace" fill="${shade(c1,-80)}" opacity=".75">${esc(String(a.gravacao).slice(0,12))}</text>` : '';
-  let body='';
-  if(fmt.includes('capsula')){
-    body = `<rect x="22" y="27" width="62" height="36" rx="18" fill="url(#${id}a)" stroke="${st}" stroke-width="1.3"/>`+
-           `<rect x="76" y="27" width="62" height="36" rx="18" fill="url(#${id}b)" stroke="${st2}" stroke-width="1.3"/>`+
-           `<rect x="72" y="27" width="10" height="36" fill="url(#${id}b)"/><line x1="78" y1="28" x2="78" y2="62" stroke="${st2}" stroke-width="1"/>`;
-  } else if(fmt.includes('oblong')){
-    body = `<rect x="24" y="27" width="112" height="36" rx="18" fill="url(#${id}a)" stroke="${st}" stroke-width="1.3"/>`+(a.sulco?`<line x1="${cx}" y1="29" x2="${cx}" y2="61" stroke="${st}" stroke-width="1.4"/>`:'');
-  } else if(fmt.includes('oval')||fmt.includes('eliptic')){
-    body = `<ellipse cx="${cx}" cy="${cy}" rx="50" ry="25" fill="url(#${id}a)" stroke="${st}" stroke-width="1.3"/>`+(a.sulco?`<line x1="${cx}" y1="21" x2="${cx}" y2="69" stroke="${st}" stroke-width="1.4"/>`:'');
-  } else if(fmt.includes('losango')){
-    body = `<path d="M${cx} 12 L${cx+44} ${cy} L${cx} 78 L${cx-44} ${cy} Z" fill="url(#${id}a)" stroke="${st}" stroke-width="1.3" stroke-linejoin="round"/>`;
-  } else if(fmt.includes('triang')){
-    body = `<path d="M${cx} 12 L${cx+38} 74 L${cx-38} 74 Z" fill="url(#${id}a)" stroke="${st}" stroke-width="1.3" stroke-linejoin="round"/>`;
-  } else if(fmt.includes('pentag')){
-    const p=[...Array(5)].map((_,i)=>{const t=-Math.PI/2+i*2*Math.PI/5;return (cx+34*Math.cos(t)).toFixed(1)+' '+(cy+34*Math.sin(t)+3).toFixed(1)}).join(' L');
-    body = `<path d="M${p} Z" fill="url(#${id}a)" stroke="${st}" stroke-width="1.3" stroke-linejoin="round"/>`;
-  } else if(fmt.includes('quadrad')||fmt.includes('retang')){
-    body = `<rect x="${cx-30}" y="${cy-30}" width="60" height="60" rx="10" fill="url(#${id}a)" stroke="${st}" stroke-width="1.3"/>`;
-  } else if(fmt.includes('gota')||fmt.includes('solucao')||fmt.includes('frasco')&&!fmt.includes('ampola')||fmt.includes('xarope')){
-    const drop = fmt.includes('gota');
-    body = `<rect x="58" y="${drop?30:26}" width="44" height="${drop?54:58}" rx="7" fill="#C58E4C" opacity=".85" stroke="#7a5324"/>`+
-      `<rect x="62" y="44" width="36" height="26" rx="2" fill="${c1}" stroke="${st}" stroke-width=".8"/>`+
-      (drop?`<rect x="67" y="18" width="26" height="13" rx="2" fill="#E9E9E9" stroke="#888"/><path d="M76 18 L80 5 L84 18Z" fill="#E9E9E9" stroke="#888"/>`:`<rect x="64" y="14" width="32" height="13" rx="2" fill="#E9E9E9" stroke="#888"/>`);
-  } else if(fmt.includes('ampola')){
-    body = `<path d="M66 82 L66 38 Q66 30 74 28 L74 20 Q74 14 80 12 Q86 14 86 20 L86 28 Q94 30 94 38 L94 82 Q94 86 90 86 L70 86 Q66 86 66 82Z" fill="${c1==COR.branco?COR.transparente:c1}" fill-opacity=".8" stroke="#6a7d85" stroke-width="1.3"/><line x1="72" y1="30" x2="88" y2="30" stroke="#6a7d85"/>`;
-  } else if(fmt.includes('caneta')){
-    body = `<rect x="14" y="34" width="112" height="22" rx="10" fill="${c1}" stroke="${st}" stroke-width="1.3"/>`+
-           `<rect x="40" y="38" width="30" height="14" rx="3" fill="#F4F6F3" stroke="${st}" stroke-width=".8"/><line x1="46" y1="45" x2="64" y2="45" stroke="${st}" stroke-width=".8"/>`+
-           `<rect x="126" y="38" width="16" height="14" rx="3" fill="${shade(c1,-25)}" stroke="${st}"/><circle cx="148" cy="45" r="5" fill="#DDD" stroke="#888"/>`+
-           `<rect x="4" y="40" width="10" height="10" rx="2" fill="#E9E9E9" stroke="#888"/>`;
-  } else if(fmt.includes('seringa')){
-    body = `<rect x="18" y="37" width="96" height="16" rx="3" fill="${c1}" fill-opacity=".85" stroke="#6a7d85" stroke-width="1.2"/>`+
-           `<rect x="114" y="41" width="22" height="8" fill="#DDD" stroke="#888"/><rect x="136" y="33" width="6" height="24" fill="#CCC" stroke="#888"/>`+
-           `<line x1="18" y1="45" x2="4" y2="45" stroke="#888" stroke-width="1.5"/>`+
-           [30,44,58,72,86,100].map(x=>`<line x1="${x}" y1="37" x2="${x}" y2="42" stroke="#6a7d85"/>`).join('');
-  } else if(fmt.includes('adesivo')){
-    body = `<rect x="38" y="15" width="84" height="60" rx="12" fill="${c1}" fill-opacity=".9" stroke="${st}" stroke-width="1.3" stroke-dasharray="3 2"/><rect x="50" y="26" width="60" height="38" rx="7" fill="${shade(c1,-12)}" opacity=".6"/>`;
-  } else if(fmt.includes('spray')||fmt.includes('nasal')){
-    body = `<rect x="62" y="40" width="36" height="44" rx="8" fill="${c1}" stroke="${st}"/><path d="M72 40 L74 12 Q80 6 86 12 L88 40Z" fill="${shade(c1,-10)}" stroke="${st}"/><rect x="56" y="36" width="48" height="8" rx="3" fill="#DDD" stroke="#888"/>`;
-  } else if(fmt.includes('goma')||fmt.includes('pastilha')&&!fmt.includes('redond')){
-    body = `<rect x="44" y="27" width="72" height="36" rx="6" fill="url(#${id}a)" stroke="${st}" stroke-width="1.3"/>`;
-  } else {
-    const sub = fmt.includes('sublingual')||fmt.includes('mini');
-    const r = sub?20:29;
-    body = `<circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#${id}a)" stroke="${st}" stroke-width="1.3"/><circle cx="${cx}" cy="${cy}" r="${r-4}" fill="none" stroke="${shade(c1,-14)}" stroke-width=".8" opacity=".6"/>`+(a.sulco?`<line x1="${cx-r+2}" y1="${cy}" x2="${cx+r-2}" y2="${cy}" stroke="${st}" stroke-width="1.4"/>`:'');
+  const a=(ap&&ap.aparencia)||{}, fmt=medFormato(a.formato), sem=!a.cor, inc=/^(incolor|transparente)$/.test(norm(a.cor||''));
+  const c1=corHex(a.cor), c2=corHex(a.cor2||a.cor), p=(d,cls,cor)=>`<path class="${cls}" d="${d}"${cor?` fill="${cor}"`:''}/>`, tr=sem?' m-sem':'';
+  let g='', gira=0; const R=MED_FRASCO[fmt];
+  if(R){ gira=R.gira||0; const de=k=>R.p.filter(x=>k.includes(x[0]));
+    const cor={l:sem||inc?null:c1,c:sem||inc?null:c1,m:sem?null:c1};
+    /* o líquido entra sem contorno; o do vidro é passado por cima, para fechar a borda */
+    R.p.forEach(([k,d])=>{ if(k==='e'||k==='g') return; g+=k==='l'||k==='v'?p(d,'m-'+k,cor[k]):p(d,k==='t'?'m-t m-tampa':'m-t m-'+k,cor[k]); });
+    g+=de('v').map(x=>p(x[1],'m-t m-vazio')).join('')+de('g').map(x=>p(x[1],'m-t m-vazio')).join('')+de('e').map(x=>p(x[1],'m-t m-e')).join('');
+  } else if(fmt==='capsula'){
+    g=sem?p(MED_CAPSULA.corpo,'m-t m-vazio m-sem')+p(MED_CAPSULA.tampa,'m-t m-v m-sem'):p(MED_CAPSULA.corpo,'m-t',c1)+p(MED_CAPSULA.tampa,'m-t',c2);
+  } else { const s=MED_FORMA[fmt];
+    g=p(s.d,'m-t'+(sem?' m-vazio m-sem':''),sem?null:c1);
+    if(a.sulco) g+=p(s.s,'m-t m-vazio m-sulco')+(s.x&&/em cruz/.test(a.descricao||'')?p(s.x,'m-t m-vazio m-sulco'):'');
+    else if(a.gravacao&&!mini) g+=`<text class="m-grav" y="4" text-anchor="middle">${esc(String(a.gravacao).slice(0,12))}</text>`;
   }
-  if(gen && !mini) body=body.replace(/stroke-width="1.3"/g,'stroke-width="1.3" stroke-dasharray="4 3"');
-  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc((a.formato||'')+' '+(a.cor||''))}">${defs}${body}${fmt.includes('seringa')||fmt.includes('caneta')||fmt.includes('ampola')||fmt.includes('gota')?'':grav}</svg>`;
+  const nome=[a.formato||'Forma não descrita',sem?'cor não descrita':a.cor+(a.cor2&&a.cor2!==a.cor?' e '+a.cor2:'')].join(', ').replace(/-/g,' ');
+  return `<svg class="med" viewBox="0 0 80 80" role="img" aria-label="${esc(nome)}"><g transform="translate(40 ${fmt==='pentagonal'||fmt==='triangular'?42:40})${gira?` rotate(${gira})`:''}">${g}</g></svg>`;
 }
 
 /* sinapse esquemática, parametrizada pelo diagrama da classe ou do fármaco */

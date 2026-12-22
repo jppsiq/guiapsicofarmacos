@@ -418,7 +418,27 @@
           "formato": "oval",
           "cor": "marrom",
           "sulco": true,
-          "descricao": "Remeron: 15 mg amarelo, 30 mg marrom-avermelhado, 45 mg branco; ovais, sulcados. Genéricos variam."
+          "descricao": "Remeron: 15 mg amarelo, 30 mg marrom-avermelhado, 45 mg branco; ovais, sulcados. Genéricos variam.",
+          "por_dose": [
+            {
+              "dose": "15 mg",
+              "cor": "amarelo",
+              "sulco": true,
+              "formato": "oval"
+            },
+            {
+              "dose": "30 mg",
+              "cor": "marrom-avermelhado",
+              "sulco": true,
+              "formato": "oval"
+            },
+            {
+              "dose": "45 mg",
+              "cor": "branco",
+              "sulco": true,
+              "formato": "oval"
+            }
+          ]
         }
       },
       {
@@ -1132,7 +1152,29 @@
           "formato": "oval",
           "cor": "amarelo",
           "gravacao": "10",
-          "descricao": "Brintellix: comprimidos em forma de amêndoa; 5 mg rosa, 10 mg amarelo, 15 mg laranja, 20 mg vermelho."
+          "descricao": "Brintellix: comprimidos em forma de amêndoa; 5 mg rosa, 10 mg amarelo, 15 mg laranja, 20 mg vermelho.",
+          "por_dose": [
+            {
+              "dose": "5 mg",
+              "cor": "rosa",
+              "formato": "oval"
+            },
+            {
+              "dose": "10 mg",
+              "cor": "amarelo",
+              "formato": "oval"
+            },
+            {
+              "dose": "15 mg",
+              "cor": "laranja",
+              "formato": "oval"
+            },
+            {
+              "dose": "20 mg",
+              "cor": "vermelho",
+              "formato": "oval"
+            }
+          ]
         }
       }
     ],

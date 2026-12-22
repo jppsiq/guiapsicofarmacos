@@ -2047,7 +2047,19 @@
         "aparencia": {
           "formato": "oblongo",
           "cor": "branco",
-          "descricao": "Champix (referência): 0,5 mg branco, 1 mg azul-claro."
+          "descricao": "Champix (referência): 0,5 mg branco, 1 mg azul-claro.",
+          "por_dose": [
+            {
+              "dose": "0,5 mg",
+              "cor": "branco",
+              "formato": "oblongo"
+            },
+            {
+              "dose": "1 mg",
+              "cor": "azul-claro",
+              "formato": "oblongo"
+            }
+          ]
         }
       }
     ],

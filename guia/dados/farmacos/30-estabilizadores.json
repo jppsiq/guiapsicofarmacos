@@ -474,7 +474,19 @@
         "aparencia": {
           "formato": "oval",
           "cor": "rosa",
-          "descricao": "Depakote 250 mg pêssego, 500 mg rosa-lavanda (referência). Não partir."
+          "descricao": "Depakote 250 mg pêssego, 500 mg rosa-lavanda (referência). Não partir.",
+          "por_dose": [
+            {
+              "dose": "250 mg",
+              "cor": "pessego",
+              "formato": "oval"
+            },
+            {
+              "dose": "500 mg",
+              "cor": "rosa",
+              "formato": "oval"
+            }
+          ]
         }
       },
       {
@@ -2124,7 +2136,19 @@
         "aparencia": {
           "formato": "capsula",
           "cor": "amarelo",
-          "descricao": "Neurontin 300 mg: cápsula amarela; 400 mg laranja."
+          "descricao": "Neurontin 300 mg: cápsula amarela; 400 mg laranja.",
+          "por_dose": [
+            {
+              "dose": "300 mg",
+              "cor": "amarelo",
+              "formato": "capsula"
+            },
+            {
+              "dose": "400 mg",
+              "cor": "laranja",
+              "formato": "capsula"
+            }
+          ]
         }
       },
       {
@@ -2404,7 +2428,20 @@
           "formato": "capsula",
           "cor": "branco",
           "cor2": "laranja",
-          "descricao": "Lyrica 75 mg: branca e laranja; 150 mg branca. Genéricos variam."
+          "descricao": "Lyrica 75 mg: branca e laranja; 150 mg branca. Genéricos variam.",
+          "por_dose": [
+            {
+              "dose": "75 mg",
+              "cor": "branco",
+              "cor2": "laranja",
+              "formato": "capsula"
+            },
+            {
+              "dose": "150 mg",
+              "cor": "branco",
+              "formato": "capsula"
+            }
+          ]
         }
       }
     ],

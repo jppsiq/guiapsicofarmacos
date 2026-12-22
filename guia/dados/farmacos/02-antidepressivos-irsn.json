@@ -30,7 +30,25 @@
           "formato": "capsula",
           "cor": "pessego",
           "cor2": "pessego",
-          "descricao": "Efexor XR: cápsulas opacas; 37,5 mg cinza e pêssego, 75 mg pêssego, 150 mg laranja-escuro. Genéricos variam."
+          "descricao": "Efexor XR: cápsulas opacas; 37,5 mg cinza e pêssego, 75 mg pêssego, 150 mg laranja-escuro. Genéricos variam.",
+          "por_dose": [
+            {
+              "dose": "37,5 mg",
+              "cor": "pessego",
+              "cor2": "cinza",
+              "formato": "capsula"
+            },
+            {
+              "dose": "75 mg",
+              "cor": "pessego",
+              "formato": "capsula"
+            },
+            {
+              "dose": "150 mg",
+              "cor": "laranja-escuro",
+              "formato": "capsula"
+            }
+          ]
         }
       },
       {
@@ -385,7 +403,19 @@
         "aparencia": {
           "formato": "losango",
           "cor": "rosa-claro",
-          "descricao": "Pristiq 50 mg: comprimido rosa-claro, em forma de losango (quadrado com vértices arredondados); 100 mg laranja-avermelhado. Genéricos variam. Não partir."
+          "descricao": "Pristiq 50 mg: comprimido rosa-claro, em forma de losango (quadrado com vértices arredondados); 100 mg laranja-avermelhado. Genéricos variam. Não partir.",
+          "por_dose": [
+            {
+              "dose": "50 mg",
+              "cor": "rosa-claro",
+              "formato": "losango"
+            },
+            {
+              "dose": "100 mg",
+              "cor": "laranja-avermelhado",
+              "formato": "losango"
+            }
+          ]
         }
       }
     ],
@@ -668,7 +698,21 @@
           "formato": "capsula",
           "cor": "branco",
           "cor2": "azul",
-          "descricao": "Cymbalta 30 mg: tampa azul e corpo branco; 60 mg: tampa azul e corpo verde. Genéricos variam. Não abrir."
+          "descricao": "Cymbalta 30 mg: tampa azul e corpo branco; 60 mg: tampa azul e corpo verde. Genéricos variam. Não abrir.",
+          "por_dose": [
+            {
+              "dose": "30 mg",
+              "cor": "branco",
+              "cor2": "azul",
+              "formato": "capsula"
+            },
+            {
+              "dose": "60 mg",
+              "cor": "verde",
+              "cor2": "azul",
+              "formato": "capsula"
+            }
+          ]
         }
       }
     ],

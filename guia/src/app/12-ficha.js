@@ -150,6 +150,8 @@ function doseNumeros(f){
       extra=`<div class="dn-c"><dt>Litemia alvo</dt><dd><b class="dn-n">${fmtNum(lo)} a ${fmtNum(hi)}<small>mmol/L</small></b><span class="dn-nota">${md(fk.nivel_serico)}</span></dd></div>`; } }
   return `<dl class="dose-num">${col('Início',pr.dose_inicial)}${col('Habitual',pr.faixa)}${col('Máxima',pr.dose_maxima)}${extra}</dl>`;
 }
+/* aparência de uma das doses de uma apresentação */
+const apDose=(a,x)=>x?{aparencia:{formato:x.formato||a.formato,cor:x.cor,cor2:x.cor2,sulco:x.sulco,gravacao:x.gravacao,descricao:a.descricao}}:null;
 function doseCard(f){
   const pr=f.prescricao||{}, po=f.populacoes||{};
   if(!pr.dose_inicial&&!pr.faixa) return '';
@@ -159,14 +161,17 @@ function doseCard(f){
   const fr=[];
   const T=f.teto_risco; if(T) fr.push(`Teto de ${fmtNum(T.dose)} ${esc(T.unidade||'')} ${esc(juntaE(arr(T.grupos).map(comPrep)))}.${T.nota?' '+esc(T.nota):''}`);
   if(R) R.alts.forEach(o=>fr.push(`${esc(capital(o.rot))}: começar com ${fmtNum(o.dose)} ${esc(R.un.replace('/dia',''))}.`));
-  // comprimidos
-  const aps=arr(f.apresentacoes); const comp=[]; aps.forEach(ap=>{ const pd=arr((ap.aparencia||{}).por_dose); if(pd.length) pd.forEach(x=>comp.push({ap:{aparencia:{...ap.aparencia,...x,formato:x.formato||ap.aparencia.formato}},d:x.dose})); else arr(ap.doses).forEach(d=>comp.push({ap,d})); });
-  const vistos=new Set(); const cps=comp.filter(c=>{ if(vistos.has(c.d)) return false; vistos.add(c.d); return true; }).slice(0,5);
+  /* uma linha por forma farmacêutica. Com cor por dose, cada dose tem o seu desenho; sem ela, um desenho vale para todas */
+  const aps=arr(f.apresentacoes), chave=t=>norm(t).replace(/\s/g,''), linhas=aps.slice(0,3).map(ap=>{ const a=ap.aparencia, pd=arr((a||{}).por_dose), ds=arr(ap.doses);
+    /* a ordem é a das doses; dose sem cor descrita aparece só escrita */
+    const it=pd.length?ds.map(d=>({ap:apDose(a,pd.find(x=>chave(x.dose)===chave(d))),d})).concat(pd.filter(x=>!ds.some(d=>chave(x.dose)===chave(d))).map(x=>({ap:apDose(a,x),d:x.dose}))):[{ap:a?ap:null,d:ds.join(', ')||'doses conforme o fabricante'}];
+    return `<div class="dfl"><span class="dfl-n">${esc(ap.forma)}</span><span class="dfl-d">${it.map(c=>`<span class="dfc">${c.ap?pillSVG(c.ap,true):''}<span>${esc(c.d)}</span></span>`).join('')}</span></div>`; });
+  const mais=aps.length-3, cps=linhas.length?linhas.join('')+(mais>0?`<span class="dfm">Mais ${mais} em Identificação e apresentações.</span>`:''):'';
   const fatos=[['Efeito em',pr.latencia],['Rim',pt('renal')],['Fígado',pt('hepatica')]].filter(x=>x[1]);
   return `<section class="dose-card fsec-d" id="s-dose" aria-label="Dose"><div class="dc-h"><h2>Dose</h2><a href="#ficha-${f.id}" data-go="prescricao">Ver como prescrever</a></div>
     ${R?`<div class="regua-w">${reguaSVG(R,false)}${reguaSVG(R,true)}</div>`:doseNumeros(f)}
     ${fr.length?`<p class="dose-teto">${fr.join(' ')}</p>`:''}
-    <dl class="dose-fatos">${fatos.map(([k,v])=>`<div><dt>${k}</dt><dd>${md(v)}</dd></div>`).join('')}${cps.length?`<div class="df-comp"><dt>Apresentações</dt><dd>${cps.map(c=>`<span class="dfc">${c.ap&&c.ap.aparencia?pillSVG(c.ap,true):''}<span>${esc(c.d)}</span></span>`).join('')}</dd></div>`:''}</dl>
+    <dl class="dose-fatos">${fatos.map(([k,v])=>`<div><dt>${k}</dt><dd>${md(v)}</dd></div>`).join('')}${cps?`<div class="df-comp"><dt>Apresentações</dt><dd>${cps}</dd></div>`:''}</dl>
   </section>`;
 }
 /* receita: etiqueta em tira de papel */
@@ -223,7 +228,7 @@ function renderFicha(f){
     ${entregaFicha(f)}
     ${sec('identificacao',1,'Identificação e apresentações',
       kv([['Nome genérico',f.nome],['Nomes comerciais',arr(f.nomes_comerciais).join(', ')],['Classe',clsName(f.classe)+(f.subclasse?' · '+f.subclasse:'')],['Receita',f.receita_nota||f.receita],['SUS',f.sus]])+
-      `<h3>Apresentações no Brasil</h3><div class="pres">${arr(f.apresentacoes).map(ap=>`<div class="pcard">${ap.aparencia&&arr(ap.aparencia.por_dose).length?`<div class="pdoses">${ap.aparencia.por_dose.map(x=>`<figure>${pillSVG({aparencia:{formato:x.formato||ap.aparencia.formato,cor:x.cor,cor2:x.cor2,sulco:x.sulco,gravacao:x.gravacao}})}<figcaption>${esc(x.dose)}</figcaption></figure>`).join('')}</div>`:pillSVG(ap)}<div class="pf">${esc(ap.forma)}</div><div class="pd">${arr(ap.doses).map(d=>`<span>${esc(d)}</span>`).join('')}</div>${ap.aparencia&&ap.aparencia.descricao?`<div class="pn">${md(ap.aparencia.descricao)}</div>`:''}${ap.aparencia&&ap.aparencia.fonte?`<div class="pn pn-fonte">Fonte: ${esc(ap.aparencia.fonte)}</div>`:''}${ap.aparencia&&ap.aparencia.cor?'':'<div class="pn pn-gen">Cor não padronizada: o desenho mostra só a forma farmacêutica.</div>'}</div>`).join('')}</div>
+      `<h3>Apresentações no Brasil</h3><div class="pres">${arr(f.apresentacoes).map(ap=>`<div class="pcard">${ap.aparencia&&arr(ap.aparencia.por_dose).length?`<div class="pdoses">${ap.aparencia.por_dose.map(x=>`<figure>${pillSVG(apDose(ap.aparencia,x))}<figcaption>${esc(x.dose)}</figcaption></figure>`).join('')}</div>`:pillSVG(ap)}<div class="pf">${esc(ap.forma)}</div><div class="pd">${arr(ap.doses).map(d=>`<span>${esc(d)}</span>`).join('')}</div>${ap.aparencia&&ap.aparencia.descricao?`<div class="pn">${md(ap.aparencia.descricao)}</div>`:''}${ap.aparencia&&ap.aparencia.fonte?`<div class="pn pn-fonte">Fonte: ${esc(ap.aparencia.fonte)}</div>`:''}${ap.aparencia&&ap.aparencia.cor?'':'<div class="pn pn-gen">Cor não padronizada: o desenho mostra só a forma farmacêutica.</div>'}</div>`).join('')}</div>
       <p class="small muted" style="margin-top:8px">Ilustração vetorial baseada na descrição da bula do medicamento de referência. Genéricos e similares podem ter forma e cor diferentes.</p>`)}
     ${sec('mecanismo',2,'Mecanismo de ação',
       notaClasse(f,'mecanismo')+`<p>${md(fd.resumo)}</p>`+(f.diagrama?sinapseSVG(f.diagrama):sinapseSVG(diagAuto(f)))+afinidadeSVG(fd.afinidade)+(arr(fd.significado_clinico).length?'<h3>Significado clínico</h3>'+lista(fd.significado_clinico):''))}

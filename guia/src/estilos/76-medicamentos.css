@@ -1,0 +1,16 @@
+/* =====================================================================
+   DESENHO DOS MEDICAMENTOS
+   Contorno verde dos ícones, igual em todas as áreas; dentro, a cor descrita na bula (vem do desenho).
+   As variáveis --med-* ficam em 10-base.css.
+   ===================================================================== */
+
+.med{--med-linha:2.6;display:block;flex:none}
+.med .m-t{stroke:var(--med-traco);stroke-width:var(--med-linha);stroke-linejoin:round;stroke-linecap:round}
+.med .m-vazio{fill:none}
+.med .m-sulco{stroke-linecap:butt}
+.med .m-sem{stroke-dasharray:5 5}
+.med .m-v,.med .m-e{fill:var(--med-vidro)}
+.med .m-l:not([fill]){fill:var(--med-liquido)}
+.med .m-tampa{fill:var(--med-tampa)}
+.med .m-c:not([fill]),.med .m-m:not([fill]){fill:var(--med-vidro)}
+.med .m-grav{font:600 10px var(--fonte-texto);fill:var(--med-traco)}

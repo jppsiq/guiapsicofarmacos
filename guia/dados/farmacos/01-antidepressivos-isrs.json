@@ -806,7 +806,19 @@
         "aparencia": {
           "formato": "redondo",
           "cor": "amarelo",
-          "descricao": "Paxil CR 12,5 mg amarelo; 25 mg rosa. Não partir."
+          "descricao": "Paxil CR 12,5 mg amarelo; 25 mg rosa. Não partir.",
+          "por_dose": [
+            {
+              "dose": "12,5 mg",
+              "cor": "amarelo",
+              "formato": "redondo"
+            },
+            {
+              "dose": "25 mg",
+              "cor": "rosa",
+              "formato": "redondo"
+            }
+          ]
         }
       }
     ],

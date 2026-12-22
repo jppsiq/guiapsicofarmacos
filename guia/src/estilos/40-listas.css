@@ -4,9 +4,9 @@
 .drug-list{display:flex;flex-direction:column;background:var(--folha);border:1px solid var(--linha);border-radius:10px;overflow:hidden;box-shadow:none}
 
 /* linha de fármaco: .drow */
-.drow{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;padding:10px 14px;border-top:1px solid var(--linha);text-decoration:none;color:var(--tinta)}
+.drow{display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:center;padding:10px 14px;border-top:1px solid var(--linha);text-decoration:none;color:var(--tinta)}
 .drow:first-child{border-top:0}
-.drow .pill-mini svg{width:64px;height:38px;display:block}
+.drow .pill-mini svg{width:48px;height:48px;margin-block:-3px}
 .drow h3{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-weight:600;letter-spacing:-.011em;font-size:1rem;font-family:var(--fonte-texto)}
 .drow .meta{font-size:.8125rem;color:var(--grafite);display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
 .drow .why{font-size:.8125rem;color:var(--area-texto);margin-top:2px}
@@ -15,7 +15,7 @@
 .drow:hover,.fx-o:hover,.fx-o:focus-visible,.fx-o:focus-within{background:var(--papel)}
 @media (max-width:700px){
   .drow{grid-template-columns:48px minmax(0,1fr) auto;gap:12px}
-  .drow .pill-mini svg{width:48px}
+  .drow .pill-mini svg{width:46px;height:46px}
   .drow .side{flex-direction:column;align-items:flex-end;gap:3px}
   .drow .badge{white-space:normal;overflow-wrap:break-word;max-width:100%;border-radius:12px}
   .drow .side .rec{white-space:normal;height:auto;min-height:20px;max-width:84px;padding-block:3px;line-height:1.15}

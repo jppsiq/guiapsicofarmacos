@@ -361,7 +361,21 @@
           "formato": "redondo",
           "cor": "rosa",
           "sulco": true,
-          "descricao": "Lexotan 3 mg: rosa; 6 mg: verde; sulcados. Genéricos variam."
+          "descricao": "Lexotan 3 mg: rosa; 6 mg: verde; sulcados. Genéricos variam.",
+          "por_dose": [
+            {
+              "dose": "3 mg",
+              "cor": "rosa",
+              "sulco": true,
+              "formato": "redondo"
+            },
+            {
+              "dose": "6 mg",
+              "cor": "verde",
+              "sulco": true,
+              "formato": "redondo"
+            }
+          ]
         }
       },
       {
@@ -581,9 +595,23 @@
         ],
         "aparencia": {
           "formato": "redondo",
-          "cor": "laranja",
+          "cor": "laranja-claro",
           "sulco": true,
-          "descricao": "Rivotril 0,5 mg: laranja-claro, sulco em cruz; 2 mg: branco, sulco em cruz. Genéricos variam."
+          "descricao": "Rivotril 0,5 mg: laranja-claro, sulco em cruz; 2 mg: branco, sulco em cruz. Genéricos variam.",
+          "por_dose": [
+            {
+              "dose": "0,5 mg",
+              "cor": "laranja-claro",
+              "sulco": true,
+              "formato": "redondo"
+            },
+            {
+              "dose": "2 mg",
+              "cor": "branco",
+              "sulco": true,
+              "formato": "redondo"
+            }
+          ]
         }
       },
       {
@@ -1530,7 +1558,21 @@
           "formato": "redondo",
           "cor": "amarelo",
           "sulco": true,
-          "descricao": "Valium: 5 mg amarelo, 10 mg azul; sulcados. Genéricos variam."
+          "descricao": "Valium: 5 mg amarelo, 10 mg azul; sulcados. Genéricos variam.",
+          "por_dose": [
+            {
+              "dose": "5 mg",
+              "cor": "amarelo",
+              "sulco": true,
+              "formato": "redondo"
+            },
+            {
+              "dose": "10 mg",
+              "cor": "azul",
+              "sulco": true,
+              "formato": "redondo"
+            }
+          ]
         }
       },
       {

@@ -83,6 +83,7 @@ Em `ferramentas/` (Python 3 com Playwright e Chrome): `checa.py URL` confere as 
 - `src/app/43-comparar-tabela.js`: primeira coluna e nomes fixos e "Só as diferenças", nas três comparações.
 - `python3 ferramentas/checa_tarefas.py URL` testa tudo isso, inclusive se cada trecho que a busca pode oferecer existe na ficha.
 - `ferramentas/checa_respostas.py URL_BASE`: respostas da busca (equivalências recalculadas, doses lidas, gravidade e filtros).
+- `ferramentas/checa_desenhos.py URL_BASE`: desenhos dos medicamentos (toda cor e forma dos dados, encaixe e cor de cada dose nas 124 fichas).
 
 ## Biblioteca de materiais e celular (fase 3)
 
