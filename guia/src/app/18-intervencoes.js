@@ -279,7 +279,7 @@ const IV_PREP = () => IVM.filter(m=>arr(m.interacoes).length);
 function ivPreparoHTML(m){
   const ord=['suspender','evitar','reduzir','ajustar','monitorar','manter'];
   const l=arr(m.interacoes).slice().sort((a,b)=>ord.indexOf(a.acao)-ord.indexOf(b.acao));
-  return `<div class="panel"><div class="eyebrow">Preparo de medicação</div><h2 style="font-family:var(--f-display);font-size:1.35rem;margin:4px 0 10px">${esc(m.nome)}</h2>
+  return `<div class="panel"><div class="eyebrow">Preparo de medicação</div><h2 style="font-family:var(--fonte-titulo);font-size:1.35rem;margin:4px 0 10px">${esc(m.nome)}</h2>
     ${ivP((m.pre_procedimento||{}).ajuste_farmacos)}
     <div class="scroll-x"><table class="itable iv-itx"><thead><tr><th>Fármaco ou classe</th><th>Conduta</th><th>Por quê e como</th></tr></thead><tbody>${l.map(it=>`<tr><td><b>${esc(it.rotulo)}</b>${ivAlvoChips(it)?`<div class="ps-meta">${ivAlvoChips(it)}</div>`:''}</td><td><span class="iv-acao a-${esc(it.acao)}">${esc(IV_ACAO[it.acao]||it.acao)}</span></td><td>${md(it.texto)}${it.conduta?`<br><b>Conduta:</b> ${md(it.conduta)}`:''}</td></tr>`).join('')}</tbody></table></div>
     <p class="small"><a href="#intervencao-${m.id}--s-interacoes">Abrir a ficha de ${esc(ivNome(m))}</a> · <a href="#interacoes" data-ivitx="proc-${m.id}">Cruzar com uma prescrição no verificador de interações</a></p></div>`;

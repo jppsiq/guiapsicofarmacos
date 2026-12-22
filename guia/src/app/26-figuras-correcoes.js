@@ -8,29 +8,29 @@ const SIN_ALIAS={'Dopamina β-hidroxilase':'DβH','GABA transaminase':'GABA-T','
 function sinapseSVG(dg){
   if(!dg) return '';
   const alvos=arr(dg.alvos), W=720, H=380;
-  const efCor=e=>{ e=norm(e); if(e.includes('parcial')) return 'var(--sev-mo)'; if(e.includes('agon')&&!e.includes('antag')&&!e.includes('inverso')) return 'var(--c-eh)'; if(e.includes('modul')||e.includes('abert')||e.includes('liber')) return 'var(--c-ad)'; return 'var(--sev-ci)'; };
+  const efCor=e=>{ e=norm(e); if(e.includes('parcial')) return 'var(--g-mo)'; if(e.includes('agon')&&!e.includes('antag')&&!e.includes('inverso')) return 'var(--c-eh)'; if(e.includes('modul')||e.includes('abert')||e.includes('liber')) return 'var(--c-ad)'; return 'var(--g-ci)'; };
   const quebra=(t,n)=>{ const w=String(t||'').split(/\s+/); const L=[]; let c=''; w.forEach(x=>{ if((c+' '+x).trim().length>n&&c){ L.push(c); c=x; } else c=(c+' '+x).trim(); }); if(c) L.push(c); return L.slice(0,2); };
   const pre=alvos.filter(a=>a.local==='pre'), pint=alvos.filter(a=>a.local==='pre-interno'), pos=alvos.filter(a=>a.local==='pos'||!a.local);
-  const drug=(x,y,c)=>`<path d="M${x} ${y-9} L${x+8} ${y-4.5} L${x+8} ${y+4.5} L${x} ${y+9} L${x-8} ${y+4.5} L${x-8} ${y-4.5}Z" fill="${c}" stroke="var(--surface)" stroke-width="1.5"/>`;
-  const txt=(x,y,t,o)=>`<text x="${x}" y="${y}" text-anchor="${(o&&o.a)||'middle'}" font-size="${(o&&o.fs)||11}" ${o&&o.b?'font-weight="600"':''} fill="${(o&&o.c)||'var(--ink)'}">${esc(t)}</text>`;
+  const drug=(x,y,c)=>`<path d="M${x} ${y-9} L${x+8} ${y-4.5} L${x+8} ${y+4.5} L${x} ${y+9} L${x-8} ${y+4.5} L${x-8} ${y-4.5}Z" fill="${c}" stroke="var(--folha)" stroke-width="1.5"/>`;
+  const txt=(x,y,t,o)=>`<text x="${x}" y="${y}" text-anchor="${(o&&o.a)||'middle'}" font-size="${(o&&o.fs)||11}" ${o&&o.b?'font-weight="600"':''} fill="${(o&&o.c)||'var(--tinta)'}">${esc(t)}</text>`;
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Diagrama de sinapse">`;
-  s+=`<path d="M150 20 Q150 0 190 0 L470 0 Q510 0 510 20 L510 118 Q510 148 480 148 L180 148 Q150 148 150 118Z" fill="var(--surface-2)" stroke="var(--line-2)" stroke-width="1.5"/>`;
-  s+=txt(170,22,'Neurônio pré-sináptico',{a:'start',fs:11.5,c:'var(--ink-3)'});
-  [[200,62],[238,50],[276,64],[314,52],[352,62]].forEach(([x,y])=>{ s+=`<circle cx="${x}" cy="${y}" r="13" fill="var(--surface)" stroke="var(--line-2)"/>`; for(let k=0;k<3;k++) s+=`<circle cx="${x-4+k*4}" cy="${y+(k%2?3:-2)}" r="2" fill="var(--accent)"/>`; });
-  s+=txt(276,98,dg.nt||'',{fs:11.5,c:'var(--ink-2)'});
+  s+=`<path d="M150 20 Q150 0 190 0 L470 0 Q510 0 510 20 L510 118 Q510 148 480 148 L180 148 Q150 148 150 118Z" fill="var(--papel-2)" stroke="var(--linha-forte)" stroke-width="1.5"/>`;
+  s+=txt(170,22,'Neurônio pré-sináptico',{a:'start',fs:11.5,c:'var(--cinza-texto)'});
+  [[200,62],[238,50],[276,64],[314,52],[352,62]].forEach(([x,y])=>{ s+=`<circle cx="${x}" cy="${y}" r="13" fill="var(--folha)" stroke="var(--linha-forte)"/>`; for(let k=0;k<3;k++) s+=`<circle cx="${x-4+k*4}" cy="${y+(k%2?3:-2)}" r="2" fill="var(--area-texto)"/>`; });
+  s+=txt(276,98,dg.nt||'',{fs:11.5,c:'var(--grafite)'});
   pint.slice(0,2).forEach((a,i)=>{ const nm=SIN_ALIAS[a.alvo]||a.alvo, x=448, y=46+i*48, rx=Math.max(26,nm.length*3.6+10); const c=efCor(a.efeito);
-    s+=`<ellipse cx="${x}" cy="${y}" rx="${Math.min(rx,52)}" ry="15" fill="var(--surface)" stroke="${c}" stroke-width="2"/>`+drug(x+Math.min(rx,52)-2,y-12,c)+txt(x,y+4,nm,{fs:10.5,b:1}); });
-  for(let i=0;i<14;i++){ const x=200+i*20, y=216+(i%3)*5; s+=`<circle cx="${x}" cy="${y}" r="2.4" fill="var(--accent)" opacity=".75"/>`; }
-  s+=txt(600,226,'fenda',{fs:11,c:'var(--ink-3)'});
-  s+=`<path d="M100 252 L560 252 Q590 252 590 276 L590 ${H} L70 ${H} L70 276 Q70 252 100 252Z" fill="var(--surface-2)" stroke="var(--line-2)" stroke-width="1.5"/>`;
-  s+=txt(90,H-10,'Neurônio pós-sináptico',{a:'start',fs:11.5,c:'var(--ink-3)'});
+    s+=`<ellipse cx="${x}" cy="${y}" rx="${Math.min(rx,52)}" ry="15" fill="var(--folha)" stroke="${c}" stroke-width="2"/>`+drug(x+Math.min(rx,52)-2,y-12,c)+txt(x,y+4,nm,{fs:10.5,b:1}); });
+  for(let i=0;i<14;i++){ const x=200+i*20, y=216+(i%3)*5; s+=`<circle cx="${x}" cy="${y}" r="2.4" fill="var(--area-texto)" opacity=".75"/>`; }
+  s+=txt(600,226,'fenda',{fs:11,c:'var(--cinza-texto)'});
+  s+=`<path d="M100 252 L560 252 Q590 252 590 276 L590 ${H} L70 ${H} L70 276 Q70 252 100 252Z" fill="var(--papel-2)" stroke="var(--linha-forte)" stroke-width="1.5"/>`;
+  s+=txt(90,H-10,'Neurônio pós-sináptico',{a:'start',fs:11.5,c:'var(--cinza-texto)'});
   pre.slice(0,3).forEach((a,i)=>{ const n=Math.min(3,pre.length), x=190+(i+.5)*(300/n), y=148; const c=efCor(a.efeito);
-    s+=`<rect x="${x-16}" y="${y-14}" width="32" height="26" rx="6" fill="var(--surface)" stroke="${c}" stroke-width="2"/>`+drug(x+18,y+12,c);
-    s+=txt(x,y+30,a.alvo,{b:1}); quebra(a.efeito,16).forEach((l,k)=>{ s+=txt(x,y+45+k*13,l,{fs:10,c:'var(--ink-3)'}); }); });
+    s+=`<rect x="${x-16}" y="${y-14}" width="32" height="26" rx="6" fill="var(--folha)" stroke="${c}" stroke-width="2"/>`+drug(x+18,y+12,c);
+    s+=txt(x,y+30,a.alvo,{b:1}); quebra(a.efeito,16).forEach((l,k)=>{ s+=txt(x,y+45+k*13,l,{fs:10,c:'var(--cinza-texto)'}); }); });
   const np=Math.min(5,pos.length); pos.slice(0,5).forEach((a,i)=>{ const x=100+(i+.5)*(480/np), y=252; const c=efCor(a.efeito);
-    s+=`<path d="M${x-14} ${y+26} L${x-14} ${y-6} Q${x-14} ${y-14} ${x-6} ${y-14} L${x-6} ${y+2} L${x+6} ${y+2} L${x+6} ${y-14} Q${x+14} ${y-14} ${x+14} ${y-6} L${x+14} ${y+26}Z" fill="var(--surface)" stroke="${c}" stroke-width="2"/>`+drug(x,y-18,c);
-    s+=txt(x,y+44,a.alvo,{b:1}); quebra(a.efeito,np>=4?11:18).forEach((l,k)=>{ s+=txt(x,y+59+k*13,l,{fs:10,c:'var(--ink-3)'}); }); });
-  [['var(--sev-ci)','bloqueio ou antagonismo'],['var(--sev-mo)','agonismo parcial'],['var(--c-eh)','agonismo'],['var(--c-ad)','modulação ou liberação']].forEach(([c,t],i)=>{ const y=24+i*20; s+=drug(540,y,c)+txt(556,y+4,t,{a:'start',fs:10.5,c:'var(--ink-2)'}); });
+    s+=`<path d="M${x-14} ${y+26} L${x-14} ${y-6} Q${x-14} ${y-14} ${x-6} ${y-14} L${x-6} ${y+2} L${x+6} ${y+2} L${x+6} ${y-14} Q${x+14} ${y-14} ${x+14} ${y-6} L${x+14} ${y+26}Z" fill="var(--folha)" stroke="${c}" stroke-width="2"/>`+drug(x,y-18,c);
+    s+=txt(x,y+44,a.alvo,{b:1}); quebra(a.efeito,np>=4?11:18).forEach((l,k)=>{ s+=txt(x,y+59+k*13,l,{fs:10,c:'var(--cinza-texto)'}); }); });
+  [['var(--g-ci)','bloqueio ou antagonismo'],['var(--g-mo)','agonismo parcial'],['var(--c-eh)','agonismo'],['var(--c-ad)','modulação ou liberação']].forEach(([c,t],i)=>{ const y=24+i*20; s+=drug(540,y,c)+txt(556,y+4,t,{a:'start',fs:10.5,c:'var(--grafite)'}); });
   s+='</svg>';
   return `<figure class="fig" style="margin:0 0 10px">${s}<figcaption>${esc(dg.legenda||'Representação esquemática. Hexágonos indicam o fármaco no alvo; a cor indica o tipo de ação.')}</figcaption></figure>`;
 }
@@ -41,12 +41,12 @@ function afinidadeSVG(af){
   const rowH=26, lw=Math.max(110,Math.max(...af.map(a=>String(a.alvo).length))*7+20), cw=Math.max(...af.map(a=>String(a.acao||'').length))*6+20, W=Math.max(620,lw+380+cw), H=af.length*rowH+34;
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Perfil de afinidade">`;
   const x0=lw, x1=W-cw, sc=(x1-x0-10)/4;
-  ['','fraca','moderada','alta','muito alta'].forEach((l,i)=>{ const x=x0+i*sc; s+=`<line x1="${x}" y1="6" x2="${x}" y2="${H-24}" stroke="var(--line)" stroke-dasharray="${i?'2 3':''}"/>`; if(i) s+=`<text x="${x-sc/2}" y="${H-8}" font-size="10" text-anchor="middle" fill="var(--ink-3)">${l}</text>`; });
+  ['','fraca','moderada','alta','muito alta'].forEach((l,i)=>{ const x=x0+i*sc; s+=`<line x1="${x}" y1="6" x2="${x}" y2="${H-24}" stroke="var(--linha)" stroke-dasharray="${i?'2 3':''}"/>`; if(i) s+=`<text x="${x-sc/2}" y="${H-8}" font-size="10" text-anchor="middle" fill="var(--cinza-texto)">${l}</text>`; });
   af.forEach((a,i)=>{ const y=10+i*rowH, e=norm(a.acao);
-    const c=e.includes('parcial')?'var(--sev-mo)':(e.includes('agon')&&!e.includes('antag')&&!e.includes('invers'))?'var(--c-eh)':(e.includes('modul')||e.includes('liber')||e.includes('abert'))?'var(--c-ad)':(e.includes('inib')||e.includes('bloq'))?'var(--accent)':'var(--sev-ci)';
-    s+=`<text x="${lw-10}" y="${y+14}" font-size="12" text-anchor="end" fill="var(--ink)" font-weight="600">${esc(a.alvo)}</text>`;
+    const c=e.includes('parcial')?'var(--g-mo)':(e.includes('agon')&&!e.includes('antag')&&!e.includes('invers'))?'var(--c-eh)':(e.includes('modul')||e.includes('liber')||e.includes('abert'))?'var(--c-ad)':(e.includes('inib')||e.includes('bloq'))?'var(--area-texto)':'var(--g-ci)';
+    s+=`<text x="${lw-10}" y="${y+14}" font-size="12" text-anchor="end" fill="var(--tinta)" font-weight="600">${esc(a.alvo)}</text>`;
     s+=`<rect x="${x0}" y="${y+3}" width="${Math.max(2,(+a.intensidade||0)*sc)}" height="15" rx="3" fill="${c}" opacity=".9"/>`;
-    s+=`<text x="${x1+4}" y="${y+14}" font-size="10.5" fill="var(--ink-2)">${esc(a.acao||'')}</text>`; });
+    s+=`<text x="${x1+4}" y="${y+14}" font-size="10.5" fill="var(--grafite)">${esc(a.acao||'')}</text>`; });
   s+='</svg>';
   return `<figure class="fig">${s}<figcaption>Afinidade relativa (escala ordinal de 0 a 4, adaptada de Stahl e de dados de Ki do PDSP). Não compara potência entre fármacos diferentes com precisão.</figcaption></figure>`;
 }

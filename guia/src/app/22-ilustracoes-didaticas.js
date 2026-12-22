@@ -192,7 +192,7 @@ function psRoteiroLinha(m){
 function psConsultaBarra(m){
   const r=arr((m.na_consulta||{}).roteiro); if(r.length<2) return '';
   const mins=r.map(x=>ilHoras(x.tempo)); if(mins.some(v=>!v)) return '';
-  const tot=mins.reduce((a,b)=>a+b,0)*60; const cores=['var(--s1)','var(--s2)','var(--s3)','var(--s4)','var(--accent)','var(--c-dep)'];
+  const tot=mins.reduce((a,b)=>a+b,0)*60; const cores=['var(--s1)','var(--s2)','var(--s3)','var(--s4)','var(--area-texto)','var(--c-dep)'];
   return `<figure class="il-fig il-cons"><div class="ilc-bar">${r.map((x,i)=>`<span style="flex:${(mins[i]*60).toFixed(2)};--c:${cores[i%cores.length]}" title="${esc(x.tempo)}: ${esc(x.acao)}"><b>${esc(x.tempo)}</b></span>`).join('')}</div>
     <ol class="ilc-l">${r.map((x,i)=>`<li style="--c:${cores[i%cores.length]}"><i></i><b>${esc(x.tempo)}</b> ${esc(psCurto?psCurto(x.acao,90):x.acao)}</li>`).join('')}</ol>
     <figcaption><b>A consulta em ${Math.round(tot)} minutos.</b> Proporção do tempo de cada passo.</figcaption></figure>`;

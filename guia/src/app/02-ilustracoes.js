@@ -74,40 +74,40 @@ function sinapseSVG_v1(dg){
   if(!dg) return '';
   const alvos = arr(dg.alvos);
   const W=690,H=362;
-  const efCor = e => { e=norm(e); if(e.includes('parcial')) return 'var(--sev-mo)'; if(e.includes('agon')&&!e.includes('antag')&&!e.includes('inverso')) return 'var(--c-eh)'; if(e.includes('modul')||e.includes('abert')||e.includes('liber')) return 'var(--c-ad)'; return 'var(--sev-ci)'; };
+  const efCor = e => { e=norm(e); if(e.includes('parcial')) return 'var(--g-mo)'; if(e.includes('agon')&&!e.includes('antag')&&!e.includes('inverso')) return 'var(--c-eh)'; if(e.includes('modul')||e.includes('abert')||e.includes('liber')) return 'var(--c-ad)'; return 'var(--g-ci)'; };
   const pre = alvos.filter(a=>a.local==='pre'), pint = alvos.filter(a=>a.local==='pre-interno'), pos = alvos.filter(a=>a.local==='pos'||!a.local);
   let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Diagrama de sinapse">`;
   // terminal pré
-  s += `<path d="M150 20 Q150 0 190 0 L450 0 Q490 0 490 20 L490 110 Q490 140 460 140 L180 140 Q150 140 150 110Z" fill="var(--surface-2)" stroke="var(--line-2)" stroke-width="1.5"/>`;
-  s += `<text x="170" y="24" font-size="12" fill="var(--ink-3)">Neurônio pré-sináptico</text>`;
+  s += `<path d="M150 20 Q150 0 190 0 L450 0 Q490 0 490 20 L490 110 Q490 140 460 140 L180 140 Q150 140 150 110Z" fill="var(--papel-2)" stroke="var(--linha-forte)" stroke-width="1.5"/>`;
+  s += `<text x="170" y="24" font-size="12" fill="var(--cinza-texto)">Neurônio pré-sináptico</text>`;
   // vesículas
-  [[230,60],[270,50],[310,64],[350,52],[390,62]].forEach(([x,y])=>{ s+=`<circle cx="${x}" cy="${y}" r="13" fill="var(--surface)" stroke="var(--line-2)"/>`; for(let k=0;k<3;k++) s+=`<circle cx="${x-4+k*4}" cy="${y+(k%2?3:-2)}" r="2" fill="var(--accent)"/>`; });
-  s += `<text x="310" y="95" font-size="12" text-anchor="middle" fill="var(--ink-2)">${esc(dg.nt||'')}</text>`;
+  [[230,60],[270,50],[310,64],[350,52],[390,62]].forEach(([x,y])=>{ s+=`<circle cx="${x}" cy="${y}" r="13" fill="var(--folha)" stroke="var(--linha-forte)"/>`; for(let k=0;k<3;k++) s+=`<circle cx="${x-4+k*4}" cy="${y+(k%2?3:-2)}" r="2" fill="var(--area-texto)"/>`; });
+  s += `<text x="310" y="95" font-size="12" text-anchor="middle" fill="var(--grafite)">${esc(dg.nt||'')}</text>`;
   // fenda
-  for(let i=0;i<14;i++){ const x=200+i*18, y=196+(i%3)*7; s+=`<circle cx="${x}" cy="${y}" r="2.4" fill="var(--accent)" opacity=".75"/>`; }
-  s += `<text x="560" y="206" font-size="11" fill="var(--ink-3)" text-anchor="middle">fenda</text>`;
+  for(let i=0;i<14;i++){ const x=200+i*18, y=196+(i%3)*7; s+=`<circle cx="${x}" cy="${y}" r="2.4" fill="var(--area-texto)" opacity=".75"/>`; }
+  s += `<text x="560" y="206" font-size="11" fill="var(--cinza-texto)" text-anchor="middle">fenda</text>`;
   // pós
-  s += `<path d="M110 238 L530 238 Q560 238 560 262 L560 ${H} L80 ${H} L80 262 Q80 238 110 238Z" fill="var(--surface-2)" stroke="var(--line-2)" stroke-width="1.5"/>`;
-  s += `<text x="100" y="${H-10}" font-size="12" fill="var(--ink-3)">Neurônio pós-sináptico</text>`;
-  const drug = (x,y,c)=>`<path d="M${x} ${y-9} L${x+8} ${y-4.5} L${x+8} ${y+4.5} L${x} ${y+9} L${x-8} ${y+4.5} L${x-8} ${y-4.5}Z" fill="${c}" stroke="var(--surface)" stroke-width="1.5"/>`;
+  s += `<path d="M110 238 L530 238 Q560 238 560 262 L560 ${H} L80 ${H} L80 262 Q80 238 110 238Z" fill="var(--papel-2)" stroke="var(--linha-forte)" stroke-width="1.5"/>`;
+  s += `<text x="100" y="${H-10}" font-size="12" fill="var(--cinza-texto)">Neurônio pós-sináptico</text>`;
+  const drug = (x,y,c)=>`<path d="M${x} ${y-9} L${x+8} ${y-4.5} L${x+8} ${y+4.5} L${x} ${y+9} L${x-8} ${y+4.5} L${x-8} ${y-4.5}Z" fill="${c}" stroke="var(--folha)" stroke-width="1.5"/>`;
   // pré-membrana (transportadores e autorreceptores), na borda inferior do terminal
   pre.forEach((a,i)=>{ const n=pre.length, x=190+(i+.5)*(260/n), y=140; const c=efCor(a.efeito);
-    s+=`<rect x="${x-16}" y="${y-14}" width="32" height="26" rx="6" fill="var(--surface)" stroke="${c}" stroke-width="2"/>`;
+    s+=`<rect x="${x-16}" y="${y-14}" width="32" height="26" rx="6" fill="var(--folha)" stroke="${c}" stroke-width="2"/>`;
     s+=drug(x+18,y+12,c);
-    s+=`<text x="${x}" y="${y+34}" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--ink)">${esc(a.alvo)}</text>`;
-    s+=`<text x="${x}" y="${y+47}" text-anchor="middle" font-size="10" fill="var(--ink-3)">${esc(a.efeito||'')}</text>`; });
+    s+=`<text x="${x}" y="${y+34}" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--tinta)">${esc(a.alvo)}</text>`;
+    s+=`<text x="${x}" y="${y+47}" text-anchor="middle" font-size="10" fill="var(--cinza-texto)">${esc(a.efeito||'')}</text>`; });
   pint.forEach((a,i)=>{ const x=440-i*60, y=100; const c=efCor(a.efeito);
-    s+=`<ellipse cx="${x}" cy="${y}" rx="24" ry="14" fill="var(--surface)" stroke="${c}" stroke-width="2"/>`+drug(x+22,y-10,c)+
-       `<text x="${x}" y="${y+4}" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--ink)">${esc(a.alvo)}</text>`; });
+    s+=`<ellipse cx="${x}" cy="${y}" rx="24" ry="14" fill="var(--folha)" stroke="${c}" stroke-width="2"/>`+drug(x+22,y-10,c)+
+       `<text x="${x}" y="${y+4}" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--tinta)">${esc(a.alvo)}</text>`; });
   // receptores pós
   pos.forEach((a,i)=>{ const n=pos.length, x=130+(i+.5)*(390/n), y=238; const c=efCor(a.efeito);
-    s+=`<path d="M${x-14} ${y+26} L${x-14} ${y-6} Q${x-14} ${y-14} ${x-6} ${y-14} L${x-6} ${y+2} L${x+6} ${y+2} L${x+6} ${y-14} Q${x+14} ${y-14} ${x+14} ${y-6} L${x+14} ${y+26}Z" fill="var(--surface)" stroke="${c}" stroke-width="2"/>`;
+    s+=`<path d="M${x-14} ${y+26} L${x-14} ${y-6} Q${x-14} ${y-14} ${x-6} ${y-14} L${x-6} ${y+2} L${x+6} ${y+2} L${x+6} ${y-14} Q${x+14} ${y-14} ${x+14} ${y-6} L${x+14} ${y+26}Z" fill="var(--folha)" stroke="${c}" stroke-width="2"/>`;
     s+=drug(x,y-18,c);
-    s+=`<text x="${x}" y="${y+44}" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--ink)">${esc(a.alvo)}</text>`;
-    s+=`<text x="${x}" y="${y+57}" text-anchor="middle" font-size="10" fill="var(--ink-3)">${esc(a.efeito||'')}</text>`; });
+    s+=`<text x="${x}" y="${y+44}" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--tinta)">${esc(a.alvo)}</text>`;
+    s+=`<text x="${x}" y="${y+57}" text-anchor="middle" font-size="10" fill="var(--cinza-texto)">${esc(a.efeito||'')}</text>`; });
   // legenda
-  const lg=[['var(--sev-ci)','bloqueio / antagonismo'],['var(--sev-mo)','agonismo parcial'],['var(--c-eh)','agonismo'],['var(--c-ad)','modulação / liberação']];
-  lg.forEach(([c,t],i)=>{ const y=18+i*18; s+=drug(512,y,c)+`<text x="526" y="${y+4}" font-size="10.5" fill="var(--ink-2)">${t}</text>`; });
+  const lg=[['var(--g-ci)','bloqueio / antagonismo'],['var(--g-mo)','agonismo parcial'],['var(--c-eh)','agonismo'],['var(--c-ad)','modulação / liberação']];
+  lg.forEach(([c,t],i)=>{ const y=18+i*18; s+=drug(512,y,c)+`<text x="526" y="${y+4}" font-size="10.5" fill="var(--grafite)">${t}</text>`; });
   s += '</svg>';
   return `<figure class="fig" style="margin:0 0 10px">${s}<figcaption>${esc(dg.legenda||'Representação esquemática. Hexágonos indicam o fármaco no alvo; a cor indica o tipo de ação.')}</figcaption></figure>`;
 }
@@ -118,12 +118,12 @@ function afinidadeSVG_v1(af){
   const rowH=26, W=620, lw=190, H=af.length*rowH+34;
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Perfil de afinidade">`;
   const x0=lw, x1=W-110, sc=(x1-x0)/4;
-  ['','fraca','moderada','alta','muito alta'].forEach((l,i)=>{ const x=x0+i*sc; s+=`<line x1="${x}" y1="6" x2="${x}" y2="${H-24}" stroke="var(--line)" stroke-dasharray="${i?'2 3':''}"/>`; if(i) s+=`<text x="${x-sc/2}" y="${H-8}" font-size="10" text-anchor="middle" fill="var(--ink-3)">${l}</text>`; });
+  ['','fraca','moderada','alta','muito alta'].forEach((l,i)=>{ const x=x0+i*sc; s+=`<line x1="${x}" y1="6" x2="${x}" y2="${H-24}" stroke="var(--linha)" stroke-dasharray="${i?'2 3':''}"/>`; if(i) s+=`<text x="${x-sc/2}" y="${H-8}" font-size="10" text-anchor="middle" fill="var(--cinza-texto)">${l}</text>`; });
   af.forEach((a,i)=>{ const y=10+i*rowH; const e=norm(a.acao);
-    const c = e.includes('parcial')?'var(--sev-mo)':(e.includes('agon')&&!e.includes('antag')&&!e.includes('invers'))?'var(--c-eh)':(e.includes('modul')||e.includes('liber')||e.includes('abert'))?'var(--c-ad)':(e.includes('inib')||e.includes('bloq'))?'var(--accent)':'var(--sev-ci)';
-    s+=`<text x="${lw-10}" y="${y+14}" font-size="12" text-anchor="end" fill="var(--ink)" font-weight="600">${esc(a.alvo)}</text>`;
+    const c = e.includes('parcial')?'var(--g-mo)':(e.includes('agon')&&!e.includes('antag')&&!e.includes('invers'))?'var(--c-eh)':(e.includes('modul')||e.includes('liber')||e.includes('abert'))?'var(--c-ad)':(e.includes('inib')||e.includes('bloq'))?'var(--area-texto)':'var(--g-ci)';
+    s+=`<text x="${lw-10}" y="${y+14}" font-size="12" text-anchor="end" fill="var(--tinta)" font-weight="600">${esc(a.alvo)}</text>`;
     s+=`<rect x="${x0}" y="${y+3}" width="${Math.max(2,(+a.intensidade||0)*sc)}" height="15" rx="3" fill="${c}" opacity=".9"/>`;
-    s+=`<text x="${x1+8}" y="${y+14}" font-size="10.5" fill="var(--ink-2)">${esc(a.acao||'')}</text>`; });
+    s+=`<text x="${x1+8}" y="${y+14}" font-size="10.5" fill="var(--grafite)">${esc(a.acao||'')}</text>`; });
   s+='</svg>';
   return `<figure class="fig">${s}<figcaption>Afinidade relativa (escala ordinal de 0 a 4, adaptada de Stahl e de dados de Ki do PDSP). Não compara potência entre fármacos diferentes com precisão.</figcaption></figure>`;
 }
@@ -155,14 +155,14 @@ function titulacaoSVG(e){
   const X=x=>l+x/xmax*(W-l-r), Y=y=>H-b-y/ymax*(H-t-b);
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Esquema de titulação">`;
   if(arr(e.faixa).length===2) s+=`<rect x="${l}" y="${Y(e.faixa[1])}" width="${W-l-r}" height="${Y(e.faixa[0])-Y(e.faixa[1])}" fill="var(--c-eh)" opacity=".12"/>`;
-  for(let v=0;v<=ymax+1e-9;v+=step){ s+=`<line x1="${l}" x2="${W-r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${l-6}" y="${Y(v)+4}" font-size="10" text-anchor="end" fill="var(--ink-3)">${(+v.toFixed(2)).toLocaleString('pt-BR')}</text>`; }
-  if(arr(e.faixa).length===2) s+=`<rect x="${W-r-150}" y="10" width="10" height="10" fill="var(--c-eh)" opacity=".3"/><text x="${W-r-136}" y="19" font-size="10.5" fill="var(--ink-2)">faixa terapêutica habitual</text>`;
+  for(let v=0;v<=ymax+1e-9;v+=step){ s+=`<line x1="${l}" x2="${W-r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--linha)"/><text x="${l-6}" y="${Y(v)+4}" font-size="10" text-anchor="end" fill="var(--cinza-texto)">${(+v.toFixed(2)).toLocaleString('pt-BR')}</text>`; }
+  if(arr(e.faixa).length===2) s+=`<rect x="${W-r-150}" y="10" width="10" height="10" fill="var(--c-eh)" opacity=".3"/><text x="${W-r-136}" y="19" font-size="10.5" fill="var(--grafite)">faixa terapêutica habitual</text>`;
   let d=''; pts.forEach((p,i)=>{ d += i? ` L${X(p[0])} ${Y(pts[i-1][1])} L${X(p[0])} ${Y(p[1])}` : `M${X(p[0])} ${Y(p[1])}`; }); d+=` L${X(xmax)} ${Y(pts[pts.length-1][1])}`;
-  s+=`<path d="${d}" fill="none" stroke="var(--accent)" stroke-width="2.5"/>`;
-  pts.forEach(p=>{ s+=`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="4" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/><text x="${X(p[0])+5}" y="${Y(p[1])-8}" font-size="10.5" fill="var(--ink)" class="il-halo">${Number(p[1]).toLocaleString('pt-BR')}</text>`; });
-  pts.forEach(p=>{ s+=`<text x="${X(p[0])}" y="${H-b+16}" font-size="10" text-anchor="middle" fill="var(--ink-3)">${p[0]}</text>`; });
-  s+=`<text x="${(W+l)/2}" y="${H-6}" font-size="10.5" text-anchor="middle" fill="var(--ink-2)">${esc(e.unidade_tempo||'semana')}</text>`;
-  s+=`<text x="4" y="18" font-size="10.5" text-anchor="start" fill="var(--ink-2)">${esc(e.unidade_dose||'mg/dia')}</text>`;
+  s+=`<path d="${d}" fill="none" stroke="var(--area-texto)" stroke-width="2.5"/>`;
+  pts.forEach(p=>{ s+=`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="4" fill="var(--folha)" stroke="var(--area-texto)" stroke-width="2"/><text x="${X(p[0])+5}" y="${Y(p[1])-8}" font-size="10.5" fill="var(--tinta)" class="il-halo">${Number(p[1]).toLocaleString('pt-BR')}</text>`; });
+  pts.forEach(p=>{ s+=`<text x="${X(p[0])}" y="${H-b+16}" font-size="10" text-anchor="middle" fill="var(--cinza-texto)">${p[0]}</text>`; });
+  s+=`<text x="${(W+l)/2}" y="${H-6}" font-size="10.5" text-anchor="middle" fill="var(--grafite)">${esc(e.unidade_tempo||'semana')}</text>`;
+  s+=`<text x="4" y="18" font-size="10.5" text-anchor="start" fill="var(--grafite)">${esc(e.unidade_dose||'mg/dia')}</text>`;
   s+='</svg>';
   return `<figure class="fig">${s}<figcaption>${md(e.legenda||'Esquema de titulação típico. Ajustar à resposta e à tolerabilidade.')}</figcaption></figure>`;
 }
@@ -173,16 +173,16 @@ function trocaSVG(p){
   const W=cel?340:620,H=cel?250:236,l=40,r=16,t=cel?58:44,b=38, fx=cel?11.5:10, fl=cel?12:10.5;
   const tot=p.total, X=x=>l+x/tot*(W-l-r), Y=y=>H-b-y*(H-t-b);
   let s=`<svg class="${cel?'tr-cel':'tr-pc'}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Esquema de troca">`;
-  for(let i=0;i<=tot;i++){ s+=`<line x1="${X(i)}" x2="${X(i)}" y1="${t}" y2="${H-b}" stroke="var(--line)" stroke-dasharray="2 3"/><text x="${X(i)}" y="${H-b+15}" font-size="${fx}" text-anchor="middle" fill="var(--ink-3)">${i}</text>`; }
-  s+=`<line x1="${l}" x2="${W-r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line-2)"/>`;
-  if(p.gap) s+=`<rect x="${X(p.gap[0])}" y="${t}" width="${X(p.gap[1])-X(p.gap[0])}" height="${H-b-t}" fill="var(--sev-mo)" opacity=".12"/><text x="${(X(p.gap[0])+X(p.gap[1]))/2}" y="${t+12}" font-size="${fl}" text-anchor="middle" fill="var(--sev-mo)">intervalo livre</text>`;
+  for(let i=0;i<=tot;i++){ s+=`<line x1="${X(i)}" x2="${X(i)}" y1="${t}" y2="${H-b}" stroke="var(--linha)" stroke-dasharray="2 3"/><text x="${X(i)}" y="${H-b+15}" font-size="${fx}" text-anchor="middle" fill="var(--cinza-texto)">${i}</text>`; }
+  s+=`<line x1="${l}" x2="${W-r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--linha-forte)"/>`;
+  if(p.gap) s+=`<rect x="${X(p.gap[0])}" y="${t}" width="${X(p.gap[1])-X(p.gap[0])}" height="${H-b-t}" fill="var(--g-mo)" opacity=".12"/><text x="${(X(p.gap[0])+X(p.gap[1]))/2}" y="${t+12}" font-size="${fl}" text-anchor="middle" fill="var(--g-mo)">intervalo livre</text>`;
   const path = ps => ps.map((q,i)=>(i?'L':'M')+X(q[0])+' '+Y(q[1])).join(' ');
-  s+=`<path d="${path(p.origem)}" fill="none" stroke="var(--ink-3)" stroke-width="2.6" stroke-dasharray="7 5"/>`;
-  s+=`<path d="${path(p.destino)}" fill="none" stroke="var(--accent)" stroke-width="2.6"/>`;
-  s+=`<rect x="${l+6}" y="8" width="12" height="4" fill="var(--ink-3)"/><text x="${l+22}" y="14" font-size="${fl}" fill="var(--ink-2)">${esc(p.nomeO)} (origem)</text>`;
-  s+=`<rect x="${cel?l+6:l+246}" y="${cel?28:8}" width="12" height="4" fill="var(--accent)"/><text x="${cel?l+22:l+262}" y="${cel?34:14}" font-size="${fl}" fill="var(--ink-2)">${esc(p.nomeD)} (destino)</text>`;
-  s+=`<text x="${(W+l)/2}" y="${H-6}" font-size="${fl}" text-anchor="middle" fill="var(--ink-2)">${esc(p.unidade||'semanas')}</text>`;
-  s+=`<text x="${l-6}" y="${Y(1)+4}" font-size="${fx}" text-anchor="end" fill="var(--ink-3)">100%</text><text x="${l-6}" y="${Y(.5)+4}" font-size="${fx}" text-anchor="end" fill="var(--ink-3)">50%</text>`;
+  s+=`<path d="${path(p.origem)}" fill="none" stroke="var(--cinza-texto)" stroke-width="2.6" stroke-dasharray="7 5"/>`;
+  s+=`<path d="${path(p.destino)}" fill="none" stroke="var(--area-texto)" stroke-width="2.6"/>`;
+  s+=`<rect x="${l+6}" y="8" width="12" height="4" fill="var(--cinza-texto)"/><text x="${l+22}" y="14" font-size="${fl}" fill="var(--grafite)">${esc(p.nomeO)} (origem)</text>`;
+  s+=`<rect x="${cel?l+6:l+246}" y="${cel?28:8}" width="12" height="4" fill="var(--area-texto)"/><text x="${cel?l+22:l+262}" y="${cel?34:14}" font-size="${fl}" fill="var(--grafite)">${esc(p.nomeD)} (destino)</text>`;
+  s+=`<text x="${(W+l)/2}" y="${H-6}" font-size="${fl}" text-anchor="middle" fill="var(--grafite)">${esc(p.unidade||'semanas')}</text>`;
+  s+=`<text x="${l-6}" y="${Y(1)+4}" font-size="${fx}" text-anchor="end" fill="var(--cinza-texto)">100%</text><text x="${l-6}" y="${Y(.5)+4}" font-size="${fx}" text-anchor="end" fill="var(--cinza-texto)">50%</text>`;
   return s+'</svg>'; };
   return `<figure class="fig">${desenho(false)}${desenho(true)}<figcaption>${p.legenda||'Proporção da dose-alvo ao longo do tempo. Esquema ilustrativo; ajustar à dose de partida, à resposta e aos sintomas de retirada.'}</figcaption></figure>`;
 }
@@ -197,16 +197,16 @@ function radarSVG(fs){
   const W=640,H=450,cx=320,cy=215,R=140,n=keys.length;
   const pt=(i,v)=>{ const a=-Math.PI/2+i*2*Math.PI/n; return [cx+R*v/3*Math.cos(a), cy+R*v/3*Math.sin(a)]; };
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Radar de efeitos adversos">`;
-  [1,2,3].forEach(v=>{ s+=`<polygon points="${keys.map((_,i)=>pt(i,v).join(',')).join(' ')}" fill="none" stroke="var(--line)"/>`; });
-  keys.forEach((k,i)=>{ const [x,y]=pt(i,3); const [lx,ly]=pt(i,3.45); s+=`<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="var(--line)"/><text x="${lx}" y="${ly+4}" font-size="10.5" text-anchor="${lx<cx-10?'end':lx>cx+10?'start':'middle'}" fill="var(--ink-2)">${esc(PERFIL_L[k])}</text>`; });
+  [1,2,3].forEach(v=>{ s+=`<polygon points="${keys.map((_,i)=>pt(i,v).join(',')).join(' ')}" fill="none" stroke="var(--linha)"/>`; });
+  keys.forEach((k,i)=>{ const [x,y]=pt(i,3); const [lx,ly]=pt(i,3.45); s+=`<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="var(--linha)"/><text x="${lx}" y="${ly+4}" font-size="10.5" text-anchor="${lx<cx-10?'end':lx>cx+10?'start':'middle'}" fill="var(--grafite)">${esc(PERFIL_L[k])}</text>`; });
   fs.forEach((f,j)=>{ const c=PAL[j%4]; s+=`<polygon points="${keys.map((k,i)=>pt(i,(f.perfil||{})[k]||0).join(',')).join(' ')}" fill="${c}" fill-opacity=".12" stroke="${c}" stroke-width="2"/>`; });
-  fs.forEach((f,j)=>{ s+=`<rect x="${16}" y="${H-18-(fs.length-1-j)*16}" width="12" height="4" fill="${PAL[j%4]}"/><text x="34" y="${H-13-(fs.length-1-j)*16}" font-size="11" fill="var(--ink)">${esc(f.nome)}</text>`; });
+  fs.forEach((f,j)=>{ s+=`<rect x="${16}" y="${H-18-(fs.length-1-j)*16}" width="12" height="4" fill="${PAL[j%4]}"/><text x="34" y="${H-13-(fs.length-1-j)*16}" font-size="11" fill="var(--tinta)">${esc(f.nome)}</text>`; });
   s+='</svg>';
   return `<figure class="fig" style="max-width:640px">${s}<figcaption>Intensidade relativa de 0 (ausente) a 3 (alta), segundo o perfil registrado em cada ficha.</figcaption></figure>`;
 }
 function perfilBars(p){
   p=p||{}; const ks=PERFIL.filter(([k])=>p[k]!=null&&p[k]>0);
   if(!ks.length) return '';
-  return '<div class="perfil">'+ks.map(([k,l])=>{ const v=p[k]; const c=v>=3?'var(--sev-ci)':v==2?'var(--sev-gr)':'var(--sev-mo)'; return `<div class="pbar" style="--pc:${c}"><span>${l}</span><span class="seg">${[1,2,3].map(i=>`<i class="${i<=v?'f':''}"></i>`).join('')}</span></div>`; }).join('')+'</div>';
+  return '<div class="perfil">'+ks.map(([k,l])=>{ const v=p[k]; const c=v>=3?'var(--g-ci)':v==2?'var(--g-gr)':'var(--g-mo)'; return `<div class="pbar" style="--pc:${c}"><span>${l}</span><span class="seg">${[1,2,3].map(i=>`<i class="${i<=v?'f':''}"></i>`).join('')}</span></div>`; }).join('')+'</div>';
 }
 

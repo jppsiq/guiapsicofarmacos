@@ -1,0 +1,104 @@
+/* =====================================================================
+   INTERVENÇÕES
+   ===================================================================== */
+.iv-grupo{margin:0 0 22px}
+.iv-frase{margin:4px 0 8px;max-width:75ch;font-family:var(--fonte-texto);font-size:1.0625rem;font-weight:500;line-height:1.55;color:var(--tinta)}
+.iv-ficha .fbody p{max-width:82ch}
+.iv-ficha .rc-b p{margin:0}
+.iv-fig{margin:14px 0 18px;padding:0}
+.iv-fig-s{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--linha);background:var(--folha);border-radius:var(--r-card);padding:14px;border-color:var(--linha);box-shadow:none}
+.iv-fig-i{min-width:540px;max-width:780px;margin:0 auto}
+.iv-fig-i.estreita{min-width:300px;max-width:470px}
+.iv-fig-i svg{display:block;width:100%;height:auto}
+.iv-fig figcaption{color:var(--grafite);margin:6px 2px 0;max-width:90ch;font-size:.875rem;line-height:1.5;margin-top:10px}
+.iv-fonte,.iv-cal td.x{color:var(--cinza-texto)}
+.iv-fig svg text{font-family:var(--fonte-texto);font-size:13px;fill:var(--tinta)}
+.iv-fig svg .m,.iv-fig svg .fi2{fill:var(--grafite)}
+.iv-fig svg .b{font-weight:600}
+.iv-fig svg .sm{font-size:11.5px}
+.iv-fig svg .tt{font-size:14.5px;font-weight:600}
+.iv-fig svg .mono{font-family:var(--fonte-texto)}
+.iv-fig svg .ln{stroke:var(--grafite);fill:none}
+.iv-fig svg .ln2{stroke:var(--linha-forte);fill:none}
+.iv-fig svg .lni{stroke:var(--tinta);fill:none}
+.iv-fig svg .fs{fill:var(--folha)}
+.iv-fig svg .fs2{fill:var(--papel-2)}
+.iv-fig svg .box{fill:var(--folha);stroke:var(--linha-forte);stroke-width:1.2px}
+.iv-fig svg .box2{fill:var(--papel-2);stroke:var(--linha-forte);stroke-width:1.2px}
+.iv-fig svg .brain{fill:color-mix(in srgb,var(--cinza-texto) 13%,var(--folha));stroke:var(--grafite)}
+.iv-fig svg .sulco{stroke:var(--cinza-texto);fill:none;opacity:.75}
+.iv-fig svg .pele{fill:color-mix(in srgb,var(--c-ah) 10%,var(--folha));stroke:var(--grafite)}
+.iv-fig svg .ka{--k:var(--area-texto)}
+.iv-fig svg .k1{--k:var(--c-ad)}
+.iv-fig svg .k2{--k:var(--c-ap)}
+.iv-fig svg .k3{--k:var(--c-eh)}
+.iv-fig svg .k4{--k:var(--c-ah)}
+.iv-fig svg .k6{--k:var(--c-dep)}
+.iv-fig svg .k7{--k:var(--c-out)}
+.iv-fig svg .kr{--k:var(--g-ci)}
+.iv-fig svg .kg{--k:var(--ok)}
+.iv-fig svg .kw{--k:var(--g-mo)}
+.iv-fig svg .kb{fill:var(--k);stroke:none}
+.iv-fig svg .ks{stroke:var(--k);fill:none}
+.iv-fig svg text.kt{fill:var(--k)}
+.iv-fig svg .dash{stroke-dasharray:5 4}
+.iv-gal{margin:0 0 18px}
+.iv-gal code{font-size:.8125rem;color:var(--cinza-texto)}
+.iv-comum{margin:12px 0;border:1px dashed var(--linha-forte);border-radius:8px;padding:8px 12px;background:var(--folha)}
+.iv-comum summary{cursor:pointer}
+.iv-comum summary small{display:block;color:var(--grafite);margin-top:2px}
+.iv-comum-b{margin-top:8px}
+.iv-passos{margin:6px 0;padding-left:1.5em;max-width:88ch}
+.iv-passos>li{margin:.7em 0;padding-left:.2em}
+.iv-passos>li>p{margin:.25em 0}
+.iv-eas{display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
+.iv-ea{background:var(--folha);padding:8px 12px;border-radius:var(--r-card);border:1px solid var(--linha);box-shadow:none;min-width:0;max-width:100%}
+.iv-ea summary{cursor:pointer;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.iv-ea summary .sev{min-width:0}
+.iv-ea-b p{margin:.3em 0}
+.iv-acao{display:inline-block;padding:1px 8px;border-radius:6px;font-weight:700;border:1px solid var(--linha-forte);white-space:nowrap;text-transform:none;letter-spacing:0;font-family:var(--fonte-texto);font-size:.8125rem}
+.iv-acao.a-suspender,.iv-acao.a-evitar{border-color:var(--g-ci);color:var(--g-ci)}
+.iv-acao.a-reduzir,.iv-acao.a-ajustar{border-color:var(--g-mo);color:var(--g-mo)}
+.iv-acao.a-manter{border-color:var(--ok);color:var(--ok)}
+.iv-itx td:first-child{min-width:150px}
+.iv-ev td:first-child{min-width:130px}
+.iv-faq{display:grid;gap:6px;max-width:88ch}
+.iv-faq details{border:1px solid var(--linha);border-radius:8px;padding:8px 12px;background:var(--folha)}
+.iv-faq summary{cursor:pointer;font-weight:600}
+.iv-pontos li{margin:.45em 0}
+.iv-dec{margin:0 0 16px}
+.iv-dec h2{font-size:1.3rem;margin:0 0 6px;font-weight:600;letter-spacing:-.011em;font-family:var(--fonte-texto)}
+.iv-cmp td,.iv-cmp th{vertical-align:top}
+.iv-tool:empty,.iv-print{display:none}
+.iv-t{padding:14px 16px;margin:16px 0;background:var(--folha);border-radius:var(--r-card);border:1px solid var(--linha);box-shadow:none;border-top:1px solid var(--linha)}
+.iv-t>.small{margin:0 0 10px}
+.iv-t-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px 14px;margin:8px 0 12px}
+.iv-t-g label{display:flex;flex-direction:column;gap:3px;font-size:.8125rem;color:var(--grafite)}
+.iv-t-g input,.iv-t-g select{padding:7px 9px;border:1px solid var(--linha-forte);border-radius:7px;background:var(--papel);color:var(--tinta);font-size:.9375rem;min-width:0;width:100%}
+.iv-t-out{border-radius:8px;background:var(--area-12);padding:10px 12px;margin:8px 0}
+.iv-t-out .big{font-family:var(--fonte-texto);font-size:1.25rem;font-weight:600}
+.iv-t-out dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 16px;margin:0}
+.iv-t-out dt{font-size:.8125rem;color:var(--grafite)}
+.iv-t-out dd{margin:0;font-family:var(--fonte-texto);font-weight:600}
+.iv-chk{list-style:none;padding:0;display:grid;gap:4px}
+.iv-chk label{display:flex;gap:8px;align-items:flex-start;padding:5px 8px;border-radius:6px;cursor:pointer}
+.iv-chk label:hover{background:var(--papel-2)}
+.iv-chk input{margin-top:3px;flex:none;width:17px;height:17px}
+.iv-chk .al{color:var(--g-ci);font-weight:600}
+.iv-cal{width:100%;border-collapse:collapse;font-size:.8125rem;margin:8px 0}
+.iv-cal th,.iv-cal td{border:1px solid var(--linha);padding:4px 6px;text-align:center}
+.iv-cal td.s{background:var(--area-12);font-weight:600}
+.iv-cal td.r{background:color-mix(in srgb,var(--g-mo) 16%,var(--folha))}
+.iv-t-a{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.iv-fig svg rect.kf,.iv-fig svg rect.kff,.iv-fig svg rect.box,.iv-fig svg rect.box2{rx:10px;ry:10px}
+.iv-fig svg .kf{fill:color-mix(in srgb,var(--k) 11%,var(--folha));stroke:color-mix(in srgb,var(--k) 70%,var(--folha));stroke-width:1.3px}
+.iv-fig svg .kff{fill:color-mix(in srgb,var(--k) 26%,var(--folha));stroke:color-mix(in srgb,var(--k) 80%,var(--folha));stroke-width:1.3px}
+.iv-fig figcaption b{color:var(--tinta)}
+.iv-ea summary>*{min-width:0;max-width:100%}
+.iv-ea .chip{white-space:normal;overflow-wrap:anywhere;border-radius:10px;text-align:left}
+@media (max-width:380px){
+  .iv-cal{table-layout:fixed;font-size:.75rem}
+  .iv-cal th,.iv-cal td{padding:4px 3px;overflow-wrap:anywhere;hyphens:auto}
+  .iv-cal td.x{width:auto}
+}
+@media (max-width:900px),(hover:none) and (pointer:coarse){.iv-fig{transition:none}}

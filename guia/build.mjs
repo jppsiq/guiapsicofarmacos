@@ -6,6 +6,7 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
+import { conferirEstilos } from './ferramentas/confere_estilos.mjs';
 const R = path.dirname(new URL(import.meta.url).pathname);
 const rd = p => JSON.parse(fs.readFileSync(path.join(R, p), 'utf8'));
 const erros = [], avisos = [];
@@ -144,6 +145,8 @@ if (fs.existsSync(peDir)) for (const arq of fs.readdirSync(peDir).filter(a => a.
       if (!f.titulo) w('sem título'); if (f.figura && !PE_FIGS.includes(f.figura)) w(`figura "${f.figura}" inexistente`);
       (f.blocos || []).forEach((b, k) => { if (b.tipo && !PE_TIPOS.includes(b.tipo)) w(`bloco ${k}: tipo "${b.tipo}" inválido`); });
       lista.push(f); } } }
+// estilos: cada seletor em um lugar só, sem !important novo, sem variável inexistente
+erros.push(...conferirEstilos(path.join(R, 'src/estilos'), fs.readdirSync(path.join(R, 'src/app')).map(a => fs.readFileSync(path.join(R, 'src/app', a), 'utf8')).join('')).erros);
 if (erros.length) { console.error('ERROS:\n' + erros.join('\n')); process.exit(1); }
 if (avisos.length && process.argv.includes('-v')) console.warn('Avisos:\n' + avisos.join('\n'));
 

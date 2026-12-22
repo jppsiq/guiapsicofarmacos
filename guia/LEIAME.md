@@ -17,9 +17,18 @@ A variável de ambiente `GUIA_VERSAO` fixa o nome do cache do service worker; se
 ## Estrutura
 
 - `src/`: interface (não precisa mexer para editar conteúdo).
-  - `src/estilos/*.css`: estilos, concatenados em ordem numérica. A ordem importa: arquivos de número maior vêm depois e vencem empates.
-    - `80-tokens.css`: sistema de cores (papel, folha, tinta, grafite, cinza, linha; uma cor por área; gravidade, receita, evidência e situação no Brasil), claro e escuro. É gerado por `ferramentas/cores.py`, que também calcula o contraste; para mudar uma cor, altere o script e rode `python3 ferramentas/cores.py src/estilos/80-tokens.css ../relatorios/contraste.md`.
-    - `81-base.css` em diante: a interface revista em dezembro de 2026 (sem enfeites, topo claro, busca). Os arquivos de 01 a 17 são as camadas anteriores, que continuam valendo onde não foram substituídas.
+  - `src/estilos/*.css`: um conjunto só, dividido por parte do site e concatenado em ordem numérica (do geral para o específico).
+    - `01-cores.css`: sistema de cores (papel, folha, tinta, grafite, cinza, linha; uma cor por área; gravidade, receita, evidência e situação no Brasil), claro e escuro. É gerado por `ferramentas/cores.py`, que também calcula o contraste; para mudar uma cor, altere o script e rode `python3 ferramentas/cores.py src/estilos/01-cores.css SAIDA_RELATORIO.md`.
+    - `10-base`, `12-texto`, `15-componentes`: elementos, texto corrido e peças usadas em várias páginas (botões, etiquetas, chips, abas, tabelas, avisos).
+    - `20-topo-navegacao`, `25-busca`, `30-cabecalhos`: moldura do site.
+    - `35-inicio`, `40-listas`, `45-ficha`, `50-condicoes`, `55-psicoterapias`, `60-intervencoes`, `65-materiais`, `70-ferramentas`, `72-qtc`, `75-ilustracoes`, `80-sobre-referencias`: uma página ou grupo de páginas cada.
+    - `90-impressao.css`: tudo que só vale no papel.
+    - Regras para mudar um estilo (o build confere e para com erro):
+      1. cada seletor é definido em um lugar só; as variações por largura, tema e impressão ficam logo abaixo dele (impressão, no arquivo 90);
+      2. para mudar algo, edite a regra que já existe; não acrescente outra por cima nem use `!important` (a lista dos poucos permitidos está em `ferramentas/confere_estilos.mjs`);
+      3. mudança para uma página só vai no arquivo daquela página, com a classe dela no começo; mudança em `15-componentes` vale para o site todo;
+      4. use as variáveis de `01-cores.css`, nunca a cor escrita direto.
+    - Antes de publicar, `python3 ferramentas/compara_estilos.py ESTILOS_ANTIGOS src/estilos URL_BASE` abre as páginas, troca os estilos e lista todo elemento que mudou de aparência ou de posição. Se aparecer uma página que não deveria mudar, a mudança vazou.
   - `src/app/*.js`: aplicação, concatenada em ordem numérica dentro de um mesmo escopo (os arquivos sozinhos não são JavaScript completo; o primeiro abre e o último fecha a função principal). Um arquivo por módulo: núcleo, ilustrações, motor de interações, busca, layout, início, lista, condições, psicoeducação, escalas, Stahl, ficha, ferramentas, PDF, materiais, psicoterapias, intervenções e assim por diante.
   - `src/pagina/`: molde do `index.html` (`index.molde.html`, com marcadores `{{...}}`), manifesto e os scripts pequenos da página.
   - `src/escalas/`: a aplicação de escalas (Psicometria Clínica) já compilada, em `escalas-compilado.html`. Os dois estilos que adaptam as escalas ao guia ficam editáveis em `guia-ajuste.css` e `guia-tema.css`. O código-fonte das escalas é de outro projeto.
@@ -62,7 +71,7 @@ Em `ferramentas/` (Python 3 com Playwright e Chrome): `checa.py URL` confere as 
 - `src/app/39-filtros.js`: filtros em menus (um componente para todas as listas), pontos de evidência e menu Imprimir das fichas de psicoterapia e intervenção.
 - `src/app/40-listas.js`: lista de fármacos, cartões de psicoterapias e intervenções por família, "Qual indicar?" e caixas de seleção da comparação.
 - `src/app/06-inicio.js`: página inicial (busca grande, Continuar, Favoritos, ferramentas, classes, temas e pérola).
-- Estilos: `83-cabecalhos.css`, `84-ficha.css`, `85-listas.css`.
+- Estilos: `30-cabecalhos.css`, `45-ficha.css`, `40-listas.css`.
 - Campos novos nos dados: `teto_risco` (fármacos), `resumo_curto` (psicoterapias e intervenções). Ver `relatorios/campos-novos.md`.
 
 ## Biblioteca de materiais e celular (fase 3)
@@ -71,7 +80,7 @@ Em `ferramentas/` (Python 3 com Playwright e Chrome): `checa.py URL` confere as 
   - Endereços: `#material-psico-<condição>--<id>` (psicoeducação), `#material-<abordagem>--<id>` (psicoterapia ou intervenção), `#material-farmaco-<id>` (cartão de 1 página do fármaco). O antigo `#psico-...` leva ao novo.
   - Campo `tipo` nos materiais de psicoterapia e intervenção (`materiais[].tipo`) e nas fichas de psicoeducação; ver `relatorios/campos-novos.md`.
 - `src/app/03-areas.js`: carrega o detalhe de cada área quando a página precisa (`areasDaRota`), mostra "Carregando" ou uma mensagem com "Tentar de novo" sem internet, e baixa as outras áreas em segundo plano.
-- `src/estilos/86-materiais.css`: biblioteca, página do material, faixa de entrega e o celular (ações da ficha em uma linha, dose na primeira tela).
+- `src/estilos/65-materiais.css`: biblioteca, página do material, faixa de entrega e o celular (ações da ficha em uma linha, dose na primeira tela).
 
 ## Valores permitidos
 

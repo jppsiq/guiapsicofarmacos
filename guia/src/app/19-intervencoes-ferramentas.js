@@ -84,7 +84,7 @@ IV_TOOLS['cetamina-dose'] = (el) => {
       <div><dt>Peso usado</dt><dd>${f1(pu)} kg (${nomeModo})</dd></div>
       <div><dt>IMC</dt><dd>${f1(imc)} kg/m²</dd></div>
       <div><dt>Peso ideal e ajustado</dt><dd>${f1(pideal)} e ${f1(paj)} kg</dd></div>
-     </dl><p class="small" style="margin:.6em 0 0">${esc(VIAS[v.via][2])}.${iv?` Diluir a dose em soro fisiológico até ${f1(vol,0)} mL.`:''} Peso ideal pela fórmula de Devine; peso ajustado = ideal + 0,4 × (real − ideal).</p>${al.map(x=>`<p class="small" style="color:var(--bad);margin:.3em 0 0"><b>${esc(x)}</b></p>`).join('')}`;
+     </dl><p class="small" style="margin:.6em 0 0">${esc(VIAS[v.via][2])}.${iv?` Diluir a dose em soro fisiológico até ${f1(vol,0)} mL.`:''} Peso ideal pela fórmula de Devine; peso ajustado = ideal + 0,4 × (real − ideal).</p>${al.map(x=>`<p class="small" style="color:var(--g-ci);margin:.3em 0 0"><b>${esc(x)}</b></p>`).join('')}`;
   });
   $n(box,'[data-print]').onclick=()=>ivPrint('Cetamina: dose e checklist da sessão', `<div style="font-size:10.5pt">${out.innerHTML}</div>${chkPrint(box)}`);
 };
@@ -114,7 +114,7 @@ IV_TOOLS['escetamina-esquema'] = (el) => {
     out.innerHTML=`<table class="iv-cal"><thead><tr><th>Fase</th><th>Frequência</th><th>Dose</th><th>Período</th></tr></thead><tbody>${linhas.map(l=>`<tr>${l.map((c,i)=>`<td${i===0?' class="s"':''} style="text-align:left">${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>
      <p class="small"><b>Sessões da indução:</b> ${sess.map(fd).join(' · ')}</p>
      <p class="small">Avaliar a resposta ao fim da indução (${fd(fimInd)}): sem benefício, interromper. Sempre associada a antidepressivo oral.</p>
-     ${idade>=65?`<p class="small" style="color:var(--bad)"><b>65 anos ou mais:</b> a bula brasileira não recomenda o uso nessa faixa etária, por dados insuficientes de eficácia. Se a decisão for tratar, registrar a justificativa, começar por 28 mg quando disponível ou pela menor dose, e aceitar pressão prévia de até 150/90 mmHg.</p>`:''}`;
+     ${idade>=65?`<p class="small" style="color:var(--g-ci)"><b>65 anos ou mais:</b> a bula brasileira não recomenda o uso nessa faixa etária, por dados insuficientes de eficácia. Se a decisão for tratar, registrar a justificativa, começar por 28 mg quando disponível ou pela menor dose, e aceitar pressão prévia de até 150/90 mmHg.</p>`:''}`;
   });
   $n(box,'[data-print]').onclick=()=>ivPrint('Escetamina intranasal: esquema e roteiro da sessão', out.innerHTML.replace('class="iv-cal"','style="width:100%;border-collapse:collapse;font-size:9.5pt" border="1" cellpadding="4"')+chkPrint(box));
 };
@@ -203,14 +203,14 @@ IV_TOOLS['ect-carga'] = (el) => {
     if(v.pos!==up){ up=v.pos; const m=v.pos==='rul'?6:1.5; box.querySelector('[name=mult]').value=m; v.mult=m; }
     const I=num(v.i), w=num(v.w), f=num(v.f), t=num(v.t), mx=num(v.max);
     const q=I*w*2*f*t/1000;
-    o1.innerHTML = isFinite(q) ? `<dl><div><dt>Carga</dt><dd class="big">${f1(q,0)} mC</dd></div><div><dt>Fração da carga máxima</dt><dd>${mx>0?f1(100*q/mx,0)+'%':'·'}</dd></div><div><dt>Número de pulsos</dt><dd>${f1(2*f*t,0)}</dd></div></dl><p class="small" style="margin:.5em 0 0">Carga (mC) = corrente (mA) × largura (ms) × 2 × frequência (Hz) × duração (s) ÷ 1.000.${w<0.5&&v.pos!=='rul'?' <b style="color:var(--bad)">Pulso ultrabreve perde eficácia em posições bilaterais.</b>':''}</p>` : '<p>Preencha os parâmetros.</p>';
+    o1.innerHTML = isFinite(q) ? `<dl><div><dt>Carga</dt><dd class="big">${f1(q,0)} mC</dd></div><div><dt>Fração da carga máxima</dt><dd>${mx>0?f1(100*q/mx,0)+'%':'·'}</dd></div><div><dt>Número de pulsos</dt><dd>${f1(2*f*t,0)}</dd></div></dl><p class="small" style="margin:.5em 0 0">Carga (mC) = corrente (mA) × largura (ms) × 2 × frequência (Hz) × duração (s) ÷ 1.000.${w<0.5&&v.pos!=='rul'?' <b style="color:var(--g-ci)">Pulso ultrabreve perde eficácia em posições bilaterais.</b>':''}</p>` : '<p>Preencha os parâmetros.</p>';
     const lim=num(v.lim), mult=num(v.mult), id=num(v.idade);
     const alvo=lim*mult; const faixa = v.pos==='rul' ? [5,8] : [1.5,2.5];
     const pctIdade = v.pos==='rul' ? id : id/2; const mcIdade = mx>0 ? mx*pctIdade/100 : NaN;
     const al=[]; if(mx>0&&alvo>mx) al.push(`A dose calculada excede a carga máxima do aparelho (${f1(mx,0)} mC): usar o máximo e rever fatores que elevam o limiar (benzodiazepínicos, anticonvulsivantes, propofol, desidratação, hiperventilação insuficiente) ou a posição dos eletrodos.`);
     if(mult<faixa[0]||mult>faixa[1]) al.push(`Múltiplo fora da faixa habitual para essa posição (${String(faixa[0]).replace('.',',')} a ${String(faixa[1]).replace('.',',')} vezes o limiar).`);
     o2.innerHTML=`<dl><div><dt>Dose pelo limiar titulado</dt><dd class="big">${f1(alvo,0)} mC</dd></div><div><dt>Em relação ao máximo</dt><dd>${mx>0?f1(100*alvo/mx,0)+'%':'·'}</dd></div><div><dt>Sem titulação: método da ${v.pos==='rul'?'idade':'meia-idade'}</dt><dd>${f1(pctIdade,0)}% (${f1(mcIdade,0)} mC)</dd></div></dl>
-     <p class="small" style="margin:.5em 0 0">Unilateral direita: 6 vezes o limiar (5 a 8). Bitemporal e bifrontal: 1,5 a 2 vezes. O método da idade (percentual da carga máxima igual à idade na unilateral, e à metade da idade nas bilaterais) é alternativa quando a titulação não é possível; tende a exceder a dose necessária em parte dos pacientes. O limiar sobe ao longo do curso: se a crise encurtar ou perder qualidade, aumentar a carga em 25% a 50%.</p>${al.map(x=>`<p class="small" style="color:var(--bad);margin:.3em 0 0"><b>${esc(x)}</b></p>`).join('')}`;
+     <p class="small" style="margin:.5em 0 0">Unilateral direita: 6 vezes o limiar (5 a 8). Bitemporal e bifrontal: 1,5 a 2 vezes. O método da idade (percentual da carga máxima igual à idade na unilateral, e à metade da idade nas bilaterais) é alternativa quando a titulação não é possível; tende a exceder a dose necessária em parte dos pacientes. O limiar sobe ao longo do curso: se a crise encurtar ou perder qualidade, aumentar a carga em 25% a 50%.</p>${al.map(x=>`<p class="small" style="color:var(--g-ci);margin:.3em 0 0"><b>${esc(x)}</b></p>`).join('')}`;
   });
 };
 
@@ -242,7 +242,7 @@ IV_TOOLS['emt-f3'] = (el) => {
        <p class="small" style="margin:.3em 0 0">Aproximação geométrica do método de Beam et al. (2009), cujo resultado pode diferir um pouco do programa original. Não substitui a neuronavegação quando disponível.</p>`;
     } else o1.innerHTML='<p>Preencha as três medidas.</p>';
     const lm=num(v.lm), p=num(v.p), it=lm*p/100;
-    o2.innerHTML = lm>0 ? `<dl><div><dt>Intensidade de tratamento</dt><dd class="big">${f1(it,0)}% da saída</dd></div><div><dt>Subida gradual sugerida na primeira sessão</dt><dd>${f1(lm*0.8,0)}% → ${f1(lm,0)}% → ${f1(Math.min(it,100),0)}%</dd></div></dl>${it>100?`<p class="small" style="color:var(--bad);margin:.4em 0 0"><b>Acima da saída máxima do aparelho.</b> Tratar na maior intensidade tolerada e registrar o percentual do limiar efetivamente atingido.</p>`:''}<p class="small" style="margin:.4em 0 0">Refazer o limiar a cada 1 a 2 semanas e a cada mudança de fármacos que alteram a excitabilidade (benzodiazepínicos, anticonvulsivantes, estimulantes).</p>` : '<p>Informe o limiar motor.</p>';
+    o2.innerHTML = lm>0 ? `<dl><div><dt>Intensidade de tratamento</dt><dd class="big">${f1(it,0)}% da saída</dd></div><div><dt>Subida gradual sugerida na primeira sessão</dt><dd>${f1(lm*0.8,0)}% → ${f1(lm,0)}% → ${f1(Math.min(it,100),0)}%</dd></div></dl>${it>100?`<p class="small" style="color:var(--g-ci);margin:.4em 0 0"><b>Acima da saída máxima do aparelho.</b> Tratar na maior intensidade tolerada e registrar o percentual do limiar efetivamente atingido.</p>`:''}<p class="small" style="margin:.4em 0 0">Refazer o limiar a cada 1 a 2 semanas e a cada mudança de fármacos que alteram a excitabilidade (benzodiazepínicos, anticonvulsivantes, estimulantes).</p>` : '<p>Informe o limiar motor.</p>';
   });
 };
 
@@ -262,7 +262,7 @@ IV_TOOLS['tdcs-densidade'] = (el) => {
     const dens=i/ar, q=i*t*60/1000, dq=q/ar;
     const al=[]; if(i>4) al.push('Corrente acima de 4 mA.'); if(t>40) al.push('Duração acima de 40 minutos.'); if(q>7.2) al.push('Carga acima de 7,2 C.');
     out.innerHTML=`<dl><div><dt>Área do eletrodo</dt><dd>${f1(ar,0)} cm²</dd></div><div><dt>Densidade de corrente</dt><dd class="big">${f1(dens,3)} mA/cm²</dd></div><div><dt>Carga total</dt><dd class="big">${f1(q,2)} C</dd></div><div><dt>Densidade de carga</dt><dd>${f1(dq*1000,0)} mC/cm²</dd></div></dl>
-     <p class="small" style="margin:.5em 0 0">Protocolos habituais na depressão: 2 mA em eletrodos de 25 a 35 cm² (0,057 a 0,08 mA/cm²) por 30 minutos (3,6 C). A revisão de segurança de Bikson et al. (2016) não encontrou lesão em humanos com até 4 mA, 40 minutos e 7,2 C por sessão.</p>${al.length?`<p class="small" style="color:var(--bad);margin:.3em 0 0"><b>${esc(al.join(' '))} Fora da faixa com segurança documentada em humanos.</b></p>`:''}${dens>0.1?`<p class="small" style="margin:.3em 0 0">Densidade acima da habitual: maior risco de ardor e de lesão de pele; conferir a umidade da esponja e o contato.</p>`:''}`;
+     <p class="small" style="margin:.5em 0 0">Protocolos habituais na depressão: 2 mA em eletrodos de 25 a 35 cm² (0,057 a 0,08 mA/cm²) por 30 minutos (3,6 C). A revisão de segurança de Bikson et al. (2016) não encontrou lesão em humanos com até 4 mA, 40 minutos e 7,2 C por sessão.</p>${al.length?`<p class="small" style="color:var(--g-ci);margin:.3em 0 0"><b>${esc(al.join(' '))} Fora da faixa com segurança documentada em humanos.</b></p>`:''}${dens>0.1?`<p class="small" style="margin:.3em 0 0">Densidade acima da habitual: maior risco de ardor e de lesão de pele; conferir a umidade da esponja e o contato.</p>`:''}`;
   });
 };
 

@@ -9,7 +9,7 @@ function picker(host, onPick, filtro, comClin){
   ul.addEventListener('mousedown',e=>{ const li=e.target.closest('li'); if(li){ e.preventDefault(); onPick(items[+li.dataset.i]); inp.value=''; ul.hidden=true; inp.focus(); } });
   inp.addEventListener('blur',()=>setTimeout(()=>ul.hidden=true,120));
 }
-function chips(ids, onRemove){ const B=typeof byAny!=='undefined'?byAny:byId; return `<div class="sel">${ids.filter(id=>B[id]).map(id=>{ const f=B[id]; return `<span class="chip" style="--cc:${f.clinico?'var(--ink-3)':clsColor(f.classe)}"><span class="dot"></span>${f.clinico?`<span>${esc(f.nome)}</span>`:`<a href="#ficha-${id}" style="color:inherit;text-decoration:none">${esc(f.nome)}</a>`}<button data-rm="${id}" aria-label="Remover ${esc(f.nome)}">×</button></span>`; }).join('')}</div>`; }
+function chips(ids, onRemove){ const B=typeof byAny!=='undefined'?byAny:byId; return `<div class="sel">${ids.filter(id=>B[id]).map(id=>{ const f=B[id]; return `<span class="chip" style="--cc:${f.clinico?'var(--cinza-texto)':clsColor(f.classe)}"><span class="dot"></span>${f.clinico?`<span>${esc(f.nome)}</span>`:`<a href="#ficha-${id}" style="color:inherit;text-decoration:none">${esc(f.nome)}</a>`}<button data-rm="${id}" aria-label="Remover ${esc(f.nome)}">×</button></span>`; }).join('')}</div>`; }
 
 /* ---------- COMPARAR ---------- */
 function renderComparar(){
@@ -115,7 +115,7 @@ function renderEquiv(){
      <span class="muted" style="padding-bottom:10px">equivale a</span>
      <label>Para<select id="eq-para">${T.itens.map((i,k)=>`<option value="${i.id}" ${k===0?'selected':''}>${esc(nome(i.id))}</option>`).join('')}</select></label>
    </div>
-   <div class="res" id="eq-res" style="font-family:var(--f-mono);font-size:1.5rem;font-weight:600;color:var(--accent);margin:10px 0 18px"></div>
+   <div class="res" id="eq-res" style="font-family:var(--fonte-texto);font-size:1.5rem;font-weight:600;color:var(--area-texto);margin:10px 0 18px"></div>
    <div class="scroll-x"><table class="eqt"><thead><tr><th>Fármaco</th><th style="text-align:right">${esc(T.coluna)}</th><th>Observação</th></tr></thead><tbody>${T.itens.map(i=>`<tr><td>${byId[i.id]?`<a href="#ficha-${i.id}">${esc(nome(i.id))}</a>`:esc(nome(i.id))}</td><td class="n">${i.dose}</td><td class="small muted">${md(i.nota||'')}</td></tr>`).join('')}</tbody></table></div>
    <p class="fontes" style="margin-top:12px">${md(T.fonte||'')}</p>`;
   if(T.exemplo_de) document.getElementById('eq-de').value=T.exemplo_de;
@@ -280,10 +280,10 @@ function renderTrocas(){
     const out=document.getElementById('tr-out');
     if(o.id===d.id){ out.innerHTML='<div class="panel empty">Escolha fármacos diferentes.</div>'; return; }
     const p=trTab==='deposito'?planoLAI(o,d):planoTroca(o,d,trTab);
-    out.innerHTML = `<div class="panel"><div class="eyebrow">Estratégia</div><h2 style="font-family:var(--f-display);font-size:1.35rem;margin:4px 0 10px">${esc(p.tipo)}: ${esc(o.nome)} → ${esc(d.nome)}</h2>
+    out.innerHTML = `<div class="panel"><div class="eyebrow">Estratégia</div><h2 style="font-family:var(--fonte-titulo);font-size:1.35rem;margin:4px 0 10px">${esc(p.tipo)}: ${esc(o.nome)} → ${esc(d.nome)}</h2>
       <ol class="steps">${p.passos.map(s=>`<li>${md(s)}</li>`).join('')}</ol>
       ${(p.esp&&p.esp.length)?`<div class="perola"><b>Particularidade deste par:</b> ${p.esp.length>1?p.esp.map(e=>`<span style="display:block;margin-top:6px">${md(e.texto)}</span>`).join(''):md(p.esp[0].texto)}</div>`:''}
-      ${p.alertas.map(a=>`<div class="callout" style="border-left-color:var(--warn);background:color-mix(in srgb,var(--warn) 8%,var(--surface))">${md(a)}</div>`).join('')}
+      ${p.alertas.map(a=>`<div class="callout" style="border-left-color:var(--g-mo);background:color-mix(in srgb,var(--g-mo) 8%,var(--folha))">${md(a)}</div>`).join('')}
       ${trocaSVG(p.plano)}
       <div class="cols2 small"><div><b>${esc(o.nome)}:</b> ${md((o.suspensao||{}).reducao||'')}</div><div><b>${esc(d.nome)}:</b> ${md((d.prescricao||{}).dose_inicial||'')}</div></div></div>`; };
   document.getElementById('tr-o').onchange=draw; document.getElementById('tr-d').onchange=draw; draw();

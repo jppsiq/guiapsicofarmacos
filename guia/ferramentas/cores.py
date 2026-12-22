@@ -1,4 +1,4 @@
-"""Sistema de cores do Guia: gera src/estilos/80-tokens.css e o relatório de contraste.
+"""Sistema de cores do Guia: gera src/estilos/01-cores.css e o relatório de contraste.
 Uso: python3 cores.py SAIDA_CSS SAIDA_RELATORIO_MD
 """
 import sys
@@ -90,28 +90,22 @@ def bloco_base(escuro):
 def bloco_area(v):
     return f'--noite:{v["noite"]};--olho:{v["olho"]};--area:{v["area"]};--area-10:{v["a10"]};--area-6:{v["a6"]};--area-12:{v["a12"]};--area-35:{v["a35"]};--area-forte:{v["forte"]};--area-texto:{v["texto"]}'
 
-# mapeamento das variáveis antigas para o sistema novo (o resto do CSS continua funcionando)
-LEGADO = ('--bg:var(--papel);--surface:var(--folha);--surface-2:var(--papel-2);--surface-3:var(--papel-3);--ink:var(--tinta);--ink-2:var(--grafite);'
-          '--ink-3:var(--cinza-texto);--line:var(--linha);--line-2:var(--linha-forte);--accent:var(--area-texto);--accent-2:var(--area-12);--accent-ink:var(--folha);'
-          '--brilho:var(--area);--noite-ink:#F6F7F5;--noite-ink2:rgba(255,255,255,.84);--ouro:#E9B949;--a-l:var(--area);--a-d:var(--area);--a-b:var(--area);'
-          '--sev-ci:var(--g-ci);--sev-gr:var(--g-gr);--sev-mo:var(--g-mo);--sev-le:var(--g-le);--bad:var(--g-ci);--warn:var(--g-mo);'
-          '--shadow:none;--f-ui:var(--fonte-texto);--f-display:var(--fonte-titulo);--f-mono:var(--fonte-texto);'
-          '--ease:ease;--ease-mola:ease;--ease-suave:ease;--ease-padrao:ease;--r:8px')
-w(':root:root{' + bloco_base(False) + ';' + LEGADO + '}')
+APOIO = '--shadow:none;--r:8px'
+w(':root{' + bloco_base(False) + ';' + APOIO + '}')
 AR = ['farmacos','condicoes','psicoterapias','intervencoes','interacoes','comparar','equivalencias','trocas','escalas','psicoeducacao','favoritos','sobre']
-w(':root:root{' + ';'.join(f'--ar-{a}:{AREAS[a]}' for a in AR) + '}')
-w(':root:root[data-theme="dark"]{' + ';'.join(f'--ar-{a}:{area_d[a]["area"]}' for a in AR) + '}')
-w('@media (prefers-color-scheme: dark){:root:root:not([data-theme="light"]){' + ';'.join(f'--ar-{a}:{area_d[a]["area"]}' for a in AR) + '}}')
-w(':root:root{--fonte-texto:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;--fonte-titulo:"IBM Plex Serif",Georgia,"Times New Roman",serif}')
+w(':root{' + ';'.join(f'--ar-{a}:{AREAS[a]}' for a in AR) + '}')
+w(':root[data-theme="dark"]{' + ';'.join(f'--ar-{a}:{area_d[a]["area"]}' for a in AR) + '}')
+w('@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){' + ';'.join(f'--ar-{a}:{area_d[a]["area"]}' for a in AR) + '}}')
+w(':root{--fonte-texto:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;--fonte-titulo:"IBM Plex Serif",Georgia,"Times New Roman",serif}')
 for a, v in area_l.items():
-    sel = f':root:root[data-area="{a}"]' + (',:root:root:not([data-area])' if a == 'inicio' else '')
+    sel = f':root[data-area="{a}"]' + (',:root:not([data-area])' if a == 'inicio' else '')
     w(f'{sel}{{{bloco_area(v)};--area-nome:"{NOMES[a]}"}}')
-escuro_sel = ':root:root[data-theme="dark"]'
-w(f'{escuro_sel},{escuro_sel}[data-area]{{{bloco_base(True)};{LEGADO}}}')
-w('@media (prefers-color-scheme: dark){:root:root:not([data-theme="light"]),:root:root[data-area]:not([data-theme="light"]){' + bloco_base(True) + ';' + LEGADO + '}}')
+escuro_sel = ':root[data-theme="dark"]'
+w(f'{escuro_sel},{escuro_sel}[data-area]{{{bloco_base(True)}}}')
+w('@media (prefers-color-scheme: dark){:root:not([data-theme="light"]),:root[data-area]:not([data-theme="light"]){' + bloco_base(True) + '}}')
 for a, v in area_d.items():
-    w(f':root:root[data-theme="dark"][data-area="{a}"]{{{bloco_area(v)}}}')
-w('@media (prefers-color-scheme: dark){' + ''.join(f':root:root[data-area="{a}"]:not([data-theme="light"]){{{bloco_area(v)}}}' for a, v in area_d.items()) + '}')
+    w(f':root[data-theme="dark"][data-area="{a}"]{{{bloco_area(v)}}}')
+w('@media (prefers-color-scheme: dark){' + ''.join(f':root[data-area="{a}"]:not([data-theme="light"]){{{bloco_area(v)}}}' for a, v in area_d.items()) + '}')
 open(sys.argv[1], 'w').write('\n'.join(linhas_css) + '\n')
 
 # ---------- relatório de contraste ----------

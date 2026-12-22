@@ -1,0 +1,126 @@
+/* =====================================================================
+   IMPRESSÃO
+   ===================================================================== */
+/* sumário "Nesta ficha": .toc */
+@media print{
+  .toc,.noprint,details.fsec>summary>h2::after,body.print-card .ficha>*:not(.cartao),body.print-mat #app,body.print-mat .toast,
+  body.print-tool main>*:not(.iv-print),.pe-outras,.pe-barra,.esc-h,.esc-host.fora,.esc-load,
+  .rodape,.totop,.sheet-bg,.skip,.ps-filtros,.ps-etapa>summary::after,
+  .ps-tec>summary::after,.ps-mat-a,.ps-mat-bar,.ps-tbar,.panel.empty::before,.sb-nav,
+  .qtc.vazio,.qtc-atalho,.qtc-como,.bgr,.cg-tabs,.tf-tabs,
+  .ref-lk,.ref-cp,.top,.tabbar,.aviso,.bx,
+  .bx-tela,.pref-p,.menu-imp,.regua.rg-cel{display:none}
+  .toc-btn{display:none!important}
+}
+
+/* folha da ficha: .ficha */
+@media print{
+  .ficha{display:block}
+  .ficha>article{border:0;padding:0}
+  .ficha.ficha-so-cartao{border:0;padding:0;max-width:none}
+}
+
+/* seções: .fsec */
+@media print{
+  .fsec{break-inside:auto;border:0;padding:8px 0;margin:0}
+  details.fsec{border:0;padding:8px 0;margin:0;box-shadow:none}
+}
+
+/* figuras: .fig */
+@media print{.fig,.pcard,.popc,.callout,.perola,.kv>div,
+.pe-tf tr,.pe-icone,.pe-esc-l,.pe-cartao,.pe-fig,.pe-2,
+.pe-sem{break-inside:avoid}}
+
+/* apresentações: .pcard */
+@media print{
+  .pcard>svg:first-child,.pcard>.pdoses,.fhead .brands,.fhead p{background:none}
+  .pcard .pd span{background:none;border:1px solid #999}
+}
+
+.print-aviso{display:none;font-size:8.5pt;border-top:1px solid #999;margin-top:14px;padding-top:6px}
+@media print{
+  .print-aviso,body.print-card .ficha,body.print-mat #mt-print,body.print-tool .iv-print,.auto-d:not([open]) .auto-l,.cg-pan,
+  .tf-pan,.regua.rg-pc{display:block}
+  body.print-card .cartao{display:block;font-size:9.5pt;line-height:1.3}
+}
+
+/* referências automáticas: .auto */
+@media print{.auto-d,.pe-b,.ps-resumo,.ps-ficha details.fsec{break-inside:auto}}
+
+/* folhas de psicoeducação: .pe */
+@media print{
+  .pe-papel,.esc-host,body{padding:0;background:#fff}
+  .pe-folha{box-shadow:none;padding:0;max-width:none;font-size:11pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .pe-folha *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .pe-tw,.iv-fig-s{overflow:visible}
+  .pe-tf{min-width:0!important;width:100%}
+  .pe-tf td{height:11mm}
+  .pe-tf.pe-plano td{height:17mm}
+  .pe-tf.pe-denso td{height:8.5mm}
+  .pe-tf th{font-size:9pt}
+  .pe-nova,.pe-larga{break-before:page}
+  .pe-larga .pe-tf th{font-size:8pt}
+  .pe-linhas div{height:10mm}
+  .pe-b h3,.sb-h{break-after:avoid}
+  .pe-dest,.pe-ajuda,.pe-mitos>div,.pe-lt,.pe-b li,.ps-ir,
+  .ps-f,.ps-conc>div,.ps-medida,.ps-fg,.ps-cons li,.ps-fases li,
+  .rc-b,.iv-fig,.iv-ea,.iv-comum,.iv-faq details,.iv-passos>li,
+  .il-fig,.sb-c{break-inside:avoid}
+  .pe-fig svg{max-width:150mm}
+  .pe-icones{grid-template-columns:repeat(3,1fr)}
+}
+
+/* elementos */
+#mt-print{display:none}
+@media print{
+  html{background:#fff}
+  details::details-content{block-size:auto;content-visibility:visible}
+}
+
+@media print{
+  .ps-etapa,.ps-tec{break-inside:auto;border-color:#bbb}
+  .ps-combo{break-inside:avoid;box-shadow:none}
+  .ps-eb,.ps-tb{padding-left:12px}
+  .ps-combos,.ps-mats,.ps-frases,.ps-conc{grid-template-columns:1fr 1fr}
+  .ps-passos li::before{box-shadow:none;background:none;color:#000;border:1.5px solid #000}
+}
+
+/* página e miniatura do material: .mt */
+@media print{
+  .mt-pp{width:182mm;height:265mm;overflow:hidden;page-break-after:always}
+  .mt-pp:last-child{page-break-after:auto}
+  .mt-pp svg{display:block;width:179.3mm;height:265mm;margin:0 auto}
+  .mt-papel{background:none;padding:0;margin:0;display:block}
+  .mt-folha{box-shadow:none;width:182mm;break-after:page}
+}
+
+/* tabela que empilha no celular: .empilha */
+@media print{table.empilha td[data-l]::before{content:none}}
+
+@media print{
+  .iv-fig-i{min-width:0;max-width:150mm}
+  .iv-fig-i.estreita{max-width:95mm}
+}
+
+/* grifos: .grifo */
+@media print{mark.grifo{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#FFE98A}}
+
+/* tabela de equivalência: .eqt */
+@media print{.eqt,.cmp,.il-fig-s,.il-rot>.ilr,.il-evm>.ilv,.irr-top{box-shadow:none}}
+
+/* rolagem lateral: .scroll */
+@media print{.scroll-x:has(>.itable){border-radius:0}}
+
+/* quadros de ilustração: .il */
+@media print{.il-fig svg{min-width:0}}
+
+/* Sobre: .sb */
+@media print{.sb-f,.sb-lim li,.qtc{box-shadow:none;break-inside:avoid}}
+
+/* abas e painéis da condição: .cg */
+@media print{.cg-tit{display:block;font-family:var(--fonte-titulo);margin:18px 0 8px}}
+
+/* faixa de título: .page */
+@media print{.page-h{margin:0 0 12px;padding:0;background:none;border:0}}
+
+@media print{@page{size:A4;margin:14mm}}
