@@ -66,12 +66,14 @@ function reguaSVG(R,cel){
   const X=v=>L+iw*v/fim;
   const t=[]; let y=cel?26:30;
   const txt=(x,yy,s,cls,anc)=>`<text x="${x.toFixed(1)}" y="${yy}" class="${cls}" text-anchor="${anc||'middle'}">${esc(s)}</text>`;
-  const rotulos=(lst,yy)=>{ // evita sobreposição: alterna em duas linhas
-    lst.sort((p,q)=>p.x-q.x); let ult=-999, lin=0; return lst.map(o=>{ const w=o.s.length*6.4; const x=Math.min(Math.max(o.x,L+w/2),W-Rm-w/2+20); lin=(x-w/2<ult+6)?1-lin:0; if(lin===0) ult=x+w/2; else ult=Math.max(ult,x+w/2); return txt(x,yy-(lin?0:13),o.s,'rg-r'); }).join(''); };
+  const rotulos=(lst,yy)=>{ // evita sobreposição: usa até três linhas
+    lst.sort((p,q)=>p.x-q.x); const fimLin=[-999,-999,-999], alt=[-13,0,-26]; return lst.map(o=>{ const w=o.s.length*6.6; const x=Math.min(Math.max(o.x,L+w/2),W-Rm-w/2+(cel?12:20)); let k=fimLin.findIndex(f=>x-w/2>=f+6); if(k<0) k=2; fimLin[k]=x+w/2; return {k,h:txt(x,yy+alt[k],o.s,'rg-r')}; }); };
   // trilha adultos
-  const yA=cel?y+44:y+30;
-  if(cel) t.push(txt(L,yA-44,'Adultos','rg-t','start')); else t.push(txt(16,yA+4,'Adultos','rg-t','start'));
-  t.push(rotulos([{x:X(R.ini),s:'início'},{x:(X(R.a)+X(R.b))/2,s:'faixa habitual'},{x:X(R.max),s:'máxima'}],yA-12));
+  const marcas=()=>[{x:X(R.ini),s:'início'},{x:(X(R.a)+X(R.b))/2,s:'faixa habitual'},{x:X(R.max),s:'máxima'}];
+  const ks=Math.max(...rotulos(marcas(),0).map(r=>r.k)), sobe=ks>0?5:0; // com rótulos em mais de uma linha, a de baixo se afasta da trilha
+  const yA=(cel?y+44:y+30)+sobe+(ks===2?13:0);
+  if(cel) t.push(txt(L,y,'Adultos','rg-t','start')); else t.push(txt(16,yA+4,'Adultos','rg-t','start'));
+  t.push(rotulos(marcas(),yA-12-sobe).map(r=>r.h).join(''));
   t.push(`<line x1="${L}" x2="${L+iw}" y1="${yA}" y2="${yA}" class="rg-l"/>`);
   t.push(`<rect x="${X(R.a).toFixed(1)}" y="${yA-7}" width="${Math.max(3,X(R.b)-X(R.a)).toFixed(1)}" height="14" rx="3" class="rg-f"/>`);
   t.push(`<line x1="${X(R.max).toFixed(1)}" x2="${X(R.max).toFixed(1)}" y1="${yA-11}" y2="${yA+11}" class="rg-m"/>`);
@@ -88,7 +90,7 @@ function reguaSVG(R,cel){
     yB+=28; }
   // eixo
   const yE=yB+2; t.push(`<line x1="${L}" x2="${L+iw}" y1="${yE}" y2="${yE}" class="rg-e"/>`);
-  for(let v=0; v<=fim+1e-9; v+=passo){ t.push(`<line x1="${X(v).toFixed(1)}" x2="${X(v).toFixed(1)}" y1="${yE}" y2="${yE+5}" class="rg-e"/>`); t.push(txt(X(v),yE+18,fmtNum(v),'rg-n')); }
+  for(let v=0; v<=fim+1e-9; v+=passo){ t.push(`<line x1="${X(v).toFixed(1)}" x2="${X(v).toFixed(1)}" y1="${yE}" y2="${yE+5}" class="rg-e"/>`); const n=fmtNum(v); t.push(txt(Math.min(X(v),W-1-n.length*3.6),yE+18,n,'rg-n')); }
   t.push(txt(L+iw,yE+34,R.un,'rg-u','end'));
   const H=yE+40;
   const desc=`Régua de dose: início ${fmtNum(R.ini)}, faixa habitual de ${fmtNum(R.a)} a ${fmtNum(R.b)}, máxima de ${fmtNum(R.max)} ${R.un}`+(R.teto?`; teto de ${fmtNum(R.teto.dose)} nos grupos de risco`:'');
@@ -130,7 +132,7 @@ function doseCard(f){
   return `<section class="dose-card fsec-d" id="s-dose" aria-label="Dose"><div class="dc-h"><h2>Dose</h2><a href="#ficha-${f.id}" data-go="prescricao">Ver como prescrever</a></div>
     ${R?`<div class="regua-w">${reguaSVG(R,false)}${reguaSVG(R,true)}</div>`:doseNumeros(f)}
     ${fr.length?`<p class="dose-teto">${fr.join(' ')}</p>`:''}
-    <dl class="dose-fatos">${fatos.map(([k,v])=>`<div><dt>${k}</dt><dd>${md(v)}</dd></div>`).join('')}${cps.length?`<div class="df-comp"><dt>Comprimidos</dt><dd>${cps.map(c=>`<span class="dfc">${c.ap&&c.ap.aparencia?pillSVG(c.ap,true):''}<span>${esc(c.d)}</span></span>`).join('')}</dd></div>`:''}</dl>
+    <dl class="dose-fatos">${fatos.map(([k,v])=>`<div><dt>${k}</dt><dd>${md(v)}</dd></div>`).join('')}${cps.length?`<div class="df-comp"><dt>Apresentações</dt><dd>${cps.map(c=>`<span class="dfc">${c.ap&&c.ap.aparencia?pillSVG(c.ap,true):''}<span>${esc(c.d)}</span></span>`).join('')}</dd></div>`:''}</dl>
   </section>`;
 }
 /* receita: etiqueta em tira de papel */
@@ -240,7 +242,7 @@ function renderFicha(f){
   // navegação por seção
   const toc=document.getElementById('toc');
   toc.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); irPara(document.getElementById('s-'+a.dataset.s), toc); }));
-  const secs=[...document.querySelectorAll('.fsec')];
+  const secs=[...document.querySelectorAll('.fsec,.fsec-d')];
   const onScroll=()=>{ let cur=secs[0].id; secs.forEach(s=>{ if(s.getBoundingClientRect().top<160) cur=s.id; }); toc.querySelectorAll('a').forEach(a=>{ const on='s-'+a.dataset.s===cur; a.classList.toggle('on',on); if(on&&window.innerWidth<900&&Date.now()-rolando>1000) centraChip(toc,a); }); };
   window.onscroll=onScroll; onScroll();
 }

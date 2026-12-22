@@ -68,6 +68,11 @@ main:has(>.ctoc)>.entrega{margin-top:0}
   .fhead2 h1{font-size:1.75rem!important;margin:4px 0 0!important}
   .fhead2 .brands{font-size:.9375rem}
   .fh-tags{gap:4px 10px;margin-top:8px}
+  .fhead2:not(.fh-ps)>.fh-id{display:contents}
+  .fhead2:not(.fh-ps){row-gap:0!important;grid-auto-flow:row}
+  .fhead2:not(.fh-ps)>.fh-id>*{grid-column:1}
+  .fhead2:not(.fh-ps)>.fh-pill{grid-column:2;grid-row:1/span 4}
+  .fhead2:not(.fh-ps)>.fh-id>.nota-amb,.fhead2:not(.fh-ps)>.fh-id>.factions{grid-column:1/-1}
   .fhead2 .factions{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}
   .fh-ps .factions{grid-template-columns:repeat(3,minmax(0,1fr))}
   .fhead2 .factions>.btn,.fhead2 .fa-imp>.btn{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:100%;min-height:54px;padding:6px 2px!important;font-size:.75rem!important;line-height:1.15;text-align:center}

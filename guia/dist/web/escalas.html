@@ -198,18 +198,15 @@ html.embed main h2.text-sm,html.embed main h3,html.embed main h2.text-lg:not(sec
 html.embed b,html.embed strong,html.embed .font-bold:not(h1){font-weight:600 !important}
 /* modo escuro neutro, igual ao guia */
 html.embed.dark{--g-bg:#0E1012;--g-surface:#16191C;--g-surface2:#1C2024;--g-ink:#E9ECEE;--g-ink2:#AEB5BB;--g-ink3:#868E95;--g-line:#262B30;--g-line2:#353B42;--g-accent2:#2A1E17}
-/* cabeçalho da escala aberta: o mesmo cartão escuro das páginas do guia */
-html.embed main div.no-print.no-print.no-print:has(> h1){position:relative;border-radius:22px;padding:22px 24px 16px;margin-bottom:18px;color:#F8F7F5;overflow:hidden;
-  background-color:color-mix(in srgb,#C2410C 22%,#07080A);
-  background-image:radial-gradient(120% 140% at 100% 0%,rgba(251,146,60,.20),transparent 55%),radial-gradient(rgba(255,255,255,.06) 1px,transparent 1.2px);background-size:auto,22px 22px}
-html.embed.dark main div.no-print:has(> h1){background-color:color-mix(in srgb,#C2410C 17%,#050607)}
-html.embed main div.no-print.no-print.no-print:has(> h1) h1{color:#fff !important;font-size:clamp(1.9rem,4vw,2.6rem) !important}
-html.embed main div.no-print.no-print.no-print:has(> h1) p{color:rgba(255,255,255,.82) !important}
-html.embed main div.no-print.no-print.no-print:has(> h1) > button:first-child{color:#FDBA8C !important}
-html.embed main div.no-print.no-print.no-print:has(> h1) [role=tablist]{border:0 !important;gap:4px;margin-top:16px;padding:4px;background:rgba(255,255,255,.07);border-radius:14px;width:max-content;max-width:100%}
-html.embed main div.no-print.no-print.no-print:has(> h1) [role=tab]{border:0 !important;margin:0 !important;border-radius:10px !important;color:rgba(255,255,255,.78) !important;padding:7px 14px !important}
-html.embed main div.no-print.no-print.no-print:has(> h1) [role=tab]:hover{background:rgba(255,255,255,.08)}
-html.embed main div.no-print.no-print.no-print:has(> h1) [role=tab][aria-selected=true]{background:#FB923C !important;color:#1A0D05 !important;font-weight:600 !important}
+/* cabeçalho da escala aberta: claro, na cor da área, com abas sublinhadas, como as páginas do guia */
+html.embed main div.no-print:has(> h1){margin-bottom:18px}
+html.embed main div.no-print:has(> h1) h1{color:var(--g-ink) !important;font-size:clamp(1.75rem,3.4vw,2.25rem) !important}
+html.embed main div.no-print:has(> h1) p{color:var(--g-ink2) !important}
+html.embed main div.no-print:has(> h1) > button:first-child{color:var(--g-accent) !important}
+html.embed main div.no-print:has(> h1) [role=tablist]{border:0 !important;border-bottom:1px solid var(--g-line2) !important;gap:4px;margin-top:14px;padding:0;background:none;max-width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+html.embed main div.no-print:has(> h1) [role=tab]{border:0 !important;border-bottom:2px solid transparent !important;border-radius:0 !important;margin:0 !important;background:none !important;color:var(--g-ink2) !important;padding:9px 12px !important;font-weight:500 !important;white-space:nowrap}
+html.embed main div.no-print:has(> h1) [role=tab]:hover{color:var(--g-ink) !important}
+html.embed main div.no-print:has(> h1) [role=tab][aria-selected=true]{border-bottom-color:var(--g-accent) !important;color:var(--g-ink) !important;font-weight:600 !important}
 html.embed main fieldset{border-radius:18px !important}
 html.embed main label.rounded-md{border-radius:999px !important}
 /* revisão de interface (dez. 2026): cores do guia, Escalas em oliva, rótulos em caixa normal, sem sombra e sem movimento */

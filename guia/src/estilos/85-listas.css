@@ -61,7 +61,7 @@
 .sit{display:inline-flex;align-items:center;gap:6px}
 .sit-pt{width:8px;height:8px;border-radius:50%;display:inline-block;background:var(--sit-x)}
 .sit-pt.sE{background:var(--sit-e)}.sit-pt.sR{background:var(--sit-r)}.sit-pt.sX{background:var(--sit-x)}
-.vazio{padding:28px 0;color:var(--grafite)}
+.vazio:not(.qtc){padding:28px 0;color:var(--grafite)}
 
 /* ---------- cartões agrupados por família ---------- */
 .cf-g{margin:8px 0 28px}
@@ -213,3 +213,32 @@ html .in-campo .bx svg{position:static!important;transform:none!important}
 .qi>*{min-width:0}
 @media (max-width:700px){.ilp-lg{white-space:normal;text-align:right}.ps-fh{flex-wrap:wrap}}
 .iv-eas{grid-template-columns:minmax(0,1fr)}
+.iv-ea,.iv-ea summary>*,.ps-fh>*{min-width:0;max-width:100%}
+.iv-ea .chip,.ps-fh .chip{white-space:normal;overflow-wrap:anywhere;border-radius:10px;text-align:left}
+.swap label{min-width:0}
+.swap select{width:100%;max-width:100%;min-width:0;text-overflow:ellipsis}
+
+/* ---------- acabamento (dez. 2026) ---------- */
+/* lista de fármacos no celular: etiquetas à direita do nome */
+@media (max-width:700px){.drow{grid-template-columns:48px minmax(0,1fr) auto;gap:12px}.drow .side{flex-direction:column;align-items:flex-end;gap:3px}}
+/* esquema de troca: um desenho para cada tamanho de tela */
+.fig svg.tr-cel{display:none}
+@media (max-width:700px){.fig svg.tr-pc{display:none}.fig svg.tr-cel{display:block;min-width:0;width:100%;height:auto}}
+/* matriz de interações no celular */
+@media (max-width:700px){.mtx{width:100%;table-layout:fixed;border-spacing:2px}.mtx th[scope="row"],.mtx thead th:first-child{width:29%}.mtx th{white-space:normal;overflow-wrap:anywhere;font-size:.75rem;line-height:1.2;padding:2px 4px 2px 0}.mtx thead th{height:auto;padding:0 1px 4px;text-align:center}.mtx thead th span{transform:none;margin:0;white-space:normal;hyphens:auto}.mtx td{width:auto;min-width:0}}
+/* comparação: cabeçalho na cor da área */
+.cmp thead th{background:var(--area-10);color:var(--tinta);border-bottom:2px solid var(--area-35)}
+.cmp thead th a{color:var(--area-texto)}
+/* celular pequeno (até 380 px): etiquetas longas quebram linha e o calendário de sessões cabe na tela */
+.ilm-f{white-space:normal;max-width:100%;border-radius:14px}
+@media (max-width:700px){.ps-meta .chip,.drow .badge{white-space:normal;overflow-wrap:break-word;max-width:100%;border-radius:12px}.drow .side .rec{white-space:normal;height:auto;min-height:20px;max-width:84px;padding-block:3px;line-height:1.15}}
+@media (max-width:380px){.iv-cal{table-layout:fixed;font-size:.75rem}.iv-cal th,.iv-cal td{padding:4px 3px;overflow-wrap:anywhere;hyphens:auto}.iv-cal td.x{width:auto}}
+/* contraste das etiquetas */
+.chip.cls{color:color-mix(in srgb,var(--cc) 45%,var(--tinta))}
+.ub.st.off{color:var(--ambar-texto)}
+.badge.ok{color:color-mix(in srgb,var(--ok) 75%,var(--tinta))}
+.ps-tipo{color:color-mix(in srgb,var(--tc) 60%,var(--tinta))}
+.ilm-h span,.irr-h span,.irc.mais{color:var(--grafite)}
+.ps-en,.pcard .pd span{color:var(--area-forte)}
+:root[data-theme="dark"] .irr-bar span,:root[data-theme="dark"] .ub.pp.pX{color:#111}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .irr-bar span,:root:not([data-theme="light"]) .ub.pp.pX{color:#111}}

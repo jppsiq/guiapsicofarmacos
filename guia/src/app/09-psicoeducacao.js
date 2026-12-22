@@ -272,7 +272,7 @@ function peFolha(g,s){
     <header class="pe-h"><div class="pe-marca"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><rect x="6.5" y="12" width="19" height="8" rx="4" fill="#fff"/><path d="M16 12h5.5a4 4 0 0 1 0 8H16z" fill="#E9B949"/></svg><span>Material de orientação · ${esc(g)}</span></div><span class="pe-pub">Para: ${esc(s.publico||'paciente e família')}</span></header>
     <h1>${esc(s.titulo)}</h1>${s.subtitulo?`<p class="pe-sub">${md(s.subtitulo)}</p>`:''}
     ${s.figura_posicao==='fim'?'':fig}
-    ${arr(s.blocos).map(peBloco).join('')}
+    ${arr(s.blocos).map((b,i,l)=>peBloco(i&&b.titulo&&b.titulo===l[i-1].titulo?{...b,nome:b.nome||b.titulo,titulo:''}:b)).join('')}
     ${s.figura_posicao==='fim'?fig:''}
     ${arr(s.ajuda).length?`<section class="pe-b pe-ajuda"><h3>Procure ajuda imediatamente se</h3><ul>${s.ajuda.map(t=>`<li>${md(t)}</li>`).join('')}</ul><p class="pe-cvv">Emergência: SAMU 192 · CVV (apoio emocional, 24 horas): ligue 188 ou acesse cvv.org.br</p></section>`:''}
     <footer class="pe-rod"><div class="pe-prof"><span>Profissional:</span><span>Contato:</span><span>Próxima consulta:</span></div><p>Material educativo. Não substitui a consulta nem muda doses por conta própria: converse com sua equipe de saúde antes de qualquer mudança.${s.fonte?` Baseado em: ${esc(s.fonte)}.`:''}</p></footer>

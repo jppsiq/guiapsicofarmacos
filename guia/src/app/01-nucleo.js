@@ -38,6 +38,7 @@ const saveSets = () => { store.set('fav',[...S.fav]); store.set('cmp',S.cmp); st
 /* tema */
 function applyTheme(t){ if(t) document.documentElement.setAttribute('data-theme',t); else document.documentElement.removeAttribute('data-theme'); }
 applyTheme(store.get('tema',null));
+const temTx=s=>/[\p{L}\d]/u.test(String(s||'')); // há texto de verdade (não só ponto ou traço)
 function curTheme(){ const t=document.documentElement.getAttribute('data-theme'); if(t) return t; return matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'; }
 
 /* ícones */

@@ -7,8 +7,8 @@
 @media (max-width:900px){.ficha{grid-template-columns:minmax(0,1fr)!important;gap:12px!important}}
 .ficha>article{background:var(--folha);border:1px solid var(--linha);border-radius:10px;padding:8px 32px 24px;min-width:0}
 .toc{top:132px!important;gap:1px!important}
-@media (max-width:900px){.toc{top:101px!important}}
-@media (max-width:700px){.toc{top:63px!important}}
+@media (max-width:900px){.toc{top:calc(101px + env(safe-area-inset-top,0px))!important}}
+@media (max-width:700px){.toc{top:calc(62px + env(safe-area-inset-top,0px))!important}}
 .toc a{border:0!important;border-left:2px solid transparent!important;border-radius:0!important;padding:6px 10px!important;color:var(--grafite)!important;background:none!important;font-size:.875rem;line-height:1.35}
 .toc a:hover{color:var(--tinta)!important;background:none!important}
 .toc a.on{color:var(--tinta)!important;border-left-color:var(--area)!important;font-weight:600!important;background:none!important}
@@ -19,7 +19,10 @@
 .ficha details.fsec>summary>h2 .num,.ficha .fsec>h2 .num{background:none!important;color:var(--cinza-texto)!important;padding:0!important;font:500 .8125rem var(--fonte-texto)!important;min-width:1.6em}
 .ficha .fsec h3,.ficha .fbody h3,.ficha .fbody h4{font-family:var(--fonte-texto)!important;font-size:1rem!important;font-weight:600!important;color:var(--tinta)!important;text-transform:none!important;letter-spacing:0!important;margin:18px 0 6px!important}
 .ficha .fbody{display:grid;grid-template-columns:minmax(0,680px);column-gap:40px}
-@media (min-width:1200px){.ficha .fbody:not(.sem-marg){grid-template-columns:minmax(0,680px) minmax(200px,260px)}}
+/* a segunda coluna só existe quando a seção tem notas de margem (.fb-marg) */
+@media (min-width:1200px){.ficha .fbody:has(>.fb-marg){grid-template-columns:minmax(0,680px) minmax(200px,260px)}}
+/* psicoterapia e intervenção: sem notas de margem, a coluna usa a folha inteira; o texto corrido segue limitado */
+.ps-ficha .fbody,.iv-ficha .fbody{grid-template-columns:minmax(0,1fr)!important}
 .fb-txt{min-width:0}
 .fb-marg{display:flex;flex-direction:column;gap:14px;min-width:0}
 @media (max-width:1199px){.fb-marg{margin-top:14px}}
@@ -166,6 +169,8 @@ div.kv>div:nth-last-child(-n+2){border-bottom:0!important}
 @media print{.ficha>article{border:0;padding:0}.menu-imp{display:none!important}.regua.rg-cel{display:none!important}.regua.rg-pc{display:block!important}}
 dl.kv>div{background:none!important;color:inherit!important;font-weight:inherit!important;font-size:inherit!important;padding:8px 0!important}
 .toc{background:none!important;border:0!important;box-shadow:none!important}
+/* no celular a barra tem fundo inteiro: o texto não aparece por trás nem acima dela */
+@media (max-width:900px){.toc{background:var(--papel)!important;border-bottom:1px solid var(--linha)!important}}
 .fhead2 .fh-rel,.fhead2 figcaption{color:var(--grafite)!important;text-align:left}
 .fhead2 .fh-rel a{display:inline!important;color:var(--area-texto)!important}
 .fhead2 .fh-cls{color:var(--grafite)!important}

@@ -34,7 +34,7 @@ function renderLista(){
     <div id="ls-fx">${fxHTML(c0)}</div>
     ${cdesc?`<div class="cls-desc"><p>${md(cdesc.descricao||cdesc.resumo||'')}</p>${sinapseSVG(cdesc.diagrama)}</div>`:''}
     <div id="ls-out"></div>
-    <p class="legenda-rod small muted">Etiquetas: tipo de receita (C1, B1, A1 e A3 são listas da Portaria 344/1998) e RENAME (consta na Relação Nacional de Medicamentos Essenciais). Passe o mouse sobre uma etiqueta para ver o que ela quer dizer.</p>`;
+    <p class="legenda-rod small muted">Etiquetas: C1, receita de controle especial em 2 vias; B1, notificação de receita azul; A1 e A3, notificação de receita amarela (listas da Portaria 344/1998). RENAME: consta na Relação Nacional de Medicamentos Essenciais.</p>`;
   const pintar=()=>{ let rs=filtra(); const agrupar=!S.q;
     if(agrupar){ const ord=Object.fromEntries(D.classes.map((c,i)=>[c.id,i])); rs.sort((a,b)=>(ord[a.f.classe]-ord[b.f.classe])||(SUBORD[a.f.classe+'|'+subBase(a.f)]-SUBORD[b.f.classe+'|'+subBase(b.f)])||a.f.nome.localeCompare(b.f.nome,'pt')); }
     const bg=S.q?buscaGrupos(S.q):'';
@@ -175,7 +175,7 @@ function qiHTML({conds,sel,base,itens,curado,extra,rot}){
   const prim=itens.filter(x=>x.i.papel==='1'), alt=itens.filter(x=>x.i.papel!=='1'&&x.i.papel!=='X'), evit=itens.filter(x=>x.i.papel==='X');
   return `<div class="qi">
     <nav class="qi-l" aria-label="Condições">${grupos.map(([a,l])=>`<div class="qi-g"><h3>${esc(a)}</h3>${l.map(c=>`<a href="${base}--${slugCond(c)}" ${c===sel?'aria-current="true" class="on"':''}>${esc(c)}</a>`).join('')}</div>`).join('')}${extra||''}</nav>
-    <section class="qi-d" aria-live="polite">${sel?`<div class="qi-h"><h2>${esc(sel)}</h2>${COND[sel]?`<a href="#condicao-${slugCond(sel)}">Psicofármacos para ${esc(minus(sel))}</a>`:''}</div>
+    <section class="qi-d" aria-live="polite">${sel?`<div class="qi-h"><h2>${esc(sel)}</h2>${COND[sel]?`<a href="#condicao-${slugCond(sel)}">Psicofármacos para ${esc(lc(sel))}</a>`:''}</div>
       ${curado||''}
       ${prim.length?`<h3 class="qi-t">Primeira linha</h3><ul class="qi-lista">${prim.map(linha).join('')}</ul>`:''}
       ${alt.length?`<h3 class="qi-t">Alternativas</h3><ul class="qi-lista">${alt.map(linha).join('')}</ul>`:''}

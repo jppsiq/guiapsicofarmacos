@@ -58,6 +58,7 @@ function shell(){
     pb.onclick=e=>{ e.stopPropagation(); const ab=pp.hidden; pp.hidden=!ab; pb.setAttribute('aria-expanded',String(ab)); if(ab){ const m=store.get('fmodo','consulta'); pp.querySelectorAll('input').forEach(i=>{ i.checked=i.value===m; }); (pp.querySelector('input:checked')||pp.querySelector('input')).focus(); } };
     pp.addEventListener('change',e=>{ if(e.target.name==='fmodo'){ store.set('fmodo',e.target.value); toast(e.target.value==='estudo'?'Fichas na ordem de estudo':'Fichas na ordem de consulta'); if(route().v==='ficha') render(); } });
     document.addEventListener('click',e=>{ if(!pp.hidden&&!e.target.closest('.pref')) fecha(); });
+    window.addEventListener('hashchange',()=>{ if(!pp.hidden) fecha(); });
     document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&!pp.hidden){ fecha(); pb.focus(); } }); }
   const tb=document.getElementById('tema');
   const setIcon=()=>{ tb.innerHTML = curTheme()==='dark'?I.sun:I.moon; };

@@ -2503,6 +2503,26 @@ html .top .iconbtn:hover{border-color:var(--area)!important}
 .search input:focus~.bx-k,.search input:not(:placeholder-shown)~.bx-k{display:none}
 @media (hover:none){.bx-k{display:none}}
 
+/* preferências: menu flutuante no computador, folha inferior no celular */
+.pref{position:relative;flex:none}
+.pref-p{position:absolute;z-index:90;right:0;top:calc(100% + 8px);width:min(340px,calc(100vw - 24px));padding:12px;background:var(--folha);color:var(--tinta);border:1px solid var(--linha);border-radius:10px;box-shadow:var(--sombra-menu);text-align:left}
+.pref-p[hidden]{display:none}
+.pref-t{display:block;margin:0 4px 6px;font:600 .9375rem/1.3 var(--fonte-texto);color:var(--tinta)}
+.pref-o{display:grid;grid-template-columns:18px minmax(0,1fr);gap:10px;align-items:start;padding:10px;border:1px solid transparent;border-radius:8px;cursor:pointer}
+.pref-o:hover{background:var(--papel)}
+.pref-o:has(input:checked){background:var(--area-12);border-color:var(--area-35)}
+.pref-o:has(input:focus-visible){outline:2px solid var(--area-texto);outline-offset:1px}
+.pref-o input{width:18px;height:18px;margin:1px 0 0;accent-color:var(--area)}
+.pref-o b{display:block;font:600 .9375rem/1.3 var(--fonte-texto);color:var(--tinta)}
+.pref-o small{display:block;margin-top:2px;font:400 .8125rem/1.45 var(--fonte-texto);color:var(--grafite)}
+@media (max-width:700px){
+  .pref{position:static}
+  html .top:has(.pref-p:not([hidden])){z-index:200}
+  .pref-p{position:fixed;left:0;right:0;top:auto;bottom:0;width:auto;padding:18px 16px calc(20px + env(safe-area-inset-bottom,0px));border-width:1px 0 0;border-radius:16px 16px 0 0;box-shadow:0 0 0 100vmax rgba(10,18,15,.45)}
+  .pref-o{padding:12px 10px}
+}
+@media print{.pref-p{display:none}}
+
 /* navegação: texto grafite; aba ativa com sublinhado de 2 px na cor da área */
 html .nav{gap:2px;padding-bottom:0!important;align-items:stretch}
 html .nav a,html .nav-fer-b{color:var(--grafite)!important;background:none!important;box-shadow:none!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;padding:8px 10px 9px!important;font-size:.875rem;font-weight:500;opacity:1!important}
@@ -2642,8 +2662,8 @@ html .search .bx .bx-pill svg{width:30px!important;height:auto!important}
 @media (max-width:900px){.ficha{grid-template-columns:minmax(0,1fr)!important;gap:12px!important}}
 .ficha>article{background:var(--folha);border:1px solid var(--linha);border-radius:10px;padding:8px 32px 24px;min-width:0}
 .toc{top:132px!important;gap:1px!important}
-@media (max-width:900px){.toc{top:101px!important}}
-@media (max-width:700px){.toc{top:63px!important}}
+@media (max-width:900px){.toc{top:calc(101px + env(safe-area-inset-top,0px))!important}}
+@media (max-width:700px){.toc{top:calc(62px + env(safe-area-inset-top,0px))!important}}
 .toc a{border:0!important;border-left:2px solid transparent!important;border-radius:0!important;padding:6px 10px!important;color:var(--grafite)!important;background:none!important;font-size:.875rem;line-height:1.35}
 .toc a:hover{color:var(--tinta)!important;background:none!important}
 .toc a.on{color:var(--tinta)!important;border-left-color:var(--area)!important;font-weight:600!important;background:none!important}
@@ -2654,7 +2674,10 @@ html .search .bx .bx-pill svg{width:30px!important;height:auto!important}
 .ficha details.fsec>summary>h2 .num,.ficha .fsec>h2 .num{background:none!important;color:var(--cinza-texto)!important;padding:0!important;font:500 .8125rem var(--fonte-texto)!important;min-width:1.6em}
 .ficha .fsec h3,.ficha .fbody h3,.ficha .fbody h4{font-family:var(--fonte-texto)!important;font-size:1rem!important;font-weight:600!important;color:var(--tinta)!important;text-transform:none!important;letter-spacing:0!important;margin:18px 0 6px!important}
 .ficha .fbody{display:grid;grid-template-columns:minmax(0,680px);column-gap:40px}
-@media (min-width:1200px){.ficha .fbody:not(.sem-marg){grid-template-columns:minmax(0,680px) minmax(200px,260px)}}
+/* a segunda coluna só existe quando a seção tem notas de margem (.fb-marg) */
+@media (min-width:1200px){.ficha .fbody:has(>.fb-marg){grid-template-columns:minmax(0,680px) minmax(200px,260px)}}
+/* psicoterapia e intervenção: sem notas de margem, a coluna usa a folha inteira; o texto corrido segue limitado */
+.ps-ficha .fbody,.iv-ficha .fbody{grid-template-columns:minmax(0,1fr)!important}
 .fb-txt{min-width:0}
 .fb-marg{display:flex;flex-direction:column;gap:14px;min-width:0}
 @media (max-width:1199px){.fb-marg{margin-top:14px}}
@@ -2801,6 +2824,8 @@ div.kv>div:nth-last-child(-n+2){border-bottom:0!important}
 @media print{.ficha>article{border:0;padding:0}.menu-imp{display:none!important}.regua.rg-cel{display:none!important}.regua.rg-pc{display:block!important}}
 dl.kv>div{background:none!important;color:inherit!important;font-weight:inherit!important;font-size:inherit!important;padding:8px 0!important}
 .toc{background:none!important;border:0!important;box-shadow:none!important}
+/* no celular a barra tem fundo inteiro: o texto não aparece por trás nem acima dela */
+@media (max-width:900px){.toc{background:var(--papel)!important;border-bottom:1px solid var(--linha)!important}}
 .fhead2 .fh-rel,.fhead2 figcaption{color:var(--grafite)!important;text-align:left}
 .fhead2 .fh-rel a{display:inline!important;color:var(--area-texto)!important}
 .fhead2 .fh-cls{color:var(--grafite)!important}
@@ -2875,7 +2900,7 @@ dl.kv>div{background:none!important;color:inherit!important;font-weight:inherit!
 .sit{display:inline-flex;align-items:center;gap:6px}
 .sit-pt{width:8px;height:8px;border-radius:50%;display:inline-block;background:var(--sit-x)}
 .sit-pt.sE{background:var(--sit-e)}.sit-pt.sR{background:var(--sit-r)}.sit-pt.sX{background:var(--sit-x)}
-.vazio{padding:28px 0;color:var(--grafite)}
+.vazio:not(.qtc){padding:28px 0;color:var(--grafite)}
 
 /* ---------- cartões agrupados por família ---------- */
 .cf-g{margin:8px 0 28px}
@@ -3027,6 +3052,35 @@ html .in-campo .bx svg{position:static!important;transform:none!important}
 .qi>*{min-width:0}
 @media (max-width:700px){.ilp-lg{white-space:normal;text-align:right}.ps-fh{flex-wrap:wrap}}
 .iv-eas{grid-template-columns:minmax(0,1fr)}
+.iv-ea,.iv-ea summary>*,.ps-fh>*{min-width:0;max-width:100%}
+.iv-ea .chip,.ps-fh .chip{white-space:normal;overflow-wrap:anywhere;border-radius:10px;text-align:left}
+.swap label{min-width:0}
+.swap select{width:100%;max-width:100%;min-width:0;text-overflow:ellipsis}
+
+/* ---------- acabamento (dez. 2026) ---------- */
+/* lista de fármacos no celular: etiquetas à direita do nome */
+@media (max-width:700px){.drow{grid-template-columns:48px minmax(0,1fr) auto;gap:12px}.drow .side{flex-direction:column;align-items:flex-end;gap:3px}}
+/* esquema de troca: um desenho para cada tamanho de tela */
+.fig svg.tr-cel{display:none}
+@media (max-width:700px){.fig svg.tr-pc{display:none}.fig svg.tr-cel{display:block;min-width:0;width:100%;height:auto}}
+/* matriz de interações no celular */
+@media (max-width:700px){.mtx{width:100%;table-layout:fixed;border-spacing:2px}.mtx th[scope="row"],.mtx thead th:first-child{width:29%}.mtx th{white-space:normal;overflow-wrap:anywhere;font-size:.75rem;line-height:1.2;padding:2px 4px 2px 0}.mtx thead th{height:auto;padding:0 1px 4px;text-align:center}.mtx thead th span{transform:none;margin:0;white-space:normal;hyphens:auto}.mtx td{width:auto;min-width:0}}
+/* comparação: cabeçalho na cor da área */
+.cmp thead th{background:var(--area-10);color:var(--tinta);border-bottom:2px solid var(--area-35)}
+.cmp thead th a{color:var(--area-texto)}
+/* celular pequeno (até 380 px): etiquetas longas quebram linha e o calendário de sessões cabe na tela */
+.ilm-f{white-space:normal;max-width:100%;border-radius:14px}
+@media (max-width:700px){.ps-meta .chip,.drow .badge{white-space:normal;overflow-wrap:break-word;max-width:100%;border-radius:12px}.drow .side .rec{white-space:normal;height:auto;min-height:20px;max-width:84px;padding-block:3px;line-height:1.15}}
+@media (max-width:380px){.iv-cal{table-layout:fixed;font-size:.75rem}.iv-cal th,.iv-cal td{padding:4px 3px;overflow-wrap:anywhere;hyphens:auto}.iv-cal td.x{width:auto}}
+/* contraste das etiquetas */
+.chip.cls{color:color-mix(in srgb,var(--cc) 45%,var(--tinta))}
+.ub.st.off{color:var(--ambar-texto)}
+.badge.ok{color:color-mix(in srgb,var(--ok) 75%,var(--tinta))}
+.ps-tipo{color:color-mix(in srgb,var(--tc) 60%,var(--tinta))}
+.ilm-h span,.irr-h span,.irc.mais{color:var(--grafite)}
+.ps-en,.pcard .pd span{color:var(--area-forte)}
+:root[data-theme="dark"] .irr-bar span,:root[data-theme="dark"] .ub.pp.pX{color:#111}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .irr-bar span,:root:not([data-theme="light"]) .ub.pp.pX{color:#111}}
 /* =====================================================================
    PSICOEDUCAÇÃO E MATERIAIS: biblioteca com miniaturas, página do material e faixa "Para entregar ao paciente"
    ===================================================================== */
@@ -3097,6 +3151,11 @@ main:has(>.ctoc)>.entrega{margin-top:0}
   .fhead2 h1{font-size:1.75rem!important;margin:4px 0 0!important}
   .fhead2 .brands{font-size:.9375rem}
   .fh-tags{gap:4px 10px;margin-top:8px}
+  .fhead2:not(.fh-ps)>.fh-id{display:contents}
+  .fhead2:not(.fh-ps){row-gap:0!important;grid-auto-flow:row}
+  .fhead2:not(.fh-ps)>.fh-id>*{grid-column:1}
+  .fhead2:not(.fh-ps)>.fh-pill{grid-column:2;grid-row:1/span 4}
+  .fhead2:not(.fh-ps)>.fh-id>.nota-amb,.fhead2:not(.fh-ps)>.fh-id>.factions{grid-column:1/-1}
   .fhead2 .factions{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}
   .fh-ps .factions{grid-template-columns:repeat(3,minmax(0,1fr))}
   .fhead2 .factions>.btn,.fhead2 .fa-imp>.btn{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:100%;min-height:54px;padding:6px 2px!important;font-size:.75rem!important;line-height:1.15;text-align:center}
@@ -3162,6 +3221,7 @@ const saveSets = () => { store.set('fav',[...S.fav]); store.set('cmp',S.cmp); st
 /* tema */
 function applyTheme(t){ if(t) document.documentElement.setAttribute('data-theme',t); else document.documentElement.removeAttribute('data-theme'); }
 applyTheme(store.get('tema',null));
+const temTx=s=>/[\p{L}\d]/u.test(String(s||'')); // há texto de verdade (não só ponto ou traço)
 function curTheme(){ const t=document.documentElement.getAttribute('data-theme'); if(t) return t; return matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'; }
 
 /* ícones */
@@ -3351,21 +3411,22 @@ function titulacaoSVG(e){
 
 /* troca: curvas de retirada e introdução */
 function trocaSVG(p){
-  const W=620,H=236,l=40,r=16,t=44,b=38;
+  const desenho=cel=>{
+  const W=cel?340:620,H=cel?250:236,l=40,r=16,t=cel?58:44,b=38, fx=cel?11.5:10, fl=cel?12:10.5;
   const tot=p.total, X=x=>l+x/tot*(W-l-r), Y=y=>H-b-y*(H-t-b);
-  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Esquema de troca">`;
-  for(let i=0;i<=tot;i++){ s+=`<line x1="${X(i)}" x2="${X(i)}" y1="${t}" y2="${H-b}" stroke="var(--line)" stroke-dasharray="2 3"/><text x="${X(i)}" y="${H-b+15}" font-size="10" text-anchor="middle" fill="var(--ink-3)">${i}</text>`; }
+  let s=`<svg class="${cel?'tr-cel':'tr-pc'}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Esquema de troca">`;
+  for(let i=0;i<=tot;i++){ s+=`<line x1="${X(i)}" x2="${X(i)}" y1="${t}" y2="${H-b}" stroke="var(--line)" stroke-dasharray="2 3"/><text x="${X(i)}" y="${H-b+15}" font-size="${fx}" text-anchor="middle" fill="var(--ink-3)">${i}</text>`; }
   s+=`<line x1="${l}" x2="${W-r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line-2)"/>`;
-  if(p.gap) s+=`<rect x="${X(p.gap[0])}" y="${t}" width="${X(p.gap[1])-X(p.gap[0])}" height="${H-b-t}" fill="var(--sev-mo)" opacity=".12"/><text x="${(X(p.gap[0])+X(p.gap[1]))/2}" y="${t+12}" font-size="10.5" text-anchor="middle" fill="var(--sev-mo)">intervalo livre</text>`;
+  if(p.gap) s+=`<rect x="${X(p.gap[0])}" y="${t}" width="${X(p.gap[1])-X(p.gap[0])}" height="${H-b-t}" fill="var(--sev-mo)" opacity=".12"/><text x="${(X(p.gap[0])+X(p.gap[1]))/2}" y="${t+12}" font-size="${fl}" text-anchor="middle" fill="var(--sev-mo)">intervalo livre</text>`;
   const path = ps => ps.map((q,i)=>(i?'L':'M')+X(q[0])+' '+Y(q[1])).join(' ');
   s+=`<path d="${path(p.origem)}" fill="none" stroke="var(--ink-3)" stroke-width="2.6" stroke-dasharray="7 5"/>`;
   s+=`<path d="${path(p.destino)}" fill="none" stroke="var(--accent)" stroke-width="2.6"/>`;
-  s+=`<rect x="${l+6}" y="8" width="12" height="4" fill="var(--ink-3)"/><text x="${l+22}" y="14" font-size="10.5" fill="var(--ink-2)">${esc(p.nomeO)} (origem)</text>`;
-  s+=`<rect x="${l+246}" y="8" width="12" height="4" fill="var(--accent)"/><text x="${l+262}" y="14" font-size="10.5" fill="var(--ink-2)">${esc(p.nomeD)} (destino)</text>`;
-  s+=`<text x="${(W+l)/2}" y="${H-6}" font-size="10.5" text-anchor="middle" fill="var(--ink-2)">${esc(p.unidade||'semanas')}</text>`;
-  s+=`<text x="${l-6}" y="${Y(1)+4}" font-size="10" text-anchor="end" fill="var(--ink-3)">100%</text><text x="${l-6}" y="${Y(.5)+4}" font-size="10" text-anchor="end" fill="var(--ink-3)">50%</text>`;
-  s+='</svg>';
-  return `<figure class="fig">${s}<figcaption>${p.legenda||'Proporção da dose-alvo ao longo do tempo. Esquema ilustrativo; ajustar à dose de partida, à resposta e aos sintomas de retirada.'}</figcaption></figure>`;
+  s+=`<rect x="${l+6}" y="8" width="12" height="4" fill="var(--ink-3)"/><text x="${l+22}" y="14" font-size="${fl}" fill="var(--ink-2)">${esc(p.nomeO)} (origem)</text>`;
+  s+=`<rect x="${cel?l+6:l+246}" y="${cel?28:8}" width="12" height="4" fill="var(--accent)"/><text x="${cel?l+22:l+262}" y="${cel?34:14}" font-size="${fl}" fill="var(--ink-2)">${esc(p.nomeD)} (destino)</text>`;
+  s+=`<text x="${(W+l)/2}" y="${H-6}" font-size="${fl}" text-anchor="middle" fill="var(--ink-2)">${esc(p.unidade||'semanas')}</text>`;
+  s+=`<text x="${l-6}" y="${Y(1)+4}" font-size="${fx}" text-anchor="end" fill="var(--ink-3)">100%</text><text x="${l-6}" y="${Y(.5)+4}" font-size="${fx}" text-anchor="end" fill="var(--ink-3)">50%</text>`;
+  return s+'</svg>'; };
+  return `<figure class="fig">${desenho(false)}${desenho(true)}<figcaption>${p.legenda||'Proporção da dose-alvo ao longo do tempo. Esquema ilustrativo; ajustar à dose de partida, à resposta e aos sintomas de retirada.'}</figcaption></figure>`;
 }
 
 /* radar de efeitos adversos */
@@ -3808,6 +3869,7 @@ function shell(){
     pb.onclick=e=>{ e.stopPropagation(); const ab=pp.hidden; pp.hidden=!ab; pb.setAttribute('aria-expanded',String(ab)); if(ab){ const m=store.get('fmodo','consulta'); pp.querySelectorAll('input').forEach(i=>{ i.checked=i.value===m; }); (pp.querySelector('input:checked')||pp.querySelector('input')).focus(); } };
     pp.addEventListener('change',e=>{ if(e.target.name==='fmodo'){ store.set('fmodo',e.target.value); toast(e.target.value==='estudo'?'Fichas na ordem de estudo':'Fichas na ordem de consulta'); if(route().v==='ficha') render(); } });
     document.addEventListener('click',e=>{ if(!pp.hidden&&!e.target.closest('.pref')) fecha(); });
+    window.addEventListener('hashchange',()=>{ if(!pp.hidden) fecha(); });
     document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&!pp.hidden){ fecha(); pb.focus(); } }); }
   const tb=document.getElementById('tema');
   const setIcon=()=>{ tb.innerHTML = curTheme()==='dark'?I.sun:I.moon; };
@@ -4273,7 +4335,7 @@ function peFolha(g,s){
     <header class="pe-h"><div class="pe-marca"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><rect x="6.5" y="12" width="19" height="8" rx="4" fill="#fff"/><path d="M16 12h5.5a4 4 0 0 1 0 8H16z" fill="#E9B949"/></svg><span>Material de orientação · ${esc(g)}</span></div><span class="pe-pub">Para: ${esc(s.publico||'paciente e família')}</span></header>
     <h1>${esc(s.titulo)}</h1>${s.subtitulo?`<p class="pe-sub">${md(s.subtitulo)}</p>`:''}
     ${s.figura_posicao==='fim'?'':fig}
-    ${arr(s.blocos).map(peBloco).join('')}
+    ${arr(s.blocos).map((b,i,l)=>peBloco(i&&b.titulo&&b.titulo===l[i-1].titulo?{...b,nome:b.nome||b.titulo,titulo:''}:b)).join('')}
     ${s.figura_posicao==='fim'?fig:''}
     ${arr(s.ajuda).length?`<section class="pe-b pe-ajuda"><h3>Procure ajuda imediatamente se</h3><ul>${s.ajuda.map(t=>`<li>${md(t)}</li>`).join('')}</ul><p class="pe-cvv">Emergência: SAMU 192 · CVV (apoio emocional, 24 horas): ligue 188 ou acesse cvv.org.br</p></section>`:''}
     <footer class="pe-rod"><div class="pe-prof"><span>Profissional:</span><span>Contato:</span><span>Próxima consulta:</span></div><p>Material educativo. Não substitui a consulta nem muda doses por conta própria: converse com sua equipe de saúde antes de qualquer mudança.${s.fonte?` Baseado em: ${esc(s.fonte)}.`:''}</p></footer>
@@ -4466,12 +4528,14 @@ function reguaSVG(R,cel){
   const X=v=>L+iw*v/fim;
   const t=[]; let y=cel?26:30;
   const txt=(x,yy,s,cls,anc)=>`<text x="${x.toFixed(1)}" y="${yy}" class="${cls}" text-anchor="${anc||'middle'}">${esc(s)}</text>`;
-  const rotulos=(lst,yy)=>{ // evita sobreposição: alterna em duas linhas
-    lst.sort((p,q)=>p.x-q.x); let ult=-999, lin=0; return lst.map(o=>{ const w=o.s.length*6.4; const x=Math.min(Math.max(o.x,L+w/2),W-Rm-w/2+20); lin=(x-w/2<ult+6)?1-lin:0; if(lin===0) ult=x+w/2; else ult=Math.max(ult,x+w/2); return txt(x,yy-(lin?0:13),o.s,'rg-r'); }).join(''); };
+  const rotulos=(lst,yy)=>{ // evita sobreposição: usa até três linhas
+    lst.sort((p,q)=>p.x-q.x); const fimLin=[-999,-999,-999], alt=[-13,0,-26]; return lst.map(o=>{ const w=o.s.length*6.6; const x=Math.min(Math.max(o.x,L+w/2),W-Rm-w/2+(cel?12:20)); let k=fimLin.findIndex(f=>x-w/2>=f+6); if(k<0) k=2; fimLin[k]=x+w/2; return {k,h:txt(x,yy+alt[k],o.s,'rg-r')}; }); };
   // trilha adultos
-  const yA=cel?y+44:y+30;
-  if(cel) t.push(txt(L,yA-44,'Adultos','rg-t','start')); else t.push(txt(16,yA+4,'Adultos','rg-t','start'));
-  t.push(rotulos([{x:X(R.ini),s:'início'},{x:(X(R.a)+X(R.b))/2,s:'faixa habitual'},{x:X(R.max),s:'máxima'}],yA-12));
+  const marcas=()=>[{x:X(R.ini),s:'início'},{x:(X(R.a)+X(R.b))/2,s:'faixa habitual'},{x:X(R.max),s:'máxima'}];
+  const ks=Math.max(...rotulos(marcas(),0).map(r=>r.k)), sobe=ks>0?5:0; // com rótulos em mais de uma linha, a de baixo se afasta da trilha
+  const yA=(cel?y+44:y+30)+sobe+(ks===2?13:0);
+  if(cel) t.push(txt(L,y,'Adultos','rg-t','start')); else t.push(txt(16,yA+4,'Adultos','rg-t','start'));
+  t.push(rotulos(marcas(),yA-12-sobe).map(r=>r.h).join(''));
   t.push(`<line x1="${L}" x2="${L+iw}" y1="${yA}" y2="${yA}" class="rg-l"/>`);
   t.push(`<rect x="${X(R.a).toFixed(1)}" y="${yA-7}" width="${Math.max(3,X(R.b)-X(R.a)).toFixed(1)}" height="14" rx="3" class="rg-f"/>`);
   t.push(`<line x1="${X(R.max).toFixed(1)}" x2="${X(R.max).toFixed(1)}" y1="${yA-11}" y2="${yA+11}" class="rg-m"/>`);
@@ -4488,7 +4552,7 @@ function reguaSVG(R,cel){
     yB+=28; }
   // eixo
   const yE=yB+2; t.push(`<line x1="${L}" x2="${L+iw}" y1="${yE}" y2="${yE}" class="rg-e"/>`);
-  for(let v=0; v<=fim+1e-9; v+=passo){ t.push(`<line x1="${X(v).toFixed(1)}" x2="${X(v).toFixed(1)}" y1="${yE}" y2="${yE+5}" class="rg-e"/>`); t.push(txt(X(v),yE+18,fmtNum(v),'rg-n')); }
+  for(let v=0; v<=fim+1e-9; v+=passo){ t.push(`<line x1="${X(v).toFixed(1)}" x2="${X(v).toFixed(1)}" y1="${yE}" y2="${yE+5}" class="rg-e"/>`); const n=fmtNum(v); t.push(txt(Math.min(X(v),W-1-n.length*3.6),yE+18,n,'rg-n')); }
   t.push(txt(L+iw,yE+34,R.un,'rg-u','end'));
   const H=yE+40;
   const desc=`Régua de dose: início ${fmtNum(R.ini)}, faixa habitual de ${fmtNum(R.a)} a ${fmtNum(R.b)}, máxima de ${fmtNum(R.max)} ${R.un}`+(R.teto?`; teto de ${fmtNum(R.teto.dose)} nos grupos de risco`:'');
@@ -4530,7 +4594,7 @@ function doseCard(f){
   return `<section class="dose-card fsec-d" id="s-dose" aria-label="Dose"><div class="dc-h"><h2>Dose</h2><a href="#ficha-${f.id}" data-go="prescricao">Ver como prescrever</a></div>
     ${R?`<div class="regua-w">${reguaSVG(R,false)}${reguaSVG(R,true)}</div>`:doseNumeros(f)}
     ${fr.length?`<p class="dose-teto">${fr.join(' ')}</p>`:''}
-    <dl class="dose-fatos">${fatos.map(([k,v])=>`<div><dt>${k}</dt><dd>${md(v)}</dd></div>`).join('')}${cps.length?`<div class="df-comp"><dt>Comprimidos</dt><dd>${cps.map(c=>`<span class="dfc">${c.ap&&c.ap.aparencia?pillSVG(c.ap,true):''}<span>${esc(c.d)}</span></span>`).join('')}</dd></div>`:''}</dl>
+    <dl class="dose-fatos">${fatos.map(([k,v])=>`<div><dt>${k}</dt><dd>${md(v)}</dd></div>`).join('')}${cps.length?`<div class="df-comp"><dt>Apresentações</dt><dd>${cps.map(c=>`<span class="dfc">${c.ap&&c.ap.aparencia?pillSVG(c.ap,true):''}<span>${esc(c.d)}</span></span>`).join('')}</dd></div>`:''}</dl>
   </section>`;
 }
 /* receita: etiqueta em tira de papel */
@@ -4640,7 +4704,7 @@ function renderFicha(f){
   // navegação por seção
   const toc=document.getElementById('toc');
   toc.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); irPara(document.getElementById('s-'+a.dataset.s), toc); }));
-  const secs=[...document.querySelectorAll('.fsec')];
+  const secs=[...document.querySelectorAll('.fsec,.fsec-d')];
   const onScroll=()=>{ let cur=secs[0].id; secs.forEach(s=>{ if(s.getBoundingClientRect().top<160) cur=s.id; }); toc.querySelectorAll('a').forEach(a=>{ const on='s-'+a.dataset.s===cur; a.classList.toggle('on',on); if(on&&window.innerWidth<900&&Date.now()-rolando>1000) centraChip(toc,a); }); };
   window.onscroll=onScroll; onScroll();
 }
@@ -5509,7 +5573,7 @@ const PS_B = {
     ${arr(m.encaminhar).length?`<h3>Quando encaminhar ou investigar antes</h3>${lista(m.encaminhar)}`:''}`,
   formato:m=>{ const f=m.formato||{};
     return kv([['Número de sessões',f.sessoes],['Duração da sessão',f.duracao],['Frequência',f.frequencia]])+(arr(f.modalidades).length?`<h3>Modalidades</h3>${lista(f.modalidades)}`:'')+
-    `<h3>Fases do tratamento</h3><ol class="ps-fases">${arr(f.fases).map(x=>`<li><div class="ps-fh"><b>${esc(x.nome)}</b>${x.sessoes?`<span class="chip">${esc(x.sessoes)}</span>`:''}</div><p>${md(x.objetivo)}</p></li>`).join('')}</ol>`; },
+    `<h3>Fases do tratamento</h3><ol class="ps-fases">${arr(f.fases).map(x=>`<li><div class="ps-fh"><b>${esc(x.nome)}</b>${temTx(x.sessoes)?`<span class="chip">${esc(x.sessoes)}</span>`:''}</div><p>${md(x.objetivo)}</p></li>`).join('')}</ol>`; },
   roteiro:m=>`<p class="small muted">Esqueleto de um tratamento típico. Cada etapa traz o objetivo, o que fazer, a tarefa de casa e os links para as técnicas e os materiais.</p>
     <div class="ps-etapas">${arr(m.roteiro).map((r,k)=>`<details class="ps-etapa" ${k===0?'open':''}><summary><span class="ps-en">${k+1}</span><span><b>${esc(r.etapa)}</b><small>${esc(r.objetivo)}</small></span></summary><div class="ps-eb">${arr(r.conteudo).length?`<h4>O que fazer</h4>${lista(r.conteudo)}`:''}${r.tarefa?`<p class="ps-tarefa"><b>Tarefa de casa:</b> ${md(r.tarefa)}</p>`:''}
       ${arr(r.tecnicas).length||arr(r.materiais).length?`<div class="ps-links">${arr(r.tecnicas).map(id=>{ const t=arr(m.tecnicas).find(x=>x.id===id); return t?`<a class="chip ps-lk" href="#psicoterapia-${m.id}--t-${id}">Técnica: ${esc(t.nome)}</a>`:''; }).join('')}${arr(r.materiais).map(id=>{ const x=arr(m.materiais).find(y=>y.id===id); return x?`<a class="chip ps-lk" href="#material-${m.id}--${id}">${I.book}${esc(x.titulo||x.nome)}</a>`:''; }).join('')}</div>`:''}</div></details>`).join('')}</div>`,
@@ -5981,7 +6045,7 @@ const IV_B = {
       ${arr(t.parametros).length?`<h3>Parâmetros</h3><div class="scroll-x"><table class="itable iv-par"><thead><tr><th>Parâmetro</th><th>Valor habitual</th><th>Observação</th></tr></thead><tbody>${arr(t.parametros).map(p=>`<tr><td><b>${md(p.nome)}</b></td><td>${md(p.valor)}</td><td>${md(p.nota||'·')}</td></tr>`).join('')}</tbody></table></div>`:''}
       ${t.individualizacao?`<h3>Como individualizar</h3>${ivP(t.individualizacao)}`:''}${ivTools(m,'tecnica')}${ivComum(t.ref_compartilhado)}`; },
   protocolo:m=>{ const p=m.protocolo||{};
-    return `${ivP(p.texto)}${ivFigs(m,'protocolo')}${arr(p.fases).length?`<ol class="ps-fases">${arr(p.fases).map(x=>`<li><div class="ps-fh"><b>${esc(x.nome)}</b>${x.sessoes?`<span class="chip">${esc(x.sessoes)}</span>`:''}${x.frequencia?`<span class="chip">${esc(x.frequencia)}</span>`:''}</div><p>${md(x.objetivo)}</p></li>`).join('')}</ol>`:''}
+    return `${ivP(p.texto)}${ivFigs(m,'protocolo')}${arr(p.fases).length?`<ol class="ps-fases">${arr(p.fases).map(x=>`<li><div class="ps-fh"><b>${esc(x.nome)}</b>${temTx(x.sessoes)?`<span class="chip">${esc(x.sessoes)}</span>`:''}${temTx(x.frequencia)?`<span class="chip">${esc(x.frequencia)}</span>`:''}</div><p>${md(x.objetivo)}</p></li>`).join('')}</ol>`:''}
       ${p.criterios_resposta?`<h3>Critérios de resposta</h3>${ivP(p.criterios_resposta)}`:''}${p.quando_trocar?`<h3>Quando trocar de estratégia ou interromper</h3>${ivP(p.quando_trocar)}`:''}${ivTools(m,'protocolo')}`; },
   anestesia:m=>{ const a=m.anestesia_monitorizacao||{};
     return `${ivP(a.texto)}${ivFigs(m,'anestesia')}${arr(a.farmacos).length?`<h3>Fármacos</h3><div class="scroll-x"><table class="itable"><thead><tr><th>Fármaco</th><th>Dose</th><th>Observação</th></tr></thead><tbody>${arr(a.farmacos).map(p=>`<tr><td><b>${md(p.nome)}</b></td><td>${md(p.dose)}</td><td>${md(p.nota||'·')}</td></tr>`).join('')}</tbody></table></div>`:''}
@@ -6886,7 +6950,9 @@ function radarInter(f){
     .sort((a,b)=>a.p-b.p||b.l.length-a.l.length);
   const chip=x=>{ const nm=esc(x.o.nome.length>24?x.o.nome.slice(0,23)+'…':x.o.nome); return x.o.clinico?`<span class="irc g${x.g}" title="${esc(x.o.nome)}: ${IL_GRAV[x.g]}">${nm}</span>`:`<a class="irc g${x.g}" href="#ficha-${x.o.id}" title="${esc(x.o.nome)}: ${IL_GRAV[x.g]}">${nm}</a>`; };
   const nTot=Object.keys(piorDe).length;
-  return `<figure class="il-fig il-radar"><div class="irr-top"><div class="irr-n"><b>${nTot}</b><span>fármacos e substâncias com algum alerta</span></div><div class="irr-bw"><div class="irr-bar">${tot.map((n,i)=>n?`<span class="g${i}" style="flex:${Math.max(n,nTot*.07)}" title="${n} ${IL_GRAV[i]}"><b>${n}</b>${n/nTot>=.14?' '+IL_GRAV[i]:''}</span>`:'').join('')}</div><div class="irr-lg">${IL_GRAV.map((g,i)=>tot[i]?`<span><i class="g${i}"></i>${g}</span>`:'').join('')}</div></div></div>
+  /* o nome da gravidade só entra se couber na faixa (barra de 240 px, a mais estreita); a legenda abaixo traz todos */
+  const larg=n=>Math.max(n,nTot*.07), soma=tot.reduce((a,n)=>a+(n?larg(n):0),0), cabe=(i,n)=>larg(n)/soma*240>=IL_GRAV[i].length*6.6+String(n).length*7+18;
+  return `<figure class="il-fig il-radar"><div class="irr-top"><div class="irr-n"><b>${nTot}</b><span>fármacos e substâncias com algum alerta</span></div><div class="irr-bw"><div class="irr-bar">${tot.map((n,i)=>n?`<span class="g${i}" style="flex:${Math.max(n,nTot*.07)}" title="${n} ${IL_GRAV[i]}"><b>${n}</b>${cabe(i,n)?' '+IL_GRAV[i]:''}</span>`:'').join('')}</div><div class="irr-lg">${IL_GRAV.map((g,i)=>tot[i]?`<span><i class="g${i}"></i>${g}</span>`:'').join('')}</div></div></div>
     <div class="irr-g">${grupos.slice(0,9).map(g=>{ const mx=g.l.filter(x=>x.g<=1), resto=g.l.length; const mostra=(mx.length?mx:g.l).slice(0,7);
       return `<div class="irr-c p${g.p}"><div class="irr-h"><i class="g${g.p}"></i><b>${esc(g.k.charAt(0).toUpperCase()+g.k.slice(1))}</b><span>${g.l.length}</span></div><div class="irr-l">${mostra.map(chip).join('')}${resto>mostra.length?`<span class="irc mais">+${resto-mostra.length}</span>`:''}</div></div>`; }).join('')}</div>
     <figcaption><b>Radar de risco.</b> Cruzamento automático com o catálogo do guia, agrupado pelo mecanismo da interação; cada cartão mostra primeiro os parceiros mais graves. A cor indica a gravidade. Detalhes e conduta na tabela e no cruzamento abaixo.</figcaption></figure>`;
@@ -8568,7 +8634,7 @@ function renderLista(){
     <div id="ls-fx">${fxHTML(c0)}</div>
     ${cdesc?`<div class="cls-desc"><p>${md(cdesc.descricao||cdesc.resumo||'')}</p>${sinapseSVG(cdesc.diagrama)}</div>`:''}
     <div id="ls-out"></div>
-    <p class="legenda-rod small muted">Etiquetas: tipo de receita (C1, B1, A1 e A3 são listas da Portaria 344/1998) e RENAME (consta na Relação Nacional de Medicamentos Essenciais). Passe o mouse sobre uma etiqueta para ver o que ela quer dizer.</p>`;
+    <p class="legenda-rod small muted">Etiquetas: C1, receita de controle especial em 2 vias; B1, notificação de receita azul; A1 e A3, notificação de receita amarela (listas da Portaria 344/1998). RENAME: consta na Relação Nacional de Medicamentos Essenciais.</p>`;
   const pintar=()=>{ let rs=filtra(); const agrupar=!S.q;
     if(agrupar){ const ord=Object.fromEntries(D.classes.map((c,i)=>[c.id,i])); rs.sort((a,b)=>(ord[a.f.classe]-ord[b.f.classe])||(SUBORD[a.f.classe+'|'+subBase(a.f)]-SUBORD[b.f.classe+'|'+subBase(b.f)])||a.f.nome.localeCompare(b.f.nome,'pt')); }
     const bg=S.q?buscaGrupos(S.q):'';
@@ -8709,7 +8775,7 @@ function qiHTML({conds,sel,base,itens,curado,extra,rot}){
   const prim=itens.filter(x=>x.i.papel==='1'), alt=itens.filter(x=>x.i.papel!=='1'&&x.i.papel!=='X'), evit=itens.filter(x=>x.i.papel==='X');
   return `<div class="qi">
     <nav class="qi-l" aria-label="Condições">${grupos.map(([a,l])=>`<div class="qi-g"><h3>${esc(a)}</h3>${l.map(c=>`<a href="${base}--${slugCond(c)}" ${c===sel?'aria-current="true" class="on"':''}>${esc(c)}</a>`).join('')}</div>`).join('')}${extra||''}</nav>
-    <section class="qi-d" aria-live="polite">${sel?`<div class="qi-h"><h2>${esc(sel)}</h2>${COND[sel]?`<a href="#condicao-${slugCond(sel)}">Psicofármacos para ${esc(minus(sel))}</a>`:''}</div>
+    <section class="qi-d" aria-live="polite">${sel?`<div class="qi-h"><h2>${esc(sel)}</h2>${COND[sel]?`<a href="#condicao-${slugCond(sel)}">Psicofármacos para ${esc(lc(sel))}</a>`:''}</div>
       ${curado||''}
       ${prim.length?`<h3 class="qi-t">Primeira linha</h3><ul class="qi-lista">${prim.map(linha).join('')}</ul>`:''}
       ${alt.length?`<h3 class="qi-t">Alternativas</h3><ul class="qi-lista">${alt.map(linha).join('')}</ul>`:''}
