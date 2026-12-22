@@ -118,11 +118,15 @@ function renderEquiv(){
      <label>Para<select id="eq-para">${T.itens.map((i,k)=>`<option value="${i.id}" ${k===0?'selected':''}>${esc(nome(i.id))}</option>`).join('')}</select></label>
    </div>
    <div class="res" id="eq-res" style="font-family:var(--fonte-texto);font-size:1.5rem;font-weight:600;color:var(--area-texto);margin:10px 0 18px"></div>
-   <div class="scroll-x"><table class="eqt"><thead><tr><th>Fármaco</th><th style="text-align:right">${esc(T.coluna)}</th><th>Observação</th></tr></thead><tbody>${T.itens.map(i=>`<tr><td>${byId[i.id]?`<a href="#ficha-${i.id}">${esc(nome(i.id))}</a>`:esc(nome(i.id))}</td><td class="n">${i.dose}</td><td class="small muted">${md(i.nota||'')}</td></tr>`).join('')}</tbody></table></div>
+   <div class="scroll-x"><table class="eqt"><thead><tr><th>Fármaco</th><th class="eq-v" id="eq-cab"></th><th class="eq-r">${esc(T.coluna)}</th><th class="eq-o">Observação</th></tr></thead><tbody>${T.itens.map(i=>`<tr><td>${byId[i.id]?`<a href="#ficha-${i.id}">${esc(nome(i.id))}</a>`:esc(nome(i.id))}${i.nota?`<small class="eq-ob">${md(i.nota)}</small>`:''}</td><td class="n eq-v" data-eqv="${i.id}"></td><td class="n eq-r">${brPt(i.dose)}</td><td class="small muted eq-o">${md(i.nota||'')}</td></tr>`).join('')}</tbody></table></div>
    <p class="fontes" style="margin-top:12px">${md(T.fonte||'')}</p>`;
   if(T.exemplo_de) document.getElementById('eq-de').value=T.exemplo_de;
   if(pT){ const de=T.itens.find(i=>i.id===pDe), para=T.itens.find(i=>i.id===pPara)||T.itens.find(i=>i.id!==pDe); document.getElementById('eq-de').value=de.id; document.getElementById('eq-para').value=para.id; document.getElementById('eq-dose').value=pDose>0?pDose:de.dose; }
   const calc=()=>{ const a=T.itens.find(i=>i.id===document.getElementById('eq-de').value), b=T.itens.find(i=>i.id===document.getElementById('eq-para').value); const d=parseFloat(document.getElementById('eq-dose').value); const out=document.getElementById('eq-res');
+    
+    /* a tabela inteira acompanha a dose escrita */
+    document.getElementById('eq-cab').textContent=a&&d>0?`Equivale a ${brPt(d)} ${T.unidade} de ${lc(nome(a.id))}`:'Sua dose';
+    M.querySelectorAll('[data-eqv]').forEach(c=>{ const i=T.itens.find(x=>x.id===c.dataset.eqv), v=a&&d>0?eqArredonda(d*i.dose/a.dose):null, mx=brMaxima(byId[i.id]); c.innerHTML=v==null?'':`<b>${brPt(v)} ${T.unidade}</b>${mx!=null&&v>mx?`<small>acima da máxima da ficha (${brPt(mx)} mg)</small>`:''}`; c.parentElement.classList.toggle('eq-on',!!a&&i.id===a.id); });
     if(!a||!b||!(d>0)){ out.textContent=''; return; } const r=eqArredonda(d*b.dose/a.dose); out.textContent=`≈ ${r.toLocaleString('pt-BR')} ${T.unidade} de ${nome(b.id)}`; };
   const v=id=>document.getElementById(id).value;
   ['eq-de','eq-para','eq-dose'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{ calc(); rotaGrava({de:v('eq-de'),para:v('eq-para'),dose:v('eq-dose')}); })); calc();

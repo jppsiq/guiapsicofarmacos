@@ -35,32 +35,34 @@ function bxItemFarm(f,q,sub,href){
 }
 function bxItemDoc(d,q){
   const k=d.tipo, imp=(k==='pe'||k==='mat')&&d.imprime;
-  const acao=imp?`<button type="button" class="bx-imp" tabindex="-1" data-bximp="${esc(d.href)}" aria-label="Imprimir ${esc(d.t)}">Imprimir</button>`:'';
+  const acao=imp?`<span class="bx-imp" data-bximp="${esc(d.href)}" aria-hidden="true">Imprimir</span>`:'';
   if(k==='cli') return {acao:'itx:'+d.cid, html:`${bxIc('cli')}<span class="bx-tx"><b>${bxGrifa(d.t,q)}</b><small>${esc(d.sub)}. Sem ficha própria: abre no verificador de interações</small></span>`};
   return {href:d.href, html:`${bxIc(k)}<span class="bx-tx"><b>${bxGrifa(d.t,q)}</b><small>${esc(d.sub||'')}</small></span><span class="bx-ld">${acao}</span>`};
 }
 /* ícone e cor de cada tarefa sugerida */
-const BX_TAREFA={itx:['itx','interacoes'],eq:['fer','equivalencias'],tr:['fer','trocas'],cmp:['fer','comparar']};
+const BX_TAREFA={itx:['itx','interacoes'],eq:['fer','equivalencias'],tr:['fer','trocas'],cmp:['fer','comparar'],farm:['farm','farmacos'],cond:['cond','condicoes'],psi:['psi','psicoterapias'],iv:['iv','intervencoes']};
+const bxSev=g=>g?`<span class="sev ${g}">${g}</span>`:'';
+/* equivalentes de uma dose: cada fármaco é uma opção da lista */
+const eqCel=c=>`<span>${esc(c.nome)}</span><b>${brPt(c.v)} ${esc(c.un)}</b>${c.acima?`<small>acima da máxima da ficha (${brPt(c.mx)} mg)</small>`:''}`;
 const bxTodosTx=n=>n===1?'Ver 1 resultado':`Ver todos os ${n} resultados`;
 /* monta a lista: grupos, itens e total de resultados */
 function bxMonta(q){
   const P=buscaPlano(q), R=P.R, A=P.A, O=P.O, ids=P.M.ids; const grupos={};
-  const topo=P.topo.map((x,i)=>({acao:x.acao,href:x.href,html:`${bxIc(BX_TAREFA[x.k][0],BX_TAREFA[x.k][1])}<span class="bx-tx bx-inteiro"><b>${esc(x.t)}</b><small>${esc(x.s)}</small></span>`,destaque:i===0}));
+  const topo=P.topo.map((x,i)=>({acao:x.acao,href:x.href,html:`${bxIc(BX_TAREFA[x.k][0],BX_TAREFA[x.k][1])}<span class="bx-tx bx-inteiro"><b>${esc(x.t)}</b><small>${esc(x.s)}</small></span><span class="bx-ld">${bxSev(x.g)}</span>`,destaque:i===0,cel:arr(x.cel).map(c=>({href:c.href,cel:true,html:eqCel(c)})),mais:x.mais,rot:x.rot}));
   /* fármacos: pelo nome e pelo nome comercial; sinônimos e outras palavras do nome só quando nenhum outro item casa pelo título;
      pelos demais campos (indicação, efeito adverso), com o motivo, só quando nada casa pelo nome nem pelo título */
   const temTitulo=Object.entries(O).some(([k,l])=>k!=='cli'&&l.some(x=>x.campo===0&&x.nivel<=1));
   const fA=R.res.filter(r=>r.campo<=1), fB=R.res.filter(r=>r.campo===2);
   let fs=fA.concat(!fA.length||!temTitulo?fB:[]);
-  const porOutro=!fs.length&&!temTitulo; if(porOutro) fs=R.res;
+  const porOutro=P.filtro||(!fs.length&&!temTitulo); if(porOutro) fs=R.res;
   grupos.farm=fs.slice(0,4).map(r=>bxItemFarm(r.f,q,porOutro&&r.why?r.why:null,r.alvo?'#ficha-'+r.f.id+'~'+r.alvo:null));
   /* direto na seção ou no trecho da ficha */
-  grupos.sec=P.secs.slice(0,4).map((s,i)=>({href:s.href,html:`${bxIc('sec','farmacos')}<span class="bx-tx bx-inteiro"><b>${esc(s.t)}</b><small>${s.nv?esc(NV_TX[s.nv]||s.nv)+'. ':''}${esc(String(s.sub||'').slice(0,152))}</small></span>`,destaque:i===0&&!topo.length}));
-  grupos.cond=(O.cond||[]).slice(0,4).map(({d})=>bxItemDoc(d,q));
+  grupos.sec=P.secs.slice(0,4).map((s,i)=>({href:s.href,html:`${bxIc('sec','farmacos')}<span class="bx-tx bx-inteiro"><b>${esc(s.t)}</b><small>${s.nv?esc(NV_TX[s.nv]||s.nv)+'. ':''}${esc(btCorta(s.sub,152))}</small></span>`,destaque:i===0&&(!topo.length||P.secsAntes)}));
+  grupos.cond=(O.cond||[]).slice(0,4).map(({d})=>bxItemDoc({...d,sub:brPrimeira(d.t)||d.sub},q));
   grupos.ter=[].concat(O.psi||[],O.iv||[],O.tec||[]).sort((a,b)=>a.v-b.v).slice(0,4).map(({d})=>bxItemDoc(d,q));
   grupos.mat=[].concat(O.pe||[],O.mat||[]).sort((a,b)=>a.v-b.v||(a.d.tipo==='pe'?-1:1)).slice(0,4).map(({d})=>bxItemDoc(d,q));
   grupos.fer=[].concat(O.fer||[],O.esc||[],ids.length>=2?[]:(O.cli||[])).sort((a,b)=>a.v-b.v).slice(0,4).map(({d})=>bxItemDoc(d,q));
-  const comp=ids.length>=2?[]:BQ.completar(q,(R.res.find(r=>r.nome)||{}).f);
-  return {topo,grupos,total:P.total,comp,corr:A.corr};
+  return {topo,grupos,total:P.total,comp:brCompleta(q,P),corr:A.corr,fora:P.fora||[],secsAntes:P.secsAntes};
 }
 /* abertos recentemente: rótulo de cada rota */
 function bxRotulo(h){
@@ -90,6 +92,7 @@ function bxFavoritos(n){
 }
 const bxItemRot=x=>({href:x.h,html:x.r.f?bxItemFarm(x.r.f,'',x.r.s).html:`${bxIc(x.r.k)}<span class="bx-tx"><b>${esc(x.r.t)}</b><small>${esc(x.r.s)}</small></span>`});
 
+const BX_EXEMPLOS=['diazepam 10 mg','sertralina para venlafaxina','antidepressivo na gravidez','clozapina neutrófilos'];
 /* ---------- componente: liga a lista a um campo de busca ---------- */
 let BX_SEQ=0;
 function bxLiga(inp,{tela}={}){
@@ -103,27 +106,35 @@ function bxLiga(inp,{tela}={}){
   const L=box.querySelector('.bx-l'), C=box.querySelector('.bx-comp'), Rd=box.querySelector('.bx-rod'), V=box.querySelector('.bx-vivo');
   let itens=[], ativo=-1, vt=0;
   const fecha=()=>{ box.hidden=true; inp.setAttribute('aria-expanded','false'); inp.removeAttribute('aria-activedescendant'); ativo=-1; };
-  const abre=()=>{ box.hidden=false; inp.setAttribute('aria-expanded','true'); };
+  /* "Ver todos" fica no rodapé, fora da lista na tela, mas conta como a última opção dela */
+  const abre=()=>{ const T=Rd.querySelector('.bx-todos'); if(itens.length) L.setAttribute('role','listbox'); else L.removeAttribute('role'); if(T) L.setAttribute('aria-owns',T.id); else L.removeAttribute('aria-owns'); box.hidden=false; inp.setAttribute('aria-expanded','true'); };
   const marca=i=>{ ativo=i; box.querySelectorAll('[role=option]').forEach(el=>{ const on=el.id===lid+'-o'+i; el.classList.toggle('on',on); el.setAttribute('aria-selected',String(on)); });
     const el=document.getElementById(lid+'-o'+i); if(el){ inp.setAttribute('aria-activedescendant',el.id); el.scrollIntoView({block:'nearest'}); } else inp.removeAttribute('aria-activedescendant'); };
-  const opc=(it,i)=>`<a class="bx-i${it.destaque?' bx-dest':''}" role="option" aria-selected="false" id="${lid}-o${i}" ${it.href?`href="${esc(it.href)}"`:'href="#" data-bxacao="'+esc(it.acao)+'"'}>${it.html}</a>`;
+  const opc=(it,i)=>`<a class="${it.cel===true?'bx-eqc':'bx-i'}${it.destaque?' bx-dest':''}" role="option" aria-selected="false" id="${lid}-o${i}" ${it.href?`href="${esc(it.href)}"`:'href="#" data-bxacao="'+esc(it.acao)+'"'}>${it.html}</a>`;
+  /* na grade de equivalências, as setas para cima e para baixo andam por linha */
+  const vizinho=p=>{ const el=i=>document.getElementById(lid+'-o'+i), at=el(ativo); let i=ativo+p; if(!at||!itens[i]||itens[ativo].cel!==true||itens[i].cel!==true) return i;
+    const y=at.offsetTop, x=at.offsetLeft; let fim=i; while(itens[i]&&itens[i].cel===true){ const o=el(i); if(o.offsetTop!==y&&o.offsetLeft===x) return i; fim=i; i+=p; } return p>0||fim===ativo?i:i; };
   function desenha(){
     const q=inp.value.trim(); itens=[]; let h='';
     if(q.length<2){
       const rec=bxRecentes(10), fav=bxFavoritos(5);
-      C.hidden=true; C.innerHTML='';
+      C.innerHTML=q.length?'':`<span class="bx-ck">Experimente</span>${BX_EXEMPLOS.map(x=>`<button type="button" class="bx-c" data-bxc="${esc(x)}">${esc(x)}</button>`).join('')}`; C.hidden=!!q.length; C.classList.add('bx-exs');
       if(rec.length){ h+=`<div class="bx-g" role="presentation"><div class="bx-gh" role="presentation"><span class="bx-pt" style="--ic:var(--ar-sobre)"></span>Abertos recentemente</div>`; rec.forEach(x=>{ itens.push(bxItemRot(x)); h+=opc(itens[itens.length-1],itens.length-1); }); h+='</div>'; }
       if(fav.length){ h+=`<div class="bx-g" role="presentation"><div class="bx-gh" role="presentation"><span class="bx-pt" style="--ic:var(--ar-favoritos)"></span>Favoritos</div>`; fav.forEach(x=>{ itens.push(bxItemRot(x)); h+=opc(itens[itens.length-1],itens.length-1); }); h+='</div>'; }
-      if(!h){ if(q.length===0&&!tela){ fecha(); return; } h=`<p class="bx-vazio">${q.length?'Digite mais uma letra.':'Digite o nome de um fármaco, uma condição, um efeito adverso ou uma técnica.'}</p>`; }
+      if(!h){ h=`<p class="bx-vazio">${q.length?'Digite mais uma letra.':'Escreva um fármaco, uma condição ou uma pergunta curta. Com a dose, aparecem as equivalências; com dois fármacos, a equivalência e as interações.'}</p>`; }
       L.innerHTML=h; Rd.innerHTML=bxDicas(); abre(); V.textContent=''; return;
     }
-    const M=bxMonta(q);
+    const M=bxMonta(q); C.classList.remove('bx-exs');
     C.innerHTML=M.comp.length?`<span class="bx-ck">Completar</span>${M.comp.map(c=>`<button type="button" class="bx-c" data-bxc="${esc(c)}">${bxGrifa(c,q)}</button>`).join('')}`:''; C.hidden=!M.comp.length;
     if(M.corr.length) h+=`<p class="bx-corr">Mostrando resultados para <b>${M.corr.map(c=>esc(c[1])).join(', ')}</b>.</p>`;
-    M.topo.forEach(it=>{ itens.push(it); h+=opc(it,itens.length-1); });
-    BX_GRUPOS.forEach(([k,rot,area])=>{ const l=M.grupos[k]||[]; if(!l.length) return;
+    if(M.fora.length) h+=`<p class="bx-corr">Nada com todas as palavras. Resultados sem <b>${M.fora.map(esc).join(' ')}</b>.</p>`;
+    const poeTopo=()=>M.topo.forEach(it=>{ itens.push(it); h+=opc(it,itens.length-1);
+      if(it.cel.length){ h+=`<div class="bx-eq" role="presentation">`; it.cel.forEach(c=>{ itens.push(c); h+=opc(c,itens.length-1); }); h+='</div>'; if(it.mais) h+=`<p class="bx-eqm">Mais ${it.mais} na calculadora.</p>`; } });
+    if(!M.secsAntes) poeTopo();
+    BX_GRUPOS.forEach(([k,rot,area],ig)=>{ if(M.secsAntes&&ig===2) poeTopo(); const l=M.grupos[k]||[]; if(!l.length) return;
       h+=`<div class="bx-g" role="presentation"><div class="bx-gh" role="presentation"><span class="bx-pt" style="--ic:var(--ar-${area})"></span>${rot}</div>`;
       l.forEach(it=>{ itens.push(it); h+=opc(it,itens.length-1); }); h+='</div>'; });
+    { const sf=BQ.tok(q).find(w=>BQ.foraDoGuia.has(w)); if(sf&&M.fora.map(x=>norm(x)).includes(sf)||(sf&&!itens.length)) h=`<p class="bx-corr"><b>${esc(sf.replace(/^./,c=>c.toUpperCase()))}</b> não tem ficha neste guia.</p>`+h; }
     if(!itens.length) h+=`<p class="bx-vazio">Nada encontrado para “${esc(q)}”. Tente o nome genérico, um nome comercial ou uma condição.</p>`;
     const todos={href:'#lista',todos:true,html:`<span class="bx-tx"><b>${bxTodosTx(M.total)}</b></span>`};
     if(M.total){ itens.push(todos); }
@@ -142,8 +153,9 @@ function bxLiga(inp,{tela}={}){
   inp.addEventListener('input',()=>{ desenha(); });
   inp.addEventListener('focus',()=>{ if(tela&&window.innerWidth<768&&!inp.closest('.bx-tela')){ tela(true); return; } desenha(); });
   inp.addEventListener('keydown',e=>{
-    if(e.key==='ArrowDown'){ e.preventDefault(); if(box.hidden) desenha(); marca(Math.min(itens.length-1,ativo+1)); }
-    else if(e.key==='ArrowUp'){ e.preventDefault(); marca(Math.max(0,ativo-1)); }
+    if(e.key==='ArrowDown'){ e.preventDefault(); if(box.hidden) desenha(); marca(Math.min(itens.length-1,vizinho(1))); }
+    else if(e.key==='ArrowUp'){ e.preventDefault(); marca(Math.max(0,vizinho(-1))); }
+    else if((e.key==='ArrowRight'||e.key==='ArrowLeft')&&itens[ativo]&&itens[ativo].cel===true){ const n=ativo+(e.key==='ArrowRight'?1:-1); if(itens[n]&&itens[n].cel===true){ e.preventDefault(); marca(n); } }
     else if(e.key==='Enter'){ e.preventDefault(); if(inp.value.trim().length<2&&ativo<0) return; vai(ativo>=0?ativo:0); }
     else if(e.key==='Escape'){ if(!box.hidden){ e.preventDefault(); fecha(); } else { inp.blur(); if(tela) tela(false); } }
   });
@@ -152,7 +164,7 @@ function bxLiga(inp,{tela}={}){
     const c=e.target.closest('[data-bxc]'); if(c){ inp.value=c.dataset.bxc; desenha(); inp.focus(); return; }
     const p=e.target.closest('[data-bximp]'); if(p){ e.preventDefault(); e.stopPropagation(); fecha(); if(tela) tela(false); bxImprime(p.dataset.bximp); return; }
     const t=e.target.closest('[data-bxtodos]'); if(t){ e.preventDefault(); vai(itens.length-1); return; }
-    const a=e.target.closest('.bx-i'); if(a){ e.preventDefault(); vai(+a.id.split('-o').pop()); }
+    const a=e.target.closest('.bx-i,.bx-eqc'); if(a){ e.preventDefault(); vai(+a.id.split('-o').pop()); }
   });
   box.addEventListener('mousemove',e=>{ const a=e.target.closest('[role=option]'); if(a){ const i=+a.id.split('-o').pop(); if(i!==ativo) marca(i); } });
   document.addEventListener('mousedown',e=>{ if(!box.hidden&&!box.contains(e.target)&&e.target!==inp&&!e.target.closest('.bx-tela')) fecha(); });

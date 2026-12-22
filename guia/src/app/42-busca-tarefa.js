@@ -2,21 +2,33 @@
 /* ---------- BUSCA PELA TAREFA ----------
    buscaPlano(q) é a única fonte da lista de sugestões e da página de resultados, para as contagens baterem.
    1. mencoes: fármacos citados pelo nome, na ordem em que foram escritos ("haloperidol decanoato" é um só);
-   2. topo: a tarefa pedida. "A para B" abre troca ou equivalência; "A com B", interações; "A vs B", comparação;
+   2. topo: a tarefa pedida, com a resposta (44-busca-respostas.js). "A para B" abre troca ou equivalência; "A com B", interações; "A vs B", comparação;
    3. secs: seção ou trecho da ficha ("clozapina neutrófilos" leva ao monitoramento);
    4. docs: condições, técnicas, materiais e ferramentas, sem os que casam só por parte de um sinônimo
       quando a palavra já é o começo do nome de um fármaco. */
 const BT_SEPARA=new Set(['para','pra','pro','por','pelo','pela','vs','versus','x','ou','e','com']);
 const BT_FORMA=new Set('decanoato enantato acetato palmitato pamoato depot deposito lp retard injetavel lai'.split(' '));
 const BT_TROCA=new Set(['troca','trocar','trocando','substituir','substituicao','switch','mudar','mudanca','migrar']);
+/* corta no fim de uma palavra */
+const btCorta=(t,n)=>{ t=String(t||''); return t.length>n?t.slice(0,n).replace(/[\s,;:(]+\S*$/,'')+'…':t; };
 const btCatalogo=id=>!!byId[id];
-/* fármacos que uma palavra pode nomear: palavra inteira do nome; senão, começo do nome (5 letras ou mais) */
+let BT_CW=null; const BT_CONDW=()=>BT_CW||(BT_CW=new Set(Object.keys(COND).flatMap(g=>BQ.tok(g))));
+/* fármacos que uma palavra pode nomear. Ser estrito aqui evita responder sobre outro remédio:
+   - palavra inteira do nome, do nome comercial ou de um sinônimo;
+   - começo do nome (5 letras ou mais), se a palavra não for de uso corrente nas fichas ("longa" não é Longactil);
+   - erro de digitação: mesma inicial e 1 letra de diferença (2 a partir de 9 letras), nunca o nome de um fármaco que o guia não tem;
+   - fármaco clínico ou procedimento: sigla, nome completo ou primeira palavra do nome. */
+const BT_GERAL=new Set('sodio goma gota gotas manipulado manipulada manipulados manipuladas formula generico genericos liberacao liberado liberada prolongada mensal trimestral semanal semestral anti inibidor inibidores inibidoras agonista agonistas antagonista antagonistas suco sucos relaxante bomba erva alfa beta direto direta total sono fase outro outra outros outras vitamina complexo solucao adesivo pastilha oral uso retirado retirados registrado registro registros suplemento dragea drageas procedimento procedimentos seguranca localizacao azul acetil associado associada'.split(' '));
+let BT_TX=null; const btCorrente=w=>{ if(!BT_TX) BT_TX=BQ.pad(F.map(f=>JSON.stringify([f.indicacoes,f.prescricao,f.efeitos_adversos,f.precaucoes,f.populacoes,f.suspensao,f.pratica,f.farmacocinetica,f.farmacodinamica])).join(' ')); return BT_TX.includes(' '+w+' '); };
+let BT_CL=null; const btClinicos=()=>BT_CL||(BT_CL=CLIN.map(c=>{ const T=[c.nome].concat(arr(c.sinonimos)), s=new Set(); T.forEach(t=>{ const k=BQ.tok(t); if(k.length===1||!c.procedimento) s.add(k[0]); (String(t).match(/\b[A-Z][A-Za-z]*[A-Z]\b/g)||[]).forEach(x=>s.add(norm(x))); String(t).split(/[,/()]| e | ou /).forEach(x=>{ const y=BQ.tok(x); if(y.length===1) s.add(y[0]); }); }); return {id:c.id,s}; }));
 function btCandidatos(w,A){
-  const g=A.grupos.find(x=>x.w===w)||{w,alts:[w],int:[]};
-  const ex=BQ.FD.filter(d=>g.alts.concat(g.exato===false?g.int:[]).some(a=>BQ.nivel(d.txt[0]+d.txt[1]+d.txt[2],a)===0)).map(d=>d.f.id);
-  if(ex.length) return ex;
-  if(w.length>=5){ const ini=BQ.FD.filter(d=>BQ.nivel(d.txt[0]+d.txt[1],w)===1).map(d=>d.f.id); if(ini.length) return ini; }
-  if(w.length>=4){ const c=CLIN.filter(c=>BQ.nivelG(BQ.pad(c.nome+' '+arr(c.sinonimos).join(' ')),g)===0).map(c=>c.id); if(c.length) return c; }
+  if(BT_GERAL.has(w)) return [];
+  const g=A.grupos.find(x=>x.w===w)||{w,alts:[w],int:[]}, pl=w.replace(/s$/,'');
+  const inteiro=a=>BQ.FD.filter(d=>BQ.nivel(d.txt[0]+d.txt[1]+d.txt[2],a)===0).map(d=>d.f.id);
+  const ex=inteiro(w); if(ex.length) return ex;
+  if(g.exato===false&&w.length>=5&&!BQ.foraDoGuia.has(w)&&!btCorrente(w)){ const c=(g.int||[]).filter(a=>!a.includes(' ')&&!BT_GERAL.has(a)&&a[0]===w[0]&&BQ.dist(w,a,2)<=(w.length>=9?2:1)), nomes=a=>BQ.FD.filter(d=>(d.txt[0]+d.txt[1]).includes(' '+a+' ')).map(d=>d.f.id); const l=[...new Set(c.flatMap(nomes))]; if(l.length) return l; }
+  if(w.length>=5&&!(g.int||[]).length&&!BQ.foraDoGuia.has(w)&&!btCorrente(w)){ const ini=BQ.FD.filter(d=>BQ.nivel(d.txt[0]+d.txt[1],w)===1).map(d=>d.f.id); if(ini.length) return ini; }
+  if(w.length>=3&&!BT_CONDW().has(w)){ const c=btClinicos().filter(c=>c.s.has(w)||(pl.length>3&&c.s.has(pl))).map(c=>c.id); if(c.length) return c; }
   return [];
 }
 /* entre os candidatos: o de nome igual à palavra, sem forma de depósito, e o mais usado */
@@ -24,21 +36,28 @@ function btEscolhe(ids,forma){
   const nota=id=>{ const d=BQ.FD.find(x=>x.f.id===id); if(!d) return 500; const temForma=BQ.tok(d.f.nome).some(t=>BT_FORMA.has(t))||arr(d.f.marcadores).includes('lai'); return (temForma!==!!forma?1000:0)+BQ.freq(d.f); };
   return ids.slice().sort((a,b)=>nota(a)-nota(b))[0];
 }
-function btMencoes(q,A){
-  const out=[]; let atual=null, solta=null, usadas=new Set(), seps=[], sep=null;
-  const fecha=()=>{ if(!atual) return; const id=btEscolhe(atual.ids,atual.forma); if(!out.some(m=>m.id===id)){ out.push({id}); seps.push(atual.sep); } atual=null; };
-  BQ.tok(q).forEach(w=>{
+function btMencoes(marcado,A,doses){
+  const out=[]; let atual=null, solta=null, usadas=new Set(), seps=[], sep=null, espera=null, ult=null;
+  const fecha=()=>{ if(!atual) return; const id=btEscolhe(atual.ids,atual.forma), i=out.findIndex(m=>m.id===id); if(i<0){ out.push({id,d:atual.d}); seps.push(atual.sep); } else if(!out[i].d) out[i].d=atual.d; ult=out[i<0?out.length-1:i]; atual=null; };
+  const ws=BQ.tok(marcado);
+  ws.forEach((w,k)=>{
+    if(/^qqd\d+$/.test(w)){ const d=doses[+w.slice(3)]; if(atual&&!atual.d) atual.d=d; else if(!atual&&ult&&!ult.d&&!sep&&!d.semUn) ult.d=d;
+      /* segunda dose do mesmo fármaco ("0,5 mg de manhã e 2 mg à noite"): soma do dia, dita na resposta */
+      else if((atual||(ult&&(sep===null||sep==='e')))&&!ws.slice(k+1).some(x=>btCandidatos(x,A).length)&&!d.semUn&&!d.gotas){ const alvo=atual||ult, p=alvo.d; if(p&&!p.gotas&&!p.semUn){ const l=x=>x.partes||Array(x.vezes||1).fill(x.v); alvo.d={v:l(p).concat(l(d)).reduce((a,b)=>a+b,0),partes:l(p).concat(l(d))}; } } else if(!d.semUn) espera=d; return; }
     if(BT_SEPARA.has(w)){ fecha(); sep=w; return; }
     if(BT_FORMA.has(w)){ usadas.add(w); if(atual){ const c=btCandidatos(w,A).filter(id=>atual.ids.includes(id)); if(c.length) atual.ids=c; atual.forma=true; } else solta=w; return; }
-    if(w.length<4||/^\d/.test(w)) return;
-    const c=btCandidatos(w,A); if(!c.length) return; usadas.add(w);
+    if(w.length<3||/^\d/.test(w)) return;
+    let c=btCandidatos(w,A);
+    /* segundo nome ainda pela metade, no fim da frase: vale quando só um fármaco cabe */
+    if(!c.length&&k===ws.length-1&&(atual||out.length)){ const ja=(atual?atual.ids:[]).concat(out.map(m=>m.id)), ini=BQ.FD.filter(d=>BQ.nivel(d.txt[0],w)===1&&!ja.includes(d.f.id)).map(d=>d.f.id), mesma=ini.filter(id=>ja.some(x=>eqTabela(x,id))); if(mesma.length===1) c=mesma; else if(w.length>=4&&ini.length===1) c=ini; }
+    if(!c.length) return; usadas.add(w);
     const comum=atual?atual.ids.filter(id=>c.includes(id)):[];
     if(comum.length){ atual.ids=comum; return; }
-    fecha(); atual={ids:c,forma:!!solta,sep}; sep=null;
+    fecha(); atual={ids:c,forma:!!solta,sep,d:espera}; sep=null; espera=null;
     if(solta){ const d=btCandidatos(solta,A).filter(id=>c.includes(id)); if(d.length) atual.ids=d; solta=null; }
   });
   fecha();
-  return {ids:out.map(m=>m.id),seps,usadas};
+  return {ids:out.map(m=>m.id),seps,usadas,fim:ws.length&&BT_SEPARA.has(ws[ws.length-1])?sep:null,bruta:out.map(m=>m.d||null),dose:out.map(m=>m.d&&!(m.id==='litio'&&m.d.semUn&&m.d.v<3)?brDose(m.d,m.id):null)};
 }
 /* conversão de dose entre dois itens da mesma tabela de equivalência */
 const eqArredonda=v=>v>=100?Math.round(v/5)*5:v>=10?Math.round(v*2)/2:Math.round(v*100)/100;
@@ -52,30 +71,29 @@ function trGrupos(){
 function trAba(a,b){ const G=trGrupos(); return Object.keys(G).find(k=>G[k].some(f=>f.id===a)&&(!b||G[k].some(f=>f.id===b)))||null; }
 const btNome=id=>byAny[id].nome;
 
-/* tarefas sugeridas no topo */
+/* tarefas sugeridas no topo, já com a resposta. A ordem segue o que foi escrito: "para" pede troca ou equivalência; "vs", comparação;
+   "com", interação. Sem palavra de ligação, dois fármacos da mesma tabela mostram antes a equivalência. Associação contraindicada
+   vem sempre primeiro, exceto quando se pediu a troca. */
 function btTarefas(q,A,M){
   const ids=M.ids, ws=BQ.tok(q), out=[]; if(!ids.length) return out;
-  const tem=t=>A.grupos.some(g=>g.tarefa===t), troca=ws.some(w=>BT_TROCA.has(w));
-  const mg=String(q).match(/(\d+(?:[.,]\d+)?)\s*(mg|mcg|µg|g)\b/i), dose=mg?parseFloat(mg[1].replace(',','.'))*(/^g$/i.test(mg[2])?1000:/^(mcg|µg)$/i.test(mg[2])?.001:1):null;
+  const tem=t=>A.grupos.some(g=>g.tarefa===t), troca=ws.some(w=>BT_TROCA.has(w)), dir=['para','pra','pro','por','pelo','pela'];
   if(ids.length===1){
-    const id=ids[0]; if(!btCatalogo(id)) return out;
-    if(tem('equivalencia')&&eqTabela(id)) out.push({k:'eq',t:`Equivalência de doses: ${btNome(id)}`,s:'Abre a calculadora com este fármaco na origem',href:`#equivalencias?de=${id}${dose?'&dose='+dose:''}`});
-    if(troca&&trAba(id)) out.push({k:'tr',t:`Guia de trocas a partir de ${btNome(id)}`,s:'Escolha o destino para ver o esquema',href:`#trocas?de=${id}`});
-    if(tem('comparar')) out.push({k:'cmp',t:`Comparar ${btNome(id)} com outros fármacos`,s:'Abre a comparação com este fármaco',acao:'cmp:'+id});
+    const id=ids[0], d=M.dose[0]; if(!btCatalogo(id)) return out;
+    if(tem('equivalencia')||d||(dir.includes(M.fim)&&!trAba(id))){ const e=brEquivTodas(id,d); if(e) out.push(e); }
+    if((troca||dir.includes(M.fim))&&trAba(id)) out.push({k:'tr',t:`Guia de trocas a partir de ${lc(btNome(id))}`,s:'Escolha o destino para ver o esquema',href:`#trocas?de=${id}`});
+    if(tem('comparar')||['vs','versus','x'].includes(M.fim)) out.push({k:'cmp',t:`Comparar ${lc(btNome(id))} com outros fármacos`,s:'Abre a comparação com este fármaco',acao:'cmp:'+id});
     return out;
   }
-  const itx={k:'itx',t:`Verificar interações entre ${juntaE(ids.map(btNome))}`,s:`Abre o verificador com os ${ids.length} fármacos`,acao:'itx:'+ids.join(',')};
-  const cmp=ids.every(btCatalogo)&&ids.length<=4?{k:'cmp',t:`Comparar ${juntaE(ids.map(btNome))}`,s:'Dose, meia-vida, efeitos e populações lado a lado',acao:'cmp:'+ids.join(',')}:null;
-  if(ids.length>2) return [tem('comparar')?cmp:itx,tem('comparar')?itx:cmp].filter(Boolean);
-  const [a,b]=ids, T=btCatalogo(a)&&btCatalogo(b)?eqTabela(a,b):null, aba=btCatalogo(a)&&btCatalogo(b)?trAba(a,b):null;
-  let eq=null; if(T){ const x=T.itens.find(i=>i.id===a), y=T.itens.find(i=>i.id===b), d=dose||x.dose, v=eqArredonda(d*y.dose/x.dose);
-    eq={k:'eq',t:`Equivalência de doses: ${btNome(a)} para ${lc(btNome(b))}`,s:`${d.toLocaleString('pt-BR')} ${T.unidade} equivalem a cerca de ${v.toLocaleString('pt-BR')} ${T.unidade} (aproximação)`,href:`#equivalencias?de=${a}&para=${b}&dose=${d}`}; }
-  const tr=aba?{k:'tr',t:`Trocar ${lc(btNome(a))} por ${lc(btNome(b))}`,s:'Esquema de troca passo a passo',href:`#trocas?de=${a}&para=${b}`}:null;
-  const sep=M.seps[1], seta=/→|->|=>|>/.test(q);
-  if(tem('equivalencia')||(dose&&eq)) return [eq,tr,itx].filter(Boolean);
-  if(tem('comparar')||['vs','versus','x','ou'].includes(sep)) return [cmp,itx,tr||eq].filter(Boolean);
-  if(troca||seta||['para','pra','pro','por','pelo','pela'].includes(sep)) return [tr,eq,itx].filter(Boolean);
-  return [itx,cmp].filter(Boolean);
+  const itx=brInter(ids), cmp=brCompara(ids), l=x=>x.filter(Boolean).slice(0,4);
+  if(ids.length>2){ const so=brSoma(ids,M.dose); return l(tem('comparar')?[cmp,itx,so]:[so,itx,cmp]); }
+  const [a,b]=ids, ok=btCatalogo(a)&&btCatalogo(b), sep=M.seps[1], para=dir.includes(sep)||/→|->|=>|>/.test(q)||troca, assoc=['com','e'].includes(sep)||/[a-z)]\s*\+\s*[a-z]/i.test(q)||A.grupos.some(g=>g.sec==='interacoes'), temDose=!!(M.dose[0]||M.dose[1]);
+  const eq=ok?brEquivPar(a,b,M.dose[0],M.dose[1],!para):null, tr=ok?brTroca(a,b):null;
+  if(tem('equivalencia')||(para&&(temDose&&eq))) return l([eq,tr,itx]);
+  if(para) return l([tr,eq,itx]);
+  if(itx.g==='contraindicada') return l([itx,eq,tr,cmp]);
+  if(tem('comparar')||['vs','versus','x','ou'].includes(sep)) return l([cmp,eq,itx,tr]);
+  if(assoc&&!temDose) return l([itx,eq,cmp,tr]);
+  return l([eq,itx,tr,cmp]);
 }
 
 /* trechos da ficha: cada um com a seção onde está, o rótulo e o texto */
@@ -84,7 +102,7 @@ function btTrechos(f){
   if(BT_CACHE.has(f.id)) return BT_CACHE.get(f.id);
   const o=[], pr=f.prescricao||{}, ea=f.efeitos_adversos||{}, fk=f.farmacocinetica||{}, su=f.suspensao||{}, od=f.superdosagem||{}, pt=f.pratica||{}, fd=f.farmacodinamica||{};
   const ad=(sec,rot,x,extra)=>{ if(x) o.push({sec,rot,x:String(x).replace(/\*\*/g,''),chave:extra||''}); };
-  arr(f.indicacoes).forEach(u=>ad('indicacoes','Indicação',u.condicao+(u.dose?': '+u.dose:''),u.grupo));
+  arr(f.indicacoes).forEach(u=>{ ad('indicacoes','Indicação',u.condicao+(u.dose?': '+u.dose:''),u.grupo); if(u.papel) o[o.length-1].antes=PAPEL_T[u.papel]+': '; });
   arr(pr.monitoramento).forEach(x=>ad('prescricao','Monitoramento',x));
   arr(ea.manejo).forEach(m=>ad('adversos','Manejo',m.efeito+': '+m.conduta));
   arr(ea.conduta_imediata).forEach(x=>ad('adversos','Conduta imediata',x));
@@ -104,39 +122,62 @@ function btTrechos(f){
 }
 const btAlvo=t=>'t.'+norm(t).replace(/[^a-z0-9]+/g,'').slice(0,42);
 function btAcha(f,termos,n){
-  const l=[]; btTrechos(f).forEach(t=>{ let v=0; for(const g of termos){ const lit=BQ.nivelG(t.p,{...g,int:g.exato===false?g.int:[]},true); if(lit>=0){ v+=lit; continue; } if(g.exato!==false&&BQ.nivelG(t.p,g,true)>=0){ v+=3; continue; } return; } l.push({t,v}); });
+  const l=[]; btTrechos(f).forEach(t=>{ let v=0; for(const g of termos){ const lit=BQ.nivelG(t.p,{...g,int:g.exato===false?g.int:[]},true); if(lit>=0){ v+=lit; continue; } if(g.exato!==false&&BQ.nivelG(t.p,g,true)>=0){ v+=3; continue; } return; } const rot=BQ.pad(t.rot); l.push({t,v:v-(termos.every(g=>BQ.nivelG(rot,g,true)===0)?20:0)}); });
   l.sort((a,b)=>a.v-b.v||a.t.i-b.t.i);
   const vistas=new Set(); return l.filter(({t})=>{ if(vistas.has(t.sec)) return false; vistas.add(t.sec); return true; }).slice(0,n)
-    .map(({t})=>({t:`${f.nome} · ${t.rot}`,sub:t.x.length>150?t.x.slice(0,150).replace(/\s+\S*$/,'')+'…':t.x,href:`#ficha-${f.id}~${t.sec}~${btAlvo(t.x)}`}));
+    .map(({t})=>({t:`${f.nome} · ${t.rot}`,sub:(t.antes||'')+(t.x.length>150?t.x.slice(0,150).replace(/\s+\S*$/,'')+'…':t.x),href:`#ficha-${f.id}~${t.sec}~${btAlvo(t.x)}`}));
 }
 
-/* resultados finais */
-let BT_ULT=null;
+/* resultados finais. Se nada tem todas as palavras, sai uma por vez, da última para a primeira, e a lista diz qual ficou de fora */
+let BT_ULT=new Map();
 function buscaPlano(q){
-  if(BT_ULT&&BT_ULT.q===q) return BT_ULT;
-  const A=BQ.analisa(q), M=btMencoes(q,A), cat=M.ids.filter(btCatalogo);
+  if(BT_ULT.has(q)) return BT_ULT.get(q);
+  let P=btPlano(q); const tem=x=>x.total||x.topo.length||x.secs.length;
+  if(!tem(P)){ const ws=q.trim().split(/\s+/), n=ws.length; if(n>1&&n<=9){
+    const nome=new Set(P.M.usadas), livre=i=>!BQ.tok(ws[i]).some(w=>nome.has(w)); /* o nome do fármaco é o último a sair */
+    const sem=k=>{ const rest=ws.filter((_,i)=>!k.includes(i)).join(' '); if(!brConteudo(brPrepara(rest).texto).some(w=>/[a-z]/.test(w)&&!/^(mg|mcg|ml|g)$/.test(w))) return null; const x=btPlano(rest); return tem(x)?{...x,fora:k.map(i=>ws[i])}:null; }; let r=null;
+    for(const f of [true,false]){ for(let i=n-1;i>=0&&!r;i--) if(livre(i)===f&&BQ.tok(ws[i]).join('').length>2) r=sem([i]);
+      for(let i=n-1;i>0&&!r&&n>2;i--) for(let j=i-1;j>=0&&!r;j--) if((livre(i)&&livre(j))===f) r=sem([j,i]); }
+    if(r) P=r; } }
+  if(BT_ULT.size>60) BT_ULT.clear(); BT_ULT.set(q,P); return P;
+}
+function btPlano(q){
+  const pr=brPrepara(q), temTx=brConteudo(pr.texto).length, qx=temTx?BQ.tok(pr.texto).filter(w=>!BR_ENCHE.has(w)).join(' ')||pr.texto:q;
+  const A=BQ.analisa(qx), M=btMencoes(temTx?pr.marcado:q,A,pr.doses), cat=M.ids.filter(btCatalogo);
+  const X=M.ids.length?null:brFiltro(qx,A), RF=X?brFiltroResposta(X):null;
+  const assocX=['com','e'].includes(M.seps[0])||M.fim==='com'||/\b(com|e)\b|\+/.test(pr.texto)||A.grupos.some(g=>g.sec==='interacoes'), cx=M.ids.length===1&&assocX?BR_CLASSES.find(x=>x[0].test(' '+pr.texto+' ')):null, ci=cx?brClasseInter(cx[1],M.ids[0]):null, XI=ci?[ci]:null;
   const nucleo=A.grupos.filter(g=>!g.mod), mods=A.grupos.filter(g=>g.sec||g.pop);
-  const termos=nucleo.filter(g=>!M.usadas.has(g.w)&&!g.w.split(' ').some(w=>M.usadas.has(w))&&g.w.length>=3);
-  let R=BQ.farmacos(q);
-  if(M.ids.length>=2) R={A,res:cat.map((id,i)=>({f:byId[id],v:i,score:1000-i,why:null,nome:true,campo:0,nivel:0}))};
+  const termos=nucleo.filter(g=>!M.usadas.has(g.w)&&!g.w.split(' ').some(w=>M.usadas.has(w))&&g.w.length>=3&&!BT_SEPARA.has(g.w));
+  let R=BQ.farmacos(qx); const daFicha=(id,i)=>({f:byId[id],v:i,score:1000-i,why:null,nome:true,campo:0,nivel:0});
+  if(M.ids.length>=2) R={A,res:cat.map(daFicha)};
   /* um fármaco citado mais outra palavra ("lítio renal"): ficam só as fichas com esse nome */
-  else if(cat.length===1&&A.grupos.length>1) R={...R,res:R.res.filter(r=>r.f.id===cat[0]||r.campo<=1)};
-  /* seção pedida por palavra (renal, dose, desmame) e trecho com os outros termos */
-  const secs=[];
-  if(nucleo.length&&M.ids.length<2){
-    const nm=R.res.filter(r=>r.nome); const base=(cat.length?cat.map(id=>byId[id]):(nm.length?nm:R.res).slice(0,6).map(r=>r.f));
-    if(cat.length===1&&termos.length) secs.push(...btAcha(byId[cat[0]],termos,3));
-    base.forEach(f=>mods.forEach(g=>{ const s=bgSecao(f,g.sec,g.pop); if(s) secs.push(s); }));
-    if(secs.length&&cat.length===1&&!R.res.length) R={A,res:[{f:byId[cat[0]],v:0,score:1000,why:null,nome:true,campo:0,nivel:0}]};
+  else if(cat.length===1&&(A.grupos.length>1||M.fim)) R={...R,res:R.res.filter(r=>r.f.id===cat[0]||r.campo<=1)};
+  if(RF&&RF.res) R={A,res:RF.res};
+  /* seção pedida por palavra (renal, dose, desmame), trecho com os outros termos e nível de um efeito */
+  let dosar=null; const secs=[], por=s=>{ if(s&&!secs.some(x=>x.href===s.href&&x.t===s.t)) secs.push(s); };
+  if(cat.length===1&&M.ids.length===1){ const f=byId[cat[0]], d=M.dose[0], b=M.bruta[0];
+    if(b&&!d&&f.id==='litio'){ const t=btTrechos(f).find(x=>x.rot==='Nível sérico'); if(t) por({t:`${f.nome} · Nível sérico`,sub:t.x,href:`#ficha-${f.id}~${t.sec}~${btAlvo(t.x)}`}); }
+    else if(d){ const s=bgSecao(f,'dose'), mx=brMaxima(f), gt=/\bgotas?\b/.test(pr.texto)?brGota(f):null; if(gt) por({t:`${f.nome} · ${brPt(d.mg)} mg são ${brPt(Math.round(d.mg/gt*10)/10)} gotas`,sub:`1 gota = ${brPt(gt)} mg, pela apresentação em gotas da ficha.`,href:`#ficha-${f.id}~identificacao`}); if(s) dosar=({...s,sub:(mx!=null&&d.mg>mx?`${d.tx} passa da maior dose citada na ficha. `:'')+(d.nota?d.nota+' ':'')+s.sub}); } }
+  const doseAntes=!!dosar;
+  if(!(RF&&RF.res)&&(nucleo.length||cat.length)&&(M.ids.length<2||termos.length||mods.length)){
+    const nm=R.res.filter(r=>r.nome); const base=(cat.length?cat.slice(0,4).map(id=>byId[id]):(nm.length?nm:R.res).slice(0,6).map(r=>r.f));
+    if(cat.length&&termos.length){ const tx=termos.map(g=>g.alts.concat(g.int).join(' ')).join(' '); cat.slice(0,4).forEach(id=>{ if(termos.length===1) por(brPerfil(byId[id],tx)); btAcha(byId[id],termos,M.ids.length>1?1:3).forEach(por); }); }
+    if(M.ids.length<2||!mods.every(g=>g.sec==='interacoes'||g.sec==='suspensao')) base.forEach(f=>mods.forEach(g=>por(bgSecao(f,g.sec,g.pop))));
+    if(secs.length&&cat.length===1&&!R.res.length) R={A,res:[daFicha(cat[0],0)]};
   }
+  const pedidas=secs.length; if(doseAntes) por(dosar);
   /* demais resultados */
-  const O=M.ids.length>=2?{}:BQ.outros(q);
+  const O=M.ids.length>=2?{}:BQ.outros(X&&X.cond?X.cond:qx);
   const comecoDeNome=A.grupos.length===1&&R.res.some(r=>r.campo<=1&&r.nivel<=1)&&!(O.cond||[]).some(x=>x.campo===0);
   if(comecoDeNome) Object.keys(O).forEach(k=>{ O[k]=O[k].filter(x=>x.campo===0||x.nivel===0); if(!O[k].length) delete O[k]; });
   /* começo do nome de um fármaco (e não de uma condição): sai quem casou só por outro campo */
   if(comecoDeNome) R={...R,res:R.res.filter(r=>r.campo<=2)};
+  const topo=RF?RF.topo:XI||btTarefas(/\+/.test(q)?q:qx,A,M);
+  if(O.fer&&topo.some(x=>x.k==='eq')){ O.fer=O.fer.filter(x=>x.d.href!=='#equivalencias'); if(!O.fer.length) delete O.fer; }
   const total=R.res.length+BT_TIPOS.reduce((s,k)=>s+(O[k]||[]).length,0);
-  return BT_ULT={q,A,M,R,O,secs,topo:btTarefas(q,A,M),total};
+  return {q,qx,A,M,R,O,secs,filtro:!!(RF&&RF.res),topo,
+    /* "meia-vida diazepam clonazepam": os trechos pedidos vêm antes das ferramentas */
+    secsAntes:M.ids.length===1&&doseAntes?pedidas>0&&!A.grupos.some(g=>g.tarefa==='equivalencia'):M.ids.length>=2&&secs.length>0&&!M.dose.some(Boolean)&&!['vs','versus','para','por'].includes(M.seps[1]),total};
 }
 const BT_TIPOS=['fer','cond','psi','tec','iv','esc','pe','mat'];
 /* abre um atalho: verificador ou comparação já preenchidos */

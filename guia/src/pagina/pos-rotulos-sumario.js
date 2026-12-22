@@ -2,7 +2,7 @@
 (function(){
   var app=document.getElementById('app'); if(!app) return;
   function rotulos(){
-    app.querySelectorAll('table.itable,table.eqt').forEach(function(t){
+    app.querySelectorAll('table.itable').forEach(function(t){
       if(!t.classList.contains('empilha')) t.classList.add('empilha');
       var hs=t.tHead&&t.tHead.rows[0]?[].map.call(t.tHead.rows[0].cells,function(c){ var a=c.querySelector('a'); return (a||c).textContent.trim(); }):[];
       [].forEach.call(t.tBodies,function(b){ [].forEach.call(b.rows,function(r){ [].forEach.call(r.cells,function(c,i){

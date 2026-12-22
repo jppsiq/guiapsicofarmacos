@@ -80,6 +80,8 @@ const BQ=(()=>{
   const corrige=w=>{ const max=w.length>=8?2:w.length>=4?1:0; if(!max) return []; let best=max+1, l=[];
     for(const v of VOC){ if(Math.abs(v.length-w.length)>max) continue; const d=dist(w,v,max); if(d<best){ best=d; l=[v]; } else if(d===best&&l.length<4) l.push(v); }
     return best<=max?l:[]; };
+  /* fármacos que existem mas não têm ficha: não são erro de digitação de outro nome */
+  const foraDoGuia=new Set(arr(B.fora_do_guia).map(norm));
   const cache=new Map();
   /* grupos da consulta: cada um é uma palavra ou uma expressão de sinônimos; cada grupo precisa casar */
   function analisa(q){
@@ -93,7 +95,7 @@ const BQ=(()=>{
       if(w.length<2&&ws.length>1) return;
       const g={w,alts:[w],int:[],exato:true,sigla:SIGLAS.has(w)};
       if(SINW.has(w)) g.int=SIN[SINW.get(w)].filter(x=>x!==w);
-      if(w.length>=4&&!temPrefixo(w)){ const c=corrige(w);
+      if(w.length>=4&&!temPrefixo(w)&&!foraDoGuia.has(w)){ const c=corrige(w);
         if(c.length){ g.alts=[]; g.exato=false; const al=new Set(c); c.forEach(x=>{ if(SINW.has(x)) SIN[SINW.get(x)].forEach(y=>al.add(y)); }); g.int=[...al]; corr.push([w,EXIBE.get(c[0])||c[0]]); } }
       grupos.push(g);
     });
@@ -149,7 +151,7 @@ const BQ=(()=>{
     if(ult.length>=2) comPrefixo(ult,12).filter(v=>v!==ult&&v.length>ult.length+1&&!doNome.includes(v)).forEach(v=>{ if(out.length<4) add((antes?antes+' ':'')+(EXIBE.get(v)||v)); });
     return out.slice(0,4);
   }
-  return {analisa,farmacos,outros,completar,pad,casa,tok,nivel,nivelG,freq,FD,cliId:d=>d.cid,SIGLAS};
+  return {analisa,farmacos,outros,completar,pad,casa,tok,nivel,nivelG,dist,foraDoGuia,freq,FD,cliId:d=>d.cid,SIGLAS};
 })();
 
 /* lista de fármacos (página de resultados e seletores das ferramentas) */

@@ -8,11 +8,10 @@ const minus=s=>String(s||'').charAt(0).toLowerCase()+String(s||'').slice(1);
 function renderLista(){
   const M=document.getElementById('main'); const fl=S.filtros; if(!Array.isArray(fl.ae)) fl.ae=[];
   if(S._lsHash!==location.hash){ S._lsHash=location.hash; const p=rotaParams(); if([...p.keys()].length){ fl.classe=p.get('classe')||''; fl.indicacao=p.get('ind')||''; fl.pop=p.get('pop')||''; fl.ae=(p.get('perfil')||'').split(',').filter(Boolean); fl.fav=p.get('fav')==='1'; if(p.has('q')) S.q=p.get('q'); } }
-  const okPop=f=>{ const p=((f.populacoes||{})[fl.pop]||{}).nivel; return p==='preferencial'||p==='aceitavel'; };
   const filtra=sem=>{ let rs=buscar(S.q);
-    if(sem!=='classe'&&fl.classe) rs=rs.filter(({f})=>f.classe===fl.classe||arr(f.classes_secundarias).includes(fl.classe));
-    if(sem!=='ind'&&fl.indicacao) rs=rs.filter(({f})=>arr(f.indicacoes).some(i=>norm(i.grupo||i.condicao)===norm(fl.indicacao)));
-    if(sem!=='pop'&&fl.pop) rs=rs.filter(({f})=>okPop(f));
+    if(sem!=='classe'&&fl.classe) rs=rs.filter(({f})=>classeTem(f,fl.classe));
+    if(sem!=='ind'&&fl.indicacao) rs=rs.filter(({f})=>indTem(f,fl.indicacao));
+    if(sem!=='pop'&&fl.pop) rs=rs.filter(({f})=>popTem(f,fl.pop));
     if(sem!=='ae') fl.ae.forEach(k=>{ rs=rs.filter(({f})=>((f.perfil||{})[k]||0)<=1); });
     if(sem!=='fav'&&fl.fav) rs=rs.filter(({f})=>S.fav.has(f.id));
     return rs; };
@@ -21,16 +20,16 @@ function renderLista(){
     const rC=filtra('classe'), rI=filtra('ind'), rP=filtra('pop');
     return {id:'lista',q:{v:S.q,ph:'Buscar na lista de fármacos',aria:'Buscar na lista de fármacos'},rotN:['fármaco','fármacos'],n:rs.length,
       menus:[
-        {k:'classe',rot:'Classe',todos:'Todas as classes',valor:fl.classe,op:D.classes.map(c=>({v:c.id,l:c.nome,n:rC.filter(({f})=>f.classe===c.id||arr(f.classes_secundarias).includes(c.id)).length}))},
-        {k:'ind',rot:'Indicação',todos:'Todas as indicações',busca:true,valor:fl.indicacao,op:indicacoesTodas().map(g=>({v:g,l:g,g:AREA_DA(g),n:rI.filter(({f})=>arr(f.indicacoes).some(i=>norm(i.grupo||i.condicao)===norm(g))).length})).sort((a,b)=>ordArea(a.g,b.g)||a.l.localeCompare(b.l,'pt'))},
-        {k:'pop',rot:'População especial',todos:'Nenhuma',valor:fl.pop,op:POPS.map(([k,l])=>({v:k,l:l+': preferencial ou aceitável',n:rP.filter(({f})=>{ const p=((f.populacoes||{})[k]||{}).nivel; return p==='preferencial'||p==='aceitavel'; }).length}))},
+        {k:'classe',rot:'Classe',todos:'Todas as classes',valor:fl.classe,op:D.classes.map(c=>({v:c.id,l:c.nome,n:rC.filter(({f})=>classeTem(f,c.id)).length})).concat(fl.classe.includes('|')?[{v:fl.classe,l:classeNome(fl.classe),n:rC.filter(({f})=>classeTem(f,fl.classe)).length}]:[])},
+        {k:'ind',rot:'Indicação',todos:'Todas as indicações',busca:true,valor:fl.indicacao,op:indicacoesTodas().map(g=>({v:g,l:g,g:AREA_DA(g),n:rI.filter(({f})=>indTem(f,g)).length})).sort((a,b)=>ordArea(a.g,b.g)||a.l.localeCompare(b.l,'pt'))},
+        {k:'pop',rot:'População especial',todos:'Nenhuma',valor:fl.pop,op:POPS.map(([k,l])=>({v:k,l:l+': preferencial ou aceitável',n:rP.filter(({f})=>popTem(f,k)).length}))},
         {k:'ae',rot:'Perfil de efeitos',multi:true,valor:fl.ae,op:AE_FILT.map(([k,l])=>({v:k,l,n:rs.filter(({f})=>((f.perfil||{})[k]||0)<=1).length}))},
         {k:'fav',rot:'Favoritos',toggle:true,on:!!fl.fav,icone:I.staro}
       ]}; };
-  const titulo=fl.classe?clsName(fl.classe):S.q?`Resultados para “${esc(S.q)}”`:'Fármacos';
+  const titulo=fl.classe?esc(classeNome(fl.classe)):S.q?`Resultados para “${esc(S.q)}”`:'Fármacos';
   const cdesc=fl.classe&&CL[fl.classe]?CL[fl.classe]:null;
   const c0=cfg();
-  M.innerHTML=`<div class="page-h"><h1>${titulo}</h1><p>${S.q?'Fármacos primeiro; abaixo, condições, psicoterapias, intervenções, psicoeducação e ferramentas.':`${F.length} fármacos em ${D.classes.length} classes, com dose, interações, populações especiais e trocas.`}</p></div>
+  M.innerHTML=`<div class="page-h"><h1>${titulo}</h1><p>${S.q?'Fármacos, condições, psicoterapias, intervenções, psicoeducação e ferramentas.':`${F.length} fármacos em ${D.classes.length} classes, com dose, interações, populações especiais e trocas.`}</p></div>
     <div id="ls-fx">${fxHTML(c0)}</div>
     ${cdesc?`<div class="cls-desc"><p>${md(cdesc.descricao||cdesc.resumo||'')}</p>${sinapseSVG(cdesc.diagrama)}</div>`:''}
     <div id="ls-out"></div>
@@ -38,7 +37,7 @@ function renderLista(){
   const pintar=()=>{ let rs=filtra(); const agrupar=!S.q;
     if(agrupar){ const ord=Object.fromEntries(D.classes.map((c,i)=>[c.id,i])); rs.sort((a,b)=>(ord[a.f.classe]-ord[b.f.classe])||(SUBORD[a.f.classe+'|'+subBase(a.f)]-SUBORD[b.f.classe+'|'+subBase(b.f)])||a.f.nome.localeCompare(b.f.nome,'pt')); }
     const bg=S.q?buscaGrupos(S.q):'';
-    document.getElementById('ls-out').innerHTML=`${S.q&&rs.length?'<h2 class="sec">Fármacos</h2>':''}${S.q&&!rs.length&&bg?'':listaHTML(rs,agrupar)}${bg}`;
+    document.getElementById('ls-out').innerHTML=`${S.q?buscaTopo(S.q):''}${S.q&&rs.length?'<h2 class="sec">Fármacos</h2>':''}${S.q&&!rs.length&&(bg||buscaPlano(S.q).topo.length)?'':listaHTML(rs,agrupar)}${bg}`;
     const n=document.querySelector('#ls-fx .fx-cnt'); if(n) n.textContent=`${rs.length} ${rs.length===1?'fármaco':'fármacos'}`; };
   pintar();
   const re=()=>{ grava(); renderLista(); };

@@ -6,7 +6,7 @@ function renderInicio(){
   const ex=id=>cont(id).filter(f=>f.classe===id).sort((a,b)=>fq(a)-fq(b)||a.nome.localeCompare(b.nome,'pt')).slice(0,4);
   const rec=bxRecentes(4), fav=bxFavoritos(5);
   const nEsc=Object.keys(typeof ESC_NOMES!=='undefined'?ESC_NOMES:{}).length;
-  const EXEMPLOS=['lítio na gravidez','insônia em idosos','clozapina e fluvoxamina','trocar para aripiprazol','QTc'];
+  const EXEMPLOS=['diazepam 10 mg','sertralina para venlafaxina','clozapina e fluvoxamina','antidepressivo na gravidez','lítio renal','QTc'];
   const FERR=[['interacoes','Verificar interações','Dois ou mais fármacos, por gravidade',I.alert],['comparar','Comparar','Até quatro fármacos lado a lado',I.cols],['trocas','Trocar','Esquemas de troca, depósito e desmame',I.swap],['equivalencias','Equivalência de doses','Conversão entre fármacos da mesma classe',I.scale],['escalas','Escalas',`${nEsc} instrumentos com escore`,I.lista||I.cols]];
   const TEMAS=[['condicoes','Condições',`${Object.keys(COND).length} condições`,'condicoes'],['psicoterapias','Psicoterapias',`${PSM.length} abordagens`,'psicoterapias'],['intervencoes','Intervenções',`${typeof IVM!=='undefined'?IVM.length:0} intervenções`,'intervencoes'],['psicoeducacao','Psicoeducação e materiais',`${PE_N} fichas para pacientes e famílias`,'psicoeducacao']];
   const itemRot=x=>`<a class="in-it" href="${x.h}">${x.r.f?`<span class="in-pt" style="--cc:${clsColor(x.r.f.classe)}"></span>`:`<span class="in-pt" style="--cc:var(--ar-${BX_ICONE[x.r.k]||'sobre'})"></span>`}<span><b>${esc(x.r.t)}</b><small>${esc(x.r.s)}</small></span></a>`;

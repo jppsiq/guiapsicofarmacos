@@ -50,7 +50,7 @@ A variável de ambiente `GUIA_VERSAO` fixa o nome do cache do service worker; se
   - `meta.json`: texto da página Sobre e data de revisão.
   - `psicoterapias/`: aba Psicoterapias. `_indice.json` (famílias, formatos, SUS, tipos de combinação, filtros e ordem), `_decisao.json` ("Qual indicar?") e `modulos/NN-id.json`, um arquivo por abordagem (o número define a ordem).
   - `intervencoes/`: Psiquiatria intervencionista. `_indice.json`, `_compartilhados.json`, `_decisao.json`, `fichas/NN-id.json` (uma por intervenção) e `figuras/*.svg` (figuras das fichas, uma por arquivo).
-  - `busca.json`: dicionário da busca (sinônimos, populações, seções das fichas e atalhos).
+  - `busca.json`: dicionário da busca (sinônimos, siglas de fármacos, fármacos sem ficha no guia, populações, seções das fichas e atalhos).
   - `referencias.json`: catálogo de referências das fichas de fármacos.
   - Fontes das fichas: a referência do Stahl é acrescentada pelo build só quando ainda não está na lista `fontes` da ficha.
 - `build.mjs`: gera o site a partir dos dados e da interface.
@@ -82,6 +82,7 @@ Em `ferramentas/` (Python 3 com Playwright e Chrome): `checa.py URL` confere as 
 - `src/app/40-listas.js` (`qiSel`, `qiFolha`): seletor de condição do celular em "Qual indicar?".
 - `src/app/43-comparar-tabela.js`: primeira coluna e nomes fixos e "Só as diferenças", nas três comparações.
 - `python3 ferramentas/checa_tarefas.py URL` testa tudo isso, inclusive se cada trecho que a busca pode oferecer existe na ficha.
+- `ferramentas/checa_respostas.py URL_BASE`: respostas da busca (equivalências recalculadas, doses lidas, gravidade e filtros).
 
 ## Biblioteca de materiais e celular (fase 3)
 
