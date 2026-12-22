@@ -74,6 +74,15 @@ Em `ferramentas/` (Python 3 com Playwright e Chrome): `checa.py URL` confere as 
 - Estilos: `30-cabecalhos.css`, `45-ficha.css`, `40-listas.css`.
 - Campos novos nos dados: `teto_risco` (fármacos), `resumo_curto` (psicoterapias e intervenções). Ver `relatorios/campos-novos.md`.
 
+## Consulta rápida (dezembro de 2026)
+
+- `src/app/42-busca-tarefa.js`: a busca reconhece a tarefa. `buscaPlano(q)` é a única fonte da lista de sugestões e da página de resultados (as contagens saem dela). "A para B" abre troca ou equivalência; "A com B", interações; "A vs B", comparação; fármaco mais outra palavra leva ao trecho da ficha (`#ficha-<id>~<seção>~t.<começo do texto>`).
+- `#equivalencias?de=<id>&para=<id>&dose=<n>` e `#trocas?de=<id>&para=<id>` abrem as ferramentas já preenchidas.
+- `src/app/12-ficha.js`: ficha em dois níveis. `FICHA_ABERTAS` diz o que começa aberto no computador; `fichaFrase` monta a frase de resumo do título com os campos da própria ficha; `FICHA_ATALHOS` são os botões fixos do celular.
+- `src/app/40-listas.js` (`qiSel`, `qiFolha`): seletor de condição do celular em "Qual indicar?".
+- `src/app/43-comparar-tabela.js`: primeira coluna e nomes fixos e "Só as diferenças", nas três comparações.
+- `python3 ferramentas/checa_tarefas.py URL` testa tudo isso, inclusive se cada trecho que a busca pode oferecer existe na ficha.
+
 ## Biblioteca de materiais e celular (fase 3)
 
 - `src/app/41-materiais.js`: a biblioteca Psicoeducação e materiais (fichas de psicoeducação, folhas de psicoterapia e de intervenção, instrumentos só indicados e o cartão de cada fármaco), com miniaturas que são a própria folha reduzida, filtros (Para quem, Tipo, Condição, Origem), a página de cada material (`#material-<id>`, com Imprimir e Copiar link) e a faixa "Para entregar ao paciente" (condição, ficha, psicoterapia e intervenção).

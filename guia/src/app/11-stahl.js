@@ -50,9 +50,11 @@ function irPara(el, barra){
   if(el.tagName==='DETAILS') el.open=true;
   const top=document.querySelector('.top'); let off=(top?top.getBoundingClientRect().height:0)+12;
   if(barra){ const cs=getComputedStyle(barra); if(cs.position==='sticky' && cs.flexDirection!=='column') off+=barra.getBoundingClientRect().height; }
-  const y=Math.max(0, el.getBoundingClientRect().top + window.scrollY - off);
+  const alvo=()=>Math.max(0, el.getBoundingClientRect().top + window.scrollY - off), y=alvo();
   rolando=Date.now();
   try{ window.scrollTo({top:y, behavior:'smooth'}); }catch(e){ window.scrollTo(0,y); }
-  setTimeout(()=>{ if(Math.abs(window.scrollY-y)>40) window.scrollTo(0,y); }, 900);
+  /* confere no fim: seções fora da tela têm altura estimada e só ganham a real quando aparecem */
+  const confere=n=>{ if(!el.isConnected) return; const f=Math.min(alvo(),document.documentElement.scrollHeight-window.innerHeight); if(Math.abs(window.scrollY-f)>8){ window.scrollTo(0,f); if(n) setTimeout(()=>confere(n-1),120); } };
+  setTimeout(()=>confere(4), 900);
 }
 function centraChip(bar,a){ if(!bar||!a) return; const l=a.offsetLeft-bar.clientWidth/2+a.clientWidth/2; bar.scrollTo?bar.scrollTo({left:Math.max(0,l)}):(bar.scrollLeft=l); }

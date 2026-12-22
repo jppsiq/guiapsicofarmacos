@@ -168,12 +168,33 @@ function ivRenderLista(){
 }
 
 /* ===== "Qual indicar?": condição primeiro, abordagens por evidência ===== */
+/* celular: um campo só com a condição atual; ao toque, a lista completa em folha, com busca */
+const qiSel=(v,rot)=>`<button type="button" class="qi-sel noprint" data-qisel aria-haspopup="dialog"><span>${rot||'Condição'}</span><b>${esc(v||'Escolher')}</b>${FX_CHEV}</button>`;
+function qiFolha(qi){
+  const F=document.createElement('div'); F.className='sheet-bg fx-folha-bg';
+  F.innerHTML=`<div class="sheet qi-folha" role="dialog" aria-modal="true" aria-label="Escolher a condição"><div class="qi-ft"><div class="sheet-h"><b>Condição</b><button type="button" class="iconbtn" data-x aria-label="Fechar">×</button></div>
+    <label class="fx-q">${I.search}<input type="search" placeholder="Buscar condição" aria-label="Buscar condição" autocomplete="off"></label></div>
+    <div class="qi-fl">${[...qi.querySelectorAll('.qi-l .qi-g')].sort((a,b)=>a.classList.contains('qi-perf-l')-b.classList.contains('qi-perf-l')).map(g=>`<div class="qi-fg"><h3 class="fx-gh">${esc(g.querySelector('h3').textContent)}</h3>${[...g.querySelectorAll('a')].map(a=>`<a class="fx-o ${a.classList.contains('on')?'on':''}" href="${esc(a.getAttribute('href'))}" ${a.classList.contains('on')?'aria-current="true"':''}><span>${esc(a.textContent)}</span></a>`).join('')}</div>`).join('')}<p class="vazio" hidden>Nenhuma condição com esse nome.</p></div></div>`;
+  document.body.appendChild(F); const b0=qi.querySelector('[data-qisel]'), inp=F.querySelector('input');
+  const sai=volta=>{ F.remove(); if(volta&&b0.isConnected) b0.focus(); };
+  F.addEventListener('click',e=>{ if(e.target===F||e.target.closest('[data-x]')) sai(true); else if(e.target.closest('a')) sai(); });
+  F.addEventListener('keydown',e=>{ if(e.key==='Escape') sai(true);
+    if(e.key==='Enter'&&e.target===inp){ const a=[...F.querySelectorAll('a')].find(x=>x.offsetParent); if(a&&inp.value.trim()) a.click(); }
+    if(e.key==='Tab'){ const l=[...F.querySelectorAll('button,input,a')].filter(x=>x.offsetParent), i=l.indexOf(document.activeElement); if((e.shiftKey&&i<=0)||(!e.shiftKey&&i===l.length-1)){ e.preventDefault(); l[e.shiftKey?l.length-1:0].focus(); } } });
+  /* busca pelo nome, pela área e pelos sinônimos do guia (tab encontra transtorno bipolar) */
+  inp.addEventListener('input',()=>{ const q=inp.value.trim(), A=q?BQ.analisa(q):null; let n=0;
+    F.querySelectorAll('.qi-fg').forEach(g=>{ const area=g.querySelector('h3').textContent; let v=0; g.querySelectorAll('a').forEach(a=>{ const t=BQ.pad(a.textContent+' '+area); const ok=!A||A.grupos.every(x=>BQ.nivelG(t,x)>=0); a.hidden=!ok; if(ok) v++; }); g.hidden=!v; n+=v; });
+    F.querySelector('.vazio').hidden=n>0; });
+  const on=F.querySelector('a.on'); if(on) on.scrollIntoView({block:'center'}); F.querySelector('[data-x]').focus();
+}
+window.addEventListener('hashchange',()=>{ const f=document.querySelector('.qi-folha'); if(f) f.parentElement.remove(); });
+document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('[data-qisel]'); if(b) qiFolha(b.closest('.qi')); });
 function qiHTML({conds,sel,base,itens,curado,extra,rot}){
   const grupos=[]; conds.forEach(c=>{ const a=AREA_DA(c); let g=grupos.find(x=>x[0]===a); if(!g){ g=[a,[]]; grupos.push(g); } g[1].push(c); });
   grupos.sort((a,b)=>ordArea(a[0],b[0])); grupos.forEach(g=>g[1].sort((a,b)=>a.localeCompare(b,'pt')));
   const linha=x=>`<li><a href="${x.href}"><b>${esc(x.nome)}</b></a>${evPontos(x.i.evidencia)}<span class="qi-nota">${esc([x.i.papel&&!['1','2'].includes(x.i.papel)?PAPEL_T[x.i.papel]:'',x.i.populacao].filter(Boolean).join(' · '))}</span></li>`;
   const prim=itens.filter(x=>x.i.papel==='1'), alt=itens.filter(x=>x.i.papel!=='1'&&x.i.papel!=='X'), evit=itens.filter(x=>x.i.papel==='X');
-  return `<div class="qi">
+  return `<div class="qi">${qiSel(sel)}
     <nav class="qi-l" aria-label="Condições">${grupos.map(([a,l])=>`<div class="qi-g"><h3>${esc(a)}</h3>${l.map(c=>`<a href="${base}--${slugCond(c)}" ${c===sel?'aria-current="true" class="on"':''}>${esc(c)}</a>`).join('')}</div>`).join('')}${extra||''}</nav>
     <section class="qi-d" aria-live="polite">${sel?`<div class="qi-h"><h2>${esc(sel)}</h2>${COND[sel]?`<a href="#condicao-${slugCond(sel)}">Psicofármacos para ${esc(lc(sel))}</a>`:''}</div>
       ${curado||''}
@@ -193,7 +214,7 @@ function psRenderDecisao(extra){
   const nav=`<div class="qi-g qi-perf-l"><h3>Outra forma de escolher</h3><a href="#psicoterapias-decisao--perfil" ${PS_DEC.aba==='perfil'?'aria-current="true" class="on"':''}>Pelo perfil do paciente</a></div>`;
   let corpo;
   if(PS_DEC.aba==='perfil'){
-    corpo=`<div class="qi"><nav class="qi-l" aria-label="Condições"><div class="qi-g"><h3>Por condição</h3><a href="#psicoterapias-decisao--${slugCond(PS_DEC.cond)}">${esc(PS_DEC.cond)}</a></div>${nav}</nav><section class="qi-d"><div class="qi-h"><h2>Pelo perfil do paciente</h2></div>${pf.map(p=>`<article class="qi-pf"><h3>${esc(p.nome)}</h3><p>${md(p.texto)}</p><ul>${arr(p.sugestoes).map(x=>{ const m=PSMid[x.id]; return m?`<li><a href="#psicoterapia-${m.id}"><b>${esc(m.nome)}</b></a>${x.porque?`: ${md(x.porque)}`:''}</li>`:''; }).join('')}</ul>${arr(p.cuidados).length?`<div class="callout"><h3>Cuidados</h3>${lista(p.cuidados)}</div>`:''}</article>`).join('')}</section></div>`;
+    corpo=`<div class="qi">${qiSel('Pelo perfil do paciente','Escolha')}<nav class="qi-l" aria-label="Condições"><div class="qi-g"><h3>Por condição</h3><a href="#psicoterapias-decisao--${slugCond(PS_DEC.cond)}">${esc(PS_DEC.cond)}</a></div>${nav}</nav><section class="qi-d"><div class="qi-h"><h2>Pelo perfil do paciente</h2></div>${pf.map(p=>`<article class="qi-pf"><h3>${esc(p.nome)}</h3><p>${md(p.texto)}</p><ul>${arr(p.sugestoes).map(x=>{ const m=PSMid[x.id]; return m?`<li><a href="#psicoterapia-${m.id}"><b>${esc(m.nome)}</b></a>${x.porque?`: ${md(x.porque)}`:''}</li>`:''; }).join('')}</ul>${arr(p.cuidados).length?`<div class="callout"><h3>Cuidados</h3>${lista(p.cuidados)}</div>`:''}</article>`).join('')}</section></div>`;
   } else {
     const d=dg.find(x=>x.condicao===PS_DEC.cond);
     const col=(t,l)=>arr(l).length?`<div><h4>${t}</h4><ul>${arr(l).map(x=>{ const m=PSMid[x.id]; return m?`<li><a href="#psicoterapia-${m.id}">${esc(m.nome)}</a>${x.porque?`: ${md(x.porque)}`:''}</li>`:''; }).join('')}</ul></div>`:'';

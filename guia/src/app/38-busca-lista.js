@@ -39,11 +39,13 @@ function bxItemDoc(d,q){
   if(k==='cli') return {acao:'itx:'+d.cid, html:`${bxIc('cli')}<span class="bx-tx"><b>${bxGrifa(d.t,q)}</b><small>${esc(d.sub)}. Sem ficha própria: abre no verificador de interações</small></span>`};
   return {href:d.href, html:`${bxIc(k)}<span class="bx-tx"><b>${bxGrifa(d.t,q)}</b><small>${esc(d.sub||'')}</small></span><span class="bx-ld">${acao}</span>`};
 }
+/* ícone e cor de cada tarefa sugerida */
+const BX_TAREFA={itx:['itx','interacoes'],eq:['fer','equivalencias'],tr:['fer','trocas'],cmp:['fer','comparar']};
+const bxTodosTx=n=>n===1?'Ver 1 resultado':`Ver todos os ${n} resultados`;
 /* monta a lista: grupos, itens e total de resultados */
 function bxMonta(q){
-  const R=BQ.farmacos(q), A=R.A, O=BQ.outros(q); const grupos={}; const topo=[];
-  const nomes=BQ.porNome(q);
-  if(nomes.length>=2) topo.push({acao:'itx:'+nomes.join(','),html:`${bxIc('itx','interacoes')}<span class="bx-tx"><b>Verificar interações entre ${esc(nomes.map(id=>byAny[id].nome).join(' e '))}</b><small>Abre o verificador com os ${nomes.length} fármacos</small></span>`,destaque:true});
+  const P=buscaPlano(q), R=P.R, A=P.A, O=P.O, ids=P.M.ids; const grupos={};
+  const topo=P.topo.map((x,i)=>({acao:x.acao,href:x.href,html:`${bxIc(BX_TAREFA[x.k][0],BX_TAREFA[x.k][1])}<span class="bx-tx bx-inteiro"><b>${esc(x.t)}</b><small>${esc(x.s)}</small></span>`,destaque:i===0}));
   /* fármacos: pelo nome e pelo nome comercial; sinônimos e outras palavras do nome só quando nenhum outro item casa pelo título;
      pelos demais campos (indicação, efeito adverso), com o motivo, só quando nada casa pelo nome nem pelo título */
   const temTitulo=Object.entries(O).some(([k,l])=>k!=='cli'&&l.some(x=>x.campo===0&&x.nivel<=1));
@@ -51,18 +53,14 @@ function bxMonta(q){
   let fs=fA.concat(!fA.length||!temTitulo?fB:[]);
   const porOutro=!fs.length&&!temTitulo; if(porOutro) fs=R.res;
   grupos.farm=fs.slice(0,4).map(r=>bxItemFarm(r.f,q,porOutro&&r.why?r.why:null,r.alvo?'#ficha-'+r.f.id+'~'+r.alvo:null));
-  /* direto na seção da ficha */
-  const mods=A.grupos.filter(g=>g.mod), temNucleo=A.grupos.some(g=>!g.mod);
-  if(mods.length&&temNucleo){ const base=(R.res.filter(r=>r.nome).length?R.res.filter(r=>r.nome):R.res).slice(0,3).map(r=>r.f); const it=[];
-    base.forEach(f=>mods.forEach(g=>{ const s=bgSecao(f,g.sec,g.pop); if(s) it.push({href:s.href,html:`${bxIc('sec','farmacos')}<span class="bx-tx"><b>${esc(s.t)}</b><small>${s.nv?esc(NV_TX[s.nv]||s.nv)+'. ':''}${esc(String(s.sub||'').slice(0,110))}</small></span>`,destaque:true}); }));
-    grupos.sec=it.slice(0,4); }
+  /* direto na seção ou no trecho da ficha */
+  grupos.sec=P.secs.slice(0,4).map((s,i)=>({href:s.href,html:`${bxIc('sec','farmacos')}<span class="bx-tx bx-inteiro"><b>${esc(s.t)}</b><small>${s.nv?esc(NV_TX[s.nv]||s.nv)+'. ':''}${esc(String(s.sub||'').slice(0,152))}</small></span>`,destaque:i===0&&!topo.length}));
   grupos.cond=(O.cond||[]).slice(0,4).map(({d})=>bxItemDoc(d,q));
   grupos.ter=[].concat(O.psi||[],O.iv||[],O.tec||[]).sort((a,b)=>a.v-b.v).slice(0,4).map(({d})=>bxItemDoc(d,q));
   grupos.mat=[].concat(O.pe||[],O.mat||[]).sort((a,b)=>a.v-b.v||(a.d.tipo==='pe'?-1:1)).slice(0,4).map(({d})=>bxItemDoc(d,q));
-  grupos.fer=[].concat(O.fer||[],O.esc||[],nomes.length>=2?[]:(O.cli||[])).sort((a,b)=>a.v-b.v).slice(0,4).map(({d})=>bxItemDoc(d,q));
-  const total=R.res.length+['cond','psi','iv','tec','pe','mat','fer','esc'].reduce((s,k)=>s+(O[k]||[]).length,0);
-  const comp=BQ.completar(q,(R.res.find(r=>r.nome)||{}).f);
-  return {topo,grupos,total,comp,corr:A.corr};
+  grupos.fer=[].concat(O.fer||[],O.esc||[],ids.length>=2?[]:(O.cli||[])).sort((a,b)=>a.v-b.v).slice(0,4).map(({d})=>bxItemDoc(d,q));
+  const comp=ids.length>=2?[]:BQ.completar(q,(R.res.find(r=>r.nome)||{}).f);
+  return {topo,grupos,total:P.total,comp,corr:A.corr};
 }
 /* abertos recentemente: rótulo de cada rota */
 function bxRotulo(h){
@@ -127,18 +125,18 @@ function bxLiga(inp,{tela}={}){
       h+=`<div class="bx-g" role="presentation"><div class="bx-gh" role="presentation"><span class="bx-pt" style="--ic:var(--ar-${area})"></span>${rot}</div>`;
       l.forEach(it=>{ itens.push(it); h+=opc(it,itens.length-1); }); h+='</div>'; });
     if(!itens.length) h+=`<p class="bx-vazio">Nada encontrado para “${esc(q)}”. Tente o nome genérico, um nome comercial ou uma condição.</p>`;
-    const todos={href:'#lista',todos:true,html:`<span class="bx-tx"><b>Ver todos os ${M.total} resultados</b></span>`};
+    const todos={href:'#lista',todos:true,html:`<span class="bx-tx"><b>${bxTodosTx(M.total)}</b></span>`};
     if(M.total){ itens.push(todos); }
-    L.innerHTML=h; Rd.innerHTML=`${bxDicas()}${M.total?`<a class="bx-todos" role="option" aria-selected="false" id="${lid}-o${itens.length-1}" href="#lista" data-bxtodos="1">Ver todos os ${M.total} resultados</a>`:''}`;
+    L.innerHTML=h; Rd.innerHTML=`${bxDicas()}${M.total?`<a class="bx-todos" role="option" aria-selected="false" id="${lid}-o${itens.length-1}" href="#lista" data-bxtodos="1">${bxTodosTx(M.total)}</a>`:''}`;
     abre(); const d=itens.findIndex(it=>it.destaque); marca(d>=0?d:0);
-    clearTimeout(vt); vt=setTimeout(()=>{ V.textContent=M.total?`${M.total} resultados. Use as setas para escolher.`:'Nenhum resultado.'; },400);
+    clearTimeout(vt); vt=setTimeout(()=>{ V.textContent=M.total?`${M.total} ${M.total===1?'resultado':'resultados'}. Use as setas para escolher.`:'Nenhum resultado.'; },400);
   }
   function vai(i){
     const it=itens[i]; const q=inp.value.trim();
     if(!it){ if(q){ S.q=q; fecha(); if(tela) tela(false); if(location.hash==='#lista') renderLista(); else location.hash='lista'; } return; }
     fecha(); if(tela) tela(false); inp.blur();
-    if(it.todos){ S.q=q; const t=document.getElementById('q'); if(t) t.value=q; if(location.hash==='#lista') renderLista(); else location.hash='lista'; return; }
-    if(it.acao&&it.acao.startsWith('itx:')){ S.itx=it.acao.slice(4).split(',').filter(id=>byAny[id]); if(typeof itxF!=='undefined') itxF={g:new Set(),canal:new Set(),par:null}; saveSets(); counters(); location.hash='interacoes'; return; }
+    if(it.todos){ S.q=q; S.filtros={classe:'',indicacao:'',pop:'',ae:[],fav:false}; const t=document.getElementById('q'); if(t) t.value=q; if(location.hash==='#lista') renderLista(); else location.hash='lista'; return; }
+    if(it.acao){ buscaAcao(it.acao); return; }
     if(it.href){ if(location.hash===it.href) render(); else location.hash=it.href.slice(1); }
   }
   inp.addEventListener('input',()=>{ desenha(); });
@@ -188,4 +186,4 @@ document.addEventListener('keydown',e=>{
 window.addEventListener('hashchange',()=>{ bxRegistra(); bxTela(false); });
 setTimeout(bxRegistra,0);
 /* para os testes automáticos */
-window.guiaBusca={monta:bxMonta,farmacos:q=>BQ.farmacos(q).res.map(r=>r.f.id)};
+window.guiaBusca={trechos:id=>btTrechos(byId[id]).map(t=>[t.sec,t.rot,btAlvo(t.x)]),ids:()=>F.map(f=>f.id),frases:()=>F.flatMap(f=>SECOES.map(([s])=>[f.id,s,fichaFrase(f,s)])),plano:q=>buscaPlano(q),monta:bxMonta,farmacos:q=>BQ.farmacos(q).res.map(r=>r.f.id)};

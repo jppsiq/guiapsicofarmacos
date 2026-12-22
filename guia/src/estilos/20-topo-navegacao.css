@@ -42,6 +42,7 @@
 .nav-fer-b{display:inline-flex;align-items:center;gap:4px;font:500 .875rem var(--fonte-texto);cursor:pointer;white-space:nowrap;font-size:.875rem;font-weight:500;color:var(--grafite);background:none;box-shadow:none;border:0;border-bottom:2px solid transparent;border-radius:0;padding:8px 10px 9px;opacity:1}
 .nav-fer-b.on::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--olho,var(--area));margin-right:3px;display:none}
 .nav-fer-at{font-weight:600;color:var(--tinta)}
+@media (min-width:701px) and (max-width:760px){.nav-fer-at{display:none}}
 .nav-fer-n:not(:empty){min-width:18px;height:18px;border-radius:9px;background:var(--ar-interacoes);color:#fff;font:600 .6875rem/18px var(--fonte-texto);text-align:center;padding:0 5px;margin-left:4px}
 .nav-fer-c{width:15px;height:15px;opacity:.7}
 .nav-fer-p{position:absolute;left:0;top:calc(100% + 8px);z-index:60;width:320px;padding:8px;background:var(--folha);border:1px solid var(--linha);border-radius:18px;box-shadow:0 24px 48px -16px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.08)}

@@ -25,6 +25,9 @@ const BQ=(()=>{
   const FREQ=new Map(arr(B.frequentes).map((id,i)=>[id,i]));
   /* siglas conhecidas: escritas em maiúsculas nos nomes, siglas dos módulos e palavras curtas dos atalhos */
   const SIGLAS=new Set();
+  /* palavras que pedem uma tarefa e não descrevem o fármaco; números e unidades de dose ficam fora do casamento */
+  const TAREFA=w=>/^(equival|conver[st])/.test(w)?'equivalencia':/^(compar|versus$|vs$|diferenca)/.test(w)?'comparar':null;
+  const DOSE_TX=/^(\d+(mg|mcg|ml|g)?|mg|mcg|ml)$/;
   const addSig=s=>String(s||'').split(/[^A-Za-zÀ-ÿ0-9]+/).forEach(w=>{ if(w.length>=2&&w.length<=6&&w===w.toUpperCase()&&/[A-Z]/.test(w)) SIGLAS.add(norm(w)); });
   /* casamento de uma palavra: 0 exato (palavra inteira, aceitando plural), 1 início de palavra, 2 meio de palavra, -1 não casa */
   const nivel=(txt,w)=>{ if(txt.includes(' '+w+' ')||txt.includes(' '+w+'s ')||txt.includes(' '+w+'es ')) return 0; if(txt.includes(' '+w)) return 1; if(w.length>=3&&txt.includes(w)) return 2; return -1; };
@@ -50,7 +53,7 @@ const BQ=(()=>{
   const DOCS=[];
   const doc=(tipo,t,sub,href,campos,extra)=>{ const d={tipo,t,sub,href,raw:campos,txt:campos.map(pad),...(extra||{})}; DOCS.push(d); return d; };
   const DC=D.condicoes||{};
-  Object.keys(COND).forEach(g=>{ addSig(g); doc('cond',g,`${COND[g].length} fármacos`+((DC[g]||{}).area?' · '+DC[g].area:''),'#condicao-'+slugCond(g),[g,(DC[g]||{}).area||'','',''],{peso:COND[g].length}); });
+  Object.keys(COND).forEach(g=>{ addSig(g); doc('cond',g,`${COND[g].length} ${COND[g].length===1?'fármaco':'fármacos'}`+((DC[g]||{}).area?' · '+DC[g].area:''),'#condicao-'+slugCond(g),[g,(DC[g]||{}).area||'','',''],{peso:COND[g].length}); });
   (typeof PSM!=='undefined'?PSM:[]).forEach(m=>{ arr(m.siglas).forEach(s=>SIGLAS.add(norm(s)));
     doc('psi',m.nome,arr(m.siglas).join(', ')||'Psicoterapia','#psicoterapia-'+m.id,[m.nome+' '+arr(m.siglas).join(' '),arr(m.sinonimos).join(' '),arr(m.indicacoes).map(i=>i.condicao).join(' · '),'']);
     arr(m.tecnicas).forEach(t=>doc('tec',t.nome,'Técnica · '+(arr(m.siglas)[0]||m.nome),'#psicoterapia-'+m.id+'--t-'+t.id,[t.nome,arr(t.tambem_chamada).join(' '),'','']));
@@ -82,7 +85,8 @@ const BQ=(()=>{
   function analisa(q){
     if(cache.has(q)) return cache.get(q);
     const ws=tok(q); const temConteudo=ws.some(w=>!STOP.has(w));
-    let s=' '+ws.filter(w=>!temConteudo||!STOP.has(w)).join(' ')+' ';
+    const soDose=ws.every(w=>DOSE_TX.test(w)||STOP.has(w));
+    let s=' '+ws.filter(w=>(!temConteudo||!STOP.has(w))&&(soDose||!DOSE_TX.test(w))).join(' ')+' ';
     const grupos=[], corr=[];
     for(const [p,i] of FR){ const k=' '+p+' '; if(s.includes(k)){ grupos.push({w:p,alts:[p],int:SIN[i],exato:true,frase:true}); s=s.split(k).join(' '); } }
     s.trim().split(' ').filter(Boolean).forEach(w=>{
@@ -93,7 +97,7 @@ const BQ=(()=>{
         if(c.length){ g.alts=[]; g.exato=false; const al=new Set(c); c.forEach(x=>{ if(SINW.has(x)) SIN[SINW.get(x)].forEach(y=>al.add(y)); }); g.int=[...al]; corr.push([w,EXIBE.get(c[0])||c[0]]); } }
       grupos.push(g);
     });
-    grupos.forEach(g=>{ const tod=g.alts.concat(g.int); g.pop=Object.keys(POPW).find(k=>tod.some(a=>POPW[k].includes(a)))||null; g.sec=Object.keys(SECW).find(k=>tod.some(a=>SECW[k].includes(a)))||null; g.mod=!!(g.pop||g.sec); });
+    grupos.forEach(g=>{ const tod=g.alts.concat(g.int); g.pop=Object.keys(POPW).find(k=>tod.some(a=>POPW[k].includes(a)))||null; g.sec=Object.keys(SECW).find(k=>tod.some(a=>SECW[k].includes(a)))||null; g.tarefa=grupos.length>1?TAREFA(g.w):null; g.mod=!!(g.pop||g.sec||g.tarefa); });
     const r={grupos,corr,q}; cache.set(q,r); if(cache.size>80) cache.delete(cache.keys().next().value); return r;
   }
   /* melhor casamento de um grupo num texto: nível 0, 1 ou 2; -1 se não casa */
@@ -120,23 +124,16 @@ const BQ=(()=>{
     const res=[];
     FD.forEach(({f,raw,txt})=>{ const p=posto(txt,nucleo,2); if(!p) return;
       let why=null; if(p.campo>=3&&p.campo<6){ const g=nucleo[0]; const hit=raw[p.campo].split(' · ').find(x=>nivelG(pad(x),g)>=0); why=ROT[p.campo]+': '+(hit||raw[p.campo]).slice(0,90); }
-      res.push({f,v:p.v,score:1000-p.v,why,nome:p.campo<=2,campo:p.campo}); });
+      res.push({f,v:p.v,score:1000-p.v,why,nome:p.campo<=2,campo:p.campo,nivel:p.nivel}); });
     return {res:res.sort(ordF),A};
   }
   function outros(q){
-    const A=analisa(q); const gs=A.grupos.filter(g=>!g.mod).length?A.grupos.filter(g=>!g.mod):A.grupos; const out={}; if(!gs.length) return out;
-    DOCS.forEach(d=>{ const p=posto(d.txt,gs,1,4); if(p) (out[d.tipo]=out[d.tipo]||[]).push({d,v:p.v,score:1000-p.v,campo:p.campo,nivel:p.nivel}); });
+    const A=analisa(q); const nuc=A.grupos.filter(g=>!g.mod), gs=nuc.length?nuc:A.grupos; const out={}; if(!gs.length) return out;
+    /* só palavra de seção ("desmame"): em técnicas, terapias e materiais vale a palavra escrita, sem os sinônimos */
+    const lit=nuc.length?gs:gs.map(g=>g.exato===false?g:{...g,int:[]}), LIT=new Set(['tec','psi','iv','mat']);
+    DOCS.forEach(d=>{ const p=posto(d.txt,LIT.has(d.tipo)?lit:gs,1,4); if(p) (out[d.tipo]=out[d.tipo]||[]).push({d,v:p.v,score:1000-p.v,campo:p.campo,nivel:p.nivel}); });
     Object.values(out).forEach(l=>l.sort((a,b)=>a.v-b.v||(b.d.peso||0)-(a.d.peso||0)||a.d.t.localeCompare(b.d.t,'pt')));
     return out;
-  }
-  /* fármacos citados pelo nome (para o atalho do verificador de interações) */
-  function porNome(q){
-    const A=analisa(q); const ids=[];
-    A.grupos.filter(g=>!g.mod&&g.w.length>=4).forEach(g=>{
-      const f=FD.find(d=>nivelG(pad(d.raw[0]+' '+d.raw[1]+' '+d.raw[2]),g)===0||(g.w.length>=5&&nivelG(pad(d.raw[0]),g)===1));
-      const c=f?null:(typeof CLIN!=='undefined'?CLIN:[]).find(c=>nivelG(pad(c.nome+' '+arr(c.sinonimos).join(' ')),g)===0);
-      const id=f?f.f.id:c?c.id:null; if(id&&!ids.includes(id)) ids.push(id); });
-    return ids;
   }
   /* sugestões para completar: palavras do índice e combinações do fármaco com populações e seções */
   const POP_FRASE={gestacao:'na gravidez',lactacao:'na amamentação',idosos:'em idosos',pediatria:'em crianças',renal:'renal',hepatica:'hepático',cardiopatas:'em cardiopatas'};
@@ -152,8 +149,8 @@ const BQ=(()=>{
     if(ult.length>=2) comPrefixo(ult,12).filter(v=>v!==ult&&v.length>ult.length+1&&!doNome.includes(v)).forEach(v=>{ if(out.length<4) add((antes?antes+' ':'')+(EXIBE.get(v)||v)); });
     return out.slice(0,4);
   }
-  return {analisa,farmacos,outros,porNome,completar,pad,casa,tok,nivel,cliId:d=>d.cid,SIGLAS};
+  return {analisa,farmacos,outros,completar,pad,casa,tok,nivel,nivelG,freq,FD,cliId:d=>d.cid,SIGLAS};
 })();
 
 /* lista de fármacos (página de resultados e seletores das ferramentas) */
-function buscar(q){ return BQ.farmacos(q).res; }
+function buscar(q){ return norm(q).trim()?buscaPlano(q).R.res.slice():BQ.farmacos(q).res; }

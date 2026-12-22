@@ -34,6 +34,40 @@ function comparacoes(f){
   return '<h3>Comparado com</h3><div class="kv cmpv">'+c.map(x=>`<div>${x.id&&byId[x.id]?`<a href="#ficha-${x.id}">${esc(byId[x.id].nome)}</a>`:esc(x.com||x.id)}</div><div>${md(x.texto)}</div>`).join('')+'</div>';
 }
 function ordemFicha(){ const modo=store.get('fmodo','consulta'); if(modo==='estudo') return SECOES; const m=Object.fromEntries(SECOES); return ORDEM_CONSULTA.map(id=>[id,m[id]]); }
+/* ---------- FICHA EM DOIS NÍVEIS ----------
+   No computador ficam abertas as seções do atendimento; as demais começam recolhidas, com uma frase de resumo no título.
+   No celular abrem as duas primeiras. No modo Estudo, no computador, tudo começa aberto.
+   O que a pessoa abre ou recolhe fica como está enquanto o guia estiver aberto. */
+const FICHA_ABERTAS=new Set(['prescricao','adversos','interacoes']);
+const FICHA_ESTADO=new Map(); // ficha e modo → { seção: aberta? }
+const fichaChave=f=>f.id+'|'+store.get('fmodo','consulta');
+const FICHA_ATALHOS=[['dose','Dose'],['adversos','Efeitos'],['interacoes','Interações'],['populacoes','Populações'],['suspensao','Troca']];
+const fichaAbre=(f,id,k,cel)=>{ const e=(FICHA_ESTADO.get(fichaChave(f))||{})[id]; if(e!==undefined) return e; return cel?k<2:store.get('fmodo','consulta')==='estudo'||FICHA_ABERTAS.has(id); };
+const plural=(n,s,p)=>`${n} ${n===1?s:p}`;
+const NIVEL_FR=[['contraindicado','Contraindicado'],['evitar','Evitar'],['cautela','Cautela'],['aceitavel','Aceitável'],['preferencial','Preferencial']];
+/* frase do título: sai dos campos da própria ficha, sem cortar texto no meio */
+function fichaFrase(f,id){
+  const pr=f.prescricao||{}, ea=f.efeitos_adversos||{}, po=f.populacoes||{}, su=f.suspensao||{}, od=f.superdosagem||{}, pt=f.pratica||{}, fk=f.farmacocinetica||{}, fd=f.farmacodinamica||{};
+  const lp=t=>String(t||'').replace(/\*\*/g,'').trim(), ponto=t=>{ t=lp(t); return t&&!/[.!?]$/.test(t)?t+'.':t; };
+  const frase1=t=>ponto(lp(t).split(/(?<=[.;])\s/)[0].replace(/;$/,''));
+  const alguns=(l,n,marca)=>{ l=arr(l).map(lp); return l.slice(0,n).map((x,i)=>i&&!marca?lc(x):x).join(', ')+(l.length>n?` e mais ${l.length-n}`:''); };
+  const semPar=t=>lp(t).replace(/\s*\([^)]*\)/g,'');
+  if(id==='populacoes'){ const por={}; POPS.forEach(([k,l])=>{ const p=po[k], n=p&&p.nivel; if(n) (por[n]=por[n]||[]).push(l.toLowerCase()); });
+    const graves=NIVEL_FR.slice(0,3).filter(([n])=>por[n]); const uso=graves.length?graves:NIVEL_FR.slice(3).filter(([n])=>por[n]);
+    return [arr(f.contraindicacoes).length?plural(arr(f.contraindicacoes).length,'contraindicação','contraindicações')+'.':'',...uso.map(([n,r])=>`${r}: ${por[n].join(', ')}.`)].filter(Boolean).join(' '); }
+  if(id==='indicacoes'){ const nr=arr(f.indicacoes).filter(u=>u.papel==='X').length, us=arr(f.indicacoes).filter(u=>u.papel!=='X').slice().sort(uOrd), an=us.filter(u=>u.status==='anvisa'), fb=us.length-an.length;
+    const nomes=[...new Set(an.map(u=>lp(u.grupo&&u.grupo!=='Outros'?u.grupo:u.condicao)))]; if(!us.length&&nr) return `${plural(nr,'uso não recomendado','usos não recomendados')} ou com evidência negativa.`; return [nomes.length?`Aprovado pela Anvisa: ${alguns(nomes,4)}.`:'',fb?`${plural(fb,'uso','usos')} fora de bula.`:''].filter(Boolean).join(' '); }
+  if(id==='suspensao') return [su.risco?`Risco de descontinuação: ${lc(ponto(su.risco))}`:'',lp(su.reducao).length<=130&&!/^não se aplica/i.test(lp(su.reducao))?(lp(su.reducao).length<30&&!/suspen|reduz/i.test(su.reducao)?`Redução: ${lc(ponto(su.reducao))}`:ponto(su.reducao)):''].filter(Boolean).join(' ');
+  if(id==='superdosagem') return od.toxicidade?`Toxicidade: ${lc(ponto(od.toxicidade))}`:'';
+  if(id==='pratica') return [arr(pt.perolas).length?plural(arr(pt.perolas).length,'pérola clínica','pérolas clínicas'):'',arr(pt.erros).length?plural(arr(pt.erros).length,'erro comum de prescrição','erros comuns de prescrição'):'',arr((f.clinica||{}).comparacao).length?'comparação com '+juntaE(arr(f.clinica.comparacao).slice(0,3).map(x=>byId[x.id]?lc(byId[x.id].nome):x.com||x.id)):''].filter(Boolean).join(', ').replace(/^./,c=>c.toUpperCase())+'.';
+  if(id==='farmacocinetica') return [fk.meia_vida?`Meia-vida: ${lc(ponto(fk.meia_vida))}`:'',lp(fk.excrecao).length<=70&&fk.excrecao?`Excreção: ${lc(ponto(fk.excrecao))}`:''].filter(Boolean).join(' ');
+  if(id==='mecanismo') return ponto(fd.resumo_curto);
+  if(id==='identificacao') return [arr(f.nomes_comerciais).length?`Nomes comerciais: ${alguns(f.nomes_comerciais,3,true)}.`:'',ponto(alguns([...new Set(arr(f.apresentacoes).map(a=>semPar(a.forma)))],3))].filter(Boolean).join(' ');
+  if(id==='prescricao') return [pr.dose_inicial?`Início: ${frase1(pr.dose_inicial)}`:'',pr.faixa?`Habitual: ${frase1(pr.faixa)}`:''].filter(Boolean).join(' ');
+  if(id==='adversos') return arr(ea.muito_comuns).length?`Muito comuns: ${alguns(ea.muito_comuns,4)}.`:arr(ea.comuns).length?`Comuns: ${alguns(ea.comuns,4)}.`:'';
+  if(id==='interacoes'){ const g=arr(f.interacoes).filter(i=>i.gravidade==='contraindicada'||i.gravidade==='grave'); if(g.length){ const l=g.map(i=>semPar(i.com)); let n=1; while(n<l.length&&l.slice(0,n+1).join('; ').length<=120) n++; return `Graves ou contraindicadas: ${l.slice(0,n).map((x,i)=>i?lc(x):x).join('; ')}${l.length>n?`; e mais ${l.length-n}`:''}.`; } return `${plural(arr(f.interacoes).length,'interação cadastrada','interações cadastradas')}.`; }
+  return '';
+}
 /* ---------- FICHA: dose em régua ou em números grandes, receita, resumo ---------- */
 /* número de uma dose em texto (1.200 → 1200; 0,5 → 0.5) */
 const doseNum=t=>{ const m=String(t||'').match(/(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?\s*(?:a\s*\d[\d.,]*\s*)?(mg|g|µg|mcg)\b/i); return m?parseFloat(m[1].replace(/\./g,'')+(m[2]?'.'+m[2]:'')):null; };
@@ -164,7 +198,7 @@ function renderFicha(f){
   const sec=(id,n,t,body)=>`<section class="fsec" id="s-${id}"><h2><span class="num">${String(n).padStart(2,'0')}</span>${t}</h2>${body}</section>`;
   const inter = arr(f.interacoes).slice().sort((a,b)=>gRank(a.gravidade)-gRank(b.gravidade));
   M.innerHTML = `<div class="ficha">
-   <nav class="toc" id="toc" aria-label="Nesta ficha">${((f.prescricao||{}).dose_inicial||(f.prescricao||{}).faixa?[['dose','Dose']]:[]).concat(f.clinica?[['resumo','Em resumo']]:[]).concat(ordemFicha()).map(([id,t])=>`<a href="#ficha-${f.id}" data-s="${id}">${t}</a>`).join('')}</nav>
+   <nav class="toc" id="toc" aria-label="Nesta ficha">${((f.prescricao||{}).dose_inicial||(f.prescricao||{}).faixa?[['dose','Dose']]:[]).concat(f.clinica?[['resumo','Em resumo']]:[]).concat(ordemFicha()).map(([id,t])=>`<a href="#ficha-${f.id}" data-s="${id}">${t}</a>`).join('')}<div class="toc-at" role="group" aria-label="Ir para">${FICHA_ATALHOS.filter(([id])=>id!=='dose'||(f.prescricao||{}).dose_inicial||(f.prescricao||{}).faixa).map(([id,t])=>`<button type="button" data-at="${id}">${t}</button>`).join('')}</div><button type="button" class="toc-tudo"></button></nav>
    <article>
     <header class="fhead fhead2">
       <div class="fh-id">
@@ -222,10 +256,14 @@ function renderFicha(f){
       refsFicha(f))}
     <div class="print-aviso">Guia de Psicofármacos · ${esc(f.nome)} · Ferramenta de apoio à decisão clínica; não substitui a bula, o julgamento clínico nem as diretrizes vigentes. Revisão dos dados: ${esc(f.revisao||D.meta.revisao)}.</div>
    </article>${cartaoHTML(f)}</div>`;
+  // abrir ou recolher todas as seções
+  const ch=fichaChave(f), bTudo=M.querySelector('.toc-tudo'), dets=()=>[...M.querySelectorAll('article>details.fsec')];
+  const tudoRot=()=>{ bTudo.textContent=dets().every(d=>d.open)?'Recolher seções':'Abrir todas as seções'; };
+  bTudo.onclick=()=>{ const abrir=!dets().every(d=>d.open); dets().forEach((d,k)=>{ d.open=abrir||(FICHA_ABERTAS.has(d.id.slice(2))&&window.innerWidth>700); }); };
   // ordem, acordeões e ações
   { const art=M.querySelector('article'), ancora=art.querySelector('.print-aviso'), mob=window.innerWidth<=700, ord=ordemFicha().map(x=>x[0]);
     ord.forEach((id,k)=>{ const el=art.querySelector('#s-'+id); if(!el) return; const num=el.querySelector('h2 .num'); if(num) num.textContent=String(k+1).padStart(2,'0');
-      const d=document.createElement('details'); d.className='fsec'; d.id=el.id; d.open=!mob||k<2; const sm=document.createElement('summary'); sm.appendChild(el.querySelector('h2')); const corpo=document.createElement('div'); corpo.className='fbody'; while(el.firstChild) corpo.appendChild(el.firstChild); d.append(sm,corpo); art.insertBefore(d,ancora); el.remove(); });
+      const d=document.createElement('details'); d.className='fsec'; d.id=el.id; const ini=fichaAbre(f,id,k,mob); d.open=ini; const sm=document.createElement('summary'); sm.appendChild(el.querySelector('h2')); const fr=fichaFrase(f,id); if(fr) sm.insertAdjacentHTML('beforeend',`<span class="fs-r">${esc(fr)}</span>`); d.addEventListener('toggle',()=>{ if(d.dataset.era!==undefined||!d.isConnected) return; const e=FICHA_ESTADO.get(ch)||{}; if(e[id]!==undefined||d.open!==ini){ e[id]=d.open; FICHA_ESTADO.set(ch,e); } tudoRot(); }); const corpo=document.createElement('div'); corpo.className='fbody'; while(el.firstChild) corpo.appendChild(el.firstChild); d.append(sm,corpo); art.insertBefore(d,ancora); el.remove(); });
     M.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); irPara(document.getElementById('s-'+a.dataset.go)); })); }
   // ações
   document.getElementById('b-fav').onclick=()=>{ S.fav.has(f.id)?S.fav.delete(f.id):S.fav.add(f.id); saveSets(); renderFicha(f); toast(S.fav.has(f.id)?'Adicionado aos favoritos':'Removido dos favoritos'); };
@@ -241,9 +279,15 @@ function renderFicha(f){
   fichaOrganiza(M.querySelector('article'));
   // navegação por seção
   const toc=document.getElementById('toc');
-  toc.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); irPara(document.getElementById('s-'+a.dataset.s), toc); }));
+  /* a seção escolhida fica marcada mesmo quando a página não rola até ela (fim da ficha) */
+  let escolhida=null;
+  const vaiSec=id=>{ escolhida='s-'+id; irPara(document.getElementById('s-'+id), toc); onScroll(); };
+  toc.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); vaiSec(a.dataset.s); }));
+  toc.querySelectorAll('[data-at]').forEach(b=>b.addEventListener('click',()=>vaiSec(b.dataset.at)));
+  tudoRot();
   const secs=[...document.querySelectorAll('.fsec,.fsec-d')];
-  const onScroll=()=>{ let cur=secs[0].id; secs.forEach(s=>{ if(s.getBoundingClientRect().top<160) cur=s.id; }); toc.querySelectorAll('a').forEach(a=>{ const on='s-'+a.dataset.s===cur; a.classList.toggle('on',on); if(on&&window.innerWidth<900&&Date.now()-rolando>1000) centraChip(toc,a); }); };
+  const onScroll=()=>{ let cur=secs[0].id; secs.forEach(s=>{ if(s.getBoundingClientRect().top<160) cur=s.id; }); if(escolhida&&Date.now()-rolando>1500) escolhida=null; if(escolhida) cur=escolhida;
+    toc.querySelectorAll('[data-at]').forEach(b=>{ const on='s-'+b.dataset.at===cur; b.classList.toggle('on',on); if(on) b.setAttribute('aria-current','true'); else b.removeAttribute('aria-current'); }); toc.querySelectorAll('a').forEach(a=>{ const on='s-'+a.dataset.s===cur; a.classList.toggle('on',on); if(on&&window.innerWidth<900&&Date.now()-rolando>1000) centraChip(toc,a); }); };
   window.onscroll=onScroll; onScroll();
 }
 function exportarPDF(f,modo){

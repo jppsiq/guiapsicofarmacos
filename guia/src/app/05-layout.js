@@ -34,7 +34,7 @@ function shell(){
       <div class="pref"><button class="iconbtn" id="pref-b" aria-label="Preferências" aria-haspopup="true" aria-expanded="false" aria-controls="pref-p"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
         <div class="pref-p" id="pref-p" role="dialog" aria-label="Preferências" hidden><b class="pref-t">Ordem das seções nas fichas</b>
           <label class="pref-o"><input type="radio" name="fmodo" value="consulta"><span><b>Consulta</b><small>Começa por dose, efeitos adversos, interações e populações especiais: o que se procura no atendimento.</small></span></label>
-          <label class="pref-o"><input type="radio" name="fmodo" value="estudo"><span><b>Estudo</b><small>Segue a ordem de um livro: identificação, mecanismo, farmacocinética e só depois a clínica.</small></span></label></div></div>
+          <label class="pref-o"><input type="radio" name="fmodo" value="estudo"><span><b>Estudo</b><small>Segue a ordem de um livro: identificação, mecanismo, farmacocinética e só depois a clínica. No computador, a ficha do fármaco começa com tudo aberto.</small></span></label></div></div>
       <button class="iconbtn" id="tema" aria-label="Alternar modo escuro"></button>
     </div>
     <nav class="nav" id="nav" aria-label="Navegação principal">${navHTML()}</nav>
@@ -78,7 +78,7 @@ function shell(){
   tt.addEventListener('click',()=>{ try{ window.scrollTo({top:0,behavior:'smooth'}); }catch(e){ window.scrollTo(0,0); } });
   // impressão: abre todas as seções recolhidas
   window.addEventListener('beforeprint',()=>{ document.querySelectorAll('details.fsec,details.ps-mais').forEach(d=>{ d.dataset.era=d.open?'1':'0'; d.open=true; }); });
-  window.addEventListener('afterprint',()=>{ document.querySelectorAll('details.fsec,details.ps-mais').forEach(d=>{ d.open=d.dataset.era==='1'; }); });
+  window.addEventListener('afterprint',()=>{ document.querySelectorAll('details.fsec,details.ps-mais').forEach(d=>{ d.open=d.dataset.era==='1'; setTimeout(()=>delete d.dataset.era,50); }); });
 }
 function counters(){ document.querySelectorAll('.ncmp').forEach(e=>{ e.textContent=S.cmp.length?`(${S.cmp.length})`:''; }); document.querySelectorAll('.nitx').forEach(e=>{ e.textContent=S.itx.length?(e.classList.contains('nb')?String(S.itx.length):`(${S.itx.length})`):''; }); }
 function route(){ const h=decodeURIComponent(location.hash.slice(1).split('?')[0]); if(!h) return {v:'inicio'}; const i=h.indexOf('-'); return i<0?{v:h}:{v:h.slice(0,i),arg:h.slice(i+1)}; }

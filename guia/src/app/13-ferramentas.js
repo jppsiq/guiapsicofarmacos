@@ -100,9 +100,11 @@ function renderInteracoesBase(){
 
 /* ---------- EQUIVALÊNCIAS ---------- */
 let eqTab = store.get('eqtab', null);
+/* o endereço guarda a conversão (#equivalencias?de=diazepam&para=clonazepam&dose=10): a busca abre pronta e o link pode ser enviado */
 function renderEquiv(){
   const M=document.getElementById('main');
   const E=D.equivalencias; const tabs=E.tabelas;
+  const P=rotaParams(), pDe=P.get('de'), pPara=P.get('para'), pDose=parseFloat(P.get('dose')); const pT=pDe?eqTabela(pDe,pPara)||eqTabela(pDe):null; if(pT) eqTab=pT.id;
   if(!tabs.find(t=>t.id===eqTab)) eqTab=tabs[0].id;
   const T=tabs.find(t=>t.id===eqTab);
   const nome = id => byId[id]?byId[id].nome:(T.nomes||{})[id]||id;
@@ -119,10 +121,12 @@ function renderEquiv(){
    <div class="scroll-x"><table class="eqt"><thead><tr><th>Fármaco</th><th style="text-align:right">${esc(T.coluna)}</th><th>Observação</th></tr></thead><tbody>${T.itens.map(i=>`<tr><td>${byId[i.id]?`<a href="#ficha-${i.id}">${esc(nome(i.id))}</a>`:esc(nome(i.id))}</td><td class="n">${i.dose}</td><td class="small muted">${md(i.nota||'')}</td></tr>`).join('')}</tbody></table></div>
    <p class="fontes" style="margin-top:12px">${md(T.fonte||'')}</p>`;
   if(T.exemplo_de) document.getElementById('eq-de').value=T.exemplo_de;
+  if(pT){ const de=T.itens.find(i=>i.id===pDe), para=T.itens.find(i=>i.id===pPara)||T.itens.find(i=>i.id!==pDe); document.getElementById('eq-de').value=de.id; document.getElementById('eq-para').value=para.id; document.getElementById('eq-dose').value=pDose>0?pDose:de.dose; }
   const calc=()=>{ const a=T.itens.find(i=>i.id===document.getElementById('eq-de').value), b=T.itens.find(i=>i.id===document.getElementById('eq-para').value); const d=parseFloat(document.getElementById('eq-dose').value); const out=document.getElementById('eq-res');
-    if(!a||!b||!(d>0)){ out.textContent=''; return; } const v=d*b.dose/a.dose; const r = v>=100?Math.round(v/5)*5 : v>=10?Math.round(v*2)/2 : Math.round(v*100)/100; out.textContent=`≈ ${r.toLocaleString('pt-BR')} ${T.unidade} de ${nome(b.id)}`; };
-  ['eq-de','eq-para','eq-dose'].forEach(id=>document.getElementById(id).addEventListener('input',calc)); calc();
-  M.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{ eqTab=b.dataset.t; store.set('eqtab',eqTab); renderEquiv(); });
+    if(!a||!b||!(d>0)){ out.textContent=''; return; } const r=eqArredonda(d*b.dose/a.dose); out.textContent=`≈ ${r.toLocaleString('pt-BR')} ${T.unidade} de ${nome(b.id)}`; };
+  const v=id=>document.getElementById(id).value;
+  ['eq-de','eq-para','eq-dose'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{ calc(); rotaGrava({de:v('eq-de'),para:v('eq-para'),dose:v('eq-dose')}); })); calc();
+  M.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{ eqTab=b.dataset.t; store.set('eqtab',eqTab); rotaGrava({}); renderEquiv(); });
 }
 
 /* ---------- TROCAS ---------- */
@@ -266,15 +270,16 @@ function planoLAI(o,d){
 function trOpts(L,k){ const LA=D.trocas.lai||{}; const op=f=>`<option value="${f.id}" ${f.id===k?'selected':''}>${esc(f.nome)}</option>`; if(!L.some(f=>LA[f.id])) return L.map(op).join(''); return `<optgroup label="Orais">${L.filter(f=>!LA[f.id]).map(op).join('')}</optgroup><optgroup label="Depósito e ação prolongada">${L.filter(f=>LA[f.id]).map(op).join('')}</optgroup>`; }
 function renderTrocas(){
   const M=document.getElementById('main');
+  const P=rotaParams(), pDe=P.get('de'), pPara=P.get('para'); const pAba=pDe?trAba(pDe,pPara)||trAba(pDe):null; if(pAba) trTab=pAba;
   if(trTab==='procedimento'&&IV_PREP().length){ ivTrocasTab(M,[['antidepressivos','Antidepressivos'],['antipsicoticos','Antipsicóticos'],['deposito','Antipsicóticos de depósito'],['procedimento','Preparo para procedimento']]); return; }
-  const grupos={antidepressivos:F.filter(f=>f.classe==='antidepressivos'&&f.troca), antipsicoticos:F.filter(f=>f.classe==='antipsicoticos'&&f.troca&&!arr(f.marcadores).includes('lai')), deposito:F.filter(f=>f.classe==='antipsicoticos'&&(f.troca||(D.trocas.lai||{})[f.id])).sort((a,b)=>(!!(D.trocas.lai||{})[a.id])-(!!(D.trocas.lai||{})[b.id])||a.nome.localeCompare(b.nome,'pt'))};
+  const grupos=trGrupos();
   if(!grupos[trTab]||!grupos[trTab].length) trTab = grupos.antidepressivos.length?'antidepressivos':'antipsicoticos';
-  const L=grupos[trTab]; const k1=store.get('tr_'+trTab+'_o',trTab==='deposito'?'haloperidol':L[0]&&L[0].id), k2=store.get('tr_'+trTab+'_d',trTab==='deposito'?'haloperidol-decanoato':L[1]&&L[1].id);
+  const L=grupos[trTab]; const k1=pAba?pDe:store.get('tr_'+trTab+'_o',trTab==='deposito'?'haloperidol':L[0]&&L[0].id); let k2=pAba&&L.some(f=>f.id===pPara)?pPara:store.get('tr_'+trTab+'_d',trTab==='deposito'?'haloperidol-decanoato':L[1]&&L[1].id); if(pAba&&k2===k1) k2=(L.find(f=>f.id!==k1)||{}).id;
   M.innerHTML = `<div class="page-h"><h1>Guia de trocas</h1><p>Escolha o fármaco de origem e o de destino para ver o esquema de troca.</p><details class="como"><summary>O que o esquema considera</summary><p>O esquema considera washout de IMAO, meia-vida longa da fluoxetina, os grupos de retirada de antipsicóticos do Stahl (imediata, 1 semana, 3 a 4 semanas, clozapina), agonistas parciais e, na aba de depósito, ataque, cobertura oral e transição entre injetáveis.</p></details></div>
     <div class="tabs" role="tablist">${[['antidepressivos','Antidepressivos'],['antipsicoticos','Antipsicóticos'],['deposito','Antipsicóticos de depósito'],['procedimento','Preparo para procedimento']].map(([k,l])=>`<button role="tab" aria-selected="${k===trTab}" data-t="${k}" ${k==='procedimento'||grupos[k].length?'':'disabled'}>${l}</button>`).join('')}</div>
     ${L.length<2?'<div class="panel empty">Fichas desta classe ainda não cadastradas.</div>':`<div class="swap"><label>Origem<select id="tr-o">${trOpts(L,k1)}</select></label><label>Destino<select id="tr-d">${trOpts(L,k2)}</select></label></div><div id="tr-out"></div>`}
     <p class="fontes" style="margin-top:14px">${md(D.trocas.fonte||'')}</p>`;
-  M.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{ trTab=b.dataset.t; store.set('trtab',trTab); renderTrocas(); });
+  M.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{ trTab=b.dataset.t; store.set('trtab',trTab); rotaGrava({}); renderTrocas(); });
   if(L.length<2) return;
   const draw=()=>{ const o=byId[document.getElementById('tr-o').value], d=byId[document.getElementById('tr-d').value]; store.set('tr_'+trTab+'_o',o.id); store.set('tr_'+trTab+'_d',d.id);
     const out=document.getElementById('tr-out');
@@ -286,6 +291,7 @@ function renderTrocas(){
       ${p.alertas.map(a=>`<div class="callout" style="border-left-color:var(--g-mo);background:color-mix(in srgb,var(--g-mo) 8%,var(--folha))">${md(a)}</div>`).join('')}
       ${trocaSVG(p.plano)}
       <div class="cols2 small"><div><b>${esc(o.nome)}:</b> ${md((o.suspensao||{}).reducao||'')}</div><div><b>${esc(d.nome)}:</b> ${md((d.prescricao||{}).dose_inicial||'')}</div></div></div>`; };
-  document.getElementById('tr-o').onchange=draw; document.getElementById('tr-d').onchange=draw; draw();
+  const muda=()=>{ draw(); rotaGrava({de:document.getElementById('tr-o').value,para:document.getElementById('tr-d').value}); };
+  document.getElementById('tr-o').onchange=muda; document.getElementById('tr-d').onchange=muda; draw();
 }
 

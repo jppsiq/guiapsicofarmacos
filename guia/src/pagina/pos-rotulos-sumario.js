@@ -2,7 +2,7 @@
 (function(){
   var app=document.getElementById('app'); if(!app) return;
   function rotulos(){
-    app.querySelectorAll('table.itable,table.eqt,table.cmp').forEach(function(t){
+    app.querySelectorAll('table.itable,table.eqt').forEach(function(t){
       if(!t.classList.contains('empilha')) t.classList.add('empilha');
       var hs=t.tHead&&t.tHead.rows[0]?[].map.call(t.tHead.rows[0].cells,function(c){ var a=c.querySelector('a'); return (a||c).textContent.trim(); }):[];
       [].forEach.call(t.tBodies,function(b){ [].forEach.call(b.rows,function(r){ [].forEach.call(r.cells,function(c,i){
@@ -16,6 +16,7 @@
     var rot=toc.getAttribute('aria-label')==='Nesta ficha'||toc.closest('.ficha')?'Nesta ficha':'Nesta página';
     btn.innerHTML='<span class="ctoc-l">'+rot+'</span><b></b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
     var box=document.createElement('div'); box.className='toc-lista'; as.forEach(function(a){ box.appendChild(a); });
+    if(toc.querySelector('.toc-at')){ btn.classList.add('toc-mini'); btn.setAttribute('aria-label','Todas as seções'); }
     toc.appendChild(btn); toc.appendChild(box);
     var lab=btn.querySelector('b');
     function upd(){ var on=toc.querySelector('a.on')||as[0]; if(lab.textContent!==on.textContent) lab.textContent=on.textContent; }

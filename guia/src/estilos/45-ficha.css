@@ -56,6 +56,30 @@
 }
 @media (prefers-reduced-motion:no-preference){@media (max-width:900px){.toc.aberto .toc-lista{transform-origin:top center;will-change:transform,opacity}}}
 
+/* atalhos fixos do celular e botão de abrir tudo: .toc-at, .toc-tudo */
+.toc-at{display:none}
+.toc-tudo{order:1;margin:10px 0 0 2px;padding:6px 10px;border:0;background:none;color:var(--area-texto);font:500 .8125rem/1.35 var(--fonte-texto);text-align:left;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.toc-mini .ctoc-l,.toc-mini b{display:none}
+@media (max-width:900px){
+  .toc:has(.toc-at){display:flex;align-items:center;gap:4px}
+  .toc:has(.toc-at)>a{display:none}
+  .toc-tudo{display:none}
+  .toc-at{display:flex;flex:1;min-width:0;gap:4px}
+  .toc-at button{flex:1 1 auto;min-width:0;min-height:44px;padding:0 4px;border:1px solid var(--linha-forte);border-radius:8px;background:var(--folha);color:var(--tinta);font:500 .8125rem/1.2 var(--fonte-texto);white-space:nowrap;cursor:pointer}
+  .toc-at button.on{background:var(--area-12);border-color:var(--area-35);color:var(--area-forte);font-weight:600}
+  .toc .toc-mini{width:40px;flex:none;justify-content:center;padding:0;border-radius:8px}
+}
+@media (max-width:360px){
+  .toc:has(.toc-at),.toc-at{gap:3px}
+  .toc-at button{padding:0 1px;font-size:.75rem}
+  .toc .toc-mini{width:30px}
+}
+
+/* frase de resumo no título da seção recolhida: .fs-r */
+.fs-r{display:block;max-width:72ch;margin:4px 34px 0 calc(1.3rem + 10px);color:var(--grafite);font-size:.875rem;line-height:1.45}
+details.fsec[open]>summary>.fs-r{display:none}
+@media (max-width:700px){.fs-r{margin:2px 26px 0 0}}
+
 /* seções: .fsec */
 .fsec{scroll-margin-top:120px;background:var(--folha);border:1px solid var(--linha);border-radius:var(--r-card);padding:18px 22px;margin:12px 0;box-shadow:none}
 .fsec>h2{margin-bottom:12px;display:flex;align-items:baseline;gap:10px;font-family:var(--fonte-titulo);font-weight:600;letter-spacing:-.015em;font-size:1.375rem}
@@ -70,6 +94,7 @@ details.fsec{background:var(--folha);border:1px solid var(--linha);border-radius
 details.fsec>summary>h2 .num{border-radius:8px}
 @media (max-width:700px){
   details.fsec>summary{min-height:44px;display:flex;align-items:center}
+  details.fsec>summary:has(.fs-r){flex-direction:column;justify-content:center;align-items:flex-start}
   details.fsec>summary>h2{width:100%}
   details.fsec{padding:14px 16px}
   .fsec-d h2{margin-top:6px}
