@@ -234,7 +234,7 @@ function renderPsicoterapia(arg){
   // sumário e rolagem
   const toc=document.getElementById('toc');
   toc.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); irPara(document.getElementById('s-'+a.dataset.s), toc); }));
-  const secs=[...document.querySelectorAll('.ps-ficha .fsec')];
+  const secs=[...document.querySelectorAll('.ps-ficha .ps-resumo,.ps-ficha .fsec')];
   const onScroll=()=>{ let cur=secs[0].id; secs.forEach(s=>{ if(s.getBoundingClientRect().top<160) cur=s.id; }); toc.querySelectorAll('a').forEach(a=>{ const on='s-'+a.dataset.s===cur; a.classList.toggle('on',on); if(on&&window.innerWidth<900&&Date.now()-rolando>1000) centraChip(toc,a); }); };
   window.onscroll=onScroll; onScroll();
   document.title=m.nome+' · Psicoterapias · Guia de Psicofármacos';

@@ -224,7 +224,7 @@ function renderIntervencao(arg){
   };
   const toc=document.getElementById('toc');
   toc.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); const d=document.getElementById('s-'+a.dataset.s); if(d&&d.tagName==='DETAILS') d.open=true; irPara(d, toc); }));
-  const secs=[...document.querySelectorAll('.iv-ficha .fsec')];
+  const secs=[...document.querySelectorAll('.iv-ficha .ps-resumo,.iv-ficha .fsec')];
   const onScroll=()=>{ if(!secs.length) return; let cur=secs[0].id; secs.forEach(s=>{ if(s.getBoundingClientRect().top<160) cur=s.id; }); toc.querySelectorAll('a').forEach(a=>{ const on='s-'+a.dataset.s===cur; a.classList.toggle('on',on); if(on&&window.innerWidth<900&&Date.now()-rolando>1000) centraChip(toc,a); }); };
   window.onscroll=onScroll; onScroll();
   document.title=m.nome+' · Psiquiatria intervencionista · Guia de Psicofármacos';
