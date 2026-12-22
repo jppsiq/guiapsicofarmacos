@@ -10,3 +10,6 @@ Ponto de volta: commit `494e338`.
 6. **Comparação em tabela no celular**, com primeira coluna e nomes fixos e "Só as diferenças" (fármacos, psicoterapias e intervenções).
 
 As frases e os trechos saem dos campos já cadastrados; o conteúdo clínico não foi alterado. Únicos dados mudados: palavras de busca para a seção Dose em `dados/busca.json`.
+
+## Também corrigido
+- Rolagem horizontal de 8 px nas páginas com faixa de título quando a barra de rolagem é visível (Windows). Era anterior a esta etapa; `ferramentas/checa_barra.py` passa a testar.

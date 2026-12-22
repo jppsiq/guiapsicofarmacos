@@ -703,7 +703,7 @@ html.bx-tela-on,html.bx-tela-on body{overflow:hidden}
 .page-h .como[open]{padding:4px 14px 10px;background:var(--folha);border:1px solid var(--linha);border-radius:8px}
 .page-h h1{overflow-wrap:normal;hyphens:auto;-webkit-hyphens:auto;color:var(--tinta);font-family:var(--fonte-titulo);font-weight:600;font-size:2.125rem;line-height:1.15;letter-spacing:0;max-width:none;margin:0}
 .page-h::before{display:block;text-transform:none;letter-spacing:0;content:"\25CF\2002" var(--area-nome);margin:0 0 6px;color:var(--area-texto);font:600 .8125rem/1.3 var(--fonte-texto)}
-.page-h{position:relative;max-width:none;overflow:visible;margin:-22px calc(50% - 50vw) 22px;padding:22px calc(50vw - 50% + 16px) 20px;background:var(--area-6);color:var(--tinta);border:0;border-bottom:1px solid var(--area-35);border-radius:0;box-shadow:none}
+.page-h{position:relative;max-width:none;overflow:visible;margin:-22px calc(50% - var(--meia,50vw)) 22px;padding:22px calc(var(--meia,50vw) - 50% + 16px) 20px;background:var(--area-6);color:var(--tinta);border:0;border-bottom:1px solid var(--area-35);border-radius:0;box-shadow:none}
 .page-h p,.page-h .cond-res,.page-h .cond-res p{max-width:78ch;color:var(--grafite);font-size:1rem;margin:6px 0 0}
 .page-h a{color:var(--area-texto)}
 .page-h b,.page-h strong{color:var(--tinta)}
@@ -711,7 +711,7 @@ html.bx-tela-on,html.bx-tela-on body{overflow:hidden}
 .page-h .btn,.page-h .fchip{background:var(--folha);border:1px solid var(--linha-forte);color:var(--tinta);box-shadow:none}
 .page-h .btn:hover{border-color:var(--area)}
 .page-h .badge{background:var(--folha);border-color:var(--linha-forte);color:var(--tinta)}
-.page-h+nav.ps-sub,.page-h+.tabs{width:auto;max-width:none;display:flex;margin:0 calc(50% - 50vw) 22px;padding:0 calc(50vw - 50% + 12px);background:var(--area-6);border:0;border-bottom:1px solid var(--area-35);border-radius:0;box-shadow:none}
+.page-h+nav.ps-sub,.page-h+.tabs{width:auto;max-width:none;display:flex;margin:0 calc(50% - var(--meia,50vw)) 22px;padding:0 calc(var(--meia,50vw) - 50% + 12px);background:var(--area-6);border:0;border-bottom:1px solid var(--area-35);border-radius:0;box-shadow:none}
 .page-h:has(+.ps-sub),.page-h:has(+.tabs){margin-bottom:0;border-bottom:0;padding-bottom:12px}
 .page-h:has(>.ph-cam)::before{display:none}
 .page-h .ph-cam{display:flex;align-items:center;gap:6px;margin:0 0 6px;font:600 .8125rem/1.3 var(--fonte-texto);color:var(--area-texto)}
@@ -719,8 +719,8 @@ html.bx-tela-on,html.bx-tela-on body{overflow:hidden}
 .page-h .ph-cam a{text-decoration:none}
 .page-h .ph-cam a:hover{text-decoration:underline}
 @media (min-width:1272px){
-  .page-h{padding-inline:calc(50vw - 620px + 16px)}
-  .page-h+.tabs{padding-inline:calc(50vw - 620px + 12px)}
+  .page-h{padding-inline:calc(var(--meia,50vw) - 620px + 16px)}
+  .page-h+.tabs{padding-inline:calc(var(--meia,50vw) - 620px + 12px)}
 }
 @media (min-width:1100px){main:has(>.ctoc)>.page-h{grid-row:1;grid-column:1/-1}}
 @media (max-width:700px){
@@ -7181,6 +7181,11 @@ Object.assign(PE_FIG,{
 function vtRender(){ render(); }
 window.addEventListener('beforeprint',()=>document.documentElement.classList.add('imprimindo'));
 window.addEventListener('afterprint',()=>document.documentElement.classList.remove('imprimindo'));
+
+/* metade da largura útil: 50vw inclui a barra de rolagem visível (Windows, mouse no Mac) e fazia o cabeçalho passar da tela */
+{ const R=document.documentElement, mede=()=>R.style.setProperty('--meia',R.clientWidth/2+'px');
+  new ResizeObserver(mede).observe(R); mede();
+  window.addEventListener('beforeprint',()=>R.style.removeProperty('--meia')); window.addEventListener('afterprint',mede); }
 /* ---------- PÁGINA INICIAL: o que é o guia, pérola do dia e casos prontos ---------- */
 const PEROLAS=(()=>{ const l=[]; F.forEach(f=>arr((f.pratica||{}).perolas).forEach(t=>l.push({f,t}))); return l; })();
 let perolaI=null;
