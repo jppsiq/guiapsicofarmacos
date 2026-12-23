@@ -5,7 +5,7 @@
 :root[data-area="inicio"] .top .search{visibility:hidden}
 
 /* alto: .in-alto */
-.in-alto{--ia-f:#085C4B;margin:-22px calc(50% - var(--meia,50vw)) 0;padding:42px calc(var(--meia,50vw) - 50%) 104px;background:var(--ia-f);color:#fff;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:center}
+.in-alto{--ia-f:#085C4B;margin:-22px calc(50% - var(--meia,50vw)) 0;padding:42px calc(var(--meia,50vw) - 50%) 104px;background:var(--ia-f);color:#fff;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px;align-items:center}
 .in-alto h1{font-family:var(--fonte-titulo);font-weight:600;font-size:2.75rem;line-height:1.16;letter-spacing:0;color:#fff;margin:0 0 20px;max-width:14em;text-wrap:balance}
 .in-campo{position:relative}
 .in-campo>svg{position:absolute;left:18px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--grafite)}
@@ -19,9 +19,7 @@
 .in-exb{border:1px solid #5BA797;background:#0B7A64;color:#fff;border-radius:999px;min-height:36px;padding:4px 14px;font-size:.9375rem;cursor:pointer}
 .in-exb:hover{background:#0A6B58;border-color:#fff}
 .in-exb:focus-visible{outline:2px solid #fff;outline-offset:2px}
-.in-alto-p{--med-traco:#04372D;--med-vidro:#fff;--med-linha:2.4;display:grid;grid-template-columns:repeat(4,1fr);gap:10px 16px}
-.in-alto-p svg{width:100%;height:auto}
-.in-alto-p svg:nth-child(even){transform:translateY(22px)}
+.in-alto-p svg{display:block;width:100%;max-width:352px;height:auto;margin:-16px auto -14px}
 
 /* perguntas: .pq */
 .in-pqs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:-64px}
@@ -136,13 +134,14 @@ main .pq-n input:focus{outline:0}
   :root[data-area="inicio"] .top .brand{flex:1}
   :root[data-area="inicio"] .top .brand span{display:block}
   :root[data-area="inicio"] .top .brand b{font-size:1.0625rem}
-  .in-alto{grid-template-columns:minmax(0,1fr);gap:16px;padding-top:20px;padding-bottom:82px}
-  .in-alto h1{font-size:1.9375rem;margin-bottom:14px}
-  .in-alto-p{order:-1;grid-template-columns:repeat(8,1fr);gap:4px}
-  .in-alto-p svg:nth-child(even){transform:none}
+  /* no celular o desenho fica ao lado do título */
+  .in-alto{display:block;position:relative;padding-top:24px;padding-bottom:82px}
+  .in-alto h1{font-size:1.8125rem;margin:0 128px 20px 0;min-height:104px;display:flex;align-items:center}
+  .in-alto-p{position:absolute;top:20px;right:12px;width:126px}
+  .in-alto-p svg{margin:0}
   .in-campo input{height:54px}
   /* no celular as perguntas passam de lado; a ponta da próxima fica à mostra */
-  .in-pqs{display:flex;gap:12px;margin:-58px -16px 0;padding:0 16px 4px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 16px;scrollbar-width:none;overscroll-behavior-x:contain}
+  .in-pqs{position:relative;z-index:1;display:flex;gap:12px;margin:-58px -16px 0;padding:0 16px 4px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 16px;scrollbar-width:none;overscroll-behavior-x:contain}
   .in-pqs::-webkit-scrollbar{display:none}
   .pq{flex:0 0 min(86%,330px);scroll-snap-align:start}
   .pq-c{padding:12px 16px 16px}

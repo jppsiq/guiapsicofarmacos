@@ -66,14 +66,13 @@ function renderInicio(){
   if(PQ.eq[1]===null) PQ.eq[1]=eqTabela(PQ.eq[0]).itens.find(x=>x.id===PQ.eq[0]).dose;
   const rec=bxRecentes(5), fav=bxFavoritos(5);
   const EXEMPLOS=['lítio renal','clozapina e fluvoxamina','QTc','insônia','diazepam 10 mg'];
-  const ALTO=['fluoxetina','clonazepam','quetiapina','lisdexanfetamina','alprazolam','valproato','fluvoxamina','venlafaxina'].filter(i=>byId[i]);
   const AREAS=[['condicoes','Condições',`${Object.keys(COND).length}, com diagnóstico, tratamento e seguimento`,'cer_lateral'],['psicoterapias','Psicoterapias',`${PSM.length} abordagens, com técnicas e folhas`,'terapia'],['intervencoes','Intervenções',`${typeof IVM!=='undefined'?IVM.length:0}, da ECT à cetamina`,'emt'],['psicoeducacao','Psicoeducação',`${PE_N} fichas para pacientes e famílias`,'orientar']];
   const item=x=>`<a class="in-it" href="${x.h}">${x.r.f?pqPilula(x.r.f.id):`<span class="in-pt" style="--cc:var(--ar-${BX_ICONE[x.r.k]||'sobre'})"></span>`}<span>${esc(x.r.t)}</span></a>`;
   const faixa=(t,l,mais)=>l.length?`<section class="in-cont"><h2>${t}</h2><div class="in-its">${l.map(item).join('')}${mais||''}</div></section>`:'';
   M.innerHTML=`<section class="in-alto"><div class="in-alto-t"><h1>O que você precisa decidir agora?</h1>
     <div class="search in-campo" role="search">${I.search}<input id="hq" type="search" placeholder="${window.innerWidth<600?'Buscar no guia':'Fármaco, condição, efeito adverso ou técnica'}" autocomplete="off" aria-label="Buscar no guia" enterkeyhint="search"><kbd class="bx-k" aria-hidden="true">/</kbd></div>
     <div class="in-ex" role="group" aria-label="Exemplos de busca">${EXEMPLOS.map(q=>`<button type="button" class="in-exb" data-exq="${esc(q)}">${esc(q)}</button>`).join('')}</div></div>
-    <div class="in-alto-p" aria-hidden="true">${ALTO.map(i=>pillSVG(apPrincipal(byId[i]),1)).join('')}</div></section>
+    <div class="in-alto-p" aria-hidden="true">${capaSVG()}</div></section>
   <div class="in-pqs">${Object.keys(PQ_D).map(pqCartao).join('')}</div>
   ${faixa('Continuar',rec)}${faixa('Favoritos',fav,[...S.fav].length>fav.length?'<a class="in-it in-mais" href="#favoritos">Ver todos</a>':'')}
   <section class="in-sec"><h2 class="in-h">Explorar o guia</h2><div class="in-areas">${AREAS.map(([k,t,d,c])=>`<a class="ia ia-${k}" href="#${k}"><b>${t}</b><small>${d}</small><span class="ia-d" aria-hidden="true">${cena(c,{max:400})}</span></a>`).join('')}</div></section>
