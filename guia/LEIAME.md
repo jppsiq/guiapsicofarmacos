@@ -62,7 +62,7 @@ A variável de ambiente `GUIA_VERSAO` fixa o nome do cache do service worker; se
 - `46-cenas.js`: `cena(nome, {marcas, extra, corte, max, alt})` mostra um desenho com números; `cnLeg` faz a legenda; `cnDuo` põe os dois lado a lado (um embaixo do outro no celular). `cnCols`, `cnPassos`, `cnBarras`, `cnCadeia` e `cnDuas` cobrem cartões, etapas, barras no tempo, cadeias e gráficos em duas larguras.
 - `45-figuras-em-pe.js`: figuras feitas com `FG` ganham sozinhas a versão do celular (`.fg-cel`), em blocos de texto.
 - `48-figuras-paciente.js`: figuras do material do paciente e os ícones (`PIC`). `49-figuras-condicoes.js`: ciclos das dependências, mapa do corpo da ficha e ilustração de abertura de cada área.
-- Sinais clínicos (toxíndromes, catatonia, extrapiramidais) estão em `FIG_CLINICA`, fora do ar até a conferência do autor: para publicar, trocar `CLINICA_CONFERIDA` para `true` em `49-figuras-condicoes.js`.
+- Sinais clínicos (toxíndromes, catatonia, extrapiramidais) estão em `FIG_CLINICA`, em `49-figuras-condicoes.js`; conferidos pelo autor e publicados em 22/12/2026. `CLINICA_CONFERIDA=false` tira todos do ar.
 - Folhas de exercício: `MT_CENA`, em `16-materiais-motor.js`, escolhe o desenho pelo assunto; ele só entra se não custar uma página a mais.
 - Conferir: `python3 ferramentas/checa_figuras.py 390` e `python3 ferramentas/checa_figuras.py 1280 escuro`.
 
