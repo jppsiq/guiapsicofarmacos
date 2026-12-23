@@ -5,10 +5,9 @@ function perolaHTML(){
   if(!PEROLAS.length) return '';
   if(perolaI===null) perolaI=Math.floor(Date.now()/864e5)%PEROLAS.length;
   const {f,t}=PEROLAS[perolaI];
-  return `<span class="pl-k">Pérola</span><span class="pl-t">${md(t)} <a href="#ficha-${f.id}">${esc(f.nome)}</a></span><button type="button" class="pl-outra" data-perola="1">Outra</button>`;
+  return `<p class="pl-t"><b>Pérola do dia.</b> ${md(t)} <a href="#ficha-${f.id}">${esc(f.nome)}</a></p><button type="button" class="pl-outra" data-perola="1">Outra pérola</button>`;
 }
 const CASOS_CMP=[['Sertralina × escitalopram',['sertralina','escitalopram']],['Olanzapina × aripiprazol × quetiapina',['olanzapina','aripiprazol','quetiapina']],['Clonazepam × alprazolam × lorazepam',['clonazepam','alprazolam','lorazepam']],['Lítio × valproato × lamotrigina',['litio','valproato','lamotrigina']]];
-function inicioExtra(){ return ''; }
 document.addEventListener('click',e=>{
   const p=e.target.closest('[data-perola]');
   if(p){ if(PEROLAS.length>1){ let k; do{ k=Math.floor(Math.random()*PEROLAS.length); }while(k===perolaI); perolaI=k; } const el=document.getElementById('perola'); if(el){ el.innerHTML=perolaHTML(); } return; }

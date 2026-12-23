@@ -189,7 +189,7 @@ function bxTela(abrir){
   setTimeout(()=>{ i.focus(); i.dispatchEvent(new Event('input')); },30);
 }
 /* abre a busca: / e Ctrl K ou Cmd K */
-function bxAbreBusca(){ if(window.innerWidth<768){ bxTela(true); return; } const q=document.getElementById('q'); if(q){ q.focus(); q.select(); } }
+function bxAbreBusca(){ if(window.innerWidth<768){ bxTela(true); return; } const q=document.getElementById('hq')||document.getElementById('q'); if(q){ q.focus(); q.select(); } }
 document.addEventListener('keydown',e=>{
   const k=(e.key||'').toLowerCase(); const emCampo=/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement||{}).tagName||'')||(document.activeElement&&document.activeElement.isContentEditable);
   if((e.ctrlKey||e.metaKey)&&k==='k'){ e.preventDefault(); e.stopImmediatePropagation(); bxAbreBusca(); }

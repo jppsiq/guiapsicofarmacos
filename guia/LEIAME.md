@@ -117,3 +117,7 @@ Em `ferramentas/` (Python 3 com Playwright e Chrome): `checa.py URL` confere as 
 - `marcadores` usados pelo motor: imao_irreversivel, imao_reversivel, inibidor_mao_outro, simpaticomimetico, agonista_opioide, antagonista_opioide, antagonista_d2, agonista_dopaminergico, colinergico, triptano, alcool, aine, anticoagulante, betabloqueador, eleva_litio, reduz_litio, hiponatremia, hipocalemia, bradicardia, mielotoxico, janela_estreita, substrato_sensivel, contraceptivo, carbapenemico, indutor_forte, inibidor_3a4_forte, inibidor_1a2_forte, inibidor_2d6_forte.
 - `efeito_aumento` e `efeito_reducao`: frase curta exibida quando outro fármaco eleva ou reduz os níveis deste.
 - Pares em `interacoes-pares.json` aceitam listas no seletor (`id:a,b,c`), `canal` (mecanismo exibido no verificador) e `pk: true` quando descrevem interação farmacocinética; nesse caso substituem o alerta farmacocinético automático do mesmo par.
+
+## Página inicial
+
+`src/app/06-inicio.js` e `src/estilos/35-inicio.css`. As seis perguntas estão em `PQ_D`: cada uma tem `frase` (a pergunta, com os campos feitos por `pqSel`) e `resp` (a resposta). As respostas usam as mesmas funções da busca, do verificador, das equivalências e das trocas; para corrigir uma resposta, corrija o dado ou a regra, não a página. `PQ` guarda o par mostrado ao abrir. `PQ_AUTO` e `PQ_FAM` dizem quem responde cada escala. "Continuar" e "Favoritos" só aparecem quando há o que mostrar.
