@@ -255,10 +255,10 @@ fs.writeFileSync(path.join(W, 'sw.js'), sw);
 // ---------- arquivo único (abre sem internet; escalas e fontes vêm do site) ----------
 const SITE = 'https://guiapsicofarmacos.vercel.app/';
 const b64 = f => fs.readFileSync(path.join(R, 'src/icones', f)).toString('base64');
-const ico32 = 'data:image/png;base64,' + b64('icon32.png'), ico180 = 'data:image/png;base64,' + b64('icon180.png');
+const ico32 = 'data:image/png;base64,' + b64('marca32.png'), ico180 = 'data:image/png;base64,' + b64('marca180.png');
 const unico = preencher(pag('index.molde.html'), { ...blocos, PRE: `window.ESCALAS_URL='${SITE}escalas.html';`, POS_SW: '' })
   .replace('<link rel="manifest" href="manifest.webmanifest">\n', '')
-  .replace('href="icones/icon32.png"', `href="${ico32}"`).replace('href="icones/icon180.png"', `href="${ico180}"`)
+  .replace('href="icones/marca32.png"', `href="${ico32}"`).replace('href="icones/marca180.png"', `href="${ico180}"`)
   .replace('href="fontes/fontes.css"', `href="${SITE}fontes/fontes.css"`).split('href="fontes/').join(`href="${SITE}fontes/`);
 fs.writeFileSync(path.join(R, 'dist/guia-psicofarmacos.html'), unico);
 const art = unico.replace(/^[\s\S]*?<title>/, '<title>').replace(/<\/head>\n<body>\n/, '').replace(/\n<\/body>\n<\/html>\n$/, '\n');
