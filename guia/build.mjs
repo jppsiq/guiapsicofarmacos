@@ -158,6 +158,9 @@ const psicoterapias = {
   decisao: rd('dados/psicoterapias/_decisao.json'),
 };
 const busca = rd('dados/busca.json');
+// cenas desenhadas (pessoas, cérebro, neurônio): medidas na página, traço em arquivo à parte
+const cenas = rd('dados/figuras/cenas.json');
+const fluxos = rd('dados/intervencoes/fluxos.json');
 const referencias = rd('dados/referencias.json');
 const intervencoes = {
   indice: rd('dados/intervencoes/_indice.json'),
@@ -165,13 +168,11 @@ const intervencoes = {
   decisao: rd('dados/intervencoes/_decisao.json'),
   fichas: lerPasta('dados/intervencoes/fichas').map(a => rd('dados/intervencoes/fichas/' + a)),
 };
-const figurasIntervencoes = Object.fromEntries(lerPasta('dados/intervencoes/figuras', a => a.endsWith('.svg'))
-  .map(a => [a.replace(/\.svg$/, ''), fs.readFileSync(path.join(R, 'dados/intervencoes/figuras', a), 'utf8')]));
 { const idsPs = new Set(psicoterapias.modulos.map(m => m.id)); if (idsPs.size !== psicoterapias.modulos.length) erros.push('psicoterapias: id de módulo repetido');
   const idsIv = new Set(intervencoes.fichas.map(m => m.id)); if (idsIv.size !== intervencoes.fichas.length) erros.push('intervencoes: id de ficha repetido'); }
 if (erros.length) { console.error('ERROS:\n' + erros.join('\n')); process.exit(1); }
 
-const dados = { meta, classes, farmacos, equivalencias, trocas, pares, clinicos, condicoes, psicoeducacao, psicoterapias, busca, referencias };
+const dados = { meta, classes, farmacos, equivalencias, trocas, pares, clinicos, condicoes, psicoeducacao, psicoterapias, busca, referencias, cenas, fluxos };
 // dentro de <script>, "</" vira "<\/" para não fechar a tag
 const emScript = o => JSON.stringify(o).replace(/<\//g, '<\\/');
 const lerJunto = dir => lerPasta(dir, a => /\.(css|js)$/.test(a)).map(a => fs.readFileSync(path.join(R, dir, a), 'utf8')).join('');
@@ -180,7 +181,7 @@ const js = lerJunto('src/app');
 const pag = a => fs.readFileSync(path.join(R, 'src/pagina', a), 'utf8');
 const preencher = (molde, m) => molde.replace(/\{\{([A-Z_]+)\}\}/g, (x, k) => { if (!(k in m)) throw new Error('marcador sem valor: ' + k); return m[k]; });
 const blocos = {
-  CSS: css, DADOS: emScript(dados), DADOS_INTERVENCOES: emScript(intervencoes), FIGURAS_INTERVENCOES: emScript(figurasIntervencoes),
+  CSS: css, DADOS: emScript(dados), DADOS_INTERVENCOES: emScript(intervencoes),
   PRE: pag('pre-escalas-url.js'), JS: js, POS_ROTULOS: pag('pos-rotulos-sumario.js'), POS_SW: pag('pos-service-worker.js'),
   FONTES: '<link rel="stylesheet" href="fontes/fontes.css">', PRE_AREAS: '',
 };
@@ -202,13 +203,15 @@ const areas = {
   condicoes: Object.fromEntries(Object.entries(condicoes).map(([g, c]) => [g, omit(c, COND_LEVE)])),
   psicoeducacao: Object.fromEntries(Object.entries(psicoeducacao).map(([g, l]) => [g, Object.fromEntries(l.map(s => [s.id, omit(s, PE_LEVE)]))])),
   psicoterapias: { decisao: psicoterapias.decisao, modulos: Object.fromEntries(psicoterapias.modulos.map(m => [m.id, omit(m, PSI_LEVE)])) },
-  intervencoes: { fichas: Object.fromEntries(intervencoes.fichas.map(m => [m.id, omit(m, IV_LEVE)])), figuras: figurasIntervencoes },
+  intervencoes: { fichas: Object.fromEntries(intervencoes.fichas.map(m => [m.id, omit(m, IV_LEVE)])) },
+  figuras: Object.fromEntries(Object.entries(cenas).map(([k, c]) => [k, c.s])),
 };
 const hash = s => crypto.createHash('sha256').update(s).digest('hex').slice(0, 10);
 const areaArq = {};
 const areaTxt = Object.fromEntries(Object.entries(areas).map(([k, v]) => { const t = JSON.stringify(v); areaArq[k] = `dados/${k}.${hash(t)}.json`; return [k, t]; }));
 const dadosLeve = { ...dados,
   meta: { ...meta, areas: areaArq },
+  cenas: Object.fromEntries(Object.entries(cenas).map(([k, c]) => [k, pick(c, ['w', 'h', 'p'])])),
   farmacos: farmacos.map(f => omit(f, ['stahl'])),
   condicoes: Object.fromEntries(Object.entries(condicoes).map(([g, c]) => [g, pick(c, COND_LEVE)])),
   psicoeducacao: Object.fromEntries(Object.entries(psicoeducacao).map(([g, l]) => [g, l.map(s => pick(s, PE_LEVE))])),
@@ -217,8 +220,7 @@ const dadosLeve = { ...dados,
 const intervencoesLeve = { ...intervencoes, fichas: intervencoes.fichas.map(m => leveMod(m, IV_LEVE)) };
 const fontesCss = fs.readFileSync(path.join(R, 'src/fontes/fontes.css'), 'utf8');
 const preFontes = p => ['ibm-plex-sans-latin-400-normal', 'ibm-plex-sans-latin-600-normal', 'ibm-plex-serif-latin-600-normal'].map(f => `<link rel="preload" href="${p}${f}.woff2" as="font" type="font/woff2" crossorigin>`).join('\n');
-const figDecisao = new Set(JSON.stringify(intervencoes.decisao).match(/"figura":"[^"]+"/g)?.map(x => x.slice(10, -1)) || []);
-const blocosWeb = { ...blocos, DADOS: emScript(dadosLeve), DADOS_INTERVENCOES: emScript(intervencoesLeve), FIGURAS_INTERVENCOES: emScript(pick(figurasIntervencoes, [...figDecisao])),
+const blocosWeb = { ...blocos, DADOS: emScript(dadosLeve), DADOS_INTERVENCOES: emScript(intervencoesLeve),
   FONTES: preFontes('fontes/') + '\n<style>' + fontesCss.replace(/url\("/g, 'url("fontes/') + '</style>',
   // começa a baixar, junto com a página, o arquivo da área que a primeira tela vai pedir
   PRE_AREAS: `<script>(function(){var A=${JSON.stringify(areaArq)},h=location.hash.slice(1),a=/^ficha-/.test(h)?'stahl':/^condicao-/.test(h)?'condicoes':/^(psicoterapia-|psicoterapias-|referencias)/.test(h)?'psicoterapias':/^(intervencao-|intervencoes-)/.test(h)?'intervencoes':/^(psico-|material-psico-|psicoeducacao)/.test(h)?'psicoeducacao':'';if(a&&A[a]){var l=document.createElement('link');l.rel='preload';l.as='fetch';l.crossOrigin='anonymous';l.href=A[a];document.head.appendChild(l);}})();</script>` };

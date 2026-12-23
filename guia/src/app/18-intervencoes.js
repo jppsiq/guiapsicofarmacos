@@ -5,7 +5,8 @@
    =================================================================== */
 const ivJSON = id => { try{ return JSON.parse(document.getElementById(id).textContent); }catch(e){ return {}; } };
 const IVD = ivJSON('dados-intervencoes');
-const IVFIG = ivJSON('figuras-intervencoes');
+/* cada figura é uma função que devolve HTML com o desenho e a legenda (47-figuras-intervencoes.js) */
+const IVFIG = {};
 const IVX = IVD.indice || {};
 const IVM = (()=>{ const todas=arr(IVD.fichas), ord=arr(IVX.ordem); const l=ord.map(id=>todas.find(f=>f.id===id)).filter(Boolean); return l.concat(todas.filter(f=>!ord.includes(f.id))); })();
 const IVid = Object.fromEntries(IVM.map(m=>[m.id,m]));
@@ -42,11 +43,10 @@ const ivL = (l,cls) => arr(l).length?`<ul${cls?` class="${cls}"`:''}>${arr(l).ma
 const ivRefs = (m,ids) => arr(ids).map(id=>{ const k=arr(m.referencias).findIndex(r=>r.id===id); return k<0?'':`<a class="ps-rf" href="#intervencao-${m.id}--r-${id}" data-ref="${id}" title="${esc(String(m.referencias[k].ref).slice(0,150))}">[${k+1}]</a>`; }).join('');
 const ivStatus = s => s?`<span class="ub iv-st st-${esc(s)}">${esc(IV_STATUS[s]||s)}</span>`:'';
 
-/* figuras: SVG embutido, com as cores do tema */
+/* figuras */
 function ivFig(id,leg,fonte){
-  const svg=IVFIG[id]; if(!svg) return '';
-  const w=+((svg.match(/viewBox="0 0 (\d+)/)||[])[1]||680);
-  return `<figure class="iv-fig" id="fig-${esc(id)}"><div class="iv-fig-s"><div class="iv-fig-i${w<=460?' estreita':''}">${svg}</div></div><figcaption>${md(leg||'')}${fonte?` <span class="iv-fonte">Fonte dos parâmetros: ${md(fonte)}</span>`:''}</figcaption></figure>`;
+  const fn=IVFIG[id]; if(!fn) return '';
+  return `<figure class="il-fig iv-fig" id="fig-${esc(id)}"><div class="il-fig-s">${fn()}</div><figcaption>${md(leg||'')}${fonte?` <span class="iv-fonte">Fonte dos parâmetros: ${md(fonte)}</span>`:''}</figcaption></figure>`;
 }
 const ivFigs = (m,sec) => arr(m.figuras).filter(f=>f.secao===sec&&!f.inline).map(f=>ivFig(f.id,f.legenda,f.fonte)).join('');
 const ivFigId = (m,id) => { const f=arr(m.figuras).find(x=>x.id===id); return f?ivFig(f.id,f.legenda,f.fonte):''; };
@@ -316,7 +316,7 @@ function ivRenderFiguras(){
   const dec=IV_DEC.filter(d=>d.figura).map(d=>{ usadas.add(d.figura); return `<div class="iv-gal"><code>${esc(d.figura)}</code>${ivFig(d.figura,d.figura_legenda,d.figura_fonte)}</div>`; }).join('');
   const com=arr(IVD.compartilhados).filter(c=>c.figura).map(c=>{ usadas.add(c.figura); return `<div class="iv-gal"><code>${esc(c.figura)}</code>${ivFig(c.figura,c.figura_legenda,c.figura_fonte)}</div>`; }).join('');
   const soltas=Object.keys(IVFIG).filter(id=>!usadas.has(id));
-  M.innerHTML=`<div class="page-h"><h1>Biblioteca de figuras</h1><p>${Object.keys(IVFIG).length} figuras vetoriais da seção de Psiquiatria intervencionista.</p></div>${ivNav('')}${blocos}${dec||com?`<section class="iv-grupo"><h2 class="sec">Fluxogramas e blocos comuns</h2>${dec}${com}</section>`:''}${soltas.length?`<section class="iv-grupo"><h2 class="sec">Sem uso em fichas</h2>${soltas.map(id=>`<div class="iv-gal"><code>${esc(id)}</code>${ivFig(id,id)}</div>`).join('')}</section>`:''}`;
+  M.innerHTML=`<div class="page-h"><h1>Biblioteca de figuras</h1><p>${Object.keys(IVFIG).length} figuras da seção de Psiquiatria intervencionista.</p></div>${ivNav('')}${blocos}${dec||com?`<section class="iv-grupo"><h2 class="sec">Fluxogramas e blocos comuns</h2>${dec}${com}</section>`:''}${soltas.length?`<section class="iv-grupo"><h2 class="sec">Sem uso em fichas</h2>${soltas.map(id=>`<div class="iv-gal"><code>${esc(id)}</code>${ivFig(id,id)}</div>`).join('')}</section>`:''}`;
   document.title='Figuras · Psiquiatria intervencionista';
 }
 

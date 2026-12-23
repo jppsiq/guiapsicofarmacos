@@ -8,7 +8,7 @@ No terminal, dentro da pasta `guia`: `node build.mjs` (Node.js 18 ou superior). 
 O build valida os dados e gera:
 
 - `dist/web/`: o site publicado (`index.html`, `escalas.html`, `sw.js`, `manifest.webmanifest`, `dados/`, `fontes/`, `icones/`). É esta pasta que vai para o ar; depois do build, faça commit e push na branch principal.
-  - `dados/<área>.<código>.json`: o detalhe de cada área (notas do Stahl, condições, psicoeducação, psicoterapias, intervenções e suas figuras), separado da página para ela abrir rápido. O código muda quando o conteúdo muda. A página traz o essencial (fármacos, nomes, índices da busca) e baixa cada área na primeira vez que ela é aberta; o service worker guarda tudo para uso sem internet. Quais campos ficam na página e quais vão para a área está no `build.mjs` (listas `PSI_LEVE`, `IV_LEVE`, `PE_LEVE`, `COND_LEVE`, `MAT_LEVE`); se um campo novo for usado numa lista, no início ou na busca, ele precisa entrar nessas listas. `ferramentas/compara_areas.py` mostra se alguma página ficou diferente.
+  - `dados/<área>.<código>.json`: o detalhe de cada área (notas do Stahl, condições, psicoeducação, psicoterapias, intervenções e os desenhos), separado da página para ela abrir rápido. O código muda quando o conteúdo muda. A página traz o essencial (fármacos, nomes, índices da busca) e baixa cada área na primeira vez que ela é aberta; o service worker guarda tudo para uso sem internet. Quais campos ficam na página e quais vão para a área está no `build.mjs` (listas `PSI_LEVE`, `IV_LEVE`, `PE_LEVE`, `COND_LEVE`, `MAT_LEVE`); se um campo novo for usado numa lista, no início ou na busca, ele precisa entrar nessas listas. `ferramentas/compara_areas.py` mostra se alguma página ficou diferente.
 - `dist/guia-psicofarmacos.html`: o guia inteiro em um só arquivo, com todos os dados embutidos, que abre sem internet (as escalas e as fontes vêm do site).
 - `dist/artifact.html`: a mesma página sem o esqueleto `<html>`.
 
@@ -49,11 +49,22 @@ A variável de ambiente `GUIA_VERSAO` fixa o nome do cache do service worker; se
   - `complementos/*.json`: camada clínica mesclada às fichas no build (resumo, quando escolher, quando evitar, comparações, pérolas e erros extras, marcadores e textos de risco de interação).
   - `meta.json`: texto da página Sobre e data de revisão.
   - `psicoterapias/`: aba Psicoterapias. `_indice.json` (famílias, formatos, SUS, tipos de combinação, filtros e ordem), `_decisao.json` ("Qual indicar?") e `modulos/NN-id.json`, um arquivo por abordagem (o número define a ordem).
-  - `intervencoes/`: Psiquiatria intervencionista. `_indice.json`, `_compartilhados.json`, `_decisao.json`, `fichas/NN-id.json` (uma por intervenção) e `figuras/*.svg` (figuras das fichas, uma por arquivo).
+  - `intervencoes/`: Psiquiatria intervencionista. `_indice.json`, `_compartilhados.json`, `_decisao.json`, `fichas/NN-id.json` (uma por intervenção) e `fluxos.json` (fluxogramas de decisão: início, perguntas com a resposta para "sim", passos, fim e nota). As outras figuras são desenhadas em `src/app/47-figuras-intervencoes.js`.
+  - `figuras/cenas.json`: desenhos de pessoas, cérebro e neurônio em traço (largura, altura, SVG e pontos de referência). No site publicado, só as medidas vão na página; o traço chega pela área `figuras`. É gerado por `ferramentas/cenas/` (ver o LEIAME de lá).
   - `busca.json`: dicionário da busca (sinônimos, siglas de fármacos, fármacos sem ficha no guia, populações, seções das fichas e atalhos).
   - `referencias.json`: catálogo de referências das fichas de fármacos.
   - Fontes das fichas: a referência do Stahl é acrescentada pelo build só quando ainda não está na lista `fontes` da ficha.
 - `build.mjs`: gera o site a partir dos dados e da interface.
+
+## Figuras
+
+- Um traço só: contorno escuro na cor da área, preenchimento em dois tons claros, âmbar para o que o olho deve seguir. Vermelho, laranja e verde ficam para gravidade (e para o semáforo do paciente).
+- `46-cenas.js`: `cena(nome, {marcas, extra, corte, max, alt})` mostra um desenho com números; `cnLeg` faz a legenda; `cnDuo` põe os dois lado a lado (um embaixo do outro no celular). `cnCols`, `cnPassos`, `cnBarras`, `cnCadeia` e `cnDuas` cobrem cartões, etapas, barras no tempo, cadeias e gráficos em duas larguras.
+- `45-figuras-em-pe.js`: figuras feitas com `FG` ganham sozinhas a versão do celular (`.fg-cel`), em blocos de texto.
+- `48-figuras-paciente.js`: figuras do material do paciente e os ícones (`PIC`). `49-figuras-condicoes.js`: ciclos das dependências, mapa do corpo da ficha e ilustração de abertura de cada área.
+- Sinais clínicos (toxíndromes, catatonia, extrapiramidais) estão em `FIG_CLINICA`, fora do ar até a conferência do autor: para publicar, trocar `CLINICA_CONFERIDA` para `true` em `49-figuras-condicoes.js`.
+- Folhas de exercício: `MT_CENA`, em `16-materiais-motor.js`, escolhe o desenho pelo assunto; ele só entra se não custar uma página a mais.
+- Conferir: `python3 ferramentas/checa_figuras.py 390` e `python3 ferramentas/checa_figuras.py 1280 escuro`.
 
 ## Como editar
 

@@ -25,7 +25,8 @@ function juntaArea(a,x){
   else if(a==='condicoes'){ const DC=D.condicoes||(D.condicoes={}); Object.entries(x).forEach(([g,v])=>{ DC[g]=Object.assign(DC[g]||{},v); }); }
   else if(a==='psicoeducacao') Object.entries(x).forEach(([g,o])=>arr((D.psicoeducacao||{})[g]).forEach(s=>{ if(o[s.id]) Object.assign(s,o[s.id]); }));
   else if(a==='psicoterapias'){ arr((D.psicoterapias||{}).modulos).forEach(m=>{ const v=x.modulos[m.id]; if(v) juntaObj(m,v); }); if(x.decisao&&D.psicoterapias) D.psicoterapias.decisao=x.decisao; }
-  else if(a==='intervencoes'){ const fs=(typeof IVM!=='undefined')?IVM:[]; fs.forEach(m=>{ const v=x.fichas[m.id]; if(v) juntaObj(m,v); }); if(typeof IVFIG!=='undefined') Object.assign(IVFIG,x.figuras||{}); }
+  else if(a==='intervencoes'){ const fs=(typeof IVM!=='undefined')?IVM:[]; fs.forEach(m=>{ const v=x.fichas[m.id]; if(v) juntaObj(m,v); }); }
+  else if(a==='figuras'){ Object.entries(x).forEach(([k,t])=>{ if(D.cenas&&D.cenas[k]) D.cenas[k].s=t; }); }
   if(typeof MT_CACHE!=='undefined') MT_CACHE.clear();
 }
 /* áreas de que cada rota precisa antes de desenhar */
@@ -40,7 +41,7 @@ function areasDaRota(r){
   if(v==='psicoterapias') return sub?['psicoterapias']:[];
   if(v==='intervencoes') return sub?['intervencoes']:[];
   if(v==='material'){ if(arg.startsWith('psico-')) return ['psicoeducacao']; if(arg.startsWith('farmaco-')) return [];
-    return (typeof IVid!=='undefined'&&IVid[sub])?['intervencoes']:['psicoterapias']; }
+    return (typeof IVid!=='undefined'&&IVid[sub])?['intervencoes','figuras']:['psicoterapias','figuras']; }
   return [];
 }
 /* tela de espera e de erro enquanto a área chega */

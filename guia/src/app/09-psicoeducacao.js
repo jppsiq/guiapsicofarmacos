@@ -223,8 +223,8 @@ Object.assign(PE_FIG, {
 function peBloco2(b){
   const T=b.titulo?`<h3>${esc(b.titulo)}</h3>`:''; const I=b.texto?`<p>${md(b.texto)}</p>`:'';
   switch(b.tipo){
-    case 'figura': return PE_FIG[b.figura]?`<section class="pe-b">${T}<figure class="pe-fig">${PE_FIG[b.figura]()}${b.legenda?`<figcaption>${md(b.legenda)}</figcaption>`:''}</figure></section>`:'';
-    case 'ciclo': return `<section class="pe-b">${T}${I}<figure class="pe-fig">${cicloSVG(arr(b.itens),b.nome||b.titulo||'O ciclo')}</figure></section>`;
+    case 'figura': return PE_FIG[b.figura]?`<section class="pe-b">${T}<figure class="pe-fig" aria-label="${esc(b.titulo||'Ilustração')}">${PE_FIG[b.figura]()}${b.legenda?`<figcaption>${md(b.legenda)}</figcaption>`:''}</figure></section>`:'';
+    case 'ciclo': return `<section class="pe-b">${T}${I}<figure class="pe-fig" aria-label="${esc(b.nome||b.titulo||'O ciclo')}"><div class="fg-pc">${cicloSVG(arr(b.itens),b.nome||b.titulo||'O ciclo')}</div><div class="fg-cel"><div class="fp">${FP.ciclo({it:arr(b.itens),o:{}})}</div></div></figure></section>`;
     case 'fluxo': return `<section class="pe-b">${T}${I}<ol class="pe-fluxo">${arr(b.itens).map((x,i)=>{ const o=typeof x==='string'?{t:x}:x; return `<li><div class="pf-box${o.alerta?' al':''}">${o.icone?peIcon(o.icone):''}<div><b>${md(o.t||'')}</b>${o.d?`<p>${md(o.d)}</p>`:''}</div></div>${o.sim||o.nao?`<div class="pf-dec">${o.sim?`<span class="pf-s">Sim: ${md(o.sim)}</span>`:''}${o.nao?`<span class="pf-n">Não: ${md(o.nao)}</span>`:''}</div>`:''}</li>`; }).join('')}</ol></section>`;
     case 'linha_tempo': return `<section class="pe-b">${T}${I}<ol class="pe-lt" style="--n:${arr(b.itens).length}">${arr(b.itens).map(x=>`<li><span class="lt-q">${esc(x.quando||'')}</span><span class="lt-p"></span><span class="lt-t">${md(x.o_que||'')}</span></li>`).join('')}</ol></section>`;
     case 'escala': { const it=arr(b.itens), n=it.length; const num=x=>{ const m=String(x.nivel||'').replace(',','.').match(/[-+]?\d+(\.\d+)?/); return m?parseFloat(m[0]):NaN; }; const vs=it.map(num); const ok=vs.every(v=>!isNaN(v)); const mn=Math.min(...vs), mx=Math.max(...vs); const sent=b.sentido||'alto_ruim';
@@ -267,7 +267,7 @@ function peBloco(b){
   }
 }
 function peFolha(g,s){
-  const fig=s.figura&&PE_FIG[s.figura]?`<figure class="pe-fig">${PE_FIG[s.figura]()}${s.figura_legenda?`<figcaption>${md(s.figura_legenda)}</figcaption>`:''}</figure>`:'';
+  const fig=s.figura&&PE_FIG[s.figura]?`<figure class="pe-fig" aria-label="${esc(s.titulo||'Ilustração')}">${PE_FIG[s.figura]()}${s.figura_legenda?`<figcaption>${md(s.figura_legenda)}</figcaption>`:''}</figure>`:'';
   return `<article class="pe-folha">
     <header class="pe-h"><div class="pe-marca"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><rect x="6.5" y="12" width="19" height="8" rx="4" fill="#fff"/><path d="M16 12h5.5a4 4 0 0 1 0 8H16z" fill="#E9B949"/></svg><span>Material de orientação · ${esc(g)}</span></div><span class="pe-pub">Para: ${esc(s.publico||'paciente e família')}</span></header>
     <h1>${esc(s.titulo)}</h1>${s.subtitulo?`<p class="pe-sub">${md(s.subtitulo)}</p>`:''}

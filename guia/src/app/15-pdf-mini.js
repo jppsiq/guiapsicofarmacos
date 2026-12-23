@@ -13,7 +13,7 @@ const PDFW = (function(){
   function doc(opts){
     opts=opts||{}; const pages=[]; let ops=null;
     const X = x => n2(x*PT), Y = y => n2((PH-y)*PT);
-    const gray = (g,st) => `${n2(g)} ${st?'G':'g'}`;
+    const gray = (g,st) => typeof g==='string'?[1,3,5].map(i=>n2(parseInt(g.substr(i,2),16)/255)).join(' ')+(st?' RG':' rg'):`${n2(g)} ${st?'G':'g'}`;
     const d = {
       PW, PH, tw, enc,
       newPage(){ ops=[]; pages.push(ops); return pages.length-1; },
@@ -28,6 +28,8 @@ const PDFW = (function(){
       circle(cx,cy,r,o){ o=o||{}; const k=0.5523*r; const fill=o.fill!=null;
         const p=`${X(cx+r)} ${Y(cy)} m ${X(cx+r)} ${Y(cy+k)} ${X(cx+k)} ${Y(cy+r)} ${X(cx)} ${Y(cy+r)} c ${X(cx-k)} ${Y(cy+r)} ${X(cx-r)} ${Y(cy+k)} ${X(cx-r)} ${Y(cy)} c ${X(cx-r)} ${Y(cy-k)} ${X(cx-k)} ${Y(cy-r)} ${X(cx)} ${Y(cy-r)} c ${X(cx+k)} ${Y(cy-r)} ${X(cx+r)} ${Y(cy-k)} ${X(cx+r)} ${Y(cy)} c h`;
         ops.push(`q ${fill?gray(o.fill)+' ':''}${n2((o.lw||0.4)*PT)} w ${gray(o.color==null?0:o.color,1)} ${p} ${fill?(o.stroke===false?'f':'B'):'S'} Q`); },
+      /* desenho: lista de formas já em mm, com pontos absolutos (M, L, C, Z) */
+      forma(cmds,o){ o=o||{}; const fill=o.fill!=null, st=o.color!=null; ops.push(`q ${fill?gray(o.fill)+' ':''}${st?`${n2((o.lw||.2)*PT)} w 1 J 1 j ${gray(o.color,1)} `:''}${cmds.map(c=>c[0]==='Z'?'h':c.slice(1).map((v,i)=>i%2?Y(v):X(v)).join(' ')+(c[0]==='M'?' m':c[0]==='L'?' l':' c')).join(' ')} ${fill?(st?'B*':'f*'):'S'} Q`); },
       output(){
         const objs=[null,null];
         const add=s=>{ objs.push(s); return objs.length; };

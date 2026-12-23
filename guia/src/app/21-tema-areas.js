@@ -70,7 +70,7 @@ function renderEscalas(id){
   if(!h){ M.innerHTML='<div class="panel empty">Aplicação de escalas indisponível nesta versão.</div>'; return; }
   if(!M.querySelector('.esc-h')){
     const n=Object.keys(ESC_NOMES).length;
-    M.innerHTML=`<div class="page-h esc-h"><h1>Escalas</h1><p>${n} instrumentos de rastreio e gravidade, com escore automático, interpretação, alertas de risco e folha para imprimir. As respostas ficam só neste navegador.</p></div>`;
+    M.innerHTML=`<div class="page-h esc-h">${pgArte('escalas')}<h1>Escalas</h1><p>${n} instrumentos de rastreio e gravidade, com escore automático, interpretação, alertas de risco e folha para imprimir. As respostas ficam só neste navegador.</p></div>`;
   }
   M.classList.add('com-esc'); h.classList.remove('fora');
   M.querySelector('.esc-h').classList.toggle('esc-h-off',!!escAlvo);

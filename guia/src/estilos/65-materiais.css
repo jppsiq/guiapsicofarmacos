@@ -20,7 +20,7 @@
 .pe-pub{font-weight:700;color:var(--pa)}
 .pe-folha h1{font-size:1.75rem;line-height:1.2;margin:0 0 6px;color:var(--pi);text-wrap:balance;font-family:var(--fonte-titulo);font-weight:600;letter-spacing:-.02em}
 .pe-sub{font-size:1rem;color:var(--p2);margin:0 0 12px}
-.pe-fig{margin:10px 0 14px;text-align:center}
+.pe-fig{margin:10px 0 14px;text-align:center;--folha:#fff;--papel-2:#F2F1EE;--papel-3:#E7E5E0;--tinta:#1D2521;--grafite:#4A5650;--cinza-texto:#5F6964;--linha:#DDD8CE;--linha-forte:#C9C3B8;--area-texto:var(--pa);--fp-claro:color-mix(in srgb,var(--pa) 9%,#fff);--area-6:color-mix(in srgb,var(--pa) 5%,#fff);--ambar:#E2A93B;--ambar-fundo:#FBEFD3;--ambar-texto:#7A5200;--g-ci:#B3261E;--g-gr:#C2570C;--ok:#2F8F5B;--rb1:#E2A93B;--rb2:var(--ct);--rb3:var(--c1);--rb4:var(--cf);--rb5:var(--c3)}
 .pe-fig svg{width:100%;max-width:560px;height:auto}
 .pe-fig figcaption{font-size:.875rem;color:var(--p2)}
 .pe-b{margin:14px 0;break-inside:avoid}
@@ -67,8 +67,8 @@
 .pe-larga .pe-tf{min-width:760px}
 .pe-fluxo{list-style:none;padding:0;display:grid;gap:0;max-width:640px}
 .pe-fluxo li{position:relative;padding-bottom:22px}
-.pe-fluxo li:not(:last-child)::after{content:"";position:absolute;left:28px;bottom:2px;width:2px;height:18px;background:#8a9892}
-.pe-fluxo li:not(:last-child)::before{content:"";position:absolute;left:23px;bottom:-2px;border:6px solid transparent;border-top:7px solid #8a9892}
+.pe-fluxo li:not(:last-child)::after{content:"";position:absolute;left:28px;bottom:2px;width:2px;height:18px;background:color-mix(in srgb,var(--pa) 55%,#8a9892)}
+.pe-fluxo li:not(:last-child)::before{content:"";position:absolute;left:23px;bottom:-2px;border:6px solid transparent;border-top:7px solid color-mix(in srgb,var(--pa) 55%,#8a9892)}
 .pe-ic{width:30px;height:30px;flex:none}
 .pe-lt{list-style:none;padding:0;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px}
 .pe-lt li{display:flex;flex-direction:column;gap:6px;position:relative}
@@ -80,7 +80,7 @@
 .pe-cartao-in{border:2px solid #c0392b;border-radius:8px;padding:10px 12px;background:#fff}
 .pe-cartao-in h4{display:flex;align-items:center;gap:8px;margin:0 0 6px;color:#c0392b;font-size:1rem}
 .pe-icones{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
-.pe-icone{display:flex;gap:10px;align-items:flex-start;border:1px solid #d5ddd9;border-radius:10px;padding:10px;background:#f7faf8}
+.pe-icone{display:flex;gap:10px;align-items:flex-start;border:1px solid color-mix(in srgb,var(--pa) 25%,#fff);border-radius:10px;padding:10px;background:color-mix(in srgb,var(--pa) 4%,#fff)}
 .pe-icone b{display:block;font-size:.9375rem}
 .pe-icone span{font-size:.875rem;color:#4a5650}
 .pe-g{margin:0 0 8px;padding:0 14px;border-radius:var(--r-card);border:1px solid var(--linha);box-shadow:none;background:var(--folha);overflow:hidden}
@@ -96,7 +96,7 @@
 .pe-gn{letter-spacing:-.011em;font-size:1rem;font-family:var(--fonte-texto)}
 .pe-folha svg,.pe-card svg{color:var(--pa,var(--area-texto))}
 /* dentro da folha impressa as cores são as do papel, também no modo escuro */
-.pe-fig .fg{--folha:#fff;--papel-2:#F2F1EE;--papel-3:#E7E5E0;--tinta:#1D2521;--grafite:#4A5650;--cinza-texto:#6B7570;--linha:#DDD8CE;--linha-forte:#C9C3B8;--area-texto:var(--pa);--folha:#fff;--s1:#3B5BDB;--s2:#0CA678;--s3:#AE3EC9;--g-ci:#C0392B;--ok:#2F8F5B;font-family:var(--fonte-texto);max-width:600px}
+.pe-fig .fg{--folha:#fff;--papel-2:#F2F1EE;--papel-3:#E7E5E0;--tinta:#1D2521;--grafite:#4A5650;--cinza-texto:#6B7570;--linha:#DDD8CE;--linha-forte:#C9C3B8;--area-texto:var(--pa);--folha:#fff;--s1:#3B5BDB;--s2:#0CA678;--s3:#AE3EC9;--g-ci:#B3261E;--ok:var(--pa);font-family:var(--fonte-texto);max-width:600px}
 :root[data-theme="dark"] .pe-folha{--pa:#A23B69}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pe-folha{--pa:#A23B69}}
 @media (max-width:700px){
@@ -111,7 +111,7 @@
 .s-r{background:#fbe7e4;border-color:#c0392b}
 
 /* figuras das folhas: .pf */
-.pf-box{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--pa);background:#f2f8f5;border-radius:10px;padding:10px 12px}
+.pf-box{display:flex;gap:10px;align-items:flex-start;border:1.5px solid color-mix(in srgb,var(--pa) 60%,#fff);background:color-mix(in srgb,var(--pa) 6%,#fff);border-radius:10px;padding:10px 12px}
 .pf-box.al{border-color:#c0392b;background:#fdf0ee}
 .pf-box p{font-size:.9375rem;margin:2px 0 0}
 .pf-dec{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 0 44px;font-size:.875rem}

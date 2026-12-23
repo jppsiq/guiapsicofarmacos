@@ -1,0 +1,399 @@
+{
+ "cet-fluxo-escolha": {
+  "i": "Depressão resistente (2 ou mais tratamentos adequados) ou ideação suicida aguda em episódio depressivo",
+  "l": [
+   [
+    "q",
+    "Sintomas psicóticos, catatonia, recusa alimentar ou idoso com depressão melancólica grave?",
+    "Preferir ECT: maior taxa de remissão nesses perfis. Cetamina pode servir de ponte enquanto a ECT é organizada.",
+    ""
+   ],
+   [
+    "q",
+    "Hipertensão não controlada, aneurisma, hemorragia cerebral prévia, psicose ativa ou transtorno por uso de substâncias em atividade?",
+    "Não usar cetamina nem escetamina até controlar o fator. Considerar EMT ou ECT.",
+    "r"
+   ],
+   [
+    "q",
+    "O serviço tem estrutura de hospital ou hospital-dia, e o paciente aceita uso off-label com termo?",
+    "Cetamina IV 0,5 mg/kg em 40 min, 2 vezes por semana por 2 a 3 semanas. Menor custo de fármaco.",
+    ""
+   ],
+   [
+    "q",
+    "Prefere indicação de bula, sem acesso venoso, e há cobertura ou recursos para o custo?",
+    "Escetamina intranasal com antidepressivo oral: indução de 4 semanas e reavaliação.",
+    ""
+   ],
+   [
+    "p",
+    "Sem resposta após 4 a 6 aplicações de cetamina ou ao fim da indução de escetamina: interromper e seguir para ECT ou EMT.",
+    ""
+   ]
+  ],
+  "f": "Resposta: definir manutenção com o menor número de sessões e manter o antidepressivo oral",
+  "n": "ECT e cetamina tiveram eficácia comparável em depressão não psicótica ambulatorial (ELEKT-D, 2023); na depressão psicótica e na internação, a ECT foi superior (KetECT, 2022)."
+ },
+ "crono-fluxo": {
+  "i": "Episódio depressivo, unipolar ou bipolar",
+  "l": [
+   [
+    "q",
+    "Padrão sazonal (piora no outono e no inverno, com hipersonia e aumento de apetite)?",
+    "Fototerapia matinal como primeira linha: 10.000 lux por 30 minutos ao acordar.",
+    ""
+   ],
+   [
+    "q",
+    "Depressão não sazonal, com ou sem antidepressivo?",
+    "Fototerapia como adjuvante: aumenta a resposta ao antidepressivo. Opção isolada na gestação e em quem recusa fármacos.",
+    ""
+   ],
+   [
+    "q",
+    "Depressão bipolar?",
+    "Fototerapia ao meio-dia (não ao acordar), com estabilizador, começando por 15 minutos. Vigiar virada.",
+    "am"
+   ],
+   [
+    "q",
+    "Internado, com necessidade de resposta em dias e sem epilepsia, psicose ou mania recente?",
+    "Cronoterapia tripla: uma noite de privação de sono, avanço de fase por 3 dias e luz matinal, com lítio se bipolar.",
+    ""
+   ]
+  ],
+  "f": "Em todos: horários regulares de sono, luz natural pela manhã e pouca luz à noite",
+  "n": "Baseado no CANMAT 2023 e nas recomendações da International Society for Bipolar Disorders para cronoterapia (2019)."
+ },
+ "dec-catatonia": {
+  "i": "Síndrome catatônica (Bush-Francis positivo)",
+  "l": [
+   [
+    "q",
+    "Catatonia maligna ou síndrome neuroléptica maligna: febre, rigidez, instabilidade autonômica?",
+    "ECT de urgência, bitemporal, diária nos primeiros dias, com suporte intensivo. Suspender antipsicóticos. Não aguardar o teste com lorazepam.",
+    "r"
+   ],
+   [
+    "p",
+    "Teste com lorazepam 1 a 2 mg (IV, IM ou oral); se houver melhora parcial, repetir e titular até 8 a 24 mg por dia. Investigar e tratar a causa de base.",
+    ""
+   ],
+   [
+    "q",
+    "Resposta insuficiente após 48 a 72 horas de lorazepam em dose plena, ou piora clínica?",
+    "ECT bitemporal, 3 vezes por semana. Manter o lorazepam e, se a crise for inadequada, reverter com flumazenil antes do estímulo.",
+    ""
+   ],
+   [
+    "q",
+    "Resposta parcial e ECT indisponível ou recusada?",
+    "Associar amantadina ou memantina; zolpidem como alternativa. EMT e tDCS têm apenas relatos de caso.",
+    "am"
+   ]
+  ],
+  "f": "Após a remissão: reduzir o lorazepam lentamente e tratar o transtorno de base",
+  "n": "A resposta da catatonia à ECT fica entre 80% e 100% nas séries; na forma maligna, cada dia de atraso piora o prognóstico."
+ },
+ "dec-depressao-resistente": {
+  "i": "Episódio depressivo sem resposta a 2 tratamentos adequados em dose, tempo e adesão",
+  "l": [
+   [
+    "q",
+    "Sintomas psicóticos, catatonia, recusa alimentar ou risco iminente de suicídio?",
+    "ECT como primeira escolha. Cetamina IV ou escetamina intranasal podem reduzir a ideação suicida em horas enquanto a ECT é organizada.",
+    "r"
+   ],
+   [
+    "q",
+    "Quadro moderado, sem urgência, com preferência por tratamento ambulatorial sem anestesia?",
+    "EMTr de alta frequência ou iTBS no córtex pré-frontal dorsolateral esquerdo, 20 a 30 sessões. tDCS se a EMT não for acessível.",
+    ""
+   ],
+   [
+    "q",
+    "É preciso resposta em dias, ou a EMT falhou ou não está disponível?",
+    "Escetamina intranasal (indicação de bula) ou cetamina IV (off-label), sempre com antidepressivo oral.",
+    ""
+   ],
+   [
+    "q",
+    "Falha de EMT e de cetamina ou escetamina, ou gravidade crescente?",
+    "ECT: a maior taxa de remissão entre as intervenções, mesmo após várias falhas.",
+    ""
+   ],
+   [
+    "p",
+    "Depressão crônica com falha de 4 ou mais tratamentos, incluída a ECT: discutir estimulação do nervo vago em centro especializado. DBS só em pesquisa.",
+    ""
+   ]
+  ],
+  "f": "Em todos os passos: antidepressivo otimizado, psicoterapia estruturada e revisão do diagnóstico",
+  "n": "Baseado no CANMAT 2023, com as particularidades de acesso no Brasil."
+ },
+ "dec-esquizofrenia-resistente": {
+  "i": "Falha de 2 antipsicóticos em dose e tempo adequados, com adesão confirmada",
+  "l": [
+   [
+    "q",
+    "Catatonia, agitação grave persistente, risco de suicídio ou recusa alimentar em qualquer fase?",
+    "ECT sem aguardar novas tentativas farmacológicas.",
+    "r"
+   ],
+   [
+    "p",
+    "Clozapina, com nível sérico de 350 ng/mL ou mais por pelo menos 12 semanas.",
+    ""
+   ],
+   [
+    "q",
+    "Resposta insuficiente à clozapina otimizada?",
+    "Associar ECT bilateral, 2 a 3 vezes por semana, 12 a 20 sessões. Cerca de metade responde; planejar continuação se houver recaída.",
+    ""
+   ],
+   [
+    "q",
+    "Alucinações auditivas persistentes como alvo, com ECT recusada ou indisponível?",
+    "EMT de 1 Hz temporoparietal esquerda ou tDCS frontotemporal: efeito pequeno e evidência limitada.",
+    "am"
+   ],
+   [
+    "q",
+    "Sintomas negativos predominantes?",
+    "EMT de alta frequência no pré-frontal dorsolateral esquerdo: efeito pequeno a moderado, evidência moderada.",
+    "am"
+   ]
+  ],
+  "f": "Manter reabilitação psicossocial, tratar comorbidades e reavaliar com PANSS ou BPRS",
+  "n": ""
+ },
+ "dec-mania-refrataria": {
+  "i": "Episódio maníaco ou misto",
+  "l": [
+   [
+    "q",
+    "Delirium maníaco, exaustão física, catatonia, gestação ou risco de vida?",
+    "ECT de primeira escolha, bilateral; pode ser diária nos primeiros dias.",
+    "r"
+   ],
+   [
+    "p",
+    "Tratamento farmacológico de primeira linha: lítio ou valproato com antipsicótico, em dose plena por 1 a 2 semanas.",
+    ""
+   ],
+   [
+    "q",
+    "Sem resposta a 2 combinações adequadas?",
+    "ECT: cerca de 80% de resposta. Antes, reduzir ou suspender anticonvulsivantes e benzodiazepínicos e omitir o lítio na véspera.",
+    ""
+   ],
+   [
+    "p",
+    "EMT e cetamina não têm papel na mania: a EMT não mostrou eficácia consistente e a cetamina pode induzir virada.",
+    "am"
+   ]
+  ],
+  "f": "Após a ECT: estabilizador em dose de manutenção; ECT de continuação se houver recaída precoce",
+  "n": "A ECT é segunda linha para mania no CANMAT e ISBD 2018."
+ },
+ "dec-suicidio": {
+  "i": "Ideação suicida com intenção ou plano, em episódio depressivo unipolar ou bipolar",
+  "l": [
+   [
+    "p",
+    "Primeiro, a segurança: observação, restrição de meios, plano de segurança e internação quando necessária. Nenhum procedimento substitui essas medidas.",
+    "r"
+   ],
+   [
+    "q",
+    "Sintomas psicóticos, catatonia, recusa alimentar ou gestação?",
+    "ECT: efeito antissuicida rápido. No estudo CORE, a ideação cessou em 38% dos pacientes após 3 sessões e em 61% após 6.",
+    ""
+   ],
+   [
+    "q",
+    "Depressão maior com necessidade de alívio em horas ou dias?",
+    "Escetamina intranasal 84 mg, 2 vezes por semana por 4 semanas, com antidepressivo oral (indicação de bula), ou cetamina IV 0,5 mg/kg (off-label).",
+    ""
+   ],
+   [
+    "p",
+    "Cetamina e escetamina reduzem a ideação em 24 horas, por até 1 semana; não há demonstração de que previnam tentativas ou mortes.",
+    "am"
+   ]
+  ],
+  "f": "Reavaliar o risco todos os dias; a longo prazo, lítio nos transtornos de humor e clozapina na esquizofrenia",
+  "n": ""
+ },
+ "dec-toc-refratario": {
+  "i": "TOC moderado a grave sem resposta ao tratamento inicial",
+  "l": [
+   [
+    "p",
+    "Confirmar tratamentos adequados: 2 ou mais ISRS em dose máxima por 12 semanas, clomipramina, potencialização com antipsicótico e 20 ou mais sessões de exposição com prevenção de resposta com terapeuta treinado.",
+    ""
+   ],
+   [
+    "q",
+    "Resposta ainda insuficiente e quadro com prejuízo relevante?",
+    "EMT: 1 Hz na área motora suplementar ou alta frequência no pré-frontal medial com provocação de sintomas, 20 a 30 sessões, mantendo fármacos e exposição.",
+    ""
+   ],
+   [
+    "q",
+    "TOC grave (Y-BOCS de 28 ou mais), incapacitante, com 5 anos ou mais de doença e falha de todas as etapas?",
+    "Encaminhar a centro de neurocirurgia funcional: DBS da cápsula ventral e estriado ventral, ou capsulotomia (radiocirurgia, termocoagulação ou ultrassom).",
+    ""
+   ],
+   [
+    "p",
+    "Antes da cirurgia: laudos de psiquiatra e neurocirurgião de serviços diferentes, consentimento e aprovação pelo CRM.",
+    ""
+   ]
+  ],
+  "f": "Após qualquer intervenção: manter ISRS e exposição; a melhora é gradual, ao longo de 6 a 12 meses",
+  "n": "Cerca de 60% dos pacientes respondem à DBS e 50% a 60% à capsulotomia em séries e metanálises."
+ },
+ "ect-fluxo-indicacao": {
+  "i": "Episódio de humor grave, catatonia ou psicose refratária",
+  "l": [
+   [
+    "q",
+    "Há urgência? Catatonia maligna ou SNM, recusa alimentar com risco clínico, risco iminente de suicídio, estupor",
+    "ECT como primeira escolha, sem aguardar falhas de fármacos. Iniciar a avaliação pré-ECT no mesmo dia.",
+    "r"
+   ],
+   [
+    "q",
+    "Depressão psicótica, catatonia sem resposta ao lorazepam, ou boa resposta prévia à ECT?",
+    "ECT como primeira linha, em paralelo ao tratamento farmacológico.",
+    ""
+   ],
+   [
+    "q",
+    "Gestante ou idoso frágil com quadro grave e pouca tolerância a fármacos?",
+    "Considerar ECT cedo: evita polifarmácia e tem resposta mais rápida.",
+    ""
+   ],
+   [
+    "q",
+    "Depressão (unipolar ou bipolar) sem resposta a 2 ou mais tratamentos adequados, mania ou estado misto refratários, esquizofrenia resistente à clozapina?",
+    "ECT indicada. Discutir alternativas (EMT, cetamina, escetamina) conforme gravidade, preferência e acesso.",
+    ""
+   ],
+   [
+    "p",
+    "Sem esses critérios: otimizar fármacos e psicoterapia e reavaliar. A ECT não deve ser reservada como “último recurso”.",
+    ""
+   ]
+  ],
+  "f": "Antes de iniciar: consentimento, avaliação clínica e anestésica, ajuste de psicofármacos",
+  "n": "Baseado nas indicações do CANMAT 2016 e 2023, da APA e da Resolução CFM 2.057/2013."
+ },
+ "eletrica-fluxo": {
+  "i": "Depressão maior leve a moderada, sem sintomas psicóticos e sem risco agudo",
+  "l": [
+   [
+    "q",
+    "Quadro grave, psicótico, catatônico ou com risco de suicídio?",
+    "Técnicas de baixa intensidade não são adequadas: ECT, cetamina ou escetamina.",
+    "r"
+   ],
+   [
+    "q",
+    "EMT disponível e acessível?",
+    "Preferir EMT: efeito maior e evidência mais robusta na depressão resistente.",
+    ""
+   ],
+   [
+    "q",
+    "Lesão de pele no local, implante metálico ou eletrônico na cabeça?",
+    "Não aplicar no local; rever a montagem ou a indicação.",
+    "r"
+   ],
+   [
+    "p",
+    "tDCS bifrontal (ânodo em F3, cátodo em F4), 2 mA, 30 min, 5 dias por semana por 2 a 3 semanas, depois sessões semanais; de preferência com antidepressivo.",
+    ""
+   ],
+   [
+    "q",
+    "Sem melhora após 15 a 20 sessões?",
+    "Interromper. A tDCS tem menos efeito em depressão resistente a vários fármacos: seguir para EMT ou outra estratégia.",
+    "am"
+   ]
+  ],
+  "f": "tACS, estimulação auricular do vago, do trigêmeo e eletroterapia craniana: só em pesquisa ou como uso de exceção",
+  "n": "A tDCS foi superior ao placebo e não alcançou não inferioridade em relação ao escitalopram no ensaio ELECT-TDCS (Brunoni et al., 2017)."
+ },
+ "emt-fluxo": {
+  "i": "Depressão maior com falha de 1 ou mais antidepressivos adequados, ou intolerância",
+  "l": [
+   [
+    "q",
+    "Sintomas psicóticos, catatonia, risco iminente de suicídio ou recusa alimentar?",
+    "A EMT não é a escolha: ECT (ou cetamina e escetamina como ponte).",
+    "r"
+   ],
+   [
+    "q",
+    "Metal ferromagnético ou implante eletrônico na cabeça (implante coclear, clipe, estimulador)?",
+    "Contraindicação. Considerar tDCS apenas se o implante permitir, ou outra estratégia.",
+    "r"
+   ],
+   [
+    "q",
+    "Epilepsia, lesão cerebral, uso de fármacos que reduzem o limiar ou privação de sono e álcool?",
+    "Pesar o risco: preferir 1 Hz à direita, estabilizar os fatores e reduzir a intensidade.",
+    "am"
+   ],
+   [
+    "p",
+    "Escolher o protocolo: iTBS ou 10 Hz no pré-frontal dorsolateral esquerdo; 1 Hz à direita se houver ansiedade intensa, risco de crise ou má tolerância.",
+    ""
+   ],
+   [
+    "q",
+    "Sem melhora de 20% a 25% após 15 a 20 sessões?",
+    "Rever o alvo e a intensidade, trocar de protocolo (lado ou frequência) ou estender a 30 a 36 sessões. Se não houver resposta, ECT ou cetamina.",
+    ""
+   ]
+  ],
+  "f": "Resposta: manter o antidepressivo e planejar manutenção ou reintrodução em caso de recaída",
+  "n": "Baseado no CANMAT 2023 e nas diretrizes de segurança de Rossi et al. (2021)."
+ },
+ "neurocirurgia-fluxo-crm": {
+  "i": "Transtorno mental grave, incapacitante e refratário, com indicação cogitada de procedimento invasivo",
+  "l": [
+   [
+    "q",
+    "Paciente internado de forma involuntária ou compulsória?",
+    "Procedimento vedado, salvo com autorização judicial prévia e laudo médico fundamentado (Resolução CFM 2.057/2013, art. 19).",
+    "r"
+   ],
+   [
+    "p",
+    "Critérios obrigatórios (art. 20): diagnóstico pela CID; doença com pelo menos 5 anos de duração (se menos, referendo de junta com psiquiatra e neurocirurgião); refratariedade comprovada a todos os tratamentos psiquiátricos adequados.",
+    ""
+   ],
+   [
+    "p",
+    "Indicação pelo médico assistente, respaldada por laudos de um psiquiatra e de um neurocirurgião de serviços diferentes.",
+    ""
+   ],
+   [
+    "p",
+    "Consentimento livre e esclarecido do paciente ou de seu responsável legal.",
+    ""
+   ],
+   [
+    "p",
+    "Envio do processo ao Conselho Regional de Medicina: análise pela Câmara Técnica de Psiquiatria e homologação pelo plenário.",
+    ""
+   ]
+  ],
+  "f": "Só após a homologação: procedimento em centro com equipe de psiquiatria, neurocirurgia funcional e seguimento de longo prazo",
+  "n": "Resolução CFM 2.057/2013, arts. 19 e 20, com a redação da Resolução CFM 2.165/2017. O mesmo rito se aplica aos procedimentos invasivos em geral indicados para transtornos mentais."
+ }
+}

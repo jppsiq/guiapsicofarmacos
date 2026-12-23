@@ -55,13 +55,13 @@ Object.assign(FIG_TEC,{
   'Pensamentos não são fatos','<b>Pensamentos não são fatos.</b> O mesmo pensamento visto de três distâncias: fundido com a pessoa, notado como evento mental e reconhecido como um padrão que vem e vai. A prática não muda o conteúdo do pensamento; muda a relação com ele.'),
 
 /* ---------- PE e CPT ---------- */
-'pe-cpt:exposicao-imaginaria':()=>fgFig(640,262,(()=>{ const W=640,H=262,l=46,r=24,top=46,b=40, X=i=>l+(W-l-r)*i/9, Y=v=>H-b-(H-b-top)*v/100;
+'pe-cpt:exposicao-imaginaria':()=>fgFig(FG.cel?350:640,262,(()=>{ const W=FG.L(640),H=262,l=46,r=24,top=46,b=40, X=i=>l+(W-l-r)*i/9, Y=v=>H-b-(H-b-top)*v/100;
   let s=`<line x1="${l}" y1="${H-b}" x2="${W-r}" y2="${H-b}" class="fg-base"/>`;
   [0,50,100].forEach(v=>{ s+=`<line x1="${l}" y1="${Y(v)}" x2="${W-r}" y2="${Y(v)}" class="fg-grade"/>`+T(l-8,Y(v)+4,String(v),'m','end',10.5); });
   for(let i=0;i<10;i++) s+=T(X(i),H-b+16,String(i*5),'m','middle',10);
   s+=T(W-r,H-6,'minutos de exposição; SUD de 0 a 100','m','end',10.5);
   const L=[['r',[55,70,85,90,88,82,76,70,64,60],'1.ª sessão de exposição'],['a',[45,58,62,58,52,46,40,36,32,30],'4.ª sessão'],['g',[30,34,32,28,24,20,18,15,12,10],'7.ª sessão']];
-  L.forEach(([c,v,t],k)=>{ s+=suave(v.map((y,i)=>[X(i),Y(y)]),c); const x0=l+8+[0,200,320][k]; s+=`<line x1="${x0}" y1="18" x2="${x0+22}" y2="18" class="fg-cv ${c}"/>`+T(x0+28,22,t,'','start',10.5); });
+  L.forEach(([c,v,t],k)=>{ s+=suave(v.map((y,i)=>[X(i),Y(y)]),c); if(FG.cel){ FG.G.leg.push([t,c]); return; } const x0=l+8+[0,200,320][k]; s+=`<line x1="${x0}" y1="18" x2="${x0+22}" y2="18" class="fg-cv ${c}"/>`+T(x0+28,22,t,'','start',10.5); });
   return s; })(),'SUD na exposição imaginária','<b>SUD a cada 5 minutos na exposição imaginária (exemplo ilustrativo).</b> O desconforto sobe no começo e tende a cair ao longo da sessão e, sobretudo, de uma sessão para a outra. A queda entre as sessões, junto com a escuta diária da gravação, acompanha melhor a melhora do que a queda dentro de uma sessão.'),
 
 'pe-cpt:pontos-de-travamento':()=>fgFig(640,290,
@@ -73,7 +73,7 @@ Object.assign(FIG_TEC,{
   'Pontos de travamento','<b>Pontos de travamento na CPT.</b> Na assimilação, o paciente distorce o evento para manter a crença antiga; na superacomodação, generaliza demais (temas de segurança, confiança, poder e controle, estima e intimidade). O questionamento socrático leva à acomodação, sem que o terapeuta diga em que acreditar.'),
 
 /* ---------- CBIT ---------- */
-'cbit:resposta-competitiva':()=>fgFig(640,262,(()=>{ const W=640,H=262,l=40,r=20,top=46,b=40, X=t=>l+(W-l-r)*t, Y=v=>H-b-(H-b-top)*v;
+'cbit:resposta-competitiva':()=>fgFig(FG.cel?350:640,262,(()=>{ const W=FG.L(640),H=262,l=40,r=20,top=46,b=40, X=t=>l+(W-l-r)*t, Y=v=>H-b-(H-b-top)*v;
   let s=`<rect x="${X(.2)}" y="${top-4}" width="${X(.71)-X(.2)}" height="${H-b-top+4}" rx="6" class="fg-b a" opacity=".45"/>`;
   s+=`<line x1="${l}" y1="${H-b}" x2="${W-r}" y2="${H-b}" class="fg-base"/><line x1="${l}" y1="${top-4}" x2="${l}" y2="${H-b}" class="fg-base"/>`;
   s+=linha([[0,.12],[.1,.22],[.2,.42],[.3,.72],[.35,.9],[.385,.16],[.5,.22],[.6,.42],[.7,.72],[.75,.9],[.785,.16],[1,.22]].map(([t,v])=>[X(t),Y(v)]),'r');
@@ -81,9 +81,10 @@ Object.assign(FIG_TEC,{
   [.35,.75].forEach(t=>{ s+=`<circle cx="${X(t)}" cy="${Y(.9)}" r="4.5" class="fg-pt r"/>`+T(X(t),Y(.9)-9,'tique','r','middle',10.5); });
   s+=`<circle cx="${X(.2)}" cy="${Y(.42)}" r="4.5" class="fg-pt"/>`+T(X(.2)-6,Y(.42)+4,'aviso','a','end',10.5);
   s+=T(X(.48),H-b+16,'resposta competitiva, mantida por cerca de 1 minuto','a','middle',10.5)+T(l+4,top+8,'urgência','m','start',10.5)+T(W-r,H-b+16,'tempo','m','end',10.5);
+  if(FG.cel){ FG.G.leg.push(['sem resposta: o tique alivia e a urgência volta','r'],['com resposta: a urgência cai sem o tique','g']); return s; }
   s+=`<line x1="${l+6}" y1="18" x2="${l+28}" y2="18" class="fg-cv r"/>`+T(l+34,22,'sem resposta: o tique alivia e a urgência volta','','start',10.5);
   s+=`<line x1="${l+316}" y1="18" x2="${l+338}" y2="18" class="fg-cv g"/>`+T(l+344,22,'com resposta: a urgência cai sem o tique','','start',10.5);
-  return s; })(),'Urgência premonitória e resposta competitiva','<b>Por que a resposta competitiva funciona.</b> O tique alivia a urgência na hora, e esse alívio reforça o tique (curva vermelha). Ao perceber o aviso e manter um movimento incompatível por cerca de 1 minuto, a urgência cai sozinha, sem o tique (curva verde). Exemplo ilustrativo.'),
+  return s; })(),'Urgência premonitória e resposta competitiva','<b>Por que a resposta competitiva funciona.</b> O tique alivia a urgência na hora, e esse alívio reforça o tique (linha cheia). Ao perceber o aviso e manter um movimento incompatível por cerca de 1 minuto, a urgência cai sozinha, sem o tique (linha tracejada). Exemplo ilustrativo.'),
 
 'cbit:intervencao-funcional':()=>fgFig(640,250,
   B(16,16,196,84,['Antes do tique','deveres, tédio, ansiedade, cansaço, empolgação'],'s1')+S(214,58,240,58,'a')+
@@ -96,7 +97,7 @@ Object.assign(FIG_TEC,{
   'Análise funcional dos tiques','<b>Análise funcional.</b> Os tiques mudam com o contexto: o que vem antes os aumenta, e o que vem depois pode mantê-los (por exemplo, sair da aula). A intervenção muda os dois lados e soma a resposta competitiva no meio.'),
 
 /* ---------- remediação cognitiva ---------- */
-'remediacao-cognitiva:aprendizagem-sem-erro':()=>fgFig(640,236,(()=>{ let s=`<line x1="10" y1="196" x2="630" y2="196" class="fg-base"/>`;
+'remediacao-cognitiva:aprendizagem-sem-erro':()=>fgFig(640,236,(()=>{ if(FG.guarda('passos',{it:[['Dica completa','"conte os itens da linha"'],['Dica parcial','"qual é o primeiro passo?"'],['Só um sinal','apontar, um gesto'],['Sem dica','faz sozinho e muda o contexto']],o:{pe:'se errar, volta ao nível anterior de apoio e repete com a dica'}})) return ''; let s=`<line x1="10" y1="196" x2="630" y2="196" class="fg-base"/>`;
   [['Dica completa','"conte os itens da linha"',150,'f'],['Dica parcial','"qual é o primeiro passo?"',112,'a'],['Só um sinal','apontar, um gesto',74,'a'],['Sem dica','faz sozinho e muda o contexto',36,'g']]
   .forEach(([t,d,h,c],i)=>{ const x=22+i*154; s+=`<rect x="${x}" y="${196-h}" width="136" height="${h}" rx="8" class="fg-b ${c}"/>`+T(x+68,196-h-26,t,'','middle',12)+T(x+68,196-h-11,d,'m','middle',10);
   });
@@ -110,6 +111,7 @@ Object.assign(FIG_TEC,{
 
 /* ---------- solução de problemas ---------- */
 'solucao-problemas:avaliar-escolher':()=>fgFig(640,250,(()=>{ const cols=[[10,206,'Solução'],[220,90,'Ajuda no objetivo (0 a 10)'],[314,90,'Consigo fazer (0 a 10)'],[408,96,'Custo'],[508,122,'Desvantagem']];
+  if(FG.guarda('lista',{it:[['Renegociar a dívida no banco','ajuda 8, consigo 7, custo baixo; ligar em horário de trabalho'],['Pedir ajuda à irmã nas contas','ajuda 6, consigo 8, custo baixo; vergonha de pedir'],['Fazer um novo empréstimo','ajuda 5, consigo 6, custo alto; juros, dívida maior'],['Ignorar as cobranças','ajuda 1, consigo 9, sem custo agora; a dívida cresce']],c:{0:'g',1:'a',3:'r'},pe:'Escolhida: renegociar; plano B: pedir ajuda à irmã; as duas podem ser combinadas. Notas de 0 a 10.'})) return '';
   let s=cols.map(([x,w,t])=>B(x,10,w,40,t,'n',10.5)).join('');
   [['Renegociar a dívida no banco','8','7','baixo','ligar em horário de trabalho','g'],
    ['Pedir ajuda à irmã nas contas','6','8','baixo','vergonha de pedir','a'],

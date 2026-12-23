@@ -79,7 +79,7 @@ function renderPsicoLista(){
         {k:'origem',rot:'Origem',todos:'Todas',valor:MAT_ST.origem,op:MAT_ORIGEM.map(([v,l])=>({v,l,n:cnt('origem',it=>it.origem===v)}))}
       ]}; };
   const c0=cfg();
-  M.innerHTML=`<div class="page-h"><h1>Psicoeducação e materiais</h1><p>${nImp} materiais para imprimir: ${PE_N} fichas de psicoeducação, ${PS_NMAT} folhas de psicoterapia e ${L.filter(it=>it.k==='iv').length} de intervenções. Mais ${nExt} instrumentos com direitos autorais, só indicados, e o cartão de cada fármaco para o profissional.</p></div>
+  M.innerHTML=`<div class="page-h">${pgArte('psicoeducacao')}<h1>Psicoeducação e materiais</h1><p>${nImp} materiais para imprimir: ${PE_N} fichas de psicoeducação, ${PS_NMAT} folhas de psicoterapia e ${L.filter(it=>it.k==='iv').length} de intervenções. Mais ${nExt} instrumentos com direitos autorais, só indicados, e o cartão de cada fármaco para o profissional.</p></div>
     <div id="mat-fx">${fxHTML(c0)}</div><div id="mat-out"></div>`;
   const pintar=()=>{ const rs=L.filter(it=>passa(it)); const out=document.getElementById('mat-out');
     if(!rs.length){ out.innerHTML='<p class="vazio">Nenhum material com esses filtros. Tente outro termo ou limpe os filtros.</p>'; }

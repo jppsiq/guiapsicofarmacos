@@ -29,7 +29,7 @@ function renderLista(){
   const titulo=fl.classe?esc(classeNome(fl.classe)):S.q?`Resultados para “${esc(S.q)}”`:'Fármacos';
   const cdesc=fl.classe&&CL[fl.classe]?CL[fl.classe]:null;
   const c0=cfg();
-  M.innerHTML=`<div class="page-h"><h1>${titulo}</h1><p>${S.q?'Fármacos, condições, psicoterapias, intervenções, psicoeducação e ferramentas.':`${F.length} fármacos em ${D.classes.length} classes, com dose, interações, populações especiais e trocas.`}</p></div>
+  M.innerHTML=`<div class="page-h">${S.q?'':pgArte('farmacos')}<h1>${titulo}</h1><p>${S.q?'Fármacos, condições, psicoterapias, intervenções, psicoeducação e ferramentas.':`${F.length} fármacos em ${D.classes.length} classes, com dose, interações, populações especiais e trocas.`}</p></div>
     <div id="ls-fx">${fxHTML(c0)}</div>
     ${cdesc?`<div class="cls-desc"><p>${md(cdesc.descricao||cdesc.resumo||'')}</p>${sinapseSVG(cdesc.diagrama)}</div>`:''}
     <div id="ls-out"></div>
@@ -105,7 +105,7 @@ function psRenderLista(){
       {k:'fam',rot:'Família',todos:'Todas as famílias',valor:PS_ST.fam,op:arr(PSX.familias).map(f=>({v:f.id,l:f.nome,n:psFiltrar('fam').filter(m=>m.familia===f.id).length}))},
       {k:'fav',rot:'Favoritas',toggle:true,on:!!PS_ST.fav,icone:I.staro}
     ]};
-  M.innerHTML=`<div class="page-h"><h1>Psicoterapias</h1><p>${PSM.length} abordagens, ${PS_NTEC} técnicas passo a passo e ${PS_NMAT} materiais para imprimir.</p></div>
+  M.innerHTML=`<div class="page-h">${pgArte('psicoterapias')}<h1>Psicoterapias</h1><p>${PSM.length} abordagens, ${PS_NTEC} técnicas passo a passo e ${PS_NMAT} materiais para imprimir.</p></div>
    ${psNav('')}<div id="ps-fx">${fxHTML(cfg)}</div><div id="ps-out"></div>`;
   const out=document.getElementById('ps-out');
   const pintar=()=>{ const rs=psFiltrar();
@@ -150,7 +150,7 @@ function ivRenderLista(){
       {k:'grp',rot:'Grupo',todos:'Todos os grupos',valor:IV_ST.grp,op:arr(IVX.grupos).map(g=>({v:g.id,l:g.nome,n:ivFiltrar('grp').filter(m=>m.grupo===g.id).length})).filter(o=>IVM.some(m=>m.grupo===o.v))},
       {k:'fav',rot:'Favoritas',toggle:true,on:!!IV_ST.fav,icone:I.staro}
     ]};
-  M.innerHTML=`<div class="page-h"><h1>Psiquiatria intervencionista</h1><p>${IVM.length} intervenções, ${nfig} figuras e ${nmat} materiais para imprimir, com a situação de cada uma no Brasil.</p></div>
+  M.innerHTML=`<div class="page-h">${pgArte('intervencoes')}<h1>Psiquiatria intervencionista</h1><p>${IVM.length} intervenções, ${nfig} figuras e ${nmat} materiais para imprimir, com a situação de cada uma no Brasil.</p></div>
    ${ivNav('')}<div id="iv-fx">${fxHTML(cfg)}</div><div id="iv-out"></div>
    <details class="como iv-como"><summary>Como ler a situação no Brasil</summary><p>${Object.entries(IV_SIT).map(([k,s])=>`<span class="sit"><i class="sit-pt s${k}" aria-hidden="true"></i><b>${esc(s.nome)}</b></span>: ${esc(s.descricao||'')}`).join(' ')}</p></details>`;
   const out=document.getElementById('iv-out');

@@ -20,16 +20,17 @@ function mtDoc(){
     text(x,y,s,o){ if(s==null||s==='') return; cur.push(['t',x,y,String(s),o||{}]); },
     line(x1,y1,x2,y2,o){ cur.push(['l',x1,y1,x2,y2,o||{}]); },
     rect(x,y,w,h,o){ cur.push(['r',x,y,w,h,o||{}]); },
-    circle(cx,cy,r,o){ cur.push(['c',cx,cy,r,o||{}]); }
+    circle(cx,cy,r,o){ cur.push(['c',cx,cy,r,o||{}]); },
+    forma(c,o){ cur.push(['f',c,o||{}]); }
   };
 }
-function mtReplay(pg,d){ pg.forEach(op=>{ const k=op[0]; if(k==='t') d.text(op[1],op[2],op[3],op[4]); else if(k==='l') d.line(op[1],op[2],op[3],op[4],op[5]); else if(k==='r') d.rect(op[1],op[2],op[3],op[4],op[5]); else d.circle(op[1],op[2],op[3],op[4]); }); }
+function mtReplay(pg,d){ pg.forEach(op=>{ const k=op[0]; if(k==='t') d.text(op[1],op[2],op[3],op[4]); else if(k==='l') d.line(op[1],op[2],op[3],op[4],op[5]); else if(k==='r') d.rect(op[1],op[2],op[3],op[4],op[5]); else if(k==='f') d.forma(op[1],op[2]); else d.circle(op[1],op[2],op[3],op[4]); }); }
 function mtPDF(layouts,titulo){
   const d=PDFW.doc({title:titulo||'Material para imprimir'});
   layouts.forEach(L=>L.pages.forEach(pg=>{ d.newPage(); mtReplay(pg,d); }));
   return d.output();
 }
-const mtG = g => { const v=Math.round(Math.max(0,Math.min(1,g==null?0:g))*255).toString(16).padStart(2,'0'); return '#'+v+v+v; };
+const mtG = g => { if(typeof g==='string') return g; const v=Math.round(Math.max(0,Math.min(1,g==null?0:g))*255).toString(16).padStart(2,'0'); return '#'+v+v+v; };
 const mtX = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const mtN = v => Math.round(v*100)/100;
 /* uma página como SVG. crop: só a área útil (impressão com margem de 14 mm do navegador) */
@@ -49,6 +50,8 @@ function mtSVG(pg,opt){
     } else if(k==='r'){
       const fill=o.fill!=null, st=o.stroke!==false&&o.lw!==0;
       s+=`<rect x="${mtN(op[1])}" y="${mtN(op[2])}" width="${mtN(op[3])}" height="${mtN(op[4])}"${o.r?` rx="${o.r}"`:''} fill="${fill?mtG(o.fill):'none'}"${st?` stroke="${mtG(o.color)}" stroke-width="${mtN(o.lw||.4)}"${o.dash?` stroke-dasharray="${o.dash.join(' ')}"`:''}`:''}/>`;
+    } else if(k==='f'){
+      s+=`<path d="${op[1].map(c=>c[0]+c.slice(1).map(mtN).join(' ')).join('')}" fill="${o.fill!=null?mtG(o.fill):'none'}" fill-rule="evenodd"${o.color!=null?` stroke="${mtG(o.color)}" stroke-width="${mtN(o.lw||.2)}" stroke-linecap="round" stroke-linejoin="round"`:''}/>`;
     } else {
       const fill=o.fill!=null, st=!fill||o.stroke!==false;
       s+=`<circle cx="${mtN(op[1])}" cy="${mtN(op[2])}" r="${mtN(op[3])}" fill="${fill?mtG(o.fill):'none'}"${st?` stroke="${mtG(o.color)}" stroke-width="${mtN(o.lw||.4)}"`:''}/>`;
@@ -85,8 +88,33 @@ function mtWrap(s,size,maxW,bold0){
 }
 
 /* ---------- layout de um material ---------- */
-function mtLayout1(m,x,K){
-  K=K||1;
+/* ilustração do alto da folha, escolhida pelo assunto; os traços vêm das cenas, em tons de cinza para imprimir bem */
+const MT_CENA=[[/^ect/,'ect'],[/^(emt|mst|snt|tbs)/,'emt'],[/^esc/,'spray'],[/^(cet|n2o)/,'infusao'],[/^foto/,'luz'],[/^(psi|mdma)-/,'psicodelico'],[/^(dbs|vns|abl|tdcs|tavns|etns|neuro|bge)/,'cer_medial'],[/resposta-comp|percepcao-tiq/,'competitiva'],[/respir|relax|acalmar/,'respirar'],[/medita|mindful|atencao-plena|varredura|presente|pratica|uva|espaco|lugar-seguro/,'mindful'],[/expos|escada|hierarq|interoc|experiment|previs/,'exposicao'],[/sono|madrugada|sonho|estimulos|noite/,'dormir'],[/familia|conversa|relac|grupo|interpess|apoio|disputa|escola|luto/,'terapia'],[/pensament|ideia|cognic|memoria|mente|armadilha|ruminac/,'cer_lateral']];
+const MT_TOM={'p-roupa':.8,'p-roupa3':.86,'p-calca':.95,'p-roupaB':1,'p-sapato':.35,'p-movel2':.88,'p-metal':.82,'p-vidro':.95,'p-lencol':.97,'p-destaque':.7,'p-fio':.4,'p-luz':.93,'p-olho':.1,'p-boca':.3,'c-sulco':.86,'c-cer':.9,'c-massa':.97,'c-tr':.95,'c-lcr':.84,'c-vit':1,'c-cc':1,'c-vent':.82,'c-nuc':.88,'c-pele':.88};
+const MT_FORMAS={};
+function mtFormas(n){
+  if(MT_FORMAS[n]) return MT_FORMAS[n]; const c=CN[n]; if(!c||!c.s) return null; const L=[];
+  c.s.replace(/<(path|circle|ellipse)\b([^>]*)>/g,(_,tag,at)=>{ const g=k=>((at.match(new RegExp('\\b'+k+'="([^"]*)"'))||[])[1]||''), cl=g('class'), k0=cl.split(' ')[0], tom=/^p-pele/.test(cl)?{t1:.93,t2:.88,t3:.74,t4:.56}[cl.split(' ')[1]]:/^p-cabelo/.test(cl)?{c1:.28,c2:.2,c3:.76,c4:.42}[cl.split(' ')[1]]:MT_TOM[k0];
+    const linha=/^(p-t|p-f|c-lin|c-borda)/.test(cl), o=linha?{color:.12,lw:/p-f|c-lin/.test(cl)?1.1:1.7}:{fill:tom==null?.9:tom,...(/^c-(cer|tr|lcr|cc|nuc|vent)/.test(cl)?{color:.12,lw:1.3}:{})}; let C=[];
+    if(tag!=='path'){ const x=+g('cx'),y=+g('cy'),a=+(g('r')||g('rx')),b=+(g('r')||g('ry')),q=.5523; C=[['M',x+a,y],['C',x+a,y+b*q,x+a*q,y+b,x,y+b],['C',x-a*q,y+b,x-a,y+b*q,x-a,y],['C',x-a,y-b*q,x-a*q,y-b,x,y-b],['C',x+a*q,y-b,x+a,y-b*q,x+a,y],['Z']]; }
+    else { let x=0,y=0,sx=0,sy=0; const T=g('d').match(/[a-zA-Z]|-?\d*\.?\d+/g)||[]; let i=0,cm=''; const nu=()=>+T[i++];
+      while(i<T.length){ if(/[a-zA-Z]/.test(T[i])) cm=T[i++]; const r=cm===cm.toLowerCase(), bx=r?x:0, by=r?y:0;
+        if(/z/i.test(cm)){ C.push(['Z']); x=sx; y=sy; continue; }
+        if(/m/i.test(cm)){ x=bx+nu(); y=by+nu(); sx=x; sy=y; C.push(['M',x,y]); cm=r?'l':'L'; }
+        else if(/l/i.test(cm)){ x=bx+nu(); y=by+nu(); C.push(['L',x,y]); }
+        else if(/h/i.test(cm)){ x=bx+nu(); C.push(['L',x,y]); } else if(/v/i.test(cm)){ y=by+nu(); C.push(['L',x,y]); }
+        else if(/c/i.test(cm)){ const p=[bx+nu(),by+nu(),bx+nu(),by+nu(),bx+nu(),by+nu()]; C.push(['C',...p]); x=p[4]; y=p[5]; }
+        else if(/q/i.test(cm)){ const a=bx+nu(),b=by+nu(),e=bx+nu(),f=by+nu(); C.push(['C',x+(a-x)*2/3,y+(b-y)*2/3,e+(a-e)*2/3,f+(b-f)*2/3,e,f]); x=e; y=f; }
+        else break; } }
+    if(C.length) L.push([C,o]); return ''; });
+  return MT_FORMAS[n]=L;
+}
+/* desenha a cena dentro de uma caixa em mm, encostada à direita e embaixo */
+function mtCena(d,n,x1,y1,w,h){ const L=mtFormas(n), c=CN[n]; if(!L) return false; const e=Math.min(w/c.w,h/c.h), ox=x1-c.w*e, oy=y1-c.h*e;
+  L.forEach(([C,o])=>d.forma(C.map(q=>[q[0],...q.slice(1).map((v,i)=>i%2?oy+v*e:ox+v*e)]),{...o,...(o.lw?{lw:Math.max(.12,o.lw*e)}:{})})); return true; }
+const mtCor=m=>(typeof IVid!=='undefined'&&IVid[m.id])?'#0B5265':'#7A4411';
+function mtLayout1(m,x,K,arte){
+  K=K||1; const COR=mtCor(m);
   const d=mtDoc(), W=MT.W, X0=MT.X0, X1=MT.X1;
   let y=MT.TOP, top=MT.TOP, primeira=true;
   const arr_=v=>v==null?[]:Array.isArray(v)?v:[v];
@@ -114,13 +142,15 @@ function mtLayout1(m,x,K){
   function cabecalho(){
     y=MT.TOP;
     d.rect(X0,y,8,8,{r:1.8,lw:.3,color:.5}); d.rect(X0+1.9,y+2.2,3.3,3.6,{r:1.5,fill:.15,stroke:false}); d.rect(X0+4.4,y+2.2,2.6,3.6,{fill:.6,stroke:false});
-    d.text(X0+10.5,y+5.4,`Material de apoio · ${m.nome}`,{size:8.5,color:.3});
-    d.text(X1,y+5.4,PS_PUB[x.publico]||'',{size:8.5,color:.3,align:'right'});
-    d.line(X0,y+10,X1,y+10,{lw:.3,color:.55});
+    const LA=arte&&mtCena(d,arte,X1,MT.TOP+24,34,24)?38:0;
+    const pub=PS_PUB[x.publico]||'', cabe=n=>PDFW.tw(`Material de apoio · ${n}`,8.5)<W-LA-10.5-PDFW.tw(pub,8.5)-4; let nm=m.nome; if(!cabe(nm)) nm=nm.replace(/\s*\([^)]*\)$/,''); while(!cabe(nm)&&/\s/.test(nm)) nm=nm.replace(/\s+\S+$/,''); if(nm.length<m.nome.length&&!m.nome.startsWith(nm+' (')) nm=nm.replace(/\s+(de|do|da|no|na|e|em|para|por|com)$/,'')+'…';
+    d.text(X0+10.5,y+5.4,`Material de apoio · ${nm}`,{size:8.5,color:.3});
+    d.text(X1-LA,y+5.4,pub,{size:8.5,color:.3,align:'right'});
+    d.line(X0,y+10,X1-LA,y+10,{lw:.3,color:.55});
     y+=15.5;
-    const tl=mtWrap(x.titulo,19,W,true); tl.forEach(segs=>{ d.text(X0,y+7,segs.map(s=>s.t).join(''),{size:19,bold:true}); y+=8.4; });
-    if(x.subtitulo){ y+=0.8; para(x.subtitulo,11.5,{color:.3}); }
-    y+=3;
+    const tl=mtWrap(x.titulo,19,W-LA,true); tl.forEach(segs=>{ d.text(X0,y+7,segs.map(s=>s.t).join(''),{size:19,bold:true,color:COR}); y+=8.4; });
+    if(x.subtitulo){ y+=0.8; para(x.subtitulo,11.5,{color:.3,w:y<MT.TOP+27?W-LA:W}); }
+    y+=3; if(LA) y=Math.max(y,MT.TOP+27);
     const cab=arr_(x.campos_cabecalho);
     if(cab.length){
       const pesos=cab.map(c=>/^nome/i.test(c)?2.2:1), sp=pesos.reduce((a,v)=>a+v,0), gap=5, tot=W-(cab.length-1)*gap; let xc=X0;
@@ -138,7 +168,7 @@ function mtLayout1(m,x,K){
     }
     top=y;
   }
-  const titulo=(t,keep)=>{ if(!t) return; precisa(9+(keep||14)); const ls=mtWrap(t,12,W,true); ls.forEach(segs=>{ d.text(X0,y+4.6,segs.map(s=>s.t).join(''),{size:12,bold:true}); y+=5.6; }); y+=1.4; };
+  const titulo=(t,keep)=>{ if(!t) return; precisa(9+(keep||14)); const ls=mtWrap(t,12,W,true); ls.forEach(segs=>{ d.text(X0,y+4.6,segs.map(s=>s.t).join(''),{size:12,bold:true,color:COR}); y+=5.6; }); y+=1.4; };
 
   const B={
     texto(b){ titulo(b.titulo,14); paragrafos(b.texto,11); },
@@ -341,8 +371,10 @@ function mtLayout1(m,x,K){
 /* Layout com compactação automática: se o material ocupa mais de uma página, tenta reduzir os espaços verticais
    (até 14%) e só adota a versão compacta se ela diminuir o número de páginas. */
 function mtLayout(m,x){
-  const L=mtLayout1(m,x,1);
-  if(L.total>1){ for(const k of [0.94,0.89,0.85]){ const L2=mtLayout1(m,x,k); if(L2.total<L.total) return L2; } }
-  return L;
+  const faz=arte=>{ const L=mtLayout1(m,x,1,arte); if(L.total>1){ for(const k of [0.94,0.89,0.85]){ const L2=mtLayout1(m,x,k,arte); if(L2.total<L.total) return [L2,k]; } } return [L,1]; };
+  const s=norm(x.id+' '+x.titulo), arte=(MT_CENA.find(([r])=>r.test(s))||[0,'orientar'])[1], B=faz('');
+  if(!CN[arte]||!CN[arte].s||x.modelo==='indicacao-externa') return B[0];
+  /* a ilustração só entra se não custar uma página nem letra menor */
+  const A=faz(arte); return A[0].total>B[0].total||A[1]<B[1]?B[0]:A[0];
 }
 

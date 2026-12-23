@@ -242,7 +242,7 @@ function renderFicha(f){
     ${sec('prescricao',6,'Como prescrever',
       notaClasse(f,'prescricao')+kv([['Dose inicial',pr.dose_inicial],['Faixa habitual',pr.faixa],['Dose máxima',pr.dose_maxima],['Titulação',pr.titulacao],['Horário',pr.horario],['Tempo até o efeito',pr.latencia],['Duração',pr.duracao]])+titulacaoSVG(pr.esquema)+((arr(pr.monitoramento).length||stN(f,'exames').length)?'<h3>Monitoramento</h3>'+listaSt(pr.monitoramento,stN(f,'exames')):'')+stPresc(f))}
     ${sec('adversos',7,'Efeitos adversos',
-      notaClasse(f,'adversos')+perfilFicha(f)+
+      notaClasse(f,'adversos')+perfilFicha(f)+corpoEfeitos(f)+
       `<div class="cols2"><div>${arr(ea.muito_comuns).length?'<h3>Muito comuns (≥ 10%)</h3>'+lista(ea.muito_comuns):''}${arr(ea.comuns).length?'<h3>Comuns (1 a 10%)</h3>'+lista(ea.comuns):''}</div><div>${(arr(ea.raros_graves).length||stN(f,'ea_graves').length)?'<h3>Raros ou graves</h3>'+listaSt(ea.raros_graves,stN(f,'ea_graves')):''}</div></div>`+
       (arr(ea.conduta_imediata).length?`<div class="callout"><h3>Exigem conduta imediata</h3>${lista(ea.conduta_imediata)}</div>`:'')+
       (arr(ea.manejo).length?`<h3>Manejo dos mais comuns</h3><div class="scroll-x"><table class="itable manejo"><thead><tr><th>Efeito</th><th>Conduta</th></tr></thead><tbody>${arr(ea.manejo).map(m=>`<tr><td><b>${esc(m.efeito)}</b></td><td>${md(m.conduta)}</td></tr>`).join('')}</tbody></table></div>`:'')+stAdv(f))}
@@ -319,6 +319,7 @@ function fichaOrganiza(art){
   });
   // listas em que todos os itens têm até 3 palavras viram frase
   art.querySelectorAll('.fb-txt ul').forEach(u=>{
+    if(u.closest('figure')) return;
     const lis=[...u.children]; if(lis.length<2||lis.some(li=>li.tagName!=='LI'||li.querySelector('ul,ol,div,p,table,a'))) return;
     const ws=lis.map(li=>li.textContent.replace(/\s*S\s*$/,'').trim());
     if(ws.some(w=>w.split(/\s+/).length>3)) return;

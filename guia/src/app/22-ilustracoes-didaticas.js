@@ -35,7 +35,7 @@ function diagAuto(f){
     if(local==='pre'&&np++>=3) return; if(local==='pre-interno'&&ni++>=2) return; if(local==='pos'&&nq++>=5) return;
     alvos.push({alvo:a.alvo.replace(/ \(.*\)$/,''),efeito:curto(a.acao),local}); });
   if(!alvos.length) return null;
-  return {nt:ilNT(alvos.map(a=>a.alvo)),alvos,legenda:'Esquema dos principais alvos, gerado do perfil de afinidade desta ficha. Alvos de neurotransmissores diferentes aparecem reunidos numa mesma sinapse para fins didáticos; hexágonos marcam o fármaco no alvo e a cor indica o tipo de ação.'};
+  return {nt:ilNT(alvos.map(a=>a.alvo)),alvos,legenda:'Esquema dos principais alvos, gerado do perfil de afinidade desta ficha. Alvos de neurotransmissores diferentes aparecem reunidos numa mesma sinapse para fins didáticos.'};
 }
 
 /* ---------- fármacos: curva de concentração ---------- */
@@ -62,15 +62,16 @@ function pkCurva(f){
   const tau=24, ndoses=unica?1:Math.max(3,Math.ceil(5*th/tau)+1), tStop=(ndoses-1)*tau, T=unica?Math.max(5*th,tmax*3||0):tStop+tau+5*th;
   const C=t=>{ let c=0; for(let n=0;n<ndoses;n++){ const d=t-n*tau; if(d>0) c+=(Math.exp(-ke*d)-Math.exp(-ka*d)); } return c; };
   const N=320, pts=[]; let max=0; for(let i=0;i<=N;i++){ const t=T*i/N, c=C(t); pts.push([t,c]); if(c>max) max=c; }
-  const W=640,H=unica?220:250,l=44,r=16,tp=unica?24:58,b=40, X=t=>l+(W-l-r)*t/T, Y=c=>H-b-(H-b-tp)*c/max;
+  const desenho=cel=>{
+  const W=cel?350:640,H=unica?220:cel?230:250,l=cel?34:44,r=cel?8:16,tp=unica?24:cel?34:58,b=40, mk=cel?'il-b1c':'il-b1', X=t=>l+(W-l-r)*t/T, Y=c=>H-b-(H-b-tp)*c/max;
   const div=T<=96?{u:1,n:'horas'}:T<=24*70?{u:24,n:'dias'}:{u:168,n:'semanas'};
-  let passo=div.u, nTicks=T/div.u; const alvo=8; const mult=[1,2,3,4,6,7,10,12,14,20,24,30,48,50,100]; for(const m of mult){ if(nTicks/m<=alvo){ passo=div.u*m; break; } }
-  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Curva de concentração plasmática de ${esc(f.nome)}"><defs><marker id="il-b1" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0V10" class="il-tick"/></marker></defs>`;
+  let passo=div.u, nTicks=T/div.u; const alvo=cel?5:8; const mult=[1,2,3,4,6,7,10,12,14,20,24,30,48,50,100]; for(const m of mult){ if(nTicks/m<=alvo){ passo=div.u*m; break; } }
+  let s=`<svg class="${cel?'fg-cel':'fg-pc'}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Curva de concentração plasmática de ${esc(f.nome)}"><defs><marker id="${mk}" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0V10" class="il-tick"/></marker></defs>`;
   for(let t=0;t<=T+1e-6;t+=passo){ const x=X(t); s+=`<line x1="${x}" y1="${tp}" x2="${x}" y2="${H-b}" class="il-grade"/><text x="${x}" y="${H-b+16}" text-anchor="middle" class="il-eixo">${Math.round(t/div.u)}</text>`; }
   s+=`<text x="${(l+W-r)/2}" y="${H-6}" text-anchor="middle" class="il-eixo">${div.n}</text>`;
   s+=`<line x1="${l}" y1="${H-b}" x2="${W-r}" y2="${H-b}" class="il-base"/><text x="${l-8}" y="${tp+4}" text-anchor="end" class="il-eixo">alto</text><text x="${l-8}" y="${H-b}" text-anchor="end" class="il-eixo">0</text>`;
-  const chave=(x1,x2,y,txt,cls)=>{ const w=x2-x1, mid=(x1+x2)/2; const anc=w<150?(mid<W/2?'start':'end'):'middle'; const tx=anc==='middle'?mid:anc==='start'?x1:x2;
-    return `<line x1="${x1}" y1="${y}" x2="${x2}" y2="${y}" class="il-chave ${cls||''}" marker-start="url(#il-b1)" marker-end="url(#il-b1)"/><text x="${tx}" y="${y-6}" text-anchor="${anc}" class="il-rot">${txt}</text>`; };
+  const chave=(x1,x2,y,txt,cls)=>{ if(cel) return `<line x1="${x1}" y1="14" x2="${x2}" y2="14" class="il-chave ${cls||''}" marker-start="url(#${mk})" marker-end="url(#${mk})"/>`; const w=x2-x1, mid=(x1+x2)/2; const anc=w<150?(mid<W/2?'start':'end'):'middle'; const tx=anc==='middle'?mid:anc==='start'?x1:x2;
+    return `<line x1="${x1}" y1="${y}" x2="${x2}" y2="${y}" class="il-chave ${cls||''}" marker-start="url(#${mk})" marker-end="url(#${mk})"/><text x="${tx}" y="${y-6}" text-anchor="${anc}" class="il-rot">${txt}</text>`; };
   if(!unica){ const ss=pts.filter(([t])=>t>tStop-tau&&t<=tStop); const cm=ss.reduce((a,[,c])=>a+c,0)/Math.max(1,ss.length);
     const tE=Math.min(5*th,tStop);
     s+=`<rect x="${X(tE)}" y="${tp}" width="${Math.max(0,X(tStop)-X(tE))}" height="${H-b-tp}" class="il-faixa"/>`;
@@ -79,9 +80,11 @@ function pkCurva(f){
     s+=chave(X(0),X(tE),20,`até o equilíbrio: ≈ ${ilDur(5*th)}`,'');
     s+=chave(X(tStop),X(Math.min(T,tStop+5*th)),44,`eliminação após a última dose: ≈ ${ilDur(5*th)}`,'b'); }
   s+=`<path d="${pts.map(([t,c],i)=>(i?'L':'M')+X(t).toFixed(1)+' '+Y(c).toFixed(1)).join(' ')}" class="il-linha"/>`;
-  if(tmax){ const c1=C(tmax); s+=`<line x1="${X(tmax)}" y1="${Y(c1)}" x2="${X(tmax)}" y2="${H-b}" class="il-marco"/><circle cx="${X(tmax)}" cy="${Y(c1)}" r="4" class="il-pt"/>`; const tw=70, baixo=pts.filter(([t])=>X(t)>=X(tmax)&&X(t)<=X(tmax)+tw).some(([,c])=>Y(c)>H-b-22); s+=baixo?`<text x="${l+6}" y="${tp+14}" class="il-rot2 il-halo">pico de cada dose: ${ilDur(tmax)}</text>`:`<text x="${X(tmax)+5}" y="${H-b-6}" class="il-rot2 il-halo">pico ${ilDur(tmax)}</text>`; }
+  if(tmax){ const c1=C(tmax); s+=`<line x1="${X(tmax)}" y1="${Y(c1)}" x2="${X(tmax)}" y2="${H-b}" class="il-marco"/><circle cx="${X(tmax)}" cy="${Y(c1)}" r="4" class="il-pt"/>`; const tw=70, baixo=pts.filter(([t])=>X(t)>=X(tmax)&&X(t)<=X(tmax)+tw).some(([,c])=>Y(c)>H-b-22); if(!cel||unica) s+=baixo?`<text x="${l+6}" y="${tp+14}" class="il-rot2 il-halo">pico de cada dose: ${ilDur(tmax)}</text>`:`<text x="${X(tmax)+5}" y="${H-b-6}" class="il-rot2 il-halo">pico ${ilDur(tmax)}</text>`; }
   if(unica){ const t2=(tmax||0)+th, perto=tmax&&X(t2)-X(tmax)<100; s+=`<line x1="${X(t2)}" y1="${Y(C(t2))}" x2="${X(t2)}" y2="${H-b}" class="il-marco"/><text x="${X(t2)+5}" y="${H-b-(perto?24:6)}" class="il-rot2 il-halo">meia-vida ${ilDur(th)}</text>`; }
-  s+='</svg>';
+  return s+'</svg>'; };
+  let s=desenho(false)+desenho(true);
+  if(!unica) s+=`<ul class="fp-leg fg-cel"><li class="a">até o equilíbrio: cerca de ${ilDur(5*th)}</li><li class="n2">eliminação após a última dose: cerca de ${ilDur(5*th)}</li>${tmax?`<li class="m">pico de cada dose: ${ilDur(tmax)}</li>`:''}</ul>`;
   const cap=unica?`<b>Uma dose.</b> Subida até o pico e queda pela meia-vida (${ilDur(th)}). Esquema calculado a partir do pico e da meia-vida desta ficha; não substitui dados de bula.`
     :`<b>Do início ao equilíbrio e à suspensão.</b> Uma dose a cada 24 horas: os níveis sobem e se estabilizam em cerca de 5 meias-vidas; após a última dose, caem no mesmo intervalo. ${efetiva?`Meia-vida efetiva usada: ${ilDur(th)}, para refletir o equilíbrio informado na ficha (${esc(fk.equilibrio.replace(/\.$/,''))}), prolongado por metabólito ativo`:`Meia-vida usada: ${ilDur(th)}`}${!efetiva&&fk.metabolitos_ativos&&!/^n[aã]o|nenhum/i.test(fk.metabolitos_ativos)?'; metabólitos ativos podem prolongar o efeito':''}. Esquema ilustrativo, sem escala de concentração.`;
   return ilFig(s,cap,'il-pk');
@@ -89,24 +92,15 @@ function pkCurva(f){
 
 /* ---------- fármacos: mapa do metabolismo ---------- */
 function metabSVG(f){
-  const c=((f.farmacocinetica||{}).cyp)||{}; const sub=arr(c.substrato), subm=arr(c.substrato_menor), inb=c.inibe||{}, ind=c.induz||{};
-  const E=[...sub.map(e=>[e,'p']),...subm.filter(e=>!sub.includes(e)).map(e=>[e,'m'])].slice(0,6);
-  const A=[...Object.entries(inb).map(([e,v])=>[e,'i',v]),...Object.entries(ind).map(([e,v])=>[e,'d',v])].slice(0,6);
+  const c=((f.farmacocinetica||{}).cyp)||{}, sub=arr(c.substrato), subm=arr(c.substrato_menor), inb=c.inibe||{}, ind=c.induz||{};
+  const E=[...sub.map(e=>[e,'p']),...subm.filter(e=>!sub.includes(e)).map(e=>[e,'m'])], A=[...Object.entries(inb).map(([e,v])=>[e,'menos',v]),...Object.entries(ind).map(([e,v])=>[e,'mais',v])];
   if(!E.length&&!A.length) return '';
-  const F={fraco:'fraco',fraca:'fraco',w:'fraco',moderado:'moderado',moderada:'moderado',m:'moderado',forte:'forte',s:'forte'};
-  const rows=Math.max(E.length,A.length,1), W=640, H=Math.max(150,rows*44+60), cx=W/2, cy=H/2+8, PW=150;
-  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Mapa do metabolismo de ${esc(f.nome)}"><defs><marker id="il-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="il-ponta"/></marker><marker id="il-bar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0V10" class="il-trava"/></marker></defs>`;
-  s+=`<text x="${20+PW/2}" y="20" text-anchor="middle" class="il-tit">metabolizado por</text><text x="${W-20-PW/2}" y="20" text-anchor="middle" class="il-tit">age sobre</text>`;
-  s+=`<rect x="${cx-74}" y="${cy-24}" width="148" height="48" rx="24" class="il-cent"/><text x="${cx}" y="${cy+5}" text-anchor="middle" class="il-cent-t">${esc(f.nome.length>18?f.nome.slice(0,17)+'…':f.nome)}</text>`;
-  const yE=i=>cy-((E.length-1)*44)/2+i*44, yA=i=>cy-((A.length-1)*44)/2+i*44;
-  E.forEach(([e,t],i)=>{ const y=yE(i); s+=`<rect x="20" y="${y-16}" width="${PW}" height="32" rx="16" class="il-enz ${t}"/><text x="${20+PW/2}" y="${y+4.5}" text-anchor="middle" class="il-enz-t">${esc(e)} <tspan class="il-enz-s">· ${t==='p'?'principal':'menor'}</tspan></text>`;
-    s+=`<path d="M${cx-76} ${cy+(y-cy)*.25} C ${cx-120} ${cy+(y-cy)*.25}, ${20+PW+44} ${y}, ${20+PW+4} ${y}" class="il-seta ${t}" marker-end="url(#il-ar)"/>`; });
-  A.forEach(([e,t,v],i)=>{ const y=yA(i); s+=`<rect x="${W-20-PW}" y="${y-16}" width="${PW}" height="32" rx="16" class="il-enz ${t==='i'?'inb':'ind'}"/><text x="${W-20-PW/2}" y="${y+4.5}" text-anchor="middle" class="il-enz-t">${esc(e)} <tspan class="il-enz-s">· ${t==='i'?'inibe':'induz'}${F[v]?' '+F[v]:''}</tspan></text>`;
-    s+=`<path d="M${cx+76} ${cy+(y-cy)*.25} C ${cx+120} ${cy+(y-cy)*.25}, ${W-20-PW-44} ${y}, ${W-20-PW-6} ${y}" class="il-seta ${t==='i'?'inb':'ind'}" marker-end="url(#${t==='i'?'il-bar':'il-ar'})"/>`; });
-  if(!E.length) s+=`<text x="${20+PW/2}" y="${cy+4}" text-anchor="middle" class="il-mini">sem via CYP relevante</text>`;
-  if(!A.length) s+=`<text x="${W-20-PW/2}" y="${cy+4}" text-anchor="middle" class="il-mini">sem inibição ou indução relevante</text>`;
-  s+='</svg>';
-  return ilFig(s,'<b>Como ler.</b> À esquerda, as enzimas que eliminam o fármaco: inibidores delas aumentam os níveis dele; indutores reduzem. À direita, as enzimas que ele inibe ou induz: muda os níveis de outros fármacos que usam essas vias.','il-metab');
+  const Fo={fraco:'fraco',fraca:'fraco',w:'fraco',moderado:'moderado',moderada:'moderado',m:'moderado',forte:'forte',s:'forte'};
+  const col=(t,l,vazio)=>`<div class="mb-c"><p class="mb-t">${t}</p>${l.length?`<ul>${l.join('')}</ul>`:`<p class="mb-v">${vazio}</p>`}</div>`;
+  return `<figure class="il-fig il-metab"><div class="il-fig-s"><div class="mb">${col('Enzimas que o eliminam',E.map(([e,t])=>`<li class="${t}"><b>${esc(e)}</b><span>via ${t==='p'?'principal':'menor'}</span></li>`),'sem via CYP relevante')}
+    <div class="mb-f"><span>${esc(f.nome)}</span></div>
+    ${col('Enzimas sobre as quais age',A.map(([e,t,v])=>`<li class="ac">${acaoIc(t)}<b>${esc(e)}</b><span>${t==='menos'?'inibe':'induz'}${Fo[v]?', '+Fo[v]:''}</span></li>`),'sem inibição ou indução relevante')}</div></div>
+    <figcaption><b>Como ler.</b> De um lado, as enzimas que eliminam o fármaco: inibidores delas aumentam os níveis dele; indutores reduzem. Do outro, as enzimas que ele inibe ou induz, o que muda os níveis de outros fármacos que usam essas vias.</figcaption></figure>`;
 }
 
 /* ---------- fármacos: perfil de efeitos com média da classe ---------- */
